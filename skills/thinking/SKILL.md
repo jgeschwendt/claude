@@ -1,9 +1,9 @@
 ---
-name: sequential-thinking
+name: thinking
 description: Load before committing to an answer someone will rely on when the problem has competing explanations or real tradeoffs — a diagnosis or root cause, a choice between designs, libraries or migration paths, an estimate, a plan, a verdict on whether a claim is true — and when a settled answer is challenged ("are you sure?"). Also on "think this through", "reason carefully", "what's really going on", or after the problem has already surprised you once. Not for lookups or fixes with one obvious answer.
 ---
 
-# Sequential thinking
+# Thinking
 
 $ARGUMENTS
 

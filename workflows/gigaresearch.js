@@ -3,7 +3,7 @@ export const meta = {
   description:
     'Multi-source research into a cited report and claim ledger, every load-bearing claim checked against a primary source fetched this run',
   whenToUse:
-    'An open-ended question that needs many sources to answer: a deep dive, a comparison, due diligence, a state-of-the-art survey, or a standing question rerun into its workspace. args: the question as text, or {question, depth: quick | standard | deep, slug, workspace}; depth defaults to quick, and standard or deep runs only when the owner names it (since 2026-11-25 · weekly limit: "use gigaresearch\'s quick depth instead of deep"). Scale: quick is one round of 9 searchers, standard two rounds from 15, deep four from 42, each plus a verifier per load-bearing claim; one deep run with 7 sub-questions took 278 agents, 28M subagent tokens and 2.5 h (2026-11-21). One question per run: loosely related sub-questions dilute every phase, so give each its own run and slug, and let a later run name the earlier reports to build on.',
+    'An open-ended question that needs many sources to answer: a deep dive, a comparison, due diligence, a state-of-the-art survey, or a standing question rerun into its workspace. args: the question as text, or {question, depth: quick | standard | deep, slug, workspace}; depth defaults to quick, and standard or deep runs only when the owner names it ⁅since 2026-11-25 · weekly limit: "use gigaresearch\'s quick depth instead of deep"⁆. Scale: quick is one round of 9 searchers, standard two rounds from 15, deep four from 42, each plus a verifier per load-bearing claim; one deep run with 7 sub-questions took 278 agents, 28M subagent tokens and 2.5 h (2026-11-21). One question per run: loosely related sub-questions dilute every phase, so give each its own run and slug, and let a later run name the earlier reports to build on.',
   phases: [
     {
       title: 'Scope',
@@ -94,7 +94,6 @@ if (!question)
 const depth = DEPTHS[input.depth] ? input.depth : 'quick';
 const D = DEPTHS[depth];
 const json = (v) => JSON.stringify(v);
-const opus = { model: 'opus' };
 
 phase('Scope');
 const scope = await agent(
@@ -103,7 +102,7 @@ const scope = await agent(
 The workspace is ${input.workspace ?? `~/.claude/research/${input.slug ?? '<slug>'}/`}${input.workspace || input.slug ? '' : ', where <slug> is a short kebab-case name you choose for the question'}. Create it if missing and return it as an absolute path ending in /. If it already holds a ledger.md, this run resumes it: return its claims with their recorded ids, statuses, sources and independent counts, and every query it lists, so nothing is redone. An older workspace may hold claims.md and plan.md instead; map a claim there to verified only where a fetched source is recorded, otherwise unverified. A fresh workspace returns an empty ledger and no queries. If the question names a prior report or ledger to build on or challenge, read it and add each premise its conclusions rest on to the ledger as a load-bearing unverified claim, sources the prior report’s own citations, ids continuing the ledger’s C-numbering, so round one verifies them.
 
 Return at most ${D.subs} sub-questions, each searchable on its own and together sufficient; the claims the answer will have to rest on, at least one per sub-question, the crux first (the fact that would flip the answer if it turned out otherwise); and seed queries in the field’s vocabulary rather than the question’s.`,
-  { ...opus, schema: SCOPE },
+  { schema: SCOPE },
 );
 if (!scope) return { error: 'Scoping failed; nothing was written.' };
 
@@ -142,7 +141,6 @@ Queries already run, not to repeat: ${json(queries)}
 
 Fetch the most promising pages in full and follow your best source one hop back to what it cites. When two varied searches cannot confirm that an entity or document exists, report it as not found and move on. Return every claim bearing on the target as {claim, url, quote, fetched}, and every query you ran, duds included. ${probes(`r${round}-t${t + 1}-${mode}-${lane + 1}`)} ${RULES}`,
                 {
-                  ...opus,
                   label: `${mode} · ${target.slice(0, 48)}`,
                   phase: 'Discover',
                   schema: FOUND,
@@ -165,7 +163,7 @@ Fetch the most promising pages in full and follow your best source one hop back 
 
 Ledger: ${json(ledger.map(({ claim, id }) => ({ claim, id })))}
 Findings: ${json(found.flatMap((f) => f.claims))}`,
-        { ...opus, phase: 'Verify', schema: MERGED },
+        { phase: 'Verify', schema: MERGED },
       )
     )?.claims ?? [];
   const touched = new Set(merged.map((c) => c.id).filter(Boolean));
@@ -187,7 +185,7 @@ Findings: ${json(found.flatMap((f) => f.claims))}`,
 Candidate pages: ${json([...new Set(c.sources.map((s) => s.url))])}
 
 Fetch the primary source yourself: a candidate page if it is primary, otherwise follow it upstream to the original. Decide from the page you fetched, not from how the claim is worded. verified: a page you fetched in full this run states it, hedges included. contradicted: a fetched primary source says otherwise. unverified: nothing you fetched settles it; a search snippet, an abstract or a recap of another source never verifies. independent counts the fetched sources supporting it that share no upstream root (ten articles rewriting one press release count as one). Return the deciding source and a one-line note on scope, date or hedge. ${probes(`verify-${c.id}-r${round}`)} ${RULES}`,
-      { ...opus, label: `verify ${c.id}`, phase: 'Verify', schema: VERDICT },
+      { label: `verify ${c.id}`, phase: 'Verify', schema: VERDICT },
     ).then((v) => v && Object.assign(c, v)),
   );
   if (!fresh.length) {
@@ -206,7 +204,7 @@ Queries run: ${json(queries)}
 Ledger: ${json(ledger.map(({ claim, id, independent, loadBearing, status, sub }) => ({ claim, id, independent, loadBearing, status, sub })))}
 
 A gap is a sub-question with no verified claim, a load-bearing claim on one independent source or still unverified, a modality not run where it would matter, or a counter-case nobody searched for. Each gap is a target for the next round with the modalities to run on it. Leave out gaps an earlier target already chased without result; those stand as limitations. Return no gaps when the ledger settles the question.`,
-        { ...opus, phase: 'Critique', schema: GAPS },
+        { phase: 'Critique', schema: GAPS },
       )
     )?.gaps ?? [];
   const spent = budget.total && budget.remaining() < 150_000;
@@ -227,7 +225,7 @@ Uncovered gaps: ${json(gaps)}
 report.md opens with one status line (STATUS: OK, PARTIAL or BLOCKED, then the load-bearing claim counts by status and the count of unverified context claims apart), then the answer, then the evidence. Every claim carries an inline citation that resolves to a source list, and its wording follows its status: a verified claim with two or more independent sources is asserted, one with a single source is attributed to it, a contradicted claim is shown with both sides, an unverified claim is labelled unverified. Lead with findings the reader may not want; keep what sources say, what you infer, and what follows visibly apart; date volatile facts "as of"; state no figure more precisely than its source does. Limitations name the uncovered gaps and the queries that found nothing. ${scope.resumed ? 'Lead the answer with what changed since the last run. ' : ''}If the run found nothing usable, the report says what was tried and what would unblock the next run. Before finishing, confirm every cited URL resolves (curl -sIL, then WebFetch or agent-browser when a host refuses curl) and cut a citation no fetch path confirms.
 
 ledger.md lists every claim with its id, status, independent count, load-bearing flag, note and sources (url, quote, fetched date), then every query run. A resumed ledger keeps its history: append, and record each status change with its date. Return both absolute paths.`,
-  { ...opus, phase: 'Synthesize', schema: WROTE },
+  { model: 'fable', phase: 'Synthesize', schema: WROTE },
 );
 
 return {

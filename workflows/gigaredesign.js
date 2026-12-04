@@ -13,7 +13,7 @@ export const meta = {
 };
 
 const A = typeof args === 'string' ? { scope: args } : (args ?? {});
-const O = (phase, schema, x) => ({ model: 'opus', phase, schema, ...x });
+const O = (phase, schema, x) => ({ phase, schema, ...x });
 const str = { type: 'string' },
   strs = { type: 'array', items: str };
 const obj = (properties) => ({ type: 'object', properties, required: Object.keys(properties) });
@@ -161,7 +161,7 @@ if (!chosen.design.restructure)
 
 const planned = await agent(
   `${MAP}\nGate: ${scout.gate}.\nChosen design:\n${JSON.stringify(chosen.design)}\nWrite the migration from today's structure to this design as ordered stages to ~/.claude/plans/${slug}.md, the shape /execute-plan reads: the repo and gate at the top, then per stage an id, a title, the files it owns, the stage ids it depends on, a brief that stands alone for an implementer, its verification, its rollback, and whether it ends in a commit. Every stage leaves the gate green and the system shippable; dependencies precede dependents; stages without an ordering edge own disjoint files. Contract items nothing covers get boundary tests in the first stage — boundary only, since internal tests pin the structure being demolished. The last stage wires the design's rules as executable guards and proves each fails once against a deliberate violation. Write only the plan file; change nothing in the repo.`,
-  O('Plan', obj({ planPath: str, stages: { type: 'number' } })),
+  O('Plan', obj({ planPath: str, stages: { type: 'number' } }), { model: 'fable' }),
 );
 // the outcome leads: a caller is shown only the head of a long result
 return {

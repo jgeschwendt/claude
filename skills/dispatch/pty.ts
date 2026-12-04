@@ -21,8 +21,8 @@ const { positionals, values } = process.getBuiltinModule('node:util').parseArgs(
     sock: {
       default:
         job !== undefined && job !== ''
-          ? `${job}/tmp/drive-sessions.sock`
-          : `${process.getBuiltinModule('node:os').tmpdir()}/drive-sessions/pty.sock`,
+          ? `${job}/tmp/dispatch.sock`
+          : `${process.getBuiltinModule('node:os').tmpdir()}/dispatch/pty.sock`,
       type: 'string',
     },
   },

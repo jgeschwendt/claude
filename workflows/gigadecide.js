@@ -35,8 +35,7 @@ const out = (reason, rest) => ({
   votes: [],
   ...rest,
 });
-const run = (phase, label, prompt, schema) =>
-  agent(prompt, { label, model: 'opus', phase, schema });
+const run = (phase, label, prompt, schema) => agent(prompt, { label, phase, schema });
 const str = { type: 'string' };
 const JUDGES = 3;
 const READ_ONLY =

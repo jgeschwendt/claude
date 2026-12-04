@@ -1,11 +1,14 @@
-// The daemon's lifecycle against the real process (`show serve`): one instance by lock, SIGTERM drains and exits 0,
-// a kill -9 leaves stale files a restart recovers from, and a version mismatch is named. The CLI runs in this
-// process, so its side counts toward coverage.
+// The daemon's lifecycle against the real process (`show serve`) and the hud it resolves from `@jlg/hud`: one
+// instance by lock, SIGTERM drains and exits 0, hud goes with the daemon
+// however it ends, a kill -9 leaves stale files a restart recovers from, a version mismatch is named, and the
+// threads the embedded hud stored are carried over. The CLI runs in this process, so its side counts toward coverage.
+import { routes } from '@jlg/hud/protocol';
 import { afterAll, expect, test } from 'bun:test';
-import { unknown as anything, parse, record } from 'verax';
+import { unknown as anything, int, list, parse, record, string } from 'verax';
 import { run } from './cli.ts';
+import { speak } from './owner.ts';
 
-const { existsSync, mkdtempSync, readFileSync, writeFileSync } =
+const { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
 
 /**
@@ -14,9 +17,17 @@ how long a drain may take before the daemon is called slow
 const DRAIN_BUDGET_MS = 5000;
 const DIR = import.meta.dir;
 /**
+a daemon's environment: this process's less any SHOW_HUD, so each child resolves hud from the package itself
+*/
+const ENV = Object.fromEntries(Object.entries(process.env).filter(([name]) => name !== 'SHOW_HUD'));
+/**
 how often a starting daemon is asked whether it is ready
 */
 const POLL_MS = 50;
+/**
+the field that tells an event its place in the plan's log
+*/
+const POSITION = 'n';
 const spawned: Bun.Subprocess[] = [];
 Object.assign(Bun.env, { SHOW_NO_BROWSER: '1' });
 
@@ -52,8 +63,7 @@ const start = async (
 ): Promise<[Bun.Subprocess<'ignore', 'pipe', 'pipe'>, Record<string, unknown>]> => {
   const child = Bun.spawn([process.execPath, `${DIR}/show`, 'serve'], {
     env: {
-      ...process.env,
-      SHOW_HUD: `${DIR}/fake-hud.ts`,
+      ...ENV,
       SHOW_PORT: '0',
       XDG_STATE_HOME: root,
       ...extra,
@@ -65,6 +75,30 @@ const start = async (
   Object.assign(Bun.env, { XDG_STATE_HOME: root });
   return [child, await ready(root)];
 };
+/**
+wait until the process `pid` names is gone: signal 0 reaches a live one and throws at a dead one
+*/
+const untilGone = async (pid: unknown): Promise<void> => {
+  try {
+    process.kill(parse(pid, int()), 0);
+  } catch {
+    return;
+  }
+  await Bun.sleep(POLL_MS);
+  await untilGone(pid);
+};
+/**
+one question with one choice under each id: a lifecycle test pays for no grammar or layout on each boot
+*/
+const planOf = (root: string, ...ids: string[]): string => {
+  const questions = ids.map((id) => [
+    id,
+    ['Go?', [['choice', { id, options: { yes: { label: 'yes', lean: true } } }]]],
+  ]);
+  const plan = ['Lifecycle', [['note', { text: 'n' }]], Object.fromEntries(questions)];
+  writeFileSync(`${root}/plan.json`, JSON.stringify(plan));
+  return `${root}/plan.json`;
+};
 
 afterAll(() => {
   for (const child of spawned) {
@@ -72,11 +106,11 @@ afterAll(() => {
   }
 });
 
-test('one instance; SIGTERM drains and exits 0; a kill -9 is recovered from', async () => {
+test('one instance; a hud comment is waited for; SIGTERM drains, exits 0 and takes hud; a kill -9 too, and is recovered from', async () => {
   const root = mkdtempSync('/tmp/show-');
-  const [first] = await start(root);
+  const [first, { hud, url }] = await start(root);
   const second = Bun.spawn([process.execPath, `${DIR}/show`, 'serve'], {
-    env: { ...process.env, SHOW_HUD: `${DIR}/fake-hud.ts`, SHOW_PORT: '0', XDG_STATE_HOME: root },
+    env: { ...ENV, SHOW_PORT: '0', XDG_STATE_HOME: root },
     stderr: 'pipe',
   });
   const refusal = new Response(second.stderr);
@@ -84,32 +118,46 @@ test('one instance; SIGTERM drains and exits 0; a kill -9 is recovered from', as
     1,
     `show: running: another show holds ${root}/show/show.lock (pid ${first.pid})\n`,
   ]);
-  // one plan with no code or machine: a lifecycle test pays for no grammar or layout on each boot
-  writeFileSync(
-    `${root}/plan.json`,
-    JSON.stringify([
-      'Lifecycle',
-      [['note', { text: 'n' }]],
-      { go: ['Go?', [['choice', { id: 'go', options: { yes: { label: 'yes', lean: true } } }]]] },
-    ]),
-  );
-  const [opened] = await run(['open', `${root}/plan.json`]);
+  const [opened] = await run(['open', planOf(root, 'go')]);
   expect(opened).toBe(0);
+  // his comment through hud, the door, on the plan's page reaches `show wait`
+  const [thread] = await speak(parse(url, string()), {
+    name: 'open',
+    page: '/lifecycle',
+    selector: '#question-go',
+    text: 'why this one?',
+  });
+  const [, waited] = await run(['wait', 'lifecycle']);
+  expect(JSON.parse(waited)).toMatchObject([
+    'comment',
+    { [POSITION]: 0, question: 'go', text: 'why this one?', thread: thread?.id },
+  ]);
   const began = Date.now();
   first.kill('SIGTERM');
   expect(await first.exited).toBe(0);
   expect(Date.now() - began).toBeLessThan(DRAIN_BUDGET_MS);
+  await untilGone(hud);
   expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(
-    /start \w+ pid \d+\n.*ready http:\/\/127\.0\.0\.1:\d+\/\n.*open lifecycle\n.*exit SIGTERM\n$/u,
+    /start \w+ pid \d+\n.*ready http:\/\/127\.0\.0\.1:\d+\/ hud \d+ behind http:\/\/127\.0\.0\.1:\d+\n.*open lifecycle\n.*hud exit 143\n.*exit SIGTERM\n$/u,
   );
-  const [killed] = await start(root);
+  // killed outright, the daemon drains nothing: hud ends with its stdin, and a restart finds the port its own
+  const [killed, { hud: orphan }] = await start(root);
   killed.kill('SIGKILL');
   await killed.exited;
+  await untilGone(orphan);
   expect(existsSync(`${root}/show/show.sock`)).toBe(true);
   const [, health] = await start(root);
   expect(health['state']).toBe('ready');
   const [, listing] = await run(['list']);
-  expect(listing).toContain('Lifecycle · 1 his turn');
+  expect(listing).toContain('Lifecycle · 0 his turn · 1 waiting on the agent');
+});
+
+test('a hud that dies under the daemon ends it, loudly', async () => {
+  const root = mkdtempSync('/tmp/show-');
+  const [daemon, { hud }] = await start(root);
+  process.kill(parse(hud, int()), 'SIGKILL');
+  expect(await daemon.exited).toBe(1);
+  expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(/hud exit 137\n.*exit hud\n$/u);
 });
 
 test('a daemon on another version is named, with the fix', async () => {
@@ -124,4 +172,78 @@ test('a daemon on another version is named, with the fix', async () => {
     1,
     expect.stringMatching(/^show: version: daemon runs old, this CLI is \w+/u),
   ]);
+});
+
+// threads.fixture.json: four threads as the embedded hud stored them, the live store's shape on 2026-12-03 (`context`,
+// `id`, `messages` of `at`, `author` and `text`, `page`, `selector`, `status`, `x`, `y`, and no `state`)
+test("the embedded hud's threads carry over: hud takes the old store in place, and the plan reads on", async () => {
+  const root = mkdtempSync('/tmp/show-');
+  const fixture = readFileSync(`${DIR}/threads.fixture.json`, 'utf8');
+  const threadsShape = list(record(anything()));
+  const before = parse(JSON.parse(fixture), threadsShape);
+  mkdirSync(`${root}/show`);
+  writeFileSync(`${root}/show/threads.json`, fixture);
+  const [, { url }] = await start(root);
+  const door = parse(url, string());
+  const read = async (): Promise<Record<string, unknown>[]> => {
+    const response = await fetch(new URL(routes.threads, door));
+    return parse(await response.json(), threadsShape);
+  };
+  // each thread's state and how many messages it holds
+  const states = async (): Promise<string[]> => {
+    const threads = await read();
+    return threads.map(({ messages, state }) => {
+      const said = parse(messages, list(anything()));
+      return `${String(state)} ${said.length}`;
+    });
+  };
+  // the daemon's watch connects after it is ready: a comment of his is queued until then
+  const watched = async (): Promise<string[]> => {
+    const now = await states();
+    if (now.every((state) => !state.includes('queued'))) {
+      return now;
+    }
+    await Bun.sleep(POLL_MS);
+    return watched();
+  };
+  // every thread whole, each given the state its status and last speaker name; the daemon, watching, has read his
+  expect(await read()).toMatchObject(before);
+  expect(await watched()).toEqual([
+    'resolved 2',
+    'open.yours.read 2',
+    'open.waiting.read 3',
+    'open.waiting.read 1',
+  ]);
+  // the plan reads them as before: whose turn each question is, and nothing he said before is an event again
+  await run(['open', planOf(root, 'settled', 'answered', 'asked'), '--slug', 'moved']);
+  const [, listing] = await run(['list']);
+  expect(listing).toContain('· 2 his turn · 1 waiting on the agent · 0 agent working ·');
+  // the agent's routes take a carried thread, and his next comment is the plan's first event
+  expect(await run(['reply', 'moved', 'asked', 'the', 'tests', 'too'])).toEqual([
+    0,
+    'replied 0c000000',
+  ]);
+  expect(await run(['resolve', 'moved', '0d00'])).toEqual([
+    0,
+    'resolved 0d000000-0000-4000-8000-000000000000',
+  ]);
+  await speak(door, {
+    id: '0b000000-0000-4000-8000-000000000000',
+    name: 'reply',
+    text: 'this one',
+  });
+  const [, waited] = await run(['wait', 'moved']);
+  expect(JSON.parse(waited)).toMatchObject([
+    'comment',
+    { [POSITION]: 0, question: 'answered', text: 'this one' },
+  ]);
+  expect(await states()).toEqual([
+    'resolved 2',
+    'open.waiting.read 3',
+    'open.yours.unread 4',
+    'resolved 1',
+  ]);
+  expect(readFileSync(`${root}/show/threads.json`, 'utf8')).toContain(
+    '"state": "open.yours.unread"',
+  );
 });

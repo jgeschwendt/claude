@@ -18,8 +18,7 @@ const symptom = typeof args === 'string' ? args.trim() : args?.symptom;
 const arr = (items) => ({ items, type: 'array' });
 const bool = { type: 'boolean' };
 const obj = (properties) => ({ properties, required: Object.keys(properties), type: 'object' });
-const run = (phase, label, prompt, schema) =>
-  agent(prompt, { label, model: 'opus', phase, schema });
+const run = (phase, label, prompt, schema, x) => agent(prompt, { label, phase, schema, ...x });
 const str = { type: 'string' };
 const ANGLES = [
   'data or state: inputs, persisted state, caches, fixtures',
@@ -116,6 +115,7 @@ const fix = await run(
   'fix',
   `${CASE}\n\nRoot cause, established by differential evidence: ${line(cause)}\nFirst write a regression test named after the cause that reproduces the failure, and run it to show it failing. Then fix the cause at its own site, minimally, and show the regression test and the full suite (${rep.suite}) passing, with no existing test weakened. If the cause lies in a dependency or the platform rather than this repo, change nothing and set applied false: a workaround is the owner's call.`,
   obj({ applied: bool, failingBefore: str, fix: str, passingAfter: str, regressionTest: str }),
+  { model: 'fable' },
 );
 const check =
   fix?.applied &&

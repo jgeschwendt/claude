@@ -6,6 +6,7 @@ import {
   added,
   asked,
   attached,
+  bound,
   called,
   commanded,
   compacted,
@@ -19,6 +20,7 @@ import {
   idled,
   interrupted,
   isolated,
+  keyed,
   loaded,
   mentioned,
   moved,
@@ -32,6 +34,7 @@ import {
   skilled,
   spawned,
   started,
+  stated,
   stepped,
   stopped,
   switched,
@@ -116,6 +119,8 @@ export const register: Register = (on) => {
   on('session.end', {}, ended).catch(async ($, e, next) => next(e));
   // `sandman take` on every reason, under the end bound
   on('session.end', take).catch(async ($, e, next) => next(e));
+  // a conversation bound anew → census `load`
+  on('session.load', bound).catch(async ($, e, next) => next(e));
   // each usage reading that changed → census `usage`
   on('session.measure', {}, gauged).catch(async ($, e, next) => next(e));
   // the gauge reading; the five-hour window → window.json
@@ -130,10 +135,14 @@ export const register: Register = (on) => {
   // the recall pane, opened unasked, and `/subether`: a matcher of its own, since a second
   // unmatched `session.start` fails the load and `$` crosses an import only into a function declaration
   on('session.start', { isInteractive: true }, opening);
+  // the engine's word on the session → census `state`
+  on('session.state', stated).catch(async ($, e, next) => next(e));
   // the person's Stop → census `stop`
   on('session.stop', interrupted).catch(async ($, e, next) => next(e));
   // each skill expanded → census `skill`
   on('skill.prompt', skilled).catch(async ($, e, next) => next(e));
+  // each key pressed, every plugin's → census `key`, the typed character never read
+  on('ui.key', { plugin: '*' }, keyed).catch(async ($, e, next) => next(e));
   // chunk 8 · /shift /trail and the shift row's timer join `start`; perpetual, which registered those names,
   // is uninstalled (2026-11-06), so subether may take them
   // each tool call → census `tool.start` and `tool.end`, unawaited; outermost, so a denied call ends too

@@ -43,6 +43,8 @@ const summaryShape = loose('summary', {
 const message = loose('message', {
   at: string(),
   author: enums(['agent', 'user']),
+  // when hud's edit last rewrote it
+  edited: optional(string()),
   text: string(),
 });
 const threadShape = loose('thread', {
@@ -52,16 +54,13 @@ const threadShape = loose('thread', {
   selector: string(),
   status: enums(['open', 'resolved']),
 });
-/**
-a plan's status; `working` is absent from one saved before it existed
-*/
 const statusShape = loose('status', {
   at: words,
   lines,
   opened: string(),
   resolved: lines,
   session: string(),
-  working: optional(lines),
+  working: lines,
 });
 
 export { entryShape, statusShape, summaryShape, threadShape };

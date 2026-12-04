@@ -13,7 +13,7 @@ export const meta = {
 
 const path =
   (typeof args === 'string' ? args : args?.plan)?.trim() || 'the newest file in ~/.claude/plans/';
-const O = (phase, schema, x) => ({ model: 'opus', phase, schema, ...x });
+const O = (phase, schema, x) => ({ phase, schema, ...x });
 const str = { type: 'string' },
   strs = { type: 'array', items: str };
 const obj = (properties, extra = []) => ({
@@ -64,12 +64,12 @@ const RULES = `Work only on this stage's files; uncommitted changes elsewhere be
 const gate = (s, dir) =>
   agent(
     `In ${dir}, run the gate \`${plan.gate}\` and report whether it passes, with its output tail. Change nothing.`,
-    O('Execute', GATE, { effort: 'low', label: `gate:${s.id}` }),
+    O('Execute', GATE, { effort: 'low', label: `gate:${s.id}`, model: 'sonnet' }),
   );
 const run = async (s) => {
   const impl = await agent(
     `Carry out stage ${s.id} — ${s.title} — of the plan at ${plan.planPath}, in ${plan.repo}.\nBrief:\n${s.brief}\nFiles: ${s.files.join(', ')}.\n${RULES}`,
-    O('Execute', IMPL, { label: `implement:${s.id}` }),
+    O('Execute', IMPL, { label: `implement:${s.id}`, model: 'fable' }),
   );
   if (!impl || impl.clarify)
     return { id: s.id, status: 'blocked', gate: impl?.clarify ?? 'implementer died' };
@@ -77,7 +77,7 @@ const run = async (s) => {
   if (!g?.green) {
     await agent(
       `Stage ${s.id} of the plan at ${plan.planPath}, worked in ${impl.dir}, leaves the gate \`${plan.gate}\` red:\n${g?.tail}\nRepair it in ${impl.dir} without widening the stage.\nBrief:\n${s.brief}\n${RULES}`,
-      O('Execute', IMPL, { label: `repair:${s.id}` }),
+      O('Execute', IMPL, { label: `repair:${s.id}`, model: 'fable' }),
     );
     g = await gate(s, impl.dir);
   }

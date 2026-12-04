@@ -1,6 +1,6 @@
 ---
 name: artifacts
-description: Draw a docs figure in the page itself — live HTML/SVG or a d3 chart on the gigantic design system's tokens — with no canvas, no export and no image file.
+description: Draw a docs figure in the page itself — live HTML/SVG, a d3 chart, or a three.js scene, on the gigantic design system's tokens — with no export and no image file.
 when_to_use: >
   Use when a docs page (docs/index.html, docs/<name>.html) needs a figure,
   diagram or chart: "add a figure", "draw a diagram for the docs", "the docs
@@ -13,7 +13,7 @@ argument-hint: '[page] [what the figure must show]'
 
 # /artifacts — a docs figure drawn in the page
 
-A figure is real DOM in the docs page: themed by the design system's tokens, readable as text, and pinnable per element by the `@jlg/hud` comment layer. Nothing is drawn elsewhere and exported.
+A figure lives in the docs page: themed by the design system's tokens and commentable through the `@jlg/hud` comment layer. Nothing is drawn elsewhere and exported.
 
 ## Inputs
 
@@ -37,6 +37,7 @@ A figure is real DOM in the docs page: themed by the design system's tokens, rea
 | Narrative with a fixed handful of parts: stations, layers, a lifecycle | static figure: inline HTML boxes or one inline `<svg>`     |
 | Anything that is data, repeats, or has more than about eight nodes     | d3 chart drawn from `docs/data/<name>.json`                |
 | The output of a command the repo ships                                 | d3 chart over a sample file a test pins to the real output |
+| Depth, lighting or motion a flat drawing cannot carry                  | three.js scene on a `<canvas>`, data from `docs/data/`     |
 
 Never both forms for the same content.
 
@@ -74,7 +75,7 @@ The pull is to draw what was asked. Reading the page first is what catches the d
 
 ### 5. Word it
 
-- Plain engineering language: label the mechanism (`the weekly review`), never a gloss or a program's poetic name.
+- Plain engineering language: label the mechanism (`the weekly review`), never a gloss or a program's poetic name; scriptural patterns stay design sources, never figure text. The word is _figures_, never plates.
 - Labels you write are lowercase; explanations are sentences. Ids, paths, commands and anything read from data are verbatim.
 - Sample data is synthetic and says so (`sample:` titles, obviously fake ids). Never real session titles, paths or names from a machine.
 
@@ -100,10 +101,10 @@ Where a chart draws a command's output, its sample file is that command's output
 
 ## Rules
 
-- Nothing goes under `docs/figures/`: no PNG, no canvas source, no export script, no `figures` task. Replacing an exported figure deletes those files in the same change.
-- A figure stays commentable per element: real DOM nodes, never one flattened image or a `<canvas>`.
-- Do not draw in Claude Design for a docs page; its place is previewing a UI or a look before anything is built.
+- Nothing goes under `docs/figures/`: no PNG, no canvas source, no export script, no `figures` task. A page still carrying exported figures converts them when next touched, deleting those files in the same change.
+- A figure stays commentable: DOM figures per element; a `<canvas>` through hud's box screenshot plus a context the figure attaches to the comment (its camera, view and the object under the pointer), so the agent reads what the owner saw. Never a static exported image.
+- Do not draw in Claude Design for a docs page; its place is previewing a UI or a look before anything is built. Excalidraw, tldraw and `docs/*.tldr` are retired: strip a `tldraft check` gate when next touched.
 - Do not add a figure the page did not need to satisfy a brief's "with figures"; say the content is a table or a sentence and write that instead.
 - Order a figure's data files and CSS declarations alphabetically unless order encodes meaning.
 
-(since 2026-11-10 · the sandman rewrite's one exported figure cost a canvas, a repo copy and two PNGs that drifted within the hour: "drop it everywhere")
+⁅since 2026-11-10 · the sandman rewrite's one exported figure cost a canvas, a repo copy and two PNGs that drifted within the hour: "drop it everywhere"; canvas allowed since 2026-12-01 · hud box screenshots: "we did this because it was a communication limitation, not really the case anymore"⁆

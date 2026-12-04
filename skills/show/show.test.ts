@@ -1,10 +1,12 @@
 // End to end in this process, so the coverage counts: real daemons on port 0 under scratch state, driven through
-// the CLI's `run`, the page's HTTP and WebSocket surface, and fake-hud.ts standing in for hud.
-import { afterEach, expect, test } from 'bun:test';
-import { unknown as anything, list, parse, record, scalar, string } from 'verax';
-import { validate } from './catalog.tsx';
+// the CLI's `run`, and the page's HTTP and WebSocket surface through the hud child at the door: `@jlg/hud`'s own
+// server, as the daemon resolves it.
+import { afterAll, afterEach, expect, test } from 'bun:test';
+import { unknown as anything, int, list, parse, record, scalar, string } from 'verax';
+import { KINDS, planShape, validate } from './catalog.tsx';
 import { FIX, VERSION, plist, run } from './cli.ts';
 import { lit } from './lit.ts';
+import { speak } from './owner.ts';
 import { serve } from './server.tsx';
 
 const { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
@@ -59,11 +61,22 @@ const SHORT_MS = 50;
 the leading characters of a thread id a reply may name
 */
 const THREAD_PREFIX = 6;
+const UNAVAILABLE = 503;
 /**
 the states a machine's walk visits, so the animated ones
 */
 const VISITED = 3;
 const stops: (() => Promise<void>)[] = [];
+// the daemons here run the hud the package resolves, no SHOW_HUD; the files after this one find it as it was
+const { SHOW_HUD } = Bun.env;
+const resolved = (): void => {
+  Reflect.deleteProperty(Bun.env, 'SHOW_HUD');
+};
+resolved();
+afterAll(() => {
+  resolved();
+  Object.assign(Bun.env, SHOW_HUD === undefined ? {} : { SHOW_HUD });
+});
 Reflect.deleteProperty(Bun.env, 'CLAUDE_CODE_SESSION_ID');
 Object.assign(Bun.env, { SHOW_NO_BROWSER: '1' });
 
@@ -78,10 +91,14 @@ const stateHome = (): string => {
 /**
 a daemon on a fresh state directory (short, for the Unix socket's path limit)
 */
-const boot = async (
-  hud = `${DIR}/fake-hud.ts`,
-): Promise<{ root: string; stop: (reason: string) => Promise<void>; url: string }> => {
-  Object.assign(Bun.env, { SHOW_HUD: hud, XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
+const boot = async (): Promise<{
+  inner: string;
+  root: string;
+  stop: (reason: string) => Promise<void>;
+  url: string;
+}> => {
+  resolved();
+  Object.assign(Bun.env, { XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
   const daemon = await serve({ port: 0 });
   stops.push(async () => daemon.stop('test'));
   return { ...daemon, root: `${stateHome()}/show` };
@@ -183,16 +200,6 @@ const IDLE = { initial: 'idle', states: { idle: {} } };
 /**
 a titled machine part with `own` props
 */
-/**
-a hud thread as the store holds it, pinned to `selector` on the old plan's page
-*/
-const onOld = (id: string, selector: string): object => ({
-  id,
-  messages: [],
-  page: '/old',
-  selector,
-  status: 'open',
-});
 const machine = (own: object): unknown[] => ['machine', { title: 't', ...own }];
 const choice = (id: string, extra: object = {}): unknown[] => [
   'choice',
@@ -285,9 +292,8 @@ test('validate names the question and the field of every problem', () => {
         ],
         charlie: ['t', [['choice', { hint: 'h', id: 'm', options: { yes: lean }, pick: 'many' }]]],
         delta: ['t', [['choice', { id: 'p', options: { yes: lean }, pick: 'some' }]]],
-        echo: ['t', [['choice', { id: 's', options: { yes: { ...lean, shape: '' } } }]]],
-        foxtrot: ['t', [['choice', { id: '1', options: {} }]]],
-        golf: ['t', [['choice', { id: 'n', options: { '7': lean } }]]],
+        echo: ['t', [['choice', { id: '1', options: {} }]]],
+        foxtrot: ['t', [['choice', { id: 'n', options: { '7': lean } }]]],
       },
     ]),
   ).toEqual([
@@ -312,10 +318,9 @@ test('validate names the question and the field of every problem', () => {
     'bravo.body[0] note.title: Expected a non-empty string',
     'charlie.body[0] choice.hint: Unknown field on choice',
     'delta.body[0] choice.pick: Expected one of many | one, received "some"',
-    'echo.body[0] choice.options.yes.shape: Expected a non-empty string',
-    'foxtrot.body[0] choice.id: Expected a letter, then letters, digits, - or _',
+    'echo.body[0] choice.id: Expected a letter, then letters, digits, - or _',
+    'echo.body[0] choice.options: Expected at least one option, each value not a whole number (JS orders those first)',
     'foxtrot.body[0] choice.options: Expected at least one option, each value not a whole number (JS orders those first)',
-    'golf.body[0] choice.options: Expected at least one option, each value not a whole number (JS orders those first)',
   ]);
 });
 
@@ -338,13 +343,15 @@ test('validate holds a plan to the rules its fields cannot say alone', () => {
         echo: ['t', [choice('same'), choice('same'), choice('other')]],
         foxtrot: ['t', [choice('one', { title: 'Two choices' }), choice('two')]],
         golf: ['t', []],
+        hotel: ['t', [['note', { text: 'first' }], choice('one'), ['note', { text: 'late' }]]],
       },
     ]),
   ).toEqual([
-    'alpha.body[0] choice: Expected exactly one lean option unless pick is "many"',
-    'charlie.body[0] choice: Expected exactly one lean option unless pick is "many"',
+    'charlie.body[0] choice: Expected at most one lean option unless pick is "many"',
     'delta.body[0] machine: Expected loop only with a list of steps',
     'echo: Expected choice ids distinct',
+    // one shape of question: a context after a choice is refused, wherever the choice sits
+    'hotel: Expected every context before the first choice',
   ]);
 });
 
@@ -434,205 +441,6 @@ test('a machine without a walk goes down its longest simple path; a shorthand ch
   expect(plain).toEqual(['t', []]);
 });
 
-test('a plan stored as a form is converted once on boot: its answers, its file and its hud threads', async () => {
-  const old = {
-    cards: [
-      {
-        body: [
-          {
-            component: 'compare',
-            lang: 'rust',
-            pair: ['let a = 1;', 'let b = 1;'],
-            text: 'caption',
-          },
-          { component: 'chart', kind: 'bar', rows: [{ label: 'r', value: 2 }], title: 'R' },
-          {
-            component: 'code',
-            tabs: [
-              { code: 'a', label: 'one', lang: 'rust' },
-              { code: 'b', label: 'two' },
-            ],
-            title: 'Tabs',
-          },
-          { component: 'machine', config: IDLE, title: 'M' },
-          { component: 'machine', items: ['a', 'b'], loop: true },
-          { component: 'list', items: ['x'], title: 'L' },
-          { component: 'note', text: 'kept' },
-          {
-            component: 'choice',
-            id: 'pick',
-            options: [
-              { label: 'a', lean: true, value: 'yes' },
-              { hint: 'h', label: 'b', shape: 'M0 0', value: 'no' },
-            ],
-            pick: 'one',
-            title: 'T',
-          },
-        ],
-        id: 'one',
-        meta: 'm',
-        text: 'lead',
-        title: 'One',
-      },
-    ],
-    overview: [
-      { component: 'note', text: 'kept', title: 'K' },
-      { component: 'figure', svg: '<svg/>', text: 'cap', title: 'F' },
-    ],
-    text: 'intro',
-    title: 'Old form',
-  };
-  Object.assign(Bun.env, {
-    SHOW_HUD: `${DIR}/fake-hud.ts`,
-    XDG_STATE_HOME: mkdtempSync('/tmp/show-'),
-  });
-  const root = `${stateHome()}/show`;
-  const stored = `${root}/old`;
-  const status = JSON.stringify({ lines: [], opened: 'x', resolved: ['one'], session: 's' });
-  mkdirSync(stored, { recursive: true });
-  mkdirSync(`${root}/bare`);
-  writeFileSync(`${stored}/form.json`, JSON.stringify(old));
-  writeFileSync(`${stored}/status.json`, status);
-  writeFileSync(
-    `${root}/bare/form.json`,
-    JSON.stringify({ cards: [{ id: 'solo', title: 'C' }], title: 'Bare' }),
-  );
-  writeFileSync(`${root}/bare/status.json`, status);
-  writeFileSync(`${root}/bare/answers.jsonl`, '');
-  const current = ['answer', { at: 'x', message: 'already', question: 'one' }];
-  const before = [
-    {
-      at: 'x',
-      card: 'one',
-      kind: 'answer',
-      message: 'm',
-      notes: { pick: { yes: 'why' } },
-      picks: { pick: ['yes'] },
-    },
-    { at: 'x', kind: 'comment', text: 'hud', thread: 't1' },
-    { at: 'x', card: 'one', kind: 'comment', text: 'on one', thread: 't2' },
-    { at: 'x', card: 'one', kind: 'resolve' },
-    current,
-  ];
-  writeFileSync(
-    `${stored}/answers.jsonl`,
-    before.map((line) => `${JSON.stringify(line)}\n`).join(''),
-  );
-  writeFileSync(
-    `${root}/threads.json`,
-    JSON.stringify(
-      [onOld('t1', '#card-one'), onOld('t2', 'h1'), onOld('t3', '#card-one > p')],
-      undefined,
-      1,
-    ),
-  );
-  const daemon = await serve({ port: 0 });
-  stops.push(async () => daemon.stop('test'));
-  expect(existsSync(`${stored}/form.json`)).toBe(false);
-  expect(existsSync(`${root}/bare/form.json`)).toBe(false);
-  // every answer is a tuple with its `question`, the one already current left as it was
-  const after = readFileSync(`${stored}/answers.jsonl`, 'utf8')
-    .split('\n')
-    .filter(Boolean)
-    .map((line) => parse(readJson(line), list(anything())));
-  const [first = []] = after;
-  expect(after).toEqual([
-    [
-      'answer',
-      {
-        at: 'x',
-        message: 'm',
-        notes: { pick: { yes: 'why' } },
-        picks: { pick: ['yes'] },
-        question: 'one',
-      },
-    ],
-    ['comment', { at: 'x', text: 'hud', thread: 't1' }],
-    ['comment', { at: 'x', question: 'one', text: 'on one', thread: 't2' }],
-    ['resolve', { at: 'x', question: 'one' }],
-    current,
-  ]);
-  expect(await parsed('wait', 'old')).toMatchObject(first);
-  // the plan: the form's text, a caption and a question's meta and text leading notes, components as parts
-  const migrated = readJson(readFileSync(`${stored}/plan.json`, 'utf8'));
-  expect(migrated).toEqual([
-    'Old form',
-    [
-      ['note', { text: 'intro' }],
-      ['note', { text: 'kept', title: 'K' }],
-      ['note', { text: 'cap' }],
-      ['figure', { svg: '<svg/>', title: 'F' }],
-    ],
-    {
-      one: [
-        'One',
-        [
-          ['note', { text: 'm' }],
-          ['note', { text: 'lead' }],
-          ['note', { text: 'caption' }],
-          ['compare', { lang: 'rust', pair: ['let a = 1;', 'let b = 1;'] }],
-          ['chart', { kind: 'bar', rows: [['r', 2]], title: 'R' }],
-          [
-            'tabs',
-            {
-              tabs: [
-                ['one', 'a', 'rust'],
-                ['two', 'b'],
-              ],
-              title: 'Tabs',
-            },
-          ],
-          ['machine', { machine: IDLE, title: 'M' }],
-          ['machine', { loop: true, machine: ['a', 'b'] }],
-          ['list', { items: ['x'], title: 'L' }],
-          ['note', { text: 'kept' }],
-          [
-            'choice',
-            {
-              id: 'pick',
-              options: {
-                no: { hint: 'h', label: 'b', shape: 'M0 0' },
-                yes: { label: 'a', lean: true },
-              },
-              pick: 'one',
-              title: 'T',
-            },
-          ],
-        ],
-      ],
-    },
-  ]);
-  expect(validate(migrated)).toEqual([]);
-  expect(readJson(readFileSync(`${root}/bare/plan.json`, 'utf8'))).toEqual([
-    'Bare',
-    [],
-    { solo: ['C', []] },
-  ]);
-  // hud's threads follow the page's new selector, the ones that were never a card's left alone
-  const threads = parse(readJson(readFileSync(`${root}/threads.json`, 'utf8')), list(fieldsOf));
-  expect(threads.map(({ selector }) => selector)).toEqual([
-    '#question-one',
-    'h1',
-    '#question-one > p',
-  ]);
-  // served, with its resolved question and its answer
-  const page = await textOf(fetch(`${daemon.url}old`));
-  expect(page).toContain('caption');
-  expect(page).toContain('✓ One<!-- --> · already');
-  expect(await said('list')).toContain('Old form · 0 his turn');
-  // the old shape is never accepted again
-  const stale = `${stateHome()}/stale.json`;
-  writeFileSync(stale, JSON.stringify(old));
-  expect(await show('open', stale)).toEqual([
-    1,
-    expect.stringContaining('plan: Expected tuple, received'),
-  ]);
-  expect(await show('update', 'old', stale)).toEqual([
-    1,
-    expect.stringContaining('plan: Expected tuple, received'),
-  ]);
-});
-
 test('the CLI says plainly when the daemon is down, and its usage', async () => {
   Object.assign(Bun.env, { XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
   expect(await show('list')).toEqual([1, expect.stringMatching(/^show: down: no daemon on/u)]);
@@ -665,11 +473,29 @@ test('a request cut off mid-flight is outcome unknown, never retried', async () 
   ]);
 });
 
-test('boots, refuses a second instance, reports its version and rotates its log', async () => {
-  Object.assign(Bun.env, {
-    SHOW_HUD: `${DIR}/fake-hud.ts`,
-    XDG_STATE_HOME: mkdtempSync('/tmp/show-'),
+test('a wait rides a daemon that is still booting, as a restart under a slow runner leaves it', async () => {
+  const root = mkdtempSync('/tmp/show-');
+  mkdirSync(`${root}/show/x`, { recursive: true });
+  const replies = [
+    Response.json(
+      { error: { code: 'booting', message: 'show is booting' } },
+      { status: UNAVAILABLE },
+    ),
+    Response.json(['note', { text: 'ready' }]),
+  ].values();
+  const daemon = Bun.serve({
+    fetch: () => replies.next().value ?? new Response(),
+    unix: `${root}/show/show.sock`,
   });
+  stops.push(async () => daemon.stop(true));
+  Object.assign(Bun.env, { XDG_STATE_HOME: root });
+  expect(await show('wait', 'x')).toEqual([0, '["note",{"text":"ready"}]']);
+  expect(replies.next().done).toBe(true);
+});
+
+test('boots, refuses a second instance, reports its version and rotates its log', async () => {
+  resolved();
+  Object.assign(Bun.env, { XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
   mkdirSync(`${stateHome()}/show`);
   writeFileSync(`${stateHome()}/show/show.log`, 'x'.repeat(LOG_CAP + 1));
   const booting = serve({ port: 0 });
@@ -684,8 +510,8 @@ test('boots, refuses a second instance, reports its version and rotates its log'
     `another show holds ${stateHome()}/show/show.lock (pid ${process.pid})`,
   ]);
   expect(await parsed('health')).toEqual({
+    hud: anyNumber,
     pid: process.pid,
-    reason: '',
     state: 'ready',
     url: daemon.url,
     version: VERSION,
@@ -698,20 +524,25 @@ test('boots, refuses a second instance, reports its version and rotates its log'
   expect(await show('list')).toEqual([0, 'no open plans']);
 });
 
-test('without hud it runs degraded, and replies say why', async () => {
-  const { url } = await boot(`${DIR}/missing.ts`);
-  const { reason, state } = fields(await parsed('health'));
-  expect([state, reason]).toEqual(['degraded', expect.stringMatching(/^hud: /u)]);
-  await show('open', EXAMPLE);
-  expect(await show('reply', 'lints-canon', 'land', 'hi')).toEqual([
-    1,
-    expect.stringMatching(/^show: hud_off: threads are off: hud: /u),
-  ]);
-  expect(await textOf(fetch(`${url}lints-canon`))).toContain('<h1>Lints canon</h1>');
+test('without hud it does not boot; a hud that dies ends the daemon, and both say why', async () => {
+  Object.assign(Bun.env, { SHOW_HUD: '/nope.ts', XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
+  const log = `${stateHome()}/show/show.log`;
+  expect(await refused()).toEqual(['hud', `no hud from /nope.ts: see ${log}`]);
+  expect(readFileSync(log, 'utf8')).toMatch(/hud exit 1 .*\n.*exit hud\n$/u);
+  expect(await show('list')).toEqual([1, expect.stringMatching(/^show: down:/u)]);
+  const { root } = await boot();
+  const { hud } = fields(await parsed('health'));
+  process.kill(parse(hud, int()), 'SIGKILL');
+  await Bun.sleep(LONG_MS);
+  expect(process.exitCode).toBe(1);
+  process.exitCode = 0;
+  expect(await show('list')).toEqual([1, expect.stringMatching(/^show: down:/u)]);
+  expect(readFileSync(`${root}/show.log`, 'utf8')).toMatch(/hud exit 137\n.*exit hud\n$/u);
 });
 
 test('open validates, registers and lists; the page renders it; Host and Origin are checked', async () => {
-  const url = await opened();
+  const { inner } = await boot();
+  const url = await said('open', EXAMPLE);
   expect(url).toEndWith('/lints-canon');
   expect(await show('open', EXAMPLE)).toEqual([
     1,
@@ -729,6 +560,10 @@ test('open validates, registers and lists; the page renders it; Host and Origin 
   ]);
   const page = await textOf(fetch(url));
   expect(page).toContain('allow in canon<!-- --> ★');
+  // an option's hint is one small line under its label
+  expect(page).toContain('<small>192 hits, all numeric suffixes</small>');
+  // the page reads overview, tasks, then the questions
+  expect(page).toMatch(/class="overview"[^]*class="tasks"[^]*<article class="question"/u);
   // a question's body, each item under a small heading only when it has a title
   expect(page).toContain('<div class="part"><h3>Steps</h3><ul>');
   expect(page).toContain('<div class="part"><div class="pair">');
@@ -757,10 +592,166 @@ test('open validates, registers and lists; the page renders it; Host and Origin 
   expect(script.headers.get('content-type')).toBe('text/javascript; charset=utf-8');
   const style = await fetch(url.replace('lints-canon', 'style.css'));
   expect(await style.text()).toContain('--glass');
+  // hud checks the browser at the door; behind it the daemon's own port takes its Host alone, and no Origin but
+  // the door's, which hud passes on
   const evil = json({}, 'http://evil.test');
-  expect(await statusOf(fetch(url, { headers: { host: 'evil.test' } }))).toBe(FORBIDDEN);
+  const behind = `${inner}/lints-canon`;
   expect(await statusOf(fetch(`${url}/answer`, evil))).toBe(FORBIDDEN);
-  expect(await statusOf(fetch(url, { headers: { upgrade: 'websocket' } }))).toBe(BAD_REQUEST);
+  expect(await statusOf(fetch(behind, { headers: { host: 'evil.test' } }))).toBe(FORBIDDEN);
+  const own = json({}, inner);
+  expect(await statusOf(fetch(`${behind}/answer`, own))).toBe(FORBIDDEN);
+  const door = url.replace('/lints-canon', '');
+  const local = door.replace('127.0.0.1', () => 'localhost');
+  expect(await statusOf(fetch(behind, { headers: { origin: door } }))).toBe(OK);
+  expect(await statusOf(fetch(behind, { headers: { origin: local } }))).toBe(OK);
+  expect(await statusOf(fetch(behind, { headers: { upgrade: 'websocket' } }))).toBe(BAD_REQUEST);
+});
+
+test('the catalog shows every kind beside its source and every state of a question, and records nothing', async () => {
+  // hud marks every page it relays, the catalog as any other
+  const { root, url } = await boot();
+  const index = await textOf(fetch(url));
+  expect(index).toContain('<hud-link server>');
+  expect(index).toContain('<a class="back" href="/ui">');
+  const response = await fetch(`${url}ui`);
+  const page = await response.text();
+  expect(response.status).toBe(OK);
+  expect(page).toContain('<body class="ui">');
+  expect(page).toContain('<hud-link server>');
+  // every kind heads a part, and every part of example.json but a choice sits beside its highlighted source
+  expect(
+    KINDS.filter((kind) =>
+      [`<h2>${kind}</h2>`, `<h2>${kind} · `].every((head) => !page.includes(head)),
+    ),
+  ).toEqual([]);
+  const [, overview, questions] = parse(PLAN, planShape);
+  const contexts = [...overview, ...Object.values(questions).flatMap(([, body]) => body)].filter(
+    ([kind]) => kind !== 'choice',
+  );
+  expect(
+    page.split('<h2>source</h2><div class="lit"><pre class="shiki css-variables"'),
+  ).toHaveLength(contexts.length + 1);
+  // the states, each fed to the page's own question: nothing picked where no option is a ★, a pick-many fresh on its
+  // ★s, a pick with its comment typed, then whose turn it is
+  const states = ['untouched', 'picked-many', 'picked-commented', 'working', 'waiting', 'resolved'];
+  const cards = /(?<=id="question-)[\w-]+/gu;
+  expect<string[] | null>(page.match(cards)).toEqual(states);
+  // every pick-one option has its ↵, a picked one of either kind its comment too, and no option a ✎
+  expect(
+    states.slice(0, states.indexOf('working')).map(
+      (id) =>
+        page
+          .slice(page.indexOf(`id="question-${id}"`))
+          .split('</article>', 1)[0]
+          ?.match(/checked=""|name="note:|value="(?:after the tag|land:land)"|✎/gu) ?? [],
+    ),
+  ).toEqual([
+    ['value="land:land"'],
+    ['checked=""', 'name="note:', 'checked=""', 'name="note:'],
+    ['checked=""', 'name="note:', 'value="after the tag"', 'value="land:land"'],
+  ]);
+  // ?states leaves the overview out, every kind section with it, and keeps the status, the tasks and the state cards
+  const bare = await textOf(fetch(`${url}ui?states`));
+  expect(KINDS.filter((kind) => bare.includes(`<h2>${kind}`))).toEqual([]);
+  expect(bare).toContain('<section class="overview"></section><section class="tasks">');
+  expect<string[] | null>(bare.match(cards)).toEqual(states);
+  expect(page).toContain('<section class="working"><h2>Agent working · 1</h2>');
+  expect(page).toContain('<section class="waiting"><h2>Waiting on the agent · 1</h2>');
+  expect(page).toContain('<summary>✓ Resolved<!-- --> · land as it is</summary>');
+  // an answered choice folds into its line of the thread, which carries the Edit that reopens it
+  expect(page).toContain(
+    '<button class="edit" type="button">Edit</button></small>land: land as it is</li><li class="agent">',
+  );
+  expect(page.slice(page.indexOf('id="question-working"'))).not.toContain('name="pick:');
+  // its own socket frame, so a new daemon version reloads it as it does a plan
+  const socket = new WebSocket(`${url}ui`.replace('http', 'ws'));
+  const frame = await new Promise((resolve) => {
+    socket.addEventListener('message', ({ data }) => {
+      resolve(readJson(String(data)));
+    });
+  });
+  expect(frame).toMatchObject({ slug: 'ui', version: VERSION });
+  // nothing is recorded: a Send and a Resolve are refused, no plan is listed, no slug takes its place
+  const origin = url.slice(0, -1);
+  const refusal = { error: { code: 'catalog', message: 'the component catalog records nothing' } };
+  expect(
+    await Promise.all(
+      ['answer', 'resolve'].map(async (verb) =>
+        jsonOf(fetch(`${url}ui/${verb}`, json({ message: 'hi', question: 'untouched' }, origin))),
+      ),
+    ),
+  ).toEqual([refusal, refusal]);
+  expect(await show('open', EXAMPLE, '--slug', 'ui')).toEqual([
+    1,
+    'show: invalid: slug "ui": taken by the component catalog at /ui',
+  ]);
+  expect(await show('list')).toEqual([0, 'no open plans']);
+  expect(existsSync(`${root}/ui/plan.json`)).toBe(false);
+  expect(readFileSync(`${root}/ui/answers.jsonl`, 'utf8')).toBe('');
+});
+
+/**
+his hud comment on the catalog of the daemon at `to`, pinned on `selector`: the id of its thread
+*/
+const pin = async (to: string, selector: string, text: string): Promise<string> => {
+  const threads = await speak(to, { name: 'open', page: '/ui', selector, text });
+  return String(threads.at(-1)?.id);
+};
+
+test('a hud comment on the catalog is waited for, replied to and resolved as on a plan, and it is still no plan', async () => {
+  const { root, stop, url } = await boot();
+  const id = await pin(url, 'h1', 'tighter cards');
+  expect(await parsed('wait', 'ui')).toEqual([
+    'comment',
+    { [POSITION]: 0, at: anyString, text: 'tighter cards', thread: id },
+  ]);
+  const short = id.slice(0, THREAD_PREFIX);
+  expect(await show('reply', 'ui', short, 'on', 'it')).toEqual([
+    0,
+    `replied ${id.slice(0, ID_SHORT)}`,
+  ]);
+  expect(await show('resolve', 'ui', short)).toEqual([0, `resolved ${id}`]);
+  expect(readJson(readFileSync(`${root}/threads.json`, 'utf8'))).toMatchObject([
+    { id, messages: [{ author: 'user' }, { author: 'agent', text: 'on it' }], status: 'resolved' },
+  ]);
+  // his comment rides the page's state beside the states it draws, which stay as authored
+  const page = await textOf(fetch(`${url}ui`));
+  expect(page).toContain('"text":"tighter cards"');
+  expect(page).toContain('<section class="waiting"><h2>Waiting on the agent · 1</h2>');
+  // a comment pinned on a card names its question, and the card's own thread still shows
+  await pin(url, '#question-waiting', 'this one');
+  expect(await parsed('wait', 'ui')).toMatchObject([
+    'comment',
+    { [POSITION]: 1, question: 'waiting', text: 'this one' },
+  ]);
+  expect(await textOf(fetch(`${url}ui`))).toContain('</small>land: land as it is</li></ol>');
+  // no plan: not listed, on the index or by the CLI, and no other verb takes it
+  expect(await textOf(fetch(url))).toContain('No open plans.');
+  expect(await show('list')).toEqual([0, 'no open plans']);
+  const noPlan = [1, 'show: not_found: no open plan ui'];
+  expect(await show('status', 'ui', 'a line')).toEqual(noPlan);
+  expect(await show('update', 'ui', EXAMPLE)).toEqual(noPlan);
+  expect(await show('close', 'ui')).toEqual(noPlan);
+  expect(existsSync(`${root}/ui/plan.json`)).toBe(false);
+  // a restart keeps what he said: the next wait is the next comment, and the catalog is still no plan
+  const next = parsed('wait', 'ui');
+  await Bun.sleep(SHORT_MS);
+  await stop('restart');
+  // a stored plan a newer contract refuses is skipped and said, and the daemon boots without it
+  mkdirSync(`${root}/stale`);
+  const late = [
+    ['choice', { id: 'c', options: { yes: { label: 'yes' } } }],
+    ['note', { text: 'late' }],
+  ];
+  writeFileSync(`${root}/stale/plan.json`, JSON.stringify(['Stale', [], { late: ['Q', late] }]));
+  const again = await serve({ port: 0 });
+  stops.push(async () => again.stop('test'));
+  expect(readFileSync(`${root}/show.log`, 'utf8')).toContain(
+    'skip stale: late: Expected every context before the first choice',
+  );
+  expect(await show('list')).toEqual([0, 'no open plans']);
+  await pin(again.url, 'h1', 'after');
+  expect(await next).toMatchObject(['comment', { [POSITION]: 2, text: 'after' }]);
 });
 
 test('answers are checked, recorded, waited for once each, and pushed over the socket', async () => {
@@ -888,10 +879,18 @@ test('answers are checked, recorded, waited for once each, and pushed over the s
 
 test('threads: the owner speaks on hud, the agent replies and resolves', async () => {
   const url = await opened();
-  const say = async (body: object): Promise<{ id: string }> => {
-    const reply = jsonOf(fetch(url.replace('lints-canon', '__hud/say'), json(body)));
-    const { id } = fields(await reply);
-    return { id: parse(id, string()) };
+  // his move on hud: a new thread on a page and selector, or with `id` his reply on one
+  const say = async (frame: {
+    id?: string;
+    page: string;
+    selector: string;
+    text: string;
+  }): Promise<{ id: string }> => {
+    const threads = await speak(url.replace('lints-canon', ''), {
+      name: frame.id === undefined ? 'open' : 'reply',
+      ...frame,
+    });
+    return { id: frame.id ?? String(threads.at(-1)?.id) };
   };
   expect(await show('reply', 'lints-canon', 'land', 'hi')).toEqual([
     1,
@@ -915,6 +914,10 @@ test('threads: the owner speaks on hud, the agent replies and resolves', async (
   ]);
   // counts are questions: a comment on the title is no question's
   expect(await said('list')).toContain('· 5 his turn · 1 waiting on the agent · 0 agent working ·');
+  // the question he last spoke on waits below the untouched ones, on a reload too
+  expect(await textOf(fetch(url))).toMatch(
+    /<article class="question" id="question-allow"[^]*<section class="waiting"><h2>Waiting on the agent · 1<\/h2><article class="question" id="question-land"/u,
+  );
   expect(await show('reply', 'lints-canon', 'land', '--working', 'landing', 'now')).toEqual([
     0,
     `replied ${thread.id.slice(0, ID_SHORT)}`,
@@ -955,9 +958,17 @@ test('threads: the owner speaks on hud, the agent replies and resolves', async (
   expect(await textOf(stray)).toContain('no question zzz on lints-canon');
   const page = await textOf(fetch(url));
   expect(page).toContain('<a class="back" href="/">← All plans</a>');
-  expect(page).toContain('Resolved · 1');
+  // the resolved come last, each collapsed to its line
+  expect(page).toMatch(
+    /<article class="question" id="question-allow"[^]*<section class="resolved"><h2>Resolved · 1<\/h2><details><summary>/u,
+  );
   expect(page).toContain('✓ jlg.io harness<!-- --> · land as it is');
   expect(await said('list')).toContain('· 5 his turn · 0 waiting');
+  // hud's refusal is the daemon's: a resolved thread takes no reply until he speaks on it again
+  expect(await show('reply', 'lints-canon', pinned.id, 'too late')).toEqual([
+    1,
+    'show: hud: agent.reply not taken in resolved',
+  ]);
   await fetch(`${url}/answer`, json({ picks: { land: ['hold'] }, question: 'land' }));
   expect(await said('list')).toContain('· 6 his turn · 0 waiting');
 });
@@ -1037,10 +1048,12 @@ test('state survives a restart, a wait rides through it, and every stop drains o
   await show('status', 'lints-canon', 'kept');
   const listed = await said('list');
   const [listing] = listed.split('lints-canon', 1);
-  await fetch(
-    `${listing}__hud/say`,
-    json({ page: '/lints-canon', selector: 'h1', text: 'before' }),
-  );
+  await speak(String(listing), {
+    name: 'open',
+    page: '/lints-canon',
+    selector: 'h1',
+    text: 'before',
+  });
   await show('wait', 'lints-canon');
   writeFileSync(`${root}/lints-canon/status.json.tmp`, 'torn');
   const waiting = parsed('wait', 'lints-canon');
@@ -1074,11 +1087,8 @@ test('a stop signal and a panic both drain, and log why', async () => {
 test(
   'serve runs the daemon in place; setup writes the launchd job and loads it',
   async () => {
-    Object.assign(Bun.env, {
-      SHOW_HUD: `${DIR}/fake-hud.ts`,
-      SHOW_PORT: '0',
-      XDG_STATE_HOME: mkdtempSync('/tmp/show-'),
-    });
+    resolved();
+    Object.assign(Bun.env, { SHOW_PORT: '0', XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
     expect(await show('serve')).toEqual([0, '']);
     process.emit('SIGINT', 'SIGINT');
     await Bun.sleep(LONG_MS);
@@ -1101,9 +1111,17 @@ test(
       Object.assign(Bun.env, { SHOW_HUD: '/nope.ts' });
       expect(await show('setup')).toEqual([
         1,
-        "show: hud_off: no hud server at /nope.ts: SHOW_HUD=<hud's src/server.ts> show setup",
+        "show: hud: no hud server at /nope.ts: SHOW_HUD=<hud's src/serve.ts> show setup",
       ]);
-      Object.assign(Bun.env, { SHOW_HUD: `${DIR}/fake-hud.ts` });
+      // an override that is there rides the job
+      writeFileSync(`${home}/hud.ts`, '');
+      Object.assign(Bun.env, { SHOW_HUD: `${home}/hud.ts` });
+      launchctl(0);
+      await show('setup');
+      expect(readFileSync(`${home}/Library/LaunchAgents/io.jlg.show.plist`, 'utf8')).toBe(
+        plist('null', `${home}/hud.ts`),
+      );
+      resolved();
       launchctl(2);
       expect(await show('setup')).toEqual([
         0,
@@ -1117,8 +1135,9 @@ test(
     } finally {
       Object.assign(Bun.env, { HOME, PATH });
     }
+    // with no override the job carries no path: the daemon resolves `@jlg/hud` at every boot
     expect(readFileSync(`${home}/Library/LaunchAgents/io.jlg.show.plist`, 'utf8')).toBe(
-      plist('null', `${DIR}/fake-hud.ts`),
+      plist('null'),
     );
     expect(readFileSync(`${home}/calls`, 'utf8')).toMatch(
       /^bootout gui\/\d+\/io\.jlg\.show\nbootstrap gui\/\d+ .*\n/u,
@@ -1128,12 +1147,12 @@ test(
 );
 
 test('the launchd job keeps show alive under the repo pinned bun', () => {
-  const text = plist('/usr/local/bin/mise');
-  // SHOW_HUD rides the job only when setup had it, its key first as the keys are sorted
-  expect(text).not.toContain('EnvironmentVariables');
-  expect(plist('/usr/local/bin/mise', '/hud.ts')).toContain(
+  const text = plist('/usr/local/bin/mise', '/hud.ts');
+  // SHOW_HUD rides the job, its key first as the keys are sorted
+  expect(text).toContain(
     '<dict>\n  <key>EnvironmentVariables</key>\n  <dict>\n    <key>SHOW_HUD</key>\n    <string>/hud.ts</string>\n  </dict>\n  <key>KeepAlive</key>',
   );
+  expect(plist('/usr/local/bin/mise')).toContain('<dict>\n  <key>KeepAlive</key>');
   expect(text).toContain('<key>KeepAlive</key>\n  <true/>');
   expect(text).toContain('<key>RunAtLoad</key>\n  <true/>');
   expect(text).toContain('<string>io.jlg.show</string>');

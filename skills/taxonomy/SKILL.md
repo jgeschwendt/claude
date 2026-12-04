@@ -1,9 +1,9 @@
 ---
-name: information-architecture
+name: taxonomy
 description: Load before deciding how anything is grouped, named or laid out for others to find things in — a directory or repo layout, a database or content schema, API resource shapes, docs or knowledge-base structure, navigation and menus, a taxonomy or tag set, an agent's memory or skill layout — and whenever a structure "feels wrong" or a thing needs a name. A playbook of structures with a problem → structure guide. Not for visual layout or CSS.
 ---
 
-# Information architecture
+# Taxonomy
 
 $ARGUMENTS
 

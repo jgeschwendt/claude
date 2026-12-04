@@ -167,15 +167,12 @@ macos(
     await Bun.$`chmod +x ${stub}`;
     const temporary = { HOME: home, PATH: `${directory}/bin:${path}`, TMPDIR: directory };
     const job = { ...temporary, CLAUDE_JOB_DIR: `${directory}/job` };
-    const socks = [
-      `${directory}/job/tmp/drive-sessions.sock`,
-      `${directory}/drive-sessions/pty.sock`,
-    ];
+    const socks = [`${directory}/job/tmp/dispatch.sock`, `${directory}/dispatch/pty.sock`];
     const runs = [
       await pty(job, 'open'),
       await pty(temporary, 'open'),
       await pty(job, 'rename', 'agents', 'x'),
-      [await mode(`${directory}/drive-sessions`)],
+      [await mode(`${directory}/dispatch`)],
     ];
     const held = await Promise.all(socks.map(async (sock) => pids(sock)));
     runs.push(await pty(job, 'close'), await pty(temporary, 'close'));

@@ -1,0 +1,52 @@
+[
+  {
+    "context": "article \"Go?\" · under \"Lifecycle\"",
+    "id": "0a000000-0000-4000-8000-000000000000",
+    "messages": [
+      { "at": "2026-12-01T10:00:00.000Z", "author": "user", "text": "go: yes" },
+      { "at": "2026-12-01T10:05:00.000Z", "author": "agent", "text": "Done." }
+    ],
+    "page": "/moved",
+    "selector": "#question-settled",
+    "status": "resolved",
+    "x": 98,
+    "y": 2
+  },
+  {
+    "context": "article \"Go?\" · under \"Lifecycle\"",
+    "id": "0b000000-0000-4000-8000-000000000000",
+    "messages": [
+      { "at": "2026-12-02T10:00:00.000Z", "author": "user", "text": "go: yes" },
+      { "at": "2026-12-02T10:05:00.000Z", "author": "agent", "text": "Which one first?" }
+    ],
+    "page": "/moved",
+    "selector": "#question-answered",
+    "status": "open",
+    "x": 98,
+    "y": 2
+  },
+  {
+    "context": "article \"Go?\" · under \"Lifecycle\"",
+    "id": "0c000000-0000-4000-8000-000000000000",
+    "messages": [
+      { "at": "2026-12-03T10:00:00.000Z", "author": "user", "text": "go: yes" },
+      { "at": "2026-12-03T10:05:00.000Z", "author": "agent", "text": "Landing it." },
+      { "at": "2026-12-03T10:10:00.000Z", "author": "user", "text": "and the tests?" }
+    ],
+    "page": "/moved",
+    "selector": "#question-asked",
+    "status": "open",
+    "x": 98,
+    "y": 2
+  },
+  {
+    "context": "h1 \"Lifecycle\"",
+    "id": "0d000000-0000-4000-8000-000000000000",
+    "messages": [{ "at": "2026-12-03T11:00:00.000Z", "author": "user", "text": "rename this" }],
+    "page": "/moved",
+    "selector": "h1",
+    "status": "open",
+    "x": 41.5,
+    "y": 50
+  }
+]

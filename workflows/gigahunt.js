@@ -17,8 +17,7 @@ const a =
     : (args ?? {});
 const arr = (items) => ({ items, type: 'array' });
 const obj = (properties) => ({ properties, required: Object.keys(properties), type: 'object' });
-const run = (phase, label, prompt, schema) =>
-  agent(prompt, { label, model: 'opus', phase, schema });
+const run = (phase, label, prompt, schema) => agent(prompt, { label, phase, schema });
 const scope = a.scope || 'the git repository at the current working directory';
 const str = { type: 'string' };
 const LENSES = [

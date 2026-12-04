@@ -1,3 +1,4 @@
+/* spacing in Tailwind's 4px units (4, 8, 12, 16 …); an odd 1px only to sit inside a 1px border ⁅since 2026-12-03 · "i want the tw 4px units"⁆ */
 :root {
   --dim: rgb(255 255 255 / 0.6);
   --glass: rgb(255 255 255 / 0.06);
@@ -22,6 +23,16 @@
 }
 * {
   box-sizing: border-box;
+}
+/* census's grain: fractal noise at 11 %, fixed behind everything */
+body::before {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 .6 .6 .6 0 -.4'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+  content: '';
+  inset: 0;
+  opacity: 0.11;
+  pointer-events: none;
+  position: fixed;
+  z-index: -1;
 }
 body {
   background: #000;
@@ -63,9 +74,10 @@ time {
   backdrop-filter: blur(18px);
   background: var(--glass);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 10px;
   margin: 0 0 16px;
-  padding: 18px;
+  padding: 16px;
+  position: relative;
 }
 pre {
   background: rgb(255 255 255 / 0.05);
@@ -130,10 +142,10 @@ fieldset {
   border: 0;
   display: flex;
   gap: 8px;
-  margin: 12px 0;
+  margin: 12px 0 8px;
   padding: 0;
 }
-/* one grid for every row: label, comment, ✎/↵ line up down the question */
+/* one grid for every row: label, comment and ↵ line up down the question */
 .picks {
   display: grid;
   flex: 1;
@@ -141,40 +153,173 @@ fieldset {
   min-width: 0;
   row-gap: 8px;
 }
-fieldset > button {
-  flex: none;
-  font-size: 20px;
-  padding: 0;
-  width: 44px;
+/* a pick-many's ↵ lies inside its box like the message box's, 8px in, so it stands right over that ↵ */
+.picks > button {
+  border-radius: 4px;
+  box-sizing: content-box;
+  grid-column: 3;
+  grid-row: 1 / span var(--rows);
+  /* 8px from the box's outer edge, its 1px border included */
+  margin: 7px;
+  padding: 0 4px;
+  width: 1lh;
+}
+/* a pick-many is one box: options in columns 1–2 split by rules, its ↵ in a cell of its own down column 3; one even fill, the tick and the bold label mark a pick */
+.picks:has(> button) {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  row-gap: 0;
+}
+.picks:has(> button) > .pick {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  grid-column: 1 / 3;
+}
+/* a ticked option's comment stops 6px short of its row's end, as a pick-one's does before its ↵ */
+.picks:has(> button) .pick > input {
+  margin-right: 6px;
+}
+.picks:has(> button) > .pick + .pick {
+  border-top: 1px solid var(--line);
 }
 .option {
   align-items: center;
   cursor: pointer;
   display: flex;
-  gap: 10px;
+  gap: 12px;
   min-height: 44px;
-  padding: 8px 14px;
+  padding: 8px 12px;
 }
 .pick:has(:checked) {
-  background: #fff;
-  color: #000;
-  font-weight: 600;
+  background: rgb(255 255 255 / 0.08);
+  border-color: rgb(255 255 255 / 0.6);
+  /* bold drawn by a stroke, not a weight: the label keeps its width, so the comment column holds still between picks */
+  -webkit-text-stroke: 0.6px currentColor;
 }
 .option input {
-  accent-color: #000;
-  height: 18px;
+  height: 20px;
   margin: 0;
-  width: 18px;
+  width: 20px;
+}
+/* our own tick: a soft glass square, white with a drawn check once ticked */
+.option input[type='checkbox'] {
+  appearance: none;
+  background: var(--glass) center / 14px no-repeat;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+  flex: none;
+}
+.option input[type='checkbox']:checked {
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23111' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.2'/%3E%3C/svg%3E");
+  border-color: #fff;
+}
+.option input[type='checkbox']:focus-visible {
+  outline: 2px solid rgb(255 255 255 / 0.6);
+  outline-offset: 2px;
+}
+/* a pick-one row is its own control: the outline shows the pick, the radio stays for keyboard and form */
+.option input[type='radio'] {
+  opacity: 0;
+  position: absolute;
+}
+.pick:has(input[type='radio']:focus-visible) {
+  outline: 2px solid rgb(255 255 255 / 0.6);
+  outline-offset: 2px;
+}
+/* a focused text field: no browser ring, a little more light and a faint white edge inside its own corners */
+.pick > input:focus,
+textarea:focus {
+  background: rgb(255 255 255 / 0.1);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.3);
+  outline: none;
 }
 textarea {
   background: var(--glass);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 6px;
   color: #fff;
   font: inherit;
   min-height: 44px;
-  padding: 10px 12px;
+  padding: 8px 12px;
+  /* taller only: its width is the card's */
+  resize: vertical;
   width: 100%;
+}
+/* the message box carries its own sends in its lower right: ↵ his own option, then Ask */
+/* one 8px step everywhere: above the box (as between options), around and between its sends */
+.compose {
+  /* each card's replies anchor to its own ⋯ */
+  anchor-scope: --more;
+  display: grid;
+  margin-top: 8px;
+}
+.compose > * {
+  grid-area: 1 / 1;
+}
+/* one line (24px, 9px padding and a 1px edge each way: 44px like an option) until the words wrap, then it grows */
+.compose > textarea {
+  field-sizing: content;
+  min-height: 44px;
+  padding: 9px 12px;
+  /* clear of ↵, Ask and ⋯ in a row: 8 + 32 + 8 + 56 + 8 + 32 + 8 */
+  padding-right: 152px;
+}
+/* ↵, Ask and ⋯ in one row at the box's lower right, 6px off its foot so one line centres them */
+.compose > button {
+  align-self: end;
+  border-radius: 4px;
+  height: 32px;
+  justify-self: end;
+  margin: 6px 8px;
+  min-height: 0;
+  padding: 0;
+  width: 56px;
+}
+.compose > button[name='only'] {
+  margin-right: 112px;
+  width: 32px;
+}
+.compose > button[value='answer'] {
+  margin-right: 48px;
+}
+.compose > .more {
+  anchor-name: --more;
+  background: none;
+  border: 1px solid var(--line);
+  color: #fff;
+  width: 32px;
+}
+/* the replies open above ⋯, right edges aligned */
+.replies {
+  background: #1c1c1c;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  inset: auto;
+  margin: 0 0 8px;
+  padding: 4px;
+  position-anchor: --more;
+  position-area: top span-left;
+}
+.replies:popover-open {
+  display: grid;
+}
+.replies > button {
+  background: none;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 400;
+  justify-content: start;
+  min-height: 32px;
+  padding: 0 12px;
+  text-align: left;
+}
+.replies > button:hover,
+.replies > button:focus-visible {
+  background: rgb(255 255 255 / 0.08);
+  outline: none;
 }
 .row {
   align-items: center;
@@ -183,14 +328,35 @@ textarea {
   gap: 12px;
   margin-top: 8px;
 }
-.row span {
+/* holding only the ✓, which sits in the corner, the row takes no room */
+.row:has(> .settle:only-child) {
+  margin: 0;
+}
+/* Send all closes the card: "Send ↵" spread from Ask's left edge to ⋯'s right (56 + 8 + 32), 32px tall */
+.row > button[value='answer'] {
+  align-items: center;
+  border-radius: 4px;
+  display: flex;
+  height: 32px;
+  justify-content: space-between;
+  margin: 0 8px 0 auto;
+  min-height: 0;
+  padding: 0 12px;
+  width: 96px;
+}
+/* with Send at its foot, the card ends 8px below it, as Send sits 8px below the message box */
+.question:has(.row > button[value='answer']) {
+  /* 8px to the outer edge, its 1px border included */
+  padding-bottom: 7px;
+}
+.row > span {
   color: var(--dim);
   font-size: 14px;
 }
 button {
   background: #fff;
   border: 0;
-  border-radius: 12px;
+  border-radius: 10px;
   color: #000;
   cursor: pointer;
   font: inherit;
@@ -217,6 +383,19 @@ button:disabled {
 }
 .thread small {
   display: block;
+}
+/* on his line that answered choices: a quiet text button that brings them back */
+.thread .edit {
+  background: none;
+  color: var(--dim);
+  font: inherit;
+  margin-left: 8px;
+  min-height: 0;
+  padding: 0;
+  text-decoration: underline;
+}
+.thread .edit:hover {
+  color: #fff;
 }
 .chart {
   display: block;
@@ -313,7 +492,7 @@ summary {
 [role='alert'] {
   margin-top: 8px;
 }
-hud {
+hud-link {
   --hud-accent: #fff;
   --hud-bg: #000;
   --hud-fg: #fff;
@@ -363,120 +542,117 @@ hud {
   border-top: 1px solid var(--line);
   padding-top: 18px;
 }
+/* the catalog at /ui: each part beside its JSON source */
+.ui .overview figure {
+  border-top: 1px solid var(--line);
+  min-width: 0;
+  padding-top: 18px;
+}
+@media (min-width: 901px) {
+  .ui .overview {
+    column-gap: 24px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .machine svg {
   display: block;
   height: auto;
   margin: 4px 0 10px;
   max-width: 100%;
 }
+/* Resolve: an icon in the card's upper right, shown while the card is hovered or focused */
 .settle {
   background: none;
   border: 1px solid var(--line);
+  border-radius: 4px;
   color: #fff;
+  height: 32px;
+  min-height: 0;
+  opacity: 0;
+  padding: 0;
+  position: absolute;
+  /* the card's 16px padding plus the ↵s' 8px inset: one column of buttons down the card */
+  right: 24px;
+  top: 12px;
+  width: 32px;
+}
+.question:hover .settle,
+.settle:focus-visible {
+  opacity: 1;
 }
 .resolved .settle {
   display: none;
 }
 .pick {
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 6px;
   display: grid;
   grid-column: 1 / -1;
   grid-template-columns: subgrid;
-  position: relative;
 }
 .pick > .option {
-  grid-column: 1 / 3;
+  grid-column: 1;
   min-width: 0;
 }
-.pick > .option:only-child {
-  grid-column: 1 / -1;
+/* every label stays in column 1, so the widest sizes it and the comments line up; its ::after makes the whole row the tap target */
+.pick {
+  position: relative;
 }
-.pick.open > .option,
-.pick:has(> input:not(:placeholder-shown)) > .option {
-  grid-column: 1;
+.pick > .option::after {
+  content: '';
+  inset: 0;
+  position: absolute;
+}
+.pick > input,
+.pick > button {
+  position: relative;
+  z-index: 1;
 }
 .option small {
   display: block;
 }
-.shape {
-  fill: none;
-  flex: none;
-  height: 96px;
-  stroke: currentColor;
-  width: 96px;
-}
-.shape path {
-  vector-effect: non-scaling-stroke;
-}
-.pick:has(:checked) small {
-  color: rgb(0 0 0 / 0.6);
-}
-.aside {
-  align-items: center;
-  color: var(--dim);
-  cursor: pointer;
-  display: flex;
-  justify-content: center;
-  min-height: 44px;
-}
-.aside,
+/* 32px square from its own box: one line (24px) each way plus 4px padding; 6px from the row's edges */
 .pick > button {
-  grid-column: 3;
-  padding: 0;
-  width: 44px;
-}
-.pick > button,
-.pick.open > button ~ .aside {
-  display: none;
-}
-.pick.open > button {
   align-self: center;
-  border-radius: 8px;
-  display: block;
-  height: 32px;
-  justify-self: center;
+  border-radius: 4px;
+  box-sizing: content-box;
+  grid-column: 3;
   margin: 0 6px;
   min-height: 0;
-  width: 32px;
+  padding: 4px;
+  visibility: hidden;
+  width: 1lh;
 }
-/* collapsed, the comment stays focusable for the ✎ label but takes no room */
+/* a hovered option lifts a shade, laid over whatever fill its pick gives it */
+.picks > .pick:hover {
+  background-image: linear-gradient(rgb(255 255 255 / 0.04) 0 0);
+}
+.pick:hover > button,
+.pick:focus-within > button,
+.pick:has(:checked) > button {
+  visibility: visible;
+}
+/* the comment field comes to 32px like its ↵ from its own box: a 24px line, 3px padding and a 1px soft edge each side */
 .pick > input {
+  align-self: center;
   background: var(--glass);
-  border: 0;
-  border-radius: 12px;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  border-radius: 4px;
   color: #fff;
   font: inherit;
-  height: 0;
-  opacity: 0;
-  padding: 0;
-  position: absolute;
-  width: 0;
-}
-.pick.open > input,
-.pick > input:not(:placeholder-shown) {
-  align-self: center;
+  font-weight: 400;
   grid-column: 2;
-  height: 32px;
-  margin: 6px 0 6px 14px;
-  opacity: 1;
-  padding: 0 12px;
-  position: static;
-  width: auto;
+  min-width: 0;
+  padding: 3px 8px;
 }
 @media (max-width: 560px) {
-  .pick.open > .option,
-  .pick:has(> input:not(:placeholder-shown)) > .option {
+  .pick > .option {
     grid-column: 1 / 3;
   }
-  .pick.open > input,
-  .pick > input:not(:placeholder-shown) {
+  .pick > input {
     grid-column: 1 / -1;
     grid-row: 2;
     margin: 0 14px 8px;
   }
-}
-.pick:has(:checked) > input {
-  background: rgb(0 0 0 / 0.08);
-  color: #000;
 }

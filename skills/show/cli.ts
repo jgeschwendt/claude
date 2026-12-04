@@ -97,11 +97,11 @@ const VERSION =
 const FIX = `restart the daemon: launchctl kickstart -k gui/${process.getuid?.()}/${LABEL}, or \`show setup\` if the job is not installed`;
 
 /**
-hud's server module: SHOW_HUD, else the sibling `typescript` checkout's
+hud's standalone server: SHOW_HUD, else the `@jlg/hud` dependency's `serve` export
 */
 const hudPath = (): string => {
   const { SHOW_HUD } = Bun.env;
-  return SHOW_HUD ?? `${DIR}/../../../../typescript/main/packages/hud/src/server.ts`;
+  return SHOW_HUD ?? Bun.resolveSync('@jlg/hud/serve', DIR);
 };
 
 /**
@@ -113,6 +113,8 @@ const send = async (method: string, path: string, body?: object): Promise<Respon
     headers: { 'x-show-version': VERSION },
     keepalive: false,
     method,
+    // `wait` idles until his next event; Bun's default idle timeout would cut it at 5 minutes
+    timeout: false,
     unix: `${home()}/show.sock`,
   };
   try {
@@ -149,14 +151,15 @@ const plan = (file: string): unknown => {
 };
 
 /**
-the launchd job: KeepAlive and RunAtLoad, the repo's pinned bun through mise, which execs in place; `hud`
-fixes SHOW_HUD into the job, which launchd starts with none of the shell's environment
+the launchd job: KeepAlive and RunAtLoad, the repo's pinned bun through mise, which execs in place; `hud`, a
+SHOW_HUD that setup ran under, is fixed into the job, which launchd starts with none of the shell's environment;
+without one the daemon resolves `@jlg/hud` itself at every boot
 */
 const plist = (mise: string, hud?: string): string => `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-${hud !== undefined && hud !== '' ? `  <key>EnvironmentVariables</key>\n  <dict>\n    <key>SHOW_HUD</key>\n    <string>${hud}</string>\n  </dict>\n` : ''}  <key>KeepAlive</key>
+${hud === undefined ? '' : `  <key>EnvironmentVariables</key>\n  <dict>\n    <key>SHOW_HUD</key>\n    <string>${hud}</string>\n  </dict>\n`}  <key>KeepAlive</key>
   <true/>
   <key>Label</key>
   <string>${LABEL}</string>
@@ -177,7 +180,7 @@ ${[mise, 'x', '-C', DIR, '--', 'bun', `${DIR}/show`, 'serve'].map((argument) => 
 /**
 `launchctl bootstrap`, run again every POLL_MS while it fails, BOOTSTRAP_TRIES times at most: `bootout` returns
 before launchd has unloaded the job, and a bootstrap in that window fails with "5: Input/output error"
-(observed 2026-11-24 · the first `show setup` over a loaded job)
+⁅since 2026-11-24 · the first `show setup` over a loaded job⁆
 */
 const bootstrap = (argv: string[], tries = BOOTSTRAP_TRIES): Bun.SyncSubprocess<'pipe', 'pipe'> => {
   const done = Bun.spawnSync(argv);
@@ -189,9 +192,13 @@ const bootstrap = (argv: string[], tries = BOOTSTRAP_TRIES): Bun.SyncSubprocess<
 };
 
 /**
-show the plan in the owner's browser unless `--quiet` or SHOW_NO_BROWSER says not to; SHOW_OPENER names another opener, and no opener on a platform without one skips silently
+send a plan (open, update) and give its URL, shown in the owner's browser unless `--quiet` or SHOW_NO_BROWSER says not to; SHOW_OPENER names another opener, and no opener on a platform without one skips silently
 */
-const browse = (url: string, flags: string[]): void => {
+const browse = async (
+  request: { body: object; method: string; path: string },
+  flags: string[],
+): Promise<string> => {
+  const { url } = await call(loose('shown', { url: string() }), request);
   const { SHOW_NO_BROWSER, SHOW_OPENER } = Bun.env;
   const opener = SHOW_OPENER ?? (process.platform === 'darwin' ? 'open' : '');
   if (opener !== '' && (SHOW_NO_BROWSER ?? '') === '' && !flags.includes('--quiet')) {
@@ -201,6 +208,7 @@ const browse = (url: string, flags: string[]): void => {
       // a browser that will not open never fails the verb
     }
   }
+  return url;
 };
 
 const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> = {
@@ -234,17 +242,18 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
   },
   open: async ([file = '', ...rest]) => {
     const { CLAUDE_CODE_SESSION_ID } = Bun.env;
-    const { url } = await call(loose('opened', { url: string() }), {
-      body: {
-        plan: plan(file),
-        session: CLAUDE_CODE_SESSION_ID ?? '',
-        slug: rest[rest.indexOf('--slug') + 1],
+    return browse(
+      {
+        body: {
+          plan: plan(file),
+          session: CLAUDE_CODE_SESSION_ID ?? '',
+          slug: rest[rest.indexOf('--slug') + 1],
+        },
+        method: 'POST',
+        path: '/plans',
       },
-      method: 'POST',
-      path: '/plans',
-    });
-    browse(url, rest);
-    return url;
+      rest,
+    );
   },
   reply: async ([slug, target, ...text]) => {
     const { id } = await call(loose('replied', { id: string() }), {
@@ -273,11 +282,11 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
   },
   setup: () => {
     const { HOME, PATH, SHOW_HUD } = Bun.env;
-    // refused before anything changes: a job without hud would replace a working one and come up degraded
+    // refused before anything changes: a job without hud would replace a working one and never come up
     if (!existsSync(hudPath())) {
       throw new FailError(
-        'hud_off',
-        `no hud server at ${hudPath()}: SHOW_HUD=<hud's src/server.ts> show setup`,
+        'hud',
+        `no hud server at ${hudPath()}: SHOW_HUD=<hud's src/serve.ts> show setup`,
       );
     }
     const file = `${HOME}/Library/LaunchAgents/${LABEL}.plist`;
@@ -300,20 +309,14 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
     await call(anything(), { body: { lines }, method: 'PUT', path: `/plans/${slug}/status` });
     return `status ${slug}: ${lines.length} lines`;
   },
-  update: async ([slug, file = '', ...rest]) => {
-    const { url } = await call(loose('updated', { url: string() }), {
-      body: { plan: plan(file) },
-      method: 'PUT',
-      path: `/plans/${slug}`,
-    });
-    browse(url, rest);
-    return url;
-  },
+  update: async ([slug, file = '', ...rest]) =>
+    browse({ body: { plan: plan(file) }, method: 'PUT', path: `/plans/${slug}` }, rest),
   wait: async ([slug]) => {
     const cursor = `${home()}/${slug}/cursor`;
     const after = Number(Bun.file(cursor).size > 0 ? readFileSync(cursor, 'utf8') : 0);
     const since = Date.now();
-    // a daemon that is down or stopping is retried until it respawns; any other error ends the wait
+    // a daemon that is down, booting or stopping is retried until it serves (booting and stopping are refused before
+    // any handler runs, so nothing was read); any other error ends the wait
     const poll = async (): Promise<string> => {
       try {
         const event = await call(anything(), {
@@ -324,7 +327,7 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
         return JSON.stringify(event);
       } catch (error) {
         if (
-          !['down', 'stopping', 'unknown'].includes(codeOf(error)) ||
+          !['booting', 'down', 'stopping', 'unknown'].includes(codeOf(error)) ||
           Date.now() - since > REJOIN_MS
         ) {
           throw error;
@@ -357,4 +360,4 @@ const run = async ([verb = '', ...verbArguments]: string[]): Promise<[number, st
   }
 };
 
-export { DIR, FailError, FIX, home, hudPath, messageOf, plist, run, VERSION };
+export { DIR, FailError, FIX, home, hudPath, plist, run, VERSION };

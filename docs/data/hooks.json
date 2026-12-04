@@ -38,16 +38,19 @@
     { "doc": "the conversation is compacted", "kind": "lifecycle", "name": "session.compact" },
     { "doc": "a remote client leaves the session", "kind": "lifecycle", "name": "session.detach" },
     { "doc": "the session ends, under the end budget", "kind": "lifecycle", "name": "session.end" },
+    { "doc": "a conversation is bound anew: resumed, cleared, branched or rewound", "kind": "lifecycle", "name": "session.load" },
     { "doc": "the engine reports a usage reading", "kind": "lifecycle", "name": "session.measure" },
     { "doc": "a delivery reaches the session, before it is queued", "kind": "agent", "name": "session.receive" },
     { "doc": "a message leaves for another agent or session", "kind": "agent", "name": "session.send" },
     { "doc": "the session starts", "kind": "lifecycle", "name": "session.start" },
+    { "doc": "the engine words what the session is doing: busy, waiting or idle", "kind": "lifecycle", "name": "session.state" },
     { "doc": "the person presses Stop", "kind": "turn", "name": "session.stop" },
     { "doc": "a skill's prompt is expanded for the model", "kind": "prompt", "name": "skill.prompt" },
     { "doc": "a tool call, built-in or MCP, main loop or subagent", "kind": "tool", "name": "tool.call" },
     { "doc": "a turn ends, the main loop's or an agent's", "kind": "turn", "name": "turn.complete" },
     { "doc": "a turn starts, the main loop's or an agent's", "kind": "turn", "name": "turn.start" },
     { "doc": "one model request inside a turn, streamed", "kind": "turn", "name": "turn.step" },
+    { "doc": "the person presses a key in a pane, the band or the prompt", "kind": "prompt", "name": "ui.key" },
     { "doc": "a part of the interface is drawn", "kind": "render", "name": "ui.render" },
     { "doc": "a working copy is isolated for an agent or the session", "kind": "lifecycle", "name": "vcs.isolate" },
     { "doc": "an isolated copy is given back", "kind": "lifecycle", "name": "vcs.release" }
@@ -72,7 +75,7 @@
       "reads": [], "status": "live", "writes": []
     },
     {
-      "catch": "pass", "chunk": 9, "does": "emit an agent's report as its agent.end, the report passed on",
+      "catch": "pass", "chunk": 9, "does": "emit an agent's report as its agent.end, with where it was copied to, the report passed on",
       "effects": [{ "kind": "process", "target": "census emit" }, { "kind": "ui", "target": "log line" }],
       "event": "agent.report", "file": "census.ts", "fn": "reported", "id": "census.reported", "matcher": null,
       "reads": [], "status": "live", "writes": []
@@ -136,7 +139,7 @@
       "reads": [], "status": "live", "writes": []
     },
     {
-      "catch": "pass", "chunk": 9, "does": "emit each usage reading that changed: context tokens, window, percent, cost and rate-limit windows",
+      "catch": "pass", "chunk": 9, "does": "emit each usage reading that changed: context tokens, window, percent, cost, the prompt cache and rate-limit windows",
       "effects": [{ "kind": "process", "target": "census emit" }, { "kind": "ui", "target": "log line" }],
       "event": "session.measure", "file": "census.ts", "fn": "gauged", "id": "census.gauged", "matcher": {},
       "reads": [], "status": "live", "writes": []
@@ -349,6 +352,24 @@
       "catch": "pass", "chunk": 9, "does": "emit each message sent as message.send: to whom, its head, who sent it, delivered",
       "effects": [{ "kind": "process", "target": "census emit" }, { "kind": "ui", "target": "log line" }],
       "event": "session.send", "file": "census.ts", "fn": "sent", "id": "census.sent", "matcher": null,
+      "reads": [], "status": "live", "writes": []
+    },
+    {
+      "catch": "pass", "chunk": 9, "does": "emit a conversation bound anew as load: the id and row count asked for, the id bound or why it stayed",
+      "effects": [{ "kind": "process", "target": "census emit" }, { "kind": "ui", "target": "log line" }],
+      "event": "session.load", "file": "census.ts", "fn": "bound", "id": "census.bound", "matcher": null,
+      "reads": [], "status": "live", "writes": []
+    },
+    {
+      "catch": "pass", "chunk": 9, "does": "emit the engine's word on the session as state: busy, waiting and on what, or idle",
+      "effects": [{ "kind": "process", "target": "census emit" }, { "kind": "ui", "target": "log line" }],
+      "event": "session.state", "file": "census.ts", "fn": "stated", "id": "census.stated", "matcher": null,
+      "reads": [], "status": "live", "writes": []
+    },
+    {
+      "catch": "pass", "chunk": 9, "does": "emit each key pressed, any plugin's, as key: where and which, never a typed character",
+      "effects": [{ "kind": "process", "target": "census emit" }, { "kind": "ui", "target": "log line" }],
+      "event": "ui.key", "file": "census.ts", "fn": "keyed", "id": "census.keyed", "matcher": { "plugin": "*" },
       "reads": [], "status": "live", "writes": []
     },
     {

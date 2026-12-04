@@ -1,10 +1,10 @@
 ---
-name: drive-sessions
+name: dispatch
 description: Drive the background-sessions list (`claude agents`) through a held pty — read it, remove finished sessions, rename them — from a session that has only a shell. Use on "open a pty to work with these", "end/close/remove that session", "clean up the completed sessions", "which sessions can be closed", "rename the sessions", or a screenshot of the sessions list with an ask about its rows.
 argument-hint: '[what to do with which sessions]'
 ---
 
-# /drive-sessions
+# /dispatch
 
 $ARGUMENTS
 
@@ -21,7 +21,7 @@ $P send '\x1b[B'             # raw keys, for anything else; `?` in the list show
 $P close
 ```
 
-Rows match by name prefix, first match wins: the list truncates long names with `…`, so give a prefix only one row has. New sessions dispatched from the held list start in the directory `open` ran in. Close the holder when the ask is done. (verified 2026-11-22 · open, screen, select, rename and close against the live list on Claude Code 2.1.330; remove by hand that day and in `pty.test.ts`)
+Rows match by name prefix, first match wins: the list truncates long names with `…`, so give a prefix only one row has. New sessions dispatched from the held list start in the directory `open` ran in. Close the holder when the ask is done. ⁅verified 2026-11-22 · open, screen, select, rename and close against the live list on Claude Code 2.1.330; remove by hand that day and in `pty.test.ts`⁆
 
 ## Facts, not the screen
 

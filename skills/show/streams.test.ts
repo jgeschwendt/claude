@@ -10,7 +10,9 @@ test('the page opens no browser stream', async () => {
   const texts = await Promise.all(
     [
       ...outputs,
-      ...['catalog.tsx', 'client.tsx', 'page.tsx'].map((name) => Bun.file(`${DIR}/${name}`)),
+      ...['catalog.tsx', 'client.tsx', 'page.tsx', 'ui.ts'].map((name) =>
+        Bun.file(`${DIR}/${name}`),
+      ),
     ].map(async (file) => file.text()),
   );
   expect(texts.filter((text) => STREAMS.test(text))).toEqual([]);

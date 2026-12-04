@@ -64,7 +64,7 @@ const hasExited = async (deadline: number): Promise<boolean> => {
 /**
 The CLI pid is a live `claude` and not the daemon or its pty host, matched on the subcommand word alone: a watcher
 armed on the daemon waited for a daemon restart (2026-09-05), and a prompt can hold the word (2026-10-26); the
-CLI runs as `…/claude/versions/<version>` and the pty host as `claude --bg-pty-host` (observed 2026-11-26 · 2.1.332)
+CLI runs as `…/claude/versions/<version>` and the pty host as `claude --bg-pty-host` ⁅since 2026-11-26 · 2.1.332⁆
 */
 const [argv0 = '', sub = ''] = Bun.spawnSync(['ps', '-o', 'args=', '-p', String(pid)])
   .stdout.toString()
@@ -96,9 +96,9 @@ if (!Bun.argv.includes('--child')) {
   process.exit(0);
 }
 
-// a background job is removed, which stops it (verified 2026-11-23 · claude rm on a running background session stopped
-// it, removed it and the transcript was archived at once); an interactive CLI gets Ctrl-C twice, then TERM (verified
-// 2026-11-23 · a probe session in a held pty exited on the interrupts and its transcript was archived a second later)
+// a background job is removed, which stops it ⁅verified 2026-11-23 · claude rm on a running background session stopped
+// it, removed it and the transcript was archived at once⁆; an interactive CLI gets Ctrl-C twice, then TERM ⁅verified
+// 2026-11-23 · a probe session in a held pty exited on the interrupts and its transcript was archived a second later⁆
 if (job !== undefined && job !== '') {
   run('claude', 'rm', short);
 } else {
@@ -132,7 +132,7 @@ if (isErase && (await hasExited(Date.now() + Number(limit)))) {
     await fs.rename(`${path}.${sid}`, path);
   };
   const claude = `${home}/.claude`;
-  // the override's composition is read from the CLI's strings only (unverified 2026-11-19)
+  // the override's composition is read from the CLI's strings only ⁅unverified 2026-11-19⁆
   const temporary = `${tmpdir}/claude-${process.getuid?.()}`;
   const logs = toolLog ?? `${state}/subether/tools`;
   const [keys = [], days = []] = await Promise.all(

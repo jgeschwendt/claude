@@ -1,6 +1,7 @@
 // The browser's entry: hydrate the server's render, then follow two WebSockets, show's (whole states) and hud's
-// (threads, through its `hud:threads` event). Never an EventSource or a streamed fetch: Chromium allows six
+// (threads, through its threads event). Never an EventSource or a streamed fetch: Chromium allows six
 // streams per host:port across every tab, and a seventh plan would hang.
+import { eventName } from '@jlg/hud/protocol';
 import { hydrateRoot } from 'react-dom/client';
 import { parse } from 'verax';
 import { App, isThreads, publish, stateShape } from './page.tsx';
@@ -25,7 +26,7 @@ function connect(): void {
   });
 }
 
-document.addEventListener('hud:threads', (event) => {
+document.addEventListener(eventName('threads'), (event) => {
   if (isThreads(event)) {
     publish({ threads: event.detail.threads });
   }

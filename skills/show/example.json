@@ -151,8 +151,7 @@
               "numeric": {
                 "hint": "192 hits, all numeric suffixes",
                 "label": "default_numeric_fallback",
-                "lean": true,
-                "shape": "M5 50 L50 10 L95 50 L50 90 Z"
+                "lean": true
               },
               "docs": {
                 "hint": "46 hits on private helpers",

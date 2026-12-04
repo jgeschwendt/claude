@@ -74,7 +74,7 @@ const language = refine(string(), 'Expected a shiki language id, such as "rust" 
 );
 const lang = optional(language);
 const row = tuple([words, refine(float(), 'Expected a number ≥ 0', (value) => value >= 0)]);
-const optionShape = object('option', { hint: maybe, label: words, lean: once, shape: maybe });
+const optionShape = object('option', { hint: maybe, label: words, lean: once });
 /**
 a code tab: its label and sample, then its language when it has one (a tuple has no optional item)
 */
@@ -153,10 +153,10 @@ const choice = refine(
     ),
     pick: optional(enums(['many', 'one'])),
   }),
-  'Expected exactly one lean option unless pick is "many"',
+  'Expected at most one lean option unless pick is "many"',
   (entry) =>
     entry.pick === 'many' ||
-    Object.values(entry.options).filter((option) => option.lean).length === 1,
+    Object.values(entry.options).filter((option) => option.lean).length <= 1,
 );
 const choiceShape = tuple([literal('choice'), choice]);
 /**
@@ -169,9 +169,13 @@ const overviewShape = refine(
   ([kind, { title }]) => kind === 'note' || title !== undefined,
 );
 const questionShape = refine(
-  tuple([words, list(itemShape)]),
-  'Expected choice ids distinct',
-  ([, body]) => isDistinct(body.flatMap(([kind, own]) => (kind === 'choice' ? [own.id] : []))),
+  refine(tuple([words, list(itemShape)]), 'Expected choice ids distinct', ([, body]) =>
+    isDistinct(body.flatMap(([kind, own]) => (kind === 'choice' ? [own.id] : []))),
+  ),
+  // one shape of question: the context stacked on top, the choices that answer it below
+  'Expected every context before the first choice',
+  ([, body]) =>
+    body.every(([kind], index) => kind === 'choice' || body[index - 1]?.[0] !== 'choice'),
 );
 const planShape = tuple([
   words,
@@ -452,6 +456,16 @@ function byChoice<T extends object>(
   );
 }
 /**
+the lean options of each of a question's choices, as picks: the ★ ones, which a question starts on
+*/
+function leans(question: Asked): Record<string, string[]> {
+  return byChoice(choicesOf(question), (one) =>
+    optionsOf(one)
+      .filter(({ lean }) => lean === true)
+      .map(({ value }) => value),
+  );
+}
+/**
 the choice's options among `values`, in authored order
 */
 function picked(one: Choice, values: unknown[]): Option[] {
@@ -517,11 +531,13 @@ function partOf([kind, own]: Shown): ReactNode {
 }
 
 export {
+  KINDS,
   LANGUAGES,
   MACHINE,
   asking,
   byChoice,
   choicesOf,
+  leans,
   optionsOf,
   partOf,
   picked,

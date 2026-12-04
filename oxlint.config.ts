@@ -1,6 +1,10 @@
 import { defineConfig } from '@jlg/oxlint';
 
 /**
+the modules show's daemon may import: the base's ten and hud's wire
+*/
+const daemonImports = 11;
+/**
 Claude Code's hook payload fields, a snake_case wire format the mod matches on
 */
 const wireFields = '^(file_path|notification_type|tool_use_id)$';
@@ -109,6 +113,11 @@ export default defineConfig({
       // the page hydrates in the owner's browser, where Temporal is not in every engine: Date stays. (2026-11-23)
       files: ['skills/show/page.tsx'],
       rules: { 'unicorn-js/prefer-temporal': 'off' },
+    },
+    {
+      // the daemon is where show's parts meet, and hud's wire (`@jlg/hud/protocol`) is one more of them. (2026-12-04)
+      files: ['skills/show/server.tsx'],
+      rules: { 'import/max-dependencies': ['error', { max: daemonImports }] },
     },
     {
       // the gate script prints each step's result; console is its output. (2026-11-05)

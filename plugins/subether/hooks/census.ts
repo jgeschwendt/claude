@@ -358,22 +358,33 @@ const failed: Hook<'classic.StopFailure'> = async ($, e, next) => {
 };
 
 /**
-A usage reading that changed → `usage`: the context's tokens, window and percent, the session's cost, and each
-rate-limit window's use and reset
+A usage reading that changed → `usage`: the context's tokens, window and percent, the session's cost, the prompt cache's
+warmth, expiry, lifetime, latest miss causes and tokens a cold cache re-sends, and each rate-limit window's use and reset
 */
 const gauged: Hook<'session.measure'> = async ($, e, next) => {
   const { percent, tokens, window } = e.context;
-  const reading = JSON.stringify({
-    limits: e.rateLimits,
-    percent,
-    tokens,
-    usd: e.cost?.usd,
-    window,
-  });
+  const { promptCache: held } = e;
+  const cache = held && {
+    expires: held.expiresAt,
+    misses: held.lastMissCauses,
+    recache: held.recacheTokens,
+    ttl: held.ttl,
+    warm: held.isWarm,
+  };
+  const usage = { cache, limits: e.rateLimits, percent, tokens, usd: e.cost?.usd, window };
+  const reading = JSON.stringify(usage);
   if (reading !== feed.measured) {
     feed.measured = reading;
-    note($, 'usage', { limits: e.rateLimits, percent, tokens, usd: e.cost?.usd, window });
+    note($, 'usage', usage);
   }
+  return next(e);
+};
+
+/**
+The engine's own word on the session (busy, waiting on the person for what, idle) → `state`
+*/
+const stated: Hook<'session.state'> = async ($, e, next) => {
+  note($, 'state', { status: e.status, waiting: e.waitingFor });
   return next(e);
 };
 
@@ -413,6 +424,40 @@ const loaded: Hook<'classic.InstructionsLoaded'> = async ($, e, next) => {
     path: e.file_path,
     reason: e.load_reason,
     type: e.memory_type,
+  });
+  return next(e);
+};
+
+/**
+A conversation bound anew (`/resume`, `/clear`, a branch or a rewind) → `load` once answered: the id and the count of
+rows it asked for, the session bound now, or why it stayed
+*/
+const bound: Hook<'session.load'> = async ($, e, next) => {
+  const answer = await next(e);
+  note($, 'load', {
+    bound: answer.id,
+    id: e.id,
+    messages: e.messages?.length,
+    skip: answer.skip,
+  });
+  return answer;
+};
+
+/**
+The person pressing a key in a pane, the band or the prompt → `key` with where and which, the key itself left out
+where it is text (a character typed, a space) and never read there; keys of every plugin
+*/
+const keyed: Hook<'ui.key'> = async ($, e, next) => {
+  const isText = e.ctrl !== true && e.meta !== true && (/^.$/su.test(e.key) || e.key === 'space');
+  note($, 'key', {
+    action: e.action,
+    component: e.component,
+    ctrl: e.ctrl,
+    key: isText ? undefined : e.key,
+    meta: e.meta,
+    plugin: e.plugin,
+    requestId: e.requestId,
+    shift: e.shift,
   });
   return next(e);
 };
@@ -501,7 +546,12 @@ const released: Hook<'vcs.release'> = async ($, e, next) => {
 An agent's report → `agent.end` with its status and the report's head, the report passed on as `next` answered it
 */
 const reported: Hook<'agent.report'> = async ($, e, next) => {
-  await emit($, 'agent.end', { agent: e.agentId, report: e.text.slice(0, HEAD), status: e.status });
+  await emit($, 'agent.end', {
+    agent: e.agentId,
+    copiedTo: e.copiedTo,
+    report: e.text.slice(0, HEAD),
+    status: e.status,
+  });
   return next(e);
 };
 
@@ -725,6 +775,7 @@ export {
   added,
   asked,
   attached,
+  bound,
   called,
   commanded,
   compacted,
@@ -738,6 +789,7 @@ export {
   idled,
   interrupted,
   isolated,
+  keyed,
   loaded,
   mentioned,
   moved,
@@ -751,6 +803,7 @@ export {
   skilled,
   spawned,
   started,
+  stated,
   stepped,
   stopped,
   switched,

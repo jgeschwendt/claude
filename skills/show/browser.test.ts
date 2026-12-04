@@ -17,6 +17,7 @@ how often, and how many times, a condition is looked for
 const POLL_MS = 100;
 const TRIES = 100;
 const SHOW_HUD = hudPath();
+const isSkipped = Bun.which('agent-browser') === null || !existsSync(SHOW_HUD);
 const BROWSER = String(Bun.which('agent-browser'));
 const SESSION = `show-test-${process.pid}`;
 const root = mkdtempSync('/tmp/show-');
@@ -27,6 +28,9 @@ const browse = (...argv: string[]): string =>
   Bun.spawnSync([BROWSER, ...argv], { env: { ...process.env, AGENT_BROWSER_SESSION: SESSION } })
     .stdout.toString()
     .trim();
+// through eval, which runs in the selected frame: agent-browser 0.45.0's `get count` counts in the top document
+const count = (selector: string): string =>
+  browse('eval', `document.querySelectorAll(${JSON.stringify(selector)}).length`);
 const until = async (isMet: () => boolean, tries = 0): Promise<void> => {
   if (isMet()) {
     return;
@@ -40,7 +44,11 @@ const start = async (port: number): Promise<Bun.Subprocess> => {
     env: { ...process.env, SHOW_HUD, SHOW_PORT: String(port) },
   });
   children.push(child);
-  await until(() => Bun.spawnSync([`${DIR}/show`, 'health'], { env: process.env }).exitCode === 0);
+  await until(() =>
+    Bun.spawnSync([`${DIR}/show`, 'health'], { env: process.env })
+      .stdout.toString()
+      .includes('"state":"ready"'),
+  );
   return child;
 };
 const said = async (...argv: string[]): Promise<string> => {
@@ -56,16 +64,79 @@ afterAll(() => {
   }
 });
 
-test.skipIf(Bun.which('agent-browser') === null || !existsSync(SHOW_HUD))(
+/**
+a port nothing listens on
+*/
+const freePort = async (): Promise<number> => {
+  const probe = Bun.serve({ fetch: () => new Response(), port: 0 });
+  const port = Number(probe.port);
+  await probe.stop(true);
+  return port;
+};
+
+// first, and stopped at its end: one state directory holds one daemon at a time
+test.skipIf(isSkipped)(
+  'the catalog hydrates clean and never scrolls sideways, wide or narrow',
+  async () => {
+    const port = await freePort();
+    const daemon = await start(port);
+    // hud answers a tab's navigation with its shell, the page in a frame under it
+    browse('open', `http://127.0.0.1:${port}/ui`);
+    browse('frame', 'iframe');
+    for (const width of ['1280', '420']) {
+      browse('set', 'viewport', width, '900');
+      expect(browse('eval', 'document.documentElement.scrollWidth <= innerWidth')).toBe('true');
+    }
+    // once hydrated, a question with no ★ has nothing picked, a tap picks and a second leaves it, and the refused Send
+    // says so on the question
+    await until(
+      () =>
+        browse(
+          'eval',
+          'Object.keys(document.querySelector("#root")).some((key) => key.startsWith("__reactContainer"))',
+        ) === 'true',
+    );
+    expect(count('#question-untouched input:checked')).toBe('0');
+    for (const value of ['hold', 'hold']) {
+      browse('click', `#question-untouched input[value=${value}]`);
+      expect(count(`#question-untouched input[value=${value}]:checked`)).toBe('1');
+    }
+    expect(count('#question-untouched .pick:has(:checked)')).toBe('1');
+    browse('click', '#question-untouched button[value=answer]');
+    await until(() =>
+      browse('get', 'text', '#question-untouched [role=alert]').includes('records nothing'),
+    );
+    // hud is mounted on the catalog as on a plan: a comment through it reaches `show wait ui`, and its cards stay; the
+    // owner's moves leave from the shell's `<hud-link>`
+    browse('frame', 'main');
+    browse(
+      'eval',
+      'document.querySelector("hud-link").dispatchEvent(new CustomEvent("hud:open", { detail: { selector: "h1", text: "from the catalog", x: 50, y: 50 } }))',
+    );
+    browse('frame', 'iframe');
+    expect(JSON.parse(await said('wait', 'ui'))).toMatchObject([
+      'comment',
+      { text: 'from the catalog' },
+    ]);
+    expect(count('#question-waiting .thread li')).toBe('1');
+    expect(await said('list')).toBe('no open plans');
+    expect(browse('errors')).toBe('');
+    expect(browse('console')).not.toMatch(/error/iu);
+    daemon.kill('SIGTERM');
+    expect(await daemon.exited).toBe(0);
+  },
+  LIMIT_MS,
+);
+
+test.skipIf(isSkipped)(
   'a Send, a reply, a resolve and a restart in a real browser',
   async () => {
-    const probe = Bun.serve({ fetch: () => new Response(), port: 0 });
-    const port = Number(probe.port);
-    await probe.stop(true);
+    const port = await freePort();
     const first = await start(port);
     browse('open', await said('open', `${DIR}/example.json`));
     browse('set', 'viewport', '420', '900');
-    await until(() => browse('eval', 'Boolean(document.querySelector("hud"))') === 'true');
+    await until(() => browse('eval', 'Boolean(document.querySelector("hud-link div"))') === 'true');
+    browse('frame', 'iframe');
     browse('click', '#question-land input[value=hold]');
     browse('fill', '#question-land textarea', 'look first');
     browse('click', '#question-land button[value=answer]');
@@ -82,6 +153,18 @@ test.skipIf(Bun.which('agent-browser') === null || !existsSync(SHOW_HUD))(
     await until(() =>
       browse('get', 'text', '#question-land .thread').includes('holding until you have looked'),
     );
+    // the choice he answered is folded into its line; on another question ⋯ opens the one-click replies, and one
+    // click sends its words
+    expect(count('#question-land fieldset')).toBe('0');
+    expect(count('#question-land .thread .edit')).toBe('1');
+    browse('click', '#question-else .more');
+    expect(count('#replies-else:popover-open')).toBe('1');
+    browse('click', '#replies-else button[value="Your call"]');
+    expect(JSON.parse(await said('wait', 'lints-canon'))).toMatchObject([
+      'answer',
+      { message: 'Your call', question: 'else' },
+    ]);
+    await until(() => browse('get', 'text', '#question-else .thread').includes('Your call'));
     await said('resolve', 'lints-canon', 'land');
     await until(() =>
       browse('get', 'text', '.resolved').includes('jlg.io harness · hold, I want to look'),

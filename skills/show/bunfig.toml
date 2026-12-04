@@ -1,5 +1,6 @@
 # the show step of the gate (scripts/test.ts) runs here with --coverage: below every line and function, it fails
 [test]
-# a linked verax resolves outside node_modules, so it is ignored by path
-coveragePathIgnorePatterns = ["**/packages/verax/**"]
+# a linked package resolves outside node_modules, so it is ignored by path: @jlg/hud, and verax in a checkout whose
+# node_modules still links it
+coveragePathIgnorePatterns = ["**/packages/hud/**", "**/packages/verax/**"]
 coverageThreshold = 1

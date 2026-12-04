@@ -101,7 +101,6 @@ const results = await pipeline(
   (c, _c, i) =>
     agent(review(c, i), {
       label: `review:${nn(i)}`,
-      model: 'opus',
       phase: 'Review',
       schema: COUNTS,
     }),
@@ -109,7 +108,6 @@ const results = await pipeline(
     r && r.prune + r.revise + r.rehome > 0
       ? agent(refute(r, i), {
           label: `refute:${nn(i)}`,
-          model: 'opus',
           phase: 'Refute',
           schema: CHECK,
         }).then((v) => ({ refute: v, review: r }))

@@ -1,6 +1,8 @@
-// The daemon: the browser's pages on loopback TCP (Host and Origin checked, hud mounted in the same server), the
-// CLI's control API on a Unix socket in a 0700 directory, every plan on disk under `home()/<slug>/`, which a cold
-// boot re-reads. One instance by flock; every stop signal drains inside BUDGET_MS, under launchd's 20 s.
+// The daemon: hud's standalone server is the browser's door, an owned child that checks Host and Origin, keeps the
+// threads and relays every page to this process on a loopback port of its own; the CLI's control API on a Unix
+// socket in a 0700 directory; every plan on disk under `home()/<slug>/`, which a cold boot re-reads. One instance
+// by flock; every stop signal drains inside BUDGET_MS, under launchd's 20 s, and takes hud with it.
+import { type AgentMove, type AgentRequest, routes } from '@jlg/hud/protocol';
 import { FFIType, dlopen } from 'bun:ffi';
 import { renderToReadableStream } from 'react-dom/server';
 import {
@@ -9,11 +11,8 @@ import {
   unknown as anything,
   boolean,
   parse as decode,
-  record as dict,
-  is,
   list,
   optional,
-  scalar,
   string,
 } from 'verax';
 import { loose } from '#loose';
@@ -30,7 +29,7 @@ import {
   spoken,
   validate,
 } from './catalog.tsx';
-import { DIR, FIX, FailError, VERSION, home, hudPath, messageOf } from './cli.ts';
+import { DIR, FIX, FailError, VERSION, home, hudPath } from './cli.ts';
 import { lit } from './lit.ts';
 import {
   App,
@@ -43,13 +42,13 @@ import {
   threadOf,
   turnOf,
 } from './page.tsx';
-import { entryShape, statusShape } from './shapes.ts';
+import { entryShape, statusShape, threadShape } from './shapes.ts';
+import { UI, catalogOf } from './ui.ts';
 
 const {
   appendFileSync,
   chmodSync,
   closeSync,
-  existsSync,
   ftruncateSync,
   mkdirSync,
   openSync,
@@ -107,10 +106,6 @@ the status of a question, plan or route that is not there
 */
 const NOT_FOUND = 404;
 const OK = 200;
-/**
-what a boot converts: the form file of a plan stored before plans were tuples
-*/
-const OLD_FILES = new Bun.Glob('*/form.json');
 const PANICS = ['uncaughtException', 'unhandledRejection'] as const;
 /**
 a pathname split to its empty lead, its slug and its verb
@@ -123,9 +118,13 @@ the field that tells an event its place in the plan's log
 const POSITION = 'n';
 const SIGNALS = ['SIGHUP', 'SIGINT', 'SIGTERM'] as const;
 const SLUG = /^[a-z0-9][a-z0-9-]*$/u;
+/**
+the routes of `wait`, `reply` and `resolve`, which talk on a page's threads: the catalog answers them as a plan does
+*/
+const TALK = /\/(?:events|reply|resolve)$/u;
 const TEMP_FILES = new Bun.Glob('*/*.tmp');
 /**
-the status of a daemon that is booting, stopping or has no threads
+the status of a daemon that is booting or stopping
 */
 const UNAVAILABLE = 503;
 /**
@@ -144,25 +143,13 @@ function must(isOk: boolean, code: string, message: string): void {
     throw new FailError(code, message);
   }
 }
-function write(path: string, text: string): void {
-  writeFileSync(`${path}.tmp`, text);
-  renameSync(`${path}.tmp`, path);
-}
 function readAs<Shape>(path: string, shape: Schema<Shape>): Shape {
   return decode(JSON.parse(readFileSync(path, 'utf8')), shape);
 }
 function save(path: string, value: unknown): void {
-  write(path, JSON.stringify(value, undefined, 1));
+  writeFileSync(`${path}.tmp`, JSON.stringify(value, undefined, 1));
+  renameSync(`${path}.tmp`, path);
 }
-/**
-a stored form's part as it was: a component object, the fields of every kind loose
-*/
-type Old = Record<string, unknown>;
-/**
-the stored forms and events, which only this daemon wrote: objects, and their lists lists of them
-*/
-const OLD = dict(anything());
-const OLDS = list(OLD);
 /**
 a request of the page's or the CLI's: the handlers check what they read of the fields left unknown
 */
@@ -186,93 +173,6 @@ async function bodyOf(request: Request): Promise<Body> {
   } catch {
     return {};
   }
-}
-function olds(value: unknown): Old[] | undefined {
-  return is(value, OLDS) ? value : undefined;
-}
-/**
-whether `value` is a non-empty string, which is what a stored form's optional words are
-*/
-function isFilled(value: unknown): value is string {
-  return typeof value === 'string' && value !== '';
-}
-/**
-ONE-WAY, delete once every stored plan is current: a component object becomes parts, a leading note for its caption
-`text` (a note keeps its own), then its kind and props; a chart's rows, a tab and a machine are tuples, a choice's
-options a record keyed by value
-*/
-function convert({ component, text, ...old }: Old): unknown[][] {
-  const { config, items, options, rows, tabs, ...rest } = old;
-  const [choices, lines, samples] = [options, rows, tabs].map((value) => olds(value));
-  const props = {
-    ...rest,
-    ...(component === 'machine' ? { machine: config ?? items } : items !== undefined && { items }),
-    ...(choices && {
-      options: Object.fromEntries(
-        choices.map(({ value, ...option }) => [String(value), option] as const),
-      ),
-    }),
-    ...(lines && { rows: lines.map(({ label, value }) => [label, value]) }),
-    ...(samples && {
-      tabs: samples.map(({ code, label, lang }) => [
-        label,
-        code,
-        ...(isFilled(lang) ? [lang] : []),
-      ]),
-    }),
-  };
-  const kind = samples ? 'tabs' : component;
-  return component === 'note'
-    ? [[kind, { ...props, text }]]
-    : [...(isFilled(text) ? [['note', { text }]] : []), [kind, props]];
-}
-/**
-ONE-WAY, delete with `convert`: a form `{title, text?, overview?, cards}` becomes the plan `[title, overview,
-questions]`, a question's `meta` and `text` leading notes of its body
-*/
-function replan({ cards, overview, text, title }: Old): unknown[] {
-  return [
-    title,
-    [
-      ...(isFilled(text) ? [['note', { text }]] : []),
-      ...(olds(overview) ?? []).flatMap((block) => convert(block)),
-    ],
-    Object.fromEntries(
-      (olds(cards) ?? []).map(({ body, id, meta, text: lead, title: name }) => [
-        String(id),
-        [
-          name,
-          [
-            ...[meta, lead].filter(Boolean).map((note) => ['note', { text: note }]),
-            ...(olds(body) ?? []).flatMap((item) => convert(item)),
-          ],
-        ],
-      ]),
-    ),
-  ];
-}
-/**
-ONE-WAY, delete with `convert`: an answer or comment object `{kind, card, …}` becomes `[kind, {question, …}]`; an
-event already a tuple stays
-*/
-function reentry(event: unknown): unknown {
-  if (Array.isArray(event)) {
-    return event;
-  }
-  const { card, kind, ...rest } = decode(event, OLD);
-  return [kind, { ...(isFilled(card) && { question: card }), ...rest }];
-}
-/**
-ONE-WAY, delete once every stored plan is current: a directory holding `form.json` gets its answers rewritten as
-tuples, then its `plan.json`, then loses the form; a kill in between converts again, which changes nothing
-*/
-function migrate(directory: string): void {
-  const answers = `${directory}/answers.jsonl`;
-  const lines = readFileSync(answers, 'utf8').split('\n').filter(Boolean);
-  write(answers, lines.map((line) => `${JSON.stringify(reentry(JSON.parse(line)))}\n`).join(''));
-  const form = readAs(`${directory}/form.json`, OLD);
-  save(`${directory}/plan.json`, replan(form));
-  rmSync(`${directory}/form.json`);
 }
 /**
 the field of a request's loose value, nothing when it is not an object
@@ -323,34 +223,51 @@ function isRefused(question: Asked, body: { picks?: unknown }, answer: Said): bo
 function now(): string {
   return Temporal.Now.instant().toString({ fractionalSecondDigits: MS_DIGITS });
 }
+/**
+why a reply cannot go out, or nothing when exactly one thread is its target
+*/
+function refusal({
+  found,
+  question,
+  target,
+  text,
+}: {
+  found: Thread[];
+  question?: Asked;
+  target: unknown;
+  text: unknown;
+}): Response | undefined {
+  if (typeof text !== 'string' || text.trim() === '') {
+    return fail('invalid', 'nothing to say', BAD_REQUEST);
+  }
+  if (found.length > 1) {
+    return fail('ambiguous', `${found.length} threads match ${String(target)}`, CONFLICT);
+  }
+  return found.length === 0
+    ? fail(
+        question ? 'no_thread' : 'not_found',
+        question
+          ? `the owner has not written on ${String(target)} yet`
+          : `0 threads match ${String(target)}`,
+        NOT_FOUND,
+      )
+    : undefined;
+}
 
 /**
 boot the daemon; resolves once it serves, with the handle a test (or the CLI's `serve`) holds
 */
 async function serve({ port }: { port?: number } = {}): Promise<{
+  inner: string;
   stop: (reason: string) => Promise<void>;
   url: string;
 }> {
-  /**
-  what `@jlg/hud/server`'s `hud({ fetch, onChange, store, websocket })` returns, as show uses it
-  */
-  type Layer = {
-    fetch: (
-      request: Request,
-      server: Bun.Server<string> | undefined,
-    ) => Promise<Response | undefined> | Response | undefined;
-    threads: () => Thread[];
-    websocket: Bun.WebSocketHandler<string>;
-  };
   type Held = { events: Entry[]; plan: Plan; status: Status };
   type Call = { body: Body; held: Held; slug: string; url: URL };
   type Handler = (call: Call) => Promise<Response> | Response;
+  type Act = { body: Body; held: Held; question: Asked; slug: string };
+  type Action = (act: Act) => Promise<Response> | Response;
 
-  // a module namespace has no prototype, so `instanceof Object` would refuse it
-  const hudShape = scalar(
-    'hud',
-    (value: unknown): value is { hud?: (options: object) => Layer } => typeof value === 'object',
-  );
   const { SHOW_PORT } = Bun.env;
   const root = home();
   mkdirSync(root, { mode: DIR_MODE, recursive: true });
@@ -375,16 +292,22 @@ async function serve({ port }: { port?: number } = {}): Promise<{
 
   const plans = new Map<string, Held>();
   const waiters = new Set<() => void>();
+  /**
+  `gone`: hud has exited; `synced`: the last read of hud's threads, which the next one follows; `threads`: that read
+  */
   const live: {
     build?: Bun.BuildOutput;
-    layer?: Layer;
-    reason: string;
+    gone: boolean;
+    hud?: number;
     stage: string;
+    synced: Promise<void>;
     tcp?: Bun.Server<string>;
+    threads: Thread[];
     url: string;
-  } = { reason: '', stage: 'booting', url: '' };
+    watch?: WebSocket;
+  } = { gone: false, stage: 'booting', synced: Promise.resolve(), threads: [], url: '' };
   /**
-  what the page says on hud for each Send, so `onChange` does not report it a second time
+  what the page says on hud for each Send, so `heard` does not report it a second time
   */
   const expected = new Set<string>();
   const counts = new Map<string, number>();
@@ -396,6 +319,25 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     plan: ['', [], {}],
     status: { lines: [], opened: '', resolved: [], session: '', working: [] },
   };
+  const shown = catalogOf(readAs(`${DIR}/example.json`, planShape), now());
+  /**
+  the component catalog: a plan's state held apart from `plans`, so nothing lists it or writes to it; the boot draws
+  on its plan as on any other
+  */
+  const catalog: State = { ...shown, slug: UI, version: VERSION };
+  /**
+  the catalog as the plan his hud comments on it are recorded to: its own events and status, the page's untouched
+  */
+  const talk: Held = { ...structuredClone(none), plan: shown.plan };
+  function heldOf(slug: string): Held | undefined {
+    return slug === UI ? talk : plans.get(slug);
+  }
+  function eventsOf(directory: string): Entry[] {
+    return readFileSync(`${directory}/answers.jsonl`, 'utf8')
+      .split('\n')
+      .filter(Boolean)
+      .map((line) => decode(JSON.parse(line), entryShape));
+  }
   const building = Bun.build({
     define: { 'process.env.NODE_ENV': '"production"' },
     entrypoints: [`${DIR}/client.tsx`],
@@ -411,7 +353,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     }
   }
   function threadsOf(slug: string): Thread[] {
-    return live.layer?.threads().filter((thread) => thread.page === `/${slug}`) ?? [];
+    return live.threads.filter((thread) => thread.page === `/${slug}`);
   }
   function summaries(): Summary[] {
     return [...plans].map(([slug, { plan, status }]) => {
@@ -434,47 +376,49 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   function stateOf(path: string): State {
     const slug = path.slice(1);
     const held = plans.get(slug);
+    if (slug === UI) {
+      return catalog;
+    }
     return held
       ? { ...held, slug, version: VERSION }
       : { plans: summaries(), ...(slug && { missing: slug }), version: VERSION };
   }
-  function withThreads(path: string): State {
-    return { ...stateOf(path), threads: threadsOf(path.slice(1)) };
+  /**
+  the state a page is drawn from: its threads, and `bare` (`?states`, for the catalog's state cards alone) to leave
+  the overview undrawn
+  */
+  function withThreads(path: string, isBare: boolean): State {
+    return { bare: isBare, threads: threadsOf(path.slice(1)), ...stateOf(path) };
   }
   function publish(slug: string): void {
     live.tcp?.publish(`/${slug}`, JSON.stringify(stateOf(`/${slug}`)));
     live.tcp?.publish('/', JSON.stringify(stateOf('/')));
     wake();
   }
-  async function hudCall(path: string, body: object): Promise<unknown> {
-    const response = await live.layer?.fetch(
-      new Request(`http://127.0.0.1/__hud/${path}`, { body: JSON.stringify(body), method: 'POST' }),
-      live.tcp,
-    );
-    return response?.json();
-  }
   function questionOf(held: Held, thread?: Thread): Asked | undefined {
     return asking(held.plan).find((question) => selectorOf(question) === thread?.selector);
   }
-  /**
-  after a reply on `thread`: `--working` keeps its question the agent's, a plain reply hands it back to him
-  */
-  function hand(held: Held, thread: Thread | undefined, isWorking?: boolean): void {
-    const id = questionOf(held, thread)?.id;
-    held.status.working = [
-      ...held.status.working.filter((one) => one !== id),
-      ...(isWorking === true && id !== undefined ? [id] : []),
-    ];
-  }
-  function saveStatus(slug: string, held: Held): void {
-    save(`${root}/${slug}/status.json`, held.status);
+  function asked(held: Held, id: unknown): Asked | undefined {
+    return asking(held.plan).find((question) => question.id === id);
   }
   /**
   a changed status, on disk and to every page
   */
   function commit(slug: string, held: Held): void {
-    saveStatus(slug, held);
+    save(`${root}/${slug}/status.json`, held.status);
     publish(slug);
+  }
+  /**
+  after a reply on `thread`: `--working` keeps its question the agent's, a plain reply hands it back to him
+  */
+  function hand(slug: string, thread: Thread | undefined, isWorking?: boolean): void {
+    const held = heldOf(slug) ?? none;
+    const id = questionOf(held, thread)?.id;
+    held.status.working = [
+      ...held.status.working.filter((one) => one !== id),
+      ...(isWorking === true && id !== undefined ? [id] : []),
+    ];
+    commit(slug, held);
   }
   /**
   an owner event: logged for `show wait`, and a question he speaks on is no longer resolved
@@ -487,18 +431,69 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     commit(slug, held);
   }
   /**
-  the question an answer is for and its message, or the refusal when the question is missing or the answer is wrong
+  hud's threads as just read: the owner's own messages since the last read become events (the ones the page said
+  for a Send are `answer`'s); a boot only counts what is there
   */
-  async function parse(
-    slug: string,
-    request: Request,
-    held: Held,
-  ): Promise<Response | { question: Asked; said: Said }> {
-    const body = await bodyOf(request);
-    const question = asking(held.plan).find((one) => one.id === body.question);
-    if (!question) {
-      return fail('not_found', `no question ${String(body.question)} on ${slug}`, NOT_FOUND);
+  function heard(threads: Thread[]): void {
+    for (const thread of threads) {
+      const slug = thread.page.slice(1);
+      const held = heldOf(slug);
+      const fresh = thread.messages
+        .slice(live.stage === 'booting' ? Infinity : (counts.get(thread.id) ?? 0))
+        .filter(
+          (message) =>
+            message.author === 'user' &&
+            !expected.delete(`${thread.page} ${thread.selector} ${message.text}`),
+        );
+      counts.set(thread.id, thread.messages.length);
+      if (held) {
+        for (const message of fresh) {
+          const question = questionOf(held, thread);
+          record(slug, held, [
+            'comment',
+            {
+              at: message.at,
+              ...(question && { question: question.id }),
+              text: message.text,
+              thread: thread.id,
+            },
+          ]);
+        }
+      }
     }
+    publish('');
+  }
+  /**
+  read hud's threads, one read after another so none is heard out of order
+  */
+  async function sync(): Promise<void> {
+    live.synced = (async (before): Promise<void> => {
+      await before;
+      const response = await fetch(new URL(routes.threads, live.url));
+      const threads = decode(await response.json(), list(threadShape));
+      Object.assign(live, { threads });
+      heard(threads);
+    })(live.synced);
+    return live.synced;
+  }
+  /**
+  the agent's move on a thread through hud's route, the threads read again after it; hud's refusal is the daemon's
+  */
+  async function hudCall(move: AgentMove, body: AgentRequest): Promise<Response> {
+    const response = await fetch(new URL(routes[move], live.url), {
+      body: JSON.stringify(body),
+      method: 'POST',
+    });
+    const reply: unknown = await response.json();
+    await sync();
+    return response.ok
+      ? Response.json(reply)
+      : fail('hud', String(field(reply, 'error')), CONFLICT);
+  }
+  /**
+  his Send or Ask on a question: recorded, or refused when the answer is wrong
+  */
+  function answer({ body, held, question, slug }: Act): Response {
     // `picks` and `notes` are keyed by choice id, each a list of option values: one at most unless the choice picks many
     const said = answerOf(question, body);
     if (isRefused(question, body, said)) {
@@ -511,15 +506,6 @@ async function serve({ port }: { port?: number } = {}): Promise<{
         BAD_REQUEST,
       );
     }
-    return { question, said };
-  }
-  async function answer(slug: string, request: Request): Promise<Response> {
-    const held = plans.get(slug) ?? none;
-    const parsed = await parse(slug, request, held);
-    if (parsed instanceof Response) {
-      return parsed;
-    }
-    const { question, said } = parsed;
     const { message, notes, picks } = said;
     const at = now();
     expected.add(`/${slug} ${selectorOf(question)} ${spoken(question, said)}`);
@@ -541,7 +527,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   async function settle(slug: string, held: Held, target: unknown): Promise<Response> {
     const threads = threadsOf(slug);
     const thread = threads.find((one) => one.id.startsWith(String(target)));
-    const question = asking(held.plan).find((one) => one.id === target) ?? questionOf(held, thread);
+    const question = asked(held, target) ?? questionOf(held, thread);
     if (!question && !thread) {
       return fail('not_found', `no question or thread ${String(target)} on ${slug}`, NOT_FOUND);
     }
@@ -561,27 +547,36 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     return Response.json({ resolved: question?.id ?? thread?.id });
   }
   /**
-  his Resolve on a question: an event for `show wait`, then what `show resolve` does
+  what the page may POST to `/<slug>/<verb>`; his Resolve is an event for `show wait`, then what `show resolve` does
   */
-  async function shut(slug: string, request: Request): Promise<Response> {
-    const held = plans.get(slug) ?? none;
-    const { question } = await bodyOf(request);
-    if (asking(held.plan).every((one) => one.id !== question)) {
-      return fail('not_found', `no question ${String(question)} on ${slug}`, NOT_FOUND);
-    }
-    record(slug, held, ['resolve', { at: now(), question: String(question) }]);
-    return settle(slug, held, question);
-  }
-  /**
-  what the page may POST to `/<slug>/<verb>`
-  */
-  const ACTIONS = new Map([
+  const ACTIONS = new Map<string, Action>([
     ['answer', answer],
-    ['resolve', shut],
+    [
+      'resolve',
+      async ({ held, question: { id }, slug }): Promise<Response> => {
+        record(slug, held, ['resolve', { at: now(), question: id }]);
+        return settle(slug, held, id);
+      },
+    ],
   ]);
+  /**
+  the page's POST on the question its body names, or the refusal when the plan has none
+  */
+  async function act(action: Action, slug: string, request: Request): Promise<Response> {
+    // the catalog's Send, Ask and Resolve are refused: only hud's comments on it are recorded
+    if (slug === UI) {
+      return fail('catalog', 'the component catalog records nothing', CONFLICT);
+    }
+    const held = plans.get(slug) ?? none;
+    const body = await bodyOf(request);
+    const question = asked(held, body.question);
+    return question
+      ? action({ body, held, question, slug })
+      : fail('not_found', `no question ${String(body.question)} on ${slug}`, NOT_FOUND);
+  }
 
-  async function render(path: string): Promise<Response> {
-    const state = withThreads(path);
+  async function render(path: string, isBare: boolean): Promise<Response> {
+    const state = withThreads(path, isBare);
     const stream = await renderToReadableStream(
       <html lang="en">
         <head>
@@ -590,7 +585,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
           <title>{'plan' in state ? state.plan[0] : 'show'}</title>
           <link href="/style.css" rel="stylesheet" />
         </head>
-        <body>
+        <body className={path === `/${UI}` ? UI : undefined}>
           <div id="root">
             <App initial={state} />
           </div>
@@ -609,11 +604,11 @@ async function serve({ port }: { port?: number } = {}): Promise<{
 
   function page(
     request: Request,
-    server: Bun.Server<string> | undefined,
+    server: Bun.Server<string>,
   ): Promise<Response> | Response | undefined {
-    const { pathname } = new URL(request.url);
+    const { pathname, searchParams } = new URL(request.url);
     if (request.headers.get('upgrade') === 'websocket') {
-      return server?.upgrade(request, { data: pathname }) === true
+      return server.upgrade(request, { data: pathname })
         ? undefined
         : fail('upgrade', 'not a WebSocket', BAD_REQUEST);
     }
@@ -629,19 +624,22 @@ async function serve({ port }: { port?: number } = {}): Promise<{
       });
     }
     const action = request.method === 'POST' ? ACTIONS.get(String(verb)) : undefined;
-    return action === undefined ? render(pathname) : action(slug, request);
+    return action === undefined
+      ? render(pathname, searchParams.has('states'))
+      : act(action, slug, request);
   }
 
   async function nextEvent(slug: string, after: number): Promise<Response> {
     return new Promise((resolve) => {
       // asks again at each wake until an entry, a close or a stop answers
       function ask(): void {
-        const entry = plans.get(slug)?.events[after];
+        const held = heldOf(slug);
+        const entry = held?.events[after];
         if (entry) {
           resolve(Response.json([entry[0], { ...entry[1], [POSITION]: after }]));
-        } else if (!plans.has(slug) || live.stage === 'stopping') {
+        } else if (!held || live.stage === 'stopping') {
           resolve(
-            plans.has(slug)
+            held
               ? fail('stopping', 'show is stopping', UNAVAILABLE)
               : fail('not_found', `${slug} was closed`, NOT_FOUND),
           );
@@ -665,43 +663,9 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     writeFileSync(`${root}/${slug}/answers.jsonl`, '');
     plans.set(slug, held);
     save(`${root}/${slug}/plan.json`, plan);
-    saveStatus(slug, held);
     log(`open ${slug}`);
-    publish(slug);
+    commit(slug, held);
     return Response.json({ slug, url: `${live.url}${slug}` });
-  }
-  /**
-  why a reply cannot go out, or nothing when exactly one thread is its target
-  */
-  function refusal({
-    found,
-    question,
-    target,
-    text,
-  }: {
-    found: Thread[];
-    question?: Asked;
-    target: unknown;
-    text: unknown;
-  }): Response | undefined {
-    if (!live.layer) {
-      return fail('hud_off', `threads are off: ${live.reason}`, UNAVAILABLE);
-    }
-    if (typeof text !== 'string' || text.trim() === '') {
-      return fail('invalid', 'nothing to say', BAD_REQUEST);
-    }
-    if (found.length > 1) {
-      return fail('ambiguous', `${found.length} threads match ${String(target)}`, CONFLICT);
-    }
-    return found.length === 0
-      ? fail(
-          question ? 'no_thread' : 'not_found',
-          question
-            ? `the owner has not written on ${String(target)} yet`
-            : `0 threads match ${String(target)}`,
-          NOT_FOUND,
-        )
-      : undefined;
   }
 
   const control: Record<string, Handler> = {
@@ -716,8 +680,8 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     },
     'GET /health': () =>
       Response.json({
+        hud: live.hud,
         pid: process.pid,
-        reason: live.reason,
         state: live.stage,
         url: live.url,
         version: VERSION,
@@ -740,6 +704,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
         ...(SLUG.test(slug)
           ? []
           : [`slug ${JSON.stringify(slug)}: lowercase letters, digits and -`]),
+        ...(slug === UI ? [`slug "${UI}": taken by the component catalog at /${UI}`] : []),
       ];
       if (problems.length > 0) {
         return fail('invalid', problems.join('\n'), UNPROCESSABLE);
@@ -754,7 +719,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     },
     'POST /plans/:slug/reply': async ({ body: { target, text, working }, held, slug }) => {
       const threads = threadsOf(slug);
-      const question = asking(held.plan).find((one) => one.id === target);
+      const question = asked(held, target);
       const found = question
         ? threads.filter((thread) => questionOf(held, thread)?.id === question.id).slice(-1)
         : threads.filter((thread) => thread.id.startsWith(String(target)));
@@ -762,10 +727,12 @@ async function serve({ port }: { port?: number } = {}): Promise<{
       if (refused) {
         return refused;
       }
-      const reply = await hudCall('reply', { id: found[0]?.id, text });
-      hand(held, found[0], working);
-      commit(slug, held);
-      return Response.json(reply);
+      // past `refusal`: one thread, and words that are a string
+      const reply = await hudCall('reply', { id: String(found[0]?.id), text: String(text) });
+      if (reply.ok) {
+        hand(slug, found[0], working);
+      }
+      return reply;
     },
     'POST /plans/:slug/resolve': async ({ body: { target }, held, slug }) =>
       settle(slug, held, target),
@@ -792,18 +759,17 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   the refusal that comes before any handler runs: the version, the lifecycle, a plan that is not open
   */
   function gate(request: Request, route: string, slug: string): Response | undefined {
-    const said = request.headers.get('x-show-version');
-    const { pathname } = new URL(request.url);
-    if (pathname === '/health') {
+    if (route === 'GET /health') {
       return undefined;
     }
+    const said = request.headers.get('x-show-version');
     if (said !== VERSION) {
       return fail('version', `daemon runs ${VERSION}, this CLI is ${said}: ${FIX}`, CONFLICT);
     }
     if (['booting', 'stopping'].includes(live.stage)) {
       return fail(live.stage, `show is ${live.stage}`, UNAVAILABLE);
     }
-    return route.includes(':slug') && !plans.has(slug)
+    return route.includes(':slug') && !plans.has(slug) && !(slug === UI && TALK.test(route))
       ? fail('not_found', `no open plan ${slug}`, NOT_FOUND)
       : undefined;
   }
@@ -817,7 +783,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     }
     return (
       gate(request, route, slug) ??
-      handler({ body: await bodyOf(request), held: plans.get(slug) ?? none, slug, url })
+      handler({ body: await bodyOf(request), held: heldOf(slug) ?? none, slug, url })
     );
   }
 
@@ -834,120 +800,89 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   const unix = Bun.serve(unixOptions);
 
   live.build = await building;
+  Object.assign(catalog, { plan: await lit(shown.plan) });
   const staleFiles = [...TEMP_FILES.scanSync(root)];
   for (const stale of staleFiles) {
     rmSync(`${root}/${stale}`);
-  }
-  for (const path of OLD_FILES.scanSync(root)) {
-    migrate(`${root}/${path.slice(0, -'/form.json'.length)}`);
-  }
-  // ONE-WAY, with `migrate`: hud's threads were pinned to `#card-<id>`, which the page now calls `#question-<id>`
-  const store = `${root}/threads.json`;
-  if (existsSync(store)) {
-    const threads = readFileSync(store, 'utf8');
-    write(store, threads.replaceAll(/(?<head>"selector":\s*"#)card-/gu, '$<head>question-'));
   }
   await Promise.all(
     [...PLAN_FILES.scanSync(root)].map(async (path) => {
       const slug = path.slice(0, -'/plan.json'.length);
       const directory = `${root}/${slug}`;
-      const stored = readAs(`${directory}/plan.json`, planShape);
+      // a plan a newer contract refuses stays on disk, unserved and said, never the end of the boot
+      const [problem] = validate(JSON.parse(readFileSync(`${directory}/plan.json`, 'utf8')));
+      if (problem !== undefined) {
+        log(`skip ${slug}: ${problem}`);
+        return;
+      }
       plans.set(slug, {
-        events: readFileSync(`${directory}/answers.jsonl`, 'utf8')
-          .split('\n')
-          .filter(Boolean)
-          .map((line) => decode(JSON.parse(line), entryShape)),
-        plan: await lit(stored),
-        // a status saved before `working` existed reads as none working
-        status: {
-          working: [],
-          ...readAs(`${directory}/status.json`, statusShape),
-        },
+        events: eventsOf(directory),
+        plan: await lit(readAs(`${directory}/plan.json`, planShape)),
+        status: readAs(`${directory}/status.json`, statusShape),
       });
     }),
   );
+  // the catalog's directory holds his comments and `wait`'s cursor, and no plan.json: no boot reads it as a plan
+  mkdirSync(`${root}/${UI}`, { recursive: true });
+  appendFileSync(`${root}/${UI}/answers.jsonl`, '');
+  talk.events = eventsOf(`${root}/${UI}`);
   const logs = Array.from(live.build.logs, String);
   must(live.build.success, 'build', logs.join('\n'));
-  /**
-  the owner's own hud messages become events; the ones the page said for a Send are `answer`'s
-  */
-  function onChange(threads: Thread[]): void {
-    for (const thread of threads) {
-      const slug = thread.page.slice(1);
-      const held = plans.get(slug);
-      const fresh = thread.messages
-        .slice(counts.get(thread.id) ?? 0)
-        .filter(
-          (message) =>
-            message.author === 'user' &&
-            !expected.delete(`${thread.page} ${thread.selector} ${message.text}`),
-        );
-      counts.set(thread.id, thread.messages.length);
-      if (held) {
-        for (const message of fresh) {
-          const question = questionOf(held, thread);
-          record(slug, held, [
-            'comment',
-            {
-              at: message.at,
-              ...(question && { question: question.id }),
-              text: message.text,
-              thread: thread.id,
-            },
-          ]);
-        }
-      }
-    }
-    publish('');
-  }
-  const websocket: Bun.WebSocketHandler<string> = {
-    message: () => {
-      // frames from the page carry nothing the daemon reads
-    },
-    open: (socket) => {
-      socket.subscribe(socket.data);
-      socket.send(JSON.stringify(stateOf(socket.data)));
-    },
-  };
-  /**
-  hud's server module, or nothing and the reason threads are off
-  */
-  async function loadHud(): Promise<((options: object) => Layer) | undefined> {
-    try {
-      return decode(await import(hudPath()), hudShape).hud;
-    } catch (error) {
-      live.reason = `hud: ${messageOf(error)}`;
-      return undefined;
-    }
-  }
-  const hud = await loadHud();
-  Object.assign(live, {
-    layer: hud?.({ fetch: page, onChange, store: `${root}/threads.json`, websocket }),
-  });
-  const hudThreads = live.layer?.threads() ?? [];
-  for (const thread of hudThreads) {
-    counts.set(thread.id, thread.messages.length);
-  }
-  const served = live.layer ?? { fetch: page, websocket };
+  // hud checks the browser's Host and Origin at its door; behind it, this port takes hud's relay alone: its own Host,
+  // and no Origin but the door's
   const tcp = Bun.serve<string>({
     fetch: async (request, server) => {
-      const allowed = new Set([`127.0.0.1:${server.port}`, `localhost:${server.port}`]);
-      const origin = request.headers.get('origin');
-      return !allowed.has(String(request.headers.get('host'))) ||
-        (origin !== null && !allowed.has(origin.replace(/^http:\/\//u, '')))
-        ? fail(
+      const door = live.url.slice(0, -1);
+      const origin = request.headers.get('origin') ?? door;
+      return request.headers.get('host') === `127.0.0.1:${server.port}` &&
+        [door, door.replace('127.0.0.1', 'localhost')].includes(origin)
+        ? page(request, server)
+        : fail(
             'origin',
             `refused: Host ${request.headers.get('host')}, Origin ${origin}`,
             FORBIDDEN,
-          )
-        : served.fetch(request, server);
+          );
     },
     hostname: '127.0.0.1',
-    port: port ?? Number(SHOW_PORT ?? DEFAULT_PORT),
-    websocket: served.websocket,
+    port: 0,
+    websocket: {
+      message: () => {
+        // frames from the page carry nothing the daemon reads
+      },
+      open: (socket) => {
+        socket.subscribe(socket.data);
+        socket.send(JSON.stringify(stateOf(socket.data)));
+      },
+    },
   });
   live.tcp = tcp;
-  live.url = `http://127.0.0.1:${tcp.port}/`;
+  const inner = `http://127.0.0.1:${tcp.port}`;
+  // hud: its own process group, its stdin this process's life (hud.ts), its exit and what it said of it logged
+  const hud = Bun.spawn(
+    [
+      process.execPath,
+      `${DIR}/hud.ts`,
+      inner,
+      '--port',
+      String(port ?? SHOW_PORT ?? DEFAULT_PORT),
+      '--store',
+      `${root}/threads.json`,
+    ],
+    {
+      detached: true,
+      env: { ...Bun.env, SHOW_HUD: hudPath() },
+      stderr: 'pipe',
+      stdin: 'pipe',
+      stdout: 'pipe',
+    },
+  );
+  live.hud = hud.pid;
+  const ended = (async (): Promise<void> => {
+    const said = new Response(hud.stderr);
+    const [code, why] = await Promise.all([hud.exited, said.text()]);
+    live.gone = true;
+    log(`hud exit ${code} ${why}`.replaceAll(/\s+/gu, ' ').trim());
+  })();
 
   /**
   every signal and panic listener, kept so a stop can take them all off
@@ -973,16 +908,28 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     log(`exit ${reason}`);
     closeSync(lock);
   }
+  /**
+  hear no more of hud and let the last read of it finish, then end it by its process group, unless it is what ended
+  */
+  async function endHud(): Promise<void> {
+    live.watch?.close();
+    // settled, not awaited: a read of a hud that died has failed
+    await Promise.allSettled([live.synced]);
+    if (!live.gone) {
+      process.kill(-hud.pid, 'SIGTERM');
+    }
+    await ended;
+  }
   async function stop(reason: string): Promise<void> {
     if (live.stage === 'stopping') {
       return;
     }
     live.stage = 'stopping';
     wake();
-    // stop accepting, let in-flight requests finish inside the budget, then close every socket, hud's too
+    // stop accepting, let in-flight requests finish inside the budget, then close every socket and end hud
     const accepting = tcp.stop();
     await drain(Date.now() + BUDGET_MS);
-    await Promise.all([accepting, tcp.stop(true), unix.stop(true)]);
+    await Promise.all([accepting, tcp.stop(true), unix.stop(true), endHud()]);
     release(reason);
   }
   for (const signal of SIGNALS) {
@@ -1000,9 +947,34 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   for (const [event, listener] of listeners) {
     process.on(event, listener);
   }
-  live.stage = live.layer ? 'ready' : 'degraded';
-  log(`${live.stage} ${live.url}${live.reason === '' ? '' : ` ${live.reason}`}`);
-  return { stop, url: live.url };
+  // hud's one line on stdout opens with the URL it serves; a hud that ends without it never started
+  const reader = hud.stdout.getReader();
+  const { value } = await reader.read();
+  reader.releaseLock();
+  const decoder = new TextDecoder();
+  Object.assign(live, { url: decoder.decode(value).split(' ', 1).join('') });
+  if (live.url === '') {
+    await ended;
+    await stop('hud');
+    throw new FailError('hud', `no hud from ${hudPath()}: see ${logFile}`);
+  }
+  await sync();
+  live.watch = new WebSocket(new URL(routes.watch, live.url.replace('http', 'ws')));
+  live.watch.addEventListener('message', () => {
+    void sync();
+  });
+  // a hud that dies under a running daemon ends it, loudly: launchd starts both again
+  void (async (): Promise<void> => {
+    await ended;
+    if (live.stage === 'stopping') {
+      return;
+    }
+    process.exitCode = 1;
+    await stop('hud');
+  })();
+  live.stage = 'ready';
+  log(`ready ${live.url} hud ${hud.pid} behind ${inner}`);
+  return { inner, stop, url: live.url };
 }
 
 export { serve };

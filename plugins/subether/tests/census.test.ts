@@ -103,11 +103,13 @@ const engine = (
   on('session.detach', ($, e) => ({ clientId: e.clientId }));
   on('session.end', ($, e) => ({ sessionId: e.sessionId }));
   on('session.id', () => ({ value: 's1' }));
+  on('session.load', () => ({ skip: 'no' }));
   on('session.measure', ($, e) => ({ changed: e.changed }));
   on('session.model', () => ({ value: 'm' }));
   on('session.receive', ($, e) => ({ text: e.text }));
   on('session.send', () => ({ isDelivered: true }));
   on('session.start', ($, e) => ({ cwd: e.cwd }));
+  on('session.state', ($, e) => ({ status: e.status }));
   on('session.stop', ($, e) => ({ isTurnRunning: e.isTurnRunning }));
   on('skill.prompt', ($, e) => ({ text: e.text }));
   on('tool.call', async () => {
@@ -177,6 +179,18 @@ test("an agent's report is its end, passed on unchanged", async ($, on) => {
   expect(emits).toEqual([{ ...base('agent.end'), agent: 'a1', report: 't', status: 'failed' }]);
 });
 
+test("an agent's report carries where it was copied to", async ($, on) => {
+  const { emits } = engine(on);
+  await $.agent.report(
+    fixture<AgentReportInput>(
+      '{"agentId":"a1","copiedTo":["/r"],"status":"completed","subagentType":"Explore","text":"t"}',
+    ),
+  );
+  expect(emits).toEqual([
+    { ...base('agent.end'), agent: 'a1', copiedTo: ['/r'], report: 't', status: 'completed' },
+  ]);
+});
+
 test("a loop's turns are emitted, the main conversation's with no agent", async ($, on) => {
   const { emits } = engine(on);
   expect(await $.turn.start(fixture<TurnStartInput>('{"text":"hi","turnId":"t1"}'))).toEqual({
@@ -231,6 +245,38 @@ const TURN = [
   { ...base('turn.complete'), reason: 'answer', turn: 't1' },
 ] as const;
 
+test("the engine's word on the session is its state, what it waits on beside", async ($, on) => {
+  const { emits } = engine(on);
+  await $.turn.start(START);
+  await $.session.state({ status: 'idle' });
+  await $.session.state({ status: 'waiting', waitingFor: 'permission prompt' });
+  await $.turn.complete(COMPLETE);
+  expect(emits).toEqual([
+    TURN[0],
+    { ...base('state'), status: 'idle' },
+    { ...base('state'), status: 'waiting', waiting: 'permission prompt' },
+    TURN[1],
+  ]);
+});
+
+// a test answers only a refusal: `{ id }` is core's alone, so the `bound` an accepted load carries is not testable
+test('a conversation bound anew is a load: the id and count of rows asked for, why it stayed', async ($, on) => {
+  const { emits } = engine(on);
+  const rows = '[{"role":"user","text":"m","toolUses":[]}]';
+  await $.turn.start(START);
+  await $.session.load(fixture('{"id":"s0"}'));
+  await $.session.load(fixture(`{"id":"s0","messages":${rows}}`));
+  await $.session.load(fixture('{"messages":[]}'));
+  await $.turn.complete(COMPLETE);
+  expect(emits).toEqual([
+    TURN[0],
+    { ...base('load'), id: 's0', skip: 'no' },
+    { ...base('load'), id: 's0', messages: 1, skip: 'no' },
+    { ...base('load'), messages: 0, skip: 'no' },
+    TURN[1],
+  ]);
+});
+
 test("a turn's tool call is its start and end by target, a permission request mid-call its ask", async ($, on) => {
   const { emits } = engine(on, {
     gate: async () => $.classic.PermissionRequest(fixture('{"tool_input":{},"tool_name":"Read"}')),
@@ -279,6 +325,35 @@ test('a usage reading is emitted when it changed, a compaction and its end each 
     { ...base('usage'), limits: JSON.parse(LIMITS), tokens: 1, usd: 1, window: 1 },
     { ...base('compact'), trigger: 'auto' },
     { ...base('compact.end'), after: 1, before: 2 },
+    TURN[1],
+  ]);
+});
+
+/**
+a usage reading whose prompt cache is `cache`
+*/
+const cached = (cache: string): SessionMeasureInput =>
+  fixture(`{"changed":["promptCache"],"context":{"tokens":1,"window":1},"promptCache":${cache}}`);
+
+test("a prompt cache's move alone is a usage reading, carrying the cache as the screen reads it", async ($, on) => {
+  const { emits } = engine(on);
+  await $.turn.start(START);
+  await $.session.measure(cached('{"isWarm":true,"ttl":"5m"}'));
+  await $.session.measure(
+    cached(
+      '{"expiresAt":1,"isWarm":false,"lastMissCauses":["unknown"],"recacheTokens":2,"ttl":"1h"}',
+    ),
+  );
+  await $.turn.complete(COMPLETE);
+  expect(emits).toEqual([
+    TURN[0],
+    { ...base('usage'), cache: { ttl: '5m', warm: true }, tokens: 1, window: 1 },
+    {
+      ...base('usage'),
+      cache: { expires: 1, misses: ['unknown'], recache: 2, ttl: '1h', warm: false },
+      tokens: 1,
+      window: 1,
+    },
     TURN[1],
   ]);
 });

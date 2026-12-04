@@ -28,6 +28,6 @@ The last action of the turn; write nothing after it.
 bun "${CLAUDE_SKILL_DIR}/session.ts"
 ```
 
-`▸ ending <id>` means the close is underway: a background job is removed from the sessions list with `claude rm`, which also stops it, as ctrl+x twice does there, and keeps the conversation, an interactive CLI interrupted, and the exit archives the transcript (verified 2026-11-23 · both, each by a probe session). Any other line is a fallback to relay as it stands: the session is still open.
+`▸ ending <id>` means the close is underway: a background job is removed from the sessions list with `claude rm`, which also stops it, as ctrl+x twice does there, and keeps the conversation, an interactive CLI interrupted, and the exit archives the transcript ⁅verified 2026-11-23 · both, each by a probe session⁆. Any other line is a fallback to relay as it stands: the session is still open.
 
 A message from him before the close lands wins: the ending is cancelled unless he repeats it.

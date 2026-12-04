@@ -16,8 +16,7 @@ const a = typeof args === 'string' ? { target: args.trim() } : (args ?? {});
 const arr = (items) => ({ items, type: 'array' });
 const bool = { type: 'boolean' };
 const obj = (properties) => ({ properties, required: Object.keys(properties), type: 'object' });
-const run = (phase, label, prompt, schema) =>
-  agent(prompt, { label, model: 'opus', phase, schema });
+const run = (phase, label, prompt, schema, x) => agent(prompt, { label, phase, schema, ...x });
 const str = { type: 'string' };
 const DIMENSIONS = [
   'correctness: wrong results, unhandled errors, edge cases, races, crash and restart, silent no-op paths',
@@ -91,6 +90,7 @@ for (const f of a.fix === false ? [] : findings.filter((f) => f.verdict === 'CON
     `fix ${key(f)}`,
     `${SCOPE}\n\nFix this confirmed finding at its cause, minimally: ${key(f)}: ${f.claim}\nScenario: ${f.scenario}\nEvidence: ${f.evidence}\nAdd a test that fails without the fix where the repo has a suite, run the affected tests, and leave unrelated files alone. If the defect lies outside the work under review, change nothing and set fixed false.`,
     obj({ fixed: bool, summary: str }),
+    { model: 'fable' },
   );
   f.fixed = !!r?.fixed;
   if (f.fixed) fixed.push(`${key(f)}: ${r.summary}`);
@@ -103,6 +103,7 @@ const gate = inv.gate
       'gate',
       `In ${inv.root}, run \`${inv.gate}\` once and report whether it passed and the tail of its output. Change nothing.`,
       obj({ command: str, passed: bool, tail: str }),
+      { model: 'sonnet' },
     )
   : null;
 if (!gate) log('no gate resolved or the gate agent failed: verdict is NO-GO');

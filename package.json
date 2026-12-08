@@ -36,7 +36,6 @@
     "@xterm/headless": "6.0.0",
     "oxlint": "1.91.0",
     "oxlint-tsgolint": "7.0.2006",
-    "tsrs": "0.22.0-ts7.1.0-beta",
     "typescript": "7.0.2"
   }
 }

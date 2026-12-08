@@ -1,5 +1,0 @@
-{
-  "name": "monitor",
-  "version": "1.0.0",
-  "description": "Machine monitor that broadcasts a shared flag-file state to every interactive session as a notification."
-}

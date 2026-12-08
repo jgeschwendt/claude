@@ -7,8 +7,8 @@
   "plugins": [
     {
       "name": "monitor",
-      "source": "./skills/monitor",
-      "description": "Machine monitor that broadcasts a shared flag-file state to every interactive session as a notification."
+      "source": "./plugins/monitor",
+      "description": "/afk and its broadcast: a monitor that tells every interactive session when the owner steps away or returns."
     },
     {
       "name": "subether",

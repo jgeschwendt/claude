@@ -1,0 +1,6 @@
+{
+  "author": { "name": "jgeschwendt" },
+  "description": "/afk and its broadcast: a monitor that tells every interactive session when the owner steps away or returns.",
+  "name": "monitor",
+  "version": "1.0.0"
+}

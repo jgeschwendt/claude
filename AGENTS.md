@@ -29,7 +29,7 @@ invariants:
 
 - `main` carries one commit a day, subject exactly `sync: MM/DD/YY`, amended as the day goes and published with a lease on the commit it replaces, `git push --force-with-lease=main:<published sha> origin main` (the only force-push subether's guard passes; the owner's account bypasses the `main` ruleset); other branches name commits freely and fold into the day's sync when they land. hk's `commit-msg` hook rejects any other subject on `main`; `hk install --mise` once per clone arms it, with `bun install` for the pre-commit steps. A merged PR or a refused force-push never leaves a second commit on the day: fold it into the sync, and when the lease push is refused, hand the owner the line instead of publishing a commit beside it.
 - Work happens in the `main` checkout itself: no worktree, no feature branch, for a session or for an agent it dispatches. ⁅since 2026-11-19 · "keep everything in main here, no worktrees are needed for this project"⁆
-- The marketplace is installed once per machine: `claude plugin marketplace add ~/.grove/code/jgeschwendt/claude/main`, then `claude plugin install subether@jgeschwendt` (at cutover; until then the live `settings.json` loads `main/plugins/subether` through `env.CLAUDE_CODE_PLUGIN_DIRS`). A relative-path plugin of a local-path marketplace loads in place (Claude Code 2.1.318 docs), so a change is live at the next session or `/reload-plugins` with no `version` bump — verify `installPath` at cutover; `claude plugin validate plugins/subether --strict` and `claude plugin test plugins/subether` check it.
+- The marketplace is installed once per machine: `claude plugin marketplace add ~/.grove/code/jgeschwendt/claude/main`, then `claude plugin install subether@jgeschwendt` (at cutover; until then the live `settings.json` loads `main/plugins/subether` through `env.CLAUDE_CODE_PLUGIN_DIRS`). A relative-path plugin of a local-path marketplace loads in place (the plugins-loading docs ⁅verified 2026-12-08⁆), so a change is live at the next session or `/reload-plugins` with no `version` bump — verify `installPath` at cutover; `claude plugin validate plugins/subether --strict` and `claude plugin test plugins/subether` check it.
 - A new rule, skill, workflow or user file reaches `~/.claude` only after `mise run link`.
 - Runtime but load-bearing, in `~/.claude` rather than the repo: `plans/` is what `/execute-plan` runs (newest file wins); `briefs/` holds write-ups that brief a future session, never executed; `research/` holds the `/gigaresearch` workspaces, one directory per question, resumed by slug.
 
@@ -40,9 +40,9 @@ invariants:
 
 ## Map
 
-| node | kind      | purpose                                                                                                                                                                            | unfold                                         |
-| ---- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| docs | container | index.html, the harness design page; subether.html, the mod's: four figures, three d3 charts (hook graph, atoms, call machine); the live data views are bifrost's /system/portals. | `stele unfold docs` · or read `docs/AGENTS.md` |
+| node | kind      | purpose                                                                                                                                                                                   | unfold                                         |
+| ---- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| docs | container | index.html, the harness design page; subether.html, the mod's: two in-page figures, three d3 charts (hook graph, atoms, call machine); the live data views are bifrost's /system/portals. | `stele unfold docs` · or read `docs/AGENTS.md` |
 
 ## Indexes
 

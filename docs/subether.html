@@ -88,6 +88,22 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
 .chart-table { overflow-x: auto; }
 .chart-table td { font-family: var(--ui-font-mono); font-size: 12px; vertical-align: top; }
 .chart-table td:last-child { font-family: var(--ui-font-sans); min-width: 16rem; }
+/* the static figures: one session's events, where the mod draws */
+.se-fig { margin: var(--ui-space-5) 0 0; overflow-x: auto; }
+.se-rail { display: grid; gap: var(--ui-space-3); grid-template-columns: repeat(6, minmax(9rem, 1fr)); list-style: none; margin: 0; min-width: 58rem; padding: 0; }
+.se-box, .se-region { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: var(--ui-radius-lg); display: flex; flex-direction: column; gap: var(--ui-space-1); padding: var(--ui-space-3); }
+.se-box code, .se-region code { color: var(--ui-fg); font: 13px var(--ui-font-mono); }
+.se-does { color: var(--ui-fg-muted); font: 12px/1.4 var(--ui-font-sans); }
+.se-does code { color: inherit; font-size: 12px; }
+.se-when { color: var(--ui-fg-muted); font: 12px var(--ui-font-sans); letter-spacing: var(--ui-tracking-caps); text-transform: uppercase; }
+.se-accent { background: var(--ui-accent); border-color: var(--ui-accent); }
+.se-accent code, .se-accent .se-does, .se-accent .se-when { color: var(--ui-accent-fg); }
+.se-screen { border: 1px solid var(--ui-border-strong); border-radius: var(--ui-radius-lg); display: grid; gap: var(--ui-space-2); grid-template-areas: "transcript pane" "band band" "prompt prompt" "hint hint"; grid-template-columns: 3fr 2fr; min-width: 40rem; padding: var(--ui-space-3); }
+.se-transcript { background: none; grid-area: transcript; min-height: 10rem; }
+.se-pane { grid-area: pane; }
+.se-band { background: none; border-style: dashed; flex-direction: row; flex-wrap: wrap; gap: var(--ui-space-3); grid-area: band; }
+.se-prompt { background: none; border-color: var(--ui-border-strong); flex-direction: row; gap: var(--ui-space-3); grid-area: prompt; }
+.se-hint { flex-direction: row; flex-wrap: wrap; gap: var(--ui-space-3); grid-area: hint; justify-self: start; }
 </style>
 </head>
 <body data-page="subether">
@@ -122,14 +138,14 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
 
 <header class="stack">
   <p class="eyebrow">the harness's Claude Code mod</p>
-  <p class="lead docs-lead"><code class="code">subether</code> is the from-scratch successor of
-    <code class="code">perpetual</code>, built on native mod events: the gauge row under the prompt,
-    the recall seed and its pane, the Bash and <code class="code">.yml</code> guards, the daily tool log and the session-end take are live; the
-    shift band is to come. Its contract is
+  <p class="lead docs-lead"><code class="code">subether</code> is built on native mod events: the gauge row
+    under the prompt, the recall seed and its pane, the Bash and <code class="code">.yml</code> guards, the
+    agent brief, the daily tool log and the session-end take. The shift band is planned. Its
+    contract is
     <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/README.md">plugins/subether/README.md</a>;
-    this page is the design and what is open.</p>
+    its gate is the repo's (<a class="link" href="index.html#gate">index.html#gate</a>).</p>
   <nav class="row docs-toc" aria-label="sections">
-    <a class="pill" href="#why">why</a>
+    <a class="pill" href="#native">native</a>
     <a class="pill" href="#install">install</a>
     <a class="pill" href="#events">events</a>
     <a class="pill" href="#gauge">gauge</a>
@@ -137,62 +153,47 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
     <a class="pill" href="#guards">guards</a>
     <a class="pill" href="#log">log</a>
     <a class="pill" href="#state">state</a>
-    <a class="pill" href="#gate">gate</a>
     <a class="pill" href="#plan">plan</a>
   </nav>
 </header>
 
-<section class="docs-section" id="why" data-component="why">
+<section class="docs-section" id="native" data-component="native">
   <header>
-    <h2 class="h2">Why a rewrite</h2>
-    <p class="docs-note">perpetual ran settings hooks from inside a mod; subether uses the events a
-      mod is built on.</p>
+    <h2 class="h2">Native events</h2>
+    <p class="docs-note">Every hook is on a native event, none on <code class="code">classic.*</code>.</p>
   </header>
   <p>A <a class="link" href="https://code.claude.com/docs/en/plugins/mods/overview">mod</a> is a
     plugin whose TypeScript handlers run inside Claude Code on its own events — a tool call, a
-    submitted prompt, a part of the interface being drawn — and can watch, change or answer them.
-    perpetual hung its work on the <code class="code">classic.*</code> events, the settings-hook
-    events relayed to a mod, and returned <code class="code">additionalContext</code> the way a
-    command hook does. Where Claude Code's built-in guard loads (managed settings, or a Team or
-    Enterprise login), an installed mod's <code class="code">classic.*</code> hooks never run, so
-    that design goes dark exactly where it is most needed.</p>
+    submitted prompt, a part of the interface being drawn — and can watch, change or answer them. The
+    <code class="code">classic.*</code> events relay the settings hooks to a mod, and where Claude Code's
+    built-in guard loads, an installed mod's hooks on them never run (the mods docs' events page)
+    ⁅verified 2026-12-08⁆; so subether hooks none of them.</p>
   <ul class="stack claims" role="list">
-    <li><strong>native first</strong> — every hook is on a native event.</li>
     <li><strong>the stand-in</strong> — no native event injects at session start, so the first
       <code class="code">prompt.submit</code> attaches its <code class="code">context</code> block
       instead (<a class="link" href="#pane">pane</a>).</li>
-    <li><strong>dropped</strong> — the <code class="code">classic.SessionStart</code>,
-      <code class="code">UserPromptSubmit</code>, <code class="code">Stop</code> and
-      <code class="code">SessionEnd</code> shims; <code class="code">additionalContext</code>
-      replies; module-level mutable state, now <code class="code">$.state</code> atoms
-      (<a class="link" href="#state">state</a>); and the Rust <code class="code">statusline</code>
-      crate, folded into the gauge and retired 2026-11-05.</li>
   </ul>
 </section>
 
 <section class="docs-section" id="install" data-component="install">
   <header>
     <h2 class="h2">Install</h2>
-    <p class="docs-note">Loaded from the worktree until cutover; installed from the repo's
+    <p class="docs-note">Loaded in place from the checkout until cutover; installed from the repo's
       marketplace after.</p>
   </header>
   <ul class="stack claims" role="list">
-    <li><strong>today</strong> — the live <code class="code">settings.json</code> sets
-      <code class="code">env.CLAUDE_CODE_PLUGIN_DIRS</code> to the
-      <code class="code">perpetual/rewrite</code> worktree's <code class="code">plugins/subether</code>,
-      which loads in place as <code class="code">--plugin-dir</code> does, so an edit reaches the
+    <li><strong>now</strong> — <code class="code">user/settings.json</code> lists
+      <code class="code">plugins/subether</code> in <code class="code">env.CLAUDE_CODE_PLUGIN_DIRS</code>,
+      which loads it in place as <code class="code">--plugin-dir</code> does, so an edit reaches the
       next session or <code class="code">/reload-plugins</code> with no version bump.</li>
     <li><strong>at cutover</strong> — <code class="code">claude plugin install
       subether@jgeschwendt</code> from the marketplace
       (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.claude-plugin/marketplace.json">.claude-plugin/marketplace.json</a>),
       then the <code class="code">CLAUDE_CODE_PLUGIN_DIRS</code> entry is dropped. A relative-path plugin
-      of a marketplace added from a local path loads in place too (Claude Code 2.1.318 docs), so no
+      of a marketplace added from a local path loads in place too (the plugins-loading docs)
+      ⁅verified 2026-12-08⁆, so no
       <code class="code">version</code> bump per change; check its <code class="code">installPath</code>
       then.</li>
-    <li><strong>perpetual is gone</strong> — uninstalled 2026-11-06 (owner: "make sure we are no
-      longer running perpetual too, remove the plugin definition to be safe"): its
-      <code class="code">enabledPlugins</code> row and cache removed. Until chunk 8 lands there is no
-      shift band.</li>
   </ul>
   <pre class="snippet">claude plugin validate plugins/subether --strict
 claude plugin test plugins/subether</pre>
@@ -203,39 +204,25 @@ claude plugin test plugins/subether</pre>
     <h2 class="h2">Events</h2>
     <p class="docs-note">What
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/register.tsx">plugins/subether/hooks/register.tsx</a>
-      wires; a planned row is not wired until its chunk lands. Session events go to agent-tap's own plugin.</p>
+      wires: every registration is in the hook graph, its table behind the toggle. Session events go to
+      agent-tap's own plugin.</p>
   </header>
-  <figure class="figure"><img class="figure-light" src="figures/session-events.png" alt="Six stations on one rail, left to right: session.start, the first prompt.submit, each prompt.submit, tool.call (highlighted), session.measure and session.end; under each, what subether does there." /><img class="figure-dark" src="figures/session-events-dark.png" alt="" aria-hidden="true" loading="lazy" /><figcaption>One session, event by event: every native event a session raises and what subether does at each. Source: Claude Design canvas <a href="https://claude.ai/artifact/MTz8JkYYiUUbNG7svL9sPS">claude figures</a>, board session-events.</figcaption></figure>
+  <figure class="figure se-fig">
+    <ol class="se-rail">
+      <li class="se-box"><span class="se-when">① at start</span><code>session.start</code><span class="se-does">the gauge's first reading and 15 s poll; the pane opens</span></li>
+      <li class="se-box"><span class="se-when">② first prompt</span><code>prompt.submit</code><span class="se-does"><code>sandman recall</code> → one context block</span></li>
+      <li class="se-box"><span class="se-when">③ each typed prompt</span><code>prompt.submit</code><span class="se-does">a <code>prompt</code> line in the tool log</span></li>
+      <li class="se-box se-accent"><span class="se-when">④ each tool call</span><code>tool.call</code><span class="se-does">log → guard → tool</span></li>
+      <li class="se-box"><span class="se-when">⑤ each reading</span><code>session.measure</code><span class="se-does">the gauge; the window → <code>window.json</code></span></li>
+      <li class="se-box"><span class="se-when">⑥ at end</span><code>session.end</code><span class="se-does"><code>sandman take</code> on every reason</span></li>
+    </ol>
+    <figcaption>One session, event by event: the native events subether acts on and what it does at each. A
+      failure inside one is a dim log line, never a stalled session.</figcaption>
+  </figure>
   <figure class="figure">
     <div class="chart" id="hook-graph"><noscript><p class="docs-note">The hook graph needs JavaScript; its data is <a class="link" href="data/hooks.json">docs/data/hooks.json</a>.</p></noscript></div>
     <figcaption>The hook graph: every registration in register.tsx, what it reads and writes, and where its effects land. Data: <a href="data/hooks.json">docs/data/hooks.json</a>, checked by the gate.</figcaption>
   </figure>
-  <div class="table-wrap">
-  <table data-table>
-    <thead>
-      <tr><th>event</th><th>matcher</th><th>does</th><th>status</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><code class="code">agent.spawn</code></td><td><code class="code">fork: false</code></td><td>append the house rules to a new agent's prompt</td><td>live</td></tr>
-      <tr><td><code class="code">command.run</code></td><td><code class="code">subether</code></td><td>open the recall pane</td><td>live</td></tr>
-      <tr><td rowspan="3"><code class="code">prompt.submit</code></td><td rowspan="2">—</td><td>first prompt with an ask under each session id: the <code class="code">sandman recall</code> seed, which writes the start mark, as one capped <code class="code">context</code> block</td><td>live</td></tr>
-      <tr><td>the other first-prompt source, <code class="code">sandman report --hook</code></td><td>chunk 7</td></tr>
-      <tr><td><code class="code">composer</code></td><td>a <code class="code">prompt</code> line in the <a class="link" href="#log">tool log</a>, unjudged and unawaited</td><td>live</td></tr>
-      <tr><td><code class="code">session.end</code></td><td>—</td><td><code class="code">sandman take</code> on every reason under the 1.5 s bound (the binary decides and records the end in sandman's ledger)</td><td>live</td></tr>
-      <tr><td><code class="code">session.measure</code></td><td>—</td><td>the gauge reading; the five-hour window → <code class="code">window.json</code></td><td>live</td></tr>
-      <tr><td rowspan="2"><code class="code">session.start</code></td><td>—</td><td>the gauge's first reading and 15 s poll; later the band's commands and timer</td><td>live · chunk 8</td></tr>
-      <tr><td><code class="code">isInteractive</code></td><td>open the pane unasked, register <code class="code">/subether</code></td><td>live</td></tr>
-      <tr><td rowspan="4"><code class="code">tool.call</code></td><td>—</td><td>the daily tool log; outermost</td><td>live</td></tr>
-      <tr><td><code class="code">Bash</code></td><td>the Bash guard</td><td>live</td></tr>
-      <tr><td><code class="code">Edit</code>, <code class="code">Write</code></td><td>deny a <code class="code">.yml</code> path</td><td>live</td></tr>
-      <tr><td><code class="code">/^(?:Bash|mcp__sandman__recall)$/u</code></td><td>keep each recall the agent pulls for the pane</td><td>live</td></tr>
-      <tr><td><code class="code">turn.step</code></td><td>—</td><td>the gauge's effort flag</td><td>live</td></tr>
-      <tr><td rowspan="3"><code class="code">ui.render</code></td><td><code class="code">PromptHint</code></td><td>the gauge row</td><td>live</td></tr>
-      <tr><td><code class="code">Pane</code></td><td>the recall pane's body</td><td>live</td></tr>
-      <tr><td><code class="code">AbovePrompt</code></td><td>the shift row</td><td>chunk 8</td></tr>
-    </tbody>
-  </table>
-  </div>
   <p class="docs-note">Every binary runs from <code class="code">~/.local/bin</code> and never
     raises: a failure is one dim log line
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/sandman.ts">plugins/subether/hooks/sandman.ts</a>).</p>
@@ -278,7 +265,17 @@ claude plugin test plugins/subether</pre>
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/pane.tsx">plugins/subether/hooks/pane.tsx</a>
       draws.</p>
   </header>
-  <figure class="figure"><img class="figure-light" src="figures/where-it-draws.png" alt="A session's screen with the transcript on the left, the subether pane docked right, an empty band above the prompt and the gauge row under it (highlighted), each region led out to the registration that draws or fills it." /><img class="figure-dark" src="figures/where-it-draws-dark.png" alt="" aria-hidden="true" loading="lazy" /><figcaption>Where it draws: the pane, its rows, the band and the gauge row, each with the registration behind it. Source: Claude Design canvas <a href="https://claude.ai/artifact/MTz8JkYYiUUbNG7svL9sPS">claude figures</a>, board where-it-draws.</figcaption></figure>
+  <figure class="figure se-fig">
+    <div class="se-screen">
+      <div class="se-region se-transcript"><span class="se-when">transcript</span><span class="se-does">the engine's</span></div>
+      <div class="se-region se-pane"><span class="se-when">pane</span><code>ui.render Pane</code><span class="se-does"><code>pane.tsx</code> draws; <code>context.ts</code> fills the rows on <code>prompt.submit</code> and <code>tool.call</code></span></div>
+      <div class="se-region se-band"><span class="se-when">band · planned</span><code>ui.render AbovePrompt</code><span class="se-does">the shift row, chunk 8</span></div>
+      <div class="se-region se-prompt"><span class="se-when">prompt</span><span class="se-does">the engine's</span></div>
+      <div class="se-region se-accent se-hint"><span class="se-when">gauge row</span><code>ui.render PromptHint</code><span class="se-does"><code>gauge.tsx</code>, the engine's hint beneath</span></div>
+    </div>
+    <figcaption>Where it draws: each region of the session's screen and the registration that draws it; the
+      transcript and the prompt stay the engine's.</figcaption>
+  </figure>
   <ul class="stack claims" role="list">
     <li><strong>the seed</strong> — the first <code class="code">prompt.submit</code> under each session id
       that carries an ask and is not <code class="code">isMeta</code> — its <code class="code">origin.kind</code>
@@ -316,10 +313,8 @@ claude plugin test plugins/subether</pre>
   <header>
     <h2 class="h2">Guards</h2>
     <p class="docs-note">The house rules on <code class="code">tool.call</code>:
-      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/guard.ts">plugins/subether/hooks/guard.ts</a>,
-      perpetual 0.2.12's tokenizer and judges ported to typed TypeScript, logic unchanged.</p>
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/guard.ts">plugins/subether/hooks/guard.ts</a>.</p>
   </header>
-  <figure class="figure"><img class="figure-light" src="figures/tool-call.png" alt="A tool call left to right through tool.call, log and guard (highlighted) to the tool and back; a denied call loops from the guard straight back to the log, the log writes tools/&lt;day&gt;.jsonl, the guard writes a guard event to the trail, and tool.check shadows the step before the tool." /><img class="figure-dark" src="figures/tool-call-dark.png" alt="" aria-hidden="true" loading="lazy" /><figcaption>A tool call: logged first, then guarded; a denied call never reaches the tool. Source: Claude Design canvas <a href="https://claude.ai/artifact/MTz8JkYYiUUbNG7svL9sPS">claude figures</a>, board tool-call.</figcaption></figure>
   <ul class="stack claims" role="list">
     <li><strong>denied</strong> — <code class="code">pkill -f</code>, tree discards, <code class="code">git
       reset --hard</code>, force pushes (a lease naming the sha it replaces,
@@ -331,8 +326,7 @@ claude plugin test plugins/subether</pre>
       backtick, <code class="code">sh -c</code>, <code class="code">eval</code> string and
       <code class="code">find -exec</code> a command of its own; argv read past assignments, keywords and
       wrappers (<code class="code">sudo</code>, <code class="code">env</code>, <code class="code">mise
-      x</code>, …). Quoted text never trips it; quoting never hides a command. Against perpetual 0.2.12,
-      274 table rows and 300,000 fuzzed lines differ in no outcome.</li>
+      x</code>, …). Quoted text never trips it; quoting never hides a command.</li>
     <li><strong>fail closed</strong> — a command nested past 16 levels or 64 groups, or one it cannot
       read, is denied as unreadable; a hook that throws or times out before passing the call on denies
       it through its <code class="code">.catch</code>.</li>
@@ -347,6 +341,10 @@ claude plugin test plugins/subether</pre>
     <div class="chart" id="call-machine"><noscript><p class="docs-note">This chart needs JavaScript; its data is <a class="link" href="data/call.json">docs/data/call.json</a>.</p></noscript></div>
     <figcaption>One tool call as a state machine: requested, guarded (Bash, Edit, Write), checked, asked, running, and where it ends — done, failed or denied, each writing its call line. Data: <a href="data/call.json">docs/data/call.json</a>, its writes held to the hook graph's effects, checked by the gate.</figcaption>
   </figure>
+  <p class="docs-note">The brief
+    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/brief.ts">plugins/subether/hooks/brief.ts</a>):
+    an <code class="code">agent.spawn</code> that is not a fork gets the house rules subagents broke most
+    appended to its prompt, once; a fork, a resume and a failed brief pass as they came.</p>
 </section>
 
 <section class="docs-section" id="log" data-component="log">
@@ -367,8 +365,7 @@ claude plugin test plugins/subether</pre>
       <code class="code">prompt</code>: a prompt typed at the composer, unjudged: when, session, head
       (the first 120 characters, newlines as spaces); none for a meta prompt, a slash command, a dropped
       prompt, one over 400 characters, a <code class="code">#&nbsp;</code> brief or a
-      <code class="code">--bg</code> session's opening brief. The line judge reads both kinds in its
-      pass at the end.</li>
+      <code class="code">--bg</code> session's opening brief.</li>
     <li><strong>the cut</strong> — every string argument cut at 2,000 characters with
       <code class="code">…[cut &lt;n&gt; chars]</code>. Never result content.</li>
     <li><strong>how</strong> — appended after the call settles through <code class="code">cat
@@ -385,7 +382,6 @@ claude plugin test plugins/subether</pre>
       <code class="code">$.state</code> atom under <code class="code">subether</code>, typed in
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/types/index.d.ts">plugins/subether/types/index.d.ts</a>.</p>
   </header>
-  <figure class="figure"><img class="figure-light" src="figures/what-it-writes.png" alt="The mod in the centre with arrows out to $.state (highlighted, its atoms listed), window.json, the daily tool log, the sandman trail, the model and the person, and arrows in from sandman recall and the judges." /><img class="figure-dark" src="figures/what-it-writes-dark.png" alt="" aria-hidden="true" loading="lazy" /><figcaption>What it writes: every sink and source; the files outlive the session, $.state does not. Source: Claude Design canvas <a href="https://claude.ai/artifact/MTz8JkYYiUUbNG7svL9sPS">claude figures</a>, board what-it-writes.</figcaption></figure>
   <ul class="stack claims" role="list">
     <li><strong>in use</strong> — <code class="code">effort</code> (the gauge's flag),
       <code class="code">gauge</code> (the last usage reading), <code class="code">opened</code>
@@ -405,72 +401,31 @@ claude plugin test plugins/subether</pre>
   </figure>
 </section>
 
-<section class="docs-section" id="gate" data-component="gate">
-  <header>
-    <h2 class="h2">Gate</h2>
-    <p class="docs-note">One gate, run locally by hk and remotely by CI.</p>
-  </header>
-  <p><code class="code">bun run test</code>
-    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/test.ts">scripts/test.ts</a>)
-    runs every step at once — the chart data against the source
-    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/charts.ts">scripts/charts.ts</a>:
-    the hooks, atoms and the call machine's writes), fmt check,
-    oxlint, tsc at the root and in the mod, the unit tests,
-    <code class="code">claude plugin validate</code> and
-    <code class="code">claude plugin test</code> — and prints a step's output only when it fails.</p>
-  <ul class="stack claims" role="list">
-    <li><strong>hk</strong>
-      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/hk.pkl">hk.pkl</a>) —
-      pre-commit checks fmt and oxlint, check-only; pre-push runs <code class="code">bun run
-      test</code>, then <code class="code">stele check</code> and <code class="code">stele emit
-      --check</code>.</li>
-    <li><strong>CI</strong>
-      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.github/workflows/ci.yaml">.github/workflows/ci.yaml</a>)
-      — the <code class="code">check</code> job, the required check: the claude CLI pinned,
-      <code class="code">bun run test</code>, then the stele gate; never
-      <code class="code">stele build</code>, the lock's sole writer.</li>
-  </ul>
-</section>
-
 <section class="docs-section" id="plan" data-component="plan">
   <header>
     <h2 class="h2">Plan</h2>
   </header>
-  <h3 class="h3">Chunks</h3>
+  <h3 class="h3">Next</h3>
   <p class="docs-note">The only plan, in order; each chunk is one branch state the owner reads before
-    the next starts (owner, 2026-11-05: "i want smaller chunks of work"). A landing that changes it
-    edits it here.</p>
+    the next starts. A landing that changes it edits it here.</p>
   <ol class="stack" id="next">
-    <li>✔ 2026-11-05 <strong>Scaffold</strong>: 0.5.0, every event a pass-through stub, a test
-      each.</li>
-    <li>✔ 2026-11-05 <strong>Gauge</strong> (owner: "lets fold it in now"; "drop the cargo statusline
-      and switch over to the mod now"): the Rust statusline folded into the mod, the crate and
-      <code class="code">statusLine</code> retired; moved under the prompt 2026-11-06 (owner: "docs show
-      it can be rendered below like before").</li>
-    <li>✔ 2026-11-05 <strong>Tooling</strong> (owner: "do this but parallel where possible"): the
-      <a class="link" href="#gate">gate</a>.</li>
-    <li>✔ 2026-11-06 <strong>Context stand-in and pane</strong> (owner: "lets use this standin and
-      add the right panel, have it show a message that gets injected. we start here"); rows collapsed by
-      default.</li>
-    <li>✔ 2026-11-06 <strong>Guard and tool log</strong> (owner: "lets do the next bit the tool calls
-      … i also want every tool call logged to a file, one log per day").</li>
-    <li><strong>Sandman</strong>: ✔ 2026-11-06 <code class="code">session.end</code> →
-      <code class="code">sandman take</code>; ✔ 2026-11-13 the recall seed, which writes the start mark,
-      and the pane rebuilt around it; still to come: the context cap's
-      <code class="code">guard</code> mark.</li>
+    <li><strong>Cap mark</strong>: a seed cut at the context cap also runs <code class="code">sandman
+      mark</code>, one <code class="code">guard</code> line in sandman's ledger.</li>
     <li><strong>Line judge</strong> ⁅since 2026-11-10 · "i will use jev to check all the lines once at
       the end instead of on the fly"⁆: Jev judges the <a class="link" href="#log">tool log</a>'s call and
       prompt lines in one pass at the end rather than per call, and becomes the classifier that selects context for
       <code class="code">sandman recall</code>.</li>
-    <li><strong>Context</strong>: the other first-prompt source,
-      <code class="code">sandman report --hook</code>.</li>
-    <li><strong>Band</strong>: the shift row above the prompt — atoms, 15 s timer,
-      <code class="code">AbovePrompt</code> render, <code class="code">/shift</code> <code class="code">/trail</code>.</li>
+    <li><strong>Context</strong> (chunk 7): the other first-prompt source,
+      <code class="code">sandman report --hook</code>, beside the seed.</li>
+    <li><strong>Band</strong> (chunk 8): the shift row above the prompt — the <code class="code">last</code>
+      and <code class="code">shift</code> atoms, a 15 s timer, the <code class="code">AbovePrompt</code> render,
+      <code class="code">/shift</code> and <code class="code">/trail</code>.</li>
     <li><strong>README and cutover</strong>: below.</li>
   </ol>
   <h3 class="h3">Cutover</h3>
   <ol class="stack">
-    <li>AGENTS "Working here", and this repo's design page sections for the mod and marketplace.</li>
+    <li>AGENTS "Working here" and <a class="link" href="index.html#subether">index.html#subether</a>
+      brought to the installed mod.</li>
     <li>The README behaviour table brought level with the tree; the version bumped.</li>
     <li><code class="code">settings.json</code>: <code class="code">enabledPlugins</code> gains
       <code class="code">subether@jgeschwendt</code>; <code class="code">env.CLAUDE_CODE_PLUGIN_DIRS</code>

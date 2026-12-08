@@ -61,9 +61,8 @@
     <p class="docs-note"><code class="code">~/.claude</code> is not a repo: Claude Code's runtime
       state, plus one symlink into this checkout per item it reads.</p>
   </header>
-  <!-- figures: none yet -->
   <p><code class="code">mise run link</code> (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.mise/tasks/link">.mise/tasks/link</a>)
-    links each <code class="code">rules/*.md</code>, <code class="code">skills/*/</code> and
+    links each <code class="code">rules/*.md</code>, <code class="code">skills/*/</code> (a git-ignored one excepted) and
     <code class="code">workflows/*.js</code> into a real directory of that name, so another setup's items sit
     beside ours, and each <code class="code">user/</code> file at the top: <code class="code">CLAUDE.md</code> (the user
     memory; the root <code class="code">CLAUDE.md</code> is the project's, importing <code class="code">AGENTS.md</code>)
@@ -89,7 +88,8 @@
   </header>
   <p><code class="code">mise run doctor</code> (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.mise/tasks/doctor.ts">.mise/tasks/doctor.ts</a>)
     checks the live setup: <code class="code">settings.json</code> and <code class="code">~/.claude.json</code>
-    parse, <code class="code">link --check</code> is clean, the install is native and current, each MCP
+    parse, <code class="code">link --check</code> is clean, the install is native (a newer release is a
+    <code class="code">note:</code>), each MCP
     server's command resolves, the always-loaded memory (<code class="code">CLAUDE.md</code> plus every rule
     without <code class="code">paths:</code>) stays under 24000 chars, each skill's frontmatter names
     <code class="code">name</code> and <code class="code">description</code>, and no hook's median run is slow
@@ -144,14 +144,14 @@
     <thead><tr><th>kind</th><th>props</th></tr></thead>
     <tbody>
       <tr><td><code class="code">chart</code></td><td><code class="code">kind</code> bar | split, <code class="code">rows</code> [[label, value], …]</td></tr>
-      <tr><td><code class="code">choice</code></td><td>question body only: <code class="code">id</code>, <code class="code">options</code> keyed by value (exactly one lean ★ unless <code class="code">pick</code> many)</td></tr>
+      <tr><td><code class="code">choice</code></td><td>question body only, after its context: <code class="code">id</code>, <code class="code">options</code> keyed by value (at most one lean ★ unless <code class="code">pick</code> many)</td></tr>
       <tr><td><code class="code">code</code></td><td><code class="code">code</code>, <code class="code">lang?</code></td></tr>
       <tr><td><code class="code">compare</code></td><td><code class="code">pair</code> [today, alternative], <code class="code">lang?</code></td></tr>
       <tr><td><code class="code">figure</code></td><td><code class="code">svg</code></td></tr>
       <tr><td><code class="code">list</code></td><td><code class="code">items</code></td></tr>
       <tr><td><code class="code">machine</code></td><td><code class="code">machine</code> an xstate config or a list of steps, <code class="code">loop?</code>, <code class="code">walk?</code></td></tr>
       <tr><td><code class="code">note</code></td><td><code class="code">text</code></td></tr>
-      <tr><td><code class="code">tabs</code></td><td><code class="code">tabs</code> [[label, code, lang?], …]</td></tr>
+      <tr><td><code class="code">tabs</code></td><td><code class="code">tabs</code> [[label, code, lang?], …], two at least, labels distinct</td></tr>
     </tbody>
   </table>
   <ul class="stack claims" role="list">
@@ -160,7 +160,7 @@
       either in the client.</li>
     <li><strong>disk is the truth</strong> — <code class="code">${XDG_STATE_HOME:-~/.local/state}/show/</code>; a
       kill loses nothing a restart cannot re-read. One instance by flock, every stop signal drains, launchd
-      (<code class="code">io.jlg.show</code>) keeps it up once <code class="code">show setup</code> has run.</li>
+      keeps it up once <code class="code">show setup</code> has run.</li>
   </ul>
 </section>
 
@@ -171,12 +171,11 @@
       <a class="link" href="subether.html">subether.html</a>, its contract
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/README.md">plugins/subether/README.md</a>.</p>
   </header>
-  <p><code class="code">subether</code>, the from-scratch successor of <code class="code">perpetual</code>
-    (uninstalled 2026-11-06), seeds a session's first prompt with <code class="code">sandman recall</code>,
-    which also marks its start, and shows that and the agent's later pulls in a pane, guards Bash and
-    <code class="code">*.yml</code> writes by the house rules, logs every tool call and typed prompt, keeps the
-    gauge row and five-hour window clock, and hands each ending
-    session to <code class="code">sandman take</code>; the shift band is to come. The repo is the local marketplace <code class="code">jgeschwendt</code>
+  <p><code class="code">subether</code> seeds a session's first prompt with <code class="code">sandman recall</code>,
+    which also marks its start, and shows that and the agent's later pulls in a pane; guards Bash and
+    <code class="code">*.yml</code> writes by the house rules and appends them to each new agent's brief; logs
+    every tool call and typed prompt; keeps the gauge row and five-hour window clock; and hands each ending
+    session to <code class="code">sandman take</code>. The shift band is planned. The repo is the local marketplace <code class="code">jgeschwendt</code>
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.claude-plugin/marketplace.json">.claude-plugin/marketplace.json</a>),
     listing <code class="code">subether</code> and <code class="code">monitor</code>
     (<code class="code">plugins/monitor</code>: <code class="code">/afk</code> and its broadcast).</p>
@@ -185,17 +184,29 @@
 <section class="docs-section" id="gate" data-component="gate">
   <header>
     <h2 class="h2">Gate</h2>
-    <p class="docs-note">hk's pre-push hook
-      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/hk.pkl">hk.pkl</a>),
-      one step.</p>
+    <p class="docs-note">One gate, run locally by hk and remotely by CI.</p>
   </header>
-  <p><code class="code">bun run test</code>
-    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/test.ts">scripts/test.ts</a>)
-    runs every step at once — fmt, lint, tsc, the unit tests (link, doctor, /end and /delete), show's tests
-    held at 100 % line and function coverage, the mod's validate and suite — then the stele gate.</p>
-  <p class="docs-note"><code class="code">ci.yaml</code> runs the same gate, the claude CLI
-    installed at a pinned version, on push to main, pull requests and the merge queue; never
-    <code class="code">stele build</code>, the lock's sole writer.</p>
+  <p><code class="code">mise run check</code> is <code class="code">bun run test</code>
+    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/test.ts">scripts/test.ts</a>):
+    every step at once — the chart data against the source
+    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/charts.ts">scripts/charts.ts</a>),
+    fmt check, oxlint, tsc at the root, in the mod and in show, the unit tests, show's tests under 100 %
+    coverage, both mods' <code class="code">claude plugin validate</code> and subether's
+    <code class="code">claude plugin test</code> — printing a step's output only when it fails. The mod's tsc
+    needs the types the engine writes when a session loads the mod, so a checkout no session has loaded
+    skips it and says so.</p>
+  <ul class="stack claims" role="list">
+    <li><strong>hk</strong>
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/hk.pkl">hk.pkl</a>) —
+      pre-commit checks fmt and oxlint, check-only; pre-push runs the gate, then
+      <code class="code">stele check</code> and <code class="code">stele emit --check</code>; commit-msg holds
+      <code class="code">main</code> to one <code class="code">sync: MM/DD/YY</code> commit a day.</li>
+    <li><strong>CI</strong>
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.github/workflows/ci.yaml">ci.yaml</a>)
+      — the <code class="code">check</code> job on push to main, pull requests and the merge queue: the claude CLI
+      pinned, the gate, then the stele gate; never <code class="code">stele build</code>, the lock's sole
+      writer.</li>
+  </ul>
 </section>
 
 <section class="docs-section" id="plan" data-component="plan">
@@ -205,14 +216,10 @@
   <h3 class="h3">Next</h3>
   <p class="docs-note">The only plan, in order; a landing that changes it edits it here.</p>
   <ol class="stack" id="next">
-    <li><strong>Figures</strong>: the <code class="code">claude figures</code> canvas,
-      <code class="code">docs/figures/</code> and <code class="code">mise run figures</code> are wired, with
-      subether's session-events board; still to draw: the link flow.</li>
     <li><strong>Publishing</strong>: enable GitHub Pages for <code class="code">docs/</code> and add
       the gigantic.dev/claude/ proxy — owner's step.</li>
-    <li><strong>subether cutover</strong>: chunks 5–9 on
-      <a class="link" href="subether.html#plan">subether.html</a>; then
-      <code class="code">claude plugin install subether@jgeschwendt</code> — owner's step.</li>
+    <li><strong>subether</strong>: the open chunks and the cutover on
+      <a class="link" href="subether.html#plan">subether.html</a>; the install is the owner's step.</li>
   </ol>
 </section>
 
@@ -222,9 +229,9 @@
 
 </main>
 <style>
-.show-flow svg { display: block; max-width: 720px; min-width: 640px; width: 100%; }
+.show-flow svg { display: block; max-width: 45rem; min-width: 40rem; width: 100%; }
 .show-flow { margin: 0; overflow-x: auto; }
-.show-box rect { fill: var(--ui-surface); rx: 10; stroke: var(--ui-border); }
+.show-box rect { fill: var(--ui-surface); rx: var(--ui-radius-lg); stroke: var(--ui-border); }
 .show-box text { fill: var(--ui-fg); font: 13px var(--ui-font-mono); }
 .show-box text.sub { fill: var(--ui-fg-muted); font: 12px var(--ui-font-sans); }
 .show-side { fill: var(--ui-fg-muted); font: 12px var(--ui-font-sans); }

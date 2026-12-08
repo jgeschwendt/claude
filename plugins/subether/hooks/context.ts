@@ -35,19 +35,21 @@ the seed bounds itself at 4 s; 5 s covers its start
 const TIMEOUT = 5000;
 
 /**
-`sandman recall` on the seed's stdin: `interactive` and `surface` as `session.start` reads them (a terminal under the REPL; `$.session.surfaces()[0]`, left out where nothing draws), so the start mark it writes keeps both. A non-zero exit rejects
+`sandman recall` on the seed's stdin: `interactive` and `surface` as `session.start` reads them (a terminal under the REPL; `$.session.surfaces()[0]`, left out where nothing draws), so the start mark it writes keeps both; `cue` from `$SANDMAN_CUE`, a better cue than the prompt that a session's launcher names (the routine runner's repair agent), left out when unset or empty. A non-zero exit rejects
 */
 const seed = async (
   $: EngineInterface,
   prompt: string,
 ): Promise<{ stderr: string; stdout: string }> => {
-  const [cwd, home, session, surfaces] = await Promise.all([
+  const [cue, cwd, home, session, surfaces] = await Promise.all([
+    $.env.get('SANDMAN_CUE'),
     $.session.cwd(),
     $.env.get('HOME'),
     $.session.id(),
     $.session.surfaces(),
   ]);
   const stdin = JSON.stringify({
+    cue: cue === '' ? undefined : cue,
     cwd,
     interactive: surfaces.includes('terminal'),
     prompt,

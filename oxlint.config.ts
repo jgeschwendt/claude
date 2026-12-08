@@ -64,11 +64,6 @@ export default defineConfig({
       },
     },
     {
-      // the ledger's contract keys a `sense.new` for an unnamed event as JSON's null. (2026-11-28)
-      files: ['plugins/subether/hooks/census.ts'],
-      rules: { 'unicorn/no-null': 'off' },
-    },
-    {
       // the runner other hook files call with `$`: past an import the engine follows `$` only
       // into a function declaration (`claude plugin validate`: "$ is passed to \"run\", a name bound to a function
       // expression, outside the hook's own file"), so every function there is one. (2026-11-06)

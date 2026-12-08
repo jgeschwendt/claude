@@ -1,0 +1,71 @@
+#!/usr/bin/env bash
+#MISE description="Commit the given paths into today's sync commit on main and publish it with a lease (sync -- <path>...)"
+# main carries one commit a day, `sync: MM/DD/YY`: fetch origin, put the given paths (repo-relative pathspecs, never
+# the whole tree) into the day's commit, and publish it with a lease on the exact origin/main sha the fetch read.
+#   amended    origin/main is today's sync and main is it, or it plus local amends (origin's sha is in main's reflog);
+#              or main is today's sync, not yet published, on top of origin/main
+#   created    origin/main is anything else and main equals it: a new commit on top
+#   unchanged  the paths hold nothing new; an unpublished commit is still pushed
+# One line on stdout: `<outcome>: <sha> <pushed | not pushed | nothing to commit>`. Any other shape of main against
+# origin/main (behind, diverged) stops before anything is staged: nothing here resets or rebases. When `stele check`
+# fails once the paths are staged, `stele build` stamps .stele/graph.lock and the lock rides the commit. A refused
+# push leaves the commit local, prints the owner's line on stderr and exits 1. STELE redirects the stele binary.
+set -euo pipefail
+# shellcheck disable=SC2046
+unset $(git rev-parse --local-env-vars)
+
+repo="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/../.." && pwd -P)"
+subject="sync: $(date +%m/%d/%y)"
+
+die() { echo "sync: $*" >&2; exit 1; }
+g() { git -C "$repo" "$@"; }
+parent() { g rev-parse -q --verify "$1^" || true; } # $1=commit
+stele() { if [[ -n "${STELE:-}" ]]; then (cd "$repo" && "$STELE" "$@"); else mise x -C "$repo" -- stele "$@"; fi; }
+
+(($#)) || { echo "usage: sync <path>..." >&2; exit 2; }
+paths=("$@")
+[[ "$(g branch --show-current)" == main ]] || die "not on main"
+
+g fetch -q origin main
+remote="$(g rev-parse refs/remotes/origin/main)"
+head="$(g rev-parse HEAD)"
+# base: the commit the day's sync sits on
+base="$remote"
+[[ "$(g log -1 --format=%s "$remote")" != "$subject" ]] || base="$(parent "$remote")"
+if [[ "$head" == "$remote" ]]; then
+	[[ "$base" == "$remote" ]] && verb=created || verb=amended
+elif [[ "$(g log -1 --format=%s HEAD)" == "$subject" && "$(parent HEAD)" == "$base" ]] &&
+	[[ "$base" == "$remote" || $'\n'"$(g reflog show --format=%H main)"$'\n' == *$'\n'"$remote"$'\n'* ]]; then
+	verb=amended
+else
+	read -r ahead behind < <(g rev-list --left-right --count "HEAD...$remote")
+	die "main is $ahead ahead of and $behind behind origin/main ($(g rev-parse --short "$remote")), which an amend cannot resolve; nothing staged"
+fi
+
+g add -- "${paths[@]}"
+if [[ -d "$repo/.stele" ]] && ! stele check >/dev/null 2>&1; then
+	stele build >/dev/null
+	stele check >&2 || die "stele check fails after stele build; the paths stay staged"
+	g add -- .stele/graph.lock
+	paths+=(.stele/graph.lock)
+fi
+
+if g diff --cached --quiet HEAD -- "${paths[@]}"; then
+	verb=unchanged
+	[[ "$head" != "$remote" ]] || { echo "$verb: $(g rev-parse --short HEAD) nothing to commit"; exit 0; }
+elif [[ "$verb" == amended ]]; then
+	g commit -q --amend --no-edit --only -- "${paths[@]}"
+else
+	g commit -q -m "$subject" --only -- "${paths[@]}"
+fi
+
+sha="$(g rev-parse --short HEAD)"
+if g push -q --force-with-lease="main:$remote" origin main; then
+	echo "$verb: $sha pushed"
+else
+	echo "$verb: $sha not pushed"
+	now="$(g ls-remote origin refs/heads/main | cut -f1)"
+	echo "sync: push refused; origin/main is ${now:0:7}, read as ${remote:0:7}. The owner's line, which replaces it:" >&2
+	echo "git -C $repo push --force-with-lease=main:$now origin main" >&2
+	exit 1
+fi

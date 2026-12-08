@@ -7,7 +7,7 @@ description: The owner is stepping away. Keep working without him, park what can
 
 $ARGUMENTS
 
-He is away until his next message. Set the flag so every other interactive session hears it (the `monitor` plugin beside this skill polls the file and notifies each session), then acknowledge in one line, echoing his reason, and carry on.
+He is away until his next message. Set the flag so every other interactive session hears it (this plugin's monitor polls the file and notifies each session), then acknowledge in one line, echoing his reason, and carry on.
 
 ```sh
 D="${XDG_STATE_HOME:-$HOME/.local/state}/afk"

@@ -15,6 +15,14 @@ const { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
 how long a drain may take before the daemon is called slow
 */
 const DRAIN_BUDGET_MS = 5000;
+/**
+the daemons the lifecycle test boots, each given a drain budget's time
+*/
+const BOOTS = 3;
+/**
+the lifecycle test's own limit, which bun's default would not leave it: a drain budget for each of its boots
+*/
+const LIFECYCLE_MS = BOOTS * DRAIN_BUDGET_MS;
 const DIR = import.meta.dir;
 /**
 a daemon's environment: this process's less any SHOW_HUD, so each child resolves hud from the package itself
@@ -106,51 +114,55 @@ afterAll(() => {
   }
 });
 
-test('one instance; a hud comment is waited for; SIGTERM drains, exits 0 and takes hud; a kill -9 too, and is recovered from', async () => {
-  const root = mkdtempSync('/tmp/show-');
-  const [first, { hud, url }] = await start(root);
-  const second = Bun.spawn([process.execPath, `${DIR}/show`, 'serve'], {
-    env: { ...ENV, SHOW_PORT: '0', XDG_STATE_HOME: root },
-    stderr: 'pipe',
-  });
-  const refusal = new Response(second.stderr);
-  expect([await second.exited, await refusal.text()]).toEqual([
-    1,
-    `show: running: another show holds ${root}/show/show.lock (pid ${first.pid})\n`,
-  ]);
-  const [opened] = await run(['open', planOf(root, 'go')]);
-  expect(opened).toBe(0);
-  // his comment through hud, the door, on the plan's page reaches `show wait`
-  const [thread] = await speak(parse(url, string()), {
-    name: 'open',
-    page: '/lifecycle',
-    selector: '#question-go',
-    text: 'why this one?',
-  });
-  const [, waited] = await run(['wait', 'lifecycle']);
-  expect(JSON.parse(waited)).toMatchObject([
-    'comment',
-    { [POSITION]: 0, question: 'go', text: 'why this one?', thread: thread?.id },
-  ]);
-  const began = Date.now();
-  first.kill('SIGTERM');
-  expect(await first.exited).toBe(0);
-  expect(Date.now() - began).toBeLessThan(DRAIN_BUDGET_MS);
-  await untilGone(hud);
-  expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(
-    /start \w+ pid \d+\n.*ready http:\/\/127\.0\.0\.1:\d+\/ hud \d+ behind http:\/\/127\.0\.0\.1:\d+\n.*open lifecycle\n.*hud exit 143\n.*exit SIGTERM\n$/u,
-  );
-  // killed outright, the daemon drains nothing: hud ends with its stdin, and a restart finds the port its own
-  const [killed, { hud: orphan }] = await start(root);
-  killed.kill('SIGKILL');
-  await killed.exited;
-  await untilGone(orphan);
-  expect(existsSync(`${root}/show/show.sock`)).toBe(true);
-  const [, health] = await start(root);
-  expect(health['state']).toBe('ready');
-  const [, listing] = await run(['list']);
-  expect(listing).toContain('Lifecycle · 0 his turn · 1 waiting on the agent');
-});
+test(
+  'one instance; a hud comment is waited for; SIGTERM drains, exits 0 and takes hud; a kill -9 too, and is recovered from',
+  async () => {
+    const root = mkdtempSync('/tmp/show-');
+    const [first, { hud, url }] = await start(root);
+    const second = Bun.spawn([process.execPath, `${DIR}/show`, 'serve'], {
+      env: { ...ENV, SHOW_PORT: '0', XDG_STATE_HOME: root },
+      stderr: 'pipe',
+    });
+    const refusal = new Response(second.stderr);
+    expect([await second.exited, await refusal.text()]).toEqual([
+      1,
+      `show: running: another show holds ${root}/show/show.lock (pid ${first.pid})\n`,
+    ]);
+    const [opened] = await run(['open', planOf(root, 'go')]);
+    expect(opened).toBe(0);
+    // his comment through hud, the door, on the plan's page reaches `show wait`
+    const [thread] = await speak(parse(url, string()), {
+      name: 'open',
+      page: '/lifecycle',
+      selector: '#question-go',
+      text: 'why this one?',
+    });
+    const [, waited] = await run(['wait', 'lifecycle']);
+    expect(JSON.parse(waited)).toMatchObject([
+      'comment',
+      { [POSITION]: 0, question: 'go', text: 'why this one?', thread: thread?.id },
+    ]);
+    const began = Date.now();
+    first.kill('SIGTERM');
+    expect(await first.exited).toBe(0);
+    expect(Date.now() - began).toBeLessThan(DRAIN_BUDGET_MS);
+    await untilGone(hud);
+    expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(
+      /start \w+ pid \d+\n.*ready http:\/\/127\.0\.0\.1:\d+\/ hud \d+ behind http:\/\/127\.0\.0\.1:\d+\n.*open lifecycle\n.*hud exit 143\n.*exit SIGTERM\n$/u,
+    );
+    // killed outright, the daemon drains nothing: hud ends with its stdin, and a restart finds the port its own
+    const [killed, { hud: orphan }] = await start(root);
+    killed.kill('SIGKILL');
+    await killed.exited;
+    await untilGone(orphan);
+    expect(existsSync(`${root}/show/show.sock`)).toBe(true);
+    const [, health] = await start(root);
+    expect(health['state']).toBe('ready');
+    const [, listing] = await run(['list']);
+    expect(listing).toContain('Lifecycle · 0 his turn · 1 waiting on the agent');
+  },
+  LIFECYCLE_MS,
+);
 
 test('a hud that dies under the daemon ends it, loudly', async () => {
   const root = mkdtempSync('/tmp/show-');

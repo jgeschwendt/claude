@@ -10,11 +10,13 @@ const TIMEOUT = 5000;
 
 /**
 The engine beneath: `sandman` answering `stdout()`/`exitCode` (rejecting when `isThrown`), on `surfaces`, under
-the session id `id()`; each of its runs, the log lines, every prompt that reached the bottom, and each recalls write
+the session id `id()`, `$SANDMAN_CUE` set to `cue`; each of its runs, the log lines, every prompt that reached the
+bottom, and each recalls write
 */
 const engine = (
   on: On,
   {
+    cue = undefined as string | undefined,
     exitCode = 0,
     id = (): string => 's1',
     isThrown = false,
@@ -30,7 +32,7 @@ const engine = (
   const [logs, prompts, written]: [string[], PromptSubmitInput[], unknown[]] = [[], [], []];
   const runs: { argv: readonly string[]; stdin?: string; timeoutMs?: number }[] = [];
   mock.clock(on, { now: NOW });
-  mock.env(on, { HOME: '/home/test' });
+  mock.env(on, { HOME: '/home/test', ...(cue !== undefined && { SANDMAN_CUE: cue }) });
   on('process.run', ($, e) => {
     const ran = {
       exitCode: 0,
@@ -129,6 +131,22 @@ test('a session drawn nowhere (-p) seeds as not interactive, with no surface; no
     '{"cwd":"/w","interactive":false,"prompt":"hi","session":"s1"}',
   ]);
   expect(recalls()).toEqual([expect.objectContaining({ text: '' })]);
+});
+
+test('$SANDMAN_CUE rides the seed as its cue', async ($, on) => {
+  const { runs } = engine(on, { cue: "routine 'nm': block 3 exited 7\nab" });
+  await submit($);
+  expect(runs[0]?.stdin).toBe(
+    String.raw`{"cue":"routine 'nm': block 3 exited 7\nab","cwd":"/w","interactive":true,"prompt":"hi","session":"s1","surface":"terminal"}`,
+  );
+});
+
+test('an empty $SANDMAN_CUE is left out', async ($, on) => {
+  const { runs } = engine(on, { cue: '' });
+  await submit($);
+  expect(runs[0]?.stdin).toBe(
+    '{"cwd":"/w","interactive":true,"prompt":"hi","session":"s1","surface":"terminal"}',
+  );
 });
 
 test('a seed past the cap is cut at its last line break, named, and logged; with no break, at the cap', async ($, on) => {

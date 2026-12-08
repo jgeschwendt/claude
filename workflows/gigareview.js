@@ -16,7 +16,8 @@ const a = typeof args === 'string' ? { target: args.trim() } : (args ?? {});
 const arr = (items) => ({ items, type: 'array' });
 const bool = { type: 'boolean' };
 const obj = (properties) => ({ properties, required: Object.keys(properties), type: 'object' });
-const run = (phase, label, prompt, schema, x) => agent(prompt, { label, phase, schema, ...x });
+const run = (phase, label, prompt, schema, x) =>
+  agent(prompt, { label, model: 'opus', phase, schema, ...x });
 const str = { type: 'string' };
 const DIMENSIONS = [
   'correctness: wrong results, unhandled errors, edge cases, races, crash and restart, silent no-op paths',

@@ -20,7 +20,7 @@
           "text": "link never overwrites — items link one by one into real ~/.claude/rules, skills and workflows directories (user files at the top); an item path that is a real file or directory or a foreign link is reported `drift` and left alone; only a missing item is linked, and only a link already into this checkout is re-pointed",
           "verified": {
             "digest": null,
-            "sha": "ec3084733cd922b7977f3ebd53517414b10d7d7d"
+            "sha": "736a9aa4444933313e49f0313f2378c36af015af"
           }
         }
       ],
@@ -41,7 +41,8 @@
       },
       "id": "/",
       "kind": "system",
-      "purpose": "Claude Code harness — global config, rules, skills and the subether mod; `mise run link` symlinks each rule, skill, workflow and user file into ~/.claude."
+      "purpose": "Claude Code harness — global config, rules, skills and the subether mod; `mise run link` symlinks each rule, skill, workflow and user file into ~/.claude.",
+      "source": "AGENTS.md"
     },
     "docs": {
       "budget": null,
@@ -58,8 +59,9 @@
       },
       "id": "docs",
       "kind": "container",
-      "purpose": "index.html, the harness design page; subether.html, the mod's: four figures, three d3 charts (hook graph, atoms, call machine); the live data views are bifrost's /system/portals."
+      "purpose": "index.html, the harness design page; subether.html, the mod's: two in-page figures, three d3 charts (hook graph, atoms, call machine); the live data views are bifrost's /system/portals.",
+      "source": "docs/AGENTS.md"
     }
   },
-  "version": 2
+  "version": 3
 }

@@ -102,7 +102,7 @@ const scope = await agent(
 The workspace is ${input.workspace ?? `~/.claude/research/${input.slug ?? '<slug>'}/`}${input.workspace || input.slug ? '' : ', where <slug> is a short kebab-case name you choose for the question'}. Create it if missing and return it as an absolute path ending in /. If it already holds a ledger.md, this run resumes it: return its claims with their recorded ids, statuses, sources and independent counts, and every query it lists, so nothing is redone. An older workspace may hold claims.md and plan.md instead; map a claim there to verified only where a fetched source is recorded, otherwise unverified. A fresh workspace returns an empty ledger and no queries. If the question names a prior report or ledger to build on or challenge, read it and add each premise its conclusions rest on to the ledger as a load-bearing unverified claim, sources the prior report’s own citations, ids continuing the ledger’s C-numbering, so round one verifies them.
 
 Return at most ${D.subs} sub-questions, each searchable on its own and together sufficient; the claims the answer will have to rest on, at least one per sub-question, the crux first (the fact that would flip the answer if it turned out otherwise); and seed queries in the field’s vocabulary rather than the question’s.`,
-  { schema: SCOPE },
+  { model: 'opus', schema: SCOPE },
 );
 if (!scope) return { error: 'Scoping failed; nothing was written.' };
 
@@ -142,6 +142,7 @@ Queries already run, not to repeat: ${json(queries)}
 Fetch the most promising pages in full and follow your best source one hop back to what it cites. When two varied searches cannot confirm that an entity or document exists, report it as not found and move on. Return every claim bearing on the target as {claim, url, quote, fetched}, and every query you ran, duds included. ${probes(`r${round}-t${t + 1}-${mode}-${lane + 1}`)} ${RULES}`,
                 {
                   label: `${mode} · ${target.slice(0, 48)}`,
+                  model: 'sonnet',
                   phase: 'Discover',
                   schema: FOUND,
                 },
@@ -163,7 +164,7 @@ Fetch the most promising pages in full and follow your best source one hop back 
 
 Ledger: ${json(ledger.map(({ claim, id }) => ({ claim, id })))}
 Findings: ${json(found.flatMap((f) => f.claims))}`,
-        { phase: 'Verify', schema: MERGED },
+        { model: 'opus', phase: 'Verify', schema: MERGED },
       )
     )?.claims ?? [];
   const touched = new Set(merged.map((c) => c.id).filter(Boolean));
@@ -185,7 +186,7 @@ Findings: ${json(found.flatMap((f) => f.claims))}`,
 Candidate pages: ${json([...new Set(c.sources.map((s) => s.url))])}
 
 Fetch the primary source yourself: a candidate page if it is primary, otherwise follow it upstream to the original. Decide from the page you fetched, not from how the claim is worded. verified: a page you fetched in full this run states it, hedges included. contradicted: a fetched primary source says otherwise. unverified: nothing you fetched settles it; a search snippet, an abstract or a recap of another source never verifies. independent counts the fetched sources supporting it that share no upstream root (ten articles rewriting one press release count as one). Return the deciding source and a one-line note on scope, date or hedge. ${probes(`verify-${c.id}-r${round}`)} ${RULES}`,
-      { label: `verify ${c.id}`, phase: 'Verify', schema: VERDICT },
+      { label: `verify ${c.id}`, model: 'opus', phase: 'Verify', schema: VERDICT },
     ).then((v) => v && Object.assign(c, v)),
   );
   if (!fresh.length) {
@@ -204,7 +205,7 @@ Queries run: ${json(queries)}
 Ledger: ${json(ledger.map(({ claim, id, independent, loadBearing, status, sub }) => ({ claim, id, independent, loadBearing, status, sub })))}
 
 A gap is a sub-question with no verified claim, a load-bearing claim on one independent source or still unverified, a modality not run where it would matter, or a counter-case nobody searched for. Each gap is a target for the next round with the modalities to run on it. Leave out gaps an earlier target already chased without result; those stand as limitations. Return no gaps when the ledger settles the question.`,
-        { phase: 'Critique', schema: GAPS },
+        { model: 'opus', phase: 'Critique', schema: GAPS },
       )
     )?.gaps ?? [];
   const spent = budget.total && budget.remaining() < 150_000;

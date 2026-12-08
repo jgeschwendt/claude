@@ -48,8 +48,8 @@ jobs:
       # stele graph gate (check → emit --check). NEVER `stele build` in CI: it is
       # the sole writer of .stele/graph.lock and would launder a stale lock green.
       - run: |
-          curl -fsSLO https://github.com/jgeschwendt/stele/releases/download/v0.3.0/stele-x86_64-linux.tar.gz
-          echo "32bdb9542a86a56f8a023c99965eab7934e44eadbe35bd8aeab7d90e5e8bf30d  stele-x86_64-linux.tar.gz" | sha256sum -c
+          curl -fsSLO https://github.com/jgeschwendt/stele/releases/download/v0.4.0/stele-x86_64-linux.tar.gz
+          echo "6cf258ffad3ffababf5ed15e17e56a294a854c5dbb4f96defd311daedfe337e5  stele-x86_64-linux.tar.gz" | sha256sum -c
           mkdir -p ~/.local/bin && tar -xzf stele-x86_64-linux.tar.gz -C ~/.local/bin stele
         working-directory: ${{ runner.temp }}
       - run: ~/.local/bin/stele check

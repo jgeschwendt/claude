@@ -57,10 +57,17 @@ const said = async (...argv: string[]): Promise<string> => {
   return text;
 };
 
+// the browser's close is sent once and not waited for: nothing after this file needs it gone, and a hook has 5 s, which
+// three closes in a row outran on a loaded machine
 afterAll(() => {
   for (const child of children) {
     child.kill('SIGKILL');
-    browse('close');
+  }
+  if (!isSkipped) {
+    Bun.spawn([BROWSER, 'close'], {
+      env: { ...process.env, AGENT_BROWSER_SESSION: SESSION },
+      stdio: ['ignore', 'ignore', 'ignore'],
+    }).unref();
   }
 });
 

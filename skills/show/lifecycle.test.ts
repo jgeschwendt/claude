@@ -4,9 +4,10 @@
 // threads the embedded hud stored are carried over. The CLI runs in this process, so its side counts toward coverage.
 import { routes } from '@jlg/hud/protocol';
 import { afterAll, expect, test } from 'bun:test';
-import { unknown as anything, int, list, parse, record, string } from 'verax';
+import { type Infer, unknown as anything, int, list, parse, record, string } from 'verax';
 import { run } from './cli.ts';
 import { speak } from './owner.ts';
+import { threadShape } from './shapes.ts';
 
 const { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
@@ -132,7 +133,7 @@ test(
     expect(opened).toBe(0);
     // his comment through hud, the door, on the plan's page reaches `show wait`
     const [thread] = await speak(parse(url, string()), {
-      name: 'open',
+      action: 'open',
       page: '/lifecycle',
       selector: '#question-go',
       text: 'why this one?',
@@ -186,51 +187,45 @@ test('a daemon on another version is named, with the fix', async () => {
   ]);
 });
 
-// threads.fixture.json: four threads as the embedded hud stored them, the live store's shape on 2026-12-03 (`context`,
-// `id`, `messages` of `at`, `author` and `text`, `page`, `selector`, `status`, `x`, `y`, and no `state`)
+// threads.fixture.json: four threads as the embedded hud stored them, the live store's shape on 2026-12-03 (`context`
+// a string, `id`, `messages` of `at`, `author` and `text` and no id, `page`, `selector`, `status`, `x`, `y`, and no
+// `state`), kept as it was: hud rewrites a store that old in place, so it is the carry-over's test
 test("the embedded hud's threads carry over: hud takes the old store in place, and the plan reads on", async () => {
   const root = mkdtempSync('/tmp/show-');
   const fixture = readFileSync(`${DIR}/threads.fixture.json`, 'utf8');
-  const threadsShape = list(record(anything()));
-  const before = parse(JSON.parse(fixture), threadsShape);
+  const stored = list(record(anything()));
+  const before = parse(JSON.parse(fixture), stored);
   mkdirSync(`${root}/show`);
   writeFileSync(`${root}/show/threads.json`, fixture);
   const [, { url }] = await start(root);
   const door = parse(url, string());
-  const read = async (): Promise<Record<string, unknown>[]> => {
+  const read = async (): Promise<Infer<typeof threadShape>[]> => {
     const response = await fetch(new URL(routes.threads, door));
-    return parse(await response.json(), threadsShape);
+    return parse(await response.json(), list(threadShape));
   };
-  // each thread's state and how many messages it holds
+  // each thread's life, whose turn and that side's receipt while open, and how many messages it holds
   const states = async (): Promise<string[]> => {
     const threads = await read();
-    return threads.map(({ messages, state }) => {
-      const said = parse(messages, list(anything()));
-      return `${String(state)} ${said.length}`;
-    });
+    return threads.map(({ messages, read: isRead, status, turn }) =>
+      [
+        status === 'resolved' ? status : `${turn} ${isRead ? 'read' : 'unread'}`,
+        messages.length,
+      ].join(' '),
+    );
   };
-  // the daemon's watch connects after it is ready: a comment of his is queued until then
-  const watched = async (): Promise<string[]> => {
-    const now = await states();
-    if (now.every((state) => !state.includes('queued'))) {
-      return now;
-    }
-    await Bun.sleep(POLL_MS);
-    return watched();
-  };
-  // every thread whole, each given the state its status and last speaker name; the daemon, watching, has read his
-  expect(await read()).toMatchObject(before);
-  expect(await watched()).toEqual([
-    'resolved 2',
-    'open.yours.read 2',
-    'open.waiting.read 3',
-    'open.waiting.read 1',
-  ]);
+  // every thread whole, its selector now its context's, each given the turn and receipt its status and last speaker
+  // name: the daemon's watch reads nothing, so a thread he spoke last on stays unread on the agent's turn until `show
+  // wait` hands it over or the daemon moves it
+  expect(await read()).toMatchObject(
+    before.map(({ id, page, selector, status }) => ({ context: { selector }, id, page, status })),
+  );
+  expect(await states()).toEqual(['resolved 2', 'user read 2', 'agent unread 3', 'agent unread 1']);
   // the plan reads them as before: whose turn each question is, and nothing he said before is an event again
   await run(['open', planOf(root, 'settled', 'answered', 'asked'), '--slug', 'moved']);
   const [, listing] = await run(['list']);
   expect(listing).toContain('· 2 his turn · 1 waiting on the agent · 0 agent working ·');
-  // the agent's routes take a carried thread, and his next comment is the plan's first event
+  // the agent's routes take a carried thread, each read first, and his next comment is the plan's first event, read
+  // as `show wait` hands it over
   expect(await run(['reply', 'moved', 'asked', 'the', 'tests', 'too'])).toEqual([
     0,
     'replied 0c000000',
@@ -240,22 +235,48 @@ test("the embedded hud's threads carry over: hud takes the old store in place, a
     'resolved 0d000000-0000-4000-8000-000000000000',
   ]);
   await speak(door, {
+    action: 'reply',
     id: '0b000000-0000-4000-8000-000000000000',
-    name: 'reply',
+    page: '/moved',
     text: 'this one',
   });
+  const [, spoken] = await states();
+  expect(spoken).toBe('agent unread 3');
   const [, waited] = await run(['wait', 'moved']);
   expect(JSON.parse(waited)).toMatchObject([
     'comment',
     { [POSITION]: 0, question: 'answered', text: 'this one' },
   ]);
-  expect(await states()).toEqual([
-    'resolved 2',
-    'open.waiting.read 3',
-    'open.yours.unread 4',
-    'resolved 1',
+  expect(await states()).toEqual(['resolved 2', 'agent read 3', 'user unread 4', 'resolved 1']);
+  // an answer of his, said on its question's thread as the page says it, is read as `show wait` hands it over
+  await fetch(new URL('moved/answer', door), {
+    body: JSON.stringify({ message: 'ok', question: 'asked' }),
+    // the door less its closing slash
+    headers: { origin: door.slice(0, -1) },
+    method: 'POST',
+  });
+  await speak(door, {
+    action: 'reply',
+    id: '0c000000-0000-4000-8000-000000000000',
+    page: '/moved',
+    text: 'ok',
+  });
+  const answered = await states();
+  expect(answered.at(2)).toBe('agent unread 5');
+  const [, sent] = await run(['wait', 'moved']);
+  expect(JSON.parse(sent)).toMatchObject([
+    'answer',
+    { [POSITION]: 1, message: 'ok', question: 'asked' },
   ]);
-  expect(readFileSync(`${root}/show/threads.json`, 'utf8')).toContain(
-    '"state": "open.yours.unread"',
-  );
+  expect(await states()).toEqual(['resolved 2', 'agent read 3', 'agent read 5', 'resolved 1']);
+  // a reply sent as his word on a thread already read: hud has taken his word before the watch's line is back at the
+  // daemon, which reads hud's threads afresh and so reads his word first
+  await speak(door, {
+    action: 'reply',
+    id: '0b000000-0000-4000-8000-000000000000',
+    page: '/moved',
+    text: 'and this',
+  });
+  expect(await run(['reply', 'moved', 'answered', 'both'])).toEqual([0, 'replied 0b000000']);
+  expect(await states()).toEqual(['resolved 2', 'user unread 5', 'agent read 5', 'resolved 1']);
 });

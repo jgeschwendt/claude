@@ -31,6 +31,15 @@ const browse = (...argv: string[]): string =>
 // through eval, which runs in the selected frame: agent-browser 0.45.0's `get count` counts in the top document
 const count = (selector: string): string =>
   browse('eval', `document.querySelectorAll(${JSON.stringify(selector)}).length`);
+/**
+step into the page hud's shell frames: its iframe is in `<hud-link>`'s shadow root, where no frame selector reaches,
+so it goes by the ref the accessibility snapshot gives it
+*/
+const enter = (): void => {
+  browse('frame', 'main');
+  const ref = /Iframe "the page" \[ref=(?<ref>e\d+)\]/u.exec(browse('snapshot'))?.groups?.['ref'];
+  browse('frame', `@${String(ref)}`);
+};
 const until = async (isMet: () => boolean, tries = 0): Promise<void> => {
   if (isMet()) {
     return;
@@ -89,7 +98,7 @@ test.skipIf(isSkipped)(
     const daemon = await start(port);
     // hud answers a tab's navigation with its shell, the page in a frame under it
     browse('open', `http://127.0.0.1:${port}/ui`);
-    browse('frame', 'iframe');
+    enter();
     for (const width of ['1280', '420']) {
       browse('set', 'viewport', width, '900');
       expect(browse('eval', 'document.documentElement.scrollWidth <= innerWidth')).toBe('true');
@@ -114,13 +123,13 @@ test.skipIf(isSkipped)(
       browse('get', 'text', '#question-untouched [role=alert]').includes('records nothing'),
     );
     // hud is mounted on the catalog as on a plan: a comment through it reaches `show wait ui`, and its cards stay; the
-    // owner's moves leave from the shell's `<hud-link>`
+    // owner's moves leave from the shell's `<hud-link>`, on an element of the page it frames
     browse('frame', 'main');
     browse(
       'eval',
-      'document.querySelector("hud-link").dispatchEvent(new CustomEvent("hud:open", { detail: { selector: "h1", text: "from the catalog", x: 50, y: 50 } }))',
+      'const link = document.querySelector("hud-link"); link.open(link.view.document.querySelector("h1"), "from the catalog", { left: 50, top: 50 })',
     );
-    browse('frame', 'iframe');
+    enter();
     expect(JSON.parse(await said('wait', 'ui'))).toMatchObject([
       'comment',
       { text: 'from the catalog' },
@@ -142,8 +151,11 @@ test.skipIf(isSkipped)(
     const first = await start(port);
     browse('open', await said('open', `${DIR}/example.json`));
     browse('set', 'viewport', '420', '900');
-    await until(() => browse('eval', 'Boolean(document.querySelector("hud-link div"))') === 'true');
-    browse('frame', 'iframe');
+    // the shell's `<hud-link>` is on the page once its frame has loaded
+    await until(
+      () => browse('eval', 'Boolean(document.querySelector("hud-link")?.view.frame)') === 'true',
+    );
+    enter();
     browse('click', '#question-land input[value=hold]');
     browse('fill', '#question-land textarea', 'look first');
     browse('click', '#question-land button[value=answer]');
@@ -160,10 +172,9 @@ test.skipIf(isSkipped)(
     await until(() =>
       browse('get', 'text', '#question-land .thread').includes('holding until you have looked'),
     );
-    // the choice he answered is folded into its line; on another question ⋯ opens the one-click replies, and one
+    // the choice he answered stays drawn on his pick; on another question ⋯ opens the one-click replies, and one
     // click sends its words
-    expect(count('#question-land fieldset')).toBe('0');
-    expect(count('#question-land .thread .edit')).toBe('1');
+    expect(count('#question-land input[value="hold"]:checked')).toBe('1');
     browse('click', '#question-else .more');
     expect(count('#replies-else:popover-open')).toBe('1');
     browse('click', '#replies-else button[value="Your call"]');

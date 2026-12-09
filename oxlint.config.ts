@@ -81,7 +81,7 @@ export default defineConfig({
       files: ['skills/show/**/*.tsx'],
       plugins: ['jsx-a11y'],
       rules: {
-        // hud's `hud:open` event takes the question's place as `x` and `y`; options replace the base's, so its checkGeneric is restated. (2026-11-23)
+        // a chart's d3 scale is `x`, as d3 names it; options replace the base's, so its checkGeneric is restated. (2026-12-09)
         'id-length': ['error', { checkGeneric: false, exceptions: ['x', 'y'] }],
         // react-dom's entry points are subpaths (`react-dom/client`, `react-dom/server`) with no root export for them. (2026-11-23)
         'import-js/no-internal-modules': 'off',

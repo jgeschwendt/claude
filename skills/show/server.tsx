@@ -2,7 +2,7 @@
 // threads and relays every page to this process on a loopback port of its own; the CLI's control API on a Unix
 // socket in a 0700 directory; every plan on disk under `home()/<slug>/`, which a cold boot re-reads. One instance
 // by flock; every stop signal drains inside BUDGET_MS, under launchd's 20 s, and takes hud with it.
-import { type AgentMove, type AgentRequest, routes } from '@jlg/hud/protocol';
+import { type AgentMove, type AgentRequest, routes, token } from '@jlg/hud/protocol';
 import { FFIType, dlopen } from 'bun:ffi';
 import { renderToReadableStream } from 'react-dom/server';
 import {
@@ -293,7 +293,8 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   const plans = new Map<string, Held>();
   const waiters = new Set<() => void>();
   /**
-  `gone`: hud has exited; `synced`: the last read of hud's threads, which the next one follows; `threads`: that read
+  `gone`: hud has exited; `synced`: the last read of hud's threads, which the next one follows; `threads`: that read;
+  `token`: this boot's own, its watch's and its moves'
   */
   const live: {
     build?: Bun.BuildOutput;
@@ -303,9 +304,17 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     synced: Promise<void>;
     tcp?: Bun.Server<string>;
     threads: Thread[];
+    token: string;
     url: string;
     watch?: WebSocket;
-  } = { gone: false, stage: 'booting', synced: Promise.resolve(), threads: [], url: '' };
+  } = {
+    gone: false,
+    stage: 'booting',
+    synced: Promise.resolve(),
+    threads: [],
+    token: crypto.randomUUID(),
+    url: '',
+  };
   /**
   what the page says on hud for each Send, so `heard` does not report it a second time
   */
@@ -396,7 +405,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     wake();
   }
   function questionOf(held: Held, thread?: Thread): Asked | undefined {
-    return asking(held.plan).find((question) => selectorOf(question) === thread?.selector);
+    return asking(held.plan).find((question) => selectorOf(question) === thread?.context.selector);
   }
   function asked(held: Held, id: unknown): Asked | undefined {
     return asking(held.plan).find((question) => question.id === id);
@@ -443,7 +452,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
         .filter(
           (message) =>
             message.author === 'user' &&
-            !expected.delete(`${thread.page} ${thread.selector} ${message.text}`),
+            !expected.delete(`${thread.page} ${thread.context.selector} ${message.text}`),
         );
       counts.set(thread.id, thread.messages.length);
       if (held) {
@@ -477,13 +486,36 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     return live.synced;
   }
   /**
-  the agent's move on a thread through hud's route, the threads read again after it; hud's refusal is the daemon's
+  the agent's move on a thread, sent to hud's route under the watch's token
   */
-  async function hudCall(move: AgentMove, body: AgentRequest): Promise<Response> {
-    const response = await fetch(new URL(routes[move], live.url), {
+  async function post(move: AgentMove, body: AgentRequest): Promise<Response> {
+    return fetch(new URL(routes[move], live.url), {
       body: JSON.stringify(body),
+      // the watch's token holds hud's lock: while the watch is connected, hud takes the agent's moves from this alone
+      headers: { [token]: live.token },
       method: 'POST',
     });
+  }
+  /**
+  the agent's read of the thread `id` names, only while hud holds his word on it unread (open, the agent's turn, not
+  read): hud takes no other move of the agent's there, and refuses a second read
+  */
+  async function read(id: unknown): Promise<void> {
+    const thread = live.threads.find((one) => one.id === id);
+    await (thread?.status === 'open' &&
+      thread.turn === 'agent' &&
+      !thread.read &&
+      post('read', { id: thread.id }));
+  }
+  /**
+  the daemon's own move on a thread, one never handed to `show wait` read first, by hud's threads as they now stand
+  (his word can be at hud before the watch's line is here), the threads read again after it; hud's refusal is the
+  daemon's
+  */
+  async function hudCall(move: AgentMove, body: AgentRequest): Promise<Response> {
+    await sync();
+    await read(body.id);
+    const response = await post(move, body);
     const reply: unknown = await response.json();
     await sync();
     return response.ok
@@ -629,6 +661,24 @@ async function serve({ port }: { port?: number } = {}): Promise<{
       : act(action, slug, request);
   }
 
+  /**
+  an event handed to `show wait`, read on hud's threads as they now stand: a comment's thread, an answer's
+  question's threads
+  */
+  async function handed(slug: string, [kind, props]: Entry, after: number): Promise<Response> {
+    const held = heldOf(slug) ?? none;
+    await sync();
+    await Promise.all(
+      threadsOf(slug)
+        .filter((one) =>
+          'thread' in props
+            ? one.id === props.thread
+            : questionOf(held, one)?.id === props.question,
+        )
+        .map(async (one) => read(one.id)),
+    );
+    return Response.json([kind, { ...props, [POSITION]: after }]);
+  }
   async function nextEvent(slug: string, after: number): Promise<Response> {
     return new Promise((resolve) => {
       // asks again at each wake until an entry, a close or a stop answers
@@ -636,7 +686,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
         const held = heldOf(slug);
         const entry = held?.events[after];
         if (entry) {
-          resolve(Response.json([entry[0], { ...entry[1], [POSITION]: after }]));
+          resolve(handed(slug, entry, after));
         } else if (!held || live.stage === 'stopping') {
           resolve(
             held
@@ -651,7 +701,8 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     });
   }
   /**
-  open a plan: its directory, its first state, and what a cold boot re-reads
+  open a plan: its directory, its first state, and what a cold boot re-reads; `shown` says a page of that slug is
+  connected, a tab left from before a close
   */
   async function open(slug: string, plan: Plan, session: string): Promise<Response> {
     const held: Held = {
@@ -665,7 +716,11 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     save(`${root}/${slug}/plan.json`, plan);
     log(`open ${slug}`);
     commit(slug, held);
-    return Response.json({ slug, url: `${live.url}${slug}` });
+    return Response.json({
+      shown: Boolean(live.tcp?.subscriberCount(`/${slug}`)),
+      slug,
+      url: `${live.url}${slug}`,
+    });
   }
 
   const control: Record<string, Handler> = {
@@ -959,7 +1014,10 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     throw new FailError('hud', `no hud from ${hudPath()}: see ${logFile}`);
   }
   await sync();
-  live.watch = new WebSocket(new URL(routes.watch, live.url.replace('http', 'ws')));
+  // the watch with a token is hud's actor: while it is connected, hud takes an agent's move from this daemon alone
+  live.watch = new WebSocket(
+    new URL(`${routes.watch}?token=${live.token}`, live.url.replace('http', 'ws')),
+  );
   live.watch.addEventListener('message', () => {
     void sync();
   });

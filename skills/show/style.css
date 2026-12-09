@@ -384,19 +384,6 @@ button:disabled {
 .thread small {
   display: block;
 }
-/* on his line that answered choices: a quiet text button that brings them back */
-.thread .edit {
-  background: none;
-  color: var(--dim);
-  font: inherit;
-  margin-left: 8px;
-  min-height: 0;
-  padding: 0;
-  text-decoration: underline;
-}
-.thread .edit:hover {
-  color: #fff;
-}
 .chart {
   display: block;
   fill: #fff;

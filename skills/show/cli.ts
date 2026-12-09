@@ -1,6 +1,6 @@
 // The agent's side of show: every verb talks to the daemon over its Unix socket, one request per call, and an
 // error is `show: <code>: <message>` on stderr, the code the contract.
-import { type Schema, unknown as anything, list, object, parse, string } from 'verax';
+import { type Schema, unknown as anything, boolean, list, object, parse, string } from 'verax';
 import { loose } from '#loose';
 import { summaryShape } from './shapes.ts';
 
@@ -43,7 +43,7 @@ const USAGE: Record<string, string> = {
   serve: '',
   setup: '',
   status: '<slug> [line…]',
-  update: '<slug> <plan.json> [--quiet]',
+  update: '<slug> <plan.json>',
   wait: '<slug>',
 };
 const GLOB = new Bun.Glob('{show,*.{css,ts,tsx}}');
@@ -191,26 +191,6 @@ const bootstrap = (argv: string[], tries = BOOTSTRAP_TRIES): Bun.SyncSubprocess<
   return bootstrap(argv, tries - 1);
 };
 
-/**
-send a plan (open, update) and give its URL, shown in the owner's browser unless `--quiet` or SHOW_NO_BROWSER says not to; SHOW_OPENER names another opener, and no opener on a platform without one skips silently
-*/
-const browse = async (
-  request: { body: object; method: string; path: string },
-  flags: string[],
-): Promise<string> => {
-  const { url } = await call(loose('shown', { url: string() }), request);
-  const { SHOW_NO_BROWSER, SHOW_OPENER } = Bun.env;
-  const opener = SHOW_OPENER ?? (process.platform === 'darwin' ? 'open' : '');
-  if (opener !== '' && (SHOW_NO_BROWSER ?? '') === '' && !flags.includes('--quiet')) {
-    try {
-      Bun.spawn([opener, url], { stderr: 'ignore', stdin: 'ignore', stdout: 'ignore' }).unref();
-    } catch {
-      // a browser that will not open never fails the verb
-    }
-  }
-  return url;
-};
-
 const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> = {
   close: async ([slug]) => {
     await call(anything(), { method: 'DELETE', path: `/plans/${slug}` });
@@ -240,20 +220,29 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
         .join('\n') || 'no open plans'
     );
   },
+  // the plan's URL, shown in the owner's browser when no tab has its page connected (`shown`, the daemon's count
+  // of the page's sockets), unless `--quiet` or SHOW_NO_BROWSER says never; SHOW_OPENER names another opener, and
+  // a platform without one skips silently
   open: async ([file = '', ...rest]) => {
-    const { CLAUDE_CODE_SESSION_ID } = Bun.env;
-    return browse(
-      {
-        body: {
-          plan: plan(file),
-          session: CLAUDE_CODE_SESSION_ID ?? '',
-          slug: rest[rest.indexOf('--slug') + 1],
-        },
-        method: 'POST',
-        path: '/plans',
+    const { CLAUDE_CODE_SESSION_ID, SHOW_NO_BROWSER, SHOW_OPENER } = Bun.env;
+    const { shown, url } = await call(loose('opened', { shown: boolean(), url: string() }), {
+      body: {
+        plan: plan(file),
+        session: CLAUDE_CODE_SESSION_ID ?? '',
+        slug: rest[rest.indexOf('--slug') + 1],
       },
-      rest,
-    );
+      method: 'POST',
+      path: '/plans',
+    });
+    const opener = SHOW_OPENER ?? (process.platform === 'darwin' ? 'open' : '');
+    if (!shown && opener !== '' && (SHOW_NO_BROWSER ?? '') === '' && !rest.includes('--quiet')) {
+      try {
+        Bun.spawn([opener, url], { stderr: 'ignore', stdin: 'ignore', stdout: 'ignore' }).unref();
+      } catch {
+        // a browser that will not open never fails the verb
+      }
+    }
+    return url;
   },
   reply: async ([slug, target, ...text]) => {
     const { id } = await call(loose('replied', { id: string() }), {
@@ -309,8 +298,14 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
     await call(anything(), { body: { lines }, method: 'PUT', path: `/plans/${slug}/status` });
     return `status ${slug}: ${lines.length} lines`;
   },
-  update: async ([slug, file = '', ...rest]) =>
-    browse({ body: { plan: plan(file) }, method: 'PUT', path: `/plans/${slug}` }, rest),
+  update: async ([slug, file = '']) => {
+    const { url } = await call(loose('updated', { url: string() }), {
+      body: { plan: plan(file) },
+      method: 'PUT',
+      path: `/plans/${slug}`,
+    });
+    return url;
+  },
   wait: async ([slug]) => {
     const cursor = `${home()}/${slug}/cursor`;
     const after = Number(Bun.file(cursor).size > 0 ? readFileSync(cursor, 'utf8') : 0);

@@ -1,7 +1,6 @@
 // The page, rendered on the server and hydrated in the browser from the same state: the index of open plans,
 // or one plan's questions. Live changes arrive as whole states through `publish`.
-import type { HudEvents, Thread as HudThread } from '@jlg/hud';
-import { eventName } from '@jlg/hud/protocol';
+import type { Thread as HudThread } from '@jlg/hud';
 import {
   type CSSProperties,
   type ReactElement,
@@ -65,7 +64,16 @@ type Status = {
 /**
 the fields of hud's thread that show reads: one hud renames or retypes fails the build here
 */
-type Thread = Pick<HudThread, 'id' | 'messages' | 'page' | 'selector' | 'status'>;
+type Thread = Pick<HudThread, 'context' | 'id' | 'messages' | 'page' | 'read' | 'status' | 'turn'>;
+/**
+what the page uses of hud's `<hud-link>`: its writes, each resolving once the server took it, and the page's threads,
+announced by a `threads` event
+*/
+type Link = Element & {
+  open: (element: Element, text: string, aim: { left: number; top: number }) => Promise<string>;
+  reply: (id: string, text: string) => Promise<string>;
+  threads: ReadonlyMap<string, unknown>;
+};
 /**
 whose move a question waits on: his, the agent's because he spoke last, the agent's by its own `--working` reply, or
 no one's
@@ -78,10 +86,11 @@ type Summary = Record<Exclude<Turn, 'resolved'>, number> & {
   url: string;
 };
 /**
-the question's horizontal and vertical place in a hud thread, in percent of the question
+where a Send pins its hud thread on the question, from its left and top, in percent of its box
 */
-const HUD_X = 98;
-const HUD_Y = 2;
+const HUD_LEFT = 98;
+const HUD_TOP = 2;
+const HUD_AIM = { left: HUD_LEFT, top: HUD_TOP };
 /**
 the leading characters of a session shown to a person
 */
@@ -166,10 +175,29 @@ const refusal = object('refusal', {
   error: object('error', { code: string(), message: string() }),
 });
 /**
-whether a document event carries hud's threads
+whether `value` is `<hud-link>`, told by its fields: the shell's element is of another realm, which no `instanceof`
+here takes
 */
-function isThreads(event: Event): event is CustomEvent<{ threads: Thread[] }> {
-  return event.type === eventName('threads');
+function isLink(value: unknown): value is Link {
+  return typeof value === 'object' && value !== null && 'threads' in value;
+}
+/**
+hud's `<hud-link>`: under hud's shell the page is framed and the element is the shell's, in the document around it;
+unframed, one on the page itself; none without hud
+*/
+function linkOf(): Link | undefined {
+  // through globalThis: a window that implements no frames has no `frameElement`
+  const host: unknown = (globalThis.frameElement?.ownerDocument ?? document).querySelector(
+    'hud-link',
+  );
+  return isLink(host) ? host : undefined;
+}
+/**
+the element's threads that are whole hud threads, cloned into this page's realm first: the shell's objects have its
+`Object.prototype`, which no plain-object check here takes
+*/
+function threadsOf(host: Link): Thread[] {
+  return structuredClone(host.threads.values().toArray()).filter((one) => is(one, threadShape));
 }
 /**
 replace the page's state (a frame from the socket) or merge hud's threads into it
@@ -198,7 +226,7 @@ the question's newest hud thread on the plan at `slug`
 */
 function threadOf(slug: string, question: Asked, threads: Thread[] = []): Thread | undefined {
   return threads.findLast(
-    (one) => one.page === `/${slug}` && one.selector === selectorOf(question),
+    (one) => one.page === `/${slug}` && one.context.selector === selectorOf(question),
   );
 }
 function turnOf(question: Asked, status: Status, thread?: Thread): Turn {
@@ -248,63 +276,49 @@ function Send({
 }
 
 /**
-say `text` on the question's hud thread as the owner (the daemon expects it, so it is no second event), and settle
-once hud's threads carry it or SETTLE_MS pass
+settles once one of `host`'s threads `isFound`, or SETTLE_MS pass
 */
-async function say(
-  question: Asked,
-  thread: Thread | undefined,
-  // `index` is the message an Edit reopened: its words are rewritten in place, hud's own edit
-  { index, text }: Readonly<{ index?: number | undefined; text: string }>,
-): Promise<void> {
-  return new Promise((settle) => {
-    const host = document.querySelector('hud-link');
-    const count = thread?.messages.length ?? 0;
-    const finish = new AbortController();
-    function heard(event: Event): void {
-      if (
-        isThreads(event) &&
-        event.detail.threads.some(
-          (one) =>
-            one.page === location.pathname &&
-            one.selector === selectorOf(question) &&
-            (index === undefined
-              ? one.messages.length > count
-              : one.messages[index]?.text === text),
-        )
-      ) {
-        finish.abort();
+async function carried(host: Link, isFound: (thread: Thread) => boolean): Promise<void> {
+  const hit = new AbortController();
+  const done = AbortSignal.any([hit.signal, AbortSignal.timeout(SETTLE_MS)]);
+  host.addEventListener(
+    'threads',
+    () => {
+      if (threadsOf(host).some((one) => isFound(one))) {
+        hit.abort();
       }
-    }
-    const timer = setTimeout(
-      () => {
-        finish.abort();
-      },
-      host ? SETTLE_MS : 0,
-    );
-    finish.signal.addEventListener('abort', () => {
-      clearTimeout(timer);
-      host?.removeEventListener(eventName('threads'), heard);
-      settle();
-    });
-    host?.addEventListener(eventName('threads'), heard);
-    host?.dispatchEvent(
-      thread && index !== undefined
-        ? new CustomEvent(eventName('edit'), {
-            detail: { id: thread.id, index, text } satisfies HudEvents['edit'],
-          })
-        : new CustomEvent(eventName(thread ? 'reply' : 'open'), {
-            detail: thread
-              ? ({ id: thread.id, text } satisfies HudEvents['reply'])
-              : ({
-                  selector: selectorOf(question),
-                  text,
-                  x: HUD_X,
-                  y: HUD_Y,
-                } satisfies HudEvents['open']),
-          }),
-    );
+    },
+    { signal: done },
+  );
+  await new Promise((settle) => {
+    done.addEventListener('abort', settle);
   });
+}
+/**
+say `text` on the question's hud thread as the owner (the daemon expects it, so it is no second event), through
+`<hud-link>`'s `reply`, or `open` on the question when it has none; settle once hud's threads carry it, hud refuses
+it, or SETTLE_MS pass
+*/
+async function say(question: Asked, thread: Thread | undefined, text: string): Promise<void> {
+  const host = linkOf();
+  const element = document.querySelector(selectorOf(question));
+  if (!host || !element) {
+    return;
+  }
+  const heard = carried(
+    host,
+    (one) =>
+      one.page === location.pathname &&
+      one.context.selector === selectorOf(question) &&
+      one.messages.length > (thread?.messages.length ?? 0),
+  );
+  const sent = thread ? host.reply(thread.id, text) : host.open(element, text, HUD_AIM);
+  try {
+    await sent;
+    await heard;
+  } catch {
+    // refused (a thread gone from hud): nothing more will come of it, and `heard` ends on its own
+  }
 }
 
 /**
@@ -334,40 +348,13 @@ async function refused(verb: string, body: object): Promise<string> {
 }
 
 /**
-the choices an answer picked on
-*/
-function idsOf(answer: Answer): string[] {
-  return Object.entries(answer.picks ?? {}).flatMap(([id, values]) =>
-    values.length > 0 ? [id] : [],
-  );
-}
-/**
-the answer a line in the thread says, by its words
-*/
-function answerOf(question: Asked, answers: Answer[], text: string): Answer | undefined {
-  return answers.findLast(
-    (one) =>
-      spoken(question, {
-        message: one.message ?? '',
-        notes: one.notes ?? {},
-        picks: one.picks ?? {},
-      }) === text,
-  );
-}
-/**
-the owner's last answer on a question
-*/
-function lastAnswer(question: Asked, events: Entry[]): Answer | undefined {
-  return events.findLast(
-    (entry): entry is ['answer', Answer] =>
-      entry[0] === 'answer' && entry[1].question === question.id,
-  )?.[1];
-}
-/**
 the owner's last answer on a question, its labels or else his message, set after the title once resolved
 */
 function chosenSuffix(question: Asked, events: Entry[]): string {
-  const last = lastAnswer(question, events);
+  const last = events.findLast(
+    (entry): entry is ['answer', Answer] =>
+      entry[0] === 'answer' && entry[1].question === question.id,
+  )?.[1];
   const said =
     choicesOf(question)
       .flatMap((one) => picked(one, last?.picks?.[one.id] ?? []))
@@ -541,20 +528,20 @@ function QuestionView({
   question: Asked;
   thread: Thread | undefined;
 }>): ReactNode {
-  const answer = lastAnswer(question, events);
-  // a choice he has sent no pick on starts on the agent's leans, the ★ options
-  const [chosen, setChosen] = useState(
-    () => preset?.chosen ?? { ...leans(question), ...answer?.picks },
-  );
-  // each pick-one option's comment, by `<choice id>:<value>`, so it outlives its pick
-  const [notes, setNotes] = useState(preset?.notes ?? {});
+  // every choice stays drawn, on his latest picks, and one he has sent no pick on on the agent's leans, the ★ options
   const answers = events.flatMap((entry) =>
     entry[0] === 'answer' && entry[1].question === question.id ? [entry[1]] : [],
   );
-  // a choice he has answered folds into its line in the thread, until an Edit there reopens it
-  const sent = new Set(answers.flatMap((one) => idsOf(one)));
-  // the line an Edit opened, and the picks to go back to if he cancels
-  const [editing, setEditing] = useState<{ before: typeof chosen; ids: string[]; index: number }>();
+  const answer = answers.at(-1);
+  const [chosen, setChosen] = useState(
+    () =>
+      preset?.chosen ?? {
+        ...leans(question),
+        ...Object.fromEntries(answers.flatMap((one) => Object.entries(one.picks ?? {}))),
+      },
+  );
+  // each pick-one option's comment, by `<choice id>:<value>`, so it outlives its pick
+  const [notes, setNotes] = useState(preset?.notes ?? {});
   const [problem, action] = useActionState(async (_previous: string, data: FormData) => {
     const said = saidOf(question, data);
     // the button pressed names the verb; a ↵, which names what it sends instead, is an answer
@@ -567,30 +554,10 @@ function QuestionView({
     setNotes({});
     // a resolve says nothing on hud: it closes the question's threads instead
     if (verb === 'answer') {
-      await say(question, thread, { index: editing?.index, text: spoken(question, said) });
-      setEditing(undefined);
+      await say(question, thread, spoken(question, said));
     }
     return '';
   }, '');
-  /**
-  the choices `isShown` holds for, each a part: under the thread while unanswered, in its line of the thread on an Edit
-  */
-  function choices(isShown: (id: string) => boolean): ReactElement[] {
-    return choicesOf(question)
-      .filter((one) => isShown(one.id))
-      .map((one) => (
-        <div className="part" key={one.id}>
-          {one.title === undefined ? undefined : <h3>{one.title}</h3>}
-          <ChoiceView
-            choice={one}
-            chosen={chosen}
-            notes={notes}
-            setChosen={setChosen}
-            setNotes={setNotes}
-          />
-        </div>
-      ));
-  }
   return (
     <article className="question" id={`question-${question.id}`}>
       <h2>{question.title}</h2>
@@ -606,40 +573,32 @@ function QuestionView({
         )}
         {thread === undefined ? undefined : (
           <ol className="thread">
-            {thread.messages.map((message, at) => {
-              // his line that answered choices: Edit brings them back with its picks, to say it again in place
-              const said =
-                message.author === 'user' ? answerOf(question, answers, message.text) : undefined;
-              const ids = said === undefined ? [] : idsOf(said);
-              const open = editing?.index === at ? editing : undefined;
-              return (
-                <li className={message.author} key={`${at}`}>
-                  <small>
-                    {message.author === 'agent' ? 'agent' : 'you'}
-                    {' · '}
-                    <Time at={message.at} />
-                    {message.edited === undefined ? undefined : ' · edited'}
-                    {ids.length === 0 ? undefined : (
-                      <button
-                        className="edit"
-                        onClick={() => {
-                          setChosen(open ? open.before : { ...chosen, ...said?.picks });
-                          setEditing(open ? undefined : { before: chosen, ids, index: at });
-                        }}
-                        type="button"
-                      >
-                        {open ? 'Cancel' : 'Edit'}
-                      </button>
-                    )}
-                  </small>
-                  {/* an Edit opens its choices here, in the line's own place */}
-                  {open ? choices((id) => open.ids.includes(id)) : message.text}
-                </li>
-              );
-            })}
+            {thread.messages.map((message, at) => (
+              <li className={message.author} key={`${at}`}>
+                <small>
+                  {message.author === 'agent' ? 'agent' : 'you'}
+                  {' · '}
+                  <Time at={message.at} />
+                  {message.edited === undefined ? undefined : ' · edited'}
+                </small>
+                {message.text}
+              </li>
+            ))}
           </ol>
         )}
-        {choices((id) => !sent.has(id))}
+        {/* every choice, answered or not: a Send adds a line to the thread, the newest answer on a choice wins */}
+        {choicesOf(question).map((one) => (
+          <div className="part" key={one.id}>
+            {one.title === undefined ? undefined : <h3>{one.title}</h3>}
+            <ChoiceView
+              choice={one}
+              chosen={chosen}
+              notes={notes}
+              setChosen={setChosen}
+              setNotes={setNotes}
+            />
+          </div>
+        ))}
         {/* ↵ sends the words as his own option, Ask as a question with the picks */}
         <div className="compose">
           <textarea
@@ -834,5 +793,5 @@ function App({ initial }: Readonly<{ initial: State }>): ReactNode {
   );
 }
 
-export { App, isThreads, publish, selectorOf, stateShape, threadOf, turnOf };
+export { App, linkOf, publish, selectorOf, stateShape, threadOf, threadsOf, turnOf };
 export type { Entry, Preset, State, Status, Summary, Thread, Turn };

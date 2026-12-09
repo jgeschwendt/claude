@@ -1,6 +1,6 @@
 // What the daemon, its CLI and its page each read of the others' data, checked at the boundary. Each object holds
-// the fields its readers use and tolerates the rest, as hud's threads carry a pin's x and y.
-import { enums, int, list, literal, optional, record, string, tuple, union } from 'verax';
+// the fields its readers use and tolerates the rest, as hud's threads carry a pin's left and top.
+import { boolean, enums, int, list, literal, optional, record, string, tuple, union } from 'verax';
 import { loose } from '#loose';
 
 const words = optional(string());
@@ -40,19 +40,36 @@ const summaryShape = loose('summary', {
   working: int(),
   yours: int(),
 });
+const author = enums(['agent', 'user']);
 const message = loose('message', {
   at: string(),
-  author: enums(['agent', 'user']),
+  author,
   // when hud's edit last rewrote it
   edited: optional(string()),
+  id: string(),
   text: string(),
 });
+/**
+the element a thread is on: how hud finds it again (`selector`) and describes it
+*/
+const context = loose('context', {
+  heading: words,
+  label: string(),
+  selector: string(),
+  tag: string(),
+});
+/**
+hud's thread as its store holds it: the element it is on, whose `turn` it is and whether that side has `read` the
+other's latest
+*/
 const threadShape = loose('thread', {
+  context,
   id: string(),
   messages: list(message),
   page: string(),
-  selector: string(),
+  read: boolean(),
   status: enums(['open', 'resolved']),
+  turn: author,
 });
 const statusShape = loose('status', {
   at: words,

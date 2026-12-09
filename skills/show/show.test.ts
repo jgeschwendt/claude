@@ -1,6 +1,7 @@
 // End to end in this process, so the coverage counts: real daemons on port 0 under scratch state, driven through
 // the CLI's `run`, and the page's HTTP and WebSocket surface through the hud child at the door: `@jlg/hud`'s own
 // server, as the daemon resolves it.
+import { routes } from '@jlg/hud/protocol';
 import { afterAll, afterEach, expect, test } from 'bun:test';
 import { unknown as anything, int, list, parse, record, scalar, string } from 'verax';
 import { KINDS, planShape, validate } from './catalog.tsx';
@@ -26,6 +27,10 @@ const DIR = import.meta.dir;
 const EXAMPLE = `${DIR}/example.json`;
 const EXECUTABLE = 0o755;
 const FORBIDDEN = 403;
+/**
+the script hud adds to a page it relays, `<hud-link>` mounting itself on its server's way in
+*/
+const HUD_SCRIPT = `<script data-server="${routes.link}" src="${routes.script}" type="module"></script>`;
 const PLAN = parse(JSON.parse(readFileSync(EXAMPLE, 'utf8')), list(anything()));
 /**
 the characters of an id the CLI prints
@@ -608,16 +613,17 @@ test('open validates, registers and lists; the page renders it; Host and Origin 
 });
 
 test('the catalog shows every kind beside its source and every state of a question, and records nothing', async () => {
-  // hud marks every page it relays, the catalog as any other
+  // hud puts `<hud-link>`'s script on every page it relays, the catalog as any other (a tab's navigation gets hud's
+  // shell instead, which frames the page)
   const { root, url } = await boot();
   const index = await textOf(fetch(url));
-  expect(index).toContain('<hud-link server>');
+  expect(index).toContain(HUD_SCRIPT);
   expect(index).toContain('<a class="back" href="/ui">');
   const response = await fetch(`${url}ui`);
   const page = await response.text();
   expect(response.status).toBe(OK);
   expect(page).toContain('<body class="ui">');
-  expect(page).toContain('<hud-link server>');
+  expect(page).toContain(HUD_SCRIPT);
   // every kind heads a part, and every part of example.json but a choice sits beside its highlighted source
   expect(
     KINDS.filter((kind) =>
@@ -658,11 +664,11 @@ test('the catalog shows every kind beside its source and every state of a questi
   expect(page).toContain('<section class="working"><h2>Agent working · 1</h2>');
   expect(page).toContain('<section class="waiting"><h2>Waiting on the agent · 1</h2>');
   expect(page).toContain('<summary>✓ Resolved<!-- --> · land as it is</summary>');
-  // an answered choice folds into its line of the thread, which carries the Edit that reopens it
-  expect(page).toContain(
-    '<button class="edit" type="button">Edit</button></small>land: land as it is</li><li class="agent">',
+  // an answered choice is a plain line of the thread, and stays drawn under it on his pick
+  expect(page).toContain('</small>land: land as it is</li><li class="agent">');
+  expect(page.slice(page.indexOf('id="question-working"')).split('</article>', 1)[0]).toContain(
+    'name="pick:land" checked="" value="land"',
   );
-  expect(page.slice(page.indexOf('id="question-working"'))).not.toContain('name="pick:');
   // its own socket frame, so a new daemon version reloads it as it does a plan
   const socket = new WebSocket(`${url}ui`.replace('http', 'ws'));
   const frame = await new Promise((resolve) => {
@@ -694,7 +700,7 @@ test('the catalog shows every kind beside its source and every state of a questi
 his hud comment on the catalog of the daemon at `to`, pinned on `selector`: the id of its thread
 */
 const pin = async (to: string, selector: string, text: string): Promise<string> => {
-  const threads = await speak(to, { name: 'open', page: '/ui', selector, text });
+  const threads = await speak(to, { action: 'open', page: '/ui', selector, text });
   return String(threads.at(-1)?.id);
 };
 
@@ -886,11 +892,15 @@ test('threads: the owner speaks on hud, the agent replies and resolves', async (
     selector: string;
     text: string;
   }): Promise<{ id: string }> => {
-    const threads = await speak(url.replace('lints-canon', ''), {
-      name: frame.id === undefined ? 'open' : 'reply',
-      ...frame,
-    });
-    return { id: frame.id ?? String(threads.at(-1)?.id) };
+    const { id, ...open } = frame;
+    const door = url.replace('lints-canon', '');
+    const threads = await speak(
+      door,
+      id === undefined
+        ? { action: 'open', ...open }
+        : { action: 'reply', id, page: open.page, text: open.text },
+    );
+    return { id: id ?? String(threads.at(-1)?.id) };
   };
   expect(await show('reply', 'lints-canon', 'land', 'hi')).toEqual([
     1,
@@ -1003,7 +1013,7 @@ test('update, status, close and the routes that refuse', async () => {
   expect(await show('open', EXAMPLE)).toEqual([0, url]);
 });
 
-test('open and update show the plan in the browser, unless told not to', async () => {
+test('open shows the plan in the browser when no tab has it, update never', async () => {
   const { root } = await boot();
   const opener = `${root}/opener`;
   const seen = `${root}/opened`;
@@ -1026,16 +1036,30 @@ test('open and update show the plan in the browser, unless told not to', async (
   try {
     const url = await said('open', EXAMPLE);
     expect(await landed(1)).toEqual([url]);
-    await show('update', 'lints-canon', EXAMPLE);
-    expect(await landed(2)).toEqual([url, url]);
-    await show('update', 'lints-canon', EXAMPLE, '--quiet');
-    expect(await quiet()).toEqual([url, url]);
-    Object.assign(Bun.env, { SHOW_NO_BROWSER: '1' });
-    await show('update', 'lints-canon', EXAMPLE);
-    expect(await quiet()).toEqual([url, url]);
-    Reflect.deleteProperty(Bun.env, 'SHOW_NO_BROWSER');
-    Object.assign(Bun.env, { SHOW_OPENER: `${root}/missing` });
+    const again = async (...flags: string[]): Promise<unknown[]> => {
+      await show('close', 'lints-canon');
+      return show('open', EXAMPLE, ...flags);
+    };
     expect(await show('update', 'lints-canon', EXAMPLE)).toEqual([0, url]);
+    await again('--quiet');
+    Object.assign(Bun.env, { SHOW_NO_BROWSER: '1' });
+    await again();
+    Reflect.deleteProperty(Bun.env, 'SHOW_NO_BROWSER');
+    // a tab left on the slug keeps its socket through the close: the plan opened again is already shown
+    const tab = new WebSocket(url.replace('http', 'ws'));
+    await new Promise((resolve) => {
+      tab.addEventListener('open', resolve);
+    });
+    await again();
+    expect(await quiet()).toEqual([url]);
+    tab.close();
+    await new Promise((resolve) => {
+      tab.addEventListener('close', resolve);
+    });
+    await again();
+    expect(await landed(2)).toEqual([url, url]);
+    Object.assign(Bun.env, { SHOW_OPENER: `${root}/missing` });
+    expect(await again()).toEqual([0, url]);
   } finally {
     Object.assign(Bun.env, { SHOW_NO_BROWSER: '1' });
     Reflect.deleteProperty(Bun.env, 'SHOW_OPENER');
@@ -1049,7 +1073,7 @@ test('state survives a restart, a wait rides through it, and every stop drains o
   const listed = await said('list');
   const [listing] = listed.split('lints-canon', 1);
   await speak(String(listing), {
-    name: 'open',
+    action: 'open',
     page: '/lints-canon',
     selector: 'h1',
     text: 'before',

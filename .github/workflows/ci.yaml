@@ -40,7 +40,7 @@ jobs:
       # types resolve from; bump the sha when show needs a newer hud.
       - run: |
           git clone --quiet https://github.com/jgeschwendt/typescript.git ../../typescript/main
-          git -C ../../typescript/main checkout --quiet b8b873457b0ded9d5c092fcd774c56946b68acac
+          git -C ../../typescript/main checkout --quiet 30fd31f4f7bce8d761437c5c0bd93df8a48c55c1
           mise x -- bun install --cwd ../../typescript/main --frozen-lockfile
           mise x -- bun run --cwd ../../typescript/main/packages/hud build
       - run: mise x -- bun install --frozen-lockfile

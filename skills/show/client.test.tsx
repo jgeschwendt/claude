@@ -76,13 +76,14 @@ afterAll(async () => {
 });
 
 /**
-poll until `found` holds: React and the sockets settle on their own schedule
+poll until `found` holds: React and the sockets settle on their own schedule; a wait that runs out fails under its
+own source, which names it
 */
 async function until(found: () => boolean | undefined, tries = 0): Promise<void> {
   if (found() === true) {
     return;
   }
-  expect(tries).toBeLessThan(TRIES);
+  expect(tries, String(found)).toBeLessThan(TRIES);
   await Bun.sleep(WAIT_MS);
   await until(found, tries + 1);
 }
@@ -188,15 +189,17 @@ const ANSWERED: State = {
   preset: {
     duo: {
       thread: {
+        context: { label: 'Both', selector: '#question-duo', tag: 'article' },
         id: 'thread-duo',
         messages: [
-          { at: AT, author: 'user', text: 'first: Zed' },
-          { at: AT, author: 'agent', edited: AT, text: 'On it.' },
-          { at: AT, author: 'user', text: 'hm' },
+          { at: AT, author: 'user', id: 'm1', text: 'first: Zed' },
+          { at: AT, author: 'agent', edited: AT, id: 'm2', text: 'On it.' },
+          { at: AT, author: 'user', id: 'm3', text: 'hm' },
         ],
         page: '/lints-canon',
-        selector: '#question-duo',
+        read: false,
         status: 'open',
+        turn: 'agent',
       },
     },
   },
@@ -219,6 +222,32 @@ function mount(state: State = initial): () => void {
     root.unmount();
     document.body.replaceChildren();
   };
+}
+/**
+the threads `host` holds, replaced whole and announced, as `<hud-link>`'s socket does
+*/
+function draw(host: Element, threads: readonly object[]): void {
+  Object.assign(host, { threads: new Map(threads.map((one) => [Reflect.get(one, 'id'), one])) });
+  host.dispatchEvent(new Event('threads'));
+}
+/**
+a stand-in `<hud-link>`: its `open` (with the element's selector, by id) and `reply` go to `hud`, which answers with
+the threads after it, drawn on the element before the write resolves, as a socket's frame can beat the POST's 204
+*/
+function standIn(
+  hud: (action: 'open' | 'reply', fields: Record<string, unknown>) => Promise<object[]>,
+): Element {
+  const host = document.createElement('hud-link');
+  async function take(action: 'open' | 'reply', fields: Record<string, unknown>): Promise<string> {
+    draw(host, await hud(action, fields));
+    return '';
+  }
+  return Object.assign(host, {
+    open: async (element: Element, text: string, aim: object) =>
+      take('open', { ...aim, selector: `#${element.id}`, text }),
+    reply: async (id: string, text: string) => take('reply', { id, text }),
+    threads: new Map(),
+  });
 }
 /**
 the daemon's yes to a POST, a tick later as over the wire
@@ -360,67 +389,61 @@ test('Send all shows with two choices, off with nothing picked as a pick-many �
   posted.mockRestore();
 });
 
-test('an answered choice folds into its line: Edit reopens it there on its picks, Cancel puts them back, a Send rewrites the line', async () => {
+test('an answered choice stays drawn on his picks, and each Send adds its own line to the thread', async () => {
   const posted = spyOn(globalThis, 'fetch').mockImplementation(
     Object.assign(accept, { preconnect: fetch.preconnect }),
   );
-  // a <hud-link> that takes an edit and hands the thread back with the line rewritten
-  const host = document.createElement('hud-link');
+  // a <hud-link> that takes a reply and hands the thread back with the line added; refused, it says so and adds none
   const heard: unknown[] = [];
-  for (const name of ['edit', 'open', 'reply']) {
-    host.addEventListener(`hud:${name}`, (event) => {
-      const detail = parse(Reflect.get(event, 'detail'), fieldsOf);
-      heard.push([name, detail]);
-      const messages = [{ at: AT, author: 'user', text: detail['text'] }];
-      const threads = [{ ...ANSWERED.preset?.['duo']?.thread, messages }];
-      host.dispatchEvent(new CustomEvent('hud:threads', { detail: { threads } }));
-    });
-  }
+  const thread = { ...ANSWERED.preset?.['duo']?.thread, page: location.pathname };
+  const refusing = { isOn: false };
+  const host = standIn(async (_action, fields) => {
+    // over the wire, a tick later
+    await Bun.sleep(0);
+    heard.push(fields);
+    if (refusing.isOn) {
+      throw new Error('hud: the server refused the reply, 404');
+    }
+    thread.messages = [
+      ...(thread.messages ?? []),
+      { at: AT, author: 'user', id: crypto.randomUUID(), text: String(fields['text']) },
+    ];
+    return [thread];
+  });
   const unmount = mount(ANSWERED);
   document.body.append(host);
-  const lines = [...question('duo').querySelectorAll(':scope .thread li')];
-  const [line] = lines;
-  function shown(): unknown[] {
-    return [
-      lines.map((each) => each.querySelector('.edit')?.textContent),
-      [...question('duo').querySelectorAll('fieldset')].map(
-        (each) => each.closest('li, form')?.tagName,
-      ),
-      checked('duo'),
-      buttonIn(question('duo'), '[aria-label="Send all"]').disabled,
-    ];
-  }
+  // his answer is a plain line, and both choices stay under the thread, the answered one on what he picked
+  expect(
+    [...question('duo').querySelectorAll(':scope .thread li')].map((each) =>
+      each.textContent.replace(/\d\d:\d\d/u, '00:00'),
+    ),
+  ).toEqual(['you · 00:00first: Zed', 'agent · 00:00 · editedOn it.', 'you · 00:00hm']);
+  expect(question('duo').querySelectorAll(':scope > form > .part fieldset')).toHaveLength(2);
+  expect(checked('duo')).toEqual(['zed']);
   /**
-  press the line's Edit, or its Cancel, drawn at once
+  pick `value` and send it with its ↵: hud hears one more line, and the choice stays on that pick
   */
-  function toggle(): void {
-    flushSync(() => {
-      buttonIn(question('duo'), '.thread .edit').click();
-    });
+  async function answer(value: string): Promise<void> {
+    const sends = heard.length;
+    pick('duo', value);
+    buttonIn(question('duo'), `button[value="first:${value}"]`).click();
+    await until(() => heard.length > sends);
+    expect(checked('duo')).toEqual([value]);
   }
-  // the pick-one he answered is in its line, behind an Edit; the agent's line and his words alone have none
-  expect(lines.map((each) => each.textContent.replace(/\d\d:\d\d/u, '00:00'))).toEqual([
-    'you · 00:00Editfirst: Zed',
-    'agent · 00:00 · editedOn it.',
-    'you · 00:00hm',
+  await answer('why');
+  await answer('zed');
+  // a reply hud refuses (its thread gone) settles the Send at once: nothing more will come of it
+  refusing.isOn = true;
+  await answer('why');
+  await until(() => !buttonIn(question('duo'), 'button[value=answer]').disabled);
+  expect(heard).toEqual([
+    { id: 'thread-duo', text: 'first: Why' },
+    { id: 'thread-duo', text: 'first: Zed' },
+    { id: 'thread-duo', text: 'first: Why' },
   ]);
-  const folded = [['Edit', undefined, undefined], ['FORM'], [], true];
-  expect(shown()).toEqual(folded);
-  // Edit draws the choice in the line's place on the picks it said, and Cancel goes back to the picks before
-  toggle();
-  const reopened = [['Cancel', undefined, undefined], ['LI', 'FORM'], ['zed'], false];
-  expect(shown()).toEqual(reopened);
-  expect(line?.textContent).not.toContain('first: Zed');
-  pick('duo', 'why');
-  toggle();
-  expect(shown()).toEqual(folded);
-  // sent from the line, the answer is recorded and hud rewrites that message: no new one is said
-  toggle();
-  expect(shown()).toEqual(reopened);
-  buttonIn(question('duo'), 'li button[value="first:why"]').click();
-  await until(() => line?.querySelector('.edit')?.textContent === 'Edit');
-  expect(heard).toEqual([['edit', { id: 'thread-duo', index: 0, text: 'first: Why' }]]);
   expect(bodiesOf(posted.mock.calls)).toEqual([
+    { message: '', notes: {}, picks: { first: ['why'] }, question: 'duo' },
+    { message: '', notes: {}, picks: { first: ['zed'] }, question: 'duo' },
     { message: '', notes: {}, picks: { first: ['why'] }, question: 'duo' },
   ]);
   unmount();
@@ -540,6 +563,9 @@ test('the ↵ of an unpicked option sends that option alone, with no comment and
     question: 'land',
   });
   expect(inputIn(question('land'), 'input:checked').value).toBe('land');
+  // the send over before the view goes, or its say lands on the next test's hud
+  await Bun.sleep(SETTLE_MS);
+  await until(() => !buttonIn(question('land'), 'button[value=answer]').disabled);
   unmount();
   posted.mockRestore();
 });
@@ -555,6 +581,28 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   );
   document.body.replaceChildren(...fragment.body.childNodes);
   Reflect.set(globalThis, SHOW_KEY, initial);
+  // a <hud-link> that writes what the page says to hud as the owner, through its way in, and hands the threads back:
+  // there when the page starts, as the shell's is, so the page follows its threads
+  const door = url.replace('lints-canon', '');
+  const host = standIn(async (action, fields) =>
+    speak(
+      door,
+      action === 'open'
+        ? {
+            action,
+            page: location.pathname,
+            selector: String(fields['selector']),
+            text: String(fields['text']),
+          }
+        : {
+            action,
+            id: String(fields['id']),
+            page: location.pathname,
+            text: String(fields['text']),
+          },
+    ),
+  );
+  document.body.append(host);
   await import('./client.tsx');
   await until(() => Object.keys(question('land')).some((key) => key.startsWith('__react')));
 
@@ -577,7 +625,8 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   expect(panel.querySelector('.lit')).toBeFalsy();
   expect(panel.textContent).toBe('plain notes, no highlighting');
 
-  // no <hud-link> yet: a Send records the answer and says nothing
+  // no <hud-link> on the page: a Send records the answer and says nothing
+  host.remove();
   send('else', 'no hud here');
   expect(await waited()).toMatchObject({
     message: 'no hud here',
@@ -609,21 +658,8 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   // a choice he sent no pick on is back on its ★s when the question is drawn anew
   expect(checked('allow')).toEqual(['numeric', 'ascii']);
 
-  // a <hud-link> that sends what the page says over hud's socket as the owner, and hands the threads back
-  const host = document.createElement('hud-link');
+  // hud back on the page
   document.body.append(host);
-  const door = url.replace('lints-canon', '');
-  function draw(threads: object[]): void {
-    host.dispatchEvent(new CustomEvent('hud:threads', { bubbles: true, detail: { threads } }));
-  }
-  async function relay(name: 'open' | 'reply', detail: unknown): Promise<void> {
-    draw(await speak(door, { ...parse(detail, fieldsOf), name, page: location.pathname }));
-  }
-  for (const name of ['open', 'reply'] as const) {
-    host.addEventListener(`hud:${name}`, (event) => {
-      void relay(name, Reflect.get(event, 'detail'));
-    });
-  }
   send('land', 'look first', 'hold');
   expect(await waited()).toMatchObject({
     message: 'look first',
@@ -638,19 +674,14 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   send('land', 'still there?');
   expect(await waited()).toMatchObject({ message: 'still there?' });
   await until(() => question('land').querySelectorAll(':scope .thread li').length === 2);
-  // the choice he answered is folded into its line, which alone carries an Edit
-  expect(question('land').querySelector('fieldset')).toBeNull();
-  expect(
-    [...question('land').querySelectorAll(':scope .thread li')].map(
-      (line) => line.querySelector('.edit')?.textContent,
-    ),
-  ).toEqual(['Edit', undefined]);
+  // the choice he answered stays drawn, on his pick
+  expect(checked('land')).toEqual(['hold']);
 
   // the question he last spoke on waits below the untouched ones; the agent's reply lifts it to the top
   expect(document.querySelector('.waiting article')?.id).toBe('question-land');
   await run(['reply', 'lints-canon', 'land', 'on it']);
   const threads = await native.fetch(`${door}__hud/threads`);
-  draw(parse(await threads.json(), list(fieldsOf)));
+  draw(host, parse(await threads.json(), list(fieldsOf)));
   await until(() => document.querySelector('main > article')?.id === 'question-land');
   expect(document.querySelector('.waiting')).toBeNull();
 
@@ -686,8 +717,8 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
     picks: { keep: ['drop'] },
     question: 'attribute',
   });
-  // a Send's buttons are disabled until hud has carried what it said; then the choice it answered is folded away, and
-  // the pick-many's ↵ waits on a tick
+  // a Send's buttons are disabled until hud has carried what it said; then the choice it answered stays drawn on its
+  // pick, and the pick-many's ↵ waits on a tick
   // (the question is drawn anew as it moves to the agent's turn, so its buttons are found each time)
   function isIdle(): boolean {
     return !buttonIn(question('attribute'), 'button[value=answer]').disabled;
@@ -696,12 +727,12 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
     return buttonIn(question('attribute'), '[aria-label="Send Where it applies"]');
   }
   await until(() => question('attribute').querySelector(':scope .thread li') !== null && isIdle());
-  expect(question('attribute').querySelectorAll('fieldset')).toHaveLength(1);
-  expect(tall().disabled).toBe(true);
+  expect(question('attribute').querySelectorAll('fieldset')).toHaveLength(2);
+  expect([checked('attribute'), tall().disabled]).toEqual([['drop'], true]);
   for (const value of ['tests', 'canon']) {
     inputIn(question('attribute'), `input[value=${value}]`).click();
   }
-  await until(() => question('attribute').querySelectorAll('input:checked').length === 2);
+  await until(() => checked('attribute').join(' ') === 'drop canon tests');
   tall().click();
   expect(await waitedBare()).toEqual({
     at: expect.any(String),
@@ -709,20 +740,25 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
     picks: { where: ['canon', 'tests'] },
     question: 'attribute',
   });
-  // every choice answered, Ask sends his words alone: the picks and the comment went with their own ↵
-  await until(() => question('attribute').querySelector('fieldset') === null && isIdle());
+  // every choice answered stays drawn, so Ask sends his words with its picks again; the comment went with its own ↵
+  await until(isIdle);
   send('attribute', 'all of it');
   const all = await waited();
-  expect(all).toMatchObject({ message: 'all of it' });
+  expect(all).toMatchObject({
+    message: 'all of it',
+    picks: { keep: ['drop'], where: ['canon', 'tests'] },
+  });
   expect(all).not.toHaveProperty('notes');
-  expect(all).not.toHaveProperty('picks');
 
-  // the daemon refuses: the question says why
+  // the daemon refuses: the question says why, and happy-dom logs the page's 400 as a browser would
+  const refused = spyOn(console, 'error').mockReturnValue();
   send('else', ' ');
   await until(
     () =>
       question('else').querySelector('[role=alert]')?.textContent === 'not sent: write a message',
   );
+  expect(refused.mock.calls.join('\n')).toContain('400 (Bad Request)');
+  refused.mockRestore();
 
   // the agent's status arrives over show's socket, no reload
   await run(['status', 'lints-canon', 'decided: hold']);
@@ -742,10 +778,19 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   await run(['close', 'lints-canon']);
   await until(() => reload.mock.calls.length > 0);
 
-  // with the daemon gone, a Send says show is down
+  // with the daemon gone, a Send says show is down, and happy-dom logs the refused connection
+  const down = spyOn(console, 'error').mockReturnValue();
   await daemon.stop('test');
   send('land', 'anyone?');
   await until(
     () => question('land').querySelector('[role=alert]')?.textContent === 'not sent: show is down',
   );
+  expect(down.mock.calls.join('\n')).toContain('ECONNREFUSED');
+  down.mockRestore();
+
+  // the page leaving stops following hud's element, which outlives it in the shell
+  dispatchEvent(new Event('pagehide'));
+  draw(host, []);
+  await Bun.sleep(SETTLE_MS);
+  expect(question('land').querySelector('.thread')).not.toBeNull();
 });

@@ -15,8 +15,8 @@ S=~/.claude/skills/show/show   # every verb; `show` alone prints them
 
 ## The loop
 
-1. `$S open plan.json [--slug s]` validates the plan, each problem naming its question and field, prints the URL and opens the tab in his browser, as `update` does; `--quiet` when he has it open.
-2. Look at it headless: `agent-browser` under your own `AGENT_BROWSER_SESSION`, desktop and `set viewport 420 900`; zero console errors, nothing clipped, no sideways scroll.
+1. `$S open plan.json [--slug s]` validates the plan, each problem naming its question and field, prints the URL and opens a tab in his browser only when none is showing that plan, `--quiet` never; `update` never opens one. ⁅since 2026-12-09 · hud-rebuild ⑲: "show update never opens a tab; show open only when none is open"⁆
+2. Look at it headless: `agent-browser` under your own `AGENT_BROWSER_SESSION`, desktop and `set viewport 420 900`; zero console errors, nothing clipped, no sideways scroll. The plan renders in a frame inside `<hud-link>`, so the top document's body is empty by design: probe `document.querySelector("hud-link").view.document`, and click through the snapshot's iframe ref.
 3. Tell him one line and the link.
 4. `$S wait <slug>` in the background blocks until his next event, prints it as one JSON line and exits. Re-arm it after every event; each arrives exactly once.
 5. Act on each event, `[kind, props]` with `at` and `n` (its place in the log) among the props:
@@ -27,7 +27,7 @@ S=~/.claude/skills/show/show   # every verb; `show` alone prints them
      - the message box's ↵: the words alone, as his own option; Ask: every pick and the words, as a question;
      - a ⋯ reply (More context, Deep compare, Show me a picture, Your call): its words alone as `message`, a request to act on.
 
-     A choice he answered folds into its thread line; Edit there reopens it in place, and a re-send rewrites that line (hud's edit, marked edited) and arrives as a new `answer`: the newest answer on a choice wins.
+     Every choice stays drawn under the thread, answered or not, on his latest picks or else the ★ leans; each Send adds a new line to the thread and arrives as a new `answer`: the newest answer on a choice wins. ⁅since 2026-12-09 · bsd-next: "form isn't showing options"⁆ ⁅since 2026-12-09 · hud-rebuild: "i dont see new options"⁆ ⁅since 2026-12-09 · local-models, twice: "i don't have choices on that form"⁆ ⁅since 2026-12-09 · hud-rebuild: "i need the options again they are gone, we need to fix this"⁆
 
    - `["comment", {question?, text, thread}]`: a comment he left through hud.
    - `["resolve", {question}]`: his own Resolve, its threads already closed; note it and move on.
@@ -35,11 +35,11 @@ S=~/.claude/skills/show/show   # every verb; `show` alone prints them
    A factual claim of his is answered with a probe, not recall.
 
 6. Answer in a few short lines: `$S reply <slug> <question|thread> [--working] <text…>`. A plain reply hands the question back to him; `--working` keeps it yours while work is in flight and nothing is asked of him. `$S status <slug> <line>…` replaces the status lines. `$S update <slug> plan.json` changes the plan and loses nothing he said; when a reply changes the picture, rewrite that question's lead and options in the same step.
-7. `$S resolve <slug> <question|thread>` settles a question; his next Send reopens it. A question acted on leaves the plan in the same update: its outcome becomes a line in an overview `list` titled "Done", its entry deleted from `questions`. `$S close <slug>` when all is done.
+7. `$S resolve <slug> <question|thread>` settles a question; his next Send reopens it. A question acted on leaves the plan in the same update: its outcome becomes a line in an overview `list` titled "Done", its entry deleted from `questions`. While work is in flight, progress goes in `status` and the overview. `$S close <slug>` when all is done.
 
 **A question is a thread, not a ballot.** Work every thread until you can state the proposal, then put that on the plan as its own question.
 
-`$S list` counts each open plan's questions by turn; `$S health` gives the daemon's state and version. An error is `show: <code>: <message>`, exit 1; branch on the code: `ambiguous`, `booting`, `down`, `exists`, `hud` (hud refused the move, as a reply on a resolved thread: the message says why), `invalid`, `no_thread`, `not_found`, `stopping`, `unknown` (sent, outcome not known: check before repeating), `version` (the line names the fix).
+`$S list` counts each open plan's questions by turn; its "agent working" count is only what the plan's `status.json` says, so before calling a plan done or live, check its owning session (`status.json` `session`, its 8-character prefix a directory under `~/.claude/jobs/`): a plan whose session is gone is orphaned, and cleaning up complete plans takes orphans too. `close` deletes the plan's state directory, so an orphan with unresolved threads is copied to `~/.local/state/show-archive/<date>/` first ⁅since 2026-12-09 · "remove the complete /show plans" → "you sure about the others?"⁆. `$S health` gives the daemon's state and version. An error is `show: <code>: <message>`, exit 1; branch on the code: `ambiguous`, `booting`, `down`, `exists`, `hud` (hud refused the move, as a reply on a resolved thread: the message says why), `invalid`, `no_thread`, `not_found`, `stopping`, `unknown` (sent, outcome not known: check before repeating), `version` (the line names the fix).
 
 ## Authoring
 
@@ -112,4 +112,4 @@ Live changes ride WebSockets only, hud's and show's: never an EventSource, a pol
 
 ## The daemon
 
-launchd's `io.jlg.show` (KeepAlive) once `$S setup` has run: restart it with `launchctl kickstart -k gui/$(id -u)/io.jlg.show`, never a hand-started `$S serve` beside it (that is for a test daemon on its own `SHOW_PORT` and `XDG_STATE_HOME`). 127.0.0.1:7469 is `@jlg/hud`'s `src/serve.ts`, the daemon's child: it keeps the threads (`threads.json`, screenshots beside it) and relays every page to the daemon; the two start and stop together, and the daemon does not boot without it (`hud`). hud is the repo's `@jlg/hud` dependency, linked from the sibling `typescript` checkout: the daemon resolves its `serve` export at every boot and imports its routes, events and thread type, so a rename in hud fails show's `tsc`, and the tests run that same server. `SHOW_HUD=<a serve.ts>` overrides the path, and `$S setup` run under one writes it into the job. Plans live under `${XDG_STATE_HOME:-~/.local/state}/show/<slug>/` (`plan.json`, `answers.jsonl`, `status.json`).
+launchd's `io.jlg.show` (KeepAlive) once `$S setup` has run: restart it with `launchctl kickstart -k gui/$(id -u)/io.jlg.show`, never a hand-started `$S serve` beside it (that is for a test daemon on its own `SHOW_PORT` and `XDG_STATE_HOME`). 127.0.0.1:7469 is `@jlg/hud`'s `src/serve.ts`, the daemon's child: it keeps the threads (`threads.json`, screenshots beside it) and relays every page to the daemon; the two start and stop together, and the daemon does not boot without it (`hud`). hud is the repo's `@jlg/hud` dependency, linked from the sibling `typescript` checkout: the daemon resolves its `serve` export at every boot and imports its routes, token header and thread type (the store's shape), so a rename in hud fails show's `tsc` (against hud's built `dist`: rebuild it with `bun run build` in `packages/hud` after hud changes), and the tests run that same server. A tab gets hud's shell, the page framed under the shell's `<hud-link>`: a Send says his words through that element's `open` or `reply`, the page follows its `threads` event. `SHOW_HUD=<a serve.ts>` overrides the path, and `$S setup` run under one writes it into the job. Plans live under `${XDG_STATE_HOME:-~/.local/state}/show/<slug>/` (`plan.json`, `answers.jsonl`, `status.json`).

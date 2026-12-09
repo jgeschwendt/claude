@@ -109,15 +109,19 @@ const catalogOf = (example: Plan, at: string): Catalog => {
     talked.map(({ id, picks, question, spoke }) => [
       id,
       {
+        context: { label: question.title, selector: selectorOf(question), tag: 'article' },
         id,
-        messages: spoke.map((author) => ({
+        messages: spoke.map((author, index) => ({
           at,
           author,
+          id: `${id}-${index}`,
           text: author === 'user' ? spoken(question, { message: '', notes: {}, picks }) : 'On it.',
         })),
         page: `/${UI}`,
-        selector: selectorOf(question),
+        read: false,
         status: id === 'resolved' ? 'resolved' : 'open',
+        // whoever did not speak last
+        turn: spoke.at(-1) === 'user' ? 'agent' : 'user',
       },
     ]),
   );

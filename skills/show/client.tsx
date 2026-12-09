@@ -1,10 +1,9 @@
-// The browser's entry: hydrate the server's render, then follow two WebSockets, show's (whole states) and hud's
-// (threads, through its threads event). Never an EventSource or a streamed fetch: Chromium allows six
-// streams per host:port across every tab, and a seventh plan would hang.
-import { eventName } from '@jlg/hud/protocol';
+// The browser's entry: hydrate the server's render, then follow show's WebSocket (whole states) and hud's
+// `<hud-link>` (the page's threads, through its threads event). Never an EventSource or a streamed fetch: Chromium
+// allows six streams per host:port across every tab, and a seventh plan would hang.
 import { hydrateRoot } from 'react-dom/client';
 import { parse } from 'verax';
-import { App, isThreads, publish, stateShape } from './page.tsx';
+import { App, linkOf, publish, stateShape, threadsOf } from './page.tsx';
 
 /**
 a dropped socket retries after this long
@@ -26,10 +25,18 @@ function connect(): void {
   });
 }
 
-document.addEventListener(eventName('threads'), (event) => {
-  if (isThreads(event)) {
-    publish({ threads: event.detail.threads });
-  }
+// the shell's element outlives this page in its frame: the listener goes as the page does
+const host = linkOf();
+const left = new AbortController();
+host?.addEventListener(
+  'threads',
+  () => {
+    publish({ threads: threadsOf(host) });
+  },
+  { signal: left.signal },
+);
+addEventListener('pagehide', () => {
+  left.abort();
 });
 publish(initial);
 hydrateRoot(document.querySelector('#root') ?? document.body, <App initial={initial} />);

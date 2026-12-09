@@ -1,19 +1,37 @@
 // End-to-end checks on the sync task, copied into a scratch clone of a scratch bare origin (it resolves the checkout
-// from its own path); a second clone, `other`, moves origin. No network, no global Git config, no hooks but a test's.
-import { expect, test } from 'bun:test';
+// from its own path); a second clone, `other`, moves origin. No network, no hooks but a test's, and a global Git
+// config of the rig's own.
+// The gate runs these beside every other step, where each process start costs several times its idle price, so a
+// test spends as few as it can: Git is the binary in its exec path, never a shim in front of it, no command forks
+// `git maintenance`, the stock rig is built once and copied, and sync runs through `bash`, since the first exec of a
+// freshly written executable waits on the OS's check of it.
+import { expect, setDefaultTimeout, test } from 'bun:test';
+
+// What the cuts leave is the task's own processes, some 25 a run and up to four runs a test.
+// Each costs 4 ms idle and 20 to 60 ms under load, so the budget is four times the slowest loaded test.
+
+// ⁅measured 2026-12-09 · junit time of the slowest test over 5 runs, idle then beside 24 CPU spinners on 16 cores: 1.5 s and the 5 s timeout before the cuts, 0.7 s and 4.5 s after⁆
+const BUDGET = 20_000;
+setDefaultTimeout(BUDGET);
 
 const date = await Bun.$`date +%m/%d/%y`.text();
 const TODAY = `sync: ${date.trim()}`;
 const exported = await Bun.$`git rev-parse --local-env-vars`.text();
 const inherited = new Set(exported.split('\n'));
+const core = await Bun.$`git --exec-path`.text();
+const made = await Bun.$`realpath $(mktemp -d)`.text();
+const scratch = made.trim();
+const { PATH } = process.env;
+await Bun.write(`${scratch}/gitconfig`, '[maintenance]\n\tauto = false\n');
 const environment = {
   ...Object.fromEntries(Object.entries(process.env).filter(([name]) => !inherited.has(name))),
   GIT_AUTHOR_EMAIL: 'rig@example.com',
   GIT_AUTHOR_NAME: 'rig',
   GIT_COMMITTER_EMAIL: 'rig@example.com',
   GIT_COMMITTER_NAME: 'rig',
-  GIT_CONFIG_GLOBAL: '/dev/null',
+  GIT_CONFIG_GLOBAL: `${scratch}/gitconfig`,
   GIT_CONFIG_NOSYSTEM: '1',
+  PATH: `${core.trim()}:${PATH}`,
 };
 
 /**
@@ -30,36 +48,56 @@ The stop on a main `ahead` commits past, and one behind, an origin/main at the s
 const refusal = (ahead: number, sha: string): string =>
   `1\nsync: main is ${ahead} ahead of and 1 behind origin/main (${sha}), which an amend cannot resolve; nothing staged\n`;
 
+type Options = { files?: Record<string, string>; subject?: string };
+
 /**
-The scratch origin, whose `main` holds one commit of `subject` (a.txt, b.txt and `files`), its two clones, and `sync`,
-which answers the exit code, then stdout, then stderr
+At `root`, a bare origin whose `main` holds one commit of `subject` (a.txt, b.txt and `files`) and its two clones, the
+first carrying the sync task; each clone names origin by a relative path, so a copy of `root` is a rig of its own
 */
-const rig = async ({
-  files = {},
-  subject = 'sync: 01/01/26',
-}: { files?: Record<string, string>; subject?: string } = {}): Promise<{
+const build = async (
+  root: string,
+  { files = {}, subject = 'sync: 01/01/26' }: Options = {},
+): Promise<string> => {
+  const [checkout, origin, other] = [`${root}/checkout`, `${root}/origin.git`, `${root}/other`];
+  await git(scratch, 'init', '-q', '--bare', '-b', 'main', origin);
+  await git(scratch, 'clone', '-q', origin, checkout);
+  await Promise.all(
+    Object.entries({
+      '.git/info/exclude': '.mise\n',
+      '.mise/tasks/sync': Bun.file(`${import.meta.dir}/sync`),
+      'a.txt': 'a\n',
+      'b.txt': 'b\n',
+      ...files,
+    }).map(async ([path, text]) => Bun.write(`${checkout}/${path}`, text)),
+  );
+  await git(checkout, 'add', '-A');
+  await git(checkout, 'commit', '-qm', subject);
+  await git(checkout, 'push', '-q', 'origin', 'main');
+  await git(scratch, 'clone', '-q', origin, other);
+  await git(checkout, 'config', 'remote.origin.url', '../origin.git');
+  await git(other, 'config', 'remote.origin.url', '../origin.git');
+  return root;
+};
+
+const stock = await build(`${scratch}/stock`);
+
+/**
+A rig of its own, a copy of the stock one unless `options` ask for another first commit: the origin, its two clones,
+and `sync`, which answers the exit code, then stdout, then stderr
+*/
+const rig = async (
+  options?: Options,
+): Promise<{
   checkout: string;
   origin: string;
   other: string;
   sync: (...argv: string[]) => Promise<string>;
 }> => {
-  const scratch = await Bun.$`realpath $(mktemp -d)`.text();
-  const root = scratch.trim();
+  const root = `${scratch}/${Bun.randomUUIDv7()}`;
+  await (options ? build(root, options) : Bun.$`cp -R ${stock} ${root}`);
   const [checkout, origin, other] = [`${root}/checkout`, `${root}/origin.git`, `${root}/other`];
-  await git(root, 'init', '-q', '--bare', '-b', 'main', origin);
-  await git(root, 'clone', '-q', origin, checkout);
-  await Promise.all(
-    Object.entries({ 'a.txt': 'a\n', 'b.txt': 'b\n', ...files }).map(async ([path, text]) =>
-      Bun.write(`${checkout}/${path}`, text),
-    ),
-  );
-  await git(checkout, 'add', '-A');
-  await git(checkout, 'commit', '-qm', subject);
-  await git(checkout, 'push', '-q', 'origin', 'main');
-  await git(root, 'clone', '-q', origin, other);
-  await Bun.$`mkdir -p ${checkout}/.mise/tasks && cp ${import.meta.dir}/sync ${checkout}/.mise/tasks/ && echo .mise > ${checkout}/.git/info/exclude`;
   const sync = async (...argv: string[]): Promise<string> => {
-    const run = await Bun.$`${checkout}/.mise/tasks/sync ${argv}`
+    const run = await Bun.$`bash ${checkout}/.mise/tasks/sync ${argv}`
       .env({ ...environment, STELE: `${checkout}/.mise/tasks/stele` })
       .nothrow()
       .quiet();
@@ -132,8 +170,8 @@ test('a refused lease hands over the line, and a diverged main stops', async () 
 });
 
 // main behind origin stops, and so does a local amend of today's sync beside one another clone published (origin's
-// sha was never main's here); neither stages, commits or pushes. A commit made today but never published is amended.
-test('behind or diverged stops; an unpublished commit is amended', async () => {
+// sha was never main's here); neither stages, commits or pushes.
+test('behind or diverged stops', async () => {
   const { checkout, origin, other, sync } = await rig({ subject: TODAY });
   await Bun.$`echo a2 > ${checkout}/a.txt && echo b2 > ${other}/b.txt`;
   await git(other, 'commit', '-qam', 'next');
@@ -146,12 +184,15 @@ test('behind or diverged stops; an unpublished commit is amended', async () => {
   expect(await sync('a.txt')).toBe(refusal(1, await git(other, 'rev-parse', '--short', 'HEAD')));
   expect(await git(origin, 'rev-parse', 'main')).toBe(await git(other, 'rev-parse', 'HEAD'));
   expect(await git(checkout, 'status', '--short')).toBe('M a.txt');
+});
 
-  const fresh = await rig();
-  await Bun.$`echo a2 > ${fresh.checkout}/a.txt && echo b2 > ${fresh.checkout}/b.txt`;
-  await git(fresh.checkout, 'commit', '-qm', TODAY, 'a.txt');
-  expect(await fresh.sync('b.txt')).toMatch(/^0\namended: \w+ pushed\n$/u);
-  expect(await git(fresh.origin, 'log', '--format=%s', 'main')).toBe(`${TODAY}\nsync: 01/01/26`);
+// A commit made today but never published, on top of origin/main, is amended and published.
+test('an unpublished commit is amended', async () => {
+  const { checkout, origin, sync } = await rig();
+  await Bun.$`echo a2 > ${checkout}/a.txt && echo b2 > ${checkout}/b.txt`;
+  await git(checkout, 'commit', '-qm', TODAY, 'a.txt');
+  expect(await sync('b.txt')).toMatch(/^0\namended: \w+ pushed\n$/u);
+  expect(await git(origin, 'log', '--format=%s', 'main')).toBe(`${TODAY}\nsync: 01/01/26`);
 });
 
 // With a .stele directory, a `stele check` that fails once the paths are staged gets `stele build`, and the lock

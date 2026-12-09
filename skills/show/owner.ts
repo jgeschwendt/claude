@@ -1,37 +1,52 @@
-// The owner's side of hud for the tests: one move of his over hud's browser channel, as hud's layer in the page sends it.
-import { type Detail, routes } from '@jlg/hud/protocol';
+// The owner's side of hud for the tests: one write of his through `<hud-link>`'s way in, as the element posts it.
+import { routes } from '@jlg/hud/protocol';
 import { type Infer, list, parse } from 'verax';
 import { threadShape } from './shapes.ts';
 
 type Thread = Infer<typeof threadShape>;
+/**
+his write: an `open` on a page and selector, or a `reply` on a thread id
+*/
+type Write =
+  | { action: 'open'; page: string; selector: string; text: string }
+  | { action: 'reply'; id: string; page: string; text: string };
 
-// taken at import: a test that registers a DOM afterwards swaps the global for one that is no real socket
-const NATIVE = WebSocket;
+/**
+the point of an `open`'s pin, percent of the element's box, as a click there aims it
+*/
+const MIDDLE = 50;
+const AIM = { left: MIDDLE, top: MIDDLE };
 const threadsShape = list(threadShape);
 
 /**
-send `frame` (an `open` on a page and selector, or a `reply` on a thread id) to the hud at `base`; the threads after it
+the body the element posts for `write`: an `open` carries the element's context and a new thread id, a `reply` a new
+message id
 */
-const speak = async (
-  base: string,
-  frame: Readonly<Partial<Detail> & Pick<Detail, 'name'>>,
-): Promise<Thread[]> => {
-  const socket = new NATIVE(new URL(routes.ws, base.replace('http', 'ws')));
-  const { promise, resolve } = Promise.withResolvers<string>();
-  // the first frame is the threads on connect, the next the threads after the move
-  socket.addEventListener(
-    'message',
-    () => {
-      socket.addEventListener('message', ({ data }) => {
-        resolve(String(data));
-      });
-      socket.send(JSON.stringify(frame));
-    },
-    { once: true },
-  );
-  const after = await promise;
-  socket.close();
-  return parse(JSON.parse(after), threadsShape);
+const bodyOf = (write: Write): object =>
+  write.action === 'open'
+    ? {
+        ...AIM,
+        action: write.action,
+        // a question's article by its id, else the tag the selector names
+        context: {
+          label: '',
+          selector: write.selector,
+          tag: write.selector.startsWith('#') ? 'article' : write.selector,
+        },
+        id: crypto.randomUUID(),
+        page: write.page,
+        text: write.text,
+      }
+    : { ...write, message: crypto.randomUUID() };
+
+/**
+send `write` to the hud at `base`, which takes it with a 204 before anything after it reads; the threads after it,
+every page's
+*/
+const speak = async (base: string, write: Write): Promise<Thread[]> => {
+  await fetch(new URL(routes.link, base), { body: JSON.stringify(bodyOf(write)), method: 'POST' });
+  const threads = await fetch(new URL(routes.threads, base));
+  return parse(await threads.json(), threadsShape);
 };
 
 export { speak };

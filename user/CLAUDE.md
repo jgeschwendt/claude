@@ -61,8 +61,10 @@ Name each repo-relative tool's target—`git -C <repo>`, `mise x -C <repo>`, `cd
 
 - `agent-browser` for autonomous web tasks unless project tools conflict. Co-browsing ("open this so we can work together") means his real Chrome via claude-in-chrome, never an automation window; if the extension won't connect, `osascript -e 'open location "<url>"'` shows him the page meanwhile.
 - Claude Code issues are read with `gh issue view`/`gh search issues` on `anthropics/claude-code`; `claudeissues.com` does not resolve.
+- `floodgate wait <owner>/<repo>#<n>` for a queued PR's landing or bounce, `gh pr checks <n> --watch --fail-fast` for CI, each in the background; never an `until gh …` loop.
+- `jq` over `python3 -c 'import json…'` for JSON.
 - `mise run fetch-pdf <url|file> [-l <last page>] [-o <file>]` for a PDF's text (poppler, installed by mise), never `mkdir`+`curl`+`pdftotext` by hand; `mise run git-where <repo>` for a repo's branch, uncommitted files and last commits, never `git log` then `git status`.
-- `mise run -C <repo> check` is the gate, in one word, in every repo that defines it—never `cargo fmt`/`clippy`/`test` or `stele check && stele emit --check` spelled out by hand; a repo without one gets it before its next gate.
+- `mise run -C <repo> check` is the gate, in one word, in every repo that defines it—never `cargo fmt`/`clippy`/`test` or `stele check && stele emit --check` spelled out by hand as the gate; one step alone to answer one question is a probe (`stele check` for a claim's freshness at a commit). A repo without one gets it before its next gate.
 - `ripgrep` over `grep`.
 - `run-loaded --reason <why> [--for <minutes>] -- <command…>` for anything that loads this Mac on purpose—a stress or soak test, a gate looped beside busy work: bifrost's triggers freeze undeclared load. Never bare busy loops, and never "under load" in a brief without naming it; exit 75 means nothing ran.
 - `sudo` never rides `!`-prefixed commands—no TTY for the password; hand him the line to run in a real terminal.

@@ -1,9 +1,9 @@
-// The daemon's lifecycle against the real process (`show serve`) and the hud it resolves from `@jlg/hud`: one
-// instance by lock, SIGTERM drains and exits 0, hud goes with the daemon however it ends, a kill -9 leaves stale
-// files a restart recovers from, hud's source changing ends it, a version mismatch is named, and the threads the
-// embedded hud stored are carried over. The CLI runs in this process, so its side counts toward coverage.
+// The daemon's lifecycle against the real process (`show serve`) and the hud it resolves from `@jlg/hud`: one instance
+// by lock, SIGTERM drains and exits 0, hud goes with the daemon however it ends, a kill -9 leaves stale files a restart
+// recovers from, a wait rides a restart, hud's source changing ends it, a version mismatch is named, and the threads
+// the embedded hud stored are carried over. The CLI runs in this process, so its side counts toward coverage.
 import { routes } from '@jlg/hud/protocol';
-import { afterAll, expect, test } from 'bun:test';
+import { afterAll, expect, setSystemTime, test } from 'bun:test';
 import { type Infer, unknown as anything, int, list, parse, record, string } from 'verax';
 import { run } from './cli.ts';
 import { speak } from './owner.ts';
@@ -30,6 +30,10 @@ const DIR = import.meta.dir;
 a daemon's environment: this process's less any SHOW_HUD, so each child resolves hud from the package itself
 */
 const ENV = Object.fromEntries(Object.entries(process.env).filter(([name]) => name !== 'SHOW_HUD'));
+/**
+a wait's age when its daemon restarts: far past the bound on one outage
+*/
+const HOUR_MS = 3_600_000;
 /**
 how often a starting daemon is asked whether it is ready
 */
@@ -162,6 +166,40 @@ test(
     expect(health['state']).toBe('ready');
     const [, listing] = await run(['list']);
     expect(listing).toContain('Lifecycle · 0 his turn · 1 waiting on the agent');
+  },
+  LIFECYCLE_MS,
+);
+
+test(
+  'a wait an hour old rides a restart and resumes where it was: an event sent after it is handed over once',
+  async () => {
+    const root = mkdtempSync('/tmp/show-');
+    const [first] = await start(root);
+    await run(['open', planOf(root, 'go'), '--slug', 'rejoin']);
+    const waiting = run(['wait', 'rejoin']);
+    // the wait has sat an hour, far past the bound on one outage, when hud's source changes and the daemon restarts
+    setSystemTime(Date.now() + HOUR_MS);
+    try {
+      first.kill('SIGTERM');
+      expect(await first.exited).toBe(0);
+      const [, { url }] = await start(root);
+      const door = parse(url, string());
+      const comment = async (text: string): Promise<void> => {
+        await speak(door, { action: 'open', page: '/rejoin', selector: '#question-go', text });
+      };
+      await comment('after the restart');
+      const [code, waited] = await waiting;
+      expect([code, JSON.parse(waited)]).toMatchObject([
+        0,
+        ['comment', { [POSITION]: 0, text: 'after the restart' }],
+      ]);
+      await comment('the next one');
+      const [, next] = await run(['wait', 'rejoin']);
+      expect(JSON.parse(next)).toMatchObject(['comment', { [POSITION]: 1, text: 'the next one' }]);
+      expect(readFileSync(`${root}/show/rejoin/cursor`, 'utf8')).toBe('2');
+    } finally {
+      setSystemTime();
+    }
   },
   LIFECYCLE_MS,
 );

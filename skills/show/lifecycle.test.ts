@@ -1,7 +1,7 @@
 // The daemon's lifecycle against the real process (`show serve`) and the hud it resolves from `@jlg/hud`: one
-// instance by lock, SIGTERM drains and exits 0, hud goes with the daemon
-// however it ends, a kill -9 leaves stale files a restart recovers from, a version mismatch is named, and the
-// threads the embedded hud stored are carried over. The CLI runs in this process, so its side counts toward coverage.
+// instance by lock, SIGTERM drains and exits 0, hud goes with the daemon however it ends, a kill -9 leaves stale
+// files a restart recovers from, hud's source changing ends it, a version mismatch is named, and the threads the
+// embedded hud stored are carried over. The CLI runs in this process, so its side counts toward coverage.
 import { routes } from '@jlg/hud/protocol';
 import { afterAll, expect, test } from 'bun:test';
 import { type Infer, unknown as anything, int, list, parse, record, string } from 'verax';
@@ -9,8 +9,9 @@ import { run } from './cli.ts';
 import { speak } from './owner.ts';
 import { threadShape } from './shapes.ts';
 
-const { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
+const { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
+const { dirname } = process.getBuiltinModule('node:path');
 
 /**
 how long a drain may take before the daemon is called slow
@@ -171,6 +172,22 @@ test('a hud that dies under the daemon ends it, loudly', async () => {
   process.kill(parse(hud, int()), 'SIGKILL');
   expect(await daemon.exited).toBe(1);
   expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(/hud exit 137\n.*exit hud\n$/u);
+});
+
+test("hud's source changing on disk ends the daemon once the burst settles, drained, exit 0 and said", async () => {
+  const root = mkdtempSync('/tmp/show-');
+  const source = `${root}/hud`;
+  cpSync(dirname(Bun.resolveSync('@jlg/hud/serve', DIR)), source, { recursive: true });
+  const [daemon, { hud }] = await start(root, { SHOW_HUD: `${source}/serve.ts` });
+  const text = readFileSync(`${source}/serve.ts`, 'utf8');
+  // a checkout's burst: two writes, one restart
+  writeFileSync(`${source}/serve.ts`, text);
+  writeFileSync(`${source}/serve.ts`, text);
+  expect(await daemon.exited).toBe(0);
+  await untilGone(hud);
+  expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(
+    /hud exit 143\n.*exit hud changed serve\.ts\n$/u,
+  );
 });
 
 test('a daemon on another version is named, with the fix', async () => {

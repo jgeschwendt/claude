@@ -35,14 +35,15 @@ jobs:
       - run: |
           curl -fsSL https://claude.ai/install.sh | bash -s 2.1.336
           echo ~/.local/bin >> "$GITHUB_PATH"
-      # skills/show runs and imports @jlg/hud, which is not published: package.json links it from a sibling checkout,
-      # so clone jgeschwendt/typescript at the pinned sha to the same relative path and build hud's dist, which its
-      # types resolve from; bump the sha when show needs a newer hud.
+      # skills/show runs and imports @jlg/hud, which is not published: package.json takes it from bun's global link
+      # (`link:@jlg/hud`), so clone jgeschwendt/typescript at the pinned sha, build hud's dist, which its types resolve
+      # from, and `bun link` it; bump the sha when show needs a newer hud.
       - run: |
           git clone --quiet https://github.com/jgeschwendt/typescript.git ../../typescript/main
           git -C ../../typescript/main checkout --quiet 30fd31f4f7bce8d761437c5c0bd93df8a48c55c1
           mise x -- bun install --cwd ../../typescript/main --frozen-lockfile
           mise x -- bun run --cwd ../../typescript/main/packages/hud build
+          mise x -- bun link --cwd ../../typescript/main/packages/hud
       - run: mise x -- bun install --frozen-lockfile
       - run: mise x -- bun run test
       # stele graph gate (check → emit --check). NEVER `stele build` in CI: it is

@@ -2,7 +2,7 @@
 // the CLI's `run`, and the page's HTTP and WebSocket surface through the hud child at the door: `@jlg/hud`'s own
 // server, as the daemon resolves it.
 import { routes } from '@jlg/hud/protocol';
-import { afterAll, afterEach, expect, test } from 'bun:test';
+import { afterAll, afterEach, expect, setSystemTime, test } from 'bun:test';
 import { unknown as anything, int, list, parse, record, scalar, string } from 'verax';
 import { KINDS, planShape, validate } from './catalog.tsx';
 import { FIX, VERSION, plist, run } from './cli.ts';
@@ -10,8 +10,9 @@ import { lit } from './lit.ts';
 import { speak } from './owner.ts';
 import { serve } from './server.tsx';
 
-const { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
+const { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
+const { dirname } = process.getBuiltinModule('node:path');
 
 const BAD_REQUEST = 400;
 /**
@@ -27,6 +28,10 @@ const DIR = import.meta.dir;
 const EXAMPLE = `${DIR}/example.json`;
 const EXECUTABLE = 0o755;
 const FORBIDDEN = 403;
+/**
+an outage long past any bound a wait rejoins within
+*/
+const HOUR_MS = 3_600_000;
 /**
 the script hud adds to a page it relays, `<hud-link>` mounting itself on its server's way in
 */
@@ -54,6 +59,10 @@ const OK = 200;
 the field that tells an event its place in the plan's log
 */
 const POSITION = 'n';
+/**
+the requests a fake daemon refuses before it is back: a wait's own and its first health check
+*/
+const REFUSED = 2;
 /**
 a slow reply, so a cut socket lands first
 */
@@ -486,6 +495,7 @@ test('a wait rides a daemon that is still booting, as a restart under a slow run
       { error: { code: 'booting', message: 'show is booting' } },
       { status: UNAVAILABLE },
     ),
+    Response.json({ state: 'ready' }),
     Response.json(['note', { text: 'ready' }]),
   ].values();
   const daemon = Bun.serve({
@@ -496,6 +506,41 @@ test('a wait rides a daemon that is still booting, as a restart under a slow run
   Object.assign(Bun.env, { XDG_STATE_HOME: root });
   expect(await show('wait', 'x')).toEqual([0, '["note",{"text":"ready"}]']);
   expect(replies.next().done).toBe(true);
+});
+
+test('a wait gives up plainly once one outage outlasts its bound, on the stage it last heard', async () => {
+  const root = mkdtempSync('/tmp/show-');
+  mkdirSync(`${root}/show/x`, { recursive: true });
+  const asked: string[] = [];
+  const daemon = Bun.serve({
+    fetch: (request) => {
+      const { pathname } = new URL(request.url);
+      asked.push(pathname);
+      // the wait's own request and the first health check are refused
+      if (asked.length <= REFUSED) {
+        return Response.json(
+          { error: { code: 'stopping', message: 'show is stopping' } },
+          { status: UNAVAILABLE },
+        );
+      }
+      // the outage has run an hour by the time its second health check comes back
+      setSystemTime(Date.now() + HOUR_MS);
+      return Response.json({ state: 'booting' });
+    },
+    unix: `${root}/show/show.sock`,
+  });
+  stops.push(async () => daemon.stop(true));
+  Object.assign(Bun.env, { XDG_STATE_HOME: root });
+  try {
+    expect(await show('wait', 'x')).toEqual([
+      1,
+      `show: booting: show stayed booting for 120000 ms: ${FIX}`,
+    ]);
+  } finally {
+    setSystemTime();
+  }
+  expect(asked).toEqual(['/plans/x/events', '/health', '/health']);
+  expect(existsSync(`${root}/show/x/cursor`)).toBe(false);
 });
 
 test('boots, refuses a second instance, reports its version and rotates its log', async () => {
@@ -1090,6 +1135,27 @@ test('state survives a restart, a wait rides through it, and every stop drains o
   await fetch(`${again.url}lints-canon/answer`, json({ message: 'still here?', question: 'else' }));
   expect(await waiting).toMatchObject(['answer', { [POSITION]: 1, message: 'still here?' }]);
   expect(readFileSync(`${root}/show.log`, 'utf8')).toMatch(/exit first\n.*start /u);
+});
+
+test("hud's source changing drains the daemon once the burst settles, and logs the file", async () => {
+  const root = mkdtempSync('/tmp/show-');
+  cpSync(dirname(Bun.resolveSync('@jlg/hud/serve', DIR)), `${root}/hud`, { recursive: true });
+  Object.assign(Bun.env, { SHOW_HUD: `${root}/hud/serve.ts`, XDG_STATE_HOME: root });
+  const daemon = await serve({ port: 0 });
+  stops.push(async () => daemon.stop('test'));
+  const text = readFileSync(`${root}/hud/serve.ts`, 'utf8');
+  writeFileSync(`${root}/hud/serve.ts`, text);
+  writeFileSync(`${root}/hud/serve.ts`, text);
+  const exited = async (): Promise<string> => {
+    const log = readFileSync(`${root}/show/show.log`, 'utf8');
+    if (/^\S+ exit .*\n$/mu.test(log)) {
+      return log;
+    }
+    await Bun.sleep(SHORT_MS);
+    return exited();
+  };
+  expect(await exited()).toMatch(/hud exit 143\n.*exit hud changed serve\.ts\n$/u);
+  expect(await show('list')).toEqual([1, expect.stringMatching(/^show: down:/u)]);
 });
 
 test('a stop signal and a panic both drain, and log why', async () => {

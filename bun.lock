@@ -6,7 +6,7 @@
       "name": "claude",
       "dependencies": {
         "@dagrejs/dagre": "3.1.4",
-        "@jlg/hud": "link:../../typescript/main/packages/hud",
+        "@jlg/hud": "link:@jlg/hud",
         "@xstate/graph": "3.0.4",
         "d3-scale": "4.0.3",
         "react": "19.3.1",
@@ -70,7 +70,7 @@
 
     "@isaacs/nonrecursive-glob-match": ["@isaacs/nonrecursive-glob-match@1.1.0", "", {}, "sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw=="],
 
-    "@jlg/hud": ["@jlg/hud@link:../../typescript/main/packages/hud", {}],
+    "@jlg/hud": ["@jlg/hud@link:@jlg/hud", {}],
 
     "@jlg/oxfmt": ["@jlg/oxfmt@0.1.2", "", { "peerDependencies": { "oxfmt": ">=0.59.0 <1.0.0" } }, "sha512-oXbbnpRWLwHmWkfnoQg1jW6fMoWfjTU9XFSthiEpR0MCezNQECwFe707kuoPwHYY2pTFfvblbiMPEEaf0/n3yw=="],
 

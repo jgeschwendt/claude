@@ -1,3 +1,10 @@
+---
+paths:
+  - '**/*.{ex,exs,js,jsx,rs,sh,swift,ts,tsx}'
+  - '**/hk.pkl'
+  - '**/mise.toml'
+---
+
 # Testing
 
 A test earns its place by failing when a behaviour someone relies on breaks. Coverage measures reach; only a failing mutant proves a guard.

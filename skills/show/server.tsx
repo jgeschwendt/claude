@@ -56,9 +56,11 @@ const {
   renameSync,
   rmSync,
   statSync,
+  watch,
   writeFileSync,
   writeSync,
 } = process.getBuiltinModule('node:fs');
+const { dirname } = process.getBuiltinModule('node:path');
 
 /**
 the status of a request that could not be understood
@@ -68,6 +70,10 @@ const BAD_REQUEST = 400;
 how long a stop lets in-flight requests finish before it closes every socket
 */
 const BUDGET_MS = 5000;
+/**
+how long hud's source must sit still before the daemon restarts on it: a checkout or merge touches many files at once
+*/
+const CHANGE_MS = 500;
 /**
 the status of a request the plan's current state refuses
 */
@@ -293,13 +299,16 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   const plans = new Map<string, Held>();
   const waiters = new Set<() => void>();
   /**
-  `gone`: hud has exited; `synced`: the last read of hud's threads, which the next one follows; `threads`: that read;
-  `token`: this boot's own, its watch's and its moves'
+  `gone`: hud has exited; `settle`: the pending restart on hud's changed source; `source`: the watch on that source;
+  `synced`: the last read of hud's threads, which the next one follows; `threads`: that read; `token`: this boot's
+  own, its watch's and its moves'
   */
   const live: {
     build?: Bun.BuildOutput;
     gone: boolean;
     hud?: number;
+    settle?: Timer;
+    source?: ReturnType<typeof watch>;
     stage: string;
     synced: Promise<void>;
     tcp?: Bun.Server<string>;
@@ -980,6 +989,8 @@ async function serve({ port }: { port?: number } = {}): Promise<{
       return;
     }
     live.stage = 'stopping';
+    live.source?.close();
+    clearTimeout(live.settle);
     wake();
     // stop accepting, let in-flight requests finish inside the budget, then close every socket and end hud
     const accepting = tcp.stop();
@@ -1030,6 +1041,14 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     process.exitCode = 1;
     await stop('hud');
   })();
+  // hud's source changing on disk (its checkout moved) ends the daemon once the burst settles, drained and exit 0:
+  // launchd's KeepAlive boots it on the new code, and a daemon started by hand just ends rather than serve stale code
+  live.source = watch(dirname(hudPath()), { recursive: true }, (_event, file) => {
+    clearTimeout(live.settle);
+    live.settle = setTimeout(() => {
+      void stop(`hud changed ${file}`);
+    }, CHANGE_MS);
+  });
   live.stage = 'ready';
   log(`ready ${live.url} hud ${hud.pid} behind ${inner}`);
   return { inner, stop, url: live.url };

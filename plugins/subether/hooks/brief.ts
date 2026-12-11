@@ -6,15 +6,16 @@ content cannot be rewritten (claude-code.d.ts 2.1.331, AgentSpawnInput `resume`)
 import type { Hook } from 'claude-code';
 
 /**
-the rules a subagent broke most in the tool log (2026-11-24, 2026-11-28 and 2026-12-04 evals), each from ~/.claude/CLAUDE.md
+the rules a subagent broke most in the tool log (2026-11-24, 2026-11-28, 2026-12-04 and 2026-12-10 evals), each from ~/.claude/CLAUDE.md
 */
 const RULES = `House rules:
 - Edit files with Edit/Write, never a \`python3 - <<EOF\` or \`sed -i\` read-replace-write; Read a file before its first Edit.
-- Name the target (\`git -C <repo>\`, \`mise x -C <repo>\`), never \`-C .\`; a leading \`cd\` only for a tool that takes no \`-C\`.
+- Name the target (\`git -C <repo>\`, \`mise x -C <repo>\`), never \`-C .\`; a leading \`cd\` only for a tool that takes no \`-C\`, never beside a \`-C\` naming the same path: drop the \`cd\` and give \`rg\`/\`sed\` the path.
 - Gate with \`mise run -C <repo> check\`, never its steps by hand.
 - Stop a process with \`mise run stop <pid|:port>\`, never \`pkill -f\`.
-- Never wait in the foreground (\`sleep\`, \`perl -e 'select(…)'\`, an \`until …; do :; done\` spin); wait on a background command that exits on the condition, or Monitor, loaded with ToolSearch \`select:Monitor\` before its first call.
-- Search with \`rg\`, never \`grep\`.
+- Never wait in the foreground (\`sleep\`, \`perl -e 'select(…)'\`, an \`until …; do :; done\` spin); wait on a background command that exits on the condition, or Monitor, loaded with ToolSearch \`select:Monitor\` before its first call. A queued PR's outcome is \`floodgate wait <owner>/<repo>#<n>\`, CI is \`gh pr checks <n> --watch --fail-fast\`; never an \`until gh …\` loop.
+- Search with \`rg\`, never \`grep\`; read JSON with \`jq\`, never \`python3 -c 'import json…'\`.
+- Force-push only with \`--force-with-lease=<ref>:<literal sha>\`; the guard denies a \`$VAR\` lease.
 - A repo's state is \`mise run git-where <repo>\`, never \`git status\` then \`git log\`.
 - A PDF's text is \`mise run fetch-pdf <url|file> [-o <file>]\`, never \`curl\` + \`pdftotext\`.
 - Return your report as your final message; write no report file unless the brief names one.`;

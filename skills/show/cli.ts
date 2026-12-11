@@ -12,13 +12,22 @@ the skill's own directory, through any ~/.claude symlink
 */
 const DIR = realpathSync(import.meta.dir);
 /**
+the codes that say the daemon is away, not that the wait was wrong: refused before any handler ran (booting,
+stopping), never reached (down), or cut off mid-flight (unknown, safe here since reading the log changes nothing)
+*/
+const AWAY = new Set(['booting', 'down', 'stopping', 'unknown']);
+/**
 how many times setup tries `launchctl bootstrap`, POLL_MS apart: 5 s for launchd to finish a bootout
 */
 const BOOTSTRAP_TRIES = 20;
 const LABEL = 'io.jlg.show';
 const NOT_SENT = new Set(['ECONNREFUSED', 'ENOENT', 'ENOTSOCK']);
 /**
-how long `wait` pauses before it asks a daemon that is down again
+the longest pause `wait`'s backoff grows to: a daemon back after a long outage is heard within this
+*/
+const POLL_CAP_MS = 2000;
+/**
+how long `wait` first pauses before it asks a daemon that is away again, and setup between bootstraps
 */
 const POLL_MS = 250;
 /**
@@ -26,9 +35,10 @@ the radix of the version's text: a hash in base 36 is short and file-safe
 */
 const RADIX = 36;
 /**
-how long `wait` keeps reconnecting to a daemon that went away: launchd respawns within its 10 s throttle
+how long one outage may last before `wait` gives up, from its first failure, never from the wait's start:
+launchd respawns a KeepAlive job within its 10 s throttle and a boot takes seconds: two minutes fit a burst of restarts
 */
-const REJOIN_MS = 30_000;
+const REJOIN_MS = 120_000;
 /**
 the leading characters of an id or a session shown to a person
 */
@@ -191,6 +201,21 @@ const bootstrap = (argv: string[], tries = BOOTSTRAP_TRIES): Bun.SyncSubprocess<
   return bootstrap(argv, tries - 1);
 };
 
+/**
+the daemon's stage as its health says it, or the code of the failure that kept it from saying
+*/
+const stage = async (): Promise<string> => {
+  try {
+    const { state } = await call(loose('health', { state: string() }), {
+      method: 'GET',
+      path: '/health',
+    });
+    return state;
+  } catch (error) {
+    return codeOf(error);
+  }
+};
+
 const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> = {
   close: async ([slug]) => {
     await call(anything(), { method: 'DELETE', path: `/plans/${slug}` });
@@ -309,9 +334,21 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
   wait: async ([slug]) => {
     const cursor = `${home()}/${slug}/cursor`;
     const after = Number(Bun.file(cursor).size > 0 ? readFileSync(cursor, 'utf8') : 0);
-    const since = Date.now();
-    // a daemon that is down, booting or stopping is retried until it serves (booting and stopping are refused before
-    // any handler runs, so nothing was read); any other error ends the wait
+    // a daemon away (AWAY) is asked its stage, the pause doubling to POLL_CAP_MS, until it says ready; past REJOIN_MS
+    // since `down`, the outage's first failure, the wait ends on the stage it last heard
+    const rejoin = async (down: number, pause: number): Promise<void> => {
+      await Bun.sleep(pause);
+      const state = await stage();
+      if (state === 'ready') {
+        return;
+      }
+      if (Date.now() - down > REJOIN_MS) {
+        throw new FailError(state, `show stayed ${state} for ${REJOIN_MS} ms: ${FIX}`);
+      }
+      await rejoin(down, Math.min(pause * 2, POLL_CAP_MS));
+    };
+    // the cursor moves only once an event is in hand, so a wait that rejoins asks again from the same place in the
+    // log: nothing is lost or handed over twice; any error but AWAY ends the wait
     const poll = async (): Promise<string> => {
       try {
         const event = await call(anything(), {
@@ -321,13 +358,10 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
         writeFileSync(cursor, String(after + 1));
         return JSON.stringify(event);
       } catch (error) {
-        if (
-          !['booting', 'down', 'stopping', 'unknown'].includes(codeOf(error)) ||
-          Date.now() - since > REJOIN_MS
-        ) {
+        if (!AWAY.has(codeOf(error))) {
           throw error;
         }
-        await Bun.sleep(POLL_MS);
+        await rejoin(Date.now(), POLL_MS);
         return poll();
       }
     };

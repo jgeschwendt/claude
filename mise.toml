@@ -4,8 +4,13 @@ bun = "1.4.4"
 hk = "2.5.0"
 
 [tasks.check]
-description = "Run the gate (scripts/test.ts): chart-data check, format check, lint, typecheck, unit tests, validate and the mod's tests, in parallel"
-run = "bun run test"
+description = "Run the gate: install from the lock, then scripts/test.ts (chart-data check, format check, lint, typecheck, unit tests, validate and the mod's tests, in parallel), then the stele graph"
+run = [
+  "bun install --frozen-lockfile --silent",
+  "bun run test",
+  "stele check",
+  "stele emit --check",
+]
 
 [tasks.fmt]
 description = "Format the repo with oxfmt (bun fmt)"

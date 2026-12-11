@@ -10,8 +10,9 @@ import { lit } from './lit.ts';
 import { speak } from './owner.ts';
 import { serve } from './server.tsx';
 
-const { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
+const { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
+const { dirname } = process.getBuiltinModule('node:path');
 
 const BAD_REQUEST = 400;
 /**
@@ -1090,6 +1091,27 @@ test('state survives a restart, a wait rides through it, and every stop drains o
   await fetch(`${again.url}lints-canon/answer`, json({ message: 'still here?', question: 'else' }));
   expect(await waiting).toMatchObject(['answer', { [POSITION]: 1, message: 'still here?' }]);
   expect(readFileSync(`${root}/show.log`, 'utf8')).toMatch(/exit first\n.*start /u);
+});
+
+test("hud's source changing drains the daemon once the burst settles, and logs the file", async () => {
+  const root = mkdtempSync('/tmp/show-');
+  cpSync(dirname(Bun.resolveSync('@jlg/hud/serve', DIR)), `${root}/hud`, { recursive: true });
+  Object.assign(Bun.env, { SHOW_HUD: `${root}/hud/serve.ts`, XDG_STATE_HOME: root });
+  const daemon = await serve({ port: 0 });
+  stops.push(async () => daemon.stop('test'));
+  const text = readFileSync(`${root}/hud/serve.ts`, 'utf8');
+  writeFileSync(`${root}/hud/serve.ts`, text);
+  writeFileSync(`${root}/hud/serve.ts`, text);
+  const exited = async (): Promise<string> => {
+    const log = readFileSync(`${root}/show/show.log`, 'utf8');
+    if (/^\S+ exit .*\n$/mu.test(log)) {
+      return log;
+    }
+    await Bun.sleep(SHORT_MS);
+    return exited();
+  };
+  expect(await exited()).toMatch(/hud exit 143\n.*exit hud changed serve\.ts\n$/u);
+  expect(await show('list')).toEqual([1, expect.stringMatching(/^show: down:/u)]);
 });
 
 test('a stop signal and a panic both drain, and log why', async () => {

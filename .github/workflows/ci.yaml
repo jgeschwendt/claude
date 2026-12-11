@@ -40,7 +40,7 @@ jobs:
       # from, and `bun link` it; bump the sha when show needs a newer hud.
       - run: |
           git clone --quiet https://github.com/jgeschwendt/typescript.git ../../typescript/main
-          git -C ../../typescript/main checkout --quiet 30fd31f4f7bce8d761437c5c0bd93df8a48c55c1
+          git -C ../../typescript/main checkout --quiet 7703cd3700b86742efec2c7e85148558154ec87b
           mise x -- bun install --cwd ../../typescript/main --frozen-lockfile
           mise x -- bun run --cwd ../../typescript/main/packages/hud build
           mise x -- bun link --cwd ../../typescript/main/packages/hud

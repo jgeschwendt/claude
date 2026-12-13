@@ -1,6 +1,6 @@
 ---
 name: riff
-description: Play one short text down to its proper floor—the fewest tokens that still say everything—by writing version after version, each cut from the last, then attacking and cold-reading the result. Use on "/riff", "riff on this", "find the floor", "how short can this get"; the argument is the target ("/riff operation").
+description: Stretch a thing of any size—a name, a sentence, a paragraph, a file, files that load together, code—to its breaking point, then fold back to the edge: the fewest tokens that still say everything, or for code, the very best of many solutions laid out as a landscape. Use on "/riff", "riff on this", "find the floor", "how short can this get", "what's the best way to write this"; the argument is the target ("/riff operation").
 argument-hint: '<target>'
 ---
 
@@ -8,66 +8,35 @@ argument-hint: '<target>'
 
 $ARGUMENTS
 
-A riff is token play on a text the owner already has: same meaning, same plain words, fewer of them, until nothing more comes out. It is not a search for other ways to say it. Nothing is applied: the floor is a preview, and his word lands it.
+Exploit the model: stretch the target to the breaking point to find its edge, then fold back down. Nothing is applied; his word lands it.
 
-## 1. Fix the meaning
+## 1. Hold the meaning
 
-Before anyone cuts, write three things:
+- **Clauses**: what it must still say or do, numbered, each pointing at the target—for text, words already in it; for code, its tests, or cases written first. A version missing one is broken, not short.
+- **Bindings**: what may not change: literals, his handles and coined terms, emphasis he chose, public names. Settle the handles with him first; a label looks empty and often carries the rule's scope.
 
-- **The clauses**: what the text must still say, numbered, one claim apiece, each one pointing at words that are in the current text—a clause the text never said is a new rule smuggled in. A version missing a clause is broken, not short.
-- **The bindings**: what may not be cut or reworded however little it carries: literals, names and labels he uses as handles, terms he coined, emphasis he chose, the voice of the file around it. Settle the handles with him before the run; a label looks as if it carries no clause, so a writer will cut every one, and some carry the rule's scope ("Stale docs are bugs" is what tells a reader a README counts).
-- **The quiz**: scenarios with keyed answers, written from the clauses before any version exists, so the floor cannot be fitted to it. Weight it to traps, where an example in the text and its own test disagree or the tempting answer is wrong; for every rule add one case outside its own examples, which is where a lost scope shows; and add a question or two the text may not answer at all.
+## 2. Stretch and fold
 
-Then run the quiz on the current text before the run, two readers as in § 5: that is the baseline the floor must match, and what every reader guesses at now is a hole in the meaning to take to him first, since no cut will close it. If the meaning itself is unsettled, settle it with him before anyone writes.
+The target's own size is the scale: the riff stays at it. One writer plays version after version, each from the best intact one, cut past the floor on purpose until the meaning breaks, then folded back to the last version that held.
 
-## 2. Descend
+- **A name**: the versions are candidate names, each a sharper fit; the edge is the shortest one a reader recognizes as this thing and no other. Coin one when no existing word fits.
+- **A sentence, a paragraph, a file**: the moves are small and literal: drop a word, merge two clauses, reorder so one word does two jobs, let structure say what a word said. No analogy, relabelling or change of register.
+- **Files that load together**: each to its own floor, then one pass as one text, a rule stated twice keeping one home ⁅since 2026-12-13 · "we need to look at them all together to cut too, not just per file"⁆.
 
-One writer, on the top tier, in one run, cutting from its first version. It gets the clauses, the current text and a scratch file, and plays every version off the best one so far:
+Every line goes through a validator into an append-only log, `{"n", "chars", "words", "parent", "move", "broken"?, "text"}`; a break is logged with the clause it lost, since breaks mark the edge. No count caps a run: the writer decides how far the model can still go, stops when pushing no longer finds anything, and says why it stopped.
 
-- each version is shorter than the shortest valid one, or the same length and clearer; nothing else counts;
-- the moves are small and literal: drop a word, merge two clauses, reorder so one word does two jobs, let structure say what a word was saying, swap a phrase for a shorter exact one;
-- no new frames: no analogy, no relabelling, no change of form or register unless the new form is strictly shorter;
-- a shorter synonym is a swap, not a cut: it stands only where the longer word carried nothing. A word he uses as a term ("center" in a chiasm) or as the picture the sentence turns on is bound, listed or not;
-- a text of several independent rules is cut one rule at a time, each to its own floor, then once more as a whole;
-- its first act is a validator script that every line passes through, so the log has one shape from line 1: `{"n", "chars", "words", "parent", "move", "text"}`, where `move` says what was cut from the parent. A cut that loses or blurs a clause is logged too, marked `BROKEN` with the clause, so the floor shows from both sides. The log is append-only: a mislabelled line is corrected by a later line that names it, never by deleting, or the count of failures stops being evidence.
+## 3. Code: a landscape
 
-It stops when forty attempts in a row fail to get lower without breaking a clause, or at 500 versions, whichever comes first. A longer run is decided after the challenge and the cold read say this one left something on the table, never up front.
+For code the versions are solutions, and they differ. A comparison is fair only when every approach is at its best, so code is the one place /riff fans out; text keeps a single writer.
 
-## 3. Name the floor
+- **Frame**: this session writes the tests, a harness that measures every solution on the same case (statements, branches, dependencies, runtime, cost to undo), and the axes: data shape, algorithm, where state lives, library or none. The cells are the strong combinations of those axes, the way his own repos already do it first.
+- **Write**: each cell gets its own writer on the code tier, told only its approach, the tests and the harness, to take that approach as far as it goes.
+- **Fold**: this session runs the harness and drops every solution another beats on every axis. What remains is the frontier; pick the very best from it and name what it gives up.
 
-Two floors come out, and the second is the deliverable:
+## 4. Read cold
 
-- the **hard floor**: the shortest text in which every clause is still literally present;
-- the **proper floor**: the shortest text an agent reading it cold acts on correctly without guessing—no telegraphese to decode, no symbol to infer.
+The floor, or the pick, gets one cold reader on the tier below: `claude -p --safe-mode`, from a scratch directory, no tools, given a few scenarios written from the clauses. A guess or a misread is a blur: fold back until it reads clear.
 
-## 4. Challenge
+## 5. Show
 
-The writer saying it cannot go lower proves nothing: stopping is the easy move. A floor stands only when an attack on it fails.
-
-- Check the log by code: the closing attempts exist, each is distinct, each is shorter than the claimed floor and cut from it.
-- Give a second agent, in a fresh context, only the clauses and the claimed proper floor, with one job: produce a shorter text that keeps every clause and reads cold. Give it the `BROKEN` lines too: any that did not in fact lose its clause is a shorter valid version the writer threw away.
-- It also audits the floor clause by clause: present, blurred (say how a cold reader misreads it) or missing. A cut that sharpens a blurred clause at equal or lower length beats a shorter text that leaves it blurred.
-- A hit is the new floor. Challenge again, a fresh agent each round, told what earlier rounds were refused so it does not offer it twice, until a round fails: one that finds under one part in a hundred has failed.
-
-## 5. Read cold
-
-Length is not the test; what a reader does is. Once the challenge has stopped moving the floor, fresh readers, one text apiece, answer the quiz from that text alone and mark each answer clear, guess or silent, then list every phrase they read twice. Each text (the current one and the surviving floor) gets two readers: one on the tier below the session's, one on the lowest tier, which is the one that finds the breaks.
-
-A reader must be cold, and a spawned subagent is not: it starts with the live `CLAUDE.md`, the rules and the injected memory, so it can answer from the very text under test. Run each reader headless with every customization off, the quiz and the text in the prompt and no tools:
-
-```sh
-{ cat quiz.md; printf '\n===== SECTION =====\n'; cat text.md; } | claude -p --safe-mode --model <tier>
-```
-
-Run it from a scratch directory, and check one reader's answer to "were you given any standing instructions?" is `NONE` before trusting a batch.
-
-- A floor that scores below the current text on either reader is not a floor, and the score is two numbers: answers right, and answers the reader marked clear. A floor that turns clear answers into right guesses has lost something; find the cut that did it and give it back.
-- A phrase two readers read twice is a blur, right answers or not: fix it before showing him.
-- A scenario every text leaves to a guess or to silence is a hole in the meaning, not in the wording: take it to him as a clause to add or to leave out, and never patch it unasked.
-- One reader on one run is one sample: a difference of two or three guesses between texts is noise until a second run on each repeats it. Decide a close call on repeated runs, and on which scenarios moved, never on a single count.
-- If every reader scores full marks on every text, the quiz is too easy to find the floor: add traps before trusting it, starting from whatever the weakest reader half-missed.
-- The text that lands is the text that was read: an edit after the read, a fix or a reshape, is read again.
-
-## 6. Show
-
-Give him the surviving proper floor in full with characters and words before → after, the hard floor beside it, the ladder of cuts between the current text and the floor (one line a rung), the cuts that looked safe and broke a clause, the cold-read scores, the holes in the meaning, and the words in the current text that carried no clause at all. Splice nothing until he picks; if he asks for a different shape (bullets kept, a paragraph), reshape and read it cold again before landing it.
+Give him the floor in full with before → after counts, the ladder of cuts, and each break with the clause it lost. For code, the landscape: every solution's measurements, the frontier marked, the frontier solutions' code, and the pick. Splice nothing until he picks.

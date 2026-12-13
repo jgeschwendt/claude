@@ -177,16 +177,22 @@ check(
 const rules = await scan('*.md', `${home}/rules`);
 const memory = await Promise.all(
   [`${home}/CLAUDE.md`, ...rules].map(async (path) =>
-    attempt(
-      async () => Bun.file(path).text(),
-      () => '',
+    attempt<Readonly<{ path: string; text: string | undefined }>>(
+      async () => ({
+        path,
+        text: (await Bun.file(path).exists()) ? await Bun.file(path).text() : '',
+      }),
+      () => ({ path, text: undefined }),
     ),
   ),
 );
+// an absent file adds nothing; one present but unreadable is broken, never 0 chars, or it would pass an over-budget total
+const unread = memory.filter(({ text }) => text === undefined).map(({ path }) => path);
 const chars = memory
-  .filter((text) => !/^paths:/mu.test(front(text)))
-  .reduce((sum, text) => sum + text.length, 0);
+  .filter(({ text }) => text !== undefined && !/^paths:/mu.test(front(text)))
+  .reduce((sum, { text = '' }) => sum + text.length, 0);
 check('memory', [
+  ...unread.map((path) => `broken: memory file unreadable — ${path}`),
   chars > MEMORY_CHARS
     ? `broken: always-loaded memory ${chars} chars — over ${MEMORY_CHARS}`
     : `note: always-loaded memory ${chars} chars`,

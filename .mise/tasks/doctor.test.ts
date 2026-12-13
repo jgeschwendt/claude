@@ -314,3 +314,17 @@ test('skips what an unparseable config feeds', async () => {
   );
   expect(result).not.toContain('sk-secret');
 });
+
+// A memory file present but unreadable is broken, never counted as 0 chars: a masked read would pass an over-budget total.
+test('reports a memory file it cannot read', async () => {
+  const { checkout, doctor, home, link } = await rig(
+    { 'user/CLAUDE.md': 'memory\n', 'user/settings.json': '{}' },
+    '{}',
+  );
+  await link();
+  await Bun.$`chmod 000 ${checkout}/user/CLAUDE.md`;
+  const result = await doctor('2.1.0');
+  await Bun.$`chmod 644 ${checkout}/user/CLAUDE.md`;
+  expect(result).toContain(`broken: memory file unreadable — ${home}/CLAUDE.md`);
+  expect(result).toContain('note: always-loaded memory 0 chars');
+});

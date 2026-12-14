@@ -1,0 +1,65 @@
+---
+name: ab
+description: Decide by measurement whether a Claude Code config change — a hook, a rule or CLAUDE.md line, a model or effort setting, an MCP server, a plugin — earns its place before it is turned on, by an A/B of headless `claude -p` runs against a pass rule set before any data. Use on "/ab", "A/B this", "is this worth turning on", "does this hook/rule help", "measure this change", or a claim that a tool saves tokens.
+argument-hint: '<the change>'
+---
+
+# /ab
+
+$ARGUMENTS
+
+A saving is measured end to end per task — turns × the cached context each turn re-sends, success held — never per artifact. ⁅measured 2026-12-14 · bones A/B, 24 runs: a hook that cut whole-file Reads to a tree-sitter skeleton, claimed to save 44–73 % per file, cost +49.5 % total tokens per task (165,181 → 246,896 mean) at the same 12/12 success, as the model came back for the bodies the skeleton dropped (turns 2.5 → 3.9)⁆
+
+```sh
+bun "${CLAUDE_SKILL_DIR}/ab.ts" <spec.json> <out>   # re-runs itself under run-loaded; a rerun on the same out resumes
+```
+
+## Procedure
+
+1. **Two arms.** A is today; B is A plus the change and nothing else. Each arm is extra `claude` argv: `--settings <file-or-json>` for a hook or setting, `--append-system-prompt-file` for a rule line, `--mcp-config`, `--plugin-dir`, `model`, `--effort`. The model is pinned on every run (`model`, default `opus` per `rules/models.md`), the arm's own when it is the change.
+2. **Pre-register the pass rule** in the spec before any run, and never edit it after: the runner pins the spec in `<out>/spec.json` and refuses a changed one. Default for a cost change: `{"kind": "tokens", "cut": 0.15}`, B cuts mean total tokens per task by ≥ 15 % with no success loss. For a quality change: `{"kind": "quality", "rise": <bound>}`, B raises success with tokens at most that fraction higher.
+3. **Tasks that favour B**, so a miss is a real miss: the work the change claims to help. Each has an answer key or check set from the code first, never from a run: `{"jq": "<expr>"}` on the JSON answer, or `{"run": [argv…]}` from the spec's directory, exit 0 for a pass, `{wt}` filled with the run's worktree. A task with `repo` runs in its own `git worktree add --detach … HEAD`, removed after; the main checkout is never touched. The runner refuses the batch if any edit check passes on unedited code.
+4. **A probe on B**: a prompt and a marker that shows in the transcript only when the change is in effect (a hook's output string, a phrase only the new rule holds, the model id). The runner runs it under both arms and refuses the batch unless the marker shows under B alone.
+5. **Run, then judge against the rule.** Report the summary table, the verdict, and the two or three transcript observations that explain it (read `raw/<run>.json`, the transcripts by `session` under `~/.claude/projects/`, and `raw/<run>.diff`).
+
+## The spec
+
+```json
+{
+  "arms": [
+    { "args": [] },
+    {
+      "args": ["--settings", "b.json"],
+      "probe": { "marker": "…", "prompt": "…", "tools": ["Read"] }
+    }
+  ],
+  "concurrency": 4,
+  "minutes": 30,
+  "model": "opus",
+  "name": "…",
+  "repeats": 2,
+  "rule": { "cut": 0.15, "kind": "tokens" },
+  "tasks": [
+    {
+      "check": { "jq": ".n == 3" },
+      "id": "q1",
+      "prompt": "…",
+      "repo": "/abs/or/spec-relative",
+      "tools": ["Read", "Grep"]
+    }
+  ],
+  "timeout": 600
+}
+```
+
+Unknown keys are refused. `minutes` is the `run-loaded` declaration, at most 30 (run-loaded refuses more); `timeout` bounds one run in seconds. `examples/bones/` is the worked example: the spec and its three edit checks.
+
+## Output
+
+`<out>/runs.jsonl`, one line per run: arm, task, rep, success, turns, input, cacheCreation, cacheRead, output, total (the four summed from the result's `usage`), cost, seconds, session, tools by name, toolErrors, stray. `<out>/summary.md`: means per task and arm, both arms overall, B vs A deltas, the verdict (PASS, FAIL or INCOMPLETE). `raw/` keeps each run's result, stderr, check output and diff.
+
+## What the runner holds to
+
+- **No `--safe-mode`** on either arm: it drops `--settings` hooks, so B's change would vanish. Both arms run on the owner's full config, and so share his CLAUDE.md, rules, plugins and permissions.
+- **`--allowedTools` is not isolation**: the owner's own permissions let other tools through (Bash did, in bones). The `stray` count measures it; the summary says so when it is non-zero. Report it, never claim isolation.
+- The prompt goes after `--`, since the variadic `--allowedTools` would swallow it; each run has its own `--session-id`, so its transcript can be found.

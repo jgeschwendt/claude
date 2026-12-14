@@ -2,7 +2,8 @@
 
 Delegated work sets `model` by what it leaves to judgement; an unset one inherits the session's.
 
-- **Code, tests, docs and prose → `fable`.** Never `sonnet` or lower for code. ⁅since 2026-12-03 · "don't use sonnet for codeing"; docs the same day, models form⁆
+- **Hard work → `fable`, only.** Work whose outcome turns on judgement a weaker model gets wrong: a new design or architecture, an implementation with subtle invariants (concurrency, protocols, security), a root-cause fix, a plan stage or synthesis the gigaworkflows hand it. ⁅since 2026-12-14 · razr page rewrite ran on fable: "fabel should only be used for hard things"⁆
+- **Other code, tests, docs and prose → `opus`.** A page rewrite to a stated brief, a spec'd function plus tests, a doc pass. Never `sonnet` or lower for code. ⁅since 2026-12-03 · "don't use sonnet for codeing"⁆
 - **No judgement left → `sonnet`.** Only work any run would finish the same way, at any scale: a rename, a reference sweep, a mass edit specified to the line; one that decides anything per site is code. ⁅since 2026-12-03 · "sonnet should be given tasks where there is no judgement left - it would always produce the same output - a rename is a good example"⁆
 - **Read-only search → `sonnet`,** unless a miss matters: a sweep behind a "complete", "nothing unread" or coverage claim is verification. ⁅since 2026-12-03 · "as long as it won't miss"⁆
 - **Research, review, verification, judging → `opus`, pinned,** never inherited: a fan-out inheriting a `fable` session spends the week's `fable` (4 quick gigaresearch runs, 294 agents, half of 2026-12-07 → 08). Sessions default to `opus` (`user/settings.json`), naming `fable` per agent for code. ⁅since 2026-12-08 · fable-burn form: pin by role, opus session default; was inherit since 2026-12-03⁆

@@ -1,0 +1,69 @@
+{
+  "arms": [
+    { "args": [] },
+    {
+      "args": [
+        "--settings",
+        "{\"hooks\":{\"PostToolUse\":[{\"matcher\":\"Read\",\"hooks\":[{\"type\":\"command\",\"command\":\"bones hook\"}]}]}}"
+      ],
+      "probe": {
+        "marker": "bones: skeleton of",
+        "prompt": "Read the whole file /Users/jlg/.grove/code/jgeschwendt/stele/main/src/anchors.rs, then reply with one word, done.",
+        "tools": ["Read"]
+      }
+    }
+  ],
+  "concurrency": 4,
+  "minutes": 30,
+  "model": "opus",
+  "name": "bones",
+  "repeats": 2,
+  "rule": { "cut": 0.15, "kind": "tokens" },
+  "tasks": [
+    {
+      "check": {
+        "jq": ".rust_kinds==10 and (.mts|test(\"^(Lang::)?Typescript$\")) and (.marker_range|gsub(\" \";\"\")==\"0..usize::MAX\") and .max_heading==6"
+      },
+      "id": "q1",
+      "prompt": "Read the whole file /Users/jlg/.grove/code/jgeschwendt/stele/main/src/anchors.rs first, then answer from it: (1) how many tree-sitter node kinds does is_definition_kind accept for Rust; (2) which Lang variant does the extension \"mts\" map to; (3) what range does generated_rows return when the contents start with CLAUDE_RULE_MARKER (as Rust source); (4) the deepest heading level atx_heading_text accepts. Answer as JSON {\"rust_kinds\": <number>, \"mts\": \"<variant>\", \"marker_range\": \"<rust range>\", \"max_heading\": <number>}. Reply with only that JSON object, nothing else.",
+      "tools": ["Read", "Grep", "Glob"]
+    },
+    {
+      "check": {
+        "jq": ".cap_secs==86400 and .poll_ms==20 and (.lock_error|test(\"^\\\\{tool\\\\}: another hotswap is running$\")) and (.forget_exts|map(ltrimstr(\".\"))|sort==[\"json\",\"latest\",\"lock\",\"mise\",\"reload\"])"
+      },
+      "id": "q2",
+      "prompt": "Read the whole file /Users/jlg/.grove/code/jgeschwendt/hotswap/main/src/lib.rs first, then answer from it: (1) in fn run, the largest deadline in seconds it allows (the cap); (2) in fn run, how many milliseconds it sleeps between deadline polls; (3) the exact error message fn lock returns when another instance holds the lock, with {tool} for the tool name; (4) the file extensions fn forget removes from the state directory, sorted. Answer as JSON {\"cap_secs\": <number>, \"poll_ms\": <number>, \"lock_error\": \"<text>\", \"forget_exts\": [\"...\"]}. Reply with only that JSON object, nothing else.",
+      "tools": ["Read", "Grep", "Glob"]
+    },
+    {
+      "check": {
+        "jq": ".multi_code==\"ambiguous\" and .multi_status==409 and .log_cap==1048576 and .rotated_name==\"show.log.1\" and .lock_name==\"show.lock\" and .flock_flag==6"
+      },
+      "id": "q3",
+      "prompt": "Read the whole file /Users/jlg/.grove/code/jgeschwendt/claude/main/skills/show/server.tsx first, then answer from it: (1) when a reply's target matches more than one thread, the error code and HTTP status refusal() returns; (2) the size in bytes past which the daemon's log rotates, and the file name the old log is renamed to; (3) the file name of the daemon's instance lock and the numeric flag passed to flock. Answer as JSON {\"multi_code\": \"<code>\", \"multi_status\": <number>, \"log_cap\": <number>, \"rotated_name\": \"<file name>\", \"lock_name\": \"<file name>\", \"flock_flag\": <number>}. Reply with only that JSON object, nothing else.",
+      "tools": ["Read", "Grep", "Glob"]
+    },
+    {
+      "check": { "run": ["sh", "check-show.sh", "{wt}"] },
+      "id": "e1",
+      "prompt": "In {wt}/skills/show/show.test.ts, in the test 'boots, refuses a second instance, reports its version and rotates its log': directly after the line asserting that show.log.1 exists, add one line asserting, in the same style, that ${stateHome()}/show/show.log exists too. Read the whole file first. Change nothing else and run nothing. Reply with one word, done.",
+      "repo": "/Users/jlg/.grove/code/jgeschwendt/claude/main",
+      "tools": ["Read", "Edit", "Grep", "Glob"]
+    },
+    {
+      "check": { "run": ["sh", "check-slug.sh", "{wt}"] },
+      "id": "e2",
+      "prompt": "In {wt}/src/lib.rs, change fn slug so an underscore is kept as an underscore (letters and digits still lowercased, everything else still a dash), and update its doc comment to say so. Read the whole file first. Change nothing else and run nothing. Reply with one word, done.",
+      "repo": "/Users/jlg/.grove/code/jgeschwendt/hyperdrive/main",
+      "tools": ["Read", "Edit", "Grep", "Glob"]
+    },
+    {
+      "check": { "run": ["sh", "check-verax.sh", "{wt}"] },
+      "id": "e3",
+      "prompt": "In {wt}/packages/verax/src/types.ts, make literal() treat 0 and -0 as equal while literal(NaN) still matches NaN and every other value behaves as before, and update its doc comment to say so. Read the whole file first. Change nothing else and run nothing. Reply with one word, done.",
+      "repo": "/Users/jlg/.grove/code/jgeschwendt/typescript/main",
+      "tools": ["Read", "Edit", "Grep", "Glob"]
+    }
+  ]
+}

@@ -6,13 +6,13 @@ amends "package://github.com/jdx/hk/releases/download/v2.5.0/hk@2.5.0#/Config.pk
 // files found to lint") and bun fmt exits 2 ("Expected at least one target
 // file"), aborting the commit.
 hooks {
-  // main carries one commit a day, amended as the day goes: its subject is
-  // exactly `sync: MM/DD/YY` for today. Other branches name commits freely and
-  // are folded into the day's sync when they land.
+  // One commit a day, amended as the day goes: every subject, on any branch, is
+  // exactly `sync: MM/DD/YY` for today. The gate's `subjects` step holds the
+  // whole history to the same form.
   ["commit-msg"] {
     steps {
       ["sync"] {
-        check = #"[ "$(git branch --show-current)" != main ] || head -n 1 {{commit_msg_file}} | rg -qxF "sync: $(date +%m/%d/%y)" || { echo "main takes one subject today: sync: $(date +%m/%d/%y)" >&2; exit 1; }"#
+        check = #"head -n 1 {{commit_msg_file}} | rg -qxF "sync: $(date +%m/%d/%y)" || { echo "one subject today: sync: $(date +%m/%d/%y)" >&2; exit 1; }"#
       }
     }
   }

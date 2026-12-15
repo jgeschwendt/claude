@@ -9,7 +9,7 @@ const STATS = 'recall: scorer="pplx" ms=1958\n';
 const TIMEOUT = 5000;
 
 /**
-The engine beneath: `sandman` answering `stdout()`/`exitCode` (rejecting when `isThrown`), on `surfaces`, under
+The engine beneath: `sandman recall` answering `stdout()`/`exitCode` (rejecting when `isThrown`), on `surfaces`, under
 the session id `id()`, `$SANDMAN_CUE` set to `cue`; each of its runs, the log lines, every prompt that reached the
 bottom, and each recalls write
 */
@@ -45,6 +45,9 @@ const engine = (
       return { value: ran };
     }
     runs.push({ argv: e.argv, stdin: e.init?.stdin, timeoutMs: e.init?.timeoutMs });
+    if (e.argv[1] !== 'recall') {
+      return { value: ran };
+    }
     return isThrown
       ? { deny: 'timed out' }
       : { value: { ...ran, exitCode, stderr: `${STATS}more`, stdout: stdout() } };
@@ -168,14 +171,30 @@ for (const [name, options, line] of [
   ['a non-zero exit', { exitCode: 2 }, 'Error: exited 2: recall: scorer="pplx" ms=1958'],
   ['a run that rejects', { isThrown: true }, 'HooksError: subether: $.process.run: timed out'],
 ] as const) {
-  test(`${name} attaches nothing, logs one line, is recorded with its error, and is not retried`, async ($, on) => {
+  test(`a seed lost to ${name} is never silent: a note in its place, a guard line in the ledger, one log line, its error recorded; not retried`, async ($, on) => {
     const { logs, prompts, recalls, runs } = engine(on, options);
     await submit($);
     await submit($);
-    expect([logs, prompts.map(({ context }) => context), runs.length]).toEqual([
+    expect([logs, prompts.map(({ context }) => context), runs.slice(1)]).toEqual([
       [`context: sandman recall: ${line}`],
-      [undefined, undefined],
-      1,
+      [
+        [
+          `sandman's memory seed failed (${line}): nothing from earlier sessions is attached. Pull it yourself: \`sandman recall --session s1 --cue "<what you are about to do>"\`.`,
+        ],
+        undefined,
+      ],
+      [
+        {
+          argv: ['/home/test/.local/bin/sandman', 'mark'],
+          stdin: JSON.stringify({
+            kind: 'guard',
+            rationale: `seed lost: ${line}`,
+            session: 's1',
+            tool: 'sandman recall',
+          }),
+          timeoutMs: TIMEOUT,
+        },
+      ],
     ]);
     expect(recalls()).toEqual([{ at: NOW, error: line, session: 's1', text: '', who: 'seed' }]);
   });

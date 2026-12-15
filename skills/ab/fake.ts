@@ -2,8 +2,9 @@
 // fake.ts <claude argv…>: the `claude -p --output-format json` stand-in ab.test.ts puts on PATH, spending no tokens.
 // It appends its argv to $HOME/calls, writes a transcript under the config home's projects/ for its --session-id (a
 // Read, a Bash the allow list did not name and that failed, a plain-text line), and acts on the prompt after `--`:
-// `answer <json>` answers it in a fence, `write <path>` creates the file, `fail` exits 1 with no result. An argv word
-// holding MARK is the change under test: the Read's result carries MARK-SEEN and the run costs fewer tokens.
+// `answer <json>` answers it in a fence, `write <path>` creates the file, `lock <worktree>` locks it so it outlives the
+// run, `untraced` leaves no transcript, `fail` exits 1 with no result. An argv word holding MARK is the change under
+// test: the Read's result carries MARK-SEEN and the run costs fewer tokens.
 const { CLAUDE_CONFIG_DIR: configHome, HOME: home = '' } = Bun.env;
 const argv = Bun.argv.slice(2);
 const session = argv[argv.indexOf('--session-id') + 1] ?? '';
@@ -24,6 +25,8 @@ const [verb = '', ...rest] = prompt.split(' ');
 const operand = rest.join(' ');
 if (verb === 'write') {
   await Bun.write(operand, 'edited\n');
+} else if (verb === 'lock') {
+  Bun.spawnSync(['git', '-C', operand, 'worktree', 'lock', operand]);
 }
 const lines = [
   {
@@ -38,10 +41,12 @@ const lines = [
   { message: { content: [{ content: 'denied', is_error: true, type: 'tool_result' }] } },
   { message: { content: prompt } },
 ];
-await Bun.write(
-  `${configHome ?? `${home}/.claude`}/projects/fake/${session}.jsonl`,
-  lines.map((line) => `${JSON.stringify(line)}\n`).join(''),
-);
+if (verb !== 'untraced') {
+  await Bun.write(
+    `${configHome ?? `${home}/.claude`}/projects/fake/${session}.jsonl`,
+    lines.map((line) => `${JSON.stringify(line)}\n`).join(''),
+  );
+}
 const CREATION = 100;
 const INPUT = 10;
 const OUTPUT = 50;

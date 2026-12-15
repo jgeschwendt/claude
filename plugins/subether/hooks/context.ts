@@ -5,6 +5,7 @@ and prints the instructions, the due work, the always-set and the prompt's ranke
 perpetual's 10,000 cap. The pull: each recall the agent runs, by Bash or MCP, kept beside it for the pane
 */
 import { type EngineInterface, type Hook, type MatchedHook, atom, read, update } from 'claude-code';
+import { mark } from './sandman';
 
 const recalls = atom({ key: 'recalls', plugin: 'subether' } as const, []);
 
@@ -65,7 +66,9 @@ const seed = async (
 };
 
 /**
-Seeds once per session id on a prompt that carries an ask (`ASK`), a meta prompt skipped; any other prompt passes and leaves the slot for the next: the stdout within the cap, else its head to the last line break and the cut named. A failure attaches nothing and is recorded with its error; nothing printed attaches nothing
+Seeds once per session id on a prompt that carries an ask (`ASK`), a meta prompt skipped; any other prompt passes and leaves the slot for the next: the stdout within the cap, else its head to the last line break and the cut named. A lost seed (a non-zero exit, a run that cannot start or is killed at `TIMEOUT`) is never silent: one log
+line, a `guard` line in sandman's ledger, a note in the seed's place naming the error and the pull, and its error
+recorded; nothing printed attaches nothing
 */
 const context: Hook<'prompt.submit'> = async ($, e, next) => {
   const [id, prior] = await Promise.all([$.session.id(), read($, recalls)]);
@@ -76,8 +79,9 @@ const context: Hook<'prompt.submit'> = async ($, e, next) => {
   ) {
     return next(e);
   }
-  const { stdout, ...ran } = await seed($, e.text).catch((error: unknown) => {
+  const { stdout, ...ran } = await seed($, e.text).catch(async (error: unknown) => {
     $.ui.log(`context: sandman recall: ${String(error)}`);
+    await mark($, 'sandman recall', `seed lost: ${String(error)}`);
     return { error: String(error), stdout: '' };
   });
   const text = stdout.trim();
@@ -95,7 +99,12 @@ const context: Hook<'prompt.submit'> = async ($, e, next) => {
     ...was,
     { ...ran, at, session: id, text: kept, who: 'seed' as const },
   ]);
-  return next(kept === '' ? e : { ...e, context: [...(e.context ?? []), kept] });
+  const lost =
+    'error' in ran
+      ? `sandman's memory seed failed (${ran.error}): nothing from earlier sessions is attached. Pull it yourself: \`sandman recall --session ${id} --cue "<what you are about to do>"\`.`
+      : '';
+  const attached = kept === '' ? lost : kept;
+  return next(attached === '' ? e : { ...e, context: [...(e.context ?? []), attached] });
 };
 
 /**

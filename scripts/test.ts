@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 // The gate: the chart data against the source, fmt check, lint, tsc at the root, in the mod and in show, the unit
-// tests, show's tests under its bunfig.toml's 100 % coverage threshold, validate and the mod's tests, run at once;
+// tests, ab's and show's tests each under its bunfig.toml's 100 % coverage threshold, validate and the mod's tests, run at once;
 // each step's output is printed only when it fails, and the exit code is 1 when any did. The mod's tsc needs the
 // declarations the engine writes into the mod's `.claude-plugin/types/` when an interactive session loads it (no command
 // writes them), so a checkout no session has loaded, CI's among them, skips it and says so. validate is not `--strict`:
@@ -13,16 +13,30 @@ if (GATE !== undefined && GATE !== '') {
 }
 
 const STEPS: Record<string, string[]> = {
+  // `test` leads in ab and show: `bun --cwd <dir> test` runs the `test` script, this gate, forking without end
+  'ab': ['bun', 'test', '--coverage', '--cwd', 'skills/ab'],
   'docs': ['bun', 'scripts/charts.ts'],
   'fmt': ['bun', 'fmt', '--check'],
   'lint': ['bun', '--bun', 'oxlint'],
-  // `test` leads: `bun --cwd <dir> test` runs the `test` script, this gate, forking without end
   'show': ['bun', 'test', '--coverage', '--cwd', 'skills/show'],
+  // every commit is a day's `sync: MM/DD/YY`: a merged PR's own subjects fail the gate, so floodgate bounces it
+  'subjects': [
+    'sh',
+    '-c',
+    `! git log --format=%s HEAD | rg -vx 'sync: [0-9]{2}/[0-9]{2}/[0-9]{2}'`,
+  ],
   'test': ['claude', 'plugin', 'test', 'plugins/subether'],
   'tsc': ['bunx', 'tsc', '-p', '.'],
   'tsc:mod': ['bunx', 'tsc', '-p', 'plugins/subether'],
   'tsc:show': ['bunx', 'tsc', '-p', 'skills/show'],
-  'unit': ['bun', 'test', '--path-ignore-patterns=skills/show/**', './.mise/tasks', './skills'],
+  'unit': [
+    'bun',
+    'test',
+    '--path-ignore-patterns=skills/ab/**',
+    '--path-ignore-patterns=skills/show/**',
+    './.mise/tasks',
+    './skills',
+  ],
   'validate': ['claude', 'plugin', 'validate', 'plugins/subether'],
   'validate:monitor': ['claude', 'plugin', 'validate', 'plugins/monitor'],
 };

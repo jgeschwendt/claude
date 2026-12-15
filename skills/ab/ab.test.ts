@@ -1,10 +1,13 @@
-// End-to-end checks on ab.ts against a scratch HOME: fake.ts stands in for `claude` and a pass-through stub for
-// `run-loaded`, both on a scratch PATH, and each edit task works in a repository laid out bare, as grove's are.
+// End-to-end checks on the runner against a scratch HOME: fake.ts stands in for `claude` and a pass-through stub for
+// `run-loaded`, both on a scratch PATH, and each edit task works in a repository laid out bare, as grove's are. The
+// runner runs in-process through `run`, its argv and io, so coverage reaches it; ab.ts, its entry, runs as `run-loaded`
+// re-runs it.
 import { expect, test } from 'bun:test';
 import { boolean, int, list, parse, record, string } from 'verax';
 import { loose } from '#loose';
+import { run } from './run';
 
-const SCRIPT = `${import.meta.dir}/ab.ts`;
+const ENTRY = `${import.meta.dir}/ab.ts`;
 const FAKE = `${import.meta.dir}/fake.ts`;
 const RUNS = 8;
 const PROBES = 2;
@@ -50,7 +53,7 @@ const spec = (overrides: Record<string, unknown> = {}): Record<string, unknown> 
   arms: [
     { args: [] },
     {
-      args: ['--settings', '{"MARK":1}'],
+      args: ['--settings', '{dir}/MARK.json'],
       probe: { marker: 'MARK-SEEN', prompt: 'probe', tools: [] },
     },
   ],
@@ -71,7 +74,23 @@ const spec = (overrides: Record<string, unknown> = {}): Record<string, unknown> 
 });
 
 /**
-ab.ts on `body`, written as the spec `<out>.json` in `root`, into `out`: exit code, stdout and stderr
+the runner on `argv` in-process, with `root` as HOME and its bin/ on PATH: exit code, stdout and stderr
+*/
+const invoke = async (root: string, argv: readonly string[]): Promise<[number, string, string]> => {
+  const streams = { stderr: '', stdout: '' };
+  const code = await run(argv, {
+    env: { HOME: root, PATH: `${root}/bin:/usr/bin:/bin` },
+    stderr: (text) => {
+      streams.stderr += text;
+    },
+    stdout: (text) => {
+      streams.stdout += text;
+    },
+  });
+  return [code, streams.stdout, streams.stderr];
+};
+/**
+the runner on `body`, written as the spec `<out>.json` in `root`, into `out`, as `run-loaded` re-runs it
 */
 const ab = async (
   root: string,
@@ -79,11 +98,7 @@ const ab = async (
   out = 'out',
 ): Promise<[number, string, string]> => {
   await Bun.write(`${root}/${out}.json`, JSON.stringify(body));
-  const environment = { HOME: root, PATH: `${root}/bin:/usr/bin:/bin` };
-  const done = Bun.spawnSync([process.execPath, SCRIPT, `${root}/${out}.json`, `${root}/${out}`], {
-    env: environment,
-  });
-  return [done.exitCode, done.stdout.toString(), done.stderr.toString()];
+  return invoke(root, [`${root}/${out}.json`, `${root}/${out}`, '--loaded']);
 };
 const calls = async (root: string): Promise<string[][]> => {
   const text = await Bun.file(`${root}/calls`).text();
@@ -111,10 +126,6 @@ test('measures both arms end to end, passes a real cut, isolates and cleans up',
   expect(stdout).toContain('B vs A: total -34.5 %, turns -33.3 %');
   expect(stdout).toContain('verdict: PASS');
   expect(stdout).toContain('isolation: 8 tool uses outside --allowedTools');
-  expect(await Bun.file(`${root}/loaded`).text()).toBe(
-    '--reason ab: t --for 30 -- ' +
-      `${process.execPath} ${SCRIPT} ${root}/out.json ${root}/out --loaded\n`,
-  );
   const argvs = await calls(root);
   expect(argvs).toHaveLength(RUNS + PROBES);
   const isShaped = (argv: readonly string[]): boolean =>
@@ -122,15 +133,27 @@ test('measures both arms end to end, passes a real cut, isolates and cleans up',
     argv.includes('opus') &&
     argv.indexOf('--') === argv.length - PROBES;
   expect(argvs.every((argv) => isShaped(argv))).toBe(true);
+  // no tools also drops MCP: `--tools` alone loads every MCP schema up front (354k tokens a call, not 15k)
+  const toolless = argvs.filter((argv) => argv.includes('--tools'));
+  expect(toolless.length).toBeGreaterThan(0);
+  expect(toolless.every((argv) => argv.includes('--strict-mcp-config'))).toBe(true);
+  // an arm's file argument resolves against the spec's directory, not the run's scratch cwd
+  expect(argvs.some((argv) => argv.includes(`${root}/MARK.json`))).toBe(true);
   const sessions = new Set(argvs.map((argv) => argv[argv.indexOf('--session-id') + 1]));
   expect(sessions.size).toBe(RUNS + PROBES);
+  // a file the run created is in its diff, not only edits to tracked ones
+  expect(await Bun.file(`${root}/out/raw/e-B-1.diff`).text()).toContain('+++ b/edited');
   const worktrees = await Bun.$`git -C ${root}/repo/main worktree list`.text();
   expect(worktrees.trim().split('\n')).toHaveLength(WORKTREES);
 
-  // a rerun on the same out resumes: only the probes run again
-  const [again] = await ab(root, spec());
+  // a rerun on the same out, through the entry as run-loaded re-runs it, resumes: only the probes run again
+  const [again] = await invoke(root, [`${root}/out.json`, `${root}/out`]);
   expect(again).toBe(0);
   expect(await calls(root)).toHaveLength(RUNS + PROBES + PROBES);
+  expect(await Bun.file(`${root}/loaded`).text()).toBe(
+    '--reason ab: t --for 30 -- ' +
+      `${process.execPath} ${ENTRY} ${root}/out.json ${root}/out --loaded\n`,
+  );
 
   // the rule is pinned before data
   const [edited, , error] = await ab(root, spec({ rule: { cut: LOOSER_CUT, kind: 'tokens' } }));
@@ -160,6 +183,22 @@ test('a run with no result leaves the verdict incomplete', async () => {
   expect(stdout).toContain('verdict: INCOMPLETE: 2 of 2 runs have no result');
 });
 
+test('a run with no transcript fails and a worktree that outlives its run is reported', async () => {
+  const root = await rig();
+  const tasks = [
+    { check: { jq: 'true' }, id: 'u', prompt: 'untraced', tools: ['Read'] },
+    { check: { run: ['false'] }, id: 'l', prompt: 'lock {wt}', repo: 'repo/main', tools: [] },
+  ];
+  const [code, stdout, stderr] = await ab(root, spec({ repeats: 1, tasks }));
+  expect(code).toBe(1);
+  expect(stderr).toContain('u-A-1: no transcript');
+  expect(stderr).toContain(
+    `ab: worktree ${root}/out/wt/l-B-1 of ${root}/repo/main was not removed`,
+  );
+  expect(stdout).toContain('✘ l-A-1 1160');
+  expect(stdout).toContain('verdict: INCOMPLETE: 2 of 4 runs have no result');
+});
+
 test('refuses a batch whose change or checks prove nothing', async () => {
   const root = await rig();
   const plain = { args: [], probe: { marker: 'MARK-SEEN', prompt: 'probe', tools: ['Read'] } };
@@ -171,6 +210,10 @@ test('refuses a batch whose change or checks prove nothing', async () => {
       { tasks: [{ check: { run: ['true'] }, id: 'e', prompt: 'p', repo: 'repo/main', tools: [] }] },
       'task e: its check passes on unedited code',
     ],
+    [
+      { tasks: [{ check: { run: ['false'] }, id: 'n', prompt: 'p', repo: 'nope', tools: [] }] },
+      `worktree add ${root}/out3/wt/pre-n`,
+    ],
     [{ arms: [{ args: ['--safe-mode'] }, marked] }, '--safe-mode drops --settings hooks'],
     [{ arms: [{ args: [] }, marked] }, 'arm B needs a probe'],
   ];
@@ -181,12 +224,12 @@ test('refuses a batch whose change or checks prove nothing', async () => {
     results.map(([code, , stderr], index) => [code, stderr.includes(cases[index]?.[1] ?? '')]),
   ).toEqual(cases.map(() => [1, true]));
   expect(await Bun.$`ls ${root}/out0/raw`.text()).not.toContain('row.json');
-  const [over, , error] = await ab(root, spec({ minutes: OVER_LOAD_LIMIT }), 'over');
-  expect(over).toBe(1);
-  expect(error).toContain('run-loaded refuses more');
-  const bare = Bun.spawnSync([process.execPath, SCRIPT]);
-  expect([bare.exitCode, bare.stderr.toString()]).toEqual([
-    1,
-    'ab: usage: ab.ts <spec.json> <out>\n',
-  ]);
+  let over = '';
+  try {
+    await ab(root, spec({ minutes: OVER_LOAD_LIMIT }), 'over');
+  } catch (error) {
+    over = String(error);
+  }
+  expect(over).toContain('run-loaded refuses more');
+  expect(await invoke(root, [])).toEqual([1, '', 'ab: usage: ab.ts <spec.json> <out>\n']);
 });

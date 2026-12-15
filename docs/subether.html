@@ -289,7 +289,10 @@ claude plugin test plugins/subether</pre>
       <code class="code">surface</code> the first that does. It writes the session's start mark, the one the
       take and the encode read, and prints within 9,000 characters; the stdout is one
       <code class="code">context</code> block, capped at 10,000 as a guard, cut at a line break and the cut
-      named. Tried once per id; a failure attaches nothing, and the prompt always goes through.</li>
+      named. Tried once per id; a lost seed (a non-zero exit, a run that cannot start or is killed at 5 s) is
+      never silent: a log line, a <code class="code">guard</code> line in sandman's ledger
+      (<code class="code">tool</code> <code class="code">sandman recall</code>, the error its rationale) and, in
+      the seed's place, a note naming the error and the pull. The prompt always goes through.</li>
     <li><strong>the pulls</strong> — each Bash <code class="code">sandman recall</code> or MCP
       <code class="code">recall</code> whose result carries a <code class="code">recall · </code> header.</li>
     <li><strong>the rows</strong> — <code class="code">recall · &lt;n&gt; pulls · &lt;sent&gt; sent</code>, then

@@ -41,6 +41,7 @@ On the top model tier, tokens buy judgment, not volume: plan, direct, judge, rev
 - Open-ended aesthetic ask: get his word on a concrete sample first; commit-and-build is for technical calls.
 - Prose to him: answer or action first, fewest tokens, no basics, preamble or hedging. Code has its own rules.
 - Scripts for one module or skill go in its directory, never top-level `shell/` or `scripts/`.
+- Show before filing—an issue, PR, comment or post on someone else's repo or service, under his name, reaches him as its exact final text on a show plan and goes out only on his word after he has read it; picking "file it" on a plan is not reading it. It is our best work, not a draft: every causal claim verified independently, the change in the project's own style with a test that fails first, their full suite green on each platform we can reach, and an independent review before he sees it. It carries no AI attribution: no Co-Authored-By, no "written with" line. ⁅since 2026-12-15 · erlexec#221 filed from a pick: "don't file without me seeing first"; "this is someone elses project, this deserves our best"; "no attribution"⁆
 - Stale docs are bugs—fix or flag an artifact contradicting the live system the turn you notice.
 - UI iteration with him live—edit directly and restart, no agents, tests or gates per change; tests and coverage catch up once he says the UI is done. A watcher on his comments stays armed throughout, side work included: re-arm it before anything else.
 - Unicode typographic symbols, no emoji.

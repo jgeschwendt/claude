@@ -12,8 +12,6 @@
       "Bash(cmake --build *)",
       "Bash(gh pr edit *)",
       "Bash(gh pr merge *)",
-      "Bash(git -C ~/.grove/code/* commit *)",
-      "Bash(git -C ~/.grove/code/* push --force-with-lease*)",
       "Bash(git push --force-with-lease*)",
       "Bash(mise run -C * check)",
       "Bash(mise run stop *)",
@@ -25,7 +23,6 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
   "worktree": {
     "baseRef": "fresh",
     "bgIsolation": "none"
@@ -37,7 +34,7 @@
     "subether@synced": false,
     "typesafe@typesafe-ai": true,
     "typescript-lsp@claude-plugins-official": true,
-    "vercel@claude-plugins-official": true
+    "vercel@claude-plugins-official": false
   },
   "extraKnownMarketplaces": {
     "typesafe-ai": {
@@ -70,6 +67,16 @@
   "autoMemoryEnabled": false,
   "skipDangerousModePermissionPrompt": false,
   "skipWorkflowUsageWarning": true,
+  "skillOverrides": {
+    "claude-api": "off",
+    "claude-approvals": "off",
+    "eval-builder": "off",
+    "fewer-permission-prompts": "off",
+    "init": "off",
+    "keybindings-help": "off",
+    "security-review": "off"
+  },
+  "syncClaudeAiSkills": false,
   "theme": "auto",
   "editorMode": "normal",
   "verbose": false,
@@ -92,5 +99,6 @@
   "defaultToAgentsView": false,
   "feedbackSurveyState": {
     "lastShownTime": 1754086909438
-  }
+  },
+  "model": "opus"
 }

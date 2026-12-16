@@ -38,6 +38,7 @@ On the top model tier, tokens buy judgment, not volume: plan, direct, judge, rev
 - Merge without asking—a reviewed, green PR of yours lands at once (`floodgate add` on a private repo, `gh pr merge` by the ruleset's method on a public one); wait on him only when the change is risky or he might disagree.
 - Name nothing that rots—a model or tier name, a version, "current" or "latest" marks a moment and is wrong by the next release. State the role (the top tier, the tier below); literals only in code or config that runs them, and in `rules/models.md`, which maps roles to them.
 - Never wait in the foreground—no bare `sleep`, nor a `perl -e 'select(…)'`, `time.sleep` or `until …; do :; done` spin standing in for one: a background command that exits on the condition, or Monitor; the harness blocks a foreground sleep.
+- No deprecated API, option or value—not as a candidate, sample or default either—checked in the vendor's docs and SDK headers, not only the wrapper's `#[deprecated]`: a wrapper often re-exports a deprecated value unmarked (tauri's `WindowEffect::Dark`, AppKit's deprecated `NSVisualEffectMaterialDark`).
 - Open-ended aesthetic ask: get his word on a concrete sample first; commit-and-build is for technical calls.
 - Prose to him: answer or action first, fewest tokens, no basics, preamble or hedging. Code has its own rules.
 - Scripts for one module or skill go in its directory, never top-level `shell/` or `scripts/`.

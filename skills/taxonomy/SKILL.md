@@ -22,6 +22,6 @@ These hold even when the playbook stays closed:
 - Agree what the terms mean before arranging them.
 - Take labels from the words users type, not from internal vocabulary.
 - When the model is still uncertain, prefer metadata and facets over a tree: a hierarchy is the expensive commitment.
-- Partition by lifecycle first: immutable from derived, config from cache from state.
+- Partition by lifecycle first: immutable from derived, config from cache from state; a unit one consumer takes whole (a process handed one dir) stays one subtree, lifecycle sorting only the levels above it. ⁅since 2026-12-16 · bifrost state dir: "do you agree with the skill? or do we need to ammend there?" → amend⁆
 - A layout that people, links and tooling have built on is costly to reverse. Decide a migration before starting it, and treat a new structure as a hypothesis until someone other than its author has found things in it.
 - At project scale people navigate rather than search, so the tree is the interface; at catalog scale (thousands of items) metadata and search take over.

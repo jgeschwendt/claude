@@ -115,7 +115,7 @@ const fix = await run(
   'fix',
   `${CASE}\n\nRoot cause, established by differential evidence: ${line(cause)}\nFirst write a regression test named after the cause that reproduces the failure, and run it to show it failing. Then fix the cause at its own site, minimally, and show the regression test and the full suite (${rep.suite}) passing, with no existing test weakened. If the cause lies in a dependency or the platform rather than this repo, change nothing and set applied false: a workaround is the owner's call.`,
   obj({ applied: bool, failingBefore: str, fix: str, passingAfter: str, regressionTest: str }),
-  { model: 'fable' },
+  { model: 'opus' },
 );
 const check =
   fix?.applied &&

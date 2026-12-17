@@ -91,7 +91,7 @@ for (const f of a.fix === false ? [] : findings.filter((f) => f.verdict === 'CON
     `fix ${key(f)}`,
     `${SCOPE}\n\nFix this confirmed finding at its cause, minimally: ${key(f)}: ${f.claim}\nScenario: ${f.scenario}\nEvidence: ${f.evidence}\nAdd a test that fails without the fix where the repo has a suite, run the affected tests, and leave unrelated files alone. If the defect lies outside the work under review, change nothing and set fixed false.`,
     obj({ fixed: bool, summary: str }),
-    { model: 'fable' },
+    { model: 'opus' },
   );
   f.fixed = !!r?.fixed;
   if (f.fixed) fixed.push(`${key(f)}: ${r.summary}`);

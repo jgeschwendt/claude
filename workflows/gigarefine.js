@@ -148,7 +148,7 @@ for (let pass = 1; pass <= (A.passes ?? 3); pass++) {
     accepted.length &&
     (await agent(
       `${CONTEXT}\nApply these accepted changes one at a time, in order. After each, run the gate; a change that turns it red, or drops coverage below ${base.metrics.coverage ?? 'its baseline'}, you undo by re-editing the files back — never by git checkout, restore, stash or reset — and mark reverted. Then measure the metrics by running exactly the baseline's command, never another tool or scope — ${base.measure} — so before and after compare (baseline: ${JSON.stringify(base.metrics)}).\n${JSON.stringify(accepted)}`,
-      O('Apply', APPLIED, { label: `apply:pass${pass}`, model: 'fable' }),
+      O('Apply', APPLIED, { label: `apply:pass${pass}`, model: 'opus' }),
     ));
   if (accepted.length && !applied) {
     stopped = `the applier died: pass ${pass}'s ${accepted.length} accepted changes may be partly applied`;

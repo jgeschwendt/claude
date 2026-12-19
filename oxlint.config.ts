@@ -9,7 +9,7 @@ Claude Code's hook payload fields, a snake_case wire format the mod matches on
 */
 const wireFields = '^(file_path|notification_type|tool_use_id)$';
 /**
-the fields /ab reads of a `claude -p` JSON result and of a transcript's content parts
+the fields /ab and /line-walk read of a `claude -p` JSON result, and /ab of a transcript's content parts
 */
 const claudeFields =
   '^(cache_creation_input_tokens|cache_read_input_tokens|duration_ms|input_tokens|is_error|num_turns|output_tokens|total_cost_usd)$';
@@ -34,9 +34,9 @@ export default defineConfig({
   ],
   overrides: [
     {
-      // /ab parses `claude -p --output-format json` and its transcripts, snake_case wire formats it reads; options
-      // replace the base's, so the global allow list is restated. (2026-12-14)
-      files: ['skills/ab/**'],
+      // /ab parses `claude -p --output-format json` and its transcripts, /line-walk the former, snake_case wire formats
+      // they read; options replace the base's, so the global allow list is restated. (2026-12-14)
+      files: ['skills/ab/**', 'skills/line-walk/**'],
       rules: { 'names/case': ['error', { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields] }] },
     },
     {

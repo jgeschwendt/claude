@@ -18,8 +18,11 @@ const DENY = {
   deep: 'the guard cannot read a command nested this deep — split it into plain commands',
   force:
     'never force-push — push a new branch or a new commit, or lease the exact commit you replace: --force-with-lease=<ref>:<sha>',
+  inplace:
+    "edit files with Edit or Write, never `sed -i` or `perl -i` — an in-place rewrite skips the diff he reviews and the tool log's record of the change",
   pkill:
     "pkill -f matches every process's full argv — kill by resolved PID: `lsof -ti :<port>` or `pgrep -x <name>`, inspect, then `kill <pid>`",
+  poll: 'never wait in the foreground — a loop that sleeps until a condition holds runs with run_in_background (it notifies you when it exits) or as a Monitor',
   reset:
     'never mutate to inspect — `git reset --hard` discards the working tree; commit, or fast-forward with `git update-ref`',
   stash:
@@ -219,15 +222,27 @@ const INLINE_ALIAS =
   /^GIT_CONFIG_(?:KEY_\d+|PARAMETERS)=(?:.*[\s'"])?(?:alias|include(?:if)?)\./isu;
 const INLINE_CONFIG = /^(?:-c|--config-env=)(?<value>.*)/su;
 const LEADING_TABS = /^\t+/u;
+/**
+how a statement's leading word moves the loop depth: a loop opens, `done` closes it
+*/
+const LOOP_STEP = new Map([
+  ['done', -1],
+  ['for', 1],
+  ['select', 1],
+  ['until', 1],
+  ['while', 1],
+]);
 const NAMES_ONLY = /^-[^-]*[vV]/u;
 const NOTHING = /^$/u;
 const OCTAL = /^[0-7]/u;
 const OPERATOR = /^(?:<<<|<<-?|[<>&|]+)/u;
 const OPERATORS = ';&|()';
+const PERL_INPLACE = /^-[^-CDEFIMVdemx]*i/u;
 const PKILL_FULL = /^--full$|^-[^-FGgJPstUu]*f/u;
 const READ_TREE = /^--res|^-[^-]*u/u;
 const RESTORE_STAGED = /^--st|^-[^-s]*S/u;
 const RESTORE_WORKTREE = /^--w|^-[^-s]*W/u;
+const SED_INPLACE = /^--i|^-[^-efl]*i/u;
 const SHELL = /^(?:ba|da|fi|k|z)?sh$/u;
 const SHELL_COMMAND = /^-[^-]*c/u;
 const STASH_READS = /^(?:list|show)$/u;
@@ -240,16 +255,18 @@ const TOOL = /^(?:x|exec)$/u;
 const TOOL_SPEC = /^[^-].*@/u;
 
 /**
-the option grammars: `mise`'s, and those of the Git subcommands and `pkill` the guard reads
+the option grammars: `mise`'s, and those of the Git subcommands, `perl`, `pkill` and `sed` the guard reads
 */
 const CHECKOUT: Grammar = { long: ['--orphan'], takes: 'bB' };
 const CHECKOUT_INDEX: Grammar = { long: ['--prefix'], takes: '' };
 const CLEAN: Grammar = { long: ['--exclude'], takes: 'e' };
 const MISE: Grammar = { long: LONG, takes: 'CEj' };
+const PERL: Grammar = { long: [], takes: 'eE' };
 const PKILL: Grammar = { long: [], takes: 'FGgJPstUu' };
 const PUSH: Grammar = { long: ['--push-option', '--repo'], takes: 'o' };
 const READ: Grammar = { long: [], takes: '' };
 const RESTORE: Grammar = { long: ['--source'], takes: 's' };
+const SED: Grammar = { long: ['--expression', '--file', '--line-length'], takes: 'efl' };
 const SWITCH: Grammar = { long: [], takes: 'cC' };
 
 const decodeEscape = (_match: string, escape: string): string => {
@@ -777,9 +794,18 @@ the commands judged by their arguments, each with its guard
 const JUDGED = new Map<string, (words: readonly string[], isAlias: boolean) => Guard | undefined>([
   ['git', git],
   [
+    // its switches end at the script or `--`; any word after is the script's
+    'perl',
+    (words): Guard | undefined =>
+      hasFlag(words.slice(0, optionsEnd(words, 0, PERL)), PERL, PERL_INPLACE)
+        ? 'inplace'
+        : undefined,
+  ],
+  [
     'pkill',
     (words): Guard | undefined => (hasFlag(words, PKILL, PKILL_FULL) ? 'pkill' : undefined),
   ],
+  ['sed', (words): Guard | undefined => (hasFlag(words, SED, SED_INPLACE) ? 'inplace' : undefined)],
 ]);
 
 /**
@@ -800,11 +826,31 @@ const advance = (argv: readonly string[], at: number, word: string): number | un
 };
 
 /**
-One reading of a command line, and the depth its nested commands have reached: past NEST levels a read throws, and
-`decide` denies
+how far a statement's leading keywords move the loop depth
+*/
+const loopStep = (argv: readonly string[]): number => {
+  let step = 0;
+  for (const word of argv) {
+    if (!KEYWORDS.has(word) && !LOOP_STEP.has(word)) {
+      return step;
+    }
+    step += LOOP_STEP.get(word) ?? 0;
+  }
+  return step;
+};
+
+/**
+One reading of a command line, the depth its nested commands have reached (past NEST levels a read throws, and
+`decide` denies) and the loops open around the command it judges; `isBackground` when the call runs in the background
 */
 class Reader {
   private depth = 0;
+  private readonly isBackground: boolean;
+  private loops = 0;
+
+  public constructor(isBackground: boolean) {
+    this.isBackground = isBackground;
+  }
 
   /**
   Splits a Bash command line into the argv of every simple command it runs, each word after quote removal: a `$(…)`,
@@ -833,15 +879,18 @@ class Reader {
   }
 
   /**
-  The first guard any command in a Bash command line trips.
+  The first guard any command in a Bash command line trips, each judged inside the loops its statement's leading keywords leave open; a line read through leaves the depth it found.
   */
   public verdict(source: string): Guard | undefined {
+    const { loops } = this;
     for (const argv of this.commands(source, false)) {
+      this.loops += loopStep(argv);
       const found = this.judge(argv);
       if (found !== undefined) {
         return found;
       }
     }
+    this.loops = loops;
     return undefined;
   }
 
@@ -884,7 +933,8 @@ class Reader {
   }
 
   /**
-  the guard the command at `at` trips: an `eval`, `sh -c` or `find -exec` reads on, `git` and `pkill` judge
+  the guard the command at `at` trips: an `eval`, `sh -c` or `find -exec` reads on, a foreground `sleep` in a loop
+  polls, `git`, `perl`, `pkill` and `sed` judge
   */
   private command(argv: readonly string[], at: number, isAlias: boolean): Guard | undefined {
     const name = basename(argv[at] ?? '');
@@ -894,7 +944,7 @@ class Reader {
     if (SHELL.test(name)) {
       return this.shell(argv, at);
     }
-    const found = name === 'find' ? this.found(argv, at) : undefined;
+    const found = name === 'find' ? this.found(argv, at) : this.poll(name);
     if (found !== undefined) {
       return found;
     }
@@ -999,6 +1049,13 @@ class Reader {
   }
 
   /**
+  `poll` for a `sleep` inside a loop, unless the call runs in the background
+  */
+  private poll(name: string): Guard | undefined {
+    return name === 'sleep' && this.loops > 0 && !this.isBackground ? 'poll' : undefined;
+  }
+
+  /**
   A newline ends the command; the heredocs it opened are read, an unquoted one's groups run.
   */
   private newline(scan: Scan, index: number): number | undefined {
@@ -1058,18 +1115,22 @@ class Reader {
   }
 }
 
-const verdict = (command: string): Guard | undefined => {
-  const reader = new Reader();
+const verdict = (command: string, isBackground: boolean): Guard | undefined => {
+  const reader = new Reader(isBackground);
   return reader.verdict(command);
 };
 
 /**
 The house rule a Bash command line breaks, as the reason to deny it; what the guard cannot read it cannot pass.
+`isBackground` when the call runs with `run_in_background`, where a loop may sleep.
 */
-const decide = (command: string): string | undefined => {
+const decide = (
+  command: string,
+  { isBackground = false }: { isBackground?: boolean } = {},
+): string | undefined => {
   let guard: Guard | undefined = 'deep';
   try {
-    guard = verdict(command);
+    guard = verdict(command, isBackground);
   } catch {
     // nested past the limits, or unreadable
   }
@@ -1115,10 +1176,11 @@ const refuse = async (
     .catch(async (error: unknown) => unread($, tool, messageOf(error)));
 
 /**
-A Bash command the house rules forbid is denied; any other goes on unchanged
+A Bash command the house rules forbid is denied; any other goes on unchanged. `run_in_background`: claude-code-tools
+d.ts 212
 */
 const bash: MatchedHook<'tool.call', { tool: 'Bash' }> = async ($, e, next) => {
-  const reason = decide(e.command);
+  const reason = decide(e.command, { isBackground: e.run_in_background === true });
   return reason === undefined ? next(e) : refuse($, { reason, subject: e.command, tool: e.tool });
 };
 

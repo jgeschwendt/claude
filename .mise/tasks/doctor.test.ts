@@ -14,9 +14,14 @@ const STOP_MS = 11_000;
 const STALE_DAYS = 31;
 const USES = 3;
 
-const inherited = Object.fromEntries(
-  Object.entries(process.env).filter(([key]) => !key.startsWith('CLAUDE_')),
-);
+// mise's shims refuse to run under the scratch HOME, which holds no trust for the global config: the real binaries go first
+const inherited = {
+  ...Object.fromEntries(Object.entries(process.env).filter(([key]) => !key.startsWith('CLAUDE_'))),
+  PATH: (process.env['PATH'] ?? '')
+    .split(':')
+    .filter((directory) => !directory.endsWith('/mise/shims'))
+    .join(':'),
+};
 const now = Date.now();
 const server = Bun.serve({
   fetch: (request) => {

@@ -33,6 +33,22 @@ perpetual 0.2.12's deny table (origin/main `plugins/perpetual/tests/perpetual.te
 the text of the rule that denies it
 */
 const DENIED: Record<string, string[]> = {
+  'edit files with Edit or Write, never `sed -i` or `perl -i`': [
+    "sed -i 's/a/b/' f",
+    "sed -i '' 's/a/b/' f",
+    "sed -i.bak 's/a/b/' f",
+    "sed --in-place 's/a/b/' f",
+    "sed -Ei 's/a+/b/' f",
+    "sed -ni '/a/p' f",
+    "sed -e 's/a/b/' -i f",
+    "perl -pi -e 's/a/b/' f",
+    "perl -0pi -e 's/a/b/' f",
+    "perl -i.bak -pe 's/a/b/' f",
+    "perl -0777 -pi -e 's/a/b/' f",
+    `sh -c "sed -i 's/a/b/' f"`,
+    "eval sed -i 's/a/b/' f",
+    String.raw`find . -name '*.md' -exec perl -pi -e 's/a/b/' {} \;`,
+  ],
   'git checkout --': [
     'cd x && git checkout -- src/a.rs',
     'git checkout HEAD --',
@@ -243,6 +259,17 @@ const DENIED: Record<string, string[]> = {
     'git push --force-with-l=main:731e0c4 origin main',
     'git push --force-with-lease=main:731e0c4 origin +main',
   ],
+  'never wait in the foreground': [
+    'until curl -sf -m 2 http://127.0.0.1:17771/health >/dev/null; do sleep 2; done; echo up',
+    'n=0; while kill -0 92416 2>/dev/null && [ $n -lt 60 ]; do n=$((n+1)); sleep 1; done; date',
+    `for _ in $(seq 60); do sandman status | jq -e '.infer.state=="ready"' >/dev/null && break; sleep 2; done`,
+    'while sleep 1; do :; done',
+    'while a; do while b; do :; done; sleep 1; done',
+    'x=$(until y; do sleep 1; done)',
+    "sh -c 'while x; do sleep 1; done'",
+    "while x; do sh -c 'sleep 1'; done",
+    'select x in a b; do timeout 5 sleep 1; done',
+  ],
   'pkill -f matches every process': [
     'pkill -if node',
     'pkill --full node',
@@ -333,7 +360,17 @@ const ALLOWED: string[] = [
   'cat <<EOF\nsay "git stash"\nEOF',
   String.raw`git $'st\ash'`,
   'bash x.sh git stash',
+  "sed -n 's/a/b/p' f; sed -E 's/i/b/' f; sed -e 's/a/b/' -- -i",
+  "perl -e 'print 1'; perl -ne 'print' f; perl -0777 -ne 'print' f; perl -Mstrict -e 1; perl x.pl -i",
+  'adb shell input keyevent X; sleep 1; adb exec-out screencap',
+  'for f in a b; do echo $f; done',
+  'while x; do :; done; sleep 1',
 ];
+
+/**
+the poll loops the foreground denies, each allowed with run_in_background
+*/
+const POLLS = DENIED['never wait in the foreground'] ?? [];
 
 /**
 The engine beneath: `sandman` answering `exitCode` (or refusing to start), `$.session.id` refused its first `failures`
@@ -436,6 +473,23 @@ test('every allowed command line reaches the engine, and marks nothing', async (
   expect(results).toEqual(ALLOWED.map(() => ({ result: 'ran' })));
   expect(calls).toHaveLength(ALLOWED.length);
   expect(runs).toEqual([]);
+});
+
+test('a poll loop run in the background reaches the engine; a stash in it is still denied', async ($, on) => {
+  const { calls, runs } = engine(on);
+  const background = async (command: string): Promise<unknown> =>
+    $.tool.call(
+      fixture<Parameters<Engine['tool']['call']>[0]>(
+        `{"command":${JSON.stringify(command)},"run_in_background":true,"tool":"Bash"}`,
+      ),
+    );
+  const results = await Promise.all(POLLS.map(async (command) => background(command)));
+  expect(results).toEqual(POLLS.map(() => ({ result: 'ran' })));
+  expect(calls).toHaveLength(POLLS.length);
+  expect(await background('while x; do git stash; sleep 1; done')).toMatchObject({
+    deny: expect.stringContaining('never `git stash`'),
+  });
+  expect(runs).toHaveLength(1);
 });
 
 test('a denied Bash call answers the house rule and marks it', async ($, on) => {

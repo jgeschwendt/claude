@@ -1,0 +1,45 @@
+{
+  "bench": "line-walk-v1",
+  "judge": "judge.md",
+  "reps": 2,
+  "tag": "bench/line-walk-v1",
+  "timeoutSeconds": 600,
+  "units": {
+    "ledger": {
+      "prompt": "skills_line-walk_ledger.ts.txt",
+      "sha256": "f9876b0ba18b74f767febff0b82ff13e9758c457a26a1e1727ef099eb8469fec",
+      "unit": "skills/line-walk/ledger.ts"
+    },
+    "pass": {
+      "prompt": "skills_line-walk_pass.ts.txt",
+      "sha256": "ad6e88b3c419ddbfeb228d85a677a7fdda1a59bce202d8400aab91fb0b1867c2",
+      "unit": "skills/line-walk/pass.ts"
+    },
+    "stack": {
+      "prompt": "stack_skills_line-walk.txt",
+      "sha256": "dac00f5c734ee65e2e40acf3793c708b65e5f7428a50bf1b13098f0b515f226f",
+      "unit": "stack:skills/line-walk"
+    },
+    "twins": {
+      "prompt": "twins_skills_line-walk.txt",
+      "sha256": "58d933a72d771db199b1634ed9f8b609bcbb1cfdb7213c747fd7b23eefda396e",
+      "unit": "twins:skills/line-walk"
+    },
+    "units": {
+      "prompt": "skills_line-walk_units.ts.txt",
+      "sha256": "5bf9d2476273f5e63dccfdd0624674050d1177061fdd89e448d0774b547c5d0c",
+      "unit": "skills/line-walk/units.ts"
+    },
+    "walker": {
+      "prompt": "skills_line-walk_walker.ts.txt",
+      "sha256": "6b854e2e381e17b31409eaab28a8f18f9a2ffeea8bb73118205da24ddeea909b",
+      "unit": "skills/line-walk/walker.ts"
+    }
+  },
+  "walker": {
+    "contextWindow": 100000,
+    "harness": "pi -p --no-session --no-mcp --tools read,grep,find,ls",
+    "maxTokens": 64000,
+    "thinking": "unbounded"
+  }
+}

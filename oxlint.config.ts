@@ -13,6 +13,10 @@ the fields /ab and /line-walk read of a `claude -p` JSON result, and /ab of a tr
 */
 const claudeFields =
   '^(cache_creation_input_tokens|cache_read_input_tokens|duration_ms|input_tokens|is_error|num_turns|output_tokens|total_cost_usd)$';
+/**
+the fields /line-walk writes to its own oMLX: the warm's chat request and oMLX's settings.json
+*/
+const omlxFields = '^(cors_origins|idle_timeout|idle_timeout_seconds|max_tokens)$';
 
 /**
 the engine writes the mod's types where a session loaded it; a checkout without them (CI) cannot type the hooks or
@@ -35,9 +39,19 @@ export default defineConfig({
   overrides: [
     {
       // /ab parses `claude -p --output-format json` and its transcripts, /line-walk the former, snake_case wire formats
-      // they read; options replace the base's, so the global allow list is restated. (2026-12-14)
-      files: ['skills/ab/**', 'skills/line-walk/**'],
+      // they read, and /line-walk writes oMLX's; options replace the base's, so the global allow list is restated.
+      // (2026-12-14)
+      files: ['skills/ab/**'],
       rules: { 'names/case': ['error', { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields] }] },
+    },
+    {
+      files: ['skills/line-walk/**'],
+      rules: {
+        'names/case': [
+          'error',
+          { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields, omlxFields] },
+        ],
+      },
     },
     {
       files: ['plugins/**/*.{ts,tsx}'],

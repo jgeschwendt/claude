@@ -6,7 +6,7 @@ import { LEVELS, WALKERS, WALKER_NAMES } from './walker';
 
 // a walk's default bound on each child, in seconds, and the bound on --report's and --verdict's own Git call
 const TIMEOUT = 600;
-const USAGE = `usage: walk.ts <repo> [<path>…] [--walker opus|cortex] [--jobs <n>] [--passes <n>] [--timeout <s>] [--breadth <level>] [--forever [--depth <level>]]
+const USAGE = `usage: walk.ts <repo> [<path>…] [--walker opus|pi] [--jobs <n>] [--passes <n>] [--timeout <s>] [--breadth <level>] [--forever [--depth <level>]]
        walk.ts <repo> --report
        walk.ts <repo> --verdict <unit> <n> accept|reject <reason>`;
 const COUNT = /^[1-9]\d{0,5}$/u;

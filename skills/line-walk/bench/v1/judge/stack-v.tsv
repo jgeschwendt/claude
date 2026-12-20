@@ -1,0 +1,16 @@
+04b738	reject	-
+170697	accept	merge-walkheld-into-walkstale
+271619	accept	shared-spawn-and-drain
+39c68b	accept	environment-type-to-context
+3aa7b5	accept	environment-type-to-context
+434efb	accept	merge-walkheld-into-walkstale
+5ee5f8	accept	environment-type-to-context
+701792	accept	shared-spawn-and-drain
+72c460	reject	-
+7313ea	accept	environment-type-to-context
+97a783	accept	merge-round-into-chain
+bfd951	accept	verdict-words-one-owner
+c8acef	reject	-
+d5f427	accept	environment-type-to-context
+eb62df	reject	-
+fef3e0	accept	environment-type-to-context

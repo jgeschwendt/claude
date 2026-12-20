@@ -16,12 +16,13 @@ type Io = {
   stdout: (text: string) => void;
 };
 /**
-a walker as data: its command, argv around the brief and its thinking level (which a walker may ignore), default
---jobs, and stdout read into the answer or why not
+a walker as data: its command, argv around the brief and its thinking level (which a walker may ignore), whether the
+run serves it its own oMLX, default --jobs, and stdout read into the answer or why not
 */
 type Walker = {
   args: (prompt: string, thinking?: Level) => string[];
   command: string;
+  isLocal: boolean;
   jobs: number;
   read: (stdout: string) => { error: string } | { text: string };
 };

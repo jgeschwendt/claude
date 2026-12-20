@@ -1,0 +1,5 @@
+[tools]
+# pi's runtime: install.ts writes this node's path into the pi launcher
+node = "24.22.3"
+# oMLX's Python and its lock (omlx/uv.lock)
+uv = "0.13.13"

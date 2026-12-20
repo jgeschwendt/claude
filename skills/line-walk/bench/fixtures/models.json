@@ -1,0 +1,142 @@
+{
+  "axes": {
+    "config": [
+      null,
+      { "chat_template_jinja": "{%- if tools %}<tools>{% endif %}" },
+      { "chat_template_jinja": "{{ messages }}" }
+    ],
+    "gated": [false, "manual"],
+    "safetensors": [null, { "totalFileSize": 21474836480 }, { "totalFileSize": 42949672960 }],
+    "tags": [["mlx"], ["gguf"]]
+  },
+  "base": {
+    "_id": "fixture",
+    "cardData": { "license": "apache-2.0" },
+    "config": { "chat_template_jinja": "{%- if tools %}<tools>{% endif %}" },
+    "downloads": 10,
+    "gated": false,
+    "lastModified": "2026-12-01T00:00:00.000Z",
+    "safetensors": { "totalFileSize": 10737418240 },
+    "tags": ["mlx"]
+  },
+  "expected": {
+    "candidates": [
+      {
+        "bytes": 10737418240,
+        "downloads": 50,
+        "id": "org/listed",
+        "lastModified": "2026-12-01T00:00:00.000Z",
+        "license": "mit, other · house",
+        "queries": [0, 1],
+        "revision": "org/listed-sha"
+      },
+      {
+        "bytes": 10737418240,
+        "downloads": 10,
+        "id": "org/named",
+        "lastModified": "2026-12-01T00:00:00.000Z",
+        "license": "apache-2.0",
+        "queries": [0],
+        "revision": "org/named-sha"
+      }
+    ],
+    "fraction": 0.5,
+    "limitBytes": 34359738368,
+    "memsize": 68719476736,
+    "rejected": {
+      "gated": 1,
+      "in the ledger": 1,
+      "no chat template": 1,
+      "no tool calling": 1,
+      "not tagged mlx": 1,
+      "over the memory limit": 1,
+      "weights unknown": 1
+    },
+    "summary": [
+      "survey: 2 candidates · 7 rejected · weights ≤ 32.0 GiB",
+      "org/listed · 10.0 GiB · mit, other · house",
+      "org/named · 10.0 GiB · apache-2.0"
+    ]
+  },
+  "ledger": "{\"model\":\"org/known\",\"revision\":\"org/known-sha\",\"units\":[]}\n\n",
+  "plans": {
+    "bounds": { "fraction": 1.5, "limit": 101, "queries": [] },
+    "cut": {
+      "fraction": 1,
+      "limit": 12,
+      "queries": [{ "author": "mlx-community", "sort": "trendingScore" }]
+    },
+    "failing": {
+      "fraction": 0.5,
+      "limit": 1,
+      "queries": [
+        { "search": "broken", "sort": "downloads" },
+        { "search": "long", "sort": "downloads" },
+        { "search": "huge", "sort": "downloads" }
+      ]
+    },
+    "filter": {
+      "fraction": 0.5,
+      "limit": 5,
+      "queries": [
+        { "search": "one", "sort": "downloads" },
+        { "search": "two", "sort": "downloads" }
+      ]
+    },
+    "many": {
+      "fraction": 0.5,
+      "limit": 5,
+      "queries": [
+        { "search": "q0", "sort": "downloads" },
+        { "search": "q1", "sort": "downloads" },
+        { "search": "q2", "sort": "downloads" },
+        { "search": "q3", "sort": "downloads" },
+        { "search": "q4", "sort": "downloads" },
+        { "search": "q5", "sort": "downloads" },
+        { "search": "q6", "sort": "downloads" },
+        { "search": "q7", "sort": "downloads" },
+        { "search": "q8", "sort": "downloads" }
+      ]
+    },
+    "orders": {
+      "fraction": 0.5,
+      "limit": 72,
+      "queries": [
+        { "search": "forward", "sort": "downloads" },
+        { "search": "backward", "sort": "downloads" }
+      ]
+    }
+  },
+  "responses": {
+    "long": [{ "id": "org/a" }, { "id": "org/b" }],
+    "one": [
+      { "id": "org/big", "safetensors": { "totalFileSize": 35433480192 } },
+      { "gated": "auto", "id": "org/gated" },
+      { "id": "org/known" },
+      {
+        "cardData": { "license": ["mit", "other"], "license_name": "house" },
+        "downloads": 50,
+        "id": "org/listed"
+      },
+      {
+        "config": {
+          "tokenizer_config": {
+            "chat_template": [{ "name": "tool_use", "template": "{% for tool in tools %}" }]
+          }
+        },
+        "id": "org/named"
+      }
+    ],
+    "two": [
+      {
+        "cardData": { "license": ["mit", "other"], "license_name": "house" },
+        "downloads": 50,
+        "id": "org/listed"
+      },
+      { "id": "org/gguf", "tags": ["gguf"] },
+      { "config": { "chat_template_jinja": "{{ messages }}" }, "id": "org/plain" },
+      { "cardData": null, "config": null, "id": "org/bare" },
+      { "cardData": {}, "id": "org/sizeless", "safetensors": null }
+    ]
+  }
+}

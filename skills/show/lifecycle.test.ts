@@ -233,7 +233,7 @@ test('a daemon on another version is named, with the fix', async () => {
   expect<unknown[]>(await run(['health'])).toEqual([
     1,
     expect.stringMatching(
-      /^show: version: daemon runs old, this CLI is \w+: restart the daemon: launchctl kickstart -k gui\/\d+\/io\.jlg\.show, or `show setup` if the job is not installed$/u,
+      /^show: version: daemon runs old, this CLI is \w+: restart the daemon: `show setup`$/u,
     ),
   ]);
   expect<unknown[]>(await run(['list'])).toEqual([

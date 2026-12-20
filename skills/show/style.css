@@ -44,7 +44,7 @@ body {
 }
 main {
   margin: 0 auto;
-  max-width: 1040px;
+  max-width: 80rem;
 }
 h1 {
   font-size: 26px;

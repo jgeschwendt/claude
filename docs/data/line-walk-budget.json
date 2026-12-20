@@ -1,0 +1,25 @@
+{
+  "samples": [
+    {
+      "name": "first",
+      "note": "three units (pass.ts, units.ts, the twins walk), six oMLX walks per variant, three opus",
+      "variants": [
+        { "accepted": 8, "issues": 8, "proposals": 10, "seconds": null, "variant": "opus", "walker": "opus" },
+        { "accepted": 8, "issues": 5, "proposals": 13, "seconds": 175, "variant": "unbounded · 16k cap", "walker": "oMLX" },
+        { "accepted": 8, "issues": 6, "proposals": 15, "seconds": 178, "variant": "8k", "walker": "oMLX" },
+        { "accepted": 7, "issues": 5, "proposals": 13, "seconds": 149, "variant": "4k", "walker": "oMLX" },
+        { "accepted": 5, "issues": 4, "proposals": 14, "seconds": 107, "variant": "2k", "walker": "oMLX" }
+      ]
+    },
+    {
+      "name": "second",
+      "note": "three units (ledger.ts, walker.ts, the stack walk), two oMLX walks per variant, one opus",
+      "variants": [
+        { "accepted": 5, "issues": 5, "proposals": 5, "seconds": null, "variant": "opus", "walker": "opus" },
+        { "accepted": 8, "chosen": true, "issues": 7, "proposals": 13, "seconds": 148, "variant": "unbounded · 64k cap", "walker": "oMLX" },
+        { "accepted": 7, "invalid": 1, "issues": 6, "proposals": 10, "seconds": 137, "variant": "unbounded · 32k cap", "walker": "oMLX" },
+        { "accepted": 6, "issues": 4, "proposals": 9, "seconds": 120, "variant": "8k", "walker": "oMLX" }
+      ]
+    }
+  ]
+}

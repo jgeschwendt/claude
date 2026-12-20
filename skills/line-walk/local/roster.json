@@ -1,0 +1,9 @@
+[
+  {
+    "contextWindow": 100000,
+    "id": "Qwen4-35B-A3B-MLX-4bit",
+    "maxTokens": 64000,
+    "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
+    "revision": "6a3a6ed7b4200b658fb10b690d869272e93cb598"
+  }
+]

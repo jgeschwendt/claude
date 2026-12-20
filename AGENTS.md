@@ -17,7 +17,7 @@ invariants:
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | .claude-plugin/ | `marketplace.json`: the repo as the local marketplace `jgeschwendt`, listing `plugins/monitor` and `plugins/subether`                                                                                  |
 | .mise/tasks/    | `doctor.ts` (`mise run doctor`: a read-only health check of the live setup — parse, link, install, version, MCP servers, plugins, skills, always-loaded memory, hook latency — one `ok:`/`broken:`/`unused:`/`note:` line per finding, exit 1 on any broken; the weekly routine runs it), `link` (symlink each rule, skill and workflow into a real `~/.claude/<dir>/`, each user file into `~/.claude/`; `--check` only reports), `sync` (`mise run sync -- <path>...`: the named paths into the day's sync commit, amended or created, published with a lease on the origin sha it fetched), each with its end-to-end `*.test.ts` against a scratch home or a scratch origin and clone |
-| docs/           | `index.html`: the harness design page and the plan (`ol#next`); `subether.html`: the mod's design page, its hook graph fed by `data/hooks.json`                                                         |
+| docs/           | `index.html`: the harness design page and the plan (`ol#next`); `subether.html`: the mod's design page, its hook graph fed by `data/hooks.json`; `line-walk.html`: the skill's, its ladder tables held to SKILL.md's |
 | plugins/        | Claude Code mods, each loaded through `env.CLAUDE_CODE_PLUGIN_DIRS` in `user/settings.json` — `monitor` (`/afk` and the monitor that broadcasts its flag to every session); `subether` (first-prompt recall and pane, guards, tool and prompt log, gauge and window clock); its README and `tests/` (`claude plugin test`)                     |
 | scripts/        | `test.ts`, the gate `mise run check` runs: every step at once — fmt, lint, tsc, every commit subject a day's sync, the unit tests (`*.test.ts` under `.mise/tasks` and `skills`), the mod's validate and tests; validate is not `--strict`; the mod's own tsc runs only where a session has loaded the mod (the engine writes its types), so not in CI, whose `claude` is pinned in `ci.yaml` and moves with the events the mod registers |
 | rules/          | house standards, one file per language or practice, each linked into `~/.claude/rules/` |
@@ -41,9 +41,9 @@ invariants:
 
 ## Map
 
-| node | kind      | purpose                                                                                                                                                                                   | unfold                                         |
-| ---- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| docs | container | index.html, the harness design page; subether.html, the mod's: two in-page figures, three d3 charts (hook graph, atoms, call machine); the live data views are bifrost's /system/portals. | `stele unfold docs` · or read `docs/AGENTS.md` |
+| node | kind      | purpose                                                                                                                                                                                               | unfold                                         |
+| ---- | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| docs | container | index.html, the harness design page; subether.html, the mod's; line-walk.html, the skill's; d3 charts: hook graph, atoms, call; ladder, budget, coverage; live data views: bifrost's /system/portals. | `stele unfold docs` · or read `docs/AGENTS.md` |
 
 ## Indexes
 

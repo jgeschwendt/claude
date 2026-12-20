@@ -1,0 +1,14 @@
+{
+  "fraction": 0.6,
+  "limit": 100,
+  "queries": [
+    { "author": "lmstudio-community", "sort": "downloads" },
+    { "author": "lmstudio-community", "sort": "trendingScore" },
+    { "author": "mlx-community", "sort": "downloads" },
+    { "author": "mlx-community", "sort": "trendingScore" },
+    { "search": "A3B", "sort": "downloads" },
+    { "search": "coder", "sort": "downloads" },
+    { "search": "coder", "sort": "trendingScore" },
+    { "sort": "trendingScore" }
+  ]
+}

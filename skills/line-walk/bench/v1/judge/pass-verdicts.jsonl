@@ -1,0 +1,11 @@
+{"id":"03470a","verdict":"accept","issue":"one-failure-reporter","why":"The errored-set write and the `${unit.unit}: reason` stderr format are spelled twice; the helper keeps the stdout banner in walkClaimed, so output order and outcomes are unchanged."}
+{"id":"22745d","verdict":"accept","issue":"inline-walk-held","why":"walkHeld is a one-expression forwarder with one caller; folding it into walkStale's awaited try keeps the throw caught and the skip result, and drops a function."}
+{"id":"435996","verdict":"reject","issue":"-","why":"The loop puts `await` inside a loop, which the repo's lint (no-await-in-loop, perf at error) and lessons.md forbid; the recursion is the lint-clean form."}
+{"id":"7900e6","verdict":"reject","issue":"-","why":"The stated replacement of lines 30–33 with a lone `return fail(...)` drops the stdout `error` banner on line 32, contradicting its own byte-identical claim."}
+{"id":"8360f4","verdict":"reject","issue":"-","why":"Moving the stdout `error` banner into the shared helper makes the thrown path print it too, changing output."}
+{"id":"a3d58e","verdict":"accept","issue":"one-failure-reporter","why":"Same real duplication of errored-set write and stderr format; the banner stays on the returned path, so both streams are unchanged."}
+{"id":"ad9811","verdict":"reject","issue":"-","why":"walkStale's catch calls `erred(unit, String(error))` without the required Context argument, so the proposal does not type-check."}
+{"id":"b766a4","verdict":"reject","issue":"-","why":"A while loop with `await walkStale` inside violates the repo's no-await-in-loop lint, which lessons.md names as a reject."}
+{"id":"fb7fa7","verdict":"reject","issue":"-","why":"It misstates which path prints the stdout banner, leaves the two failure spellings in place, and passes a non-async arrow returning a promise, which promise-function-async rejects."}
+{"id":"fbf278","verdict":"reject","issue":"-","why":"The `for (;;)` loop awaits inside its body, which the repo's no-await-in-loop lint forbids."}
+{"id":"fd84bf","verdict":"accept","issue":"one-failure-reporter","why":"Same real duplicated failure bookkeeping; the helper keeps the stdout-then-stderr order in walkClaimed and the catch's output unchanged."}

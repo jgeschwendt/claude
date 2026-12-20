@@ -2,7 +2,7 @@
 // The chart data gate: docs/data/hooks.json, the hook graph's data, against the source it describes — every `on(` call
 // in register.tsx (event, matcher, function, file, catch shape), every atom in types/index.d.ts, every read and write a
 // listed atom, every function exported by its file; call.json a well-formed state machine, its owners a fixed set and
-// each write one of its hook's effects. Regexes over the source text; each mismatch is one line, exit 1.
+// each write one of its hook's effects; line-walk.html's ladder tables, cell for cell, SKILL.md's. Regexes over the source text; each mismatch is one line, exit 1.
 import { boolean, float, list, nullable, optional, parse, string, unknown } from 'verax';
 import { loose } from '#loose';
 
@@ -172,7 +172,42 @@ const effectsOf = new Map(
   data.hooks.map((hook) => [hook.id, new Set(hook.effects.map(({ target }) => target))]),
 );
 
+/**
+line-walk.html's ladder tables, row by row, against SKILL.md's, the one source its figure and the driver read
+*/
+const [skill, page] = await Promise.all([
+  Bun.file('skills/line-walk/SKILL.md').text(),
+  Bun.file('docs/line-walk.html').text(),
+]);
+const { ladder = '' } = /^## The ladder\n(?<ladder>[^]*?)^## /mu.exec(skill)?.groups ?? {};
+const skillRows = ladder
+  .split('\n')
+  .filter((line) => line.startsWith('|') && !line.startsWith('| -') && !line.includes('| ---'))
+  .map((line) =>
+    line
+      .split('|')
+      .slice(1, -1)
+      .map((cell) => cell.trim()),
+  )
+  .filter(([name]) => name !== 'rung' && name !== 'walk');
+const { section = '' } =
+  /<section[^>]*id="ladder"[^>]*>(?<section>[^]*?)<\/section>/u.exec(page)?.groups ?? {};
+const pageRows = section
+  .matchAll(/<tr>(?<row>(?:<td>[^<]*<\/td>)+)<\/tr>/gu)
+  .map(({ groups: { row = '' } = {} }) =>
+    row
+      .matchAll(/<td>(?<cell>[^<]*)<\/td>/gu)
+      .map(({ groups: { cell = '' } = {} }) => cell)
+      .toArray(),
+  )
+  .toArray();
+const ladderErrors =
+  JSON.stringify(skillRows) === JSON.stringify(pageRows) && skillRows.length > 0
+    ? []
+    : ["docs/line-walk.html's ladder tables differ from skills/line-walk/SKILL.md's"];
+
 const errors = [
+  ...ladderErrors,
   ...wired
     .filter((key) => !listed.includes(key))
     .map((key) => `register.tsx wires ${key}, hooks.json does not`),

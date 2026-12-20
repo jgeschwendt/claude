@@ -1,0 +1,15 @@
+{"id":"0d618f","verdict":"reject","issue":"-","why":"The helper always passes io.signal, so git would gain abort-kill despite the claim it keeps today's behaviour."}
+{"id":"142660","verdict":"accept","issue":"shared-spawn-helper","why":"Real duplicate of spawn options, drain and MS with units.ts's git; the helper takes signal as an option, so both callers keep their behaviour."}
+{"id":"2a1ef3","verdict":"accept","issue":"walkone-pick-context","why":"walkOne reads only brief, io, repository and timeout; the Pick signature matches its sibling git and the caller in pass.ts still type-checks."}
+{"id":"388323","verdict":"accept","issue":"inline-tools-argv","why":"tools is a single-use temporary spread once; inlining keeps the identical argv the test asserts."}
+{"id":"4d8037","verdict":"accept","issue":"redundant-unknown-cast","why":"The arrow's unknown return type already absorbs JSON.parse's any, as the repo's lint-clean show.test.ts:134 and client.test.tsx:29 do without a cast."}
+{"id":"a1fa40","verdict":"reject","issue":"-","why":"Its walkOne call needs ladder and lessons the Context does not carry, and its claimed failure at build is not delivered by the `?? whole` helper it proposes."}
+{"id":"a82d2c","verdict":"reject","issue":"-","why":"The proposed helper takes no cwd, so walkOne would lose cwd: repository (asserted by walk.test.ts) and its return type mislabels stdout as exited."}
+{"id":"b447a3","verdict":"accept","issue":"shared-spawn-helper","why":"Same real spawn-and-drain duplication; optional cwd and signal let git and walkOne keep exactly their current spawn options."}
+{"id":"b7f58e","verdict":"accept","issue":"shared-placeholder-fill","why":"run.ts and walker.ts fill the one brief.md template by two mechanisms; one `?? whole` regex filler keeps today's output (ladder and lessons occur once) under one owner."}
+{"id":"bd7f7f","verdict":"reject","issue":"-","why":"The helper always passes cwd and io.signal, adding abort-kill to git, so behaviour is not kept."}
+{"id":"c3ad83","verdict":"reject","issue":"-","why":"Bun.spawn's Subprocess has no .run(), and the helper's signal handling is unspecified, so the proposal does not compile as written nor provably keep git's behaviour."}
+{"id":"cb9177","verdict":"accept","issue":"answerof-pick-unit","why":"answerOf reads only rungs and unit; Pick<Unit, 'rungs' | 'unit'> states that with the call site unchanged."}
+{"id":"cf1b6a","verdict":"reject","issue":"-","why":"Throwing on an unfilled key breaks run.ts's pass, which must leave {{unit}}, {{kind}} and {{rungs}} for walkOne to fill, so every run would throw."}
+{"id":"cfde1d","verdict":"accept","issue":"inline-tools-argv","why":"Same single-use tools temporary (cited at line 11 but the defect is at 65); inlining keeps the argv identical."}
+{"id":"e6a29e","verdict":"accept","issue":"inline-tools-argv","why":"Same single-use tools temporary; inlining keeps the argv identical."}

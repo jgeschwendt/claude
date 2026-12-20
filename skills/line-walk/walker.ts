@@ -1,4 +1,4 @@
-// walkOne: one unit through its walker — `claude -p` on opus or `cortex code -p` on oMLX, each read-only by its tool
+// walkOne: one unit through its walker — `claude -p` on opus or `pi -p` on the run's own oMLX, each read-only by its tool
 // allowlist — on all its rungs, or deepened on one focus; its stdout parsed at the boundary: the walker's envelope read,
 // then the last JSON object in the answer, held to the contract, or an error carrying the reason and the raw tail.
 import { is, record, unknown, validate } from 'verax';
@@ -10,7 +10,7 @@ const MS = 1000;
 const TAIL = 400;
 // the answer is sought in this much of stdout's end, so a runaway output costs a bounded scan
 const WINDOW = 65_536;
-// pi's thinking levels, which cortex takes as `--thinking <level>`
+// pi's thinking levels, its `--thinking <level>`
 const LEVELS = ['off', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max'] as const;
 type Level = (typeof LEVELS)[number];
 /**
@@ -70,26 +70,12 @@ const resultOf = (stdout: string): ReturnType<Walker['read']> => {
   const why = typeof result === 'string' ? result : stdout;
   return { error: `claude reported an error (is_error ${String(isError)}): ${tailOf(why)}` };
 };
-// opus walkers at once by default; cortex's oMLX, local, takes 2
+// opus walkers at once by default; pi on the one local oMLX takes 2
 const OPUS_JOBS = 8;
-const WALKER_NAMES = ['cortex', 'opus'] as const;
-// on demand opus walks, overnight cortex's oMLX: each walker's argv, default --jobs and stdout reader
+const WALKER_NAMES = ['opus', 'pi'] as const;
+// on demand opus walks, overnight pi on oMLX: each walker's argv, default --jobs, whether the run serves it its own
+// oMLX, and stdout reader
 const WALKERS: Record<(typeof WALKER_NAMES)[number], Walker> = {
-  cortex: {
-    args: (prompt, thinking) => [
-      'code',
-      '-p',
-      '--no-session',
-      '--no-mcp',
-      '--tools',
-      'read,grep,find,ls',
-      ...(thinking === undefined ? [] : ['--thinking', thinking]),
-      prompt,
-    ],
-    command: 'cortex',
-    jobs: 2,
-    read: (stdout) => ({ text: stdout }),
-  },
   opus: {
     args: (prompt) => [
       '-p',
@@ -102,8 +88,26 @@ const WALKERS: Record<(typeof WALKER_NAMES)[number], Walker> = {
       prompt,
     ],
     command: 'claude',
+    isLocal: false,
     jobs: OPUS_JOBS,
     read: resultOf,
+  },
+  // the model is the agent directory's default (local.ts); project-local pi resources are never loaded
+  pi: {
+    args: (prompt, thinking) => [
+      '-p',
+      '--no-session',
+      '--no-mcp',
+      '--no-approve',
+      '--tools',
+      'read,grep,find,ls',
+      ...(thinking === undefined ? [] : ['--thinking', thinking]),
+      prompt,
+    ],
+    command: 'pi',
+    isLocal: true,
+    jobs: 2,
+    read: (stdout) => ({ text: stdout }),
   },
 };
 

@@ -104,7 +104,7 @@ const VERSION =
       .join('\0'),
   ).toString(RADIX);
 
-const FIX = `restart the daemon: launchctl kickstart -k gui/${process.getuid?.()}/${LABEL}, or \`show setup\` if the job is not installed`;
+const FIX = 'restart the daemon: `show setup`';
 
 /**
 hud's standalone server: SHOW_HUD, else the `@jlg/hud` dependency's `serve` export

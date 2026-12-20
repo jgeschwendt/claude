@@ -1,11 +1,13 @@
 // run(argv, io): walk.ts behind its entry. Bad argv is refused with the usage (2); a SKILL.md without its ladder's two
 // tables, a path that is not a Git repository, or a scope outside the repository is refused (1). Otherwise it reports,
-// records a verdict, or walks to the fixed point (`--forever`: and on), resolving 1 when a walk erred.
-import type { Io } from './context';
+// records a verdict, or walks to the fixed point (`--forever`: and on), resolving 1 when a walk erred; a walk on pi
+// runs beside its own oMLX (local.ts).
+import type { Context, Io } from './context';
 import { forever } from './forever';
 import { TIMEOUT, USAGE, invocationOf } from './invocation';
 import { ladderOf } from './ladder';
 import { ledgerOf } from './ledger';
+import { withOmlx } from './local';
 import { report } from './report';
 import { settle } from './settle';
 import { git } from './units';
@@ -68,7 +70,9 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     walker: invocation.walker,
     writes: { count: 0 },
   };
-  return invocation.forever ? forever(context) : settle(context);
+  const walk = async (walked: Context): Promise<number> =>
+    invocation.forever ? forever(walked) : settle(walked);
+  return invocation.walker.isLocal ? withOmlx(context, walk) : walk(context);
 };
 
 export { run };

@@ -1,21 +1,62 @@
 #!/usr/bin/env bun
-// fake.ts <walker argv…>: the `cortex code -p` and `claude -p` stand-in walk.test.ts puts on PATH under both names,
-// spending no model; argv opening with `-p` is claude's, whose answer goes out in its JSON envelope. It appends
-// {argv, cwd} to $HOME/calls and answers by the unit its prompt names. A file unit answers by its stem: `fail` exits 3,
+// fake.ts <walker argv…>: the `claude -p` and `pi -p` stand-in walk.test.ts puts on PATH as claude and the stub npm
+// installs as pi's cli.js, spending no model; argv asking for `--output-format` is claude's, whose answer goes out in
+// its JSON envelope. As pi (PI_CODING_AGENT_DIR set) it first sends one chat to its agent directory's default model
+// at the provider's baseUrl with the provider's key, exiting 4 when that is not a 200. It appends {argv, cwd} to
+// $HOME/calls and answers by the unit its prompt names. A file unit answers by its stem: `fail` exits 3,
 // `hang` never ends, `prose` answers no JSON, `wrong` answers for another unit, `bad` breaks the contract, `finding`
 // answers line, file and line findings in a fence after prose, `astray` answers a walk's rung, `shaped` a structure
 // finding; to claude, `raw` answers outside the envelope and `erring` an envelope reporting an error. The `stack` walk
 // answers one stack finding. Deepened on one focus, `finding` answers one finding on it and `shallow` exits 3. Any
 // other unit is kept, after a draft object.
+import { int, list, object, parse, record, string } from 'verax';
+
 const FAILED = 3;
 const argv = Bun.argv.slice(2);
 const prompt = argv.at(-1) ?? '';
 const { kind = '', unit = '' } =
   /^Unit: (?<unit>.+) \((?<kind>\w+)\)$/mu.exec(prompt)?.groups ?? {};
 const { focus } = /^Walk only this: (?<focus>\w+)\./mu.exec(prompt)?.groups ?? {};
-const { HOME: home = '' } = Bun.env;
+const { HOME: home = '', PI_CODING_AGENT_DIR: agent } = Bun.env;
 const fs = process.getBuiltinModule('node:fs/promises');
 await fs.appendFile(`${home}/calls`, `${JSON.stringify({ argv, cwd: process.cwd() })}\n`);
+if (agent !== undefined) {
+  const UNSERVED = 4;
+  const modelShape = object('Model', {
+    contextWindow: int(),
+    id: string(),
+    maxTokens: int(),
+    name: string(),
+  });
+  const providerShape = object('Provider', {
+    api: string(),
+    apiKey: string(),
+    baseUrl: string(),
+    compat: record(string()),
+    models: list(modelShape),
+    name: string(),
+  });
+  const { providers } = parse(
+    await Bun.file(`${agent}/models.json`).json(),
+    object('Models', { providers: record(providerShape) }),
+  );
+  const settings = parse(await Bun.file(`${agent}/settings.json`).json(), record(string()));
+  const {
+    apiKey = '',
+    baseUrl = '',
+    models = [],
+  } = providers[settings['defaultProvider'] ?? ''] ?? {};
+  const model = models.find(({ id }) => id === settings['defaultModel']);
+  const answer = await fetch(`${baseUrl}/chat/completions`, {
+    body: JSON.stringify({ max_tokens: model?.maxTokens, model: model?.id }),
+    headers: { authorization: `Bearer ${Bun.env[apiKey.slice(1)] ?? ''}` },
+    method: 'POST',
+  });
+  if (!answer.ok) {
+    process.stderr.write(`fake: omlx answered ${answer.status}\n`);
+    process.exit(UNSERVED);
+  }
+}
 const [stem = ''] =
   kind === 'file'
     ? unit.slice(unit.lastIndexOf('/') + 1).split('.', 1)
@@ -67,5 +108,5 @@ const replies: Record<string, string> = {
 };
 const reply = replies[stem] ?? `Drafting {"draft": true}\n${answer([])}\n`;
 const envelope = { is_error: stem === 'erring', result: reply, subtype: 'success', type: 'result' };
-const isEnveloped = argv[0] === '-p' && stem !== 'raw';
+const isEnveloped = argv.includes('--output-format') && stem !== 'raw';
 process.stdout.write(isEnveloped ? `${JSON.stringify(envelope)}\n` : reply);

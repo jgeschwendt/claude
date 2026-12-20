@@ -1,17 +1,38 @@
-// End-to-end checks on the walker against a scratch HOME and Git repository: fake.ts stands in for `cortex` and
-// `claude` on a scratch PATH. The driver runs in-process through `run`, its argv and io, so coverage reaches it; walk.ts, its entry,
+// End-to-end checks on the walker against a scratch HOME and Git repository: fake.ts stands in for `claude` on a scratch
+// PATH and for pi, which install.ts installs in-process from stub tools (mise, uv, npm, node) with fake-omlx.ts as
+// oMLX. The driver runs in-process through `run`, its argv and io, so coverage reaches it; walk.ts, its entry,
 // runs as a process: killed mid --forever, then on a corrupt ledger.
 import { expect, test } from 'bun:test';
-import { list, object, parse, string } from 'verax';
+import { boolean, list, object, parse, string } from 'verax';
 import { invocationOf } from './invocation';
 import { ladderOf } from './ladder';
 import { type Finding, type UnitRecord, load, sha256 } from './ledger';
+import { rosterOf, snapshotOf } from './local';
 import { run } from './run';
+import { install } from './setup';
 import type { Environment } from './units';
 
 const ENTRY = `${import.meta.dir}/walk.ts`;
+const INSTALL = `${import.meta.dir}/install.ts`;
 const FAKE = `${import.meta.dir}/fake.ts`;
+const FAKE_OMLX = `${import.meta.dir}/fake-omlx.ts`;
 const SKILL = import.meta.dir;
+const ROSTER = await rosterOf(SKILL);
+// the tools install.ts runs under `mise x -C <local> --`, each a stub: uv installs fake-omlx.ts as the venv's omlx,
+// npm fake.ts as pi's cli.js, node is bun; `$LW_FAIL` names the one to fail
+const STUBS = {
+  mise: 'shift 4\nexec "$@"',
+  node: `exec "${process.execPath}" "$@"`,
+  npm: [
+    '[ "$LW_FAIL" != npm ] || { echo "npm: asked to fail" >&2; exit 3; }',
+    'cli="$3/node_modules/@earendil-works/pi-coding-agent/dist/bundle"',
+    'mkdir -p "$cli" && cp "$LW_STUBS/cli.js" "$cli/cli.js"',
+  ].join('\n'),
+  uv: [
+    '[ "$LW_FAIL" != uv ] || { echo "uv: asked to fail" >&2; exit 3; }',
+    'mkdir -p "$UV_PROJECT_ENVIRONMENT/bin" && cp "$LW_STUBS/omlx" "$UV_PROJECT_ENVIRONMENT/bin/omlx"',
+  ].join('\n'),
+};
 const SKILL_TEXT = await Bun.file(`${SKILL}/SKILL.md`).text();
 const { walks: WALKS = [] } = ladderOf(SKILL_TEXT) ?? {};
 const FILE_RUNGS = 'expression, line, block, function, type, file';
@@ -30,15 +51,21 @@ const ERRORS = 6;
 const JOBS = '4';
 // the first test's third write, one walk at a time: src/lib/plain.ts's, after README.md and src/finding.ts
 const PLAIN_WRITTEN = 3;
+// a mode's permission digits, in octal
+const OCTAL = 8;
+const PERMISSIONS = 3;
+// what install.ts sets oMLX's idle unload to
+const IDLE_SECONDS = 900;
+const GIB = 1_073_741_824;
 // each walker's default --jobs
 const OPUS_JOBS = 8;
-const CORTEX_JOBS = 2;
+const PI_JOBS = 2;
 // a test asserting the order of the calls walks one unit at a time, so they append in order; the rest spend JOBS
 const SEQUENTIAL = '1';
 // each walker's argv before the brief
 const PREFIXES = {
-  cortex: ['code', '-p', '--no-session', '--no-mcp', '--tools', 'read,grep,find,ls'],
   opus: ['-p', '--model', 'opus', '--tools', 'Read,Grep,Glob', '--output-format', 'json'],
+  pi: ['-p', '--no-session', '--no-mcp', '--no-approve', '--tools', 'read,grep,find,ls'],
 };
 const callShape = object('call', { argv: list(string()), cwd: string() });
 type Stream = {
@@ -47,7 +74,7 @@ type Stream = {
   write: (text: string) => void;
 };
 type Run = { code: number; stderr: string; stdout: string };
-type Rig = { env: Environment; repository: string; root: string };
+type Rig = { env: Environment; repository: string; root: string; state: string };
 
 /**
 text written in pieces, and a wait that resolves on the write that makes `isDone` true
@@ -86,16 +113,61 @@ const banner =
   };
 
 /**
-a scratch HOME with the cortex and claude stubs on its bin/ and a committed repository at repo/ holding `files`; `env`
-is HOME and a PATH finding the stubs
+the pi walker installed into the rig's state directory, in-process from the stub tools; its code, and what it said
+*/
+const installed = async (environment: Environment, skill = SKILL): Promise<Run> => {
+  const [stdout, stderr] = [stream(), stream()];
+  const io = { env: environment, skill, stderr: banner(stderr), stdout: stdout.write };
+  const code = await install(io);
+  return { code, stderr: stderr.text(), stdout: stdout.text() };
+};
+/**
+what `promise` rejected with, as text; empty when it resolved
+*/
+const rejectionOf = async (promise: Promise<unknown>): Promise<string> => {
+  try {
+    await promise;
+    return '';
+  } catch (error) {
+    return String(error);
+  }
+};
+/**
+a scratch HOME with the claude and tool stubs on its bin/, each roster model's snapshot in its hub cache, the pi
+walker installed under its state directory, and a committed repository at repo/ holding `files`; `env` is HOME, a
+PATH finding the stubs and the directories install.ts and a pi run read
 */
 const rig = async (files: Record<string, string | Uint8Array>): Promise<Rig> => {
   const fs = process.getBuiltinModule('node:fs');
   const made = await Bun.$`mktemp -d`.text();
   const root = fs.realpathSync(made.trim());
-  const stub = `#!/bin/sh\nexec "${process.execPath}" "${FAKE}" "$@"\n`;
-  await Promise.all([Bun.write(`${root}/bin/cortex`, stub), Bun.write(`${root}/bin/claude`, stub)]);
-  await Bun.$`chmod 755 ${root}/bin/cortex ${root}/bin/claude`;
+  const stubs = {
+    ...Object.fromEntries(
+      Object.entries(STUBS).map(([name, body]) => [`bin/${name}`, `#!/bin/sh\n${body}\n`]),
+    ),
+    'bin/claude': `#!/bin/sh\nexec "${process.execPath}" "${FAKE}" "$@"\n`,
+    'stubs/cli.js': `#!/usr/bin/env node\nawait import(${JSON.stringify(FAKE)});\n`,
+    'stubs/omlx': `#!/bin/sh\nexec "${process.execPath}" "${FAKE_OMLX}" "$@"\n`,
+  };
+  await Promise.all(
+    Object.entries(stubs).map(async ([name, body]) => Bun.write(`${root}/${name}`, body)),
+  );
+  await Bun.$`chmod 755 ${Object.keys(stubs).map((name) => `${root}/${name}`)}`;
+  const environment = {
+    HF_HUB_CACHE: `${root}/hub`,
+    HOME: root,
+    LW_STUBS: `${root}/stubs`,
+    PATH: `${root}/bin:/usr/bin:/bin`,
+    TMPDIR: `${root}/tmp`,
+    XDG_STATE_HOME: `${root}/state`,
+  };
+  await Promise.all([
+    ...ROSTER.map(async (model) =>
+      Bun.write(`${snapshotOf(environment.HF_HUB_CACHE, model)}/config.json`, '{}'),
+    ),
+    fs.promises.mkdir(environment.TMPDIR),
+  ]);
+  expect(await installed(environment)).toMatchObject({ code: 0, stderr: '' });
   const repository = `${root}/repo`;
   await Promise.all(
     Object.entries(files).map(async ([name, body]) => Bun.write(`${repository}/${name}`, body)),
@@ -110,7 +182,7 @@ const rig = async (files: Record<string, string | Uint8Array>): Promise<Rig> => 
     repository,
   ];
   await Bun.$`git init -q ${repository} && ${git} add -A && ${git} commit -q -m seed`;
-  return { env: { HOME: root, PATH: `${root}/bin:/usr/bin:/bin` }, repository, root };
+  return { env: environment, repository, root, state: `${root}/state/line-walk` };
 };
 /**
 the driver on `argv` in-process under `environment`
@@ -126,7 +198,8 @@ const invoke = async (
   return { code, stderr: stderr.text(), stdout: stdout.text() };
 };
 /**
-a skill directory under `root` whose ladder is two rungs beside `directory` and one walk, so a deepening is short
+a skill directory under `root` whose ladder is two rungs beside `directory` and one walk, so a deepening is short;
+its pins are the skill's own
 */
 const shortSkill = async (root: string): Promise<string> => {
   const skill = `${root}/skill`;
@@ -140,6 +213,7 @@ const shortSkill = async (root: string): Promise<string> => {
     Bun.write(`${skill}/brief.md`, Bun.file(`${SKILL}/brief.md`)),
     Bun.write(`${skill}/lessons.md`, Bun.file(`${SKILL}/lessons.md`)),
   ]);
+  await process.getBuiltinModule('node:fs/promises').symlink(`${SKILL}/local`, `${skill}/local`);
   return skill;
 };
 const calls = async (root: string): Promise<{ argv: string[]; cwd: string }[]> => {
@@ -385,7 +459,7 @@ test('a failed or malformed walk is stored as an error, reported, and walked aga
     'shaped.ts': 's\n',
     'wrong.ts': 'w\n',
   });
-  const first = await invoke(env, [repository, '--walker', 'cortex', '--jobs', JOBS]);
+  const first = await invoke(env, [repository, '--walker', 'pi', '--jobs', JOBS]);
   expect(first.code).toBe(1);
   const lines = first.stderr
     .trim()
@@ -401,7 +475,7 @@ test('a failed or malformed walk is stored as an error, reported, and walked aga
     `line-walk: astray.ts: malformed walk (findings.0.rung: Expected Rung: ${FILE_RUNGS.replaceAll(', ', ' | ')}, received "stack"): `,
   );
   expect(bad).toStartWith('line-walk: bad.ts: malformed walk (findings.0.line: ');
-  expect(fail).toBe('line-walk: fail.ts: cortex exited 3: fake: asked to fail');
+  expect(fail).toBe('line-walk: fail.ts: pi exited 3: fake: asked to fail');
   expect(prose).toStartWith('line-walk: prose.ts: malformed walk (');
   expect(prose).toEndWith('): Looks fine to me.');
   expect(wrong).toStartWith(
@@ -415,7 +489,7 @@ test('a failed or malformed walk is stored as an error, reported, and walked aga
   expect(failed).toMatchObject({ findings: [] });
   expect(JSON.stringify(failed)).toContain('asked to fail');
 
-  const second = await invoke(env, [repository, '--walker', 'cortex', '--jobs', JOBS]);
+  const second = await invoke(env, [repository, '--walker', 'pi', '--jobs', JOBS]);
   expect(second.code).toBe(1);
   expect(second.stdout.match(/ error$/gmu)).toHaveLength(ERRORS);
   expect(second.stdout).toContain(`fixed point after 2 passes: ${ERRORS} walked, ${ERRORS} errors`);
@@ -448,13 +522,214 @@ test('opus, the default walker: an envelope that does not parse or reports an er
   expect(first?.argv.slice(0, -1)).toEqual(PREFIXES.opus);
 });
 
-test('--jobs defaults to the walker: opus 8, cortex 2; an explicit --jobs wins', () => {
+/**
+fake-omlx.ts's log for the rig at `state`: its start record, then its chats and `term`
+*/
+const omlxCalls = async (state: string): Promise<unknown[]> => {
+  const file = Bun.file(`${state}/base/calls`);
+  const text = (await file.exists()) ? await file.text() : '';
+  return text
+    .trim()
+    .split('\n')
+    .filter(Boolean)
+    .map((line): unknown => JSON.parse(line));
+};
+
+test("install.ts is safe to rerun: the key kept, a stale model unlinked, oMLX's own settings kept; it refuses missing weights or an empty roster, and fails loudly on a tool", async () => {
+  const { env, root, state } = await rig({ 'a.ts': 'a\n' });
+  const fs = process.getBuiltinModule('node:fs');
+  const [incumbent] = ROSTER;
+  const key = await Bun.file(`${state}/key`).text();
+  expect(key).toMatch(/^[\da-f]{64}\n$/u);
+  for (const name of ['key', 'pins', 'base/settings.json']) {
+    expect(fs.statSync(`${state}/${name}`).mode.toString(OCTAL).slice(-PERMISSIONS)).toBe('600');
+  }
+  expect(fs.readlinkSync(`${state}/models/${incumbent.id}`)).toBe(
+    snapshotOf(`${root}/hub`, incumbent),
+  );
+  expect(fs.readlinkSync(`${state}/bin/node`)).toBe(process.execPath);
+  await Bun.write(`${state}/base/settings.json`, JSON.stringify({ own: 1, server: { port: 1 } }));
+  fs.symlinkSync('/nowhere', `${state}/models/stale`);
+  const again = await installed(env);
+  expect(again.code).toBe(0);
+  expect(again.stdout).toEndWith(`next: bun ${SKILL}/walk.ts <repo> --walker pi\n`);
+  expect(await Bun.file(`${state}/key`).text()).toBe(key);
+  expect(fs.readdirSync(`${state}/models`)).toEqual([incumbent.id]);
+  expect(await Bun.file(`${state}/base/settings.json`).json()).toEqual({
+    idle_timeout: { idle_timeout_seconds: IDLE_SECONDS },
+    own: 1,
+    server: { cors_origins: [], port: 1 },
+  });
+
+  const { repo, revision } = incumbent;
+  expect(await installed({ ...env, HF_HUB_CACHE: `${root}/empty` })).toEqual({
+    code: 1,
+    stderr: `line-walk: no weights at ${snapshotOf(`${root}/empty`, incumbent)}: hf download ${repo} --revision ${revision}\n`,
+    stdout: '',
+  });
+  // pi's directory gone, so npm runs again; a failing npm leaves no pi directory, and a rerun converges
+  fs.rmSync(`${state}/pi`, { force: true, recursive: true });
+  expect(await rejectionOf(installed({ ...env, LW_FAIL: 'npm' }))).toMatch(
+    /npm ci --prefix \S+ --no-audit --no-fund exited 3: npm: asked to fail/u,
+  );
+  const [part = '', ...others] = fs.readdirSync(`${state}/pi`);
+  expect([part.endsWith('.part'), others]).toEqual([true, []]);
+  const converged = await installed(env);
+  expect(converged.code).toBe(0);
+  const empty = `${root}/empty-skill`;
+  await Bun.write(`${empty}/local/roster.json`, '[]');
+  expect(await rejectionOf(installed(env, empty))).toBe(
+    `Error: ${empty}/local/roster.json lists no model`,
+  );
+  // the entry: one bannered line and exit 1 on a throw
+  const failed = Bun.spawn([process.execPath, INSTALL], {
+    env: { ...env, LW_FAIL: 'uv' },
+    stderr: 'pipe',
+  });
+  const [code, stderr] = await Promise.all([failed.exited, failed.stderr.text()]);
+  expect(code).toBe(1);
+  expect(stderr).toMatch(
+    /^line-walk install: Error: uv sync --locked .+ exited 3: uv: asked to fail\n$/u,
+  );
+});
+
+test('a pi run serves its own oMLX: refused until installed from these pins; the key by environment; warmed, then TERMed when the run ends, its agent directory gone', async () => {
+  const { env, repository, root, state } = await rig({ 'a.ts': 'a\n' });
+  const os = process.getBuiltinModule('node:os');
+  const fs = process.getBuiltinModule('node:fs');
+  const walked = await invoke(env, [repository, 'a.ts', '--walker', 'pi', '--jobs', JOBS]);
+  expect(walked).toMatchObject({ code: 0, stderr: '' });
+  const [started, ...rest] = await omlxCalls(state);
+  const startShape = object('Start', { argv: list(string()), home: string(), isKeyed: boolean() });
+  const { argv, home, isKeyed } = parse(started, startShape);
+  const at = (flag: string): string => argv[argv.indexOf(flag) + 1] ?? '';
+  expect(argv).toEqual([
+    'serve',
+    '--model-dir',
+    `${state}/models`,
+    '--no-hf-cache',
+    '--base-path',
+    `${state}/base`,
+    '--host',
+    '127.0.0.1',
+    '--port',
+    at('--port'),
+    '--headless',
+    '--memory-guard-gb',
+    at('--memory-guard-gb'),
+    '--paged-ssd-cache-max-size',
+    '20GB',
+  ]);
+  const guard = Number(at('--memory-guard-gb'));
+  expect(Number.isSafeInteger(guard) && guard > 0 && guard < os.totalmem() / GIB).toBe(true);
+  expect([home, isKeyed]).toEqual([`${state}/home`, true]);
+  const key = await Bun.file(`${state}/key`).text();
+  expect(argv.join(' ')).not.toContain(key.trim());
+  // the warm's one token, a chat per walk at the roster's output cap, then the drain
+  const made = await calls(root);
+  const chats = made.map(() => `chat ${ROSTER[0].maxTokens}`);
+  expect(rest).toEqual(['chat 1', ...chats, 'term']);
+  expect(fs.readdirSync(`${root}/tmp`)).toEqual([]);
+
+  await Bun.write(`${state}/pins`, 'stale');
+  expect(await invoke(env, [repository, '--walker', 'pi'])).toEqual({
+    code: 1,
+    stderr: `line-walk: ${state} is not installed from ${SKILL}/local: run bun ${SKILL}/install.ts\n`,
+    stdout: '',
+  });
+  expect(await omlxCalls(state)).toHaveLength(rest.length + 1);
+});
+
+test('a pi run fails loudly, never retrying, when its oMLX exits before it starts, does not start, answers health or the warm other than 200 (the memory guard named), or dies mid-run', async () => {
+  const { env, repository, root, state } = await rig({ 'a.ts': 'a\n', 'b.ts': 'b\n' });
+  const walk = async (mode: string, signal?: AbortSignal): Promise<Run> => {
+    await Bun.write(`${state}/base/mode`, mode);
+    return invoke(env, [repository, '--walker', 'pi', '--jobs', SEQUENTIAL], { signal });
+  };
+  expect(await walk('crash')).toEqual({
+    code: 1,
+    stderr: 'line-walk: oMLX exited 5 before it started: boom\n',
+    stdout: '',
+  });
+  expect(await walk('sick')).toEqual({
+    code: 1,
+    stderr: 'line-walk: oMLX answered its health with 503: {}\n',
+    stdout: '',
+  });
+  expect(await walk('refuse')).toEqual({
+    code: 1,
+    stderr: `line-walk: oMLX's memory guard refused ${ROSTER[0].id} (507): another model holds the memory, rift's perhaps; free it, then walk again\n`,
+    stdout: '',
+  });
+  // one warm a run, never a second
+  const logged = await omlxCalls(state);
+  expect(logged.filter((line) => line === 'chat 1')).toHaveLength(1);
+  expect(await Bun.file(`${root}/calls`).exists()).toBe(false);
+
+  const stop = new AbortController();
+  const { watch } = process.getBuiltinModule('node:fs');
+  {
+    using watching = new DisposableStack();
+    // the mute oMLX's start record: it is running, and will never say it started
+    const watcher = watch(`${state}/base`, (_event, name) => {
+      if (name === 'calls') {
+        stop.abort();
+      }
+    });
+    watching.defer(() => {
+      watcher.close();
+    });
+    const mute = await walk('mute', stop.signal);
+    expect(mute.code).toBe(1);
+    expect(mute.stderr).toStartWith('line-walk: oMLX did not start in 120 s, or the run aborted: ');
+  }
+  // a run aborted before it began waits for no start
+  const early = await walk('mute', AbortSignal.abort());
+  expect(early.stderr).toStartWith('line-walk: oMLX did not start in 120 s, or the run aborted: ');
+  const died = await walk('die');
+  expect(died.code).toBe(1);
+  expect(died.stderr).toContain('line-walk: oMLX exited 9 mid-run: ');
+});
+
+test("walk.ts killed mid pi run: its oMLX's watchdog reads the driver's death and TERMs it", async () => {
+  const { env, repository, state } = await rig({ 'a.ts': 'a\n' });
+  const term = stream();
+  const { watch } = process.getBuiltinModule('node:fs');
+  using watching = new DisposableStack();
+  const watcher = watch(`${state}/base`, () => {
+    void omlxCalls(state).then((lines) => {
+      term.write(lines.includes('term') ? 'term' : '');
+    });
+  });
+  watching.defer(() => {
+    watcher.close();
+  });
+  const argv = [ENTRY, repository, '--walker', 'pi', '--forever', '--jobs', SEQUENTIAL];
+  const child = Bun.spawn([process.execPath, ...argv], { env, stdout: 'pipe' });
+  const out = stream();
+  const decoder = new TextDecoder();
+  const reading = child.stdout.pipeTo(
+    new WritableStream({
+      write: (chunk): void => {
+        out.write(decoder.decode(chunk));
+      },
+    }),
+  );
+  // a walk done: oMLX is serving
+  await out.until((text) => text.includes(' findings'));
+  child.kill('SIGKILL');
+  await Promise.all([reading, child.exited, term.until((text) => text.includes('term'))]);
+  const logged = await omlxCalls(state);
+  expect(logged.at(-1)).toBe('term');
+});
+
+test('--jobs defaults to the walker: opus 8, pi 2; an explicit --jobs wins', () => {
   expect([
     jobsOf(),
     jobsOf('--walker', 'opus'),
-    jobsOf('--walker', 'cortex'),
-    jobsOf('--walker', 'cortex', '--jobs', JOBS),
-  ]).toEqual([OPUS_JOBS, OPUS_JOBS, CORTEX_JOBS, Number(JOBS)]);
+    jobsOf('--walker', 'pi'),
+    jobsOf('--walker', 'pi', '--jobs', JOBS),
+  ]).toEqual([OPUS_JOBS, OPUS_JOBS, PI_JOBS, Number(JOBS)]);
 });
 
 test('a walk past its timeout is killed and stored as an error', async () => {
@@ -481,12 +756,10 @@ test('an abort kills the walk in flight, and a --forever run ends on a signal ab
     watching.defer(() => {
       watcher.close();
     });
-    const argv = [repository, 'hang.ts', '--forever', '--walker', 'cortex', '--jobs', SEQUENTIAL];
+    const argv = [repository, 'hang.ts', '--forever', '--walker', 'pi', '--jobs', SEQUENTIAL];
     const aborted = await invoke(env, argv, { signal: stop.signal });
     expect(aborted.code).toBe(1);
-    expect(aborted.stderr).toStartWith(
-      'line-walk: hang.ts: cortex ended by SIGTERM (the run aborted)',
-    );
+    expect(aborted.stderr).toStartWith('line-walk: hang.ts: pi ended by SIGTERM (the run aborted)');
   }
   const early = await invoke(env, [repository, 'hang.ts', '--forever'], {
     signal: AbortSignal.abort(),
@@ -545,7 +818,7 @@ test('refuses bad argv with the usage, a SKILL.md without its ladder, a non-repo
   }
   expect(refused[1]?.stderr).toStartWith("line-walk: Unknown option '--bogus'.");
   expect(refused.find(({ stderr }) => stderr.includes('--walker takes'))?.stderr).toStartWith(
-    'line-walk: --walker takes cortex or opus, not gpt\n',
+    'line-walk: --walker takes opus or pi, not gpt\n',
   );
   expect(refused.find(({ stderr }) => stderr.includes('take off'))?.stderr).toStartWith(
     'line-walk: --breadth and --depth take off, minimal, low, medium, high, xhigh, max, not deep\n',
@@ -610,7 +883,7 @@ test('--forever deepens past the fixed point, oldest unit first, one focus at a 
     'shallow.ts': 's\n',
   });
   const skill = await shortSkill(root);
-  const flags = ['--walker', 'cortex', '--jobs', SEQUENTIAL, '--breadth', 'low'];
+  const flags = ['--walker', 'pi', '--jobs', SEQUENTIAL, '--breadth', 'low'];
   // finding.ts's walks after its change: the plain walk, then its two rungs and structure
   const FOCI_AFTER = 4;
   await invoke(env, [repository, ...flags], { skill });
@@ -650,14 +923,12 @@ test('--forever deepens past the fixed point, oldest unit first, one focus at a 
         '',
       ].join('\n'),
     );
-    expect(stderr.text()).toContain(
-      'line-walk: shallow.ts [line]: cortex exited 3: fake: too deep\n',
-    );
+    expect(stderr.text()).toContain('line-walk: shallow.ts [line]: pi exited 3: fake: too deep\n');
     const made = await calls(root);
     // the first run's four plain walks at the breadth level, every deepening at the depth level
     const PLAIN_CALLS = 4;
     for (const [at, { argv }] of made.entries()) {
-      expect(argv.slice(PREFIXES.cortex.length, -1)).toEqual([
+      expect(argv.slice(PREFIXES.pi.length, -1)).toEqual([
         '--thinking',
         at < PLAIN_CALLS ? 'low' : 'high',
       ]);
@@ -767,7 +1038,7 @@ test('--forever holds no history: as many promises live at its last deepening ro
   const seen = { rounds: 0, samples: new Map<number, number>() };
   const [stdout, stderr] = [stream(), stream()];
   const stop = new AbortController();
-  const running = run([repository, '--forever', '--walker', 'cortex', '--jobs', SEQUENTIAL], {
+  const running = run([repository, '--forever', '--walker', 'pi', '--jobs', SEQUENTIAL], {
     env,
     signal: stop.signal,
     skill,

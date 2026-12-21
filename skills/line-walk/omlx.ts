@@ -1,10 +1,13 @@
 // serve: a pi run's own oMLX (docs/line-walk.html#local). Spawned on a loopback port under a watchdog that leads its
-// own process group, its key by environment (argv shows in `ps`), HOME and PATH its own; started once it logs uvicorn's
-// startup line, then its health asked once and the incumbent warmed with one token. A refusal (the memory guard's 507
-// among them) is the handle's `why`, never retried. Disposed, it closes the child's stdin, which the watchdog reads as
-// the driver's end, as it reads the driver's death: the group is TERMed, given the drain, then KILLed.
+// own process group, its key by environment (argv shows in `ps`), HOME and PATH its own; started once uvicorn logs
+// its socket bound, then its health asked once and the incumbent warmed with one token. A refusal (the memory guard's
+// 507 among them) is the handle's `why`, never retried, as is the run's stop while it readies; any other throw while
+// it readies stops it, then is rethrown. Disposed,
+// it closes the child's stdin, which the watchdog reads as the driver's end, as it reads the driver's death: the group
+// is TERMed, given the drain, then KILLed.
 import { int, object, parse, string } from 'verax';
 import type { Io } from './context';
+import { follow, killGroup } from './walker';
 
 const MS = 1000;
 // a drained oMLX's budget: the driver waits this long before it KILLs the group, the watchdog twice this
@@ -17,19 +20,20 @@ const OK = 200;
 const REFUSED = 507;
 const GIB = 1_073_741_824;
 // oMLX may hold three quarters of the host's memory, a quarter kept for the system and the owner's apps: 48 GB of a
-// 64 GB Mac, the ceiling the incumbent was measured under (about 30 GB loaded)
+// 64 GB Mac, the ceiling the incumbent was measured under (about 30 GB loaded). A pinned ceiling is oMLX's custom tier,
+// which skips its dynamic, system-wide one (process_memory_enforcer.py), so a 507 says the model overran this ceiling,
+// never that another process holds the memory: local.ts checks free memory before the boot ⁅verified 2026-12-21 · oMLX
+// 0.8.6rc1 source⁆
 const GUARD = 0.75;
-// the line oMLX's pinned uvicorn logs once the app serves
-const STARTED = 'Application startup complete.';
-// the child's stdin is the driver's: at its end, closed or the driver dead, the group is TERMed, then KILLed; the
-// watchdog holds none of the child's output, so a straggler of it (a `sleep` forked past the driver's KILL) never
-// keeps the driver reading
-const WATCHDOG = `exec 3<&0; (trap '' TERM; read _ <&3; kill -TERM 0; sleep ${2 * DRAIN}; kill -KILL 0) >/dev/null 2>&1 & exec "$0" "$@" 0</dev/null 3<&-`;
+// the line oMLX's pinned uvicorn logs once its socket is bound; its `Application startup complete.` comes before the
+// bind, so a health asked at it is refused ⁅verified 2026-12-21 · uvicorn 0.56.0 server.py: startup() awaits the
+// lifespan's startup, then create_server, then _log_started_message⁆
+const STARTED = 'Uvicorn running on ';
 // a system PATH, so no shim on the driver's PATH runs under oMLX's own HOME
 const PATH = '/usr/bin:/bin:/usr/sbin:/sbin';
 
 type Asked = { home: string; io: Io; key: string; model: string; port: number };
-type Served = AsyncDisposable & { hasDied: () => boolean; signal: AbortSignal; why?: string };
+type Served = AsyncDisposable & { died: AbortSignal; signal: AbortSignal; why?: string };
 type Seen = { started: PromiseWithResolvers<void>; tail: string };
 
 /**
@@ -50,6 +54,13 @@ const freePort = async (): Promise<number> => {
   return port;
 };
 /**
+the `sh -c` script that runs its argv as a process group's leader under a watchdog: the group's stdin is the driver's,
+and at its end, closed or the driver dead, the group is TERMed, given `drain` seconds, then KILLed; the watchdog holds
+none of the group's output, so a straggler of it never keeps the driver reading
+*/
+const watchdogOf = (drain: number): string =>
+  `exec 3<&0; (trap '' TERM; read _ <&3; kill -TERM 0; sleep ${drain}; kill -KILL 0) >/dev/null 2>&1 & exec "$0" "$@" 0</dev/null 3<&-`;
+/**
 the watchdog's argv around `omlx serve`: the models and oMLX's data under the state directory, the Hugging Face cache
 unscanned, headless on loopback, the memory guard's ceiling in GB from the host's memory
 */
@@ -59,7 +70,7 @@ const argvOf = (home: string, port: number): string[] => {
   return [
     '/bin/sh',
     '-c',
-    WATCHDOG,
+    watchdogOf(2 * DRAIN),
     `${home}/bin/omlx`,
     'serve',
     '--model-dir',
@@ -79,20 +90,15 @@ const argvOf = (home: string, port: number): string[] => {
   ];
 };
 /**
-`stream` read to its end into `seen.tail`, its last bytes; `seen.started` resolved at uvicorn's startup line
+`stream` read to its end into `seen.tail`, its last TAIL characters; `seen.started` resolved at uvicorn's bind line
 */
 const pump = async (stream: ReadableStream<Uint8Array>, seen: Seen): Promise<void> => {
-  const decoder = new TextDecoder();
-  await stream.pipeTo(
-    new WritableStream({
-      write: (chunk): void => {
-        seen.tail = `${seen.tail}${decoder.decode(chunk, { stream: true })}`.slice(-TAIL);
-        if (seen.tail.includes(STARTED)) {
-          seen.started.resolve();
-        }
-      },
-    }),
-  );
+  const onText = (): void => {
+    if (seen.tail.includes(STARTED)) {
+      seen.started.resolve();
+    }
+  };
+  await follow(stream, seen, { onText, size: TAIL });
 };
 /**
 once `signal` aborts, now if it has
@@ -117,30 +123,46 @@ const refusalOf = async (
   }
   const body = await answer.text();
   return answer.status === REFUSED
-    ? `oMLX's memory guard refused ${model} (507): another model holds the memory, rift's perhaps; free it, then walk again`
+    ? `oMLX's memory guard refused ${model} (507): past the ceiling --memory-guard-gb pins, which counts no other process: ${body.slice(-TAIL)}`
     : `oMLX answered ${what} with ${answer.status}: ${body.slice(-TAIL)}`;
 };
 /**
-why the child did not start: it exited first, or the boot's bound or the run's signal ended the wait; nothing once
-it logged its startup line (`STARTED`)
+why the child did not start: it exited first, or `booting` (the boot's bound or the run's signal) ended the wait;
+nothing once it logged its startup line (`STARTED`)
 */
 const bootedOf = async (
   exited: Promise<number>,
   seen: Seen,
-  signal: AbortSignal,
+  booting: AbortSignal,
 ): Promise<string | undefined> => {
-  const booting = AbortSignal.any([signal, AbortSignal.timeout(BOOT * MS)]);
   const exitedFirst = async (): Promise<string> =>
     `oMLX exited ${await exited} before it started: ${seen.tail.trim()}`;
   const outwaited = async (): Promise<string> => {
     await abortedOf(booting);
-    return `oMLX did not start in ${BOOT} s, or the run aborted: ${seen.tail.trim()}`;
+    return `oMLX did not start in ${BOOT} s: ${seen.tail.trim()}`;
   };
   const started = async (): Promise<undefined> => {
     await seen.started.promise;
     return undefined;
   };
   return Promise.race([started(), exitedFirst(), outwaited()]);
+};
+/**
+why the child's health is not a 200: its answer, or none before `booting` ended, which spends what is left of the
+boot's bound; an unanswered request dies with the child the refusal stops
+*/
+const healthOf = async (
+  url: string,
+  booting: AbortSignal,
+  model: string,
+): Promise<string | undefined> => {
+  const outwaited = async (): Promise<string> => {
+    await abortedOf(booting);
+    return `oMLX did not answer its health in ${BOOT} s of boot`;
+  };
+  const answered = async (): Promise<string | undefined> =>
+    refusalOf('its health', await fetch(`${url}/health`), model);
+  return Promise.race([answered(), outwaited()]);
 };
 /**
 why the child is not ready: it did not start, or its health or the warm answered other than 200
@@ -156,9 +178,11 @@ const readiedOf = async (
     method: 'POST',
     signal: AbortSignal.any([signal, AbortSignal.timeout(LOAD * MS)]),
   };
+  // the start and the health share the boot's one bound
+  const booting = AbortSignal.any([signal, AbortSignal.timeout(BOOT * MS)]);
   return (
-    (await bootedOf(exited, seen, signal)) ??
-    (await refusalOf('its health', await fetch(`${url}/health`, { signal }), model)) ??
+    (await bootedOf(exited, seen, booting)) ??
+    (await healthOf(url, booting, model)) ??
     refusalOf('the warm', await fetch(`${url}/v1/chat/completions`, warm), model)
   );
 };
@@ -179,7 +203,7 @@ const watch = async (
 
 /**
 the run's oMLX, ready or refused with its `why`; `signal` aborts when the run's does or the child dies while it serves,
-which `hasDied` then tells
+which `died` then tells
 */
 const serve = async (asked: Asked): Promise<Served> => {
   const { home, io, key } = asked;
@@ -194,7 +218,28 @@ const serve = async (asked: Asked): Promise<Served> => {
   const drained = Promise.all([pump(child.stdout, seen), pump(child.stderr, seen)]);
   const [died, stopping] = [new AbortController(), new AbortController()];
   const signal = AbortSignal.any([died.signal, ...(io.signal === undefined ? [] : [io.signal])]);
-  const why = await readiedOf(asked, { exited: child.exited, seen, signal });
+  // the watchdog told the driver's end, the drain given, then the group KILLed and its output read to its end
+  const stop = async (): Promise<void> => {
+    stopping.abort();
+    await child.stdin.end();
+    await Promise.race([child.exited, abortedOf(AbortSignal.timeout(DRAIN * MS))]);
+    killGroup(child.pid);
+    await drained;
+  };
+  // a throw while it readies (a refused health, the warm past its bound) stops it before it is rethrown, so no oMLX
+  // outlives a driver that never held its handle; the run's stop is no failure: its why, and the handle stops it
+  const readied = async (): Promise<string | undefined> => {
+    try {
+      return await readiedOf(asked, { exited: child.exited, seen, signal });
+    } catch (error) {
+      if (io.signal?.aborted === true) {
+        return 'the run stopped while oMLX readied';
+      }
+      await stop();
+      throw error;
+    }
+  };
+  const why = await readied();
   // a child that never served has no death to tell
   const watched = watch(
     { exited: child.exited, io, seen },
@@ -202,13 +247,9 @@ const serve = async (asked: Asked): Promise<Served> => {
   );
   return {
     async [Symbol.asyncDispose]() {
-      stopping.abort();
-      await child.stdin.end();
-      await Promise.race([child.exited, abortedOf(AbortSignal.timeout(DRAIN * MS))]);
-      process.kill(-child.pid, 'SIGKILL');
-      await Promise.all([watched, drained]);
+      await Promise.all([stop(), watched]);
     },
-    hasDied: () => died.signal.aborted,
+    died: died.signal,
     signal,
     why,
   };

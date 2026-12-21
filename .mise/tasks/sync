@@ -42,7 +42,11 @@ else
 	die "main is $ahead ahead of and $behind behind origin/main ($(g rev-parse --short "$remote")), which an amend cannot resolve; nothing staged"
 fi
 
-g add -- "${paths[@]}"
+# a path already removed by `git rm` matches neither the tree nor the index, which `git add` refuses: its deletion is
+# staged, and `commit --only` takes it from HEAD
+present=()
+for path in "${paths[@]}"; do [[ -e "$repo/$path" || -n "$(g ls-files -- "$path")" ]] && present+=("$path"); done
+((${#present[@]} == 0)) || g add -- "${present[@]}"
 if [[ -d "$repo/.stele" ]] && ! stele check >/dev/null 2>&1; then
 	stele build >/dev/null
 	stele check >&2 || die "stele check fails after stele build; the paths stay staged"

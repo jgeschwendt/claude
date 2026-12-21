@@ -1,6 +1,6 @@
 # the line-walk step of the gate (scripts/test.ts) runs here with --coverage: below every line and function, it fails
 [test]
 # a linked package resolves outside node_modules, so it is ignored by path: verax, in a checkout whose node_modules
-# links it
-coveragePathIgnorePatterns = ["**/packages/verax/**"]
+# links it; and rig.ts, walk.test.ts's harness, test code like the test files bun already skips
+coveragePathIgnorePatterns = ["**/packages/verax/**", "rig.ts"]
 coverageThreshold = 1

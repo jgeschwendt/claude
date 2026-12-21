@@ -10,6 +10,7 @@ const banner = (text: string): void => {
 try {
   process.exitCode = await install({
     env: Bun.env,
+    now: Date.now,
     skill: import.meta.dir,
     stderr: banner,
     stdout: (text) => {

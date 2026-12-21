@@ -24,3 +24,4 @@ Run it in the background. The brief carries everything the worker needs and says
 
 - **Read freely, write only with his word.** Sending a message or email, creating or deleting an event, deploying or changing a Vercel project, sharing or deleting an artifact or replying to its comments is outward-facing: confirm the exact action with him first, then brief the worker to do exactly that and nothing more.
 - **Report what the worker did, from its result**, not what the brief asked.
+- **Slack takes standard markdown, not mrkdwn.** Write the text `**bold**`, never `*bold*` (it renders italic), and hand it to the worker as a file sent verbatim; Slack itself appends a "Sent using Claude" line the connector cannot drop, so tell him before a send where attribution matters. ⁅since 2026-12-21 · imcs DM D1F8VT1FB: `*bold*` rendered italic, section breaks dropped, attribution line added⁆

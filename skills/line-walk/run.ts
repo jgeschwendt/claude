@@ -1,17 +1,15 @@
 // run(argv, io): walk.ts behind its entry. Bad argv is refused with the usage (2); a SKILL.md without its ladder's two
 // tables, a path that is not a Git repository, or a scope outside the repository is refused (1). Otherwise it reports,
-// records a verdict, or walks to the fixed point (`--forever`: and on), resolving 1 when a walk erred; a walk on pi
-// runs beside its own oMLX (local.ts).
-import type { Context, Io } from './context';
-import { forever } from './forever';
+// records a verdict, or walks to the fixed point (`--forever`: and on, to its --until or walk cap, bound.ts), resolving
+// 1 when a walk erred (walking.ts).
+import type { Io } from './context';
 import { TIMEOUT, USAGE, invocationOf } from './invocation';
 import { ladderOf } from './ladder';
 import { ledgerOf } from './ledger';
-import { withOmlx } from './local';
 import { report } from './report';
-import { settle } from './settle';
 import { git } from './units';
 import { verdict } from './verdict';
+import { walking } from './walking';
 
 const run = async (argv: readonly string[], io: Io): Promise<number> => {
   const refuse = (why: string, code = 1): number => {
@@ -63,16 +61,17 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     ladder,
     passes: invocation.passes,
     repository,
+    rewalkOpen: invocation.rewalkOpen,
     scopes,
+    // before a pi run's oMLX boots, so --until counts from the run's start
+    started: io.now(),
     state,
     thinking: invocation.thinking,
     timeout,
     walker: invocation.walker,
     writes: { count: 0 },
   };
-  const walk = async (walked: Context): Promise<number> =>
-    invocation.forever ? forever(walked) : settle(walked);
-  return invocation.walker.isLocal ? withOmlx(context, walk) : walk(context);
+  return walking(context, invocation.forever);
 };
 
 export { run };

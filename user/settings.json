@@ -1,6 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "cleanupPeriodDays": 365,
+  "syncClaudeAiSkills": false,
   "env": {
     "CLAUDE_CODE_PLUGIN_DIRS": "~/.grove/code/gigantic-code/agent-tap/main/plugin:~/.grove/code/jgeschwendt/claude/main/plugins/monitor:~/.grove/code/jgeschwendt/claude/main/plugins/subether"
   },
@@ -23,11 +24,22 @@
     ],
     "defaultMode": "auto"
   },
+  "model": "opus",
+  "skillOverrides": {
+    "claude-api": "off",
+    "claude-approvals": "off",
+    "eval-builder": "off",
+    "fewer-permission-prompts": "off",
+    "init": "off",
+    "keybindings-help": "off",
+    "security-review": "off"
+  },
   "worktree": {
     "baseRef": "fresh",
     "bgIsolation": "none"
   },
   "enabledPlugins": {
+    "agent-browser@agent-browser": true,
     "cowork-plugin-management@synced": false,
     "engineering@synced": false,
     "productivity@synced": false,
@@ -37,6 +49,12 @@
     "vercel@claude-plugins-official": false
   },
   "extraKnownMarketplaces": {
+    "agent-browser": {
+      "source": {
+        "source": "github",
+        "repo": "vercel-labs/agent-browser"
+      }
+    },
     "typesafe-ai": {
       "source": {
         "source": "github",
@@ -67,16 +85,6 @@
   "autoMemoryEnabled": false,
   "skipDangerousModePermissionPrompt": false,
   "skipWorkflowUsageWarning": true,
-  "skillOverrides": {
-    "claude-api": "off",
-    "claude-approvals": "off",
-    "eval-builder": "off",
-    "fewer-permission-prompts": "off",
-    "init": "off",
-    "keybindings-help": "off",
-    "security-review": "off"
-  },
-  "syncClaudeAiSkills": false,
   "theme": "auto",
   "editorMode": "normal",
   "verbose": false,
@@ -99,6 +107,5 @@
   "defaultToAgentsView": false,
   "feedbackSurveyState": {
     "lastShownTime": 1754086909438
-  },
-  "model": "opus"
+  }
 }

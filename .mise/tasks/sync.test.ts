@@ -122,6 +122,17 @@ test('creates the day’s commit from only the named paths', async () => {
   expect(await git(checkout, 'status', '--short')).toBe('M b.txt\nA  d.txt\n?? c.txt');
 });
 
+// A path already removed with `git rm` matches nothing `git add` can stage: its deletion still rides the commit.
+test('commits a deletion staged by git rm', async () => {
+  const { checkout, origin, sync } = await rig();
+  await git(checkout, 'rm', '-q', 'b.txt');
+  expect(await sync('b.txt')).toMatch(/^0\ncreated: \w+ pushed\n$/u);
+  expect(await git(origin, 'log', '-1', '--format=%s', '--name-status', 'main')).toBe(
+    `${TODAY}\n\nD\tb.txt`,
+  );
+  expect(await git(checkout, 'status', '--short')).toBe('');
+});
+
 // Origin's head is today's sync: the paths are amended into it, a new file and a deletion alike, by a first run, by
 // one over a local amend origin has not seen, and paths holding nothing new are `unchanged`; origin keeps one commit
 // for the day throughout.

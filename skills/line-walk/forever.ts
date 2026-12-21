@@ -1,33 +1,60 @@
 // forever: a watch on the repository, then rounds, each the fixed point and one deepening batch. Rounds drain while
-// they deepen and nothing waits; an idle one waits for a burst of changes outside .git, debounced, which queues a
-// round. At most one round runs and one waits, so a change waits behind one batch at most. Ends only by kill, or
-// in-process by io.signal after the round in flight.
+// they deepen and nothing waits; one at rest (held or idle, deepen.ts) waits for a burst of changes to tracked paths,
+// the Git index or the ledger, debounced
+// (5 s at most into a burst that never pauses), which queues a round that re-reads those paths alone (seen.ts) and
+// lists what the index now tracks. At most one round runs and one waits, so a change waits behind one batch at most.
+// Ends at --until, its walks in flight ended, or after the round in flight once the walk cap is spent (bound.ts, made
+// before oMLX boots), or when a watch fails or loses what it watches, each said in one `ended:` line, or on io.signal.
+// Its code is 1 when any round erred or a watch failed.
+import { boundOf } from './bound';
 import type { Context } from './context';
-import { deepen } from './deepen';
+import { type Rest, deepen } from './deepen';
+import type { Forever } from './invocation';
+import { dropListing, isChanged, ledgerEvent, seenOf } from './seen';
 
 const DEBOUNCE_MS = 200;
+const MAX_WAIT_MS = 5000;
+// the files under the Git directory whose change moves what Git lists or marks
+const GIT_LISTED = new Set(['index', 'info/attributes']);
 
-const forever = async (context: Context): Promise<number> => {
-  const { io, repository } = context;
+const forever = async (unbound: Context, spec: Forever): Promise<number> => {
+  const { io, repository, started, state } = unbound;
+  const path = process.getBuiltinModule('node:path');
+  // a watch that failed or lost what it watches: the run cannot see changes, so it ends
+  const broken = new AbortController();
+  // the run's ends but the bound's own: its signal (a kill, in-process) or a broken watch
+  const stopped = AbortSignal.any([...(io.signal === undefined ? [] : [io.signal]), broken.signal]);
+  const bound = boundOf(spec, { now: io.now, started, stopped });
+  const seen = seenOf();
+  const context = { ...unbound, bound, seen };
   const pending: {
+    // the run clock at the first event of the burst a wake now waits on
+    burst?: number;
     code: number;
-    isIdle: boolean;
     isQueued: boolean;
     last: Promise<void>;
+    // how the last round rested (deepen.ts)
+    rest: Rest;
     timer?: Timer;
-  } = { code: 0, isIdle: false, isQueued: false, last: Promise.resolve() };
-  // one round, then whether another should follow: it deepened and the run goes on; a throw is reported, its round idle
+  } = { code: 0, isQueued: false, last: Promise.resolve(), rest: 'go' };
+  // the run's end: its signal, a broken watch, --until or the walk cap
+  const ending = AbortSignal.any([stopped, bound.signal]);
+  // one round, then whether another should follow: it deepened, or it was held and the ledger changed since its read
+  // (the holder's record may be in), and the run goes on; a throw is reported, its round idle; an erring round's code
+  // stays the run's
   const shouldGoOn = async (idle?: number): Promise<boolean> => {
     pending.isQueued = false;
     try {
-      Object.assign(pending, await deepen(context, { idle, isIdle: pending.isIdle }));
+      const round = await deepen(context, { idle, rest: pending.rest });
+      Object.assign(pending, { ...round, code: Math.max(pending.code, round.code) });
     } catch (error) {
       io.stderr(String(error));
-      Object.assign(pending, { code: 1, isIdle: true });
+      Object.assign(pending, { code: 1, rest: 'idle' });
     }
-    return !pending.isIdle && io.signal?.aborted !== true;
+    const isRetried = pending.rest === 'held' && seen.touched.size > 0;
+    return (pending.rest === 'go' || isRetried) && !ending.aborted;
   };
-  // a round, then its successor as the round in flight unless it is idle or a burst waits; a successor is never awaited,
+  // a round, then its successor as the round in flight unless it rests or a burst waits; a successor is never awaited,
   // so each round's promise settles as the next begins and none holds the ones before it; a quiet round that walks
   // nothing keeps the code of the round before it
   const drain = async (idle?: number): Promise<void> => {
@@ -44,23 +71,94 @@ const forever = async (context: Context): Promise<number> => {
     pending.last = pending.isQueued ? pending.last : chain(true);
     pending.isQueued = true;
   };
-  const { watch } = process.getBuiltinModule('node:fs');
-  const watcher = watch(repository, { recursive: true }, (_event, name) => {
-    if (name === null || name === '.git' || name.startsWith('.git/')) {
+  // the round waits DEBOUNCE_MS past a burst's last event, yet never past MAX_WAIT_MS from its first, so a burst that
+  // never pauses (a build writing on) still wakes a round at least that often
+  const wake = (): void => {
+    const now = io.now();
+    pending.burst ??= now;
+    clearTimeout(pending.timer);
+    const delay = Math.min(DEBOUNCE_MS, pending.burst + MAX_WAIT_MS - now);
+    pending.timer = setTimeout(
+      () => {
+        pending.burst = undefined;
+        enqueue();
+      },
+      Math.max(0, delay),
+    );
+  };
+  const fs = process.getBuiltinModule('node:fs');
+  const watched = [repository, path.dirname(state), `${state}/units`];
+  // a watch's error, or what it watches gone (macOS's watch then goes silent, never erring ⁅verified 2026-12-21 · Bun
+  // 1.4.5 and Node 26: a watched directory removed, renamed or made unreadable raises no error⁆): said once, and the
+  // run ends, its rounds drained
+  const broke = (error: unknown): void => {
+    if (broken.signal.aborted) {
       return;
     }
-    clearTimeout(pending.timer);
-    pending.timer = setTimeout(enqueue, DEBOUNCE_MS);
+    io.stderr(`its watch failed: ${String(error)}`);
+    broken.abort();
+  };
+  // every event, dropped or not, first reads the wall clock against --until (bound.ts) and finds what it watches there
+  const heard = (): void => {
+    bound.isEnded();
+    const gone = watched.find((directory) => !fs.existsSync(directory));
+    if (gone !== undefined) {
+      broke(`${gone} is gone`);
+    }
+  };
+  // nothing has awaited since the bound was made, so no end has come yet (an --until passed while oMLX booted is read
+  // from the clock before the first walk); were one to, this throws rather than wait on an abort that already fired,
+  // before any watch is made
+  ending.throwIfAborted();
+  // each closed before the drain, or on any throw (a watch refused), so none outlives the run
+  using watches = new DisposableStack();
+  const watch = (
+    directory: string,
+    options: { recursive: boolean },
+    listener: (name: string | null) => void,
+  ): void => {
+    const watcher = fs.watch(directory, options, (_event, name) => {
+      heard();
+      listener(name);
+    });
+    watcher.on('error', broke);
+    watches.defer(() => {
+      watcher.close();
+    });
+  };
+  // an event for no tracked path (under .git, ignored or untracked) is dropped; one that names none forgets every
+  // digest, a gap re-derived from the tree
+  watch(repository, { recursive: true }, (name) => {
+    if (isChanged(seen, name ?? '')) {
+      wake();
+    }
+  });
+  // a file newly tracked (or untracked) changes only the Git directory's index, outside the repository in a linked
+  // worktree, and its info/attributes marks files as a .gitattributes does: their events (or a gap, naming none) drop
+  // the listing and wake a round, which lists again, no digest forgotten. Recursive, as a watch of the directory alone
+  // hears nothing of info/ ⁅verified 2026-12-21 · Bun 1.4.5: info/attributes written, a flat watch of the Git
+  // directory silent, a recursive one `info/attributes`⁆
+  watch(path.dirname(state), { recursive: true }, (name) => {
+    if (name !== null && !GIT_LISTED.has(name)) {
+      return;
+    }
+    dropListing(seen);
+    wake();
+  });
+  // the ledger's records, written by this run, a rival in the fleet or a verdict: each event marks its file to be
+  // read again by the next round, a gap the ledger read whole; one wakes a round only while the run rests, held or
+  // idle (a holder's record in, a focus record gone), never one already going on
+  watch(`${state}/units`, { recursive: false }, (name) => {
+    ledgerEvent(seen, name ?? undefined);
+    if (pending.rest !== 'go') {
+      wake();
+    }
   });
   // the watch is live before the first round reads the tree, so no change falls between them; that round is loud and
   // queued like the rest, so a burst during it waits behind it
   pending.last = chain(false);
   await new Promise<void>((resolve) => {
-    if (io.signal?.aborted === true) {
-      resolve();
-      return;
-    }
-    io.signal?.addEventListener(
+    ending.addEventListener(
       'abort',
       () => {
         resolve();
@@ -68,10 +166,14 @@ const forever = async (context: Context): Promise<number> => {
       { once: true },
     );
   });
-  watcher.close();
+  watches.dispose();
   clearTimeout(pending.timer);
   await pending.last;
-  return pending.code;
+  const why = bound.signal.aborted ? bound.why() : 'its watch failed';
+  if (bound.signal.aborted || broken.signal.aborted) {
+    io.stdout(`ended: ${why}\n`);
+  }
+  return broken.signal.aborted ? 1 : pending.code;
 };
 
 export { forever };

@@ -1,10 +1,12 @@
 #!/usr/bin/env bun
-// fake-omlx.ts serve <omlx serve's flags>: the `omlx` stand-in the stub `uv` installs for walk.test.ts, loading no
-// model. It appends {argv, home, isKeyed} to <base path>/calls, `term` when a SIGTERM drains it, and `chat <n>` per
-// chat request (`max_tokens` n); `<base path>/mode` picks its behaviour: `crash` exits 5 before it starts, `mute`
-// never says it started, `sick` answers health 503, `refuse` answers the warm 507, `die` exits 9 at the first chat
-// after the warm. Otherwise it logs uvicorn's startup line, answers health 200, and a chat 200 when its bearer is
-// OMLX_API_KEY's (401 when not).
+// fake-omlx.ts serve <omlx serve's flags>: the `omlx` stand-in the stub `uv` installs in rig.ts's scratch, loading no
+// model. It appends {argv, home, isKeyed, pid} to <base path>/calls, `term` when a SIGTERM drains it, and `chat <n>`
+// per chat request (`max_tokens` n); `<base path>/mode` picks its behaviour: `crash` exits 5 before it starts, `mute`
+// never says it started, `late` binds half a second after its lifespan line, `deaf` says it runs yet binds nothing,
+// `sick` answers health 503, `stall` logs `health` and never answers it, `hold` never answers the warm, `refuse`
+// answers the warm 507, `die` exits 9 at the first chat after the warm. Otherwise it logs uvicorn's lifespan line,
+// binds, logs uvicorn's running line, answers health 200, and a chat 200 when its bearer is OMLX_API_KEY's (401 when
+// not).
 const argv = Bun.argv.slice(2);
 const flag = (name: string): string => argv[argv.indexOf(name) + 1] ?? '';
 const base = flag('--base-path');
@@ -16,7 +18,7 @@ const record = async (line: unknown): Promise<void> => {
 const modeFile = Bun.file(`${base}/mode`);
 const written = (await modeFile.exists()) ? await modeFile.text() : '';
 const mode = written.trim();
-await record({ argv, home, isKeyed: key !== '' });
+await record({ argv, home, isKeyed: key !== '', pid: process.pid });
 if (mode === 'crash') {
   const CRASHED = 5;
   process.stderr.write('boom\n');
@@ -32,9 +34,29 @@ process.on('SIGTERM', () => {
   void record('term').then(() => process.exit(0));
 });
 const answers = { chats: 0 };
-Bun.serve({
+const said = (line: string): void => {
+  process.stderr.write(`INFO:     ${line}\n`);
+};
+// uvicorn's order: the app's lifespan startup is logged, then the socket bound, then its running line
+if (mode !== 'mute') {
+  said('Application startup complete.');
+}
+if (mode === 'late') {
+  const LATE_MS = 500;
+  await Bun.sleep(LATE_MS);
+}
+const serve = (options: Parameters<typeof Bun.serve>[0]): void => {
+  if (mode !== 'deaf') {
+    Bun.serve(options);
+  }
+};
+serve({
   fetch: async (request) => {
     const { pathname } = new URL(request.url);
+    if (pathname === '/health' && mode === 'stall') {
+      await record('health');
+      return Promise.withResolvers<Response>().promise;
+    }
     if (pathname === '/health') {
       return new Response('{}', { status: mode === 'sick' ? STATUS.sick : STATUS.ok });
     }
@@ -44,6 +66,9 @@ Bun.serve({
     const body: unknown = await request.json();
     const { tokens = '' } = /"max_tokens":(?<tokens>\d+)/u.exec(JSON.stringify(body))?.groups ?? {};
     await record(`chat ${tokens}`);
+    if (mode === 'hold') {
+      return Promise.withResolvers<Response>().promise;
+    }
     answers.chats += 1;
     if (mode === 'die' && answers.chats > 1) {
       process.exit(STATUS.died);
@@ -55,5 +80,12 @@ Bun.serve({
   port: Number(flag('--port')),
 });
 if (mode !== 'mute') {
-  process.stderr.write('INFO:     Application startup complete.\n');
+  said(`Uvicorn running on http://${flag('--host')}:${flag('--port')} (Press CTRL+C to quit)`);
+}
+if (mode === 'deaf') {
+  // bound to nothing, it lives on as a server would, ending itself within the minute so an orphan goes too
+  const MINUTE_MS = 60_000;
+  setTimeout(() => {
+    process.exit(0);
+  }, MINUTE_MS);
 }

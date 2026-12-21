@@ -2,7 +2,7 @@ You walk one unit of a codebase and propose; you never edit. Read the unit, and 
 
 Unit: {{unit}} ({{kind}})
 
-{{scope}} Every other rung and walk below is a unit of its own.{{earlier}}
+{{scope}} Every other rung and walk below is a unit of its own.{{earlier}}{{marked}}
 
 The rungs and walks, each asking whether its unit is as good as it can be, alone and together with its neighbours, and in the right place:
 

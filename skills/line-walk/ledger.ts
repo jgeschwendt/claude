@@ -1,11 +1,19 @@
-// The ledger under `<Git dir>/line-walk`: one record per (unit, focus) in units/, written beside then renamed so it
-// lands whole, and claims/, the lock that gives each unit one walker in a fleet. A claim is named by the unit's sha256,
-// a record by its key's: the unit alone for the plain walk, so a record written before foci reads as that walk.
+// The ledger under `<Git dir>/line-walk`: one record per (unit, focus) in units/, written beside, flushed to the drive,
+// then renamed so it lands whole, a torn one refused by its path, and claims/, the lock (claim.ts) that gives each unit one walker
+// in a fleet; what a killed run left is swept as it opens (sweep.ts). A claim is named by the unit's sha256, a record
+// by its key's: the unit alone for the plain walk, so a record written before foci reads as that walk.
 import { type Infer, type Schema, enums, int, list, object, optional, parse, string } from 'verax';
+import { held } from './claim';
+import { fullSync } from './libc';
+import { FILES_AT_ONCE, pooled } from './pool';
+import { sweep } from './sweep';
 
 const VERDICTS = ['accept', 'reject'] as const;
 const verdictShape = enums('Verdict', VERDICTS);
+// a duplicate's original: its unit and identity (identityOf), the root of any chain, its verdict and reason copied
+const originalShape = object('Original', { identity: string(), unit: string() });
 const findingShape = object('Finding', {
+  duplicateOf: optional(originalShape),
   line: optional(int()),
   proposal: string(),
   reason: optional(string()),
@@ -34,13 +42,20 @@ const fs = process.getBuiltinModule('node:fs/promises');
 // a unit's judged history keeps its newest 30 findings, the oldest dropped, so its record and every brief stay bounded
 const HISTORY = 30;
 
-const identityOf = ({ line, proposal, reason, rung, verdict, what }: Finding): string =>
-  JSON.stringify([rung, line, what, proposal, verdict, reason]);
+const sha256 = (data: string | Uint8Array): string => {
+  const hasher = new Bun.CryptoHasher('sha256');
+  return hasher.update(data).digest('hex');
+};
+// a finding's identity: the sha256 of what its walker proposed, which no verdict or renumbering changes
+const identityOf = ({ line, proposal, rung, what }: Finding): string =>
+  sha256(JSON.stringify([rung, line, what, proposal]));
 /**
-`findings` each once, the first of equals kept in place
+`findings` each once by identity and verdict, the first of equals kept in place
 */
 const distinct = (findings: readonly Finding[]): Finding[] =>
-  Map.groupBy(findings, identityOf)
+  Map.groupBy(findings, (finding) =>
+    JSON.stringify([identityOf(finding), finding.verdict, finding.reason]),
+  )
     .values()
     .flatMap((equals) => equals.slice(0, 1))
     .toArray();
@@ -70,156 +85,120 @@ const answerShapeOf = (
   });
   return object('Answer', { findings: list(proposalShape), unit: enums('Unit', [unit]) });
 };
-const sha256 = (data: string | Uint8Array): string => {
-  const hasher = new Bun.CryptoHasher('sha256');
-  return hasher.update(data).digest('hex');
-};
+/**
+the file name in units/ of the (unit, focus) record
+*/
+const recordName = ({ focus, unit }: Pick<UnitRecord, 'focus' | 'unit'>): string =>
+  `${sha256(focus === undefined ? unit : `${unit}\0${focus}`)}.json`;
 const recordPath = (state: string, unit: string, focus?: string): string =>
-  `${state}/units/${sha256(focus === undefined ? unit : `${unit}\0${focus}`)}.json`;
+  `${state}/units/${recordName({ focus, unit })}`;
 const claimPath = (state: string, unit: string): string => `${state}/claims/${sha256(unit)}`;
-const isCode = (error: unknown, code: string): boolean =>
-  Error.isError(error) && 'code' in error && error.code === code;
-/**
-`promise`'s value, or `fallback` when it failed with `code`; any other failure stands
-*/
-const unless = async <T>(promise: Promise<T>, code: string, fallback: T): Promise<T> => {
-  try {
-    return await promise;
-  } catch (error) {
-    if (isCode(error, code)) {
-      return fallback;
-    }
-    throw error;
-  }
-};
-/**
-the pid a claim names, empty when nothing claims it
-*/
-const holderOf = async (target: string): Promise<string> =>
-  unless(Bun.file(target).text(), 'ENOENT', '');
 
 /**
-the ledger directory of `gitDirectory`, its two subdirectories made
+the ledger directory of `gitDirectory`, its two subdirectories made and what a killed run left swept (sweep.ts)
 */
 const ledgerOf = async (gitDirectory: string): Promise<string> => {
   const state = `${gitDirectory}/line-walk`;
   await fs.mkdir(`${state}/units`, { recursive: true });
   await fs.mkdir(`${state}/claims`, { recursive: true });
+  await sweep(state);
   return state;
+};
+/**
+the record at `path`, or a throw naming the file: a torn or foreign record refuses every mode until it is removed or
+restored, never skipped, since skipping it would drop its verdicts unsaid
+*/
+const read = async (path: string): Promise<UnitRecord> => {
+  const text = await Bun.file(path).text();
+  try {
+    return parse(JSON.parse(text), recordShape);
+  } catch (error) {
+    throw new Error(`${path} is no whole record; remove or restore it: ${String(error)}`, {
+      cause: error,
+    });
+  }
 };
 const load = async (
   state: string,
   unit: string,
   focus?: string,
 ): Promise<UnitRecord | undefined> => {
-  const file = Bun.file(recordPath(state, unit, focus));
-  return (await file.exists()) ? parse(await file.json(), recordShape) : undefined;
+  const path = recordPath(state, unit, focus);
+  return (await Bun.file(path).exists()) ? read(path) : undefined;
 };
 /**
-every record in the ledger
+the record at `path`, or none when it is gone by the time it is read (a forget or a rival's rename since it was
+listed); any other failure thrown, naming the path
+*/
+const readListed = async (path: string): Promise<UnitRecord[]> => {
+  try {
+    return [await read(path)];
+  } catch (error) {
+    if (Error.isError(error) && 'code' in error && error.code === 'ENOENT') {
+      return [];
+    }
+    throw error;
+  }
+};
+/**
+every record in the ledger, each one listed and still there when read
 */
 const all = async (state: string): Promise<UnitRecord[]> => {
   const glob = new Bun.Glob('*.json');
   const names = await Array.fromAsync(glob.scan({ cwd: `${state}/units` }));
-  return Promise.all(
-    names.map(async (name) => parse(await Bun.file(`${state}/units/${name}`).json(), recordShape)),
+  const records = await pooled(names, FILES_AT_ONCE, async (name) =>
+    readListed(`${state}/units/${name}`),
   );
+  return records.flat();
 };
 /**
-`record` written beside its file, then renamed over it: a reader sees the old record or the new one, never part
+`record` written beside its file and flushed through the drive's cache (F_FULLFSYNC: macOS's fsync stops at the drive),
+then renamed over it and the directory synced: a reader sees the old record or the new one, never part, a power loss
+included; a refused flush is thrown before the rename
 */
 const save = async (state: string, record: UnitRecord): Promise<void> => {
   const target = recordPath(state, record.unit, record.focus);
   const part = `${target}.${process.pid}.part`;
-  await Bun.write(part, `${JSON.stringify(record, undefined, 2)}\n`);
+  {
+    await using handle = await fs.open(part, 'w');
+    await handle.writeFile(`${JSON.stringify(record, undefined, 2)}\n`);
+    fullSync(handle.fd, part);
+  }
   await fs.rename(part, target);
+  await using directory = await fs.open(`${state}/units`, 'r');
+  await directory.sync();
 };
 /**
-the (unit, focus) record removed while no finding of it has a verdict and it carries no history; a judged one stays,
-the history of its verdicts
+the (unit, focus) record removed while no finding of it has a verdict and it carries no history, resolving to the
+open proposals it held, so the caller tells them; a judged one stays, the history of its verdicts
 */
 const forgetOpen = async (
   state: string,
   { focus, unit }: Pick<UnitRecord, 'focus' | 'unit'>,
-): Promise<void> => {
+): Promise<number> => {
   const stored = await load(state, unit, focus);
-  if (stored !== undefined && historyOf([stored]).length === 0) {
-    await fs.rm(recordPath(state, unit, focus), { force: true });
+  if (stored === undefined || historyOf([stored]).length > 0) {
+    return 0;
   }
+  await fs.rm(recordPath(state, unit, focus), { force: true });
+  return stored.findings.length;
 };
 /**
 the highest write count among `records`, 0 for none
 */
 const latestOf = (records: readonly UnitRecord[]): number =>
   Math.max(0, ...records.map(({ written = 0 }) => written));
-const isAlive = (pid: number): boolean => {
-  try {
-    process.kill(pid, 0);
-    return true;
-  } catch (error) {
-    // EPERM: alive, another user's
-    return isCode(error, 'EPERM');
-  }
-};
-const didWriteClaim = async (target: string): Promise<boolean> => {
-  await fs.writeFile(target, String(process.pid), { flag: 'wx' });
-  return true;
-};
-const moveAside = async (target: string, aside: string): Promise<string> => {
-  await fs.rename(target, aside);
-  return Bun.file(aside).text();
-};
 /**
-a claim whose pid `holder` is dead, moved aside by rename so one reaper wins; one that turns out to hold another pid
-(claimed afresh since it was read) is put back
-*/
-const reap = async (target: string, holder: string): Promise<void> => {
-  const aside = `${target}.${process.pid}.reaped`;
-  const moved = await unless(moveAside(target, aside), 'ENOENT', holder);
-  await (moved === holder ? fs.rm(aside, { force: true }) : fs.rename(aside, target));
-};
-/**
-`unit` claimed for this process: true when it is ours, false when a live process holds it. A claim whose pid is dead
-(a killed walker) is taken over.
-*/
-const didClaim = async (state: string, unit: string): Promise<boolean> => {
-  const target = claimPath(state, unit);
-  if (await unless(didWriteClaim(target), 'EEXIST', false)) {
-    return true;
-  }
-  const holder = await holderOf(target);
-  if (holder !== '' && isAlive(Number(holder))) {
-    return false;
-  }
-  await reap(target, holder);
-  return unless(didWriteClaim(target), 'EEXIST', false);
-};
-/**
-the claim removed, only while it is still this process's
-*/
-const release = async (state: string, unit: string): Promise<void> => {
-  const target = claimPath(state, unit);
-  if ((await holderOf(target)) === String(process.pid)) {
-    await fs.rm(target, { force: true });
-  }
-};
-/**
-`body` run under `unit`'s claim, let go after whether it resolved or threw; undefined, `body` never run, while a live
-process holds it
+`body` run under `unit`'s claim (claim.ts), let go after whether it resolved or threw; undefined, `body` never run,
+while a live process holds it
 */
 const claimed = async <T>(
   state: string,
   unit: string,
   body: () => Promise<T>,
 ): Promise<T | undefined> => {
-  if (!(await didClaim(state, unit))) {
-    return undefined;
-  }
-  try {
-    return await body();
-  } finally {
-    await release(state, unit);
-  }
+  const outcome = await held(claimPath(state, unit), body);
+  return 'value' in outcome ? outcome.value : undefined;
 };
 
 export {
@@ -230,9 +209,12 @@ export {
   type Finding,
   forgetOpen,
   historyOf,
+  identityOf,
   latestOf,
   ledgerOf,
   load,
+  readListed,
+  recordName,
   save,
   sha256,
   type UnitRecord,

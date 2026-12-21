@@ -1,13 +1,23 @@
 // local: the pi walker's runtime, pinned in local/ (oMLX by its wheel's URL and uv.lock, pi by package-lock.json, node
 // and uv by mise.toml, the models by roster.json) and installed by install.ts under the state directory, stamped with
-// the pins' digest. A walk run on pi checks the stamp, serves itself its own oMLX (omlx.ts) for its length, and points
-// pi at it through a fresh agent directory: the roster's models at the child's port, the key by environment, the
-// incumbent, the roster's first, as pi's default model.
+// the pins' digest. A walk run on pi checks the stamp, takes the state directory's run lock (one local run at a time),
+// refuses when free memory is short of the incumbent's weights and a margin, serves itself its own oMLX (omlx.ts) for
+// its length, and points pi at it through a fresh agent directory: the roster's models at the child's port, the key by
+// environment, the incumbent, the roster's first, as pi's default model.
 import { type Infer, int, list, object, parse, string } from 'verax';
+import { held } from './claim';
 import type { Context, Io } from './context';
 import { sha256 } from './ledger';
 import { freePort, serve } from './omlx';
 import { type Environment, byCodeUnit } from './units';
+
+const GIB = 1_073_741_824;
+// free memory kept beyond the incumbent's weights before oMLX boots: its KV cache, the walkers and the machine's own
+// work
+const MARGIN_GIB = 4;
+// the vm_stat pages a new process can take without swapping
+const PAGES = ['free', 'inactive', 'speculative'];
+const TAIL = 400;
 
 const modelShape = object('Model', {
   contextWindow: int(),
@@ -124,20 +134,65 @@ const unstampedOf = async ({ skill }: Io, home: string): Promise<string | undefi
 };
 
 /**
-`walk` on pi: refused (1) unless the state directory is stamped with these pins and its oMLX is ready; else walked
-with its own oMLX child and a fresh agent directory, each gone when it ends, and 1 when the child died under it
+the bytes `vm_stat` (read once, from the run's PATH) reports the system could hand a new process now: its free,
+inactive and speculative pages; a report missing any is refused
 */
-const withOmlx = async (
-  context: Context,
-  walk: (context: Context) => Promise<number>,
-): Promise<number> => {
-  const { io } = context;
-  const home = stateOf(io.env);
-  const unstamped = await unstampedOf(io, home);
-  if (unstamped !== undefined) {
-    io.stderr(unstamped);
-    return 1;
+const freeOf = async (environment: Environment): Promise<number> => {
+  const child = Bun.spawn(['vm_stat'], { env: environment, stderr: 'pipe', stdout: 'pipe' });
+  const [stdout, code] = await Promise.all([child.stdout.text(), child.exited]);
+  const page = /page size of (?<bytes>\d+) bytes/u.exec(stdout)?.groups?.['bytes'];
+  const pages = PAGES.map((name) => {
+    const line = new RegExp(`^Pages ${name}:\\s+(\\d+)\\.$`, 'mu');
+    return line.exec(stdout)?.[1];
+  });
+  if (code !== 0 || page === undefined || pages.includes(undefined)) {
+    throw new Error(
+      `vm_stat exited ${code} without its page size and ${PAGES.join(', ')} pages: ${stdout.trim().slice(-TAIL)}`,
+    );
   }
+  return Number(page) * pages.reduce((sum, count) => sum + Number(count), 0);
+};
+/**
+the bytes of `model`'s weights as installed: every file under its link in models/, links followed
+*/
+const sizeOf = async (home: string, { id }: Model): Promise<number> => {
+  const directory = `${home}/models/${id}`;
+  const glob = new Bun.Glob('**/*');
+  const paths = await Array.fromAsync(
+    glob.scan({ cwd: directory, followSymlinks: true, onlyFiles: true }),
+  );
+  return paths.reduce((sum, path) => sum + Bun.file(`${directory}/${path}`).size, 0);
+};
+/**
+why oMLX should not boot: free memory below the incumbent's weights and the margin, so another model, rift's perhaps,
+may hold it; oMLX's own guard counts no other process (--memory-guard-gb is its custom tier)
+*/
+const shortOf = async (
+  environment: Environment,
+  home: string,
+  incumbent: Model,
+): Promise<string | undefined> => {
+  const [free, size] = await Promise.all([freeOf(environment), sizeOf(home, incumbent)]);
+  if (free >= size + MARGIN_GIB * GIB) {
+    return undefined;
+  }
+  const gib = (bytes: number): string => (bytes / GIB).toFixed(1);
+  return `${gib(free)} GiB free, below ${incumbent.id} (${gib(size)} GiB) and a ${MARGIN_GIB} GiB margin: another model may be loaded, rift's perhaps; free it, then walk again`;
+};
+/**
+`why` told, and the refusal's code, 1
+*/
+const refused = ({ stderr }: Io, why: string): number => {
+  stderr(why);
+  return 1;
+};
+type Walk = (context: Context) => Promise<number>;
+/**
+`walk` on pi with its own oMLX child and a fresh agent directory, each gone when it ends: refused (1) when oMLX is not
+ready, and 1 when the child died under it
+*/
+const servedWalk = async (context: Context, walk: Walk, home: string): Promise<number> => {
+  const { io } = context;
   const [roster, key, port] = [
     await rosterOf(io.skill),
     await Bun.file(`${home}/key`).text(),
@@ -145,9 +200,13 @@ const withOmlx = async (
   ];
   await using agent = await agentOf(io.env, roster, port);
   await using served = await serve({ home, io, key: key.trim(), model: roster[0].id, port });
+  // stopped while oMLX booted or warmed: drained, its oMLX stopped as the handle goes, nothing walked
+  if (io.signal?.aborted === true) {
+    io.stdout('stopped before oMLX was ready: nothing walked\n');
+    return 0;
+  }
   if (served.why !== undefined) {
-    io.stderr(served.why);
-    return 1;
+    return refused(io, served.why);
   }
   const environment = {
     ...io.env,
@@ -156,8 +215,36 @@ const withOmlx = async (
     PI_CODING_AGENT_DIR: agent.directory,
     PI_OFFLINE: '1',
   };
-  const code = await walk({ ...context, io: { ...io, env: environment, signal: served.signal } });
-  return served.hasDied() ? 1 : code;
+  const code = await walk({
+    ...context,
+    died: served.died,
+    io: { ...io, env: environment, signal: served.signal },
+  });
+  return served.died.aborted ? 1 : code;
+};
+/**
+`walk` on pi: refused (1) unless the state directory is stamped with these pins, no other pi run holds its run lock
+(one local run at a time, since each boots an oMLX) and free memory holds the incumbent; else served (servedWalk)
+under that lock
+*/
+const withOmlx = async (context: Context, walk: Walk): Promise<number> => {
+  const { io } = context;
+  const home = stateOf(io.env);
+  const unstamped = await unstampedOf(io, home);
+  if (unstamped !== undefined) {
+    return refused(io, unstamped);
+  }
+  const outcome = await held(`${home}/run.lock`, async () => {
+    const [incumbent] = await rosterOf(io.skill);
+    const short = await shortOf(io.env, home, incumbent);
+    return short === undefined ? servedWalk(context, walk, home) : refused(io, short);
+  });
+  return 'value' in outcome
+    ? outcome.value
+    : refused(
+        io,
+        `another pi run holds ${home}/run.lock (pid ${outcome.holder}); one local run at a time`,
+      );
 };
 
 export { type Roster, hubOf, pinsOf, rosterOf, snapshotOf, stateOf, withOmlx };

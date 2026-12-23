@@ -41,8 +41,7 @@ export const register: Register = (on) => {
   on('tool.call', { tool: 'Bash' }, bash).catch(bashFailed);
   // deny an Edit/Write to a `.yml` path, trail the denial; fail closed too
   on('tool.call', { tool: ['Edit', 'Write'] }, yml).catch(ymlFailed);
-  // each recall the agent pulls → the pane, the result passed on as it came; a pattern, since a tool name the mod's
-  // types have not met yet fails the matcher's type
+  // each recall the agent pulls → the pane, the result passed on as it came; a pattern, since a tool name the mod's types have not met yet fails the matcher's type
   on('tool.call', { tool: /^(?:Bash|mcp__sandman__recall)$/u }, pull).catch(async ($, e, next) =>
     next(e),
   );

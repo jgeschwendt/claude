@@ -187,10 +187,12 @@ const WRAPPERS: Readonly<Record<string, string>> = {
 
 const ALIAS_KEY = /^(?:alias|include(?:if)?)\./iu;
 const ANSI = /\\(?<escape>x[\da-fA-F]{1,2}|u[\da-fA-F]{1,4}|[0-7]{1,3}|.)/gsu;
+const BELL = '\u{7}';
+const ESC = '\u{1B}';
 const ANSI_LETTERS = new Map([
-  ['a', '\u{7}'],
+  ['a', BELL],
   ['b', '\b'],
-  ['e', '\u{1B}'],
+  ['e', ESC],
   ['f', '\f'],
   ['n', '\n'],
   ['r', '\r'],

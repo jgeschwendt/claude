@@ -1,17 +1,18 @@
 // End-to-end checks on a run's pooled fan-outs: its file descriptors stay bounded, walk.ts as a process under
-// launchd's default `maxfiles` soft limit, 256, over a ledger and a tree wider than it; and a failure stops the pool,
-// every failure in flight reported.
+// half of launchd's default `maxfiles` soft limit, over a ledger and a tree wider than it; and a failure stops the pool,
+// every failure in flight reported. And on the suite's own: the rig leaves no scratch behind.
 import { expect, test } from 'bun:test';
 import { ledgerOf } from './ledger';
-import { SKILL, count, invoke, recordFile, rejectionOf, rig } from './rig';
+import { SKILL, count, invoke, recordFile, rejectionOf, rig, scratchDirectory } from './rig';
 
 const ENTRY = `${SKILL}/walk.ts`;
-// launchd's soft maxfiles, what a job it starts inherits ⁅verified 2026-12-21 · launchctl limit maxfiles: 256⁆
-const MAXFILES = 256;
+// half of launchd's soft maxfiles, what a job it starts inherits ⁅verified 2026-12-21 · launchctl limit maxfiles: 256⁆:
+// a run within it is within launchd's, over a ledger and a tree so much smaller to make and walk
+const MAXFILES = 128;
 // past the limit, so a fan-out of one descriptor each exhausts it
-const WIDE = 400;
+const WIDE = 160;
 
-test("a run under launchd's 256 descriptors sweeps 400 leftover claims, forgets 400 gone units, reads their records and sniffs 400 files, each fan-out pooled, never EMFILE", async () => {
+test("a run under half of launchd's 256 descriptors sweeps 160 leftover claims, forgets 160 gone units, reads their records and sniffs 160 files, each fan-out pooled, never EMFILE", async () => {
   // binary, so each is read and none walked
   const files = Object.fromEntries(
     Array.from({ length: WIDE }, (_unused, at) => [`bin/f${at}.png`, `PNG\0${at}`]),
@@ -81,4 +82,39 @@ test('a pooled fan-out that fails takes no item after it, lets those in flight f
   } finally {
     await Bun.$`chmod 755 ${`${state}/units`}`;
   }
+});
+
+// two tests of a suite of its own: a rig stands through its test, a directory it left read-only in it, and is gone by the next
+const SUITE = `import { expect, test } from 'bun:test';
+import { rig } from ${JSON.stringify(`${SKILL}/rig.ts`)};
+const { chmodSync, existsSync } = process.getBuiltinModule('node:fs');
+const made = { root: '' };
+test('stands', async () => {
+  const { repository, root } = await rig({ 'a.ts': '' });
+  made.root = root;
+  chmodSync(repository, 0o555);
+});
+test('gone', () => {
+  expect([made.root === '', existsSync(made.root)]).toEqual([false, false]);
+});
+`;
+
+test("a rig's scratch is removed as its test ends, and what a suite shares as the suite's process does: nothing stays in the temporary directory", async () => {
+  const directory = scratchDirectory();
+  const fs = process.getBuiltinModule('node:fs/promises');
+  await fs.mkdir(`${directory}/tmp`);
+  await Bun.write(`${directory}/suite.test.ts`, SUITE);
+  const suite = Bun.spawn([process.execPath, 'test', '--cwd', directory], {
+    env: { ...Bun.env, TMPDIR: `${directory}/tmp` },
+    stderr: 'pipe',
+    stdout: 'pipe',
+  });
+  // each read to its end, which the suite's reaper holds until it is done
+  const [code, stderr] = await Promise.all([
+    suite.exited,
+    suite.stderr.text(),
+    suite.stdout.text(),
+  ]);
+  expect(stderr).toContain(' 0 fail\n');
+  expect([code, await fs.readdir(`${directory}/tmp`)]).toEqual([0, []]);
 });

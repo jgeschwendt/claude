@@ -1,10 +1,11 @@
 // pass: one pass over the units, digests computed afresh, at most --jobs walkers at once. A (unit, focus) is walked
 // under its unit's claim when its stored digest differs or it erred in an earlier run, never twice a run at one digest
-// whether or not its error left a record, unless its record holds
-// proposals not yet judged, which a re-walk would replace: those wait for their verdicts (or --rewalk-open), counted.
-// The open records of a unit that left the tree are forgotten, said. --forever's deepening walks one focus through the same walkStale. Each walk is
-// briefed with the unit's judged history, which its plain record carries across digests.
+// whether or not its error left a record, unless its record holds proposals not yet judged, which a re-walk would
+// replace: those wait for their verdicts, counted, or for --rewalk-open, whose walk keeps them when it errs. The open
+// records of a unit that left the tree are forgotten, said. --forever's deepening walks one focus through the same
+// walkStale. Each walk is briefed with the unit's judged history, which its plain record carries across digests.
 import type { Context } from './context';
+import { keptOf } from './kept';
 import {
   type Finding,
   type UnitRecord,
@@ -12,14 +13,16 @@ import {
   distinct,
   forgetOpen,
   historyOf,
+  isJudged,
   latestOf,
   load,
   recordName,
   save,
 } from './ledger';
 import { pooled } from './pool';
-import { nameOf, numbered } from './report';
+import { numbered } from './report';
 import { recordsIn } from './seen';
+import { nameOf } from './shown';
 import { type Unit, fociOf, reachOf, unitsOf } from './units';
 import { walkOne } from './walker';
 
@@ -49,18 +52,18 @@ const isFresh = (
 ): boolean =>
   errored.has(keyOf(unit, focus)) || (stored?.digest === unit.digest && stored.error === undefined);
 /**
-whether `stored`, stale at `unit`'s digest, holds a proposal with no verdict yet, which a re-walk would replace: left
-for the judge unless the run walks over them (--rewalk-open)
+the findings of `stored` with no verdict yet
+*/
+const openOf = (stored?: UnitRecord): Finding[] =>
+  (stored?.findings ?? []).filter(({ verdict }) => verdict === undefined);
+/**
+whether `stored`, not fresh (isFresh: at another digest, or erred), holds a proposal with no verdict yet, which a
+re-walk would replace: left for the judge unless the run walks over them (--rewalk-open)
 */
 const isLeftOpen = (
   stored: UnitRecord | undefined,
-  unit: Unit,
   { rewalkOpen }: Pick<Context, 'rewalkOpen'>,
-): boolean =>
-  !rewalkOpen &&
-  stored !== undefined &&
-  stored.digest !== unit.digest &&
-  stored.findings.some(({ verdict }) => verdict === undefined);
+): boolean => !rewalkOpen && openOf(stored).length > 0;
 /**
 how many `outcomes` were attempted, how many of those erred, how many another walker held, how many were left for
 their open proposals, and how many were found fresh only under their claim (a rival walked them meanwhile)
@@ -116,18 +119,21 @@ const recordsOf = async (state: string, unit: Unit): Promise<UnitRecord[]> => {
   return loaded.filter((record) => record !== undefined);
 };
 /**
-what a walk of the unit holding `records` is told it proposed before: its judged history, and for a deepening first
-every finding of its records, open or judged, in --report's numbering
+what a walk of the unit holding `records` is told it proposed before, the oldest first, as a list too long is cut from
+its start (walker.ts): its judged history, then for a deepening every finding of its records, open or judged, in
+--report's numbering, one the history holds too told there alone
 */
 const earlierOf = (records: readonly UnitRecord[], focus?: string): Finding[] => {
-  const history = historyOf(records);
-  const current = focus === undefined ? [] : numbered(records).map(({ finding }) => finding);
-  return distinct([...current, ...history]);
+  const findings = focus === undefined ? [] : numbered(records).map(({ finding }) => finding);
+  const current = distinct(findings);
+  const past = distinct([...current, ...historyOf(records)]).slice(current.length);
+  return [...past, ...current];
 };
 /**
 `record` saved with the unit's judged history carried in its plain record: the plain walk's own, or for a deepening the
-plain record rewritten first, so a kill between the two writes loses no verdict and a rerun carries it again, once;
-each write marked in --forever's kept ledger, so its next read takes it whether or not the watch's event came yet
+plain record rewritten first, so a kill between the two writes loses no verdict and a rerun carries it again, once; in
+the deepening's own when the plain record went meanwhile (a rival's pass forgot it), which the next walk reads as well.
+The walk's record is marked in --forever's kept ledger, so its next read takes it whether or not the watch's event came yet; the plain one is not: only its history changed, which a round reads there but to forget, and that reads the file again
 */
 const saveCarried = async (
   { seen, state }: Pick<Context, 'seen' | 'state'>,
@@ -137,11 +143,11 @@ const saveCarried = async (
   const history = historyOf(records);
   const carried = { history: history.length === 0 ? undefined : history };
   const plain = records.find(({ focus }) => focus === undefined);
-  if (plain !== undefined && record.focus !== undefined) {
+  const isDeepened = plain !== undefined && record.focus !== undefined;
+  if (isDeepened) {
     await save(state, { ...plain, ...carried });
-    seen?.touched.add(recordName(plain));
   }
-  await save(state, record.focus === undefined ? { ...record, ...carried } : record);
+  await save(state, isDeepened ? record : { ...record, ...carried });
   seen?.touched.add(recordName(record));
 };
 /**
@@ -157,7 +163,7 @@ const skippedOf = (
   if (isFresh(stored, unit, context)) {
     return 'skipped';
   }
-  if (isLeftOpen(stored, unit, context)) {
+  if (isLeftOpen(stored, context)) {
     return 'open';
   }
   if (bound?.isEnded() === true || io.signal?.aborted === true) {
@@ -182,7 +188,8 @@ const walkClaimed = async (unit: Unit, context: Context, focus?: string): Promis
   if ('stopped' in walked) {
     return 'stopped';
   }
-  const head = { digest: unit.digest, findings: [], focus, unit: unit.unit };
+  // a walk that erred answered nothing, so the open proposals it was to walk over stay; an answer's findings replace them
+  const head = { digest: unit.digest, findings: openOf(stored), focus, unit: unit.unit };
   await saveCarried(context, records, { ...head, written: nextWrite(writes), ...walked });
   return told(unit, context, { name: focus, walked });
 };
@@ -205,21 +212,36 @@ const walkStale = async (unit: Unit, context: Context, focus?: string): Promise<
   }
 };
 /**
-the open records of units this run's scopes reach that are not `live` (Git lists no such path, nor a path under it,
-and it is no unit of the run) forgotten, each unit's under its claim, and each record's open proposals told, so none
-goes unsaid; a tracked path read as nothing (gone from the worktree a moment, mid-save) is not forgotten
+the records a pass forgets: those of units this run's scopes reach that are not `listed` (Git lists no such path, nor a
+path under it, and it is no walk of the run) and that Git, asked again, holds nowhere else (kept.ts), but a judged one,
+which is kept, so neither claimed nor read again each pass
+*/
+const goneOf = async (
+  listed: ReadonlySet<string>,
+  records: readonly UnitRecord[],
+  context: Omit<Context, 'watchdog'>,
+): Promise<UnitRecord[]> => {
+  const isReached = reachOf(context);
+  const missed = records.filter(
+    (record) => !listed.has(record.unit) && isReached(record.unit) && !isJudged(record),
+  );
+  if (missed.length === 0) {
+    return missed;
+  }
+  const kept = await keptOf(new Set(missed.map(({ unit }) => unit)), context);
+  return missed.filter(({ unit }) => !kept.has(unit));
+};
+/**
+the records goneOf finds forgotten, each unit's under its claim, and each record's open proposals told, so none goes
+unsaid; a tracked path read as nothing (gone from the worktree a moment, mid-save) is not forgotten
 */
 const forgetGone = async (
-  live: ReadonlySet<string>,
+  listed: ReadonlySet<string>,
   records: readonly UnitRecord[],
   context: Context,
 ): Promise<void> => {
   const { io, seen, state } = context;
-  const isReached = reachOf(context);
-  const gone = Map.groupBy(
-    records.filter(({ unit }) => !live.has(unit) && isReached(unit)),
-    ({ unit }) => unit,
-  );
+  const gone = Map.groupBy(await goneOf(listed, records, context), ({ unit }) => unit);
   // --jobs claims at once, each unit's records one at a time, so a wide ledger holds a bounded count of descriptors
   await pooled([...gone], context.jobs, async ([unit, stored]) =>
     claimed(state, unit, async () => {
@@ -238,19 +260,20 @@ const forgetGone = async (
 /**
 one pass: the units walked in order, `jobs` at a time. The ledger is read once (--forever's kept one: seen.ts), the
 write count raised to the highest it holds, and a unit its plain record shows fresh is skipped unclaimed, so a quiet
-pass claims only what changed; one shown stale is read again under its claim, which decides
+pass claims only what changed; one shown stale is read again under its claim, which decides. Beside its tally, whether
+it found no unit at all
 */
-const pass = async (context: Context): Promise<Tally> => {
+const pass = async (context: Context): Promise<Tally & { isEmpty: boolean }> => {
   const { listed, units } = await unitsOf(context);
   const records = await recordsIn(context.state, context.seen);
   context.writes.count = Math.max(context.writes.count, latestOf(records));
-  const named = new Set(units.map(({ unit }) => unit));
-  await forgetGone(named.union(listed), records, context);
+  await forgetGone(listed, records, context);
   const plain = new Map(
     records.filter(({ focus }) => focus === undefined).map((record) => [record.unit, record]),
   );
   const stale = units.filter((unit) => !isFresh(plain.get(unit.unit), unit, context));
-  return tallyOf(await pooled(stale, context.jobs, async (unit) => walkStale(unit, context)));
+  const outcomes = await pooled(stale, context.jobs, async (unit) => walkStale(unit, context));
+  return { ...tallyOf(outcomes), isEmpty: units.length === 0 };
 };
 
-export { type Tally, isFresh, isLeftOpen, pass, tallyOf, walkStale };
+export { type Tally, goneOf, isFresh, isLeftOpen, pass, tallyOf, walkStale };

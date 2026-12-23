@@ -2,7 +2,7 @@
 // the CLI's `run`, and the page's HTTP and WebSocket surface through the hud child at the door: `@jlg/hud`'s own
 // server, as the daemon resolves it.
 import { routes } from '@jlg/hud/protocol';
-import { afterAll, afterEach, expect, setSystemTime, test } from 'bun:test';
+import { afterAll, afterEach, expect, setSystemTime, spyOn, test } from 'bun:test';
 import { unknown as anything, int, list, parse, record, scalar, string } from 'verax';
 import { KINDS, planShape, validate } from './catalog.tsx';
 import { FIX, VERSION, plist, run } from './cli.ts';
@@ -10,7 +10,7 @@ import { lit } from './lit.ts';
 import { speak } from './owner.ts';
 import { serve } from './server.tsx';
 
-const { chmodSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
+const { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
 const { dirname } = process.getBuiltinModule('node:path');
 
@@ -642,8 +642,7 @@ test('open validates, registers and lists; the page renders it; Host and Origin 
   expect(script.headers.get('content-type')).toBe('text/javascript; charset=utf-8');
   const style = await fetch(url.replace('lints-canon', 'style.css'));
   expect(await style.text()).toContain('--glass');
-  // hud checks the browser at the door; behind it the daemon's own port takes its Host alone, and no Origin but
-  // the door's, which hud passes on
+  // hud checks the browser at the door; behind it the daemon's own port takes its Host alone, and no Origin but the door's, which hud passes on
   const evil = json({}, 'http://evil.test');
   const behind = `${inner}/lints-canon`;
   expect(await statusOf(fetch(`${url}/answer`, evil))).toBe(FORBIDDEN);
@@ -873,8 +872,7 @@ test('answers are checked, recorded, waited for once each, and pushed over the s
     'answer',
     { [POSITION]: 2, at: anyString, message: 'both, staged', question: 'land' },
   ]);
-  // a pick-many choice: picks in authored order, and only the option comments he wrote, for options and choices
-  // the question has
+  // a pick-many choice: picks in authored order, and only the option comments he wrote, for options and choices the question has
   await answer({
     notes: { elsewhere: { other: 'y' }, rules: { ascii: ' ', docs: ' later ', zzz: 'x' } },
     picks: { rules: ['ascii', 'numeric'] },
@@ -884,8 +882,7 @@ test('answers are checked, recorded, waited for once each, and pushed over the s
     'answer',
     { notes: { rules: { docs: 'later' } }, picks: { rules: ['numeric', 'ascii'] } },
   ]);
-  // two choices in one answer: each pick-one at most one value, each list in authored order; a choice with nothing
-  // picked is left out, and a note alone is an answer
+  // two choices in one answer: each pick-one at most one value, each list in authored order; a choice with nothing picked is left out, and a note alone is an answer
   const two = answer({
     picks: { keep: ['drop'], where: ['tests', 'canon'] },
     question: 'attribute',
@@ -1137,15 +1134,33 @@ test('state survives a restart, a wait rides through it, and every stop drains o
   expect(readFileSync(`${root}/show.log`, 'utf8')).toMatch(/exit first\n.*start /u);
 });
 
+test('a stop just as hud dies, before its exit is known, still ends the daemon', async () => {
+  const { root, stop } = await boot();
+  const { hud } = fields(await parsed('health'));
+  process.kill(parse(hud, int()), 'SIGKILL');
+  // holds this thread until hud is dead, so the stop below finds it unreaped, its group refusing the signal: EPERM
+  Bun.spawnSync(['/usr/bin/caffeinate', '-w', String(hud)]);
+  await stop('test');
+  expect(readFileSync(`${root}/show.log`, 'utf8')).toMatch(/hud exit 137\n.*exit test\n$/u);
+});
+
+// the event is handed over, as macOS may lose one ⁅measured 2026-12-23 · an eighth of a run's while fseventsd was busy⁆
 test("hud's source changing drains the daemon once the burst settles, and logs the file", async () => {
+  resolved();
   const root = mkdtempSync('/tmp/show-');
-  cpSync(dirname(Bun.resolveSync('@jlg/hud/serve', DIR)), `${root}/hud`, { recursive: true });
-  Object.assign(Bun.env, { SHOW_HUD: `${root}/hud/serve.ts`, XDG_STATE_HOME: root });
+  Object.assign(Bun.env, { XDG_STATE_HOME: root });
+  using watched = spyOn(process.getBuiltinModule('node:fs'), 'watch');
   const daemon = await serve({ port: 0 });
   stops.push(async () => daemon.stop('test'));
-  const text = readFileSync(`${root}/hud/serve.ts`, 'utf8');
-  writeFileSync(`${root}/hud/serve.ts`, text);
-  writeFileSync(`${root}/hud/serve.ts`, text);
+  const made: (readonly unknown[])[] = watched.mock.calls;
+  expect(made).toEqual([
+    [dirname(Bun.resolveSync('@jlg/hud/serve', DIR)), { recursive: true }, expect.any(Function)],
+  ]);
+  const hear = made[0]?.at(-1);
+  if (typeof hear === 'function') {
+    Reflect.apply(hear, undefined, ['change', 'serve.ts']);
+    Reflect.apply(hear, undefined, ['change', 'serve.ts']);
+  }
   const exited = async (): Promise<string> => {
     const log = readFileSync(`${root}/show/show.log`, 'utf8');
     if (/^\S+ exit .*\n$/mu.test(log)) {

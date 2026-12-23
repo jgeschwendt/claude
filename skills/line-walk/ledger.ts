@@ -21,6 +21,8 @@ const findingShape = object('Finding', {
   verdict: optional(verdictShape),
   what: string(),
   why: string(),
+  // in history alone: the write count of the walk that proposed it, its age there; none before it was kept, the oldest
+  written: optional(int()),
 });
 const recordShape = object('Record', {
   digest: string(),
@@ -28,8 +30,7 @@ const recordShape = object('Record', {
   findings: list(findingShape),
   // the rung, walk or `structure` a --forever deepening walked alone; none for the plain walk
   focus: optional(string()),
-  // the plain record's alone: the unit's judged findings carried from its records' earlier digests, so a re-walk is
-  // briefed with them; none before history began, read as empty
+  // the plain record's, or a deepening's whose plain record is gone: the unit's judged findings carried from its records' earlier digests, so a re-walk is briefed with them; none before history began, read as empty
   history: optional(list(findingShape)),
   unit: string(),
   // the ledger's write count when it was walked, its age: none before the count began, the oldest
@@ -60,14 +61,21 @@ const distinct = (findings: readonly Finding[]): Finding[] =>
     .flatMap((equals) => equals.slice(0, 1))
     .toArray();
 /**
-a unit's judged history across its `records`: the plain record's carried history, then every judged finding of each
-record, each once, the newest HISTORY
+a unit's judged history across its `records`: what each carries, then its own judged findings, the oldest walk's
+first by its write count, equal ones in the order given, each once where it is newest, the newest HISTORY
 */
-const historyOf = (records: readonly UnitRecord[]): Finding[] =>
-  distinct([
-    ...records.flatMap(({ history = [] }) => history),
-    ...records.flatMap(({ findings }) => findings.filter(({ verdict }) => verdict !== undefined)),
-  ]).slice(-HISTORY);
+const historyOf = (records: readonly UnitRecord[]): Finding[] => {
+  const judged = records
+    .flatMap(({ findings, history = [], written }) => [
+      ...history,
+      ...Array.from(
+        findings.filter(({ verdict }) => verdict !== undefined),
+        (finding) => ({ ...finding, written }),
+      ),
+    ])
+    .toSorted((left, right) => (left.written ?? 0) - (right.written ?? 0));
+  return distinct(judged.toReversed()).slice(0, HISTORY).toReversed();
+};
 
 /**
 what a walker answers for `unit`: one object, its findings on the unit's own `rungs`, an empty list meaning keep
@@ -169,15 +177,19 @@ const save = async (state: string, record: UnitRecord): Promise<void> => {
   await directory.sync();
 };
 /**
-the (unit, focus) record removed while no finding of it has a verdict and it carries no history, resolving to the
-open proposals it held, so the caller tells them; a judged one stays, the history of its verdicts
+whether `record` outlives its unit, the memory of what was decided: a finding of it has a verdict, or it carries history
+*/
+const isJudged = (record: UnitRecord): boolean => historyOf([record]).length > 0;
+/**
+the (unit, focus) record removed unless it is judged (isJudged), resolving to the open proposals it held, so the
+caller tells them
 */
 const forgetOpen = async (
   state: string,
   { focus, unit }: Pick<UnitRecord, 'focus' | 'unit'>,
 ): Promise<number> => {
   const stored = await load(state, unit, focus);
-  if (stored === undefined || historyOf([stored]).length > 0) {
+  if (stored === undefined || isJudged(stored)) {
     return 0;
   }
   await fs.rm(recordPath(state, unit, focus), { force: true });
@@ -210,6 +222,7 @@ export {
   forgetOpen,
   historyOf,
   identityOf,
+  isJudged,
   latestOf,
   ledgerOf,
   load,

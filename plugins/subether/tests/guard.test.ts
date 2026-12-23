@@ -538,18 +538,21 @@ test('an Edit or Write to a .yml path is denied and marked; .yaml goes on', asyn
   expect(calls).toEqual([expect.objectContaining({ file_path: '/r/ci.yaml' })]);
 });
 
-for (const [name, options, line] of [
-  ['exits non-zero', { exitCode: 1 }, 'sandman mark exited 1: boom'],
-  ['cannot start', { isRefused: true }, expect.stringMatching(/^sandman mark failed: /u)],
-] as const) {
-  test(`a mark that ${name} logs once and still denies`, async ($, on) => {
-    const { logs } = engine(on, options);
-    expect(await bash($, 'git push -f')).toMatchObject({
-      deny: expect.stringContaining('never force-push'),
-    });
-    expect(logs).toEqual([line]);
+test('a mark that exits non-zero logs once and still denies', async ($, on) => {
+  const { logs } = engine(on, { exitCode: 1 });
+  expect(await bash($, 'git push -f')).toMatchObject({
+    deny: expect.stringContaining('never force-push'),
   });
-}
+  expect(logs).toEqual(['sandman mark exited 1: boom']);
+});
+
+test('a mark that cannot start logs once and still denies', async ($, on) => {
+  const { logs } = engine(on, { isRefused: true });
+  expect(await bash($, 'git push -f')).toMatchObject({
+    deny: expect.stringContaining('never force-push'),
+  });
+  expect(logs).toEqual([expect.stringMatching(/^sandman mark failed: /u)]);
+});
 
 /**
 The deny a guard that failed answers, its error's first line inside
@@ -557,18 +560,21 @@ The deny a guard that failed answers, its error's first line inside
 const UNREAD =
   'subether: the guard could not read this call (subether: $.session.id: no session) — it is denied, not run; rephrase the command';
 
-for (const [tool, input] of [
-  ['Bash', { command: 'git stash', tool: 'Bash' }],
-  ['Edit', edit('/r/a.yml')],
-] as const) {
-  test(`a ${tool} guard that throws denies the call and marks one guard line`, async ($, on) => {
-    const { calls, logs, runs } = engine(on, { failures: 1 });
-    expect(await $.tool.call(input)).toEqual({ deny: UNREAD });
-    expect(marks(runs)).toEqual([{ kind: 'guard', rationale: UNREAD, session: 's1', tool }]);
-    expect(calls).toEqual([]);
-    expect(logs).toEqual([]);
-  });
-}
+test('a Bash guard that throws denies the call and marks one guard line', async ($, on) => {
+  const { calls, logs, runs } = engine(on, { failures: 1 });
+  expect(await bash($, 'git stash')).toEqual({ deny: UNREAD });
+  expect(marks(runs)).toEqual([{ kind: 'guard', rationale: UNREAD, session: 's1', tool: 'Bash' }]);
+  expect(calls).toEqual([]);
+  expect(logs).toEqual([]);
+});
+
+test('a Edit guard that throws denies the call and marks one guard line', async ($, on) => {
+  const { calls, logs, runs } = engine(on, { failures: 1 });
+  expect(await $.tool.call(edit('/r/a.yml'))).toEqual({ deny: UNREAD });
+  expect(marks(runs)).toEqual([{ kind: 'guard', rationale: UNREAD, session: 's1', tool: 'Edit' }]);
+  expect(calls).toEqual([]);
+  expect(logs).toEqual([]);
+});
 
 test('a failed guard whose mark fails too still denies, logging once', async ($, on) => {
   const { calls, logs, runs } = engine(on, { failures: 2 });

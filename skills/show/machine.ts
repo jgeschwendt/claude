@@ -148,7 +148,7 @@ const inspect = (spec: Spec, machine: Machine): Found => ({
       to: edge.target.key,
     })),
   ),
-  first: machine.root.initial.target?.[0]?.key ?? '',
+  first: machine.root.initial.target[0]?.key ?? '',
   keys: Object.keys(machine.root.states),
   walk: walkOf(spec, machine),
 });

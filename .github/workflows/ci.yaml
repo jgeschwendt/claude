@@ -13,7 +13,8 @@ permissions:
 # job renames the check and stalls every PR and the merge queue.
 jobs:
   check:
-    runs-on: ubuntu-latest
+    # macOS, as line-walk is: its libc.ts opens libSystem, so on Linux its tests cannot load.
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         # Full history: stele freshness walks verified.sha..HEAD. No step pushes,
@@ -23,12 +24,12 @@ jobs:
           persist-credentials: false
       # The actions' code is pinned by commit (tag in the trailing comment), and mise
       # and stele by sha256: either asset replaced under its tag fails the job. sha256
-      # here is the extracted mise binary's, the bare `mise-v<version>-linux-x64` line
+      # here is the extracted mise binary's, the bare `mise-v<version>-macos-arm64` line
       # of that release's SHASUMS256.txt. The tools `mise install` then fetches for
       # mise.toml carry no hash here (no mise.lock), nor does the claude installer.
       - uses: jdx/mise-action@8418fedb1110381a0d3ba51a7a415d7c1b884550 # v5.2.2
         with:
-          sha256: fe6dd17e68e09682b31d2e7bb7bb755d22636ac1af5d94621e300f2ca9e9fe8a
+          sha256: 9e27709db5eb1e900d83149418d3067309f2a5004d4994d94246ab658ba4a3ce
           version: 2026.10.17
       # The gate's validate and test steps run the claude CLI; neither needs auth. The installer takes
       # the version to install, pinned here; it lands in ~/.local/bin.
@@ -49,9 +50,9 @@ jobs:
       # stele graph gate (check → emit --check). NEVER `stele build` in CI: it is
       # the sole writer of .stele/graph.lock and would launder a stale lock green.
       - run: |
-          curl -fsSLO https://github.com/jgeschwendt/stele/releases/download/v0.4.0/stele-x86_64-linux.tar.gz
-          echo "6cf258ffad3ffababf5ed15e17e56a294a854c5dbb4f96defd311daedfe337e5  stele-x86_64-linux.tar.gz" | sha256sum -c
-          mkdir -p ~/.local/bin && tar -xzf stele-x86_64-linux.tar.gz -C ~/.local/bin stele
+          curl -fsSLO https://github.com/jgeschwendt/stele/releases/download/v0.4.0/stele-aarch64-darwin.tar.gz
+          echo "89b624a32ad69e99b90fdcd455232e9bc87b98c0acb6f52d6b13c9d3f7d9ed1e  stele-aarch64-darwin.tar.gz" | shasum -a 256 -c
+          mkdir -p ~/.local/bin && tar -xzf stele-aarch64-darwin.tar.gz -C ~/.local/bin stele
         working-directory: ${{ runner.temp }}
       - run: ~/.local/bin/stele check
       - run: ~/.local/bin/stele emit --check

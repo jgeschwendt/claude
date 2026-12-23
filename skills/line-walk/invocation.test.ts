@@ -109,8 +109,7 @@ const foreverOf = (random: Random): string[] => {
   const more = Array.from({ length: Math.floor(random() * MORE) }, () => pick(random, BOUNDS));
   return ['repo', '--forever', '--walker=pi', ...more];
 };
-// words drawn whole, a --forever walk's shape, or a --verdict's, which the draw alone seldom reaches: as is, one word
-// redrawn, or one word more
+// words drawn whole, a --forever walk's shape, or a --verdict's, which the draw alone seldom reaches: as is, one word redrawn, or one word more
 const argvOf = (random: Random): string[] => {
   const SHAPES = 3;
   const shape = Math.floor(random() * SHAPES);

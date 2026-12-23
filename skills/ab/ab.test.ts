@@ -145,18 +145,28 @@ test('measures both arms end to end, passes a real cut, isolates and cleans up',
   expect(await Bun.file(`${root}/out/raw/e-B-1.diff`).text()).toContain('+++ b/edited');
   const worktrees = await Bun.$`git -C ${root}/repo/main worktree list`.text();
   expect(worktrees.trim().split('\n')).toHaveLength(WORKTREES);
+});
 
-  // a rerun on the same out, through the entry as run-loaded re-runs it, resumes: only the probes run again
+test('a rerun on the same out resumes, only its probes run again, and refuses a rule changed since', async () => {
+  const root = await rig();
+  const once = { repeats: 1 };
+  const [first] = await ab(root, spec(once));
+  expect(first).toBe(0);
+  const before = await calls(root);
+  // through the entry, as run-loaded re-runs it
   const [again] = await invoke(root, [`${root}/out.json`, `${root}/out`]);
   expect(again).toBe(0);
-  expect(await calls(root)).toHaveLength(RUNS + PROBES + PROBES);
+  expect(await calls(root)).toHaveLength(before.length + PROBES);
   expect(await Bun.file(`${root}/loaded`).text()).toBe(
     '--reason ab: t --for 30 -- ' +
       `${process.execPath} ${ENTRY} ${root}/out.json ${root}/out --loaded\n`,
   );
 
   // the rule is pinned before data
-  const [edited, , error] = await ab(root, spec({ rule: { cut: LOOSER_CUT, kind: 'tokens' } }));
+  const [edited, , error] = await ab(
+    root,
+    spec({ ...once, rule: { cut: LOOSER_CUT, kind: 'tokens' } }),
+  );
   expect(edited).toBe(1);
   expect(error).toContain('differs from the spec pinned');
 });

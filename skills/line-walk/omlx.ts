@@ -7,7 +7,8 @@
 // is TERMed, given the drain, then KILLed.
 import { int, object, parse, string } from 'verax';
 import type { Io } from './context';
-import { follow, killGroup } from './walker';
+import { SYSTEM_PATH } from './tools';
+import { follow, killGroup, readOut } from './walker';
 
 const MS = 1000;
 // a drained oMLX's budget: the driver waits this long before it KILLs the group, the watchdog twice this
@@ -29,8 +30,6 @@ const GUARD = 0.75;
 // bind, so a health asked at it is refused ⁅verified 2026-12-21 · uvicorn 0.56.0 server.py: startup() awaits the
 // lifespan's startup, then create_server, then _log_started_message⁆
 const STARTED = 'Uvicorn running on ';
-// a system PATH, so no shim on the driver's PATH runs under oMLX's own HOME
-const PATH = '/usr/bin:/bin:/usr/sbin:/sbin';
 
 type Asked = { home: string; io: Io; key: string; model: string; port: number };
 type Served = AsyncDisposable & { died: AbortSignal; signal: AbortSignal; why?: string };
@@ -90,15 +89,20 @@ const argvOf = (home: string, port: number): string[] => {
   ];
 };
 /**
-`stream` read to its end into `seen.tail`, its last TAIL characters; `seen.started` resolved at uvicorn's bind line
+`stream` read to its end, or until `cut`, into `seen.tail`, its last TAIL characters; `seen.started` resolved at
+uvicorn's bind line
 */
-const pump = async (stream: ReadableStream<Uint8Array>, seen: Seen): Promise<void> => {
+const pump = async (
+  stream: ReadableStream<Uint8Array>,
+  seen: Seen,
+  cut: AbortSignal,
+): Promise<void> => {
   const onText = (): void => {
     if (seen.tail.includes(STARTED)) {
       seen.started.resolve();
     }
   };
-  await follow(stream, seen, { onText, size: TAIL });
+  await follow(stream, seen, { cut, onText, size: TAIL });
 };
 /**
 once `signal` aborts, now if it has
@@ -209,22 +213,31 @@ const serve = async (asked: Asked): Promise<Served> => {
   const { home, io, key } = asked;
   const child = Bun.spawn(argvOf(home, asked.port), {
     detached: true,
-    env: { HOME: `${home}/home`, OMLX_API_KEY: key, PATH },
+    // the system's PATH, so no shim on the driver's runs under oMLX's own HOME
+    env: { HOME: `${home}/home`, OMLX_API_KEY: key, PATH: SYSTEM_PATH },
     stderr: 'pipe',
     stdin: 'pipe',
     stdout: 'pipe',
   });
   const seen: Seen = { started: Promise.withResolvers(), tail: '' };
-  const drained = Promise.all([pump(child.stdout, seen), pump(child.stderr, seen)]);
-  const [died, stopping] = [new AbortController(), new AbortController()];
+  const [cut, died, stopping] = [
+    new AbortController(),
+    new AbortController(),
+    new AbortController(),
+  ];
+  const reading = Promise.all([
+    pump(child.stdout, seen, cut.signal),
+    pump(child.stderr, seen, cut.signal),
+  ]);
   const signal = AbortSignal.any([died.signal, ...(io.signal === undefined ? [] : [io.signal])]);
-  // the watchdog told the driver's end, the drain given, then the group KILLed and its output read to its end
+  // the watchdog told the driver's end, the drain given, then the group KILLed and its output read out: no longer than
+  // walker.ts's PIPES_MS, so a descendant that left the group holding it never holds the stop
   const stop = async (): Promise<void> => {
     stopping.abort();
     await child.stdin.end();
     await Promise.race([child.exited, abortedOf(AbortSignal.timeout(DRAIN * MS))]);
     killGroup(child.pid);
-    await drained;
+    await readOut(reading, cut);
   };
   // a throw while it readies (a refused health, the warm past its bound) stops it before it is rethrown, so no oMLX
   // outlives a driver that never held its handle; the run's stop is no failure: its why, and the handle stops it

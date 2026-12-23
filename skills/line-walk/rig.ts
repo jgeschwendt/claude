@@ -1,24 +1,50 @@
 // rig: the scratch world walk.test.ts drives the walker in — a scratch HOME with fake.ts as `claude` on its PATH, the pi
-// walker installed in-process from stub tools (mise, uv, npm, node) with fake-omlx.ts as oMLX, a committed repository,
+// walker installed in-process from stub tools (mise, uv, npm, rg, fd) with fake-omlx.ts as oMLX, a committed repository,
 // and the driver run in-process through `run`, its argv and io, so coverage reaches it.
-import { expect } from 'bun:test';
-import { list, object, parse, string } from 'verax';
+import { expect, onTestFinished } from 'bun:test';
+import { int, list, object, parse, string } from 'verax';
+import type { Watch } from './context';
 import { invocationOf } from './invocation';
 import { type UnitRecord, load, sha256 } from './ledger';
 import { rosterOf, snapshotOf } from './local';
 import { run } from './run';
 import { install } from './setup';
+import { bannerOf } from './shown';
 import type { Environment } from './units';
 
 const SKILL = import.meta.dir;
 const FAKE = `${SKILL}/fake.ts`;
 const FAKE_OMLX = `${SKILL}/fake-omlx.ts`;
+// a pi walker's argv before the brief: no session kept, nothing discovered (MCP server, project resource, context file,
+// extension, skill, prompt template), the one extension given confining its four read tools to the repository
+const PI_FLAGS = [
+  '-p',
+  '--no-session',
+  '--no-mcp',
+  '--no-approve',
+  '-nc',
+  '-ne',
+  '-ns',
+  '-np',
+  '-e',
+  `${SKILL}/confine.ts`,
+  '--tools',
+  'read,grep,find,ls',
+];
 const ROSTER = await rosterOf(SKILL);
 // the tools install.ts runs under `mise x -C <local> --`, each a stub: uv installs fake-omlx.ts as the venv's omlx,
-// npm fake.ts as pi's cli.js, node is bun; `$LW_FAIL` names the one to fail
+// npm fake.ts as pi's cli.js; `mise which` names bun as node and the stubs of fd and rg, which find what tools.ts asks
+// for; `$LW_FAIL` names the one to fail
 const STUBS = {
-  mise: 'shift 4\nexec "$@"',
-  node: `exec "${process.execPath}" "$@"`,
+  mise: [
+    'shift 4',
+    '[ "$1" = mise ] || exec "$@"',
+    'case $3 in',
+    `  node) echo "${process.execPath}" ;;`,
+    '  "$LW_FAIL") echo "$LW_STUBS/dumb" ;;',
+    '  *) echo "$LW_STUBS/$3" ;;',
+    'esac',
+  ].join('\n'),
   npm: [
     '[ "$LW_FAIL" != npm ] || { echo "npm: asked to fail" >&2; exit 3; }',
     'cli="$3/node_modules/@earendil-works/pi-coding-agent/dist/bundle"',
@@ -29,10 +55,26 @@ const STUBS = {
     'mkdir -p "$UV_PROJECT_ENVIRONMENT/bin" && cp "$LW_STUBS/omlx" "$UV_PROJECT_ENVIRONMENT/bin/omlx"',
   ].join('\n'),
 };
+const fs = process.getBuiltinModule('node:fs');
+// the one directory holding every scratch of the run
+const RUN = fs.realpathSync(
+  fs.mkdtempSync(`${process.getBuiltinModule('node:os').tmpdir()}/line-walk-rig-`),
+);
+// `$0` removed whole, a directory a test left read-only too
+const REMOVE = 'find "$0" -type d -exec chmod u+rwx {} +; rm -rf "$0"';
+// RUN removed once this process is gone, killed or not: a shell reading its pipe to the end. On its stdout, so whoever reads the run's output to its end finds RUN gone
+const REAPER = Bun.spawn(['/bin/sh', '-c', `trap '' HUP INT TERM; read -r _; ${REMOVE}`, RUN], {
+  detached: true,
+  stderr: 'inherit',
+  stdin: 'pipe',
+  stdout: 'inherit',
+});
+REAPER.unref();
 const callShape = object('call', {
   argv: list(string()),
   cwd: string(),
   environment: list(string()),
+  pid: int(),
 });
 type Stream = {
   text: () => string;
@@ -70,13 +112,9 @@ const stream = (): Stream => {
   };
 };
 /**
-walk.ts's stderr into `to`: each message one `line-walk: ` line
+walk.ts's own stderr, into `to`
 */
-const banner =
-  (to: Stream) =>
-  (text: string): void => {
-    to.write(`line-walk: ${text}\n`);
-  };
+const banner = (to: Stream): ((text: string) => void) => bannerOf('line-walk', to.write);
 
 /**
 the pi walker installed into the rig's state directory, in-process from the stub tools; its code, and what it said
@@ -130,22 +168,27 @@ const takes = async (target: string): Promise<void> => {
   expect(taken.killed).toBe(false);
 };
 /**
-a scratch HOME with the claude and tool stubs on its bin/ and each roster model's snapshot in its hub cache; its root,
-and as `environment` HOME, a PATH finding the stubs and the directories install.ts and a pi run read
+a scratch directory, removed as the calling test ends; what a dying process writes back after goes with RUN
 */
-const scratch = async (): Promise<{
-  environment: Environment & { XDG_STATE_HOME: string };
-  root: string;
-}> => {
-  const fs = process.getBuiltinModule('node:fs');
-  const made = await Bun.$`mktemp -d`.text();
-  const root = fs.realpathSync(made.trim());
+const scratchDirectory = (): string => {
+  const directory = fs.mkdtempSync(`${RUN}/`);
+  onTestFinished(async () => {
+    await Bun.$`/bin/sh -c ${REMOVE} ${directory}`.nothrow().quiet();
+  });
+  return directory;
+};
+// the Git behind Apple's shim, which looks it up the first time in each TMPDIR, so in each rig ⁅measured 2026-12-23 · a rig's first call by the shim 44–53 ms, each after it 10⁆
+const found = await Bun.$`/usr/bin/xcrun -f git`.text();
+const GIT_PATH = found.trim();
+/**
+the claude and tool stubs every rig finds on its PATH, in RUN's bin/: written once a run, as macOS scans a script the first time it runs ⁅measured 2026-12-23 · a rig's first walk 77–97 ms, each after it 27⁆
+*/
+const stubbed = async (): Promise<void> => {
   const stubs = {
     ...Object.fromEntries(
       Object.entries(STUBS).map(([name, body]) => [`bin/${name}`, `#!/bin/sh\n${body}\n`]),
     ),
-    // the fakes run by bun's own shebang: an exec here costs about 2 ms per KiB of argv, and a brief is ~20 KiB, so a
-    // shell or env in between doubles each walk ⁅measured 2026-12-21 · 20 KiB argv: sh then bun 165 ms, bun alone 74⁆
+    // the fakes run by bun's own shebang: an exec here costs about 2 ms per KiB of argv, and a brief is ~20 KiB, so a shell or env in between doubles each walk ⁅measured 2026-12-21 · 20 KiB argv: sh then bun 165 ms, bun alone 74⁆
     'bin/claude': `#!${process.execPath}\nawait import(${JSON.stringify(FAKE)});\n`,
     'bin/vm_stat': [
       '#!/bin/sh',
@@ -157,21 +200,31 @@ const scratch = async (): Promise<{
       '',
     ].join('\n'),
     'stubs/cli.js': `#!${process.execPath}\nawait import(${JSON.stringify(FAKE)});\n`,
+    // as ripgrep under a mise shim that fails: exit 1, nothing on stdout, which pi reads as no match
+    'stubs/dumb': '#!/bin/sh\necho "mise ERROR not trusted" >&2\nexit 1\n',
+    'stubs/fd': '#!/bin/sh\nfor directory; do :; done\necho "$directory/package.json"\n',
     'stubs/omlx': `#!/bin/sh\nexec "${process.execPath}" "${FAKE_OMLX}" "$@"\n`,
+    'stubs/rg': `#!/bin/sh\necho '{"type":"match"}'\n`,
   };
   await Promise.all(
-    Object.entries(stubs).map(async ([name, body]) => Bun.write(`${root}/${name}`, body)),
+    Object.entries(stubs).map(async ([name, body]) => Bun.write(`${RUN}/${name}`, body)),
   );
-  await Bun.$`chmod 755 ${Object.keys(stubs).map((name) => `${root}/${name}`)}`;
-  // a session's plugin directories, which a walker must not inherit; the free pages of 16 KiB the vm_stat stub
-  // reports, a terabyte
+  await Bun.$`chmod 755 ${Object.keys(stubs).map((name) => `${RUN}/${name}`)}`;
+};
+await stubbed();
+/**
+`root` made a scratch HOME with each roster model's snapshot in its hub cache; as an environment, HOME, a PATH finding
+the test's own bin/ there, then the stubs, and the directories install.ts and a pi run read
+*/
+const homeAt = async (root: string): Promise<Environment & { XDG_STATE_HOME: string }> => {
+  // a session's plugin directories, which a walker must not inherit; the free pages of 16 KiB the vm_stat stub reports, a terabyte
   const environment = {
     CLAUDE_CODE_PLUGIN_DIRS: `${root}/plugins`,
     HF_HUB_CACHE: `${root}/hub`,
     HOME: root,
     LW_FREE: '67108864',
-    LW_STUBS: `${root}/stubs`,
-    PATH: `${root}/bin:/usr/bin:/bin`,
+    LW_STUBS: `${RUN}/stubs`,
+    PATH: `${root}/bin:${RUN}/bin:${GIT_PATH.slice(0, GIT_PATH.lastIndexOf('/'))}:/usr/bin:/bin`,
     TMPDIR: `${root}/tmp`,
     USER: 'lw',
     XDG_STATE_HOME: `${root}/state`,
@@ -180,15 +233,15 @@ const scratch = async (): Promise<{
     ...ROSTER.map(async (model) =>
       Bun.write(`${snapshotOf(environment.HF_HUB_CACHE, model)}/config.json`, '{}'),
     ),
-    fs.promises.mkdir(environment.TMPDIR),
+    fs.promises.mkdir(environment.TMPDIR, { recursive: true }),
   ]);
-  return { environment, root };
+  return environment;
 };
 /**
 the state directory of a scratch HOME the pi walker is installed into
 */
 const installedStateOf = async (): Promise<string> => {
-  const { environment } = await scratch();
+  const environment = await homeAt(`${RUN}/installed`);
   const done = await installed(environment);
   if (done.code !== 0) {
     throw new Error(`the rig's install failed: ${done.stderr}`);
@@ -198,27 +251,44 @@ const installedStateOf = async (): Promise<string> => {
 // installed once for the run, which each rig copies: install.ts costs 300 ms a rig, a copy 10 ⁅measured 2026-12-21 ·
 // install 250–310 ms a rig⁆. Its links lead into that HOME, which no test writes.
 const INSTALLED_STATE = await installedStateOf();
+// Git as a rig commits with it
+const GIT = [
+  GIT_PATH,
+  '-c',
+  'maintenance.auto=false',
+  '-c',
+  'user.email=lw@example.invalid',
+  '-c',
+  'user.name=lw',
+];
 /**
-a scratch HOME (scratch) with the pi walker installed under its state directory, and a committed repository at repo/
-holding `files`
+what is staged in `repository` committed
+*/
+const commit = async (repository: string, message: string): Promise<void> => {
+  await Bun.$`${GIT} -C ${repository} commit -q -m ${message}`;
+};
+/**
+each of `paths`, a directory whole, removed from `repository` and its removal committed: gone from the tree for good
+*/
+const removed = async (repository: string, ...paths: readonly string[]): Promise<void> => {
+  await Bun.$`${GIT} -C ${repository} rm -q -r -f ${paths}`;
+  await commit(repository, 'remove');
+};
+/**
+a scratch HOME (homeAt) with the pi walker installed under its state directory, and a committed repository at repo/
+holding `files`, the test's own
 */
 const rig = async (files: Record<string, string | Uint8Array>): Promise<Rig> => {
-  const { environment, root } = await scratch();
+  const root = scratchDirectory();
+  const environment = await homeAt(root);
   await Bun.$`cp -R ${INSTALLED_STATE} ${environment.XDG_STATE_HOME}`;
   const repository = `${root}/repo`;
   await Promise.all(
     Object.entries(files).map(async ([name, body]) => Bun.write(`${repository}/${name}`, body)),
   );
-  const git = [
-    'git',
-    '-c',
-    'user.name=lw',
-    '-c',
-    'user.email=lw@example.invalid',
-    '-C',
-    repository,
-  ];
-  await Bun.$`git init -q ${repository} && ${git} add -A && ${git} commit -q -m seed`;
+  // no template: its sample hooks are copied to no use
+  await Bun.$`${GIT} init -q -b main --template= ${repository} && ${GIT} -C ${repository} add -A`;
+  await commit(repository, 'seed');
   return { env: environment, repository, root, state: `${root}/state/line-walk` };
 };
 /**
@@ -240,9 +310,8 @@ const shortSkill = async (root: string): Promise<string> => {
   await process.getBuiltinModule('node:fs/promises').symlink(`${SKILL}/local`, `${skill}/local`);
   return skill;
 };
-const shortRoot = await Bun.$`mktemp -d`.text();
 // the short ladder `invoke` walks by default, made once for the run
-const SHORT = await shortSkill(shortRoot.trim());
+const SHORT = await shortSkill(RUN);
 /**
 the driver on `argv` in-process under `environment`, its clock read at `now`, on the short ladder (shortSkill) unless
 given a skill: the skill's own ladder walks each scope twenty times, each walk a process, which a test about something
@@ -267,12 +336,69 @@ each call the fake walkers logged under `root`
 */
 const calls = async (
   root: string,
-): Promise<{ argv: string[]; cwd: string; environment: string[] }[]> => {
+): Promise<{ argv: string[]; cwd: string; environment: string[]; pid: number }[]> => {
   const text = await Bun.file(`${root}/calls`).text();
   return text
     .trim()
     .split('\n')
     .map((line) => parse(JSON.parse(line), callShape));
+};
+/**
+the lines a fake logs to `file` from now on, as they come: through a FIFO its log (fake-log.ts) writes to as well, never
+a file event, which macOS delivers seconds late while its fseventsd is busy, and never in a new watch's first
+milliseconds ⁅measured 2026-12-23⁆
+*/
+const toldOf = async (file: string): Promise<Stream> => {
+  const told = `${file}.told`;
+  await Bun.$`rm -f ${told} && mkfifo ${told}`;
+  // opened to write as well, so it never reads an end between two lines
+  const reader = Bun.spawn(['/bin/sh', '-c', 'exec /bin/cat <> "$0"', told], { stdout: 'pipe' });
+  onTestFinished(() => {
+    reader.kill();
+  });
+  const lines = stream();
+  const decoder = new TextDecoder();
+  void reader.stdout.pipeTo(
+    new WritableStream({
+      write: (chunk): void => {
+        lines.write(decoder.decode(chunk, { stream: true }));
+      },
+    }),
+  );
+  return lines;
+};
+/**
+the disk's file events as a test tells them, in the OS's place: `watch` for a run's io, and `tell`, what changed at each
+path, at once and in that order, to every watch the OS would tell, one not recursive hearing only what lies directly in
+its directory; a throw when none hears it
+*/
+const teller = (): { tell: (...paths: readonly string[]) => void; watch: Watch } => {
+  const watches = new Map<symbol, (path: string) => boolean>();
+  return {
+    tell: (...paths) => {
+      for (const path of paths) {
+        const heard = watches.values().map((hear) => hear(path));
+        // every watch told, in the order made
+        if (!heard.toArray().includes(true)) {
+          throw new Error(`no watch hears ${path}`);
+        }
+      }
+    },
+    watch: (directory, { onEvent, recursive }) => {
+      const key = Symbol(directory);
+      watches.set(key, (path) => {
+        const name = path.slice(directory.length + 1);
+        const isHeard = path.startsWith(`${directory}/`) && (recursive || !name.includes('/'));
+        if (isHeard) {
+          onEvent(name);
+        }
+        return isHeard;
+      });
+      return () => {
+        watches.delete(key);
+      };
+    },
+  };
 };
 const recordFile = (repository: string, unit: string): Bun.BunFile =>
   Bun.file(`${repository}/.git/line-walk/units/${sha256(unit)}.json`);
@@ -283,6 +409,13 @@ const claimsIn = async (repository: string): Promise<string[]> => {
   return Array.fromAsync(glob.scan({ cwd: `${repository}/.git/line-walk/claims` }));
 };
 const count = (text: string, part: string): number => text.split(part).length - 1;
+/**
+the pids of the run watchdogs (walker.ts) this process leads: its shells running the watchdog's script
+*/
+const watchdogs = (): number[] => {
+  const argv = ['pgrep', '-P', String(process.pid), '-f', "trap '' HUP INT TERM; groups="];
+  return Bun.spawnSync(argv).stdout.toString().split('\n').filter(Boolean).map(Number);
+};
 // a walk's --jobs as `flags` resolve it, or why they are refused
 const jobsOf = (...flags: readonly string[]): number | string => {
   const invocation = invocationOf(['repo', ...flags]);
@@ -293,12 +426,15 @@ const jobsOf = (...flags: readonly string[]): number | string => {
 };
 
 export {
+  GIT,
+  PI_FLAGS,
   ROSTER,
   type Run,
   SKILL,
   banner,
   calls,
   claimsIn,
+  commit,
   count,
   holding,
   installed,
@@ -307,8 +443,13 @@ export {
   recordFile,
   recordOf,
   rejectionOf,
+  removed,
   rig,
+  scratchDirectory,
   shortSkill,
   stream,
   takes,
+  teller,
+  toldOf,
+  watchdogs,
 };

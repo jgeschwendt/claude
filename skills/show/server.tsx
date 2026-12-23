@@ -45,10 +45,12 @@ import {
 import { entryShape, statusShape, threadShape } from './shapes.ts';
 import { UI, catalogOf } from './ui.ts';
 
+const fs = process.getBuiltinModule('node:fs');
 const {
   appendFileSync,
   chmodSync,
   closeSync,
+  existsSync,
   ftruncateSync,
   mkdirSync,
   openSync,
@@ -56,10 +58,9 @@ const {
   renameSync,
   rmSync,
   statSync,
-  watch,
   writeFileSync,
   writeSync,
-} = process.getBuiltinModule('node:fs');
+} = fs;
 const { dirname } = process.getBuiltinModule('node:path');
 
 /**
@@ -308,7 +309,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     gone: boolean;
     hud?: number;
     settle?: Timer;
-    source?: ReturnType<typeof watch>;
+    source?: ReturnType<typeof fs.watch>;
     stage: string;
     synced: Promise<void>;
     tcp?: Bun.Server<string>;
@@ -892,8 +893,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   talk.events = eventsOf(`${root}/${UI}`);
   const logs = Array.from(live.build.logs, String);
   must(live.build.success, 'build', logs.join('\n'));
-  // hud checks the browser's Host and Origin at its door; behind it, this port takes hud's relay alone: its own Host,
-  // and no Origin but the door's
+  // hud checks the browser's Host and Origin at its door; behind it, this port takes hud's relay alone: its own Host, and no Origin but the door's
   const tcp = Bun.serve<string>({
     fetch: async (request, server) => {
       const door = live.url.slice(0, -1);
@@ -980,7 +980,14 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     // settled, not awaited: a read of a hud that died has failed
     await Promise.allSettled([live.synced]);
     if (!live.gone) {
-      process.kill(-hud.pid, 'SIGTERM');
+      try {
+        process.kill(-hud.pid, 'SIGTERM');
+      } catch {
+        // a hud dead but not yet known to be leaves a group that refuses the kill, EPERM until it is reaped and ESRCH
+        // after ⁅measured 2026-12-23 · 20 of 20 on macOS⁆. Told alone, a dead one is a no-op, and a refusal by a live
+        // one still throws
+        hud.kill('SIGTERM');
+      }
     }
     await ended;
   }
@@ -1013,6 +1020,19 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   for (const [event, listener] of listeners) {
     process.on(event, listener);
   }
+  // hud's source changing on disk (its checkout moved) ends the daemon once the burst settles, drained and exit 0:
+  // launchd's KeepAlive boots it on the new code, and a daemon started by hand just ends rather than serve stale code.
+  // Watched from before hud's boot, never as the last step before ready: macOS delivers nothing written in a new watch's
+  // first milliseconds, so a change right after ready went unheard ⁅measured 2026-12-23 · a write right after fs.watch
+  // returned never heard in 29 of 60 processes at load 30, one 200 ms after in 30 of 30⁆. A hud not there fails below
+  if (existsSync(hudPath())) {
+    live.source = fs.watch(dirname(hudPath()), { recursive: true }, (_event, file) => {
+      clearTimeout(live.settle);
+      live.settle = setTimeout(() => {
+        void stop(`hud changed ${file}`);
+      }, CHANGE_MS);
+    });
+  }
   // hud's one line on stdout opens with the URL it serves; a hud that ends without it never started
   const reader = hud.stdout.getReader();
   const { value } = await reader.read();
@@ -1041,14 +1061,6 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     process.exitCode = 1;
     await stop('hud');
   })();
-  // hud's source changing on disk (its checkout moved) ends the daemon once the burst settles, drained and exit 0:
-  // launchd's KeepAlive boots it on the new code, and a daemon started by hand just ends rather than serve stale code
-  live.source = watch(dirname(hudPath()), { recursive: true }, (_event, file) => {
-    clearTimeout(live.settle);
-    live.settle = setTimeout(() => {
-      void stop(`hud changed ${file}`);
-    }, CHANGE_MS);
-  });
   live.stage = 'ready';
   log(`ready ${live.url} hud ${hud.pid} behind ${inner}`);
   return { inner, stop, url: live.url };

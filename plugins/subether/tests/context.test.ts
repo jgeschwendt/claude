@@ -167,38 +167,49 @@ test('a seed past the cap is cut at its last line break, named, and logged; with
   expect(logs[0]).toBe(reason);
 });
 
-for (const [name, options, line] of [
-  ['a non-zero exit', { exitCode: 2 }, 'Error: exited 2: recall: scorer="pplx" ms=1958'],
-  ['a run that rejects', { isThrown: true }, 'HooksError: subether: $.process.run: timed out'],
-] as const) {
-  test(`a seed lost to ${name} is never silent: a note in its place, a guard line in the ledger, one log line, its error recorded; not retried`, async ($, on) => {
-    const { logs, prompts, recalls, runs } = engine(on, options);
-    await submit($);
-    await submit($);
-    expect([logs, prompts.map(({ context }) => context), runs.slice(1)]).toEqual([
-      [`context: sandman recall: ${line}`],
+/**
+Two prompts over a seed lost for the reason `line`: one note, one guard line, one log line, one recorded error
+*/
+const expectLost = async (
+  $: Engine,
+  { logs, prompts, recalls, runs }: ReturnType<typeof engine>,
+  line: string,
+): Promise<void> => {
+  await submit($);
+  await submit($);
+  expect([logs, prompts.map(({ context }) => context), runs.slice(1)]).toEqual([
+    [`context: sandman recall: ${line}`],
+    [
       [
-        [
-          `sandman's memory seed failed (${line}): nothing from earlier sessions is attached. Pull it yourself: \`sandman recall --session s1 --cue "<what you are about to do>"\`.`,
-        ],
-        undefined,
+        `sandman's memory seed failed (${line}): nothing from earlier sessions is attached. Pull it yourself: \`sandman recall --session s1 --cue "<what you are about to do>"\`.`,
       ],
-      [
-        {
-          argv: ['/home/test/.local/bin/sandman', 'mark'],
-          stdin: JSON.stringify({
-            kind: 'guard',
-            rationale: `seed lost: ${line}`,
-            session: 's1',
-            tool: 'sandman recall',
-          }),
-          timeoutMs: TIMEOUT,
-        },
-      ],
-    ]);
-    expect(recalls()).toEqual([{ at: NOW, error: line, session: 's1', text: '', who: 'seed' }]);
-  });
-}
+      undefined,
+    ],
+    [
+      {
+        argv: ['/home/test/.local/bin/sandman', 'mark'],
+        stdin: JSON.stringify({
+          kind: 'guard',
+          rationale: `seed lost: ${line}`,
+          session: 's1',
+          tool: 'sandman recall',
+        }),
+        timeoutMs: TIMEOUT,
+      },
+    ],
+  ]);
+  expect(recalls()).toEqual([{ at: NOW, error: line, session: 's1', text: '', who: 'seed' }]);
+};
+
+test('a seed lost to a non-zero exit is never silent: a note in its place, a guard line in the ledger, one log line, its error recorded; not retried', async ($, on) => {
+  const world = engine(on, { exitCode: 2 });
+  await expectLost($, world, 'Error: exited 2: recall: scorer="pplx" ms=1958');
+});
+
+test('a seed lost to a run that rejects is never silent: a note in its place, a guard line in the ledger, one log line, its error recorded; not retried', async ($, on) => {
+  const world = engine(on, { isThrown: true });
+  await expectLost($, world, 'HooksError: subether: $.process.run: timed out');
+});
 
 test('a pull the agent ran, by Bash or MCP, is kept once its result has a recall header; another Bash call, or a denied one, is not', async ($, on) => {
   const { recalls } = engine(on);

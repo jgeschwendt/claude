@@ -189,8 +189,7 @@ macos(
   TIMEOUT_MS,
 );
 
-// The holder exits 0 and removes its socket when its child exits and on SIGHUP, SIGINT, SIGTERM; the socket a killed
-// holder leaves is replaced. A screen with no cursor row selects nothing.
+// The holder exits 0 and removes its socket when its child exits and on SIGHUP, SIGINT, SIGTERM; the socket a killed holder leaves is replaced. A screen with no cursor row selects nothing.
 macos(
   'cleans up after the child, a signal and a killed holder',
   async () => {

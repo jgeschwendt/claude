@@ -1,8 +1,8 @@
-// End-to-end checks on --verdict naming a unit as --report printed it, the driver in-process through `run` on the
-// rig's fake walkers.
+// End-to-end checks on proposals awaiting their verdicts and --verdict naming a unit as --report printed it, the driver
+// in-process through `run` on the rig's fake walkers.
 import { expect, test } from 'bun:test';
-import { type Finding, type UnitRecord, identityOf, ledgerOf, load, save } from './ledger';
-import { invoke, rig } from './rig';
+import { type Finding, type UnitRecord, identityOf, ledgerOf, load, save, sha256 } from './ledger';
+import { invoke, recordOf, rig } from './rig';
 import type { Environment } from './units';
 
 test("--verdict takes a unit by the escaped name --report printed, a duplicate's original too, and a raw name as is", async () => {
@@ -39,6 +39,37 @@ test("--verdict takes a unit by the escaped name --report printed, a duplicate's
     [0, '', `${printed} #2 accept · duplicate of ${printed} #1: r\n`],
     [0, '', `${JSON.stringify(quoted)} #1 reject\n`],
   ]);
+});
+
+test("a walk that errs under --rewalk-open keeps the open proposals it was to walk over: reported still, and left for their verdicts by the next run; a judged one stays the history's", async () => {
+  const { env, repository, root } = await rig({ 'finding.ts': 'a\nb\nc\n' });
+  const argv = [repository, 'finding.ts', '--jobs', '1'];
+  await invoke(env, argv);
+  const before = await recordOf(repository, 'finding.ts');
+  const [first, ...open] = before?.findings ?? [];
+  const line = `1@${first === undefined ? '' : identityOf(first)}`;
+  await invoke(env, [repository, '--verdict', 'finding.ts', line, 'reject', 'moot']);
+  await Bun.write(`${repository}/finding.ts`, 'changed\n');
+  // a walker out of its limit, whatever the unit
+  await Bun.write(`${root}/bin/claude`, '#!/bin/sh\necho "usage limit reached" >&2\nexit 1\n');
+  await Bun.$`chmod 755 ${root}/bin/claude`;
+  const failed = await invoke(env, [...argv, '--rewalk-open']);
+  expect(failed.code).toBe(1);
+  expect(failed.stderr).toContain('finding.ts: claude exited 1: usage limit reached\n');
+  const after = await recordOf(repository, 'finding.ts');
+  expect(after).toMatchObject({
+    digest: sha256('changed\n'),
+    error: 'claude exited 1: usage limit reached',
+    history: [{ reason: 'moot', verdict: 'reject' }],
+  });
+  expect([open.length, after?.findings]).toEqual([2, open]);
+  const report = await invoke(env, [repository, '--report']);
+  expect(report.stdout).toStartWith('proposals 3 · 2 units\n');
+  // the unit and the stack walk, erred and open: never walked over without the flag
+  const next = await invoke(env, argv);
+  expect(next.stdout).toBe(
+    'fixed point after 1 pass: 0 walked, 2 awaiting verdicts (--rewalk-open), 0 errors\n',
+  );
 });
 
 // a `finding` file's walks as fake.ts answers them and a --forever deepening left them: its plain record (its first

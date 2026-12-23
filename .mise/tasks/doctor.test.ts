@@ -1,5 +1,4 @@
-// End-to-end checks on the doctor task, copied with link into a scratch Git checkout whose items link into a scratch
-// home, run against a scratch config, a stand-in claude and a local server answering the latest version.
+// End-to-end checks on the doctor task, copied with link into a scratch Git checkout whose items link into a scratch home, run against a scratch config, a stand-in claude and a local server answering the latest version.
 import { afterAll, expect, test } from 'bun:test';
 
 const BIG_CHARS = 30_000;
@@ -119,9 +118,7 @@ A SKILL.md whose frontmatter is whole
 */
 const named = (name: string): string => skill(`---\nname: ${name}\ndescription: d\n---`);
 
-// A linked home with every check passing, the inputs found from HOME: unused items and a version behind are reported
-// without failing; a path-scoped rule is not counted, an old transcript's calls, malformed lines and a skill directory
-// without SKILL.md are ignored, and a second run prints the same lines.
+// A linked home with every check passing, the inputs found from HOME: unused items and a version behind are reported without failing; a path-scoped rule is not counted, an old transcript's calls, malformed lines and a skill directory without SKILL.md are ignored, and a second run prints the same lines.
 test('passes a healthy setup, reporting what is unused', async () => {
   const { checkout, doctor, home, link } = await rig(
     {
@@ -215,8 +212,7 @@ test('passes a healthy setup, reporting what is unused', async () => {
   expect(await doctor('2.2.0')).toBe(expected);
 });
 
-// Every broken branch at once, the inputs named by CLAUDE_HOME, CLAUDE_JSON and CLAUDE_BIN: settings that fail to
-// parse are named by position alone and skip the plugin check; a missing claude makes the version unknown, a note.
+// Every broken branch at once, the inputs named by CLAUDE_HOME, CLAUDE_JSON and CLAUDE_BIN: settings that fail to parse are named by position alone and skip the plugin check; a missing claude makes the version unknown, a note.
 test('reports what is broken', async () => {
   const { checkout, doctor, home, link, root } = await rig(
     {
@@ -299,8 +295,7 @@ test('reports what is broken', async () => {
   expect(result).not.toContain('secret');
 });
 
-// An unlinked, empty home and a config that does not parse: every check reading the config is skipped, the version
-// matches its +build, and nothing of the config is printed.
+// An unlinked, empty home and a config that does not parse: every check reading the config is skipped, the version matches its +build, and nothing of the config is printed.
 test('skips what an unparseable config feeds', async () => {
   const { doctor } = await rig({ 'user/settings.json': '{}' }, '{"token": "sk-secret",}');
   const result = await doctor('2.1.0+build.7');

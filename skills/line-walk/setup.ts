@@ -1,11 +1,16 @@
 // install(io): the pi walker's runtime from local/'s pins into the state directory (local.ts), safe to rerun and to
-// kill, each write landing whole: oMLX's venv synced from uv.lock, pi from package-lock.json into a directory renamed
-// into place, bin/ linking node, pi and omlx, models/ linking each roster model's Hugging Face snapshot and nothing
-// else, the key made once (0600), oMLX's settings (no CORS origin; an idle model unloaded), and last the stamp, so a
-// half-done install is never read as current. Each tool runs under local/'s mise.toml: node and uv are the pinned ones.
+// kill, each write landing whole, under the run lock, so no pi run stands on what it replaces: oMLX's venv synced from
+// uv.lock, pi from package-lock.json into a directory renamed into place, bin/ linking node, pi and omlx and holding
+// ripgrep and fd, which must answer (tools.ts), models/ linking each roster model's Hugging Face snapshot and nothing
+// else, the key made once (0600), oMLX's settings (no CORS origin; an idle model unloaded), then the stamp, so a
+// half-done install is never read as current, and last each venv and pi of other pins removed. Each tool runs under
+// local/'s mise.toml: the pinned ones.
 import { boolean, list, object, parse, record, string, unknown } from 'verax';
 import type { Io } from './context';
-import { type Roster, hubOf, pinsOf, rosterOf, snapshotOf, stateOf } from './local';
+import { sha256 } from './ledger';
+import { type Roster, alone, hubOf, pinsOf, rosterOf, snapshotOf, stateOf } from './local';
+import { nameOf } from './shown';
+import { failingOf } from './tools';
 
 const MS = 1000;
 // a tool's bound: a cold `uv sync` or `npm ci`
@@ -31,7 +36,10 @@ const packageShape = object('Package', {
 });
 const settingsShape = record(unknown());
 
-type Versions = { omlx: string; pi: string };
+// how much of the lock's digest names pi's directory
+const KEY_SHOWN = 12;
+// `tree` names pi's directory: its version and its lock's digest, since a lock can move under one version
+type Versions = { omlx: string; pi: string; tree: string };
 
 /**
 `argv` run under local/'s mise.toml with `extra` in its environment: its stdout, or a throw naming it and its stderr
@@ -59,41 +67,44 @@ const tool = async (
   return stdout;
 };
 /**
-`path` pointed at `target` by a link made beside it and renamed over it
+`path` made by `make` beside it and renamed over it, the part a killed install left replaced
 */
-const link = async (target: string, path: string): Promise<void> => {
-  const part = `${path}.${process.pid}.part`;
+const place = async (path: string, make: (part: string) => Promise<void>): Promise<void> => {
+  const part = `${path}.part`;
   await fs.rm(part, { force: true });
-  await fs.symlink(target, part);
+  await make(part);
   await fs.rename(part, path);
 };
 /**
-`body` written to `path`, mode 0600, beside it and renamed over it
+`path` a link to `target`
 */
-const write = async (path: string, body: string): Promise<void> => {
-  const part = `${path}.${process.pid}.part`;
-  await fs.rm(part, { force: true });
-  await fs.writeFile(part, body, { flag: 'wx', mode: PRIVATE });
-  await fs.rename(part, path);
-};
+const link = async (target: string, path: string): Promise<void> =>
+  place(path, async (part) => fs.symlink(target, part));
 /**
-the pinned oMLX and pi versions, each naming its directory
+`path` holding `body`, mode 0600
+*/
+const write = async (path: string, body: string): Promise<void> =>
+  place(path, async (part) => fs.writeFile(part, body, { flag: 'wx', mode: PRIVATE }));
+/**
+the pinned oMLX and pi versions, and pi's directory
 */
 const versionsOf = async (skill: string): Promise<Versions> => {
   const pyproject = await Bun.file(`${skill}/local/omlx/pyproject.toml`).text();
   const pi: unknown = await Bun.file(`${skill}/local/pi/package.json`).json();
   const { dependencies } = parse(pi, packageShape);
+  const version = dependencies[PI] ?? '';
+  const lock = sha256(await Bun.file(`${skill}/local/pi/package-lock.json`).bytes());
   return {
     omlx: parse(Bun.TOML.parse(pyproject), pyprojectShape).project.version,
-    pi: dependencies[PI] ?? '',
+    pi: version,
+    tree: `${version}-${lock.slice(0, KEY_SHOWN)}`,
   };
 };
 /**
-pi at its pinned version: built beside its directory by `npm ci`, then renamed into place, so a directory there is
-whole
+pi at its pinned version and lock: built beside its `directory` by `npm ci`, then renamed into place, so a directory
+there is whole
 */
-const installPi = async (io: Io, home: string, version: string): Promise<void> => {
-  const directory = `${home}/pi/${version}`;
+const installPi = async (io: Io, directory: string): Promise<void> => {
   if (await fs.exists(directory)) {
     return;
   }
@@ -109,15 +120,23 @@ const installPi = async (io: Io, home: string, version: string): Promise<void> =
   await fs.rename(part, directory);
 };
 /**
+everything in `directory` but `names` removed, a link itself and never what it leads to
+*/
+const keepOnly = async (directory: string, names: readonly string[]): Promise<void> => {
+  const held = await fs.readdir(directory);
+  await Promise.all(
+    held
+      .filter((name) => !names.includes(name))
+      .map(async (name) => fs.rm(`${directory}/${name}`, { force: true, recursive: true })),
+  );
+};
+/**
 models/ holding a link to each roster model's snapshot, under its id, and nothing else
 */
 const linkModels = async (home: string, hub: string, roster: Roster): Promise<void> => {
-  const ids = new Set(roster.map(({ id }) => id));
-  const held = await fs.readdir(`${home}/models`);
-  await Promise.all(
-    held
-      .filter((name) => !ids.has(name))
-      .map(async (name) => fs.rm(`${home}/models/${name}`, { force: true })),
+  await keepOnly(
+    `${home}/models`,
+    roster.map(({ id }) => id),
   );
   await Promise.all(
     roster.map(async (model) => link(snapshotOf(hub, model), `${home}/models/${model.id}`)),
@@ -150,9 +169,17 @@ const configure = async (home: string): Promise<void> => {
   await write(`${home}/base/settings.json`, `${JSON.stringify(settings, undefined, 2)}\n`);
 };
 /**
-oMLX, pi, the launchers in bin/ and the models, each from its pin
+the binary mise runs as `name`, by its real path, never a shim
 */
-const installTools = async (io: Io, home: string, { omlx, pi }: Versions): Promise<void> => {
+const binaryOf = async (io: Io, name: string): Promise<string> => {
+  const path = await tool(io, ['mise', 'which', name]);
+  return path.trim();
+};
+/**
+oMLX, pi and the launchers in bin/, each from its pin. ripgrep and fd are copied, not linked: one mise pruned mid-run would fail pi's searches and no walk, where a missing node fails every walk
+*/
+const installTools = async (io: Io, home: string, { omlx, tree }: Versions): Promise<void> => {
+  const pi = `${home}/pi/${tree}`;
   const venv = `${home}/venv/${omlx}`;
   const project = `${io.skill}/local/omlx`;
   await tool(
@@ -162,17 +189,24 @@ const installTools = async (io: Io, home: string, { omlx, pi }: Versions): Promi
       UV_PROJECT_ENVIRONMENT: venv,
     },
   );
-  await installPi(io, home, pi);
-  const node = await tool(io, ['node', '-p', 'process.execPath']);
+  await installPi(io, pi);
   await Promise.all([
-    link(node.trim(), `${home}/bin/node`),
-    link(`${home}/pi/${pi}/node_modules/${PI}/dist/bundle/cli.js`, `${home}/bin/pi`),
+    link(await binaryOf(io, 'node'), `${home}/bin/node`),
+    link(`${pi}/node_modules/${PI}/dist/bundle/cli.js`, `${home}/bin/pi`),
     link(`${venv}/bin/omlx`, `${home}/bin/omlx`),
+    ...['fd', 'rg'].map(async (name) => {
+      const binary = await binaryOf(io, name);
+      return place(`${home}/bin/${name}`, async (part) => fs.copyFile(binary, part));
+    }),
   ]);
+  const failing = await failingOf({ cwd: home, skill: io.skill }, home);
+  if (failing !== undefined) {
+    throw new Error(failing);
+  }
 };
 
 /**
-the runtime installed, 0; 1 when a roster model has no snapshot to link, naming the download
+the runtime installed, 0; 1 when a roster model has no snapshot to link, naming the download, or while a pi run or another install holds the run lock
 */
 const install = async (io: Io): Promise<number> => {
   const [home, hub, roster, versions] = [
@@ -196,14 +230,22 @@ const install = async (io: Io): Promise<number> => {
   await Promise.all(
     directories.map(async (name) => fs.mkdir(`${home}/${name}`, { recursive: true })),
   );
-  await installTools(io, home, versions);
-  await Promise.all([linkModels(home, hub, roster), makeKey(home), configure(home)]);
-  await write(`${home}/pins`, await pinsOf(io.skill));
-  const models = roster.map(({ id, revision }) => `${id} @ ${revision}`).join(', ');
-  io.stdout(
-    `installed oMLX ${versions.omlx}, pi ${versions.pi}, ${models} in ${home}\nnext: bun ${io.skill}/walk.ts <repo> --walker pi\n`,
-  );
-  return 0;
+  return alone(io, home, async () => {
+    // first, so an install that dies here leaves none current, the pins it replaces included
+    await fs.rm(`${home}/pins`, { force: true });
+    await installTools(io, home, versions);
+    await Promise.all([linkModels(home, hub, roster), makeKey(home), configure(home)]);
+    await write(`${home}/pins`, await pinsOf(io.skill));
+    await Promise.all([
+      keepOnly(`${home}/pi`, [versions.tree]),
+      keepOnly(`${home}/venv`, [versions.omlx]),
+    ]);
+    const models = roster.map(({ id, revision }) => `${id} @ ${revision}`).join(', ');
+    io.stdout(
+      `installed oMLX ${versions.omlx}, pi ${versions.pi}, ${models} in ${nameOf(home)}\nnext: bun ${nameOf(io.skill)}/walk.ts <repo> --walker pi\n`,
+    );
+    return 0;
+  });
 };
 
 export { install };

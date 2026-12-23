@@ -14,8 +14,7 @@ const USAGE = `usage: walk.ts <repo> [<path>…] [--walker opus|pi] [--jobs <n>]
 const COUNT = /^[1-9]\d{0,5}$/u;
 // the most walker processes a run holds at once, each with its own children
 const MAX_JOBS = 32;
-// --forever's walk cap unless --walks names one: past a night of oMLX walks at 2 jobs ⁅measured 2026-12-19 · one walk
-// on oMLX 119–248 s⁆
+// --forever's walk cap unless --walks names one: past a night of oMLX walks at 2 jobs ⁅measured 2026-12-19 · one walk on oMLX 119–248 s⁆
 const WALKS = 1000;
 // --until's local time of day
 const CLOCK = /^(?<hour>[01]\d|2[0-3]):(?<minute>[0-5]\d)$/u;
@@ -195,9 +194,12 @@ const walkOf = (repository: string, scopes: readonly string[], values: Values): 
     passes: values.passes ?? '10',
     timeout: values.timeout ?? String(TIMEOUT),
   };
-  const bad = Object.entries(counts)
-    .map(([key, text]) => countRefusalOf(key, text))
-    .find((refusal) => refusal !== undefined);
+  // an empty path, as an unset variable quoted gives, would read as the directory itself: a slip walks no whole repository
+  const bad = [repository, ...scopes].includes('')
+    ? 'a repository or path is empty'
+    : Object.entries(counts)
+        .map(([key, text]) => countRefusalOf(key, text))
+        .find((refusal) => refusal !== undefined);
   if (bad !== undefined) {
     return bad;
   }
@@ -238,9 +240,8 @@ const invocationOf = (argv: readonly string[]): Invocation | string => {
     return 'no repository';
   }
   const { report, verdict, ...walkValues } = values;
-  const walkFlags = Object.values(walkValues);
   const modes = [report, verdict].filter(Boolean).length;
-  if (modes > 0 && (modes > 1 || walkFlags.some((flag) => flag !== undefined))) {
+  if (modes > 0 && (modes > 1 || Object.keys(walkValues).length > 0)) {
     return '--report and --verdict stand alone';
   }
   if (report === true) {

@@ -122,7 +122,8 @@ bun install.ts</pre>
   <p>A pass cuts the target into units: each tracked text file, walked on every containment rung from expression to
     file in one answer, except one <code>.gitattributes</code> marks <code>linguist-generated</code> or
     <code>linguist-vendored</code>, which is not ours to edit: it walks as no unit, yet its change still stales its
-    directories, and each directory and walk that reaches it is told never to propose a change to it; each directory, deepest first, on the <code>directory</code> rung; then one unit per walk,
+    directories, and each directory and walk that reaches it is told never to propose a change to it; each directory
+    holding a file of ours, deepest first, on the <code>directory</code> rung; then one unit per walk,
     each over the whole target. A walker child reads its unit with read-only tools and answers one JSON object of
     findings, or an empty list for keep. Every answer lands in a ledger under the repository's Git directory, keyed by
     the unit's content digest, so a pass that finds nothing changed walks nothing: that is the fixed point. The
@@ -207,12 +208,12 @@ bun install.ts</pre>
   </header>
   <figure class="figure lw-fig">
     <ol class="lw-rail">
-      <li class="lw-box" style="--i:0"><span class="lw-when">① invocation</span><code>walk.ts</code><span class="lw-does">argv parsed once into a walk, a report or a verdict; bad argv refused with the usage, exit 2; a SKILL.md without its ladder, a non-repository or a scope outside it, exit 1</span><span class="lw-state">sample: walk.ts . lib</span></li>
-      <li class="lw-box" style="--i:1"><span class="lw-when">② units</span><code>git ls-files -z --deduplicate</code><span class="lw-does">the tracked files under the scopes, code-unit sorted, a conflicted one once; a NUL in the first 8000 bytes is binary and skipped; one <code>git check-attr --stdin -z</code> finds the generated or vendored, digested but no unit of their own; then directories deepest first, then one <code>&lt;walk&gt;:&lt;scopes&gt;</code> per walk</span><span class="lw-state">file lib/sum.ts</span></li>
+      <li class="lw-box" style="--i:0"><span class="lw-when">① invocation</span><code>walk.ts</code><span class="lw-does">argv parsed once into a walk, a report or a verdict; bad argv refused with the usage, exit 2; a SKILL.md without its ladder, a path that is no repository's top level (one inside a repository told the command to run there), a scope outside it or one Git tracks nothing under, exit 1</span><span class="lw-state">sample: walk.ts . lib</span></li>
+      <li class="lw-box" style="--i:1"><span class="lw-when">② units</span><code>git ls-files -z --deduplicate</code><span class="lw-does">the tracked files under the scopes, code-unit sorted, a conflicted one once; a NUL in the first 8000 bytes is binary and skipped; one <code>git check-attr --stdin -z</code> finds the generated or vendored, digested but no unit of their own, nor a directory of them alone; then directories deepest first, then one <code>&lt;walk&gt;:&lt;scopes&gt;</code> per walk</span><span class="lw-state">file lib/sum.ts</span></li>
       <li class="lw-box" style="--i:2"><span class="lw-when">③ digests</span><code>sha256</code><span class="lw-does">Merkle: a file's over its bytes, a directory's over its children's (name, digest), every walk's the top's; one changed file dirties its directories and every walk</span><span class="lw-state">digest 3f2a…</span></li>
       <li class="lw-box" style="--i:3"><span class="lw-when">④ stale</span><code>isFresh</code><span class="lw-does">walked when its stored digest differs, or its last walk erred and has not been retried this run; open records of a unit gone from the tree are dropped</span><span class="lw-state">stored 91c0… → stale</span></li>
       <li class="lw-box" style="--i:4"><span class="lw-when">⑤ claim</span><code>claims/&lt;sha256&gt;</code><span class="lw-does">an exclusive flock held for the walk, so a fleet walks each unit once at a time; a lock held elsewhere means skip, counted as claimed elsewhere; the OS lets a dead holder's lock go, so nothing is reaped</span><span class="lw-state">claim ← flock, pid 4242</span></li>
-      <li class="lw-box" style="--i:5"><span class="lw-when">⑥ walker child</span><code>claude -p · pi -p</code><span class="lw-does">the brief as its last argv, cwd the repository, read-only tools only, at most <code>--jobs</code> (32 at most) at once, in its own process group, told to the run's one watchdog reading the driver's pipe, so the group dies with the driver, KILLed whole once the walker exits (a background job it left goes with it) and past <code>--timeout</code> (600 s), at <code>--until</code> or when SIGTERM, SIGINT or SIGHUP stops the run, which exits once drained</span><span class="lw-state">opus · Read,Grep,Glob</span></li>
+      <li class="lw-box" style="--i:5"><span class="lw-when">⑥ walker child</span><code>claude -p · pi -p</code><span class="lw-does">the brief as its last argv, cwd the repository, read-only tools only, at most <code>--jobs</code> (32 at most) at once, in its own process group, told to the run's one watchdog, up before the first walker and reading the driver's pipe, so the group dies with the driver (the watchdog itself dying mid-run stops the run, said, exit 1), KILLed whole once the walker exits (a background job it left goes with it; one that left the group too holds its pipes 1 s at most) and past <code>--timeout</code> (600 s), at <code>--until</code> or when SIGTERM, SIGINT or SIGHUP stops the run, which exits once drained</span><span class="lw-state">opus · Read,Grep,Glob</span></li>
       <li class="lw-box" style="--i:6"><span class="lw-when">⑦ boundary</span><code>answerOf</code><span class="lw-does">stdout and stderr read as they stream, only a tail kept: claude's stdout its last 1 MiB, room for an answer's 64 KiB escaped six bytes a character, so an envelope past that is no envelope; pi's and stderr their last 64 KiB; opus's JSON envelope opened; in the last 64 KiB of the answer text the last JSON object, sought from its last 512 object starts at most (a <code>{</code> before a key's <code>"</code> or a <code>}</code>, so code a proposal quotes never counts), each scanned to its own closing brace and parsed alone, so prose after the answer is never part of it, the newest that holds to the contract — this unit, its own rungs — taken, so neither a finding inside it nor an example quoted after it is, or an error with the reason and the tail, never read as keep; a non-zero exit's error leads with what stdout says (the envelope's reason: a usage limit, an expired login, a refused model), then stderr's tail</span><span class="lw-state">2 findings</span></li>
       <li class="lw-box" style="--i:7"><span class="lw-when">⑧ record</span><code>units/&lt;sha256&gt;.json</code><span class="lw-does">written beside and flushed through the drive's cache (<code>F_FULLFSYNC</code>: macOS's <code>fsync</code> stops at the drive), then renamed over and the directory synced: a reader sees the old record or the new, never part, a power loss included; a refused flush errs the walk before the rename; stamped with the ledger's next write count; the claim let go</span><span class="lw-state">written 12</span></li>
       <li class="lw-box" style="--i:8"><span class="lw-when">⑨ report · verdict</span><code>--report · --verdict</code><span class="lw-does">open proposals ranked walks first, each <code>#&lt;n&gt;@&lt;id&gt;</code>: numbered within the unit beside a prefix of its identity, the walker's what, proposal and why each a JSON string, and a unit name holding what JSON escapes printed as one, so newlines and terminal escapes print escaped, and <code>--verdict</code> takes the name back as printed; a verdict and its reason, or a duplicate's link to its original, rewrite the record under the unit's claim, refused when the number no longer holds that identity</span><span class="lw-state">#1@5a67ab5a accept</span></li>
@@ -228,15 +229,36 @@ bun install.ts</pre>
       an enum of the unit's own; <code>line</code> is for file units only.</li>
     <li><strong>exit</strong> — 0 at a clean fixed point, and after SIGTERM, SIGINT or SIGHUP drains the run: each
       walk in flight is killed and left unwalked, nothing saved, as <code>--until</code> leaves it; 1 when a walk
-      erred (one oMLX's death ended among them), the pass bound was hit or a refusal stood; each stderr line opens
+      erred (one oMLX's death ended among them), the pass bound was hit, the run's watchdog died or a refusal stood;
+      each stderr line opens
       <code>line-walk: </code>.</li>
+    <li><strong>the repository</strong> — its top level alone, by a symlink, a linked worktree's or a submodule's
+      too. From a directory inside one, Git opens the whole repository's ledger yet names each path from that
+      directory, so every unit would read as gone: each mode refuses it before the ledger is opened
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/placed.ts">placed.ts</a>).
+      The caller's <code>GIT_</code> variables never reach a Git call, so a hook's cannot name another repository or
+      index. A scope is composed (NFC) where <code>core.precomposeunicode</code> has Git compose its own, and one in
+      another case where <code>core.ignorecase</code> holds is refused by the name Git tracks.</li>
+    <li><strong>nothing to walk</strong> — costs no walk and never passes for a fixed point. A scope Git tracks no
+      file under (a slip, a glob, an untracked or ignored path, an empty repository) is refused by name before a
+      walker or an oMLX starts, exit 1, whatever the other scopes hold; so is a run whose every tracked file is
+      generated, vendored, binary or gone from the worktree. A scope whose files were removed is let through while
+      the ledger holds records to forget there: the run says so, forgets all but the judged, boots no oMLX, exits 0,
+      <code>--forever</code> or not, and the next is refused. A <code>--forever</code> run whose last file goes
+      mid-run prints <code>idle: no file is left under the scopes</code> once and walks again when one is back
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/scoped.ts">scoped.ts</a>).</li>
+    <li><strong>outside text</strong> — what a model, pi, claude, oMLX, Git, argv or a thrown error wrote reaches
+      either stream with its control characters, line breaks and direction marks escaped as JSON escapes them
+      (<code>\n</code>, <code>\u001b</code>), so it can neither forge a line nor drive the terminal, and each stderr
+      message is one line
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/shown.ts">shown.ts</a>).</li>
   </ul>
 </section>
 
 <section class="docs-section" id="ledger" data-component="ledger">
   <header>
     <h2 class="h2">Ledger</h2>
-    <p class="docs-note"><code>&lt;git dir&gt;/line-walk</code>, so it is never tracked and follows the clone:
+    <p class="docs-note"><code>&lt;git dir&gt;/line-walk</code>, so it is never tracked and follows the clone; a linked worktree has its own, which <code>git worktree remove</code> removes with it, verdicts included ⁅verified 2026-12-23 · Git 2.50.1⁆:
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/ledger.ts">ledger.ts</a>.</p>
   </header>
   <pre class="snippet">units/&lt;sha256 of the unit, or unit\0focus&gt;.json   <span class="snippet-note"># one record per (unit, focus)</span>
@@ -248,7 +270,7 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
   "findings": [{ "line": 3, "proposal": "…", "reason": "…", "rung": "line", "verdict": "accept", "what": "…", "why": "…" },
                { "duplicateOf": { "identity": "9c1e…", "unit": "lib/add.ts" }, "reason": "duplicate of lib/add.ts #2: …", … }],
   "focus": "names",                           <span class="snippet-note"># only for a --forever deepening</span>
-  "history": [ … ],                           <span class="snippet-note"># the plain record's: judged findings of earlier digests</span>
+  "history": [ … ],                           <span class="snippet-note"># the plain record's, or a deepening's with none: judged findings of earlier digests</span>
   "unit": "lib/sum.ts",
   "written": 12                               <span class="snippet-note"># the ledger's write count, its age</span>
 }</pre>
@@ -265,14 +287,16 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       done.</li>
     <li><strong>fixed point</strong> — a full pass that walks nothing. A unit that erred at a digest, whether or not
       its failure left a record (a walk that threw, a ledger it could not write), is not walked again that run at
-      that digest: it waits for its content to change or the next run, which walks it once more, so a broken walker
-      cannot hold the run open.</li>
+      that digest: it waits for its content to change or the next run, which walks it once more unless its record
+      still holds open proposals, so a broken walker cannot hold the run open. A tracked path with no bytes to read (a
+      submodule, a symlink that dangles or loops) is nothing to walk.</li>
     <li><strong>judged history</strong> — the plain record carries every verdict of the unit's earlier digests and
-      their reasons, each once, the newest 30, so a re-walk is not briefed into proposing a rejected finding again.
+      their reasons, each once with the write count of the walk that proposed it, the newest 30 by that count, so a re-walk is not briefed into proposing a rejected finding again.
       The brief stays bounded whatever a walker wrote: each listed finding is cut to 1,024 characters and the list to
-      16,384, the newest kept and the older told in one <code>… N older cut</code> line, well under the 1 MiB argv it
-      rides. A deepening rewrites the plain record's history first, so a kill between the two
-      writes loses no verdict.</li>
+      16,384, the oldest history cut first and told in one <code>… N older cut</code> line, a deepening's current
+      findings, open or judged, last, well under the 1 MiB argv it rides. A deepening rewrites the plain record's
+      history first, so a kill between the two writes loses no verdict; its own record carries the history when the
+      plain one is gone.</li>
     <li><strong>duplicates</strong> — whether a finding repeats another, in any unit, is the judge's call;
       <code>dup</code> copies the original's verdict and reason and links it by unit and identity, the sha256 of
       its rung, line, what and proposal, so no renumbering mislinks it. The original must be judged; a duplicate of a
@@ -280,12 +304,17 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       in history a duplicate is a verdict like any other.</li>
     <li><strong>open proposals wait</strong> — a stale record holding a proposal not yet judged is never walked
       over: the unit waits for its verdicts, counted in the summary as awaiting verdicts, unless
-      <code>--rewalk-open</code>; a deepening never picks a focus whose stale record holds one.</li>
-    <li><strong>forgetting</strong> — a unit that left the tree, Git listing neither its path nor one under it, has
-      its open records removed under its claim (a tracked file gone from the worktree a moment, mid-save or
-      mid-checkout, keeps them), their
+      <code>--rewalk-open</code>, whose answer replaces them; one that errs answered nothing, so its record keeps them
+      beside the error and waits for their verdicts in turn. A deepening never picks a focus whose stale record holds
+      one.</li>
+    <li><strong>forgetting</strong> — a unit has left the tree once Git, asked again before any record goes, lists
+      neither its path nor one under it, and neither HEAD, a local branch nor the newest stash holds it: another
+      branch checked out, a rebase or merge under way, a removal not committed or an index emptied a moment keeps
+      every record, as does a file gone from the worktree alone, and a Git call that fails forgets nothing
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/kept.ts">kept.ts</a>).
+      A unit that left has its open records removed under its claim, their
       proposals told in one <code>forgot</code> line; a record with a verdict or history stays, the memory of what was
-      decided. Every fan-out over the ledger or the tree — claims forgotten (<code>--jobs</code> at once), records
+      decided, and no pass claims or reads it again to find so. Every fan-out over the ledger or the tree — claims forgotten (<code>--jobs</code> at once), records
       read, files sniffed, leftovers swept (64 at once) — is pooled, so a wide ledger stays under launchd's 256
       descriptors; a failure stops the pool, no item taken after it, and every failure of those in flight is
       reported.</li>
@@ -300,11 +329,17 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/deepen.ts">deepen.ts</a>.</p>
   </header>
   <ul class="stack claims" role="list">
-    <li><strong>watch first</strong> — a recursive watch on the repository is live before the first round reads
-      the tree, so no change falls between them. An event for no tracked path — under <code>.git</code>, ignored
+    <li><strong>watch first</strong> — a recursive watch on the repository is made before the first round reads
+      the tree. macOS loses events in silence, and hears nothing in a new watch's first milliseconds ⁅measured
+      2026-12-23 · Bun's watch and a raw FSEvents listener beside it, a file every 10 ms: up to a fifth of a run's
+      events never came, no flag set⁆, so every ten minutes, at rest or not, the next round reads the tree, the
+      listing and the ledger whole again: a change no event named waits that long at most, then for the round in
+      flight. One such read takes 33 ms and says nothing when it finds nothing ⁅measured 2026-12-23 · this repository,
+      234 files, 285 units, 35 records, median of 9, load 45⁆. An event for no tracked path — under <code>.git</code>, ignored
       or untracked — is dropped, but for a <code>.gitattributes</code>, tracked or not, which drops the listing; one for a tracked path forgets that path's digest, one for a directory the digests of
-      the tracked paths beneath it, each found by lookup under its composed (NFC) form, as Git lists it, since macOS's
-      watch names a decomposed one as it lies on disk, never by scanning the tracked set, so a round re-reads only what
+      the tracked paths beneath it, each found by lookup under its composed (NFC) form, lowercased too where
+      <code>core.ignorecase</code> is true, since macOS's watch names a path as it lies on disk, decomposed or in the
+      case a rename left, and Git as it was added, never by scanning the tracked set, so a round re-reads only what
       changed and the rest of the tree is digested once; an event naming no path forgets every digest. A second watch,
       recursive, on the Git directory, outside the repository in a linked worktree, wakes a round when its
       <code>index</code> or <code>info/attributes</code> changes, so a file newly tracked or marked is listed, no
@@ -332,9 +367,10 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       thinking setting at any level ⁅verified 2026-12-20 · pi 1.8.0's requests at no level and at high, the same
       keys⁆.</li>
     <li><strong>rest</strong> — a round with nothing to deepen prints <code>idle: nothing left to deepen</code>
-      once and waits; a file event reopens the changed unit's foci. A round that walks nothing because its picks were
-      claimed elsewhere is held, not idle: it prints <code>held: &lt;n&gt; claimed elsewhere, retried at the next ledger
-      change</code> once, and goes on at once when the ledger changed during it. While the run rests, held or idle, a
+      once and waits; a file event reopens the changed unit's foci. A round that walks nothing because a unit or pick
+      was claimed elsewhere is held, not idle: it prints <code>held: &lt;n&gt; claimed elsewhere, retried at the next
+      ledger change or within a minute</code> once, goes on at once when the ledger changed during it, and retries a
+      minute on, since a rival stopped or killed lets go without a record no watch hears. While the run rests, held or idle, a
       ledger event (the holder's record, a verdict, a record removed) wakes a round as a file event does.</li>
     <li><strong>constant memory</strong> — at most one round runs and one waits; a round's successor is never
       awaited, so no chain of promises grows with the rounds. Killed anywhere, the ledger holds whole records and
@@ -364,7 +400,7 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       <thead><tr><th>walker</th><th>argv</th><th>jobs</th><th>when</th></tr></thead>
       <tbody>
         <tr><td>opus</td><td><code>claude -p --model opus --safe-mode --setting-sources '' --strict-mcp-config --disable-slash-commands --permission-mode dontAsk --tools Read,Grep,Glob --output-format json</code></td><td>8</td><td>on demand, the default</td></tr>
-        <tr><td>pi</td><td><code>pi -p --no-session --no-mcp --no-approve --tools read,grep,find,ls [--thinking &lt;level&gt;]</code></td><td>2</td><td>overnight, once the owner signs off</td></tr>
+        <tr><td>pi</td><td><code>pi -p --no-session --no-mcp --no-approve -nc -ne -ns -np -e &lt;skill&gt;/confine.ts --tools read,grep,find,ls [--thinking &lt;level&gt;]</code></td><td>2</td><td>overnight, once the owner signs off</td></tr>
       </tbody>
     </table>
   </div>
@@ -375,7 +411,17 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       its own auth or oMLX variables, so no session variable such as <code>CLAUDE_CODE_PLUGIN_DIRS</code> reaches
       it), and <code>dontAsk</code> denies what is
       not pre-approved; <code>--bare</code> would read no OAuth login. pi loads no project-local resource of the walked
-      repository (<code>--no-approve</code>).</li>
+      repository (<code>--no-approve</code>), no <code>AGENTS.md</code> of it or a folder above it (<code>-nc</code>),
+      and no extension, skill or prompt template it would discover (<code>-ne -ns -np</code>).</li>
+    <li><strong>pi confined to the repository</strong> — the one extension it is given,
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/confine.ts">confine.ts</a>,
+      checks every tool call before it runs: only read, grep, find and ls, the path's real path the repository's root
+      or under it, no <code>..</code> in a glob. The path is read literally, a leading <code>~</code> or
+      <code>@</code> and <code>file://</code> as plain names, and pi is then given the real path checked, so it
+      resolves to no other; a name it would still rewrite (a no-break space) is blocked. It fails closed: pi exits 1
+      when the extension is missing or throws on load, and a handler that throws blocks the call ⁅verified 2026-12-23 ·
+      pi 1.8.0 on a stub model: 14 reads outside the repository, 11 leaking without it, none with it; 4 inside
+      working⁆. opus's reads are not confined.</li>
     <li><strong>local means oMLX, driven by pi</strong> — other local runtimes are for probes, never walkers. A pi
       run serves its own oMLX (<a class="link" href="#local">local</a>); without an install, walk with
       <code>--walker opus</code>.</li>
@@ -401,7 +447,7 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       <tbody>
         <tr><td>oMLX</td><td><code>local/omlx/pyproject.toml</code> (the wheel by URL) and its <code>uv.lock</code></td></tr>
         <tr><td>pi</td><td><code>local/pi/package.json</code> and its <code>package-lock.json</code></td></tr>
-        <tr><td>node, uv</td><td><code>local/mise.toml</code></td></tr>
+        <tr><td>fd, node, ripgrep, uv</td><td><code>local/mise.toml</code></td></tr>
         <tr><td>models</td><td><code>local/roster.json</code>: each <code>{contextWindow, id, maxTokens, repo, revision}</code>, the first the incumbent pi walks on</td></tr>
       </tbody>
     </table>
@@ -409,15 +455,26 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
   <ul class="stack claims" role="list">
     <li><strong>install</strong> — <code>bun install.ts</code>, once and after any pin moves, fills the per-user
       state directory (<code>$XDG_STATE_HOME/line-walk</code>, by default <code>~/.local/state/line-walk</code>):
-      oMLX's venv from <code>uv.lock</code>, pi by <code>npm ci</code> into a directory renamed into place,
-      <code>bin/</code> linking node, pi and omlx, <code>models/</code> linking each roster model's Hugging Face
+      oMLX's venv from <code>uv.lock</code>, pi by <code>npm ci</code> into a directory named by its version and its
+      lock's digest, renamed into place, <code>bin/</code> linking node, pi and omlx and holding copies of ripgrep
+      (<code>rg</code>) and <code>fd</code>, <code>models/</code> linking each roster model's Hugging Face
       snapshot and nothing else, a key made once (0600), oMLX's settings (no CORS origin, an idle model unloaded after
-      900 s), and last a stamp: the digest of every pin file. Every tool runs under <code>local/mise.toml</code>; a
-      roster model with no snapshot is refused with its <code>hf download</code> line, and no weights are fetched.</li>
+      900 s), then a stamp: the digest of every pin file. The venvs and pi trees of other pins go last. Every tool runs
+      under <code>local/mise.toml</code>; a roster model with no snapshot is refused with its <code>hf download</code>
+      line, and no weights are fetched.</li>
+    <li><strong>its search tools must answer</strong> — pi's grep and find run <code>rg</code> and <code>fd</code> by
+      name, and a <code>rg</code> that exits 1 in silence, as a mise shim does in a repository whose
+      <code>mise.toml</code> is untrusted, reads to the model as <code>No matches found</code>: a walk that saw nothing,
+      stored clean. So a pi walker's PATH is <code>bin/</code> then the system's, never the run's, and the install
+      before its stamp and each pi run before its boot ask both for what is known to be there; one missing, failing or
+      finding nothing exits 1, naming it
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/skills/line-walk/tools.ts">tools.ts</a>)
+      ⁅verified 2026-12-23 · pi 1.8.0 against a stub model⁆.</li>
     <li><strong>refused unless current</strong> — a pi run whose state directory is not stamped with these pins
       exits 1, naming <code>install.ts</code>.</li>
     <li><strong>one run, enough memory</strong> — a pi run holds the state directory's <code>run.lock</code> (a
-      claim: an exclusive flock) for its length, and a second exits 1 naming the holder's pid. Before the boot it reads
+      claim: an exclusive flock) for its length, as an install does, and a second of either exits 1 naming the holder's
+      pid. Before the boot it reads
       <code>vm_stat</code> once and exits 1 when its free, inactive and speculative pages fall below the incumbent's
       weights and a 4 GiB margin: another model, rift's perhaps, may be loaded.</li>
     <li><strong>its own oMLX</strong> — each pi run starts one oMLX on a free loopback port, in its own process
@@ -433,8 +490,8 @@ claims/&lt;sha256 of the unit&gt;                      <span class="snippet-note
       its key read from <code>OMLX_API_KEY</code>, the incumbent the default model, each output capped at its
       <code>maxTokens</code>.</li>
     <li><strong>stopped with the run</strong> — oMLX's stdin is the driver's: a watchdog in its group reads it to
-      the end, so the run ending or the driver dying TERMs the group, given 30 s to drain, then KILLed; oMLX exiting
-      mid-run aborts the run, exit 1.</li>
+      the end, so the run ending or the driver dying TERMs the group, given 30 s to drain, then KILLed; what
+      left the group too holds its pipes 1 s at most. oMLX exiting mid-run aborts the run, exit 1.</li>
   </ul>
 </section>
 

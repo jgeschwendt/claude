@@ -4,10 +4,9 @@
 // SIGINT and SIGHUP abort the run's signal, which kills each walker's process group and stops a pi run's oMLX; the
 // process exits once the run has drained.
 import { run } from './run';
+import { bannerOf } from './shown';
 
-const banner = (text: string): void => {
-  process.stderr.write(`line-walk: ${text}\n`);
-};
+const banner = bannerOf('line-walk', (line) => process.stderr.write(line));
 const stop = new AbortController();
 for (const name of ['SIGHUP', 'SIGINT', 'SIGTERM'] as const) {
   process.on(name, () => {

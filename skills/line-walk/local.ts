@@ -1,14 +1,15 @@
-// local: the pi walker's runtime, pinned in local/ (oMLX by its wheel's URL and uv.lock, pi by package-lock.json, node
-// and uv by mise.toml, the models by roster.json) and installed by install.ts under the state directory, stamped with
-// the pins' digest. A walk run on pi checks the stamp, takes the state directory's run lock (one local run at a time),
-// refuses when free memory is short of the incumbent's weights and a margin, serves itself its own oMLX (omlx.ts) for
-// its length, and points pi at it through a fresh agent directory: the roster's models at the child's port, the key by
+// local: the pi walker's runtime, pinned in local/ (oMLX by its wheel's URL and uv.lock, pi by package-lock.json, node,
+// uv, ripgrep and fd by mise.toml, the models by roster.json) and installed by install.ts under the state directory,
+// stamped with the pins' digest. A walk run on pi checks the stamp, takes the state directory's run lock (one local run
+// at a time), refuses when pi's search tools do not answer (tools.ts) or free memory is short of the incumbent's
+// weights and a margin, serves itself its own oMLX (omlx.ts) for its length, and points pi at it through a fresh agent directory: the roster's models at the child's port, the key by
 // environment, the incumbent, the roster's first, as pi's default model.
 import { type Infer, int, list, object, parse, string } from 'verax';
 import { held } from './claim';
 import type { Context, Io } from './context';
 import { sha256 } from './ledger';
 import { freePort, serve } from './omlx';
+import { failingOf, pathOf } from './tools';
 import { type Environment, byCodeUnit } from './units';
 
 const GIB = 1_073_741_824;
@@ -17,6 +18,8 @@ const GIB = 1_073_741_824;
 const MARGIN_GIB = 4;
 // the vm_stat pages a new process can take without swapping
 const PAGES = ['free', 'inactive', 'speculative'];
+// vm_stat's bound: it reads kernel counters, in milliseconds
+const VM_STAT_MS = 10_000;
 const TAIL = 400;
 
 const modelShape = object('Model', {
@@ -138,7 +141,12 @@ the bytes `vm_stat` (read once, from the run's PATH) reports the system could ha
 inactive and speculative pages; a report missing any is refused
 */
 const freeOf = async (environment: Environment): Promise<number> => {
-  const child = Bun.spawn(['vm_stat'], { env: environment, stderr: 'pipe', stdout: 'pipe' });
+  const child = Bun.spawn(['vm_stat'], {
+    env: environment,
+    stderr: 'pipe',
+    stdout: 'pipe',
+    timeout: VM_STAT_MS,
+  });
   const [stdout, code] = await Promise.all([child.stdout.text(), child.exited]);
   const page = /page size of (?<bytes>\d+) bytes/u.exec(stdout)?.groups?.['bytes'];
   const pages = PAGES.map((name) => {
@@ -208,43 +216,53 @@ const servedWalk = async (context: Context, walk: Walk, home: string): Promise<n
   if (served.why !== undefined) {
     return refused(io, served.why);
   }
-  const environment = {
-    ...io.env,
-    OMLX_API_KEY: key.trim(),
-    PATH: `${home}/bin:${io.env['PATH'] ?? ''}`,
-    PI_CODING_AGENT_DIR: agent.directory,
-    PI_OFFLINE: '1',
-  };
   const code = await walk({
     ...context,
     died: served.died,
-    io: { ...io, env: environment, signal: served.signal },
+    given: {
+      OMLX_API_KEY: key.trim(),
+      PATH: pathOf(home),
+      PI_CODING_AGENT_DIR: agent.directory,
+      PI_OFFLINE: '1',
+    },
+    io: { ...io, signal: served.signal },
   });
   return served.died.aborted ? 1 : code;
 };
 /**
-`walk` on pi: refused (1) unless the state directory is stamped with these pins, no other pi run holds its run lock
-(one local run at a time, since each boots an oMLX) and free memory holds the incumbent; else served (servedWalk)
+`body`'s code under the run lock of the state directory `home`, which one pi run (each boots an oMLX) or install holds
+at a time; refused (1) while another does
+*/
+const alone = async (io: Io, home: string, body: () => Promise<number>): Promise<number> => {
+  const outcome = await held(`${home}/run.lock`, body);
+  return 'value' in outcome
+    ? outcome.value
+    : refused(
+        io,
+        `another pi run or install holds ${home}/run.lock (pid ${outcome.holder}); one at a time`,
+      );
+};
+/**
+`walk` on pi: refused (1) unless the state directory is stamped with these pins, no other pi run or install holds its
+run lock, pi's tools answer in the repository (tools.ts) and free memory holds the incumbent; else served (servedWalk)
 under that lock
 */
 const withOmlx = async (context: Context, walk: Walk): Promise<number> => {
-  const { io } = context;
+  const { io, repository } = context;
   const home = stateOf(io.env);
   const unstamped = await unstampedOf(io, home);
   if (unstamped !== undefined) {
     return refused(io, unstamped);
   }
-  const outcome = await held(`${home}/run.lock`, async () => {
+  return alone(io, home, async () => {
     const [incumbent] = await rosterOf(io.skill);
-    const short = await shortOf(io.env, home, incumbent);
-    return short === undefined ? servedWalk(context, walk, home) : refused(io, short);
+    const failing = await failingOf({ cwd: repository, skill: io.skill }, home);
+    const why =
+      failing === undefined
+        ? await shortOf(io.env, home, incumbent)
+        : `${failing}: run bun ${io.skill}/install.ts`;
+    return why === undefined ? servedWalk(context, walk, home) : refused(io, why);
   });
-  return 'value' in outcome
-    ? outcome.value
-    : refused(
-        io,
-        `another pi run holds ${home}/run.lock (pid ${outcome.holder}); one local run at a time`,
-      );
 };
 
-export { type Roster, hubOf, pinsOf, rosterOf, snapshotOf, stateOf, withOmlx };
+export { type Roster, alone, hubOf, pinsOf, rosterOf, snapshotOf, stateOf, withOmlx };

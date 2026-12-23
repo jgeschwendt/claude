@@ -9,6 +9,9 @@ import type { Unit } from './units';
 
 const MS = 1000;
 const TAIL = 400;
+// how long a child's pipes are read once its group was killed: what it wrote is in them already, so only a descendant
+// that left the group (setsid) still holds them open, and they are cancelled
+const PIPES_MS = 1000;
 // kill(2)'s answers for a process group with no live member left
 const GONE = new Set(['EPERM', 'ESRCH']);
 // the answer is sought in this much of the answer text's end, so a runaway output costs a bounded scan
@@ -32,8 +35,7 @@ const TOKEN = /"(?:[^"\\]|\\.)*"|[{}]/gu;
 const DEPTH: Readonly<Record<string, number>> = { '{': 1, '}': -1 };
 // the generated or vendored files a brief names, the rest counted, so a vendored tree costs a bounded brief
 const MARKED_SHOWN = 50;
-// the earlier findings a brief lists, each line and the list cut to these, so the argv the brief rides stays bounded
-// whatever a walker wrote: the list well under macOS's 1 MiB ARG_MAX, a line any finding's gist
+// the earlier findings a brief lists, each line and the list cut to these, so the argv the brief rides stays bounded whatever a walker wrote: the list well under macOS's 1 MiB ARG_MAX, a line any finding's gist
 const EARLIER_CHARS = 16_384;
 const LINE_CHARS = 1024;
 // pi's thinking levels, its `--thinking <level>`
@@ -65,33 +67,59 @@ const killGroup = (leader: number): void => {
 };
 /**
 `stream` read to its end, `box.tail` kept to its last `size` characters as it streams, so a runaway output costs a
-bounded buffer; `onText` told after each chunk
+bounded buffer; `onText` told after each chunk. `cut` aborting cancels the stream, what was read kept
 */
 const follow = async (
   stream: ReadableStream<Uint8Array>,
   box: { tail: string },
-  { onText = (): void => undefined, size }: { onText?: () => void; size: number },
+  {
+    cut,
+    onText = (): void => undefined,
+    size,
+  }: { cut?: AbortSignal; onText?: () => void; size: number },
 ): Promise<void> => {
   const decoder = new TextDecoder();
-  await stream.pipeTo(
-    new WritableStream({
-      write: (chunk): void => {
-        box.tail = `${box.tail}${decoder.decode(chunk, { stream: true })}`.slice(-size);
-        onText();
-      },
-    }),
-  );
+  const kept = new WritableStream<Uint8Array>({
+    write: (chunk): void => {
+      box.tail = `${box.tail}${decoder.decode(chunk, { stream: true })}`.slice(-size);
+      onText();
+    },
+  });
+  try {
+    await stream.pipeTo(kept, { signal: cut });
+  } catch (error) {
+    if (cut?.aborted !== true) {
+      throw error;
+    }
+  }
+};
+/**
+a killed group's pipes, their `reading` (follow, under `cut`) awaited to its end, cut once PIPES_MS have passed
+*/
+const readOut = async (reading: Promise<unknown>, cut: AbortController): Promise<void> => {
+  const cutting = setTimeout(() => {
+    cut.abort();
+  }, PIPES_MS);
+  await reading;
+  clearTimeout(cutting);
 };
 /**
 a run's one watchdog over its walkers' process groups, told each as it starts (`add`) and ends (`delete`): a shell
 reading the driver's pipe, which at its end (the run over, or the driver dead) SIGKILLs every group still told. One
-for the run, spawned at its first walker, not a shell before each: that doubled a walker's spawn (its ~20 KiB brief
-copied by two execs) ⁅measured 2026-12-21 · spawn to exit of bun with a 20 KiB argv, 40 each, quiet: 140 ms under an
-`sh` watchdog, 55 ms alone⁆. A driver killed between a walker's spawn and its telling (one synchronous step) leaves
-that walker to end its walk alone, read-only. Its stdin's end lets it go; `HUP`, `INT` and `TERM` are ignored, so a
-terminal's signal to the driver's group leaves it watching while the driver drains
+for the run, spawned before its first walker, so none ever runs with no watchdog up and a refused shell walks nothing;
+not a shell before each walker: that doubled a walker's spawn (its ~20 KiB brief copied by two execs) ⁅measured
+2026-12-21 · spawn to exit of bun with a 20 KiB argv, 40 each, quiet: 140 ms under an `sh` watchdog, 55 ms alone⁆. A
+driver killed between a walker's spawn and its telling (one synchronous step) leaves that walker to end its walk alone,
+read-only. Its stdin's end lets it go; `HUP`, `INT` and `TERM` are ignored, so a terminal's signal to the driver's
+group leaves it watching while the driver drains. Its shell dead before it is let go (jetsam, a kill by hand) watches
+nothing: `lost` aborts, so the run stops and fails, and a group told after refuses (`add`), while one ending is the
+walk's own to kill (`delete`, nothing told)
 */
-type Watchdog = { add: (group: number) => void; delete: (group: number) => void };
+type Watchdog = {
+  add: (group: number) => void;
+  delete: (group: number) => void;
+  lost: AbortSignal;
+};
 // `+ <group>` adds, `- <group>` deletes, by parameter expansion alone, so a walker's telling forks nothing
 const WATCHDOG = `trap '' HUP INT TERM; groups=' '
 while read -r op group; do
@@ -102,38 +130,49 @@ while read -r op group; do
 done
 for group in $groups; do kill -s KILL -- "-$group"; done 2>/dev/null`;
 const watchdogFor = (): AsyncDisposable & Watchdog => {
-  const box: { child?: Bun.Subprocess<'pipe', 'ignore', 'ignore'>; isGone: boolean } = {
-    isGone: false,
-  };
-  const tell = (line: string): void => {
-    // a group told after the watchdog is let go would go unwatched, its shell never let go
+  const box = { isGone: false };
+  const lost = new AbortController();
+  const child = Bun.spawn(['/bin/sh', '-c', WATCHDOG], {
+    detached: true,
+    stderr: 'ignore',
+    stdin: 'pipe',
+    stdout: 'ignore',
+  });
+  void child.exited.then(() => {
     if (box.isGone) {
-      throw new Error(`the run's watchdog is let go, yet told ${line.trim()}`);
+      return;
     }
-    box.child ??= Bun.spawn(['/bin/sh', '-c', WATCHDOG], {
-      detached: true,
-      stderr: 'ignore',
-      stdin: 'pipe',
-      stdout: 'ignore',
-    });
+    const how = child.signalCode ?? `exit ${child.exitCode}`;
+    lost.abort(
+      `the run's watchdog (pid ${child.pid}) died mid-run (${how}): stopped, since a driver death now would orphan its walkers`,
+    );
+  });
+  const tell = (line: string): void => {
+    // a group told after the watchdog is let go, or after it died, would go unwatched; one told before Bun reads its
+    // death is refused by the pipe (EPIPE)
+    if (box.isGone || lost.signal.aborted) {
+      throw new Error(
+        `the run's watchdog is ${box.isGone ? 'let go' : 'dead'}, yet told ${line.trim()}`,
+      );
+    }
     // flushed at once, so a driver killed after the telling has told it
-    void box.child.stdin.write(line);
-    void box.child.stdin.flush();
+    void child.stdin.write(line);
+    void child.stdin.flush();
   };
   return {
     add: (group) => {
       tell(`+ ${group}\n`);
     },
     delete: (group) => {
-      tell(`- ${group}\n`);
+      if (!lost.signal.aborted) {
+        tell(`- ${group}\n`);
+      }
     },
+    lost: lost.signal,
     [Symbol.asyncDispose]: async () => {
       box.isGone = true;
-      if (box.child === undefined) {
-        return;
-      }
-      await box.child.stdin.end();
-      await box.child.exited;
+      await child.stdin.end();
+      await child.exited;
     },
   };
 };
@@ -210,8 +249,7 @@ const resultOf = (stdout: string): ReturnType<Walker['read']> => {
   const why = typeof result === 'string' ? result : stdout;
   return { error: `claude reported an error (is_error ${String(isError)}): ${tailOf(why)}` };
 };
-// what every walker is given of the run's environment: where it lives and who runs it, how to find its tools, its
-// temporary directory and locale
+// what every walker is given of the run's environment: where it lives and who runs it, how to find its tools, its temporary directory and locale
 const WALKER_ENVIRONMENT = new Set(['HOME', 'LANG', 'LC_ALL', 'LOGNAME', 'PATH', 'TMPDIR', 'USER']);
 // opus walkers at once by default; pi on the one local oMLX takes 2
 const OPUS_JOBS = 8;
@@ -257,13 +295,21 @@ const WALKERS: Record<(typeof WALKER_NAMES)[number], Walker> = {
     kept: ENVELOPE,
     read: resultOf,
   },
-  // the model is the agent directory's default (local.ts); project-local pi resources are never loaded
+  // the model is the agent directory's default (local.ts); its reads confined to the repository by confine.ts, the one
+  // extension loaded; no context file (-nc: else an AGENTS.md of a folder above the repository is in its prompt), other
+  // extension (-ne), skill (-ns), prompt template (-np) or project-local resource (--no-approve)
   pi: {
     args: (prompt, thinking) => [
       '-p',
       '--no-session',
       '--no-mcp',
       '--no-approve',
+      '-nc',
+      '-ne',
+      '-ns',
+      '-np',
+      '-e',
+      `${import.meta.dir}/confine.ts`,
       '--tools',
       'read,grep,find,ls',
       ...(thinking === undefined ? [] : ['--thinking', thinking]),
@@ -398,7 +444,7 @@ killed past the timeout or when its oMLX dies (an error), on the run's stop sign
 no walk)
 */
 const walkOne = async (unit: Unit, context: Context, asked: Asked): Promise<Walked> => {
-  const { bound, brief, io, repository, thinking, timeout, walker, watchdog } = context;
+  const { bound, brief, given, io, repository, thinking, timeout, walker, watchdog } = context;
   const { focus } = asked;
   const prompt = promptOf(unit, brief, asked);
   const level = focus === undefined ? thinking.breadth : thinking.depth;
@@ -407,12 +453,19 @@ const walkOne = async (unit: Unit, context: Context, asked: Asked): Promise<Walk
   const child = Bun.spawn([walker.command, ...walker.args(prompt, level)], {
     cwd: repository,
     detached: true,
-    env: allowedOf(io.env, walker),
+    env: allowedOf({ ...io.env, ...given }, walker),
     stderr: 'pipe',
     stdin: 'ignore',
     stdout: 'pipe',
   });
-  watchdog.add(child.pid);
+  // a watchdog that cannot be told it (its shell dead, its death not yet read) leaves the walker unwatched: its group
+  // killed here, before the throw, so none outlives the run
+  try {
+    watchdog.add(child.pid);
+  } catch (error) {
+    killGroup(child.pid);
+    throw error;
+  }
   const timed = AbortSignal.timeout(timeout * MS);
   const ends = [io.signal, bound?.timed, timed];
   const ending = AbortSignal.any(ends.filter((signal) => signal !== undefined));
@@ -420,19 +473,20 @@ const walkOne = async (unit: Unit, context: Context, asked: Asked): Promise<Walk
     killGroup(child.pid);
   };
   ending.addEventListener('abort', kill, { once: true });
-  // each stream's tail kept as it is read, stdout's as much as the walker keeps, stderr's WINDOW: the answer is sought
-  // there alone
+  // each stream's tail kept as it is read, stdout's as much as the walker keeps, stderr's WINDOW: the answer is sought there alone
   const [stdout, stderr] = [{ tail: '' }, { tail: '' }];
+  const cut = new AbortController();
   const reading = Promise.all([
-    follow(child.stdout, stdout, { size: walker.kept }),
-    follow(child.stderr, stderr, { size: WINDOW }),
+    follow(child.stdout, stdout, { cut: cut.signal, size: walker.kept }),
+    follow(child.stderr, stderr, { cut: cut.signal, size: WINDOW }),
   ]);
   const code = await child.exited;
   // what it left behind, a tool's background job holding its pipes, dies with it; then the group is the watchdog's no
-  // more
+  // more. A descendant that left the group outlives it, its pipes read no longer than PIPES_MS, so neither the walk, its
+  // timeout nor a stop waits on it
   killGroup(child.pid);
   watchdog.delete(child.pid);
-  await reading;
+  await readOut(reading, cut);
   ending.removeEventListener('abort', kill);
   if (child.signalCode !== null) {
     return killedOf(child.signalCode, { stderr: stderr.tail, timed }, context);
@@ -484,6 +538,18 @@ if (process.env.NODE_ENV === 'test') {
     );
     expect(found).toEqual(answers);
   });
+  test("a walker's stream that fails uncut is the walk's error, never read as its end", async () => {
+    const failing = new ReadableStream<Uint8Array>({
+      start: (controller): void => {
+        controller.error(new Error('EIO'));
+      },
+    });
+    const { signal } = new AbortController();
+    const [read] = await Promise.allSettled([
+      follow(failing, { tail: '' }, { cut: signal, size: 1 }),
+    ]);
+    expect(read).toMatchObject({ reason: new Error('EIO'), status: 'rejected' });
+  });
   test('a watchdog let go refuses to be told a group, which it would never watch', async () => {
     const watchdog = watchdogFor();
     await watchdog[Symbol.asyncDispose]();
@@ -500,6 +566,7 @@ export {
   WALKER_NAMES,
   follow,
   killGroup,
+  readOut,
   tryParse,
   type Watchdog,
   walkOne,

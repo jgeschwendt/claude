@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 // The gate: the chart data against the source, fmt check, lint, tsc at the root, in the mod and in show, the unit
-// tests, ab's, line-walk's and show's tests each under its bunfig.toml's 100 % coverage threshold, validate and the mod's tests, run at once;
+// tests, ab's, line-walk's and show's tests each under its bunfig.toml's 100 % coverage threshold, validate and the mod's tests, run at once, one a core;
 // each step's output is printed only when it fails, and the exit code is 1 when any did. The mod's tsc needs the
 // declarations the engine writes into the mod's `.claude-plugin/types/` when an interactive session loads it (no command
 // writes them), so a checkout no session has loaded, CI's among them, skips it and says so. validate is not `--strict`:
@@ -12,20 +12,22 @@ if (GATE !== undefined && GATE !== '') {
   process.exit(1);
 }
 
+// its test files shared by two processes, no more: CI has three cores ⁅measured 2026-12-23 · 55 s in one process, 36 s in two⁆
+const LINE_WALK = ['bun', 'test', '--coverage', '--parallel=2', '--cwd', 'skills/line-walk'];
 const STEPS: Record<string, string[]> = {
   // `test` leads in ab, line-walk and show: `bun --cwd <dir> test` runs the `test` script, this gate, forking without
   // end
   'ab': ['bun', 'test', '--coverage', '--cwd', 'skills/ab'],
   'docs': ['bun', 'scripts/charts.ts'],
   'fmt': ['bun', 'fmt', '--check'],
-  'line-walk': ['bun', 'test', '--coverage', '--cwd', 'skills/line-walk'],
   'lint': ['bun', '--bun', 'oxlint'],
   'show': ['bun', 'test', '--coverage', '--cwd', 'skills/show'],
-  // every commit is a day's `sync: MM/DD/YY`: a merged PR's own subjects fail the gate, so floodgate bounces it
+  // every commit is a day's `sync: MM/DD/YY`: a merged PR's own subjects fail the gate, so floodgate bounces it. grep,
+  // not rg: a missing command reads as no bad subject under the `!`, and CI's image has no rg
   'subjects': [
     'sh',
     '-c',
-    `! git log --format=%s HEAD | rg -vx 'sync: [0-9]{2}/[0-9]{2}/[0-9]{2}'`,
+    `! git log --format=%s HEAD | grep -Evx 'sync: [0-9]{2}/[0-9]{2}/[0-9]{2}'`,
   ],
   'test': ['claude', 'plugin', 'test', 'plugins/subether'],
   'tsc': ['bunx', 'tsc', '-p', '.'],
@@ -63,5 +65,22 @@ if (!hasTypes) {
   console.log('– tsc:mod skipped: no engine-written types in this checkout');
 }
 const steps = Object.entries(STEPS).filter(([name]) => hasTypes || name !== 'tsc:mod');
-const results = await Promise.all(steps.map(async (step) => isGreen(step)));
+// as many steps at once as the machine has cores, each core taking the next step as it frees: CI's three, given every step at once, starved tests that take a second here past their 5 s ⁅measured 2026-12-23⁆
+const queue = steps.values();
+const areRestGreen = async (): Promise<boolean> => {
+  const { done, value } = queue.next();
+  if (done === true) {
+    return true;
+  }
+  const isOk = await isGreen(value);
+  return (await areRestGreen()) && isOk;
+};
+// line-walk's two processes hold two of the cores from the start, which take the next steps once it ends
+const isPairGreen = async (): Promise<boolean> => {
+  const isOk = await isGreen(['line-walk', LINE_WALK]);
+  const rest = await Promise.all([areRestGreen(), areRestGreen()]);
+  return rest.every(Boolean) && isOk;
+};
+const others = Math.max(1, navigator.hardwareConcurrency - 2);
+const results = await Promise.all([isPairGreen(), ...Array.from({ length: others }, areRestGreen)]);
 process.exitCode = results.every(Boolean) ? 0 : 1;

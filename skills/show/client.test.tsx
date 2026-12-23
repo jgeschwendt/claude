@@ -148,6 +148,9 @@ function type(input: HTMLInputElement, text: string): void {
   Reflect.set(HTMLInputElement.prototype, 'value', text, input);
   input.dispatchEvent(new Event('input', { bubbles: true }));
 }
+function press(input: HTMLInputElement, key: string): void {
+  input.dispatchEvent(new KeyboardEvent('keydown', { bubbles: true, cancelable: true, key }));
+}
 const REPLIES = ['More context', 'Deep compare', 'Show me a picture', 'Your call'];
 /**
 what every question ends on: the message's own ↵, Ask, the ⋯ with its one-click replies, then Resolve ✓
@@ -309,8 +312,7 @@ test('a fresh question starts on its ★, every pick-one option has a ↵, and t
     ['↵', '↵', ...TAIL],
   ]);
   expect(document.activeElement).toBe(note('land', 'hold'));
-  // a ticked pick-many option opens its comment too, but no ↵ of its own: its choice keeps the one tall ↵, set over
-  // the options' rows
+  // a ticked pick-many option opens its comment too, but no ↵ of its own: its choice keeps the one tall ↵, set over the options' rows
   pick('allow', 'docs');
   expect([rows('allow'), labels('allow')]).toEqual([
     [
@@ -506,11 +508,8 @@ test('Enter and ↵ send the picked option with its comment, and Ask no draft of
   });
   pick('land', 'hold');
   type(note('land', 'hold'), 'only this');
-  for (const key of ['a', 'Enter']) {
-    note('land', 'hold').dispatchEvent(
-      new KeyboardEvent('keydown', { bubbles: true, cancelable: true, key }),
-    );
-  }
+  press(note('land', 'hold'), 'a');
+  press(note('land', 'hold'), 'Enter');
   expect(await body(1)).toEqual({
     message: '',
     notes: { land: { hold: 'only this' } },
@@ -606,8 +605,7 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   await import('./client.tsx');
   await until(() => Object.keys(question('land')).some((key) => key.startsWith('__react')));
 
-  // a pick-one choice has a ↵ on every option, a pick-many one a single ↵ beside its options; either way the message
-  // box and Resolve, and with two choices one Send for all of them
+  // a pick-one choice has a ↵ on every option, a pick-many one a single ↵ beside its options; either way the message box and Resolve, and with two choices one Send for all of them
   expect([labels('land'), labels('allow'), labels('attribute'), labels('else')]).toEqual([
     ['↵', '↵', ...TAIL],
     ['↵', ...TAIL],
@@ -632,19 +630,18 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
     message: 'no hud here',
     question: 'else',
   });
-  await until(() => question('else').textContent?.includes('send again any time'));
+  await until(() => question('else').textContent.includes('send again any time'));
 
   // the lean is chosen from the start; a tap moves a pick-one's pick, and a second leaves it
   expect(checked('land')).toEqual(['land']);
-  for (const value of ['hold', 'hold']) {
-    pick('land', value);
-    expect(checked('land')).toEqual([value]);
-  }
+  pick('land', 'hold');
+  expect(checked('land')).toEqual(['hold']);
+  pick('land', 'hold');
+  expect(checked('land')).toEqual(['hold']);
 
   // his own words alone answer an option question with every pick taken back, and the resolved line reads them
-  for (const value of ['numeric', 'ascii']) {
-    pick('allow', value);
-  }
+  pick('allow', 'numeric');
+  pick('allow', 'ascii');
   send('allow', 'both, staged');
   const alone = await waited();
   expect(alone).toMatchObject({ kind: 'answer', message: 'both, staged', question: 'allow' });
@@ -669,7 +666,7 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   await until(() =>
     question('land')
       .querySelector('.thread')
-      ?.textContent?.includes('land: hold, I want to look — look first'),
+      ?.textContent.includes('land: hold, I want to look — look first'),
   );
   send('land', 'still there?');
   expect(await waited()).toMatchObject({ message: 'still there?' });
@@ -685,16 +682,12 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   await until(() => document.querySelector('main > article')?.id === 'question-land');
   expect(document.querySelector('.waiting')).toBeNull();
 
-  // a pick-many question: picks toggle on and off, and Enter in a ticked option's comment presses its one ↵, which
-  // sends them all
-  for (const value of ['docs', 'docs']) {
-    inputIn(question('allow'), `input[value=${value}]`).click();
-  }
+  // a pick-many question: picks toggle on and off, and Enter in a ticked option's comment presses its one ↵, which sends them all
+  pick('allow', 'docs');
+  pick('allow', 'docs');
   await until(() => question('allow').querySelectorAll('input:checked').length === 2);
   type(note('allow', 'ascii'), 'only these');
-  note('allow', 'ascii').dispatchEvent(
-    new KeyboardEvent('keydown', { bubbles: true, cancelable: true, key: 'Enter' }),
-  );
+  press(note('allow', 'ascii'), 'Enter');
   expect(await waited()).toMatchObject({
     notes: { rules: { ascii: 'only these' } },
     picks: { rules: ['numeric', 'ascii'] },
@@ -702,11 +695,10 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   await until(() =>
     question('allow')
       .querySelector('.thread')
-      ?.textContent?.includes('Allowed rules: default_numeric_fallback, non_ascii_literal'),
+      ?.textContent.includes('Allowed rules: default_numeric_fallback, non_ascii_literal'),
   );
 
-  // a question with two choices: a pick-one's ↵ sends just that option and its comment, a pick-many's tall ↵ just that
-  // choice's picks, Ask every choice's picks with the message
+  // a question with two choices: a pick-one's ↵ sends just that option and its comment, a pick-many's tall ↵ just that choice's picks, Ask every choice's picks with the message
   pick('attribute', 'drop');
   type(note('attribute', 'drop'), 'why keep it');
   buttonIn(question('attribute'), 'button[name=only][value="keep:drop"]').click();
@@ -729,9 +721,8 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   await until(() => question('attribute').querySelector(':scope .thread li') !== null && isIdle());
   expect(question('attribute').querySelectorAll('fieldset')).toHaveLength(2);
   expect([checked('attribute'), tall().disabled]).toEqual([['drop'], true]);
-  for (const value of ['tests', 'canon']) {
-    inputIn(question('attribute'), `input[value=${value}]`).click();
-  }
+  pick('attribute', 'tests');
+  pick('attribute', 'canon');
   await until(() => checked('attribute').join(' ') === 'drop canon tests');
   tall().click();
   expect(await waitedBare()).toEqual({
@@ -767,7 +758,7 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   // he resolves a question himself: `show wait` hears it, and the question collapses to its line
   buttonIn(question('else'), 'button[value=resolve]').click();
   expect(await waited()).toMatchObject({ kind: 'resolve', question: 'else' });
-  await until(() => document.querySelector('.resolved')?.textContent?.includes('✓ Anything else?'));
+  await until(() => document.querySelector('.resolved')?.textContent.includes('✓ Anything else?'));
   // every question is a task: checked once resolved, a link to it either way
   expect(
     ['else', 'land'].map((id) => find(document, `.tasks a[href="#question-${id}"]`).textContent),

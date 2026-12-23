@@ -171,9 +171,7 @@ macos('a failed erase closes nothing', async () => {
   cli.kill();
 });
 
-// Both erase paths forget before and after the exit and remove exactly their own survivors: a background job is
-// removed from the list, an interactive CLI interrupted; KEEP's files and lines, a line merely naming an erased sid and
-// an unparsable one stay.
+// Both erase paths forget before and after the exit and remove exactly their own survivors: a background job is removed from the list, an interactive CLI interrupted; KEEP's files and lines, a line merely naming an erased sid and an unparsable one stay.
 macos(
   'erases a background and an interactive session, nothing else',
   async () => {

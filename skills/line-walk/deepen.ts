@@ -30,7 +30,7 @@ const batchOf = async (context: Context): Promise<Tally> => {
     .map((unit) => ({
       name: fociOf(unit).find((focus) => {
         const stored = recordOf(unit, focus);
-        return !isFresh(stored, unit, { errored, focus }) && !isLeftOpen(stored, unit, context);
+        return !isFresh(stored, unit, { errored, focus }) && !isLeftOpen(stored, context);
       }),
       unit,
     }))
@@ -43,15 +43,17 @@ const batchOf = async (context: Context): Promise<Tally> => {
 };
 
 /**
-how a round left the search: `go`, it walked, so the next follows at once; `held`, it walked nothing yet a pick was
-claimed elsewhere or found walked under its claim, retried at the next wake (a ledger change: the holder's record);
-`idle`, nothing left to deepen
+how a round left the search: `go`, it walked, so the next follows at once; `held`, it walked nothing yet a unit or a
+pick was claimed elsewhere or found walked under its claim, retried at the next wake (a ledger change: the holder's
+record) or within a minute (a holder gone without one, forever.ts); `idle`, nothing left to deepen; `empty`, no file
+left under the scopes to walk at all, until one is tracked or read there again
 */
-type Rest = 'go' | 'held' | 'idle';
+type Rest = 'empty' | 'go' | 'held' | 'idle';
 // what a round says once on coming to rest, each a line
 const SAID: Readonly<Record<Exclude<Rest, 'go'>, (tally: Tally) => string>> = {
+  empty: () => 'idle: no file is left under the scopes, nothing walked until one is\n',
   held: ({ held, skipped }) =>
-    `held: ${held + skipped} claimed elsewhere, retried at the next ledger change\n`,
+    `held: ${held + skipped} claimed elsewhere, retried at the next ledger change or within a minute\n`,
   idle: () => 'idle: nothing left to deepen\n',
 };
 const restOf = ({ attempted, held, skipped }: Tally): Rest => {
@@ -73,13 +75,15 @@ const deepen = async (
   // --forever's own end or the run's stop signal: neither leaves the round at rest
   const isEnded = (): boolean =>
     context.bound?.isEnded() === true || context.io.signal?.aborted === true;
-  const code = await settle(context, idle);
-  const tally = isEnded() ? tallyOf([]) : await batchOf(context);
-  const now = restOf(tally);
+  const settled = await settle(context, idle);
+  const batch = isEnded() ? tallyOf([]) : await batchOf(context);
+  // a unit the settle found claimed elsewhere holds the round as a pick of the batch does
+  const tally = { ...batch, held: batch.held + settled.held };
+  const now = settled.isEmpty ? 'empty' : restOf(tally);
   if (now !== 'go' && now !== rest && !isEnded()) {
     context.io.stdout(SAID[now](tally));
   }
-  return { code: tally.errors > 0 ? 1 : code, rest: now };
+  return { code: tally.errors > 0 ? 1 : settled.code, rest: now };
 };
 
 export { type Rest, deepen };

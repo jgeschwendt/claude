@@ -9,7 +9,7 @@ import { run } from './cli.ts';
 import { speak } from './owner.ts';
 import { threadShape } from './shapes.ts';
 
-const { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
+const { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
 const { dirname } = process.getBuiltinModule('node:path');
 
@@ -69,13 +69,14 @@ const ready = async (root: string): Promise<Record<string, unknown>> => {
   return ready(root);
 };
 /**
-a `show serve` child on `root`, and its health once it answers
+a `show serve` child on `root`, `flags` bun's own, and its health once it answers
 */
 const start = async (
   root: string,
   extra: Record<string, string> = {},
+  flags: readonly string[] = [],
 ): Promise<[Bun.Subprocess<'ignore', 'pipe', 'pipe'>, Record<string, unknown>]> => {
-  const child = Bun.spawn([process.execPath, `${DIR}/show`, 'serve'], {
+  const child = Bun.spawn([process.execPath, ...flags, `${DIR}/show`, 'serve'], {
     env: {
       ...ENV,
       SHOW_PORT: '0',
@@ -212,15 +213,32 @@ test('a hud that dies under the daemon ends it, loudly', async () => {
   expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(/hud exit 137\n.*exit hud\n$/u);
 });
 
+/**
+loaded into a daemon before its own code: its fs.watch replaced, as macOS may lose an event, by one that writes what it
+was asked to watch to `asked`, tells a checkout's burst (two events) at each SIGUSR2, and holds the process until closed
+*/
+const watchedBy = (asked: string): string => `
+  const fs = process.getBuiltinModule('node:fs');
+  fs.watch = (directory, options, listener) => {
+    fs.appendFileSync(${JSON.stringify(asked)}, JSON.stringify([directory, options]) + '\\n');
+    process.on('SIGUSR2', () => {
+      listener('change', 'serve.ts');
+      listener('change', 'serve.ts');
+    });
+    const held = setInterval(() => {}, ${HOUR_MS});
+    return { close: () => clearInterval(held) };
+  };
+`;
+
 test("hud's source changing on disk ends the daemon once the burst settles, drained, exit 0 and said", async () => {
   const root = mkdtempSync('/tmp/show-');
-  const source = `${root}/hud`;
-  cpSync(dirname(Bun.resolveSync('@jlg/hud/serve', DIR)), source, { recursive: true });
-  const [daemon, { hud }] = await start(root, { SHOW_HUD: `${source}/serve.ts` });
-  const text = readFileSync(`${source}/serve.ts`, 'utf8');
-  // a checkout's burst: two writes, one restart
-  writeFileSync(`${source}/serve.ts`, text);
-  writeFileSync(`${source}/serve.ts`, text);
+  writeFileSync(`${root}/watch.js`, watchedBy(`${root}/asked`));
+  const [daemon, { hud }] = await start(root, {}, ['--preload', `${root}/watch.js`]);
+  const source = dirname(Bun.resolveSync('@jlg/hud/serve', DIR));
+  expect(readFileSync(`${root}/asked`, 'utf8')).toBe(
+    `${JSON.stringify([source, { recursive: true }])}\n`,
+  );
+  daemon.kill('SIGUSR2');
   expect(await daemon.exited).toBe(0);
   await untilGone(hud);
   expect(readFileSync(`${root}/show/show.log`, 'utf8')).toMatch(
@@ -324,8 +342,7 @@ test("the embedded hud's threads carry over: hud takes the old store in place, a
     { [POSITION]: 1, message: 'ok', question: 'asked' },
   ]);
   expect(await states()).toEqual(['resolved 2', 'agent read 3', 'agent read 5', 'resolved 1']);
-  // a reply sent as his word on a thread already read: hud has taken his word before the watch's line is back at the
-  // daemon, which reads hud's threads afresh and so reads his word first
+  // a reply sent as his word on a thread already read: hud has taken his word before the watch's line is back at the daemon, which reads hud's threads afresh and so reads his word first
   await speak(door, {
     action: 'reply',
     id: '0b000000-0000-4000-8000-000000000000',

@@ -243,18 +243,21 @@ for (const [name, environment, path] of [
   });
 }
 
-for (const [name, options, line] of [
-  ['exits non-zero', { exitCode: 1 }, `tool log: Error: /logs/${DAY}.jsonl: read-only`],
-  ['cannot start', { isRefused: true }, expect.stringMatching(/^tool log: /u)],
-] as const) {
-  test(`an append that ${name} logs once, and the result still returns`, async ($, on) => {
-    const { logs, time } = engine(on, options);
-    expect(await call($, time, { file_path: '/w/a.md', tool: 'Read' })).toMatchObject({
-      result: 'ran',
-    });
-    expect(logs).toEqual([line]);
+test('an append that exits non-zero logs once, and the result still returns', async ($, on) => {
+  const { logs, time } = engine(on, { exitCode: 1 });
+  expect(await call($, time, { file_path: '/w/a.md', tool: 'Read' })).toMatchObject({
+    result: 'ran',
   });
-}
+  expect(logs).toEqual([`tool log: Error: /logs/${DAY}.jsonl: read-only`]);
+});
+
+test('an append that cannot start logs once, and the result still returns', async ($, on) => {
+  const { logs, time } = engine(on, { isRefused: true });
+  expect(await call($, time, { file_path: '/w/a.md', tool: 'Read' })).toMatchObject({
+    result: 'ran',
+  });
+  expect(logs).toEqual([expect.stringMatching(/^tool log: /u)]);
+});
 
 test('a typed prompt of 400 characters goes on unchanged and appends one unjudged line, keys in wire order', async ($, on) => {
   const { appends, time } = engine(on);

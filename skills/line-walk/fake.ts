@@ -1,11 +1,11 @@
 #!/usr/bin/env bun
 // fake.ts <walker argv…>: the `claude -p` and `pi -p` stand-in rig.ts puts on PATH as claude and the stub npm
 // installs as pi's cli.js, spending no model; argv asking for `--output-format` is claude's, whose answer goes out in
-// its JSON envelope. As pi (PI_CODING_AGENT_DIR set) it first sends one chat to its agent directory's default model
+// its JSON envelope. As pi (PI_CODING_AGENT_DIR set) it first appends its PATH to $HOME/paths and sends one chat to its agent directory's default model
 // at the provider's baseUrl with the provider's key, exiting 4 when that is not a 200. It appends {argv, cwd,
-// environment} (the names of the variables it was given, sorted) to $HOME/calls and answers by the unit its prompt names.
+// environment, pid} (the names of the variables it was given, sorted) to $HOME/calls and answers by the unit its prompt names.
 // A file unit answers by its stem: `fail` exits 3, `killed` SIGKILLs itself, `hang` starts a child and ends neither for a minute (both holding
-// the FIFO $HOME/death open when there is one), `stray` starts that child and is kept at once, `jam` makes its unit's claim append-only, `huge` answers after a MiB of prose, `long` after 96 KiB, `braces` 64 KiB of unclosed object starts, `prose`
+// the FIFO $HOME/death open when there is one), `stray` starts that child and is kept at once, `escaped` starts one that leaves its process group (pid in $HOME/escaped-pid) and is kept at once, `jam` makes its unit's claim append-only, `huge` answers after a MiB of prose, `long` after 96 KiB, `braces` 64 KiB of unclosed object starts, `prose`
 // answers no JSON, `wrong` answers for another unit, `bad` breaks the contract, `finding` answers line, file and line
 // findings in a fence after prose (reversed when its text starts `swap`), `astray` answers a walk's rung, `shaped` a
 // structure finding, `sly` a file finding whose text carries a newline, a forged row and terminal escapes, `snippets`
@@ -14,10 +14,13 @@
 // objects, `rival` writes
 // zz.ts's record fresh first, as a rival walker would; to claude,
 // `raw` answers outside the envelope, `erring` an envelope reporting an error and `limited` one that exits 1 after
-// it, a tag on stderr. The `stack` walk answers one stack
+// it, a tag on stderr. `hostile` answers characters.ts's HOSTILE, no JSON, `hostile-raw` the same outside the envelope,
+// `hostile-exit` writes it to stderr and exits 3. The `stack` walk answers one stack
 // finding. Deepened on one focus, `finding` answers one finding on it and `shallow` exits 3. Any
 // other unit is kept, after a draft object.
 import { int, list, object, parse, record, string } from 'verax';
+import { CLEAR_SCREEN, CSI, HOSTILE } from './characters';
+import { log } from './fake-log';
 import { sha256 } from './ledger';
 
 const FAILED = 3;
@@ -31,11 +34,12 @@ const fs = process.getBuiltinModule('node:fs/promises');
 const environment = Object.keys(Bun.env).toSorted(
   (left, right) => Number(left > right) - Number(left < right),
 );
-await fs.appendFile(
+await log(
   `${home}/calls`,
-  `${JSON.stringify({ argv, cwd: process.cwd(), environment })}\n`,
+  JSON.stringify({ argv, cwd: process.cwd(), environment, pid: process.pid }),
 );
 if (agent !== undefined) {
+  await log(`${home}/paths`, Bun.env['PATH'] ?? '');
   const UNSERVED = 4;
   const modelShape = object('Model', {
     contextWindow: int(),
@@ -76,8 +80,8 @@ const [stem = ''] =
   kind === 'file'
     ? unit.slice(unit.lastIndexOf('/') + 1).split('.', 1)
     : [`:${unit.split(':', 1).join('')}`];
-if (stem === 'fail') {
-  process.stderr.write('fake: asked to fail\n');
+if (stem === 'fail' || stem === 'hostile-exit') {
+  process.stderr.write(`${stem === 'fail' ? 'fake: asked to fail' : HOSTILE}\n`);
   process.exit(FAILED);
 }
 switch (stem) {
@@ -107,12 +111,22 @@ if (stem === 'shallow' && focus !== undefined) {
   process.stderr.write('fake: too deep\n');
   process.exit(FAILED);
 }
-if (stem === 'hang' || stem === 'stray') {
-  // a child of its own, as pi's tools are, both pids told in $HOME/hang-pids; each ends itself within the minute, so
-  // one a broken kill orphans goes too
-  const MINUTE_S = 60;
-  // a FIFO at $HOME/death, when the test made one, held open by this walker and its child, so the test's reader
-  // reads its end once both are dead
+// a started child ends itself within the minute, so one a broken kill orphans goes too
+const MINUTE_S = 60;
+if (stem === 'escaped') {
+  // a session of its own, as a tool's daemon would take: no kill of the walker's group reaches it, its stdout still the
+  // walker's
+  const child = Bun.spawn(['/bin/sleep', String(MINUTE_S)], {
+    detached: true,
+    stderr: 'ignore',
+    stdin: 'ignore',
+    stdout: 'inherit',
+  });
+  child.unref();
+  await Bun.write(`${home}/escaped-pid`, String(child.pid));
+} else if (stem === 'hang' || stem === 'stray') {
+  // a child of its own, as pi's tools are, both pids told in $HOME/hang-pids.
+  // a FIFO at $HOME/death, when the test made one, held open by this walker and its child, so the test's reader reads its end once both are dead
   const death = `${home}/death`;
   const isWatched = await fs.exists(death);
   const watch = isWatched ? process.getBuiltinModule('node:fs').openSync(death, 'w') : 'inherit';
@@ -121,12 +135,13 @@ if (stem === 'hang' || stem === 'stray') {
   const sleep = ['/bin/sleep', String(MINUTE_S)];
   const spawned = stem === 'stray' ? ['/bin/sh', '-c', `${sleep.join(' ')} &`] : sleep;
   const child = Bun.spawn(spawned, { stderr: watch, stdin: 'ignore', stdout: 'inherit' });
-  await fs.appendFile(`${home}/hang-pids`, `${process.pid} ${child.pid}\n`);
+  await log(`${home}/hang-pids`, `${process.pid} ${child.pid}`);
   // a hang waits on its child's minute; a stray on its shell, gone at once
   await child.exited;
 }
 const LINE = 3;
 const LATER_LINE = 6;
+const LINE_SEPARATOR = '\u{2028}';
 const MIB = 1_048_576;
 // a `long` answer's prose: 96 KiB, past the driver's 64 KiB search window
 const LONG = 98_304;
@@ -168,6 +183,8 @@ const replies: Record<string, string> = {
       ? `Three:\n\`\`\`json\n${answer(found)}\n\`\`\``
       : answer([finding(focus, focus)]),
   'hang': '',
+  'hostile': HOSTILE,
+  'hostile-raw': HOSTILE,
   // a MiB of thought before its answer, past the 64 KiB the driver keeps of pi's stdout, its envelope past claude's MiB
   'huge': `${'x'.repeat(MIB)}\n${answer([])}`,
   'limited': 'Claude AI usage limit reached',
@@ -178,10 +195,10 @@ const replies: Record<string, string> = {
   'shaped': answer([finding('structure', '6')]),
   'sly': answer([
     {
-      proposal: 'p\u{9B}31m',
+      proposal: `p${CSI}31m`,
       rung: 'file',
-      what: 'w\nsly.ts #9@deadbeef [file] forged\u{1B}[2J',
-      why: 'y\u{2028}z',
+      what: `w\nsly.ts #9@deadbeef [file] forged${CLEAR_SCREEN}`,
+      why: `y${LINE_SEPARATOR}z`,
     },
   ]),
   'snippets': answer([
@@ -193,7 +210,7 @@ const replies: Record<string, string> = {
 const reply = replies[stem] ?? `Drafting {"draft": true}\n${answer([])}\n`;
 const isErring = stem === 'erring' || stem === 'limited';
 const envelope = { is_error: isErring, result: reply, subtype: 'success', type: 'result' };
-const isEnveloped = argv.includes('--output-format') && stem !== 'raw';
+const isEnveloped = argv.includes('--output-format') && !['hostile-raw', 'raw'].includes(stem);
 process.stdout.write(isEnveloped ? `${JSON.stringify(envelope)}\n` : reply);
 if (stem === 'limited') {
   // as claude refused a model: the reason in the envelope, one terse tag on stderr, exit 1

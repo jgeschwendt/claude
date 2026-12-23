@@ -3,8 +3,7 @@
 
 // the rung a directory unit walks; a file unit walks every containment rung but this one
 const DIRECTORY = 'directory';
-// --forever's last focus for each file and directory unit, its best structure from scratch: no ladder rung, so walked
-// only when deepened, and ranked between the walks and the rungs
+// --forever's last focus for each file and directory unit, its best structure from scratch: no ladder rung, so walked only when deepened, and ranked between the walks and the rungs
 const STRUCTURE = 'structure';
 // the section, from its heading to the next one or the end
 const SECTION = /^## The ladder\n(?<text>[\s\S]*?)(?=^## |(?![\s\S]))/mu;

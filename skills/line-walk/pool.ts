@@ -7,8 +7,7 @@
 // sweep's leftovers; with --jobs (at most 32) walkers' five each, well under 256
 const FILES_AT_ONCE = 64;
 
-// A failure stops the pool: no worker takes an item after it, those in flight finish, and it rejects with the one
-// failure, or an AggregateError of every one, each named in its message, so none goes unsaid.
+// A failure stops the pool: no worker takes an item after it, those in flight finish, and it rejects with the one failure, or an AggregateError of every one, each named in its message, so none goes unsaid.
 const pooled = async <T, R>(
   items: readonly T[],
   size: number,

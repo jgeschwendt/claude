@@ -1,0 +1,9 @@
+{
+  "name": "line-walk",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#characters": "./characters.ts",
+    "#shown": "./shown.ts"
+  }
+}

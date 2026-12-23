@@ -2,15 +2,13 @@
 // pty.ts <verb> …: hold a TUI (default `claude agents`) in a pty behind a Unix socket, so an agent with only a shell
 // can read its screen and type into it. Exit 1 with one line on stderr when a verb cannot do or verify its work.
 import { Terminal } from '@xterm/headless';
+import { CTRL_R, CTRL_U, CTRL_X, DOWN, ESC, UP } from './keys';
 
-const DOWN = '\u{1B}[B';
-const ESC = '\u{1B}';
 const POLL_MS = 50;
 const PRIVATE_DIR = 0o700;
 const PRIVATE_SOCKET = 0o177;
 const SETTLE_MS = 1000;
 const START_MS = 5000;
-const UP = '\u{1B}[A';
 const fs = process.getBuiltinModule('node:fs');
 const { CLAUDE_JOB_DIR: job } = Bun.env;
 const { positionals, values } = process.getBuiltinModule('node:util').parseArgs({
@@ -183,17 +181,17 @@ const verbs: Record<string, (...argv: string[]) => Promise<string>> = {
     const target = name(cursor(before));
     const count = (lines: string[]): number => lines.filter((line) => name(line) === target).length;
     // a confirm that never shows still ends below, as the row still listed
-    await step('\u{18}', (lines) => cursor(lines).includes('ctrl+x again to remove'));
-    return (await step('\u{18}', (lines) => count(lines) < count(before)))
+    await step(CTRL_X, (lines) => cursor(lines).includes('ctrl+x again to remove'));
+    return (await step(CTRL_X, (lines) => count(lines) < count(before)))
       ? `removed ${target}\n`
       : fail(`${target} is still listed: the confirm lapsed or was refused`);
   },
   rename: async (prefix, next) => {
     const was = name(cursor(await select(prefix)));
-    if (!(await step('\u{12}', isEditing))) {
+    if (!(await step(CTRL_R, isEditing))) {
       fail(`ctrl+r opened no edit field on ${was}`);
     }
-    await call('send', '\u{15}');
+    await call('send', CTRL_U);
     if (!(await step(next, (lines) => name(cursor(lines)) === next))) {
       await cancel(`the field does not read ${next}`);
     }

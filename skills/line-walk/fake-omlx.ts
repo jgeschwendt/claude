@@ -2,19 +2,21 @@
 // fake-omlx.ts serve <omlx serve's flags>: the `omlx` stand-in the stub `uv` installs in rig.ts's scratch, loading no
 // model. It appends {argv, home, isKeyed, pid} to <base path>/calls, `term` when a SIGTERM drains it, and `chat <n>`
 // per chat request (`max_tokens` n); `<base path>/mode` picks its behaviour: `crash` exits 5 before it starts, `mute`
-// never says it started, `late` binds half a second after its lifespan line, `deaf` says it runs yet binds nothing,
+// never says it started, `late` binds half a second after its lifespan line, `gated` binds once the test writes to the
+// FIFO `<base path>/bind`, `deaf` says it runs yet binds nothing,
 // `sick` answers health 503, `stall` logs `health` and never answers it, `hold` never answers the warm, `refuse`
-// answers the warm 507, `die` exits 9 at the first chat after the warm. Otherwise it logs uvicorn's lifespan line,
-// binds, logs uvicorn's running line, answers health 200, and a chat 200 when its bearer is OMLX_API_KEY's (401 when
-// not).
+// answers the warm 507, `die` exits 9 at the first chat after the warm, `escaped` starts a child that leaves its process
+// group, its stdout and stderr still the server's (pid in <base path>/escaped-pid). Otherwise it logs uvicorn's lifespan
+// line, binds, logs uvicorn's running line, answers health 200, and a chat 200 when its bearer is OMLX_API_KEY's (401
+// when not).
+import { log } from './fake-log';
+
 const argv = Bun.argv.slice(2);
 const flag = (name: string): string => argv[argv.indexOf(name) + 1] ?? '';
 const base = flag('--base-path');
 const { HOME: home = '', OMLX_API_KEY: key = '' } = Bun.env;
 const fs = process.getBuiltinModule('node:fs/promises');
-const record = async (line: unknown): Promise<void> => {
-  await fs.appendFile(`${base}/calls`, `${JSON.stringify(line)}\n`);
-};
+const record = async (line: unknown): Promise<void> => log(`${base}/calls`, JSON.stringify(line));
 const modeFile = Bun.file(`${base}/mode`);
 const written = (await modeFile.exists()) ? await modeFile.text() : '';
 const mode = written.trim();
@@ -41,9 +43,29 @@ const said = (line: string): void => {
 if (mode !== 'mute') {
   said('Application startup complete.');
 }
-if (mode === 'late') {
-  const LATE_MS = 500;
-  await Bun.sleep(LATE_MS);
+switch (mode) {
+  case 'late': {
+    const LATE_MS = 500;
+    await Bun.sleep(LATE_MS);
+    break;
+  }
+  case 'gated': {
+    await fs.readFile(`${base}/bind`);
+    break;
+  }
+  case 'escaped': {
+    // ends itself within the minute, so one a failed test leaves goes too
+    const child = Bun.spawn(['/bin/sleep', '60'], {
+      detached: true,
+      stderr: 'inherit',
+      stdin: 'ignore',
+      stdout: 'inherit',
+    });
+    child.unref();
+    await Bun.write(`${base}/escaped-pid`, String(child.pid));
+    break;
+  }
+  default:
 }
 const serve = (options: Parameters<typeof Bun.serve>[0]): void => {
   if (mode !== 'deaf') {

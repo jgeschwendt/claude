@@ -172,19 +172,26 @@ for (const tone of ['49 #87af87', '50 #d7af5f', '75 #ff8700', '90 #ff5f5f']) {
   });
 }
 
-for (const surface of ['terminal', 'desktop'] as const) {
-  test(`the row yields before the first reading, then keeps the hint beneath: ${surface}`, async ($, on) => {
-    engine(on);
-    expect(await row($, { surface })).toBe(BENEATH);
-    await measure($);
-    expect(await row($, { surface })).toStartWith('Fable 5.1 ');
-    const ui = await mount($, { surface });
-    const box = await ui.find({ type: 'Box' });
-    expect(box?.text).toEndWith(BENEATH);
-    await ui.unmount();
-  });
-}
+const expectYield = async ($: Engine, surface: RenderSurface): Promise<void> => {
+  expect(await row($, { surface })).toBe(BENEATH);
+  await measure($);
+  expect(await row($, { surface })).toStartWith('Fable 5.1 ');
+  const ui = await mount($, { surface });
+  const box = await ui.find({ type: 'Box' });
+  expect(box?.text).toEndWith(BENEATH);
+  await ui.unmount();
+};
+test('the row yields before the first reading, then keeps the hint beneath: terminal', async ($, on) => {
+  engine(on);
+  await expectYield($, 'terminal');
+});
+test('the row yields before the first reading, then keeps the hint beneath: desktop', async ($, on) => {
+  engine(on);
+  await expectYield($, 'desktop');
+});
 
+const BELL = '\u{7}';
+const ESC = '\u{1B}';
 const FULL = `,"cost":{"usd":1.2}${five(RESET, USED)}`;
 const SEGMENTS: [string, string, number | string | undefined, string, (text: string) => void][] = [
   [
@@ -218,8 +225,8 @@ const SEGMENTS: [string, string, number | string | undefined, string, (text: str
   ],
   [
     'hostile text, inert',
-    'M\u{1B}]0;x\u{7}',
-    'l\u{1B}ow',
+    `M${ESC}]0;x${BELL}`,
+    `l${ESC}ow`,
     '',
     (text): void => {
       expect(text).toStartWith('M]0;x (low) ');
@@ -228,7 +235,7 @@ const SEGMENTS: [string, string, number | string | undefined, string, (text: str
   [
     'a bell for effort',
     'm',
-    '\u{7}',
+    BELL,
     '',
     (text): void => {
       expect(text).not.toContain('(');
@@ -237,7 +244,7 @@ const SEGMENTS: [string, string, number | string | undefined, string, (text: str
   [
     'high behind an escape',
     'm',
-    'hig\u{1B}h',
+    `hig${ESC}h`,
     '',
     (text): void => {
       expect(text).not.toContain('(');

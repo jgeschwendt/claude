@@ -17,6 +17,7 @@ import {
   union,
   unknown,
 } from 'verax';
+import { nameOf } from '#shown';
 
 // a plan's bounds: queries, rows a query, milliseconds a request, bytes a response (32 MiB)
 const QUERIES = 8;
@@ -298,9 +299,9 @@ const summaryOf = ({ candidates, limitBytes, rejected }: Snapshot, out: string):
     `survey: ${candidates.length} candidates · ${rejects} rejected · weights ≤ ${gib(limitBytes)}`,
     ...candidates
       .slice(0, SHOWN)
-      .map(({ bytes, id, license }) => `${id} · ${gib(bytes)} · ${license}`),
+      .map(({ bytes, id, license }) => `${nameOf(id)} · ${gib(bytes)} · ${nameOf(license)}`),
     ...(candidates.length > SHOWN ? [`… ${candidates.length - SHOWN} more`] : []),
-    `${out}/snapshot.json`,
+    nameOf(`${out}/snapshot.json`),
   ].join('\n');
 };
 /**

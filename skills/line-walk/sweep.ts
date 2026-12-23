@@ -29,8 +29,7 @@ const sweepOne = async (directory: string, name: string, isClaims: boolean): Pro
     await (isPossiblyLive(Number(pid)) ? undefined : fs.rm(path, { force: true }));
     return;
   }
-  // a claim taken and let go, which removes it; a held one answers its holder and stays. What the lock guards is only
-  // the dead holder's pid, read and dropped.
+  // a claim taken and let go, which removes it; a held one answers its holder and stays. What the lock guards is only the dead holder's pid, read and dropped.
   await (isClaims ? held(path, async () => fs.readFile(path, 'utf8')) : undefined);
 };
 const sweep = async (state: string): Promise<void> => {

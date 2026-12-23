@@ -4,13 +4,11 @@
 // ledger prints the same bytes.
 import type { Io } from './context';
 import { type Finding, type UnitRecord, all, identityOf } from './ledger';
+import { nameOf, shown } from './shown';
 import { byCodeUnit } from './units';
 
 // the identity's hex a reference shows: one in four billion collides within a unit
 const IDENTITY_SHOWN = 8;
-// a `\uXXXX` escape's radix and digits
-const HEX = 16;
-const UNICODE_DIGITS = 4;
 
 type Numbered = { at: number; finding: Finding; number: number; record: UnitRecord };
 
@@ -43,24 +41,6 @@ a finding as --verdict names it: `<number>@<the first IDENTITY_SHOWN hex of its 
 const refOf = (number: number, finding: Finding): string =>
   `${number}@${identityOf(finding).slice(0, IDENTITY_SHOWN)}`;
 /**
-a walker's `text` as one JSON string, so a newline or terminal escape it wrote can neither fake a row nor drive the
-terminal: JSON escapes the C0 controls, and DEL, the C1 controls (CSI among them) and the two Unicode line breaks are
-escaped beside them
-*/
-const shown = (text: string): string =>
-  JSON.stringify(text).replaceAll(
-    /[\u{7F}-\u{9F}\u{2028}\u{2029}]/gu,
-    (char) => `\\u${(char.codePointAt(0) ?? 0).toString(HEX).padStart(UNICODE_DIGITS, '0')}`,
-  );
-/**
-a unit's name as every driver line prints it: as is, unless JSON would escape any of it (a newline, a terminal escape, a quote),
-then shown, quoted
-*/
-const nameOf = (unit: string): string => {
-  const quoted = shown(unit);
-  return quoted === `"${unit}"` ? unit : quoted;
-};
-/**
 a finding's rung, line and change in one phrase, the walker's text shown escaped
 */
 const lineOf = ({ line, proposal, rung, what }: Finding): string =>
@@ -89,4 +69,4 @@ const report = async (state: string, ranks: readonly string[], io: Io): Promise<
   return 0;
 };
 
-export { type Numbered, lineOf, nameOf, numbered, refOf, report };
+export { type Numbered, lineOf, numbered, refOf, report };

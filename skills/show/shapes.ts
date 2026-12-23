@@ -1,5 +1,4 @@
-// What the daemon, its CLI and its page each read of the others' data, checked at the boundary. Each object holds
-// the fields its readers use and tolerates the rest, as hud's threads carry a pin's left and top.
+// What the daemon, its CLI and its page each read of the others' data, checked at the boundary. Each object holds the fields its readers use and tolerates the rest, as hud's threads carry a pin's left and top.
 import { boolean, enums, int, list, literal, optional, record, string, tuple, union } from 'verax';
 import { loose } from '#loose';
 

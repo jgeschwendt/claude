@@ -7,7 +7,7 @@ const daemonImports = 11;
 /**
 Claude Code's hook payload fields, a snake_case wire format the mod matches on
 */
-const wireFields = '^(file_path|notification_type|tool_use_id)$';
+const wireFields = '^(file_path|tool_use_id)$';
 /**
 the fields /ab and /line-walk read of a `claude -p` JSON result, and /ab of a transcript's content parts
 */
@@ -36,6 +36,8 @@ export default defineConfig({
     // workflow scripts run in Claude Code's workflow runtime (injected globals, top-level return), not as modules
     'workflows/**',
   ],
+  // no rule warns: a warning fails the gate as an error does, so none piles up unseen. (2026-12-23)
+  options: { denyWarnings: true },
   overrides: [
     {
       // /ab parses `claude -p --output-format json` and its transcripts, /line-walk the former, snake_case wire formats
@@ -54,17 +56,18 @@ export default defineConfig({
       },
     },
     {
+      // pi loads an extension by its default export. (2026-12-23)
+      files: ['skills/line-walk/confine.ts'],
+      rules: { 'import/no-default-export': 'off' },
+    },
+    {
       files: ['plugins/**/*.{ts,tsx}'],
       rules: {
-        // `$.classic.Notification(...)` is a mods API name, not a constructor. (2026-11-05)
-        'eslint/new-cap': ['error', { capIsNewExceptionPattern: String.raw`^\$\.classic\.` }],
         // the React preset (react is a dependency, for skills/show) makes every .tsx function a declaration; the mod's
         // hooks are expressions, the base's default. (2026-11-23)
         'func-style': ['error', 'expression'],
         // a hook is `($, e, next) =>` and JSX compiles against the global `h`; options replace the base's, so its checkGeneric is restated. (2026-11-05)
         'id-length': ['error', { checkGeneric: false, exceptions: ['$', 'e', 'h'] }],
-        // a hook's handlers type `$`, `e` and `next` from the generated mods API, whose types are not readonly. (2026-11-05)
-        'typescript/prefer-readonly-parameter-types': 'off',
         // a hook's `.catch` handler is `($, e, next) =>`, not a promise rejection handler: its first parameter is the context. (2026-11-05)
         'unicorn/catch-error-name': ['error', { ignore: [String.raw`^\$$`] }],
         // `$.clock.every(ms, fn)` is the mods API timer, not an array method taking thisArg. (2026-11-05)
@@ -82,7 +85,6 @@ export default defineConfig({
       files: ['plugins/subether/tests/**'],
       rules: {
         'typescript/no-unnecessary-type-parameters': 'off',
-        'typescript/no-unsafe-assignment': 'off',
         'typescript/no-unsafe-return': 'off',
         'typescript/no-unsafe-type-assertion': 'off',
         'typescript/require-await': 'off',
@@ -112,8 +114,6 @@ export default defineConfig({
         'import-js/no-internal-modules': 'off',
         // a chart is inline SVG with role="img"; the `img` tag cannot hold drawn marks. (2026-11-23)
         'jsx-a11y/prefer-tag-over-role': 'off',
-        // show's page has no translation layer: its literal text is the UI. (2026-11-23)
-        'react/jsx-no-literals': 'off',
         // status lines, thread messages and chart rows are positional snapshots with no id; a list is replaced whole, never reordered. (2026-11-23)
         'react/no-array-index-key': 'off',
         // a figure is SVG the local agent authored for the plan; React has no other way to take markup as a string. (2026-11-24)
@@ -123,6 +123,11 @@ export default defineConfig({
         // fast refresh is a dev-server feature; show serves a built bundle and has none, and the daemon imports the page's `publish` and `selectorOf`. (2026-11-23)
         'react/only-export-components': 'off',
       },
+    },
+    {
+      // the page, its hydration and the test that drives both run against a DOM. (2026-12-23)
+      env: { browser: true },
+      files: ['skills/show/{client,client.test,page}.tsx'],
     },
     {
       // a verax schema is its call tree (tuple of literal and object of refine of record…), nested by construction. (2026-11-25)
@@ -148,9 +153,9 @@ export default defineConfig({
     },
   ],
   rules: {
-    // the base turns this off (one import per module, type names inline), yet oxlint 1.91.0 reports it; restated here until the base catches up. (2026-11-05)
-    'import/consistent-type-specifier-style': 'off',
     // process.env names (SHOW_HUD, XDG_STATE_HOME…) are SCREAMING_SNAKE object keys, React's `dangerouslySetInnerHTML` takes `{ __html }`, and the mods API matches hooks on Claude Code's snake_case payload fields. (2026-11-28)
     'names/case': ['error', { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', '__html', wireFields] }],
+    // the owner's call: a parameter is typed as its caller holds it, not wrapped readonly at every function. (2026-12-23)
+    'typescript/prefer-readonly-parameter-types': 'off',
   },
 });

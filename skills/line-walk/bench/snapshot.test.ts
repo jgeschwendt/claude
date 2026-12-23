@@ -1,8 +1,9 @@
 // The survey end to end against a fixture Hugging Face API on port 0 (fixtures/models.json: its rows keep the API's
 // notation): what it asks, what it keeps, what it filters and what it refuses; then the filter over every combination
 // of the fields it reads.
-import { afterAll, expect, test } from 'bun:test';
+import { afterAll, expect, onTestFinished, test } from 'bun:test';
 import { list, object, parse, record, string, unknown } from 'verax';
+import { HOSTILE } from '#characters';
 import { survey } from './snapshot';
 
 type Fixture = Record<string, unknown>;
@@ -22,6 +23,8 @@ const FIXTURES = parse(
   await Bun.file(`${import.meta.dir}/fixtures/models.json`).json(),
   fixturesShape,
 );
+// what may not reach a terminal raw, the line breaks between a stream's own lines aside
+const CONTROLS = /[^\P{Cc}\n]|\p{Bidi_Control}/u;
 const MEMSIZE = '68719476736';
 const NOT_FOUND = 404;
 const UNAVAILABLE = 503;
@@ -64,12 +67,15 @@ const server = Bun.serve({
 afterAll(async () => server.stop(true));
 const api = `http://127.0.0.1:${server.port}`;
 /**
-a scratch directory holding the named plan and the ledger, and the argv that names them
+a scratch directory holding the named plan and the ledger, removed as its test ends, and the argv that names them
 */
 const rig = async (plan: string, ledger = ''): Promise<{ argv: string[]; out: string }> => {
   const root = await process
     .getBuiltinModule('node:fs/promises')
     .mkdtemp(`${Bun.env['TMPDIR'] ?? '/tmp'}/survey-`);
+  onTestFinished(async () => {
+    await Bun.$`rm -rf ${root}`;
+  });
   await Bun.write(`${root}/plan.json`, JSON.stringify(FIXTURES.plans[plan]));
   await Bun.write(`${root}/ledger.jsonl`, ledger);
   const out = `${root}/snapshot`;
@@ -158,6 +164,29 @@ test('a killed run’s part is replaced; past ten candidates the summary cuts', 
   expect(summary.split('\n').slice(-TAIL)).toEqual(['… 2 more', `${out}/snapshot.json`]);
   expect(await Bun.file(`${out}/raw/7.json`).exists()).toBe(false);
   expect(asked.at(-1)?.url.searchParams.get('author')).toBe('mlx-community');
+});
+
+test('a card forging lines or driving the terminal is printed as text, by its summary and by its failure', async () => {
+  const forged = [
+    { cardData: Object.fromEntries([['license_name', HOSTILE]]), id: 'org/named' },
+    { id: `org/${HOSTILE}` },
+  ];
+  routes.set('mlx-community', json(forged));
+  const { argv, out } = await rig('cut');
+  const summary = await survey(argv);
+  expect(summary.split('\n')).toHaveLength(forged.length + 2);
+  expect(summary).not.toMatch(CONTROLS);
+  // the entry, its directory named by the same text and already there, so it refuses naming it
+  const named = argv.with(argv.indexOf('--out') + 1, `${out}/${HOSTILE}`);
+  await Bun.write(`${out}/${HOSTILE}/kept`, '');
+  const entry = Bun.spawn([process.execPath, `${import.meta.dir}/survey.ts`, ...named], {
+    stderr: 'pipe',
+  });
+  const [code, stderr] = await Promise.all([entry.exited, entry.stderr.text()]);
+  expect([code, stderr.split('\n').length]).toEqual([2, 2]);
+  expect(stderr).toStartWith('survey: ');
+  expect(stderr).toContain('forged');
+  expect(stderr).not.toMatch(CONTROLS);
 });
 
 test('every failed query fails the survey together, each named, and nothing is written', async () => {

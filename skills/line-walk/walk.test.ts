@@ -3,9 +3,11 @@
 import { expect, jest, spyOn, test } from 'bun:test';
 import { boolean, int, list, object, parse, string } from 'verax';
 import { WAKE_MS } from './bound';
-import { type Finding, load, sha256 } from './ledger';
+import { CLEAR_SCREEN, CSI, ESC } from './characters';
+import { type Finding, load, recordName, save, sha256 } from './ledger';
 import { snapshotOf } from './local';
 import {
+  PI_FLAGS,
   ROSTER,
   type Run,
   SKILL,
@@ -20,10 +22,13 @@ import {
   recordFile,
   recordOf,
   rejectionOf,
+  removed,
   rig,
   shortSkill,
   stream,
   takes,
+  teller,
+  toldOf,
 } from './rig';
 import { run } from './run';
 import { byCodeUnit } from './units';
@@ -39,8 +44,7 @@ const BINARY = Buffer.from('PNG\0data');
 const FOUND = 3;
 const LINE = 3;
 const LATER_LINE = 6;
-// units beyond the walks: three files and three directories in the first test, four changed by its edit, seven files
-// and the top in the error test
+// units beyond the walks: three files and three directories in the first test, four changed by its edit, seven files and the top in the error test
 const FIRST_UNITS = 6;
 const CHANGED_UNITS = 4;
 const ERROR_UNITS = 8;
@@ -63,8 +67,7 @@ const OPUS_JOBS = 8;
 const PI_JOBS = 2;
 // a test asserting the order of the calls walks one unit at a time, so they append in order; the rest spend JOBS
 const SEQUENTIAL = '1';
-// each walker's argv before the brief: opus read-only for real, no MCP server, hook, plugin, skill or settings file of
-// the owner's loaded, and in a permission mode that never asks, so a write is denied
+// each walker's argv before the brief: opus read-only for real, no MCP server, hook, plugin, skill or settings file of the owner's loaded, and in a permission mode that never asks, so a write is denied
 const PREFIXES = {
   opus: [
     '-p',
@@ -82,15 +85,13 @@ const PREFIXES = {
     '--output-format',
     'json',
   ],
-  pi: ['-p', '--no-session', '--no-mcp', '--no-approve', '--tools', 'read,grep,find,ls'],
+  pi: PI_FLAGS,
 };
 // --report's last line while a proposal is open
 const NEXT =
   'next: walk.ts <repo> --verdict <unit> <n>@<id> accept|reject "<reason>" | dup <unit> <m>@<id>';
 // the identity prefix --report prints beside a fake finding's number, its hex: its mark names its what and proposal
 const IDENTITY_SHOWN = 8;
-// long enough, the JS thread held, for a fake walker that has answered to exit and be reaped off-thread
-const REAPED_MS = 300;
 // omlx.ts's bound on oMLX's boot, its start and its health together
 const BOOT_BOUND_MS = 120_000;
 // what a pi run stopped while its oMLX boots or warms says
@@ -179,7 +180,7 @@ test.each(Object.entries(PREFIXES))(
   },
 );
 
-test(".gitattributes' linguist-generated and linguist-vendored files get no unit, still stale their directories, and are named to them; =false and unspecified mark nothing", async () => {
+test(".gitattributes' linguist-generated and linguist-vendored files get no unit, nor a directory of them alone, whose record stays; they still stale the directories above and are named to them; =false and unspecified mark nothing", async () => {
   const MARKED_SHOWN = 50;
   const vendored = Array.from({ length: MARKED_SHOWN + 1 })
     .keys()
@@ -187,19 +188,29 @@ test(".gitattributes' linguist-generated and linguist-vendored files get no unit
     .toArray();
   const { env, repository, root } = await rig({
     '.gitattributes':
-      'gen.ts linguist-generated\noff.ts linguist-generated=false\nvendor/** linguist-vendored\n',
+      'gen.ts linguist-generated\noff.ts linguist-generated=false\nsrc/vendor/** linguist-vendored\nvendor/** linguist-vendored\n',
     'gen.ts': 'g\n',
     'off.ts': 'o\n',
     'plain.ts': 'p\n',
+    // beside a file of ours, a directory is one to walk, told of the vendored below it
+    'src/ours.ts': 's\n',
+    'src/vendor/v.ts': 'v\n',
     ...Object.fromEntries(vendored.map((path) => [path, 'v\n'])),
   });
   const skill = await shortSkill(root);
+  // a vendored directory's record from when it was walked: still in the tree, so its open proposal stays to be judged
+  const walked = {
+    digest: 'd',
+    findings: [{ proposal: 'p', rung: 'directory', what: 'w', why: 'y' }],
+  };
+  await Bun.write(recordFile(repository, 'vendor'), JSON.stringify({ ...walked, unit: 'vendor' }));
   const first = await invoke(env, [repository, '--jobs', SEQUENTIAL], { skill });
   const units = [
     'file .gitattributes 0 findings',
     'file off.ts 0 findings',
     'file plain.ts 0 findings',
-    'directory vendor 0 findings',
+    'file src/ours.ts 0 findings',
+    'directory src 0 findings',
     'directory . 0 findings',
   ];
   // and the short ladder's one walk
@@ -214,25 +225,26 @@ test(".gitattributes' linguist-generated and linguist-vendored files get no unit
   const briefOf = (unit: string): string =>
     prompts.find((prompt) => prompt.includes(`Unit: ${unit}\n`)) ?? '';
   expect(briefOf('plain.ts (file)')).not.toContain(heading);
-  const vendor = briefOf('vendor (directory)');
-  expect(vendor).toContain(`${heading}, never propose a change to them:\n\n- vendor/v00.ts\n`);
-  expect(vendor).toContain('- vendor/v49.ts\n- … 1 more, each marked in .gitattributes\n');
-  expect(vendor).not.toContain('gen.ts');
+  const source = briefOf('src (directory)');
+  expect(source).toContain(`${heading}, never propose a change to them:\n\n- src/vendor/v.ts\n`);
+  expect(source).not.toContain('gen.ts');
   const top = briefOf('. (directory)');
   expect(top).toContain(
-    `${heading}, never propose a change to them:\n\n- gen.ts\n- vendor/v00.ts\n`,
+    `${heading}, never propose a change to them:\n\n- gen.ts\n- src/vendor/v.ts\n- vendor/v00.ts\n`,
   );
-  expect(top).toContain('- … 2 more,');
+  expect(top).toContain('- vendor/v47.ts\n- … 3 more, each marked in .gitattributes\n');
   expect(top).not.toContain('- off.ts');
   expect(briefOf(`stack:. (walk)`)).toContain('\n- gen.ts\n');
 
-  await Bun.write(`${repository}/gen.ts`, 'regenerated\n');
+  await Bun.write(`${repository}/src/vendor/v.ts`, 'vendored again\n');
   const changed = await invoke(env, [repository, '--jobs', SEQUENTIAL, '--rewalk-open'], { skill });
   expect(unitLines(changed.stdout)).toEqual([
+    'directory src 0 findings',
     'directory . 0 findings',
-    'fixed point after 2 passes: 2 walked, 0 errors',
+    'fixed point after 2 passes: 3 walked, 0 errors',
     '',
   ]);
+  expect(await recordOf(repository, 'vendor')).toEqual({ ...walked, unit: 'vendor' });
 });
 
 test('reports open proposals walks first, records a verdict, refuses an unknown unit or index, forgets an open record that left the tree', async () => {
@@ -291,7 +303,7 @@ test('reports open proposals walks first, records a verdict, refuses an unknown 
   expect(past.stderr).toContain('no finding #4 (3 findings)');
   expect(await claimsIn(repository)).toEqual([]);
 
-  await Bun.$`git -C ${repository} rm -q -r src`;
+  await removed(repository, 'src');
   await at([repository, 'src', '--jobs', JOBS]);
   expect(await recordFile(repository, 'src/deep/finding.ts').exists()).toBe(false);
   expect(await recordFile(repository, 'src').exists()).toBe(false);
@@ -312,7 +324,7 @@ test("--report prints a walker's what, proposal and why escaped, so its newlines
   const report = await invoke(env, [repository, '--report'], { skill });
   // the identity's JSON holds an absent line as null
   const id = sha256(
-    `["file",null,${JSON.stringify('w\nsly.ts #9@deadbeef [file] forged\u{1B}[2J')},${JSON.stringify('p\u{9B}31m')}]`,
+    `["file",null,${JSON.stringify(`w\nsly.ts #9@deadbeef [file] forged${CLEAR_SCREEN}`)},${JSON.stringify(`p${CSI}31m`)}]`,
   ).slice(0, IDENTITY_SHOWN);
   expect(report.stdout).toBe(
     [
@@ -326,7 +338,7 @@ test("--report prints a walker's what, proposal and why escaped, so its newlines
 });
 
 test("every driver line prints a unit's name as is, or escaped when it holds what JSON escapes, so a path's newline or terminal escape can neither forge a line nor reach the terminal", async () => {
-  const directory = 'e\u{1B}[2J\nx';
+  const directory = `e${CLEAR_SCREEN}\nx`;
   const [failing, odd] = [`${directory}/fail.ts`, `${directory}/odd.ts`];
   const [gone, sly] = [`${directory}/finding.js`, `${directory}/finding.ts`];
   const shown = JSON.stringify;
@@ -352,12 +364,12 @@ test("every driver line prints a unit's name as is, or escaped when it holds wha
     await judged(refOf(sly, '3'), 'dup', gone, refOf(gone, '1')),
     await judged('9@abcd', 'accept', 'r'),
   );
-  await Bun.$`git -C ${repository} rm -q ${gone}`;
+  await removed(repository, gone);
   runs.push(await invoke(env, [repository, '--jobs', JOBS]));
   await using live = await holding(`${claims}/${sha256(sly)}`);
   runs.push(await judged(first, 'accept', 'r'));
   const told = runs.map(({ stderr, stdout }) => `${stdout}${stderr}`).join('');
-  expect(told).not.toContain('\u{1B}');
+  expect(told).not.toContain(ESC);
   expect(
     [
       `file ${shown(failing)} error\n`,
@@ -386,7 +398,7 @@ test('a record removed between the ledger listing it and reading it is skipped; 
   const scan = spy.getMockImplementation() ?? spy;
   spy.mockImplementation(function scanned(this: Bun.Glob, options) {
     const listed = scan.call(this, options);
-    return (async function* removed(): AsyncGenerator<string> {
+    return (async function* raced(): AsyncGenerator<string> {
       const names = await Array.fromAsync(listed);
       if (names.includes(`${sha256('plain.ts')}.json`)) {
         process.getBuiltinModule('node:fs').rmSync(gone);
@@ -589,11 +601,11 @@ test("a stale record's open proposals are never walked over: the unit waits for 
   const missing = await invoke(env, [repository, '--jobs', JOBS], { skill });
   expect(missing.stdout).not.toContain('forgot');
   expect(await recordOf(repository, 'finding.ts')).toMatchObject({ unit: 'finding.ts' });
-  // once Git no longer lists it, they are told and dropped
-  await Bun.$`git -C ${repository} rm -q finding.ts`;
+  // once its removal is committed, they are told and dropped
+  await removed(repository, 'finding.ts');
   const gone = await invoke(env, [repository, '--jobs', JOBS], { skill });
   expect(gone.stdout).toStartWith(
-    `forgot finding.ts: ${FOUND} open proposals, its unit left the tree\n`,
+    `.: Git tracks no file there any more; its records are forgotten, but the judged\nforgot finding.ts: ${FOUND} open proposals, its unit left the tree\n`,
   );
 });
 
@@ -628,7 +640,8 @@ test("a re-walk at a new digest is briefed with the unit's judged history, the n
     `${earlier}\n\n- [line] 3 w1 → p1 (reject: ${reason})\n\nThe rungs and walks`,
   );
   const carried = await recordOf(repository, 'finding.ts');
-  expect(carried?.history).toEqual([rejected]);
+  // its age beside it: the write count of the walk that proposed it
+  expect(carried?.history).toEqual([{ ...rejected, written: 1 }]);
   expect(carried?.findings.map(({ verdict }) => verdict)).toEqual([
     undefined,
     undefined,
@@ -651,8 +664,7 @@ test("a re-walk at a new digest is briefed with the unit's judged history, the n
   const full = await recordOf(repository, 'finding.ts');
   expect(full?.history).toHaveLength(HISTORY);
 
-  // findings of any size: each line cut to 1024 chars and the list to 16 KiB, the newest kept, so the brief's argv
-  // stays bounded
+  // findings of any size: each line cut to 1024 chars and the list to 16 KiB, the newest kept, so the brief's argv stays bounded
   const LINE_CHARS = 1024;
   const EARLIER_CHARS = 16_384;
   // the newest lines that fit, each but the last with its newline
@@ -680,7 +692,7 @@ test("a re-walk at a new digest is briefed with the unit's judged history, the n
     ]),
   );
 
-  await Bun.$`git -C ${repository} rm -q -f finding.ts`;
+  await removed(repository, 'finding.ts');
   await invoke(env, [repository, '--jobs', SEQUENTIAL], { skill });
   expect(await recordFile(repository, 'finding.ts').exists()).toBe(true);
 });
@@ -837,6 +849,11 @@ test("install.ts is safe to rerun: the key kept, a stale model unlinked, oMLX's 
     stderr: `line-walk: no weights at ${snapshotOf(`${root}/empty`, incumbent)}: hf download ${repo} --revision ${revision}\n`,
     stdout: '',
   });
+  // a search tool that does not answer is never stamped as installed, nor what stood before left stamped
+  expect(await rejectionOf(installed({ ...env, LW_FAIL: 'rg' }))).toBe(
+    `Error: pi's tools in ${state}/bin do not find what is there, so a walk would miss it unsaid: rg (exit 1): mise ERROR not trusted`,
+  );
+  expect(await Bun.file(`${state}/pins`).exists()).toBe(false);
   // pi's directory gone, so npm runs again; a failing npm leaves no pi directory, and a rerun converges
   fs.rmSync(`${state}/pi`, { force: true, recursive: true });
   expect(await rejectionOf(installed({ ...env, LW_FAIL: 'npm' }))).toMatch(
@@ -846,6 +863,20 @@ test("install.ts is safe to rerun: the key kept, a stale model unlinked, oMLX's 
   expect([part.endsWith('.part'), others]).toEqual([true, []]);
   const converged = await installed(env);
   expect(converged.code).toBe(0);
+  // a lock moved under the same version is installed afresh, the tree before it and a venv of another pin gone
+  const moved = await shortSkill(root);
+  fs.unlinkSync(`${moved}/local`);
+  fs.cpSync(`${SKILL}/local`, `${moved}/local`, { recursive: true });
+  const lock = `${moved}/local/pi/package-lock.json`;
+  await Bun.write(lock, `${await Bun.file(lock).text()}\n`);
+  fs.mkdirSync(`${state}/venv/0.0.1/lib`, { recursive: true });
+  const [before = ''] = fs.readdirSync(`${state}/pi`);
+  expect(await installed(env, moved)).toMatchObject({ code: 0, stderr: '' });
+  const [after = '', ...older] = fs.readdirSync(`${state}/pi`);
+  const version = before.slice(0, before.indexOf('-') + 1);
+  expect([after.startsWith(version), after === before, older]).toEqual([true, false, []]);
+  expect(fs.readlinkSync(`${state}/bin/pi`)).toStartWith(`${state}/pi/${after}/`);
+  expect(fs.readdirSync(`${state}/venv`)).toHaveLength(1);
   const empty = `${root}/empty-skill`;
   await Bun.write(`${empty}/local/roster.json`, '[]');
   expect(await rejectionOf(installed(env, empty))).toBe(
@@ -937,21 +968,9 @@ test('a pi run fails loudly, never retrying, when its oMLX exits before it start
   // a health that never answers is bounded by what is left of the boot's 120 s
   jest.useFakeTimers();
   try {
-    const { watch } = process.getBuiltinModule('node:fs');
-    using watching = new DisposableStack();
-    const asked = Promise.withResolvers<boolean>();
-    const watcher = watch(`${state}/base`, (_event, name) => {
-      void (name === 'calls' ? omlxCalls(state) : Promise.resolve([])).then((logged) => {
-        if (logged.includes('health')) {
-          asked.resolve(true);
-        }
-      });
-    });
-    watching.defer(() => {
-      watcher.close();
-    });
+    const asked = await toldOf(`${state}/base/calls`);
     const stalled = walk('stall');
-    await asked.promise;
+    await asked.until((text) => text.includes('"health"\n'));
     jest.advanceTimersByTime(BOOT_BOUND_MS);
     expect(await stalled).toEqual({
       code: 1,
@@ -967,21 +986,13 @@ test('a pi run fails loudly, never retrying, when its oMLX exits before it start
   expect(await Bun.file(`${root}/calls`).exists()).toBe(false);
 
   const stop = new AbortController();
-  const { watch } = process.getBuiltinModule('node:fs');
-  {
-    using watching = new DisposableStack();
-    // the mute oMLX's start record: it is running, and will never say it started
-    const watcher = watch(`${state}/base`, (_event, name) => {
-      if (name === 'calls') {
-        stop.abort();
-      }
-    });
-    watching.defer(() => {
-      watcher.close();
-    });
-    // stopped during the boot: drained, nothing walked, no failure
-    expect(await walk('mute', stop.signal)).toEqual({ code: 0, stderr: '', stdout: BOOT_STOPPED });
-  }
+  const begun = await toldOf(`${state}/base/calls`);
+  const muted = walk('mute', stop.signal);
+  // the mute oMLX's start record: it is running, and will never say it started
+  await begun.until((text) => text !== '');
+  stop.abort();
+  // stopped during the boot: drained, nothing walked, no failure
+  expect(await muted).toEqual({ code: 0, stderr: '', stdout: BOOT_STOPPED });
   // a run aborted before it began waits for no start
   expect(await walk('mute', AbortSignal.abort())).toEqual({
     code: 0,
@@ -998,27 +1009,25 @@ test('a pi run fails loudly, never retrying, when its oMLX exits before it start
   );
   // oMLX killed under a walk in flight: the walk it ends errs, never reads as the run's stop
   await Promise.all([Bun.write(`${state}/base/mode`, ''), Bun.write(`${state}/base/calls`, '')]);
-  using dying = new DisposableStack();
-  const hung = watch(root, (_event, name) => {
-    if (name === 'hang-pids') {
-      void omlxCalls(state).then(([started]) => {
-        process.kill(parse(started, startShape).pid, 'SIGKILL');
-      });
-    }
-  });
-  dying.defer(() => {
-    hung.close();
-  });
-  const killed = await invoke(env, [repository, 'hang.ts', '--walker', 'pi', '--jobs', SEQUENTIAL]);
+  const hung = await toldOf(`${root}/hang-pids`);
+  const dying = invoke(env, [repository, 'hang.ts', '--walker', 'pi', '--jobs', SEQUENTIAL]);
+  await hung.until((text) => text !== '');
+  const [started] = await omlxCalls(state);
+  process.kill(parse(started, startShape).pid, 'SIGKILL');
+  const killed = await dying;
   expect(killed.code).toBe(1);
   expect(killed.stderr).toContain('line-walk: hang.ts: pi ended by SIGKILL (its oMLX died): ');
   expect(killed.stdout).toStartWith('file hang.ts error\n');
 });
 
+/**
+whether fake-omlx.ts's log tells the warm's one-token chat asked
+*/
+const isWarming = (text: string): boolean => text.includes('"chat 1"\n');
+
 test("a pi run waits for uvicorn's bind line, not its lifespan's; a throw while oMLX readies (a refused health) stops it first, so the driver exits; a stop mid-warm-up drains it and exits 0, nothing walked", async () => {
   const { env, repository, state } = await rig({ 'a.ts': 'a\n' });
   const argv = [repository, 'a.ts', '--walker', 'pi', '--jobs', SEQUENTIAL];
-  const { watch } = process.getBuiltinModule('node:fs');
   // the fake oMLX's pid, from its start record, and whether it is gone (a zombie counts: reaped by its new parent)
   const stoppedOf = async (): Promise<[unknown, boolean]> => {
     const logged = await omlxCalls(state);
@@ -1038,53 +1047,29 @@ test("a pi run waits for uvicorn's bind line, not its lifespan's; a throw while 
   expect(await walk('deaf')).toStartWith('TypeError: ECONNREFUSED');
   expect(await stoppedOf()).toEqual(['term', true]);
   const stop = new AbortController();
-  {
-    using watching = new DisposableStack();
-    const watcher = watch(`${state}/base`, (_event, name) => {
-      void (name === 'calls' ? omlxCalls(state) : Promise.resolve([])).then((logged) => {
-        if (logged.includes('chat 1')) {
-          stop.abort();
-        }
-      });
-    });
-    watching.defer(() => {
-      watcher.close();
-    });
-    await Promise.all([
-      Bun.write(`${state}/base/mode`, 'hold'),
-      Bun.write(`${state}/base/calls`, ''),
-    ]);
-    expect(await invoke(env, argv, { signal: stop.signal })).toEqual({
-      code: 0,
-      stderr: '',
-      stdout: BOOT_STOPPED,
-    });
-  }
+  await Promise.all([
+    Bun.write(`${state}/base/mode`, 'hold'),
+    Bun.write(`${state}/base/calls`, ''),
+  ]);
+  const warmed = await toldOf(`${state}/base/calls`);
+  const stopping = invoke(env, argv, { signal: stop.signal });
+  await warmed.until(isWarming);
+  stop.abort();
+  expect(await stopping).toEqual({ code: 0, stderr: '', stdout: BOOT_STOPPED });
   expect(await stoppedOf()).toEqual(['term', true]);
   // walk.ts stopped mid-warm-up drains, its oMLX stopped, and exits 0 as any stop does
   await Promise.all([
     Bun.write(`${state}/base/mode`, 'hold'),
     Bun.write(`${state}/base/calls`, ''),
   ]);
+  const warming = await toldOf(`${state}/base/calls`);
   const child = Bun.spawn([process.execPath, ENTRY, ...argv], {
     env,
     stderr: 'pipe',
     stdout: 'pipe',
   });
   try {
-    const warming = Promise.withResolvers<boolean>();
-    using watching = new DisposableStack();
-    const watcher = watch(`${state}/base`, () => {
-      void omlxCalls(state).then((logged) => {
-        if (logged.includes('chat 1')) {
-          warming.resolve(true);
-        }
-      });
-    });
-    watching.defer(() => {
-      watcher.close();
-    });
-    await warming.promise;
+    await warming.until(isWarming);
     child.kill('SIGTERM');
     const ended = await Promise.all([child.exited, child.stderr.text(), child.stdout.text()]);
     expect(ended).toEqual([
@@ -1105,9 +1090,15 @@ test("one pi run at a time, by the state directory's run lock, the second refuse
     await using live = await holding(`${state}/run.lock`);
     expect(await invoke(env, argv)).toEqual({
       code: 1,
-      stderr: `line-walk: another pi run holds ${state}/run.lock (pid ${live.pid}); one local run at a time\n`,
+      stderr: `line-walk: another pi run or install holds ${state}/run.lock (pid ${live.pid}); one at a time\n`,
       stdout: '',
     });
+    // nor does an install replace what that run stands on
+    const before = await Bun.file(`${state}/pins`).text();
+    await Bun.write(`${state}/pins`, 'older');
+    expect(await installed(env)).toMatchObject({ code: 1, stdout: '' });
+    expect(await Bun.file(`${state}/pins`).text()).toBe('older');
+    await Bun.write(`${state}/pins`, before);
   }
   expect(await omlxCalls(state)).toEqual([]);
   // the file a killed holder left, its lock gone with it, is taken over and let go
@@ -1132,17 +1123,7 @@ test("one pi run at a time, by the state directory's run lock, the second refuse
 
 test("walk.ts killed mid pi run: its oMLX's watchdog reads the driver's death and TERMs it", async () => {
   const { env, repository, state } = await rig({ 'a.ts': 'a\n' });
-  const term = stream();
-  const { watch } = process.getBuiltinModule('node:fs');
-  using watching = new DisposableStack();
-  const watcher = watch(`${state}/base`, () => {
-    void omlxCalls(state).then((lines) => {
-      term.write(lines.includes('term') ? 'term' : '');
-    });
-  });
-  watching.defer(() => {
-    watcher.close();
-  });
+  const term = await toldOf(`${state}/base/calls`);
   const argv = [ENTRY, repository, '--walker', 'pi', '--forever', '--jobs', SEQUENTIAL];
   const child = Bun.spawn([process.execPath, ...argv], { env, stdout: 'pipe' });
   const out = stream();
@@ -1157,7 +1138,7 @@ test("walk.ts killed mid pi run: its oMLX's watchdog reads the driver's death an
   // a walk done: oMLX is serving
   await out.until((text) => text.includes(' findings'));
   child.kill('SIGKILL');
-  await Promise.all([reading, child.exited, term.until((text) => text.includes('term'))]);
+  await Promise.all([reading, child.exited, term.until((text) => text.includes('"term"\n'))]);
   const logged = await omlxCalls(state);
   expect(logged.at(-1)).toBe('term');
 });
@@ -1184,46 +1165,30 @@ test.each(['SIGTERM', 'SIGINT', 'SIGHUP'] as const)(
   'walk.ts stopped by %s kills its walker and what the walker spawned, leaves its unit unwalked, and exits 0 once drained',
   async (name) => {
     const { env, repository, root } = await rig({ 'hang.ts': 'h\n' });
-    const { watch } = process.getBuiltinModule('node:fs');
-    const pids = Promise.withResolvers<string>();
-    {
-      using watching = new DisposableStack();
-      const watcher = watch(root, (_event, file) => {
-        if (file === 'hang-pids') {
-          void Bun.file(`${root}/hang-pids`).text().then(pids.resolve);
-        }
-      });
-      watching.defer(() => {
-        watcher.close();
-      });
-      const argv = [ENTRY, repository, 'hang.ts', '--jobs', SEQUENTIAL];
-      const child = Bun.spawn([process.execPath, ...argv], {
-        env,
-        stderr: 'pipe',
-        stdout: 'pipe',
-      });
-      const told = await pids.promise;
-      const walking = told.trim().split(' ');
-      child.kill(name);
-      const [code, stdout, stderr] = await Promise.all([
-        child.exited,
-        child.stdout.text(),
-        child.stderr.text(),
-      ]);
-      // exited by itself, not by the signal, the walk in flight stopped, not erred, and nothing saved
-      expect(child.signalCode).toBeNull();
-      expect([code, stderr, stdout]).toEqual([
-        0,
-        `line-walk: ${name}: stopping, the walks in flight ended\n`,
-        'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\n',
-      ]);
-      expect(await recordOf(repository, 'hang.ts')).toBeUndefined();
-      // each gone, or a zombie its new parent has yet to reap
-      const states = await Bun.$`/bin/ps -o stat= -p ${walking.join(',')}`.nothrow().text();
-      expect(
-        states.split('\n').filter((state) => state.trim() !== '' && !state.includes('Z')),
-      ).toEqual([]);
-    }
+    const pids = await toldOf(`${root}/hang-pids`);
+    const argv = [ENTRY, repository, 'hang.ts', '--jobs', SEQUENTIAL];
+    const child = Bun.spawn([process.execPath, ...argv], { env, stderr: 'pipe', stdout: 'pipe' });
+    await pids.until((text) => text.includes('\n'));
+    const walking = pids.text().trim().split(' ');
+    child.kill(name);
+    const [code, stdout, stderr] = await Promise.all([
+      child.exited,
+      child.stdout.text(),
+      child.stderr.text(),
+    ]);
+    // exited by itself, not by the signal, the walk in flight stopped, not erred, and nothing saved
+    expect(child.signalCode).toBeNull();
+    expect([code, stderr, stdout]).toEqual([
+      0,
+      `line-walk: ${name}: stopping, the walks in flight ended\n`,
+      'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\n',
+    ]);
+    expect(await recordOf(repository, 'hang.ts')).toBeUndefined();
+    // each gone, or a zombie its new parent has yet to reap
+    const states = await Bun.$`/bin/ps -o stat= -p ${walking.join(',')}`.nothrow().text();
+    expect(
+      states.split('\n').filter((state) => state.trim() !== '' && !state.includes('Z')),
+    ).toEqual([]);
   },
 );
 
@@ -1232,22 +1197,12 @@ test("walk.ts SIGKILLed mid walk: the run's watchdog reads the driver's death an
   // the walker and its child hold the FIFO open: `cat` reads its end, and exits, once both are dead
   await Bun.$`mkfifo ${`${root}/death`}`;
   const reader = Bun.spawn(['/bin/cat', `${root}/death`], { stdout: 'ignore' });
-  const { watch } = process.getBuiltinModule('node:fs');
-  const walking = Promise.withResolvers<boolean>();
-  using watching = new DisposableStack();
-  const watcher = watch(root, (_event, file) => {
-    if (file === 'hang-pids') {
-      walking.resolve(true);
-    }
-  });
-  watching.defer(() => {
-    watcher.close();
-  });
+  const pids = await toldOf(`${root}/hang-pids`);
   const child = Bun.spawn([process.execPath, ENTRY, repository, 'hang.ts', '--jobs', SEQUENTIAL], {
     env,
     stdout: 'ignore',
   });
-  await walking.promise;
+  await pids.until((text) => text !== '');
   child.kill('SIGKILL');
   // bounded by the test's own timeout, far short of the minute the fake hangs
   await child.exited;
@@ -1268,54 +1223,34 @@ test("a walker's group is killed once it exits: a child it left holding its stdo
 test('an abort kills the walk in flight, and a --forever run ends on a signal aborted before it began', async () => {
   const { env, repository, root } = await rig({ 'a.ts': 'a\n', 'hang.ts': 'h\n' });
   const stop = new AbortController();
-  const { watch } = process.getBuiltinModule('node:fs');
-  {
-    using watching = new DisposableStack();
-    // the first call appended is hang.ts's, its child then running
-    const watcher = watch(root, (_event, name) => {
-      if (name === 'calls') {
-        stop.abort();
-      }
-    });
-    watching.defer(() => {
-      watcher.close();
-    });
-    const argv = [repository, 'hang.ts', '--forever', '--walker', 'pi', '--jobs', SEQUENTIAL];
-    const aborted = await invoke(env, argv, { signal: stop.signal });
-    expect(aborted).toEqual({
-      code: 0,
-      stderr: '',
-      stdout: 'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\n',
-    });
-    expect(await recordOf(repository, 'hang.ts')).toBeUndefined();
-  }
+  const pids = await toldOf(`${root}/hang-pids`);
+  const deep = [repository, 'hang.ts', '--forever', '--walker', 'pi', '--jobs', SEQUENTIAL];
+  const aborting = invoke(env, deep, { signal: stop.signal });
+  // hang.ts's walker and its child then running
+  await pids.until((text) => text !== '');
+  stop.abort();
+  expect(await aborting).toEqual({
+    code: 0,
+    stderr: '',
+    stdout: 'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\n',
+  });
+  expect(await recordOf(repository, 'hang.ts')).toBeUndefined();
   const early = await invoke(env, [repository, 'hang.ts', '--forever', '--walker', 'pi'], {
     signal: AbortSignal.abort(),
   });
   expect(early).toEqual({ code: 0, stderr: '', stdout: BOOT_STOPPED });
-  // an abort just after a walker exited, before Bun told its exit: the group gone, the kill finds nothing to end and
-  // the walk stands
+  // an abort just after a walker exited, before Bun told its exit: the group gone, the kill finds nothing to end and the walk stands
   const late = new AbortController();
-  const fs = process.getBuiltinModule('node:fs');
-  fs.rmSync(`${root}/calls`);
-  {
-    using watching = new DisposableStack();
-    const watcher = watch(root, (_event, name) => {
-      // the removal's own event finds no file
-      if (name !== 'calls' || late.signal.aborted || !fs.existsSync(`${root}/calls`)) {
-        return;
-      }
-      Bun.sleepSync(REAPED_MS);
-      late.abort();
-    });
-    watching.defer(() => {
-      watcher.close();
-    });
-    const argv = [repository, 'a.ts', '--jobs', SEQUENTIAL];
-    const stood = await invoke(env, argv, { signal: late.signal });
-    expect(stood.stderr).toBe('');
-    expect(stood.stdout).toStartWith('file a.ts 0 findings\n');
-  }
+  const called = await toldOf(`${root}/calls`);
+  const standing = invoke(env, [repository, 'a.ts', '--jobs', SEQUENTIAL], { signal: late.signal });
+  await called.until((text) => text.includes('\n'));
+  // the JS thread held until the walker has exited, so its exit stays untold
+  const made = await calls(root);
+  Bun.spawnSync(['/usr/bin/caffeinate', '-w', String(made.at(-1)?.pid)]);
+  late.abort();
+  const stood = await standing;
+  expect(stood.stderr).toBe('');
+  expect(stood.stdout).toStartWith('file a.ts 0 findings\n');
   expect(() => {
     killGroup(NaN);
   }).toThrow();
@@ -1445,6 +1380,8 @@ test('refuses bad argv with the usage, a SKILL.md without its ladder, a non-repo
   const usages = [
     [],
     ['--bogus'],
+    [''],
+    [repository, 'a.ts', ''],
     [repository, '--jobs', '0'],
     [repository, '--jobs', '33'],
     [repository, '--timeout', 'soon'],
@@ -1500,13 +1437,14 @@ test('refuses bad argv with the usage, a SKILL.md without its ladder, a non-repo
   );
   const said = (start: string): number =>
     refused.filter(({ stderr }) => stderr.startsWith(`line-walk: ${start}`)).length;
-  // --forever on opus, named or by default; --until or --walks without --forever; a bad time; a bad cap
+  // an empty repository or path; --forever on opus, named or by default; --until or --walks without --forever; a bad time; a bad cap
   expect([
+    said('a repository or path is empty\n'),
     said('--forever walks without end on --walker pi alone: opus walks on demand\n'),
     said('--until and --walks bound --forever; give them with it\n'),
     said('--until takes a local time HH:MM, not 24:00\n'),
     said('--walks takes a whole number from 1, not 0\n'),
-  ]).toEqual([2, 2, 1, 1]);
+  ]).toEqual([2, 2, 2, 1, 1]);
   const plain = await invoke(env, [root]);
   expect(plain.code).toBe(1);
   expect(plain.stderr).toContain('not a git repository');
@@ -1642,27 +1580,9 @@ test('--forever holds no history: as many promises live at its last deepening ro
 test("--forever re-walks a changed file, reports a failed round, keeps an erring round's code through clean ones, and ends on its signal", async () => {
   const { env, repository, root } = await rig({ 'a.ts': 'a\n', 'fail.ts': 'f\n' });
   const skill = await shortSkill(root);
-  const [stdout, stderr, forgotten] = [stream(), stream(), stream()];
+  const [stdout, stderr] = [stream(), stream()];
   const stop = new AbortController();
-  const orphan = { digest: 'd', findings: [], unit: 'gone.ts' };
-  // the ledger's units watched before the run starts: on macOS, a watch begun mid-run beside the run's recursive one
-  // lost the change's event, so the round never came ⁅measured 2026-12-19 · 3 of 15 runs hung with the
-  // watch begun mid-run, 0 of 50 with it begun first⁆
-  const look = { isArmed: false };
-  const fs = process.getBuiltinModule('node:fs');
-  fs.mkdirSync(`${repository}/.git/line-walk/units`, { recursive: true });
-  using watching = new DisposableStack();
-  const watcher = fs.watch(`${repository}/.git/line-walk/units`, () => {
-    // a BunFile caches its existence, so each look takes a fresh one
-    void recordFile(repository, orphan.unit)
-      .exists()
-      .then((isThere) => {
-        forgotten.write(!isThere && look.isArmed ? 'gone' : '');
-      });
-  });
-  watching.defer(() => {
-    watcher.close();
-  });
+  const { tell, watch } = teller();
   const running = run([repository, '--forever', '--walker', 'pi', '--jobs', JOBS], {
     env,
     now: Date.now,
@@ -1670,6 +1590,7 @@ test("--forever re-walks a changed file, reports a failed round, keeps an erring
     skill,
     stderr: banner(stderr),
     stdout: stdout.write,
+    watch,
   });
   // the rounds that print one: the first, the change's, the change's after the corrupt index's (which prints none)
   const SUMMARIES = 3;
@@ -1678,21 +1599,26 @@ test("--forever re-walks a changed file, reports a failed round, keeps an erring
     expect(stdout.text()).toEndWith(', 1 errors\n');
     await Bun.write(`${repository}/.git/noise`, 'ignored\n');
     await Bun.write(`${repository}/a.ts`, 'changed\n');
+    tell(`${repository}/.git/noise`, `${repository}/a.ts`);
     await stdout.until((text) => count(text, 'fixed point') === 2);
     expect(count(stdout.text(), 'file a.ts 0 findings')).toBe(2);
     const index = await Bun.file(`${repository}/.git/index`).bytes();
     await Bun.write(`${repository}/.git/index`, 'corrupt');
     await Bun.write(`${repository}/a.ts`, 'again\n');
+    tell(`${repository}/.git/index`, `${repository}/a.ts`);
     await stderr.until((text) => text.includes('line-walk: Error: git ls-files: '));
     await Bun.write(`${repository}/.git/index`, index);
     await Bun.write(`${repository}/fail.ts`, 'failing\n');
+    tell(`${repository}/.git/index`, `${repository}/fail.ts`);
     await stdout.until((text) => count(text, 'fixed point') === SUMMARIES);
     expect(stdout.text()).toEndWith(', 1 errors\n');
     // a round seen in flight by the open record of a unit outside the tree that it forgets
-    await Bun.write(recordFile(repository, orphan.unit), JSON.stringify(orphan));
-    look.isArmed = true;
+    const findings = [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }];
+    await save(`${repository}/.git/line-walk`, { digest: 'd', findings, unit: 'gone.ts' });
     await Bun.write(`${repository}/a.ts`, 'once more\n');
-    await forgotten.until((text) => text !== '');
+    const record = `.git/line-walk/units/${recordName({ unit: 'gone.ts' })}`;
+    tell(`${repository}/${record}`, `${repository}/a.ts`);
+    await stdout.until((text) => text.includes('forgot gone.ts: '));
   } finally {
     stop.abort();
   }
@@ -1702,6 +1628,7 @@ test("--forever re-walks a changed file, reports a failed round, keeps an erring
 test('--forever digests the tree once, then re-reads only the tracked paths its watch saw change, dropping events for untracked ones', async () => {
   const { env, repository, root } = await rig({ 'a.ts': 'a\n' });
   const skill = await shortSkill(root);
+  const { tell, watch } = teller();
   // a tracked link to a file outside the tree: a change there raises no event in it, so only a whole re-read sees it
   await Bun.write(`${root}/outside`, 'o\n');
   const fs = process.getBuiltinModule('node:fs/promises');
@@ -1725,12 +1652,14 @@ test('--forever digests the tree once, then re-reads only the tracked paths its 
     skill,
     stderr: banner(stderr),
     stdout: stdout.write,
+    watch,
   });
   try {
     await stdout.until((text) => text.includes('idle'));
     await Bun.write(`${root}/outside`, 'changed\n');
     await Bun.write(`${repository}/untracked.txt`, 'u\n');
     await Bun.write(`${repository}/a.ts`, 'changed\n');
+    tell(`${repository}/untracked.txt`, `${repository}/a.ts`);
     await stdout.until((text) => count(text, 'idle') === 2);
   } finally {
     stop.abort();
@@ -1747,6 +1676,7 @@ test('--forever walks a file newly tracked, woken by the Git index alone, in a l
   await Bun.$`git -C ${repository} worktree add -q --detach ${worktree}`;
   const [stdout, stderr] = [stream(), stream()];
   const stop = new AbortController();
+  const { tell, watch } = teller();
   const running = run([worktree, '--forever', '--walker', 'pi', '--jobs', JOBS], {
     env,
     now: Date.now,
@@ -1754,12 +1684,14 @@ test('--forever walks a file newly tracked, woken by the Git index alone, in a l
     skill,
     stderr: banner(stderr),
     stdout: stdout.write,
+    watch,
   });
   try {
     await stdout.until((text) => text.includes('idle'));
     // its write an untracked path's event, dropped; then only the index changes
     await Bun.write(`${worktree}/new.ts`, 'n\n');
     await Bun.$`git -C ${worktree} add new.ts`;
+    tell(`${worktree}/new.ts`, `${repository}/.git/worktrees/worktree/index`);
     await stdout.until((text) => text.includes('file new.ts 0 findings'));
   } finally {
     stop.abort();
@@ -1822,21 +1754,11 @@ test('--forever ends by itself, cleanly: at its walk cap, no walk past it, its c
   const TO_DEADLINE_MS = 300;
   jest.useFakeTimers();
   try {
-    const { watch } = process.getBuiltinModule('node:fs');
-    using watching = new DisposableStack();
-    const walking = Promise.withResolvers<string>();
-    const watcher = watch(root, (_event, name) => {
-      if (name === 'calls') {
-        walking.resolve(name);
-      }
-    });
-    watching.defer(() => {
-      watcher.close();
-    });
+    const walking = await toldOf(`${root}/calls`);
     const running = invoke(env, [...until, 'hang.ts', '--timeout', '60'], {
       now: clockAt('09:59:59.700'),
     });
-    await walking.promise;
+    await walking.until((text) => text !== '');
     jest.advanceTimersByTime(TO_DEADLINE_MS);
     expect(await running).toEqual({ code: 0, stderr: '', stdout: ended });
   } finally {
@@ -1858,6 +1780,7 @@ test('--forever idle past --until, its timer stalled as by a sleeping Mac, ends 
     Temporal.PlainDateTime.from('2026-01-01T09:00').toZonedDateTime(zone).epochMilliseconds;
   // the run's clock, from 09:00 as the timers run, plus the sleep `wakeBy` tells it of
   const HOUR_MS = 3_600_000;
+  const { tell, watch } = teller();
   const ended = 'idle: nothing left to deepen\nended: --until 10:00\n';
   const untilSlept = async (
     wakeBy: (clock: { slept: number }) => Promise<void> | void,
@@ -1871,6 +1794,7 @@ test('--forever idle past --until, its timer stalled as by a sleeping Mac, ends 
       skill,
       stderr: banner(stderr),
       stdout: stdout.write,
+      watch,
     });
     await stdout.until((text) => text.includes('idle'));
     await wakeBy(clock);
@@ -1880,14 +1804,14 @@ test('--forever idle past --until, its timer stalled as by a sleeping Mac, ends 
   const dropped = await untilSlept(async (clock) => {
     clock.slept = HOUR_MS;
     await Bun.write(`${repository}/untracked.txt`, 'u\n');
+    tell(`${repository}/untracked.txt`);
   });
   expect(dropped).toMatchObject({ code: 0, stderr: '' });
   expect(dropped.stdout).toEndWith(ended);
   await Bun.$`rm -rf ${repository}/.git/line-walk ${repository}/untracked.txt`;
   jest.useFakeTimers();
   try {
-    // a wake a minute awake re-arms the timer; the one after the sleep ends the run. The sleep is seen by that wake
-    // alone, so a late watch event cannot be what ends it
+    // a wake a minute awake re-arms the timer; the one after the sleep ends the run, no event told
     const woken = await untilSlept((clock) => {
       jest.advanceTimersByTime(WAKE_MS);
       clock.slept = HOUR_MS;
@@ -1921,8 +1845,7 @@ test('a driver SIGKILLed mid deepening: a rerun takes over its claims and finish
     stop.abort();
     return { code: await running, stderr: stderr.text(), stdout: stdout.text() };
   };
-  // the driver in a process of its own, as walk.ts runs it, but on the short ladder: walk.ts's own walks twenty
-  // times as many units, each walk a process, which a loaded machine stretched past bun's 5 s
+  // the driver in a process of its own, as walk.ts runs it, but on the short ladder: walk.ts's own walks twenty times as many units, each walk a process, which a loaded machine stretched past bun's 5 s
   const driver = `import { run } from ${JSON.stringify(`${SKILL}/run.ts`)};
 process.exitCode = await run(${JSON.stringify(argv)}, {
   env: Bun.env,

@@ -5,10 +5,23 @@ import type { Environment } from './units';
 import type { Level, Watchdog } from './walker';
 
 /**
+file events on `directory`, and beneath it when `recursive`: `onEvent` told each changed path relative to it, null when
+the event names none, `onError` the watch's failure; its close
+*/
+type Watch = (
+  directory: string,
+  on: {
+    onError: (error: unknown) => void;
+    onEvent: (name: string | null) => void;
+    recursive: boolean;
+  },
+) => () => void;
+/**
 what a run is given by its process: the environment its children inherit (PATH finds `git` and the walker), the wall
 clock (epoch ms: --until counts from its read at the run's start and is checked against it before each walk), the skill
-directory holding brief.md, lessons.md and SKILL.md, its two streams (stderr takes a message, its entry banners it), and
-the signal that ends it (walk.ts's from SIGTERM, SIGINT and SIGHUP)
+directory holding brief.md, lessons.md and SKILL.md, its two streams (stderr takes a message, its entry banners it),
+the signal that ends it (walk.ts's from SIGTERM, SIGINT and SIGHUP), and how --forever hears the disk: the OS's own
+watch (forever.ts) unless given, as only a test gives one
 */
 type Io = {
   env: Environment;
@@ -17,6 +30,7 @@ type Io = {
   skill: string;
   stderr: (text: string) => void;
   stdout: (text: string) => void;
+  watch?: Watch;
 };
 /**
 a walker as data: its command, argv around the brief and its thinking level (which a walker may ignore), the
@@ -61,6 +75,8 @@ type Context = {
   // a pi run's own: aborts when its oMLX dies, which aborts `io.signal` too, so a walk it ends errs, never stops
   died?: AbortSignal;
   errored: Set<string>;
+  // a pi run's own: what its walkers are given over the run's environment, which the driver's own calls keep
+  given?: Environment;
   io: Io;
   jobs: number;
   ladder: Ladder;
@@ -81,4 +97,4 @@ type Context = {
   writes: { count: number };
 };
 
-export type { Bound, Context, Io, Thinking, Walker };
+export type { Bound, Context, Io, Thinking, Walker, Watch };

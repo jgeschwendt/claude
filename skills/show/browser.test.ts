@@ -66,8 +66,7 @@ const said = async (...argv: string[]): Promise<string> => {
   return text;
 };
 
-// the browser's close is sent once and not waited for: nothing after this file needs it gone, and a hook has 5 s, which
-// three closes in a row outran on a loaded machine
+// the browser's close is sent once and not waited for: nothing after this file needs it gone, and a hook has 5 s, which three closes in a row outran on a loaded machine
 afterAll(() => {
   for (const child of children) {
     child.kill('SIGKILL');
@@ -103,8 +102,7 @@ test.skipIf(isSkipped)(
       browse('set', 'viewport', width, '900');
       expect(browse('eval', 'document.documentElement.scrollWidth <= innerWidth')).toBe('true');
     }
-    // once hydrated, a question with no ★ has nothing picked, a tap picks and a second leaves it, and the refused Send
-    // says so on the question
+    // once hydrated, a question with no ★ has nothing picked, a tap picks and a second leaves it, and the refused Send says so on the question
     await until(
       () =>
         browse(
@@ -172,8 +170,7 @@ test.skipIf(isSkipped)(
     await until(() =>
       browse('get', 'text', '#question-land .thread').includes('holding until you have looked'),
     );
-    // the choice he answered stays drawn on his pick; on another question ⋯ opens the one-click replies, and one
-    // click sends its words
+    // the choice he answered stays drawn on his pick; on another question ⋯ opens the one-click replies, and one click sends its words
     expect(count('#question-land input[value="hold"]:checked')).toBe('1');
     browse('click', '#question-else .more');
     expect(count('#replies-else:popover-open')).toBe('1');

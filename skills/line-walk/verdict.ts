@@ -7,7 +7,8 @@
 import type { Io } from './context';
 import type { Ruling } from './invocation';
 import { type Finding, type UnitRecord, all, claimed, identityOf, save } from './ledger';
-import { type Numbered, lineOf, nameOf, numbered, refOf } from './report';
+import { type Numbered, lineOf, numbered, refOf } from './report';
+import { escaped, nameOf } from './shown';
 
 type Named = { identity: string; index: number; unit: string };
 type Judged = Named & Ruling;
@@ -114,7 +115,7 @@ const judge = async (state: string, judged: Judged, io: Io): Promise<number> => 
     ruled,
   } = ruling;
   await save(state, { ...record, findings: record.findings.with(at, { ...finding, ...ruled }) });
-  const link = ruled.duplicateOf === undefined ? '' : ` · ${ruled.reason ?? ''}`;
+  const link = ruled.duplicateOf === undefined ? '' : ` · ${escaped(ruled.reason ?? '')}`;
   io.stdout(`${citedOf(judged)} ${ruled.verdict ?? ''}${link}\n`);
   return 0;
 };

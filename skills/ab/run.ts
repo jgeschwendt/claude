@@ -61,7 +61,8 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
       env,
       stdio: ['inherit', 'inherit', 'inherit'],
     });
-    return wrapped.exitCode;
+    // null is a run a signal ended, which must not read as success
+    return wrapped.exitCode ?? 1;
   }
   if (spec.arms.some(({ args }) => args.includes('--safe-mode'))) {
     return refuse('--safe-mode drops --settings hooks: both arms run without it');
@@ -102,7 +103,7 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     command: readonly string[],
     cwd?: string,
     stdin?: string,
-  ): { code: number; text: string } => {
+  ): { code: number | null; text: string } => {
     const done = Bun.spawnSync([...command], {
       cwd,
       env,

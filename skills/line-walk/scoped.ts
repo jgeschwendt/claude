@@ -1,13 +1,13 @@
 // scoped: what a walk's scopes hold, asked once, before a walker or an oMLX starts. A scope Git tracks nothing under (a
 // slip of the keys, a path untracked or ignored) is refused, named, whatever the others hold, and so is a run whose
-// every file is generated, vendored, binary or gone from the worktree: a run that walks nothing never passes for one
-// at its fixed point. One in another case than Git's, where the volume ignores case, is told Git's. But a scope whose
+// every file is generated, vendored, binary, a symlink or gone from the worktree: a run that walks nothing never passes for one
+// at its fixed point. One in another spelling than Git's that names the same file on the volume is told Git's. But a scope whose
 // files were removed is let through while the ledger holds records a pass would forget there (pass.ts), and said: that run forgets them, and the next is refused.
 import type { Context } from './context';
 import { all } from './ledger';
 import { goneOf } from './pass';
 import { nameOf } from './shown';
-import { isInScope, spelledIn, unitsOf } from './units';
+import { isInScope, pathOf, spelledIn, unitsOf } from './units';
 
 /**
 `refusal`, why the run is refused; else whether it has no unit to walk (`isEmpty`), only records to forget
@@ -24,8 +24,9 @@ const scopedOf = async (context: Omit<Context, 'watchdog'>): Promise<Scoped> => 
   }
   const gone = await goneOf(listed, await all(state), context);
   // a record under no scope is one of the run's own walks, gone with all its scopes held
+  const paths = gone.map(({ unit }) => pathOf(unit));
   const isLeft = (scope: string): boolean =>
-    gone.some(({ unit }) => isInScope([scope], unit) || !isInScope(scopes, unit));
+    paths.some((path) => isInScope([scope], path) || !isInScope(scopes, path));
   const unknown = untracked.find((scope) => !isLeft(scope));
   if (unknown !== undefined) {
     const spelled = await spelledIn(unknown, context);
@@ -36,7 +37,7 @@ const scopedOf = async (context: Omit<Context, 'watchdog'>): Promise<Scoped> => 
   if (gone.length === 0) {
     const named = scopes.map((scope) => nameOf(scope)).join(' ');
     return {
-      refusal: `nothing to walk under ${named}: each file Git tracks there is generated, vendored, binary or gone from the worktree`,
+      refusal: `nothing to walk under ${named}: each file Git tracks there is generated, vendored, binary, a symlink or gone from the worktree`,
     };
   }
   for (const scope of untracked) {

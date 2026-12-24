@@ -1,10 +1,11 @@
 // tools: ripgrep and fd, which pi's grep and find run by name. Missing, or a shim that fails, they lose no walk: ripgrep's
-// exit 1 with nothing on stdout is `No matches found` to pi, so every unit would be stored clean ⁅verified 2026-12-23 ·
-// pi 1.8.0, a mise shim in a repository whose mise.toml is untrusted⁆. So pi's PATH is the state directory's bin/, where
+// exit 1 with nothing on stdout is `No matches found` to pi, so every unit would be stored clean ⁅verified 2026-12-24 ·
+// pi 1.11.0, a rg that says why on stderr and exits 1, as a mise shim does where mise.toml is untrusted⁆. So pi's PATH is the state directory's bin/, where
 // install.ts puts the pinned ones, then the system's, never the run's, which may hold a shim; and before anything
 // starts each is run there, in the repository walked, and must find what is known to be there.
+import { tailOf } from './shown';
+
 const BOUND_MS = 10_000;
-const TAIL = 400;
 // a system PATH: no shim, nothing of the owner's
 const SYSTEM_PATH = '/usr/bin:/bin:/usr/sbin:/sbin';
 // the pin file each must find, and the word ripgrep must find in it
@@ -20,7 +21,7 @@ with its ignore files off, so one above the skill hides nothing
 */
 const probesOf = (directory: string): { answer: string; argv: [string, ...string[]] }[] => [
   {
-    answer: `${directory}/${KNOWN}\n`,
+    answer: `${directory}/${KNOWN}`,
     argv: ['fd', '--color=never', '--hidden', '--no-ignore', '--glob', '--', KNOWN, directory],
   },
   {
@@ -43,8 +44,6 @@ const failingOf = async (
         cwd,
         env: { PATH: pathOf(home) },
         stderr: 'pipe',
-        stdin: 'ignore',
-        stdout: 'pipe',
         timeout: BOUND_MS,
       });
       const [stdout, stderr, code] = await Promise.all([
@@ -52,7 +51,7 @@ const failingOf = async (
         child.stderr.text(),
         child.exited,
       ]);
-      const said = `${stderr}${stdout}`.trim().slice(-TAIL);
+      const said = tailOf(`${stderr}${stdout}`);
       return code === 0 && stdout.includes(answer) ? [] : [`${argv[0]} (exit ${code}): ${said}`];
     }),
   );

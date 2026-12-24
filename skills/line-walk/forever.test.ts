@@ -3,13 +3,14 @@
 // file events itself (rig.ts's teller, or fs.watch replaced) and never waits on macOS for one: it loses and delays them
 // machine-wide while its fseventsd is busy ⁅measured 2026-12-23 · beside a cargo-mutants run, four processes each writing
 // a file every 10 ms for 80 s: 14 % of their events never heard, the same seconds in all four, and one 32 s late⁆.
-import { expect, jest, spyOn, test } from 'bun:test';
-import { WAKE_MS } from './bound';
-import { COMBINING_ACUTE, E_ACUTE } from './characters';
+import { expect, jest, onTestFinished, spyOn, test } from 'bun:test';
+import { WAKE_MS, boundOf } from './bound';
+import { COMBINING_ACUTE, E_ACUTE, NUL } from './characters';
 import { DEBOUNCE_MS, HELD_RETRY_MS, REREAD_MS } from './forever';
 import {
   type Finding,
   type UnitRecord,
+  all,
   historyOf,
   identityOf,
   ledgerOf,
@@ -19,29 +20,31 @@ import {
   sha256,
 } from './ledger';
 import {
+  GIT,
   SKILL,
   banner,
   calls,
   count,
   holding,
   invoke,
+  removed,
   rig,
   scratchDirectory,
+  settled,
   shortSkill,
   stream,
   teller,
   toldOf,
 } from './rig';
 import { run } from './run';
-import { ledgerEvent, recordsIn, seenOf } from './seen';
-import { byCodeUnit, fociOf, unitsOf } from './units';
+import { dropListing, ledgerEvent, recordsIn, seenOf } from './seen';
+import { escaped } from './shown';
+import { type Unit, byCodeUnit, unitsOf } from './units';
 
 const ENTRY = `${SKILL}/walk.ts`;
 const JOBS = '4';
 // what a record's file starts with, as save writes it
 const RECORD = '{\n  "digest"';
-// the seconds `rested`'s listing gives Git, far past the test's own timeout
-const GIT_TIMEOUT = 60;
 
 /**
 a --forever run on the short skill over `repository`, its run clock `now`, `flags` after its own; its streams, a stop,
@@ -93,37 +96,44 @@ const started = async (
 };
 
 /**
-a rig on `files` whose every unit is recorded fresh under every focus of the short skill, so a --forever run over it
-idles at once and walks only what an event reaches. A run walking the tree to its first idle, then again after an edit,
-is dozens of processes a loaded machine stretches past bun's 5 s ⁅measured 2026-12-23 · three files: 38 walks, 5.1 s at
-load 20⁆
+a rig on `files` whose every unit is recorded fresh (rig.ts's settled), so a --forever run over it idles at once and
+walks only what an event reaches
 */
 const rested = async (files: Record<string, string>): ReturnType<typeof rig> => {
   const world = await rig(files);
-  const { env, repository } = world;
-  const said = stream().write;
-  const { units } = await unitsOf({
-    io: { env, now: Date.now, skill: SKILL, stderr: said, stdout: said },
-    ladder: { files: ['line', 'file'], ranks: [], text: '', walks: ['stack'] },
-    repository,
-    scopes: ['.'],
-    timeout: GIT_TIMEOUT,
-  });
-  const state = await ledgerOf(`${repository}/.git`);
-  await Promise.all(
-    units.flatMap((unit) =>
-      [undefined, ...fociOf(unit)].map(async (focus) =>
-        save(state, { digest: unit.digest, findings: [], focus, unit: unit.unit, written: 1 }),
-      ),
-    ),
-  );
+  await settled(world);
   return world;
+};
+/**
+each focus of `world`'s tree as it now stands recorded fresh but `unit`'s structure, its record gone, so a round an edit
+wakes deepens that one and rests again; the records' paths, to tell
+*/
+const deepenedBut = async (
+  world: Awaited<ReturnType<typeof rig>>,
+  unit: string,
+  scopes?: readonly string[],
+): Promise<string[]> => {
+  await settled(world, { only: 'foci', scopes });
+  const fs = process.getBuiltinModule('node:fs/promises');
+  const units = `${world.repository}/.git/line-walk/units`;
+  const gone = `${units}/${recordName({ focus: 'structure', unit })}`;
+  await fs.rm(gone);
+  const names = await fs.readdir(units);
+  return [gone, ...names.map((name) => `${units}/${name}`)];
 };
 /**
 whether the run came to rest again: idle is said once a rest, so a second one follows a round an event woke
 */
 const isIdleAgain = (text: string): boolean => count(text, 'idle') > 1;
+/**
+whether a round an event woke has walked all that was stale, told before its deepening, where a test of that ends the run
+*/
+const isSettledAgain = (text: string): boolean => count(text, 'fixed point') > 1;
 
+const MINUTE_MS = 60_000;
+const OWNED = 0o755;
+const READ_ONLY = 0o555;
+const TEN_MINUTES_MS = 600_000;
 // a --forever run's watches: the repository, the Git directory, the ledger's units
 const WATCHES = 3;
 
@@ -148,12 +158,18 @@ test('--forever by default watches with fs.watch: its event wakes a round, its e
     [`${world.repository}/.git/line-walk/units`, { recursive: false }, expect.any(Function)],
   ]);
   await Bun.write(`${world.repository}/a.ts`, 'changed\n');
-  const hear = made[0]?.at(-1);
-  if (typeof hear === 'function') {
-    Reflect.apply(hear, undefined, ['change', 'a.ts']);
+  await Bun.write(`${world.repository}/new.ts`, 'n\n');
+  await Bun.$`git -C ${world.repository} add new.ts`;
+  // the edit named, the index's change by a gap alone, as the OS tells one
+  for (const [at, name] of ['a.ts', undefined].entries()) {
+    const hear = made[at]?.at(-1);
+    if (typeof hear === 'function') {
+      Reflect.apply(hear, undefined, ['change', name]);
+    }
   }
-  await stdout.until(isIdleAgain);
+  await stdout.until(isSettledAgain);
   expect(count(stdout.text(), 'file a.ts 0 findings\n')).toBe(1);
+  expect(count(stdout.text(), 'file new.ts 0 findings\n')).toBe(1);
   watcher.emit('error', new Error('deaf'));
   expect(await running).toBe(1);
   expect(stderr.text()).toBe('line-walk: its watch failed: Error: deaf\n');
@@ -164,19 +180,19 @@ test('--forever by default watches with fs.watch: its event wakes a round, its e
 /**
 a gap told by --forever's own timer, `wait` from now, and its burst's wait run out
 */
-const reread = (wait = REREAD_MS): void => {
+const reread = (wait = TEN_MINUTES_MS): void => {
   jest.advanceTimersByTime(wait);
   jest.advanceTimersByTime(DEBOUNCE_MS);
 };
 
-test('--forever at rest finds within ten minutes what no event told: an edit, a file newly tracked, a record gone; a re-read that finds nothing says nothing', async () => {
-  const world = await rested({ 'a.ts': 'a\n', 'b.ts': 'b\n' });
+const AT_REST = 'fixed point after 1 pass: 0 walked, 0 errors\nidle: nothing left to deepen\n';
+
+test('--forever at rest reads everything again within ten minutes, and says nothing when it finds nothing', async () => {
+  const world = await rested({ 'a.ts': 'a\n' });
   const git = `${world.root}/bin/git`;
-  await Bun.write(git, '#!/bin/sh\necho "$3" >> "$HOME/git-calls.told"\nexec /usr/bin/git "$@"\n');
+  await Bun.write(git, `#!/bin/sh\necho "$3" >> "$HOME/git-calls.told"\nexec ${GIT[0]} "$@"\n`);
   await Bun.$`chmod 755 ${git}`;
   const listings = await toldOf(`${world.root}/git-calls`);
-  const fs = process.getBuiltinModule('node:fs/promises');
-  const record = recordName({ focus: 'line', unit: 'b.ts' });
   jest.useFakeTimers();
   try {
     const { running, stderr, stdout, stop } = await started(world);
@@ -184,19 +200,35 @@ test('--forever at rest finds within ten minutes what no event told: an edit, a 
     const before = count(listings.text(), 'ls-files');
     reread();
     await listings.until((text) => count(text, 'ls-files') > before);
-    await fs.rm(`${world.repository}/.git/line-walk/units/${record}`);
+    // the run ends once the round reading again has
+    stop.abort();
+    expect([await running, stderr.text(), stdout.text()]).toEqual([0, '', AT_REST]);
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
+test('--forever at rest finds within ten minutes what no event told: an edit, a file newly tracked, a record gone', async () => {
+  const world = await rested({ 'a.ts': 'a\n', 'b.ts': 'b\n' });
+  const fs = process.getBuiltinModule('node:fs/promises');
+  const record = recordName({ focus: 'line', unit: 'b.ts' });
+  jest.useFakeTimers();
+  try {
+    const { running, stderr, stdout, stop } = await started(world);
+    // at rest, no round in flight: one would read the edits half made, and its walks outlive no ten minutes told at once
+    await stdout.until((text) => text.includes('idle'));
     await Bun.write(`${world.repository}/a.ts`, 'changed\n');
     await Bun.write(`${world.repository}/new.ts`, 'n\n');
     await Bun.$`git -C ${world.repository} add new.ts`;
+    // the foci of the tree as edited walked, as by a rival no event told of, but the one whose record goes: five walks here, not fourteen
+    await settled(world, { only: 'foci' });
+    await fs.rm(`${world.repository}/.git/line-walk/units/${record}`);
     reread();
     await stdout.until(isIdleAgain);
     stop.abort();
     expect([await running, stderr.text()]).toEqual([0, '']);
     const said = stdout.text();
-    // the walks follow the first rest at once: the first re-read printed nothing
-    expect(said).toMatch(
-      /^fixed point after 1 pass: 0 walked, 0 errors\nidle: nothing left to deepen\n(?:directory|file|walk) /u,
-    );
+    expect(said).toStartWith(AT_REST);
     expect(count(said, 'file a.ts 0 findings\n')).toBe(1);
     expect(count(said, 'file b.ts [line] 0 findings\n')).toBe(1);
     expect(count(said, 'file new.ts 0 findings\n')).toBe(1);
@@ -231,20 +263,25 @@ test('--forever going on round after round finds what no event told too, without
 });
 
 test('--forever re-derives only what an event reached: a round woken by an edit lists nothing from Git', async () => {
-  const world = await rested({ 'a.ts': 'a\n' });
-  // Git on the PATH logging each call's subcommand (after `-C <repo>`) before it runs the real one
+  // the file alone and its walk, not the top's too, each a process
+  const scopes = ['a.ts'];
+  const world = await rig({ 'a.ts': 'a\n' });
+  await settled(world, { scopes });
+  // Git on the PATH logging each call's subcommand (after `-C <repo>`) before it runs the rig's, never /usr/bin's, a launcher that finds Git again each call
   await Bun.write(
     `${world.root}/bin/git`,
-    '#!/bin/sh\necho "$3" >> "$HOME/git-calls"\nexec /usr/bin/git "$@"\n',
+    `#!/bin/sh\necho "$3" >> "$HOME/git-calls"\nexec ${GIT[0]} "$@"\n`,
   );
   await Bun.$`chmod 755 ${`${world.root}/bin/git`}`;
-  const { running, stderr, stdout, stop, tell } = await started(world);
+  const { running, stderr, stdout, stop, tell } = await started(world, { flags: scopes });
   try {
     await stdout.until((text) => text.includes('idle'));
+    await Bun.write(`${world.repository}/a.ts`, 'changed\n');
+    // one focus left to deepen, its fixture's own calls logged before the run is told
+    const records = await deepenedBut(world, 'a.ts', scopes);
     const before = await Bun.file(`${world.root}/git-calls`).text();
     expect(before).toContain('ls-files\ncheck-attr\n');
-    await Bun.write(`${world.repository}/a.ts`, 'changed\n');
-    tell(`${world.repository}/a.ts`);
+    tell(`${world.repository}/a.ts`, ...records);
     await stdout.until(isIdleAgain);
     const after = await Bun.file(`${world.root}/git-calls`).text();
     expect(after.slice(before.length)).toBe('');
@@ -278,11 +315,117 @@ test('--forever re-derives only what an event reached: a round woken by an edit 
 });
 
 /**
+the units of a tree of `paths`, those `marked` vendored, listed and digested already as a --forever run keeps them
+*/
+const unitsIn = async (paths: readonly string[], marked: readonly string[]): Promise<Unit[]> => {
+  const said = stream().write;
+  const seen = Object.assign(seenOf(), {
+    digests: new Map(paths.map((path) => [path, 'd'])),
+    listing: { marked: new Set(marked), paths },
+  });
+  const { units } = await unitsOf({
+    io: { env: {}, now: Date.now, skill: SKILL, stderr: said, stdout: said },
+    ladder: { files: ['line'], ranks: [], text: '', walks: [] },
+    repository: '/',
+    scopes: ['.'],
+    seen,
+    timeout: 1,
+  });
+  return units;
+};
+
+/**
+a run's clock in this process's zone, started at `time` and running, its reads after the first `boot` ms on, as an oMLX
+boot that long would leave them
+*/
+const clockAt = (time: string, boot = 0): (() => number) => {
+  const zone = Temporal.Now.timeZoneId();
+  const [start, origin] = [
+    Temporal.PlainDateTime.from(`2026-01-01T${time}`).toZonedDateTime(zone).epochMilliseconds,
+    Date.now(),
+  ];
+  const reads = { count: 0 };
+  return () => {
+    reads.count += 1;
+    return start + Date.now() - origin + (reads.count > 1 ? boot : 0);
+  };
+};
+
+test('--forever ends by itself, cleanly, at --until, local time from the run clock, read before oMLX boots and before each walk, its walks in flight ended unwalked', async () => {
+  const { env, repository, root } = await rig({ 'fail.ts': 'f\n', 'hang.ts': 'h\n' });
+  const until = [repository, '--forever', '--walker', 'pi', '--jobs', '1', '--until', '10:00'];
+  const ended =
+    'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\nended: --until 10:00\n';
+  // a second before 10:00 and a two-second boot: the deadline passed while oMLX booted, so nothing is walked
+  const BOOT_MS = 2000;
+  expect(await invoke(env, until, { now: clockAt('09:59:59', BOOT_MS) })).toEqual({
+    code: 0,
+    stderr: '',
+    stdout: ended,
+  });
+  expect(await Bun.file(`${root}/calls`).exists()).toBe(false);
+  // the deadline comes mid-walk, its timer advanced once hang.ts's walker runs: the walk is ended, its unit left
+  // unwalked, not erred
+  // from 09:59:59.700 to 10:00
+  const TO_DEADLINE_MS = 300;
+  jest.useFakeTimers();
+  try {
+    const walking = await toldOf(`${root}/calls`);
+    const running = invoke(env, [...until, 'hang.ts', '--timeout', '60'], {
+      now: clockAt('09:59:59.700'),
+    });
+    await walking.until((text) => text !== '');
+    jest.advanceTimersByTime(TO_DEADLINE_MS);
+    expect(await running).toEqual({ code: 0, stderr: '', stdout: ended });
+  } finally {
+    jest.useRealTimers();
+  }
+  expect(await load(`${repository}/.git/line-walk`, 'hang.ts')).toBeUndefined();
+  // at 10:00 itself, the next 10:00 is tomorrow's, so the cap ends it
+  const tomorrow = await invoke(env, [...until, '--walks', '1'], { now: clockAt('10:00') });
+  expect(tomorrow.stdout).toBe(
+    'file fail.ts error\nstopped short of the fixed point after 1 pass: 1 walked, 1 errors\nended: the walk cap, 1 walks\n',
+  );
+});
+
+test("a round's units cost what the tree holds, never its files again for each directory or each file of one", async () => {
+  // scanned or copied so, either tree takes a minute
+  const DIRECTORIES = 20_000;
+  const FILES = 200_000;
+  const deep = Array.from({ length: DIRECTORIES }, (_unused, at) => `d${at}/v`);
+  const flat = Array.from({ length: FILES }, (_unused, at) => `f${at}`);
+  const vendored = await unitsIn([...deep, 'a.ts'], deep);
+  expect(vendored.map(({ marked, unit }) => [unit, marked.length])).toEqual([
+    ['a.ts', 0],
+    ['.', DIRECTORIES],
+  ]);
+  expect(vendored.at(-1)?.marked).toEqual(deep);
+  expect(await unitsIn(flat, [])).toHaveLength(FILES + 1);
+});
+
+const GIT_TIMEOUT = 60;
+test('a listing an event drops while Git makes it is not kept, so the next round lists again', async () => {
+  const { env, repository } = await rig({ 'a.ts': 'a\n' });
+  const [said, seen] = [stream().write, seenOf()];
+  const listing = unitsOf({
+    io: { env, now: Date.now, skill: SKILL, stderr: said, stdout: said },
+    ladder: { files: ['line'], ranks: [], text: '', walks: [] },
+    repository,
+    scopes: ['.'],
+    seen,
+    timeout: GIT_TIMEOUT,
+  });
+  dropListing(seen);
+  const { units } = await listing;
+  expect([units.length, seen.listing]).toEqual([2, undefined]);
+});
+
+/**
 a record of `unit`, empty
 */
 const recordOf = (unit: string): UnitRecord => ({ digest: 'd', findings: [], unit });
 
-// a gap, an event naming no file, comes from the OS alone, which raises none on demand
+// a gap, an event naming no file, comes from the OS, which raises none on demand, or from the ten-minute re-read
 test("--forever's kept ledger reads again only the records an event names, a part file's ignored, and the whole after a gap naming none", async () => {
   const state = await ledgerOf(scratchDirectory());
   await save(state, recordOf('a'));
@@ -294,7 +437,10 @@ test("--forever's kept ledger reads again only the records an event names, a par
   expect(await units()).toEqual(['a']);
   // written beside the watch: unseen until an event names it, or a gap
   await Promise.all([save(state, recordOf('b')), save(state, recordOf('c'))]);
-  ledgerEvent(seen, `${recordName(recordOf('c'))}.1.part`);
+  // a record half written, as its rename waits: no whole one to read
+  const part = `${recordName(recordOf('c'))}.1.part`;
+  await Bun.write(`${state}/units/${part}`, '{');
+  ledgerEvent(seen, part);
   ledgerEvent(seen, recordName(recordOf('b')));
   const named = await units();
   ledgerEvent(seen);
@@ -302,6 +448,11 @@ test("--forever's kept ledger reads again only the records an event names, a par
     ['a', 'b'],
     ['a', 'b', 'c'],
   ]);
+  // nor does the whole read leave a name told before it to read again, which a held round takes for a change
+  ledgerEvent(seen, recordName(recordOf('a')));
+  ledgerEvent(seen);
+  await units();
+  expect(seen.touched.size).toBe(0);
 });
 
 test("--forever's whole-ledger read that a gap overtook is not kept: the next round reads the ledger whole again", async () => {
@@ -347,6 +498,12 @@ test('--forever wakes a round during a burst that never pauses, once the burst h
       }, clock);
       // the clock stands still from here, so only a round woken within the burst walks it
       await stdout.until((text) => text.includes('file a.ts 0 findings\n'));
+      // a burst's wait is its own, from its first event, and past the cap none at all
+      using armed = spyOn(globalThis, 'setTimeout');
+      tell(`${world.repository}/a.ts`);
+      clock.now += BURST_MS * BURST_EVENTS;
+      tell(`${world.repository}/a.ts`);
+      expect(armed.mock.calls.map(([, wait]) => wait)).toEqual([DEBOUNCE_MS, 0]);
     } finally {
       stop.abort();
     }
@@ -381,33 +538,38 @@ test('--forever reports a deepening that errs per focus, walks it once, briefed 
 test('walk.ts --forever whose watch is refused at its start (the ledger removed while oMLX boots) closes the watches it made and exits 1', async () => {
   const { env, repository, root } = await rig({ 'a.ts': 'a\n' });
   const base = `${root}/state/line-walk/base`;
-  // oMLX binds only once told through the FIFO, after the ledger is removed, however slow the removal
+  // oMLX listens only once told through the FIFO, after the ledger is removed, however slow the removal
   await Bun.write(`${base}/mode`, 'gated\n');
-  await Bun.$`mkfifo ${`${base}/bind`}`;
+  await Bun.$`mkfifo ${`${base}/listen`}`;
   const fs = process.getBuiltinModule('node:fs/promises');
   const booting = await toldOf(`${base}/calls`);
   const argv = [ENTRY, repository, '--forever', '--walker', 'pi', '--jobs', JOBS];
   const child = Bun.spawn([process.execPath, ...argv], { env, stderr: 'pipe', stdout: 'pipe' });
   await booting.until((text) => text !== '');
   await fs.rm(`${repository}/.git/line-walk/units`, { force: true, recursive: true });
-  await fs.writeFile(`${base}/bind`, 'now\n');
+  await fs.writeFile(`${base}/listen`, 'now\n');
   // a watch left open would hold the process past the test's timeout
   const [code, stderr] = await Promise.all([child.exited, child.stderr.text()]);
   expect(code).toBe(1);
-  expect(stderr).toContain(`line-walk: Error: ENOENT`);
+  // the refusal alone: no round began, to fail on the ledger gone
+  expect(stderr).toMatch(/^line-walk: Error: ENOENT[^\n]+\n$/u);
 });
 
-test('--forever whose Git directory is removed mid-run says its watch failed and ends, its rounds drained, its code 1', async () => {
-  const world = await rested({ 'a.ts': 'a\n' });
-  const { running, stderr, stdout, tell } = await started(world);
-  await stdout.until((text) => text.includes('idle'));
-  const fs = process.getBuiltinModule('node:fs/promises');
-  await fs.rm(`${world.repository}/.git`, { force: true, recursive: true });
-  tell(`${world.repository}/.git`);
-  expect(await running).toBe(1);
-  expect(stderr.text()).toBe(`line-walk: its watch failed: ${world.repository}/.git is gone\n`);
-  expect(stdout.text()).toEndWith('ended: its watch failed\n');
-});
+test.each(['', '/.git', '/.git/line-walk/units'])(
+  '--forever whose repository%s is removed mid-run says its watch failed and ends, its rounds drained, its code 1',
+  async (watched) => {
+    const world = await rested({ 'a.ts': 'a\n' });
+    const { running, stderr, stdout, tell } = await started(world);
+    await stdout.until((text) => text.includes('idle'));
+    const fs = process.getBuiltinModule('node:fs/promises');
+    const gone = `${world.repository}${watched}`;
+    await fs.rm(gone, { force: true, recursive: true });
+    tell(`${world.repository}/.git`);
+    expect(await running).toBe(1);
+    expect(stderr.text()).toBe(`line-walk: its watch failed: ${gone} is gone\n`);
+    expect(stdout.text()).toEndWith('ended: its watch failed\n');
+  },
+);
 
 test("--forever sees an edit to a file whose name macOS's watch reports decomposed (NFD) while Git lists it composed (NFC)", async () => {
   const [composed, decomposed] = [`caf${E_ACUTE}.ts`, `cafe${COMBINING_ACUTE}.ts`];
@@ -418,7 +580,7 @@ test("--forever sees an edit to a file whose name macOS's watch reports decompos
     await stdout.until((text) => text.includes('idle'));
     await Bun.write(`${world.repository}/${decomposed}`, 'changed\n');
     tell(`${world.repository}/${decomposed}`);
-    await stdout.until(isIdleAgain);
+    await stdout.until(isSettledAgain);
   } finally {
     stop.abort();
   }
@@ -438,7 +600,7 @@ test("--forever sees an edit to a file renames of it and its directory left in a
     await stdout.until((text) => text.includes('idle'));
     await Bun.write(`${world.repository}/lib/A.ts`, 'changed\n');
     tell(`${world.repository}/lib/A.ts`);
-    await stdout.until(isIdleAgain);
+    await stdout.until(isSettledAgain);
   } finally {
     stop.abort();
   }
@@ -498,7 +660,7 @@ test('--forever whose unit a rival holds is held, not idle, and walks it within 
       // killed, as a rival stopped mid-walk: its claim let go, no record written, nothing a watch hears
       holder.kill('SIGKILL');
       await holder.exited;
-      jest.advanceTimersByTime(HELD_RETRY_MS);
+      jest.advanceTimersByTime(MINUTE_MS);
       await stdout.until((text) => text.includes('file a.ts 0 findings\n'));
     } finally {
       stop.abort();
@@ -510,11 +672,15 @@ test('--forever whose unit a rival holds is held, not idle, and walks it within 
   }
 });
 
+// a file's foci on the short skill: its two rungs, then structure
+const FOCI = 3;
 /**
-a rested world of a.ts alone (rested), its foci unwalked and its claim held by `holder`, so a round of --forever is
+a rested world of a.ts alone (rested), its `foci` unwalked and its claim held by `holder`, so a round of --forever is
 held on it; `finish` writes the holder's records of them, at once, and gives their paths
 */
-const heldOn = async (): Promise<
+const heldOn = async (
+  foci: readonly string[] = ['line', 'file', 'structure'],
+): Promise<
   Awaited<ReturnType<typeof rig>> & {
     finish: () => string[];
     holder: Awaited<ReturnType<typeof holding>>;
@@ -523,7 +689,7 @@ const heldOn = async (): Promise<
   const world = await rested({ 'a.ts': 'a\n' });
   const fs = process.getBuiltinModule('node:fs');
   const ledger = `${world.repository}/.git/line-walk`;
-  const records = ['line', 'file', 'structure'].map((focus) => {
+  const records = foci.map((focus) => {
     const path = `${ledger}/units/${recordName({ focus, unit: 'a.ts' })}`;
     const text = fs.readFileSync(path, 'utf8');
     fs.rmSync(path);
@@ -537,11 +703,12 @@ const heldOn = async (): Promise<
   return { ...world, finish, holder: await holding(`${ledger}/claims/${sha256('a.ts')}`) };
 };
 
-test("--forever held goes on at once when the ledger changed during the round: the holder's records in, it idles with no wait for the retry", async () => {
-  const world = await heldOn();
+test("--forever held goes on at once when the ledger changed during the round: the holder's one record in, it idles with no wait for the retry", async () => {
+  const world = await heldOn(['line']);
   const { holder } = world;
   // the clock stands still, so neither the retry nor a wake can bring the next round
   jest.useFakeTimers();
+  using armed = spyOn(globalThis, 'setTimeout');
   try {
     const { running, stderr, stdout, stop, tell } = await started(world);
     const landed = { isTold: false };
@@ -556,6 +723,129 @@ test("--forever held goes on at once when the ledger changed during the round: t
     stop.abort();
     expect([await running, stderr.text(), landed.isTold]).toEqual([0, '', true]);
     expect(stdout.text()).toEndWith('within a minute\nidle: nothing left to deepen\n');
+    // a record written while the run goes on wakes no round of its own
+    expect(armed.mock.calls.map(([, wait]) => wait)).not.toContain(DEBOUNCE_MS);
+  } finally {
+    jest.useRealTimers();
+    holder.kill();
+  }
+});
+
+/**
+each held round's retry told as it is armed, a line, and whether each timer of a wait armed was let go, till disposed
+*/
+const armings = (): Disposable &
+  ReturnType<typeof stream> & { letGo: (wait: number) => boolean[] } => {
+  const retries = stream();
+  const arm = setTimeout;
+  const made: { timer: unknown; wait: unknown }[] = [];
+  const armed = spyOn(globalThis, 'setTimeout').mockImplementation(
+    Object.assign((...asked: Parameters<typeof arm>) => {
+      const timer = arm(...asked);
+      made.push({ timer, wait: asked[1] });
+      if (asked[1] === HELD_RETRY_MS) {
+        retries.write('retry\n');
+      }
+      return timer;
+    }, arm),
+  );
+  const cleared = spyOn(globalThis, 'clearTimeout');
+  return {
+    ...retries,
+    letGo: (asked) =>
+      made
+        .filter(({ wait }) => wait === asked)
+        .map(({ timer }) => cleared.mock.calls.some(([gone]) => gone === timer)),
+    [Symbol.dispose]: (): void => {
+      armed.mockRestore();
+      cleared.mockRestore();
+    },
+  };
+};
+
+test('--forever woken during a round that goes on runs one round after it, never two at once', async () => {
+  const world = await heldOn();
+  world.holder.kill();
+  await world.holder.exited;
+  jest.useFakeTimers();
+  using retries = armings();
+  try {
+    const { running, stderr, stdout, stop, tell } = await started(world);
+    const woken = { isTold: false };
+    await stdout.until((text) => {
+      // within the write that tells the first deepening, so within its round, and the burst's wait run out there
+      if (!woken.isTold && text.includes('[line]')) {
+        woken.isTold = true;
+        tell(`${world.repository}/a.ts`);
+        jest.advanceTimersByTime(DEBOUNCE_MS);
+      }
+      return text.includes('idle');
+    });
+    // a turn of the event loop, by which the round that said so is over
+    await Bun.file(`${world.repository}/a.ts`).stat();
+    stop.abort();
+    expect([await running, stderr.text()]).toEqual([0, '']);
+    // two rounds at once pick one focus, and the second finds its unit claimed
+    expect(stdout.text()).not.toContain('held');
+    expect(count(stdout.text(), 'file a.ts [')).toBe(FOCI);
+    // nor is a round that goes on, or one at rest with nothing held, retried
+    expect(retries.text()).toBe('');
+  } finally {
+    jest.useRealTimers();
+  }
+});
+
+test('--forever stopped while a held round is in flight hears nothing more and arms no retry after it, so no round follows the end', async () => {
+  const world = await rig({ 'a.ts': 'a\n' });
+  await ledgerOf(`${world.repository}/.git`);
+  const holder = await holding(`${world.repository}/.git/line-walk/claims/${sha256('a.ts')}`);
+  jest.useFakeTimers();
+  using retries = armings();
+  try {
+    const { running, stderr, stop, tell } = await started(world);
+    await retries.until((text) => text !== '');
+    jest.advanceTimersByTime(HELD_RETRY_MS);
+    // a wake pending as the run ends, let go at once, not once the round is over
+    tell(`${world.repository}/a.ts`);
+    stop.abort();
+    // a microtask, so the end is read and the round's Git still running
+    await Promise.resolve();
+    expect(retries.letGo(DEBOUNCE_MS)).toEqual([true]);
+    expect(() => {
+      tell(`${world.repository}/a.ts`);
+    }).toThrow('no watch hears ');
+    expect([await running, stderr.text(), retries.text()]).toEqual([0, '', 'retry\n']);
+  } finally {
+    jest.useRealTimers();
+    holder.kill();
+  }
+});
+
+test('--forever stays held while the records a rival wrote are not told: its picks found fresh under their claim are retried, never taken for idle', async () => {
+  const world = await heldOn();
+  const { holder } = world;
+  jest.useFakeTimers();
+  using retries = armings();
+  try {
+    const { running, stderr, stdout, stop, tell } = await started(world);
+    await retries.until((text) => count(text, 'retry') === 1);
+    world.finish();
+    holder.kill();
+    await holder.exited;
+    jest.advanceTimersByTime(HELD_RETRY_MS);
+    await retries.until((text) => count(text, 'retry') === 2);
+    // an event that changed nothing, its round held too
+    tell(`${world.repository}/a.ts`);
+    jest.advanceTimersByTime(DEBOUNCE_MS);
+    await retries.until((text) => text === 'retry\nretry\nretry\n');
+    stop.abort();
+    expect([await running, stderr.text()]).toEqual([0, '']);
+    // neither round said a thing: held already said, nothing walked
+    expect(stdout.text()).toBe(
+      'fixed point after 1 pass: 0 walked, 0 errors\nheld: 1 claimed elsewhere, retried at the next ledger change or within a minute\n',
+    );
+    // the pending one let go at the end
+    expect(retries.letGo(HELD_RETRY_MS)).toEqual([true, true, true]);
   } finally {
     jest.useRealTimers();
     holder.kill();
@@ -567,25 +857,27 @@ test('--forever held then woken by an event lets its retry go as the round begin
   const { holder } = world;
   const fs = process.getBuiltinModule('node:fs/promises');
   jest.useFakeTimers();
-  using armed = spyOn(globalThis, 'setTimeout');
-  using cleared = spyOn(globalThis, 'clearTimeout');
-  // whether each retry armed so far was let go
-  const retries = (): boolean[] =>
-    armed.mock.results
-      .filter((_made, at) => armed.mock.calls[at]?.[1] === HELD_RETRY_MS)
-      .map(({ value }) => cleared.mock.calls.some(([timer]) => timer === value));
+  using timers = armings();
+  const { letGo } = timers;
   try {
     const { running, stderr, stdout, stop, tell } = await started(world);
     await stdout.until((text) => text.includes('held: 1 '));
     // a turn of the event loop, by which the round that said so has armed its retry
     await fs.stat(world.root);
-    expect(retries()).toEqual([false]);
+    expect(letGo(HELD_RETRY_MS)).toEqual([false]);
     tell(...world.finish());
+    // one wake a burst: each event lets the last one's go
+    expect(letGo(DEBOUNCE_MS)).toEqual([true, true, false]);
     jest.advanceTimersByTime(DEBOUNCE_MS);
+    // a microtask, so the round has begun and still reads the ledger
+    await Promise.resolve();
+    expect(letGo(HELD_RETRY_MS)).toEqual([true]);
     await stdout.until((text) => text.includes('idle'));
-    expect(retries()).toEqual([true]);
+    // a wake pending as the run ends is let go too
+    tell(`${world.repository}/a.ts`);
     stop.abort();
     expect([await running, stderr.text()]).toEqual([0, '']);
+    expect(letGo(DEBOUNCE_MS).at(-1)).toBe(true);
   } finally {
     jest.useRealTimers();
     holder.kill();
@@ -642,6 +934,41 @@ test('--forever idle is woken by a ledger change: a focus record removed is deep
   expect([await running, stderr.text()]).toEqual([0, '']);
 });
 
+test('--forever walks again a file it forgot once it is back, its record gone though no event said so; a deepening that cannot write its record is tried once', async () => {
+  const world = await rig({ 'a.ts': 'a\n', 'b.ts': 'b\n' });
+  await settled(world, { scopes: ['b.ts'] });
+  const { repository } = world;
+  const state = `${repository}/.git/line-walk`;
+  const units = `${state}/units`;
+  const findings = [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }];
+  await save(state, { digest: sha256('b\n'), findings, unit: 'b.ts', written: 1 });
+  const { running, stderr, stdout, stop, tell } = await started(world, { flags: ['b.ts'] });
+  const fs = process.getBuiltinModule('node:fs/promises');
+  try {
+    await stdout.until((text) => text.includes('idle'));
+    await removed(repository, 'b.ts');
+    tell(`${repository}/.git/index`);
+    await stdout.until((text) => text.includes('forgot b.ts: 1 open'));
+    await Bun.write(`${repository}/b.ts`, 'b\n');
+    await Bun.$`git -C ${repository} add b.ts`;
+    tell(`${repository}/.git/index`, ...(await deepenedBut(world, 'b.ts', ['b.ts'])));
+    await stdout.until((text) => text.includes('file b.ts 0 findings\n'));
+    await stdout.until((text) => text.endsWith('idle: nothing left to deepen\n'));
+    const line = recordName({ focus: 'line', unit: 'b.ts' });
+    await fs.rm(`${units}/${line}`);
+    await fs.chmod(units, READ_ONLY);
+    tell(`${units}/${line}`);
+    await stderr.until((text) => text !== '');
+    const said = stdout.text();
+    await stdout.until((text) => text.length > said.length && text.endsWith('deepen\n'));
+  } finally {
+    await fs.chmod(units, OWNED);
+    stop.abort();
+  }
+  expect(await running).toBe(1);
+  expect(count(stderr.text(), 'EACCES')).toBe(1);
+});
+
 test('--forever lists again when an untracked .gitattributes changes what is marked: a file it unmarks is walked', async () => {
   const world = await rested({
     '.gitattributes': 'sub/gen.ts linguist-generated\n',
@@ -695,13 +1022,55 @@ const judgedOf = (
   [verdict, reason]: readonly ['accept' | 'reject', string],
 ): Finding => ({ proposal: `p${mark}`, reason, rung, verdict, what: `w${mark}`, why: `y${mark}` });
 
+test('--forever deepens past a focus left for its open proposal, and no unit whose plain walk erred', async () => {
+  const world = await rested({ 'a.ts': 'a\n', 'fail.ts': 'f\n' });
+  const state = `${world.repository}/.git/line-walk`;
+  const open: Finding = { proposal: 'p', rung: 'line', what: 'w', why: 'y' };
+  const older = { digest: 'older', written: 1 };
+  await save(state, { ...older, findings: [open], focus: 'line', unit: 'a.ts' });
+  await save(state, { ...older, findings: [], focus: 'file', unit: 'a.ts' });
+  await save(state, { ...older, findings: [], unit: 'fail.ts' });
+  await save(state, { ...older, findings: [], focus: 'line', unit: 'fail.ts' });
+  const { running, stdout, stop } = await started(world);
+  await stdout.until((text) => text.includes('idle'));
+  stop.abort();
+  expect(await running).toBe(1);
+  expect(stdout.text().match(/^file .+$/gmu)).toEqual([
+    'file fail.ts error',
+    'file a.ts [file] 0 findings',
+  ]);
+});
+
+test('--forever whose round throws reports it once and rests, its code 1 for good, and goes on at the next event', async () => {
+  const world = await rested({ 'a.ts': 'a\n' });
+  const index = `${world.repository}/.git/index`;
+  const whole = await Bun.file(index).bytes();
+  const { running, stderr, stdout, stop, tell } = await started(world, {
+    onWatched: () => {
+      process.getBuiltinModule('node:fs').writeFileSync(index, 'corrupt');
+    },
+  });
+  await stderr.until((text) => text.includes('\n'));
+  // Git refused the index three times over, longer than a round begun at once would take to say so again
+  const refused = `for at in 1 2 3; do git -C ${world.repository} ls-files 2>/dev/null; done; true`;
+  await Bun.$`sh -c ${refused}`;
+  await Bun.write(index, whole);
+  await Bun.write(`${world.repository}/a.ts`, 'changed\n');
+  tell(index, `${world.repository}/a.ts`);
+  await stdout.until((text) => text.includes('idle'));
+  stop.abort();
+  expect(await running).toBe(1);
+  expect(stderr.text()).toMatch(/^line-walk: Error: git ls-files: [^\n]+\n$/u);
+  expect(stdout.text()).toContain('file a.ts 0 findings\n');
+});
+
 test('--forever deepens past the fixed point, oldest unit first, one focus at a time, then idles once', async () => {
   const world = await rig({ 'finding.ts': FINDING });
   await invoke(world.env, [world.repository, '--jobs', '1']);
-  // a record written before the write count, finding.ts's as an older ledger holds it, reads as the oldest
+  // a record written before the write count, the directory's as an older ledger holds it, reads as the oldest
   const state = `${world.repository}/.git/line-walk`;
-  const plain = await load(state, 'finding.ts');
-  await save(state, { ...(plain ?? recordOf('finding.ts')), written: undefined });
+  const plain = await load(state, '.');
+  await save(state, { ...(plain ?? recordOf('.')), written: undefined });
   const { running, stderr, stdout, stop } = await started(world, {
     flags: ['--jobs', '1'],
   });
@@ -714,11 +1083,11 @@ test('--forever deepens past the fixed point, oldest unit first, one focus at a 
   expect(stdout.text()).toBe(
     [
       'fixed point after 1 pass: 0 walked, 0 errors',
+      'directory . [directory] 0 findings',
+      'directory . [structure] 0 findings',
       'file finding.ts [line] 1 findings',
       'file finding.ts [file] 1 findings',
       'file finding.ts [structure] 1 findings',
-      'directory . [directory] 0 findings',
-      'directory . [structure] 0 findings',
       'walk stack:. [stack] 1 findings',
       'idle: nothing left to deepen',
       '',
@@ -774,6 +1143,7 @@ test("--forever briefs a deepening with every earlier finding of its unit, open 
       '',
     ].join('\n'),
   );
+  expect(count(structure ?? '', 'w2 → p2')).toBe(1);
 });
 
 // a finding this long is cut to a brief's 1024 characters a line, and a history of thirty past the list's 16,384
@@ -805,7 +1175,7 @@ test("--forever's brief too long for its bound is cut from the oldest history: e
   const prompt = made[0]?.argv.at(-1) ?? '';
   expect(prompt).toMatch(/\n\n- … \d+ older cut \(\d+ chars\)\n- \[line\] wold/u);
   expect(prompt).toContain(
-    'x…\n- [line] wagain → pagain (accept: kept)\n- [file] wnow → pnow (open)\n\n',
+    'x… (reject: moot)\n- [line] wagain → pagain (accept: kept)\n- [file] wnow → pnow (open)\n\n',
   );
   expect([count(prompt, 'wagain'), count(prompt, 'wold0-')]).toEqual([1, 0]);
 });
@@ -829,6 +1199,40 @@ test("a deepening over a judged finding of an earlier digest carries the verdict
     findings: [],
     history: [{ ...judged, written: 1 }],
   });
+  // there alone, so it is carried once
+  const deepened = await load(state, 'finding.ts', 'structure');
+  expect(deepened?.history).toBeUndefined();
+});
+
+test("a deepening ended between its two writes loses no verdict: the history is in the unit's plain record before the deepening's own is written over", async () => {
+  const world = await rested({ 'finding.ts': FINDING });
+  const state = `${world.repository}/.git/line-walk`;
+  const judged = judgedOf('structure', 's', ['reject', 'moot']);
+  const structure = { focus: 'structure', unit: 'finding.ts' };
+  await save(state, { ...structure, digest: 'older', findings: [judged], written: 1 });
+  const fs = process.getBuiltinModule('node:fs/promises');
+  const { rename } = fs;
+  using renames = spyOn(fs, 'rename')
+    .mockImplementationOnce(rename)
+    .mockRejectedValueOnce(new Error('EIO'));
+  const { running, stderr } = await started(world, { flags: ['--walks', '1'] });
+  expect([await running, stderr.text()]).toEqual([1, 'line-walk: finding.ts: Error: EIO\n']);
+  expect(renames).toHaveBeenCalledTimes(2);
+  expect(historyOf(await all(state))).toMatchObject([judged]);
+});
+
+test('a deepening is briefed with an earlier finding holding a NUL, escaped, so it walks', async () => {
+  const world = await rested({ 'finding.ts': FINDING });
+  const state = `${world.repository}/.git/line-walk`;
+  const plain = (await load(state, 'finding.ts')) ?? recordOf('finding.ts');
+  const open = { proposal: `p${NUL}`, rung: 'file', what: 'w', why: 'y' };
+  await save(state, { ...plain, findings: [open] });
+  const fs = process.getBuiltinModule('node:fs/promises');
+  await fs.rm(`${state}/units/${recordName({ focus: 'structure', unit: 'finding.ts' })}`);
+  const { running, stderr } = await started(world, { flags: ['--walks', '1'] });
+  expect([await running, stderr.text()]).toEqual([0, '']);
+  const [made] = await calls(world.root);
+  expect(made?.argv.at(-1)).toContain(`- [file] w → p${escaped(NUL)} (open)`);
 });
 
 test("a unit's judged history past its thirty drops the oldest walk's, whichever record holds it, and tells the newest last", () => {
@@ -846,6 +1250,15 @@ test("a unit's judged history past its thirty drops the oldest walk's, whichever
   // the same from the history that carried them, a finding told again counted once, at its newest
   const later = { ...plain, findings: old.slice(1, 2), history, written: HISTORY };
   expect(historyOf([later])).toMatchObject([...rest, newest, { ...again }]);
+  // one from before the count began is older than the first counted
+  const counted = { ...plain, findings: [newest], written: 1 };
+  const uncounted = { ...plain, findings: old.slice(0, 1), written: undefined };
+  expect(historyOf([counted, uncounted])).toMatchObject([{ ...dropped }, newest]);
+  // the same proposal judged otherwise since is one memory, its newest verdict's: by when it was judged, though the older stands in the later walk
+  const rejudged = { ...newest, judged: HISTORY, reason: 'r', verdict: 'accept' as const };
+  expect(historyOf([plain, { ...focused, findings: [rejudged] }])).toEqual([
+    { ...rejudged, written: 1 },
+  ]);
 });
 
 test("a deepening whose unit's plain record went after the round read it keeps the verdict it walks over, in its own record's history", async () => {
@@ -948,6 +1361,50 @@ test("--forever reopens a changed file's foci, its re-walk and each deepening br
     expect(prompt).toContain('- [file] w1 → p1 (accept: fewer tokens)');
     expect(prompt).toContain('- [structure] ws → ps (reject: moot)');
   }
+});
+
+const DAY_MS = 86_400_000;
+const HALF_MINUTE_MS = 30_000;
+const NOON = Temporal.PlainTime.from('12:00');
+/**
+whether `timer` would hold the process open
+*/
+const isHolding = (timer: unknown): boolean =>
+  typeof timer === 'object' &&
+  timer !== null &&
+  'hasRef' in timer &&
+  typeof timer.hasRef === 'function' &&
+  Reflect.apply(timer.hasRef, timer, []) !== false;
+
+test("--until's end comes at the next such time strictly after the start, its timer armed at once, then a minute ahead at most, never holding the process open", () => {
+  const zone = Temporal.Now.timeZoneId();
+  const day = Temporal.PlainDate.from('2026-01-01');
+  const { epochMilliseconds: noon } = day.toZonedDateTime({ plainTime: NOON, timeZone: zone });
+  const { signal: stopped } = new AbortController();
+  const boundAt = (start: number): ReturnType<typeof boundOf> =>
+    boundOf({ until: NOON, walks: 1 }, { now: Date.now, started: start, stopped });
+  jest.useFakeTimers({ now: noon - MINUTE_MS - HALF_MINUTE_MS });
+  onTestFinished(() => {
+    jest.useRealTimers();
+  });
+  using armed = spyOn(globalThis, 'setTimeout');
+  const { signal, timed, why } = boundAt(Date.now());
+  // the last armed, still to fire
+  const isLastHolding = (): boolean => isHolding(armed.mock.results.at(-1)?.value);
+  expect(isLastHolding()).toBe(false);
+  jest.advanceTimersByTime(MINUTE_MS + HALF_MINUTE_MS - 1);
+  expect(isLastHolding()).toBe(false);
+  expect([signal.aborted, timed.aborted]).toEqual([false, false]);
+  jest.advanceTimersByTime(1);
+  expect([signal.aborted, timed.aborted, why()]).toEqual([true, true, '--until 12:00']);
+  jest.advanceTimersByTime(MINUTE_MS);
+  expect(armed.mock.calls.map(([, delay]) => delay)).toEqual([0, MINUTE_MS, HALF_MINUTE_MS]);
+  // started at noon itself, the next noon is tomorrow's
+  jest.setSystemTime(noon + DAY_MS - 1);
+  const tomorrow = boundAt(noon);
+  expect(tomorrow.isEnded()).toBe(false);
+  jest.setSystemTime(noon + DAY_MS);
+  expect(tomorrow.isEnded()).toBe(true);
 });
 
 // the timer's wakes a run stopped by its signal would still take, a minute apart

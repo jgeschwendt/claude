@@ -1,0 +1,8 @@
+diff --git a/skills/ab/rows.ts b/skills/ab/rows.ts
+--- a/skills/ab/rows.ts
++++ b/skills/ab/rows.ts
+@@ -172,3 +172,3 @@ const tally = (
+ const mean = (group: readonly Row[], pick: (row: Row) => number): number =>
+-  group.length === 0 ? 0 : group.reduce((sum, row) => sum + pick(row), 0) / group.length;
++  group.reduce((sum, row) => sum + pick(row), 0) / group.length;
+ const signed = (value: number): string => `${value >= 0 ? '+' : ''}${value.toFixed(1)} %`;

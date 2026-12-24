@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>taxonomy — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="taxonomy">
+
+<header class="appbar">
+  <h1 class="appbar-title">taxonomy <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /taxonomy</p>
+  <p class="lead docs-lead">A playbook of known structures, consulted before anything is grouped, named or laid out for
+    others to find things in. It does not cover visual layout or CSS; to find the best single name, use
+    <a href="/skills/riff/">/riff</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#parts">parts</a>
+    <a class="pill" href="#playbook">playbook</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">The playbook is a corpus to pick from, never read whole: its own decision guide says which
+      sections a problem needs.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 4">
+      <li class="fig-box"><span class="fig-when">① the ask</span><code>a layout or a name</code><span class="fig-does">a directory, a schema, a menu, a tag set, or a structure that feels wrong, loads the skill</span><span class="fig-leaves">the standing rules</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">② the guide</span><code>§17</code><span class="fig-does">a table from problem to structure, each row naming the sections behind it</span><span class="fig-leaves">section numbers</span></li>
+      <li class="fig-box"><span class="fig-when">③ the sections</span><code>rg '^## §'</code><span class="fig-does">only the named ones are read: when a structure fits, where it breaks</span><span class="fig-leaves">a structure and its costs</span></li>
+      <li class="fig-box"><span class="fig-when">④ the proposal</span><code>structure + section</code><span class="fig-does">the layout names the structure it uses and the section it came from</span><span class="fig-leaves">a choice open to argument</span></li>
+    </ol>
+    <figcaption>From a problem to a proposed layout. The skill proposes; nothing is moved or renamed by it.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="parts" data-component="parts">
+  <header>
+    <h2 class="h2">Parts</h2>
+    <p class="docs-note">What loads is short, because every line of it competes with the task.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong><a href="https://github.com/jgeschwendt/claude/blob/main/skills/taxonomy/SKILL.md">SKILL.md</a></strong>
+      — the way into the playbook, and the few rules that hold even when it stays closed.</li>
+    <li><strong><a
+      href="https://github.com/jgeschwendt/claude/blob/main/skills/taxonomy/references/playbook.md">references/playbook.md</a></strong>
+      — the corpus. Its <code>## §</code> headings are the addresses the guide and the searches rely on, so renumbering
+      one means fixing every reference to it.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="playbook" data-component="playbook">
+  <header>
+    <h2 class="h2">Playbook</h2>
+    <p class="docs-note">Every section, in the playbook's order.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>§</th><th>section</th><th>what it is for</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Foundational frames</td><td>seeing the whole problem: context, content, users, and meaning before
+        arrangement</td></tr>
+      <tr><td>2</td><td>Organization schemes</td><td>choosing the principle to group by: topic, task, audience, time,
+        place, alphabet, rank</td></tr>
+      <tr><td>3</td><td>Organization structures</td><td>choosing the shape: tree, sequence, matrix, network, facets, hub,
+        database</td></tr>
+      <tr><td>4</td><td>Classification &amp; taxonomy systems</td><td>deciding how tightly categories are controlled, from
+        free tags to an ontology</td></tr>
+      <tr><td>5</td><td>Labeling systems</td><td>naming things in the words users type</td></tr>
+      <tr><td>6</td><td>Navigation systems</td><td>showing where one is, where one can go and the way back</td></tr>
+      <tr><td>7</td><td>Search &amp; findability</td><td>finding one specific thing, and how people really search</td></tr>
+      <tr><td>8</td><td>Content modeling &amp; structured content</td><td>shaping content as typed fields that can be
+        reused</td></tr>
+      <tr><td>9</td><td>Cognitive &amp; perceptual laws</td><td>the limits of memory, choice and perception a design works
+        within</td></tr>
+      <tr><td>10</td><td>Design principles &amp; heuristics</td><td>rules of thumb to check a design against</td></tr>
+      <tr><td>11</td><td>Research &amp; validation methods</td><td>testing a structure: card sorts, tree tests, first
+        clicks, search logs</td></tr>
+      <tr><td>12</td><td>Personal &amp; networked knowledge structures</td><td>organizing notes, and an agent's skills,
+        memory and context</td></tr>
+      <tr><td>13</td><td>Bridges to systems, data &amp; enterprise architecture</td><td>splitting up and describing
+        software with the same ideas</td></tr>
+      <tr><td>14</td><td>File systems &amp; directories</td><td>laying out a repo or file store, and naming its
+        files</td></tr>
+      <tr><td>15</td><td>Datasets &amp; research data</td><td>structuring, documenting and describing a dataset</td></tr>
+      <tr><td>16</td><td>Data at analytics scale</td><td>zones, partitioning and modeling for lakes, warehouses and
+        catalogs</td></tr>
+      <tr><td>17</td><td>Quick decision guide</td><td>going from a problem to a structure: the place to start</td></tr>
+      <tr><td>18</td><td>The canon</td><td>the books, papers and specs to go deeper</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/taxonomy">source · skills/taxonomy</a>
+</nav>
+
+</main>
+</body>
+</html>

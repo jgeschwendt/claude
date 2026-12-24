@@ -11,8 +11,10 @@ const ENTRY = `${SKILL}/walk.ts`;
 const MAXFILES = 128;
 // past the limit, so a fan-out of one descriptor each exhausts it
 const WIDE = 160;
+// a unit gone from the tree, which has a run with nothing to walk go on
+const GONE_UNIT = 'gone/g.ts';
 
-test("a run under half of launchd's 256 descriptors sweeps 160 leftover claims, forgets 160 gone units, reads their records and sniffs 160 files, each fan-out pooled, never EMFILE", async () => {
+test("a run under half of launchd's 256 descriptors sweeps 160 leftover claims, reads 160 records and sniffs 160 files, each fan-out pooled, never EMFILE", async () => {
   // binary, so each is read and none walked
   const files = Object.fromEntries(
     Array.from({ length: WIDE }, (_unused, at) => [`bin/f${at}.png`, `PNG\0${at}`]),
@@ -24,10 +26,10 @@ test("a run under half of launchd's 256 descriptors sweeps 160 leftover claims, 
     Array.from({ length: WIDE }, async (_unused, at) => Bun.write(`${state}/claims/c${at}`, '1')),
   );
   // written plainly: save's F_FULLFSYNC, a few ms each, made the seeding most of the test's time
-  // ⁅measured 2026-12-21 · 400 saves 1.67 s of the test's 2.59 s, quiet⁆
+  // ⁅measured 2026-12-21 · 400 saves 1.67 s of the test's 2.59 s, quiet⁆; all but one of files still tracked, so kept:
+  // a forget costs 1.3 ms of a run's CPU, and the test below holds that fan-out ⁅measured 2026-12-24 · 160 forgets⁆
   await Promise.all(
-    Array.from({ length: WIDE }, async (_unused, at) => {
-      const unit = `gone/g${at}.ts`;
+    [...Object.keys(files), GONE_UNIT].map(async (unit) => {
       const findings = [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }];
       return Bun.write(
         recordFile(repository, unit),
@@ -52,7 +54,7 @@ test("a run under half of launchd's 256 descriptors sweeps 160 leftover claims, 
     child.stderr.text(),
   ]);
   expect([code, stderr]).toEqual([0, '']);
-  expect(stdout.split('\n').filter((line) => line.startsWith('forgot gone/'))).toHaveLength(WIDE);
+  expect(stdout).toContain(`forgot ${GONE_UNIT}`);
 });
 
 // the gone units, and the claims forgetting them at once
@@ -78,7 +80,7 @@ test('a pooled fan-out that fails takes no item after it, lets those in flight f
     const why = await rejectionOf(invoke(env, [repository, '--jobs', String(AT_ONCE)]));
     // the two in flight at the first failure, each reported; the two after it never taken
     expect(count(why, 'EACCES')).toBe(AT_ONCE);
-    expect(why).toStartWith('AggregateError: ');
+    expect(why).toMatch(/^AggregateError: Error: EACCES: [^;]+; Error: EACCES: [^;]+$/u);
   } finally {
     await Bun.$`chmod 755 ${`${state}/units`}`;
   }

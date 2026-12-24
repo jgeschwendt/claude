@@ -1,5 +1,5 @@
 // report: the open proposals across the ledger (no verdict yet), in the ladder's ranks — walks first, then structure,
-// then the rungs top down — each named `<n>@<id>` as --verdict takes it, numbered within its unit and its identity's
+// then the rungs top down, then what a rung or walk the ladder no longer has left — each named `<n>@<id>` as --verdict takes it, numbered within its unit and its identity's
 // prefix beside the number, so a re-walk that renumbers the unit is caught; units in code-unit order, so the same
 // ledger prints the same bytes.
 import type { Io } from './context';
@@ -47,14 +47,13 @@ const lineOf = ({ line, proposal, rung, what }: Finding): string =>
   `[${rung}] ${line === undefined ? '' : `${line} `}${shown(what)} → ${shown(proposal)}`;
 
 const report = async (state: string, ranks: readonly string[], io: Io): Promise<number> => {
+  // a rung or walk the ladder no longer has after all it has
+  const rankOf = ({ finding: { rung } }: Numbered): number =>
+    ranks.includes(rung) ? ranks.indexOf(rung) : ranks.length;
+  // a rank's findings stay in `numbered`'s order, by unit then number: the sort is stable
   const open = numbered(await all(state))
     .filter(({ finding }) => finding.verdict === undefined)
-    .toSorted(
-      (left, right) =>
-        ranks.indexOf(left.finding.rung) - ranks.indexOf(right.finding.rung) ||
-        byCodeUnit(left.record.unit, right.record.unit) ||
-        left.number - right.number,
-    );
+    .toSorted((left, right) => rankOf(left) - rankOf(right));
   const units = new Set(open.map(({ record }) => record.unit));
   // a focus record's findings are on its focus alone, so their rung is the focus
   const rows = open.map(

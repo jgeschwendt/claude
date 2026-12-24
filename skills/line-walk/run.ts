@@ -1,7 +1,6 @@
-// run(argv, io): walk.ts behind its entry. Bad argv is refused with the usage (2); a SKILL.md without its ladder's two
-// tables, a path that is not a Git repository's top level (placed.ts), or a scope outside it or holding nothing (scoped.ts) is refused (1). Otherwise it reports,
+// run(argv, io): walk.ts behind its entry. Bad argv is refused with the usage (2); a SKILL.md whose ladder is not one it can walk (ladder.ts), a path that is not a Git repository's top level (placed.ts), or a scope outside it or holding nothing (scoped.ts) is refused (1). Otherwise it reports,
 // records a verdict, or walks to the fixed point (`--forever`: and on, to its --until or walk cap, bound.ts), resolving
-// 1 when a walk erred (walking.ts).
+// 1 when a walk erred, --passes ran out (walking.ts) or a verdict was refused.
 import type { Io } from './context';
 import { USAGE, invocationOf } from './invocation';
 import { ladderOf } from './ladder';
@@ -26,10 +25,8 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     return 2;
   }
   const ladder = ladderOf(await Bun.file(`${io.skill}/SKILL.md`).text());
-  if (ladder === undefined) {
-    return refuse(
-      `${io.skill}/SKILL.md has no "## The ladder" section with its rungs and walks tables`,
-    );
+  if ('refusal' in ladder) {
+    return refuse(`${io.skill}/SKILL.md ${ladder.refusal}`);
   }
   const placed = await placedOf(invocation, { argv, io });
   if ('refusal' in placed) {
@@ -48,11 +45,11 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   const named = invocation.scopes.map(
     (scope) => path.relative(repository, path.resolve(repository, scope)) || '.',
   );
-  const scopes = await composedIn(named, { io, repository, timeout });
-  const outside = scopes.find((scope) => scope === '..' || scope.startsWith('../'));
+  const outside = named.find((scope) => scope === '..' || scope.startsWith('../'));
   if (outside !== undefined) {
     return refuse(`${outside} is outside ${repository}`);
   }
+  const scopes = await composedIn(named, { io, repository, timeout });
   const [template, lessons] = await Promise.all([
     Bun.file(`${io.skill}/brief.md`).text(),
     Bun.file(`${io.skill}/lessons.md`).text(),

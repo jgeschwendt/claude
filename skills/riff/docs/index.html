@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>riff — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="riff">
+
+<header class="appbar">
+  <h1 class="appbar-title">riff <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /riff &lt;target&gt;</p>
+  <p class="lead docs-lead">A name, a text or a piece of code is pushed until it breaks, then folded back to the last
+    version that held. It only proposes; to shrink working code in place, use
+    <a href="/skills/collapse/">/collapse</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#targets">targets</a>
+    <a class="pill" href="#why">why</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">The instructions are
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/riff/SKILL.md">SKILL.md</a>; there is no program
+      behind them. No validator, test or harness ships with the skill: each run needs its own, fitted to the
+      target.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 5">
+      <li class="fig-box"><span class="fig-when">① hold</span><code>clauses · bindings</code><span class="fig-does">number what the target must still say or do, and settle what may not change</span><span class="fig-leaves">the test of a break</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">② stretch</span><code>past the floor</code><span class="fig-does">cut on purpose until a clause is lost; for code, write each approach at its best</span><span class="fig-leaves">breaks, each with its clause</span></li>
+      <li class="fig-box"><span class="fig-when">③ fold</span><code>the last that held</code><span class="fig-does">return to the shortest intact version; for code, keep what no other solution beats on every axis</span><span class="fig-leaves">the floor, or the pick</span></li>
+      <li class="fig-box"><span class="fig-when">④ read cold</span><code>claude -p</code><span class="fig-does">a reader on the tier below, in safe mode with no tools, works scenarios from it</span><span class="fig-leaves">a misread: back to ③</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ show</span><code>before → after</code><span class="fig-does">the floor in full, the ladder of cuts and the breaks, or the landscape of solutions</span><span class="fig-leaves">applied on the owner's word</span></li>
+    </ol>
+    <figcaption>One riff. The breaks in ② are the evidence that ③ is the edge and not just a shorter draft.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="targets" data-component="targets">
+  <header>
+    <h2 class="h2">Targets</h2>
+    <p class="docs-note">The target sets what a version is and who writes them.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>target</th><th>a version is</th><th>written by</th><th>the edge is</th></tr></thead>
+    <tbody>
+      <tr><td>a name</td><td>a candidate name</td><td>one writer</td><td>the shortest a reader takes for this thing
+        and no other</td></tr>
+      <tr><td>a sentence, paragraph or file</td><td>the text after one small, literal move</td><td>one writer</td><td>the
+        fewest tokens with every clause intact</td></tr>
+      <tr><td>files that load together</td><td>each file at its floor, then all of them as one text</td><td>one
+        writer</td><td>every rule stated in one home</td></tr>
+      <tr><td>code</td><td>a whole solution by a different approach</td><td>one writer per approach</td><td>the
+        frontier: the solutions none beats on every axis, one of them picked</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="why" data-component="why">
+  <header>
+    <h2 class="h2">Why it is built this way</h2>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>clauses first</strong> — without a numbered meaning, a version that lost something looks like a shorter
+      one.</li>
+    <li><strong>fan-out for code only</strong> — text versions build on each other, so one writer keeps the thread; code
+      approaches compete, and a comparison is fair only with each at its best.</li>
+    <li><strong>no version cap</strong> — the writer stops when pushing finds nothing new, and says why; the append-only
+      log holds every version, breaks included.</li>
+    <li><strong>a colder, weaker reader</strong> — the writer knows what it meant. A reader without that knowledge shows
+      where the short form makes it guess.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/riff">source · skills/riff</a>
+</nav>
+
+</main>
+</body>
+</html>

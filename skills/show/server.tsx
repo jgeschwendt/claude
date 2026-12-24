@@ -3,33 +3,19 @@
 // socket in a 0700 directory; every plan on disk under `home()/<slug>/`, which a cold boot re-reads. One instance
 // by flock; every stop signal drains inside BUDGET_MS, under launchd's 20 s, and takes hud with it.
 import { type AgentMove, type AgentRequest, routes, token } from '@jlg/hud/protocol';
-import { FFIType, dlopen } from 'bun:ffi';
 import { renderToReadableStream } from 'react-dom/server';
-import {
-  type Infer,
-  type Schema,
-  unknown as anything,
-  boolean,
-  parse as decode,
-  list,
-  optional,
-  string,
-} from 'verax';
-import { loose } from '#loose';
+import { parse as decode, list } from 'verax';
 import {
   type Asked,
   type Plan,
-  type Said,
   asking,
-  byChoice,
   choicesOf,
-  optionsOf,
-  picked,
   planShape,
   spoken,
   validate,
 } from './catalog.tsx';
-import { DIR, FIX, FailError, VERSION, home, hudPath } from './cli.ts';
+import { DIR, FIX, FailError, VERSION, home, hudPath, must } from './cli.ts';
+import { flock, now, readAs, save } from './disk.ts';
 import { lit } from './lit.ts';
 import {
   App,
@@ -42,6 +28,21 @@ import {
   threadOf,
   turnOf,
 } from './page.tsx';
+import {
+  BAD_REQUEST,
+  type Body,
+  CONFLICT,
+  FORBIDDEN,
+  NOT_FOUND,
+  UNAVAILABLE,
+  UNPROCESSABLE,
+  answerOf,
+  bodyOf,
+  fail,
+  field,
+  isRefused,
+  refusal,
+} from './request.ts';
 import { entryShape, statusShape, threadShape } from './shapes.ts';
 import { UI, catalogOf } from './ui.ts';
 
@@ -64,10 +65,6 @@ const {
 const { dirname } = process.getBuiltinModule('node:path');
 
 /**
-the status of a request that could not be understood
-*/
-const BAD_REQUEST = 400;
-/**
 how long a stop lets in-flight requests finish before it closes every socket
 */
 const BUDGET_MS = 5000;
@@ -75,10 +72,6 @@ const BUDGET_MS = 5000;
 how long hud's source must sit still before the daemon restarts on it: a checkout or merge touches many files at once
 */
 const CHANGE_MS = 500;
-/**
-the status of a request the plan's current state refuses
-*/
-const CONFLICT = 409;
 /**
 the port a browser reaches the pages on when SHOW_PORT does not say
 */
@@ -92,10 +85,6 @@ how often a stop looks again for in-flight requests
 */
 const DRAIN_POLL_MS = 10;
 /**
-the status of a request from a Host or Origin that is not ours
-*/
-const FORBIDDEN = 403;
-/**
 LOCK_EX (2) | LOCK_NB (4): an exclusive lock that fails rather than waits
 */
 const LOCK_EX_NB = 6;
@@ -103,15 +92,7 @@ const LOCK_EX_NB = 6;
 the log rotates past 1 MiB
 */
 const LOG_CAP = 1_048_576;
-/**
-the fraction of a second a timestamp carries: milliseconds, as `toISOString` does
-*/
-const MS_DIGITS = 3;
 const NO_STORE = { 'cache-control': 'no-store' };
-/**
-the status of a question, plan or route that is not there
-*/
-const NOT_FOUND = 404;
 const OK = 200;
 const PANICS = ['uncaughtException', 'unhandledRejection'] as const;
 /**
@@ -130,136 +111,6 @@ the routes of `wait`, `reply` and `resolve`, which talk on a page's threads: the
 */
 const TALK = /\/(?:events|reply|resolve)$/u;
 const TEMP_FILES = new Bun.Glob('*/*.tmp');
-/**
-the status of a daemon that is booting or stopping
-*/
-const UNAVAILABLE = 503;
-/**
-the status of a plan that fails validation
-*/
-const UNPROCESSABLE = 422;
-const { flock } = dlopen(process.platform === 'darwin' ? 'libc.dylib' : 'libc.so.6', {
-  flock: { args: [FFIType.i32, FFIType.i32], returns: FFIType.i32 },
-}).symbols;
-
-function fail(code: string, message: string, status: number): Response {
-  return Response.json({ error: { code, message } }, { status });
-}
-function must(isOk: boolean, code: string, message: string): void {
-  if (!isOk) {
-    throw new FailError(code, message);
-  }
-}
-function readAs<Shape>(path: string, shape: Schema<Shape>): Shape {
-  return decode(JSON.parse(readFileSync(path, 'utf8')), shape);
-}
-function save(path: string, value: unknown): void {
-  writeFileSync(`${path}.tmp`, JSON.stringify(value, undefined, 1));
-  renameSync(`${path}.tmp`, path);
-}
-/**
-a request of the page's or the CLI's: the handlers check what they read of the fields left unknown
-*/
-const bodyShape = loose('body', {
-  lines: anything(),
-  message: anything(),
-  notes: anything(),
-  picks: anything(),
-  plan: anything(),
-  question: anything(),
-  session: optional(string()),
-  slug: optional(string()),
-  target: anything(),
-  text: anything(),
-  working: optional(boolean()),
-});
-type Body = Infer<typeof bodyShape>;
-async function bodyOf(request: Request): Promise<Body> {
-  try {
-    return decode(await request.json(), bodyShape);
-  } catch {
-    return {};
-  }
-}
-/**
-the field of a request's loose value, nothing when it is not an object
-*/
-function field(value: unknown, key: string): unknown {
-  return Reflect.get(new Object(value), key);
-}
-/**
-what an answer body says of `question`, each pick and comment checked against the question's choices and kept in
-authored order: a value or a choice the question lacks is left out, so the count of picks differs from the count sent
-*/
-function answerOf(
-  question: Asked,
-  body: { message?: unknown; notes?: unknown; picks?: unknown },
-): Said {
-  const choices = choicesOf(question);
-  return {
-    message: typeof body.message === 'string' ? body.message.trim() : '',
-    notes: byChoice(choices, (choice) =>
-      Object.fromEntries(
-        optionsOf(choice)
-          .map((option) => {
-            const note = field(field(body.notes, choice.id), option.value);
-            return [option.value, typeof note === 'string' ? note.trim() : ''] as const;
-          })
-          .filter(([, text]) => text !== ''),
-      ),
-    ),
-    picks: byChoice(choices, (choice) =>
-      picked(choice, [field(body.picks, choice.id) ?? []].flat()).map((option) => option.value),
-    ),
-  };
-}
-/**
-whether an answer body asks for more than the question allows or says nothing: a pick the question lacks (the counts
-differ), two on a pick-one choice, or nothing at all, his own words alone being a full answer
-*/
-function isRefused(question: Asked, body: { picks?: unknown }, answer: Said): boolean {
-  return (
-    Object.values(answer.picks).flat().length !==
-      Object.values(new Object(body.picks)).flat().length ||
-    choicesOf(question).some(
-      (choice) => choice.pick !== 'many' && (answer.picks[choice.id]?.length ?? 0) > 1,
-    ) ||
-    spoken(question, answer) === ''
-  );
-}
-function now(): string {
-  return Temporal.Now.instant().toString({ fractionalSecondDigits: MS_DIGITS });
-}
-/**
-why a reply cannot go out, or nothing when exactly one thread is its target
-*/
-function refusal({
-  found,
-  question,
-  target,
-  text,
-}: {
-  found: Thread[];
-  question?: Asked;
-  target: unknown;
-  text: unknown;
-}): Response | undefined {
-  if (typeof text !== 'string' || text.trim() === '') {
-    return fail('invalid', 'nothing to say', BAD_REQUEST);
-  }
-  if (found.length > 1) {
-    return fail('ambiguous', `${found.length} threads match ${String(target)}`, CONFLICT);
-  }
-  return found.length === 0
-    ? fail(
-        question ? 'no_thread' : 'not_found',
-        question
-          ? `the owner has not written on ${String(target)} yet`
-          : `0 threads match ${String(target)}`,
-        NOT_FOUND,
-      )
-    : undefined;
-}
 
 /**
 boot the daemon; resolves once it serves, with the handle a test (or the CLI's `serve`) holds

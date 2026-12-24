@@ -20,9 +20,9 @@ S=~/.claude/skills/show/show   # every verb; `show` alone prints them
 3. Tell him one line and the link.
 4. `$S wait <slug>` in the background blocks until his next event, prints it as one JSON line and exits. Re-arm it after every event; each arrives exactly once.
 5. Act on each event, `[kind, props]` with `at` and `n` (its place in the log) among the props:
-   - `["answer", {question, picks?, notes?, message?}]`: what he sent, at least one of the three, also drawn as his line in the question's thread. `picks` is `{"<choice id>": ["<value>", …]}` in authored order; `notes` is `{"<choice id>": {"<value>": "text"}}`, his comment on a picked pick-one option. Each control sends only its part:
+   - `["answer", {question, picks?, notes?, message?}]`: what he sent, at least one of the three, also drawn as his line in the question's thread. `picks` is `{"<choice id>": ["<value>", …]}` in authored order; `notes` is `{"<choice id>": {"<value>": "text"}}`, his comment on a picked option. Each control sends only its part:
      - a pick-one option's ↵ (shown on hover or pick; picking opens its comment): that option and its comment;
-     - a pick-many's tall ↵ (live once one is ticked): that choice's ticks;
+     - a pick-many's tall ↵ (live once one is ticked): that choice's ticks and their comments;
      - Send ↵, under a question with two or more choices: every pick and the message;
      - the message box's ↵: the words alone, as his own option; Ask: every pick and the words, as a question;
      - a ⋯ reply (More context, Deep compare, Show me a picture, Your call): its words alone as `message`, a request to act on.
@@ -39,7 +39,7 @@ S=~/.claude/skills/show/show   # every verb; `show` alone prints them
 
 **A question is a thread, not a ballot.** Work every thread until you can state the proposal, then put that on the plan as its own question.
 
-`$S list` counts each open plan's questions by turn; its "agent working" count is only what the plan's `status.json` says, so before calling a plan done or live, check its owning session (`status.json` `session`, its 8-character prefix a directory under `~/.claude/jobs/`): a plan whose session is gone is orphaned, and cleaning up complete plans takes orphans too. `close` deletes the plan's state directory, so an orphan with unresolved threads is copied to `~/.local/state/show-archive/<date>/` first ⁅since 2026-12-09 · "remove the complete /show plans" → "you sure about the others?"⁆. `$S health` gives the daemon's state and version. An error is `show: <code>: <message>`, exit 1; branch on the code: `ambiguous`, `booting`, `down`, `exists`, `hud` (hud refused the move, as a reply on a resolved thread: the message says why), `invalid`, `no_thread`, `not_found`, `stopping`, `unknown` (sent, outcome not known: check before repeating), `version` (the line names the fix).
+`$S list` counts each open plan's questions by turn; its "agent working" count is only what the plan's `status.json` says, so before calling a plan done or live, check its owning session (`status.json` `session`, its 8-character prefix a directory under `~/.claude/jobs/`): a plan whose session is gone is orphaned, and cleaning up complete plans takes orphans too. `close` moves the plan's directory to `.closed/<slug>-<ms>` in show's state directory; an orphan with unresolved threads is also copied to `~/.local/state/show-archive/<date>/` first ⁅since 2026-12-09 · "remove the complete /show plans" → "you sure about the others?"⁆. `$S health` gives the daemon's state and version. An error is `show: <code>: <message>`, exit 1; branch on the code: `ambiguous`, `booting`, `down`, `exists`, `hud` (hud refused the move, as a reply on a resolved thread: the message says why), `invalid`, `no_thread`, `not_found`, `running` (`serve` beside a live daemon), `setup` (launchd did not take the job), `stopping`, `unknown` (sent, outcome not known: check before repeating), `version` (the line names the fix).
 
 ## Authoring
 
@@ -102,7 +102,7 @@ A plan is the tuple `[title, overview, questions]`, a question `[title, body]` u
 
 `options` is `{"<value>": {label, lean?: true, hint?}}` in display order. A question starts on its `lean` options (★), so an Ask sends them unless he moves a pick-one's pick to another option or unticks a pick-many's; `lang` is a shiki language id (`rust`, `sh`, `ts`…); a `machine` lights its `walk`, by default the longest simple path. `example.json` beside this file uses every kind.
 
-**A new component** when none explains the thing well: its verax part in `contexts` and `KINDS`, its body in `partOf` (`catalog.tsx`), a use of it in `example.json`, then a daemon restart.
+**A new component** when none explains the thing well: its verax part in `contexts` and `KINDS`, its body beside them (all `catalog.tsx`), its kind in `partOf` (`part.tsx`), a use of it in `example.json`, then a daemon restart.
 
 `/ui` shows every part of `example.json` beside its source, so check a new kind there, then a question's states (`/ui?states`: the states alone); his hud comments on it arrive through `$S wait ui`.
 

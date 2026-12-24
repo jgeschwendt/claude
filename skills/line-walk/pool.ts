@@ -4,7 +4,7 @@
 // and throws EMFILE ⁅measured 2026-12-21 · ulimit -n 256, 400 claims held at once: 150 EMFILE⁆.
 
 // the descriptors a fan-out over files holds at once where no --jobs bounds it: a ledger's records, a tree's files, a
-// sweep's leftovers; with --jobs (at most 32) walkers' five each, well under 256
+// sweep's leftovers; with --jobs (at most 32) walkers' five each, 224 of 256
 const FILES_AT_ONCE = 64;
 
 // A failure stops the pool: no worker takes an item after it, those in flight finish, and it rejects with the one failure, or an AggregateError of every one, each named in its message, so none goes unsaid.
@@ -34,7 +34,7 @@ const pooled = async <T, R>(
   };
   await Promise.all(Array.from({ length: size }, next));
   if (failures.length > 1) {
-    throw new AggregateError(failures, failures.map(String).join('; '));
+    throw new AggregateError(failures, failures.join('; '));
   }
   if (failures.length === 1) {
     throw failures[0];

@@ -1,6 +1,6 @@
 ---
 name: end
-description: Finish what is owed, give the final report, then close this session yourself and remove it from the sessions list; the transcript is archived as on any exit. Use on "/end", "end the session", "close this session when you're done"; an argument is the condition to finish first ("/end after the tests pass"). Erasing instead is /delete.
+description: Finish what is owed, give the final report, then close this session yourself and remove it from the sessions list; the transcript is archived as on any exit. Use on "/end", "end the session", "close this session when you're done"; an argument is the condition to finish first ("/end after the tests pass"). Erasing instead is /forget.
 argument-hint: '[condition]'
 ---
 

@@ -1,0 +1,15 @@
+/* The static figures every page here draws with, over ui.css's tokens, served at /figure.css: stations in order on a rail
+   (`ol.fig-rail` > `li.fig-box`: `.fig-when` the label, `code` the name, `.fig-does` the sentence, `.fig-leaves` what it
+   leaves behind), one accent a figure. Under its minimum width a figure scrolls in its frame. And the footer links' gap. */
+.fig { margin: var(--ui-space-5) 0 0; overflow-x: auto; }
+.fig-rail { display: grid; gap: var(--ui-space-3); grid-template-columns: repeat(var(--stations, 6), minmax(9rem, 1fr)); list-style: none; margin: 0; min-width: calc(var(--stations, 6) * 9.75rem); padding: 0; }
+.fig-rail + .fig-rail { margin-top: var(--ui-space-3); }
+.fig-box { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: var(--ui-radius-lg); display: flex; flex-direction: column; gap: var(--ui-space-1); padding: var(--ui-space-3); }
+.fig-box code { background: none; border: 0; color: var(--ui-fg); font: 13px var(--ui-font-mono); padding: 0; }
+.fig-does { color: var(--ui-fg-muted); font: 12px/1.4 var(--ui-font-sans); }
+.fig-does code { color: inherit; font-size: 12px; }
+.fig-leaves { border-top: 1px dashed var(--ui-border-strong); color: var(--ui-fg); font: 12px/1.4 var(--ui-font-mono); margin-top: auto; padding-top: var(--ui-space-1); }
+.fig-when { color: var(--ui-fg-muted); font: 12px var(--ui-font-sans); letter-spacing: var(--ui-tracking-caps); text-transform: uppercase; }
+.fig-accent { background: var(--ui-accent); border-color: var(--ui-accent); }
+.link-row { margin-top: var(--ui-space-7); }
+.fig-accent :is(code, .fig-does, .fig-leaves, .fig-when) { color: var(--ui-accent-fg); }

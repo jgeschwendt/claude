@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>artifacts — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="artifacts">
+
+<header class="appbar">
+  <h1 class="appbar-title">artifacts <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /artifacts [page] [what the figure must show]</p>
+  <p class="lead docs-lead">Draws a figure in a docs page as live markup, with no image file. A UI mockup belongs in Claude
+    Design; options or findings the owner must answer belong in <a href="/skills/show/">/show</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#forms">forms</a>
+    <a class="pill" href="#why">why in the page</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">The skill is one file,
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/artifacts/SKILL.md">SKILL.md</a>, with no program
+      behind it: the agent draws, and the agent looks.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 5">
+      <li class="fig-box"><span class="fig-when">① ask</span><code>is it a shape?</code><span class="fig-does">a flow, layers or a distribution is; a comparison is a table, three steps are a sentence</span><span class="fig-leaves">or no figure</span></li>
+      <li class="fig-box"><span class="fig-when">② form</span><code>one of three</code><span class="fig-does">the page is read first: a figure that already covers the content is extended, not doubled</span><span class="fig-leaves">static, d3 or three.js</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">③ draw</span><code>&lt;figure&gt;</code><span class="fig-does">in the page itself, on the design system's tokens, whole at first glance and readable by keyboard and screen reader</span><span class="fig-leaves">markup, no image</span></li>
+      <li class="fig-box"><span class="fig-when">④ pin</span><code>docs/data/</code><span class="fig-does">a chart of a command's output draws a sample that a test compares with the real output</span><span class="fig-leaves">a test that fails on drift</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ look</span><code>agent-browser</code><span class="fig-does">desktop and phone width, light and dark, each screenshot read</span><span class="fig-leaves">four shots, clean console</span></li>
+    </ol>
+    <figcaption>One figure, from the ask to the check. Only a chart over a command's output passes through ④.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="forms" data-component="forms">
+  <header>
+    <h2 class="h2">Forms</h2>
+    <p class="docs-note">The lightest form that carries the content wins; each step down adds files to keep in step.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>form</th><th>for</th><th>lives in</th><th>a comment lands on</th></tr></thead>
+    <tbody>
+      <tr><td>static HTML or SVG</td><td>a handful of fixed parts</td><td>the page</td><td>the element</td></tr>
+      <tr><td>d3 chart</td><td>data, repeats, or more than about eight nodes</td><td>a module in
+        <code>docs/charts/</code> over the shared <code>lib.js</code>, its data in <code>docs/data/</code></td><td>the
+        element</td></tr>
+      <tr><td>three.js scene</td><td>depth, lighting or motion</td><td>a <code>&lt;canvas&gt;</code>, its data in
+        <code>docs/data/</code></td><td>a screenshot of the box, with the camera and the object under the
+        pointer</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="why" data-component="why">
+  <header>
+    <h2 class="h2">Why in the page</h2>
+    <p class="docs-note">An exported figure is a second copy: one cost a canvas, a repo copy and two PNGs that drifted
+      within the hour.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>one drawing, two themes</strong> — colours are tokens, so light and dark need no second version. A chart's
+      category colours are the one exception, declared once a page.</li>
+    <li><strong>open to comment</strong> — the owner points at a part of the figure and the agent reads which part; a
+      flat image says only "the picture".</li>
+    <li><strong>held by reading</strong> — apart from pinned sample data, the rules on tokens, wording and contrast have
+      no check in the skill. The four screenshots are what catches a miss.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/artifacts">source · skills/artifacts</a>
+</nav>
+
+</main>
+</body>
+</html>

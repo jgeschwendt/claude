@@ -1,0 +1,16 @@
+diff --git a/skills/ab/run.ts b/skills/ab/run.ts
+--- a/skills/ab/run.ts
++++ b/skills/ab/run.ts
+@@ -23,3 +23,2 @@ import { summarize } from './summary';
+ const DEFAULT_CAP = 4;
+-const DEFAULT_TIMEOUT_S = 600;
+ const ENTRY = `${import.meta.dir}/ab.ts`;
+@@ -99,3 +98,2 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
+   const model = spec.model ?? 'opus';
+-  const timeout = (spec.timeout ?? DEFAULT_TIMEOUT_S) * MS;
+   const sh = (
+@@ -175,3 +173,3 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
+     });
+-    const child = Bun.spawn(command, { cwd, env, stderr: 'pipe', stdout: 'pipe', timeout });
++    const child = Bun.spawn(command, { cwd, env, stderr: 'pipe', stdout: 'pipe' });
+     const [stdout, stderr, code] = await Promise.all([

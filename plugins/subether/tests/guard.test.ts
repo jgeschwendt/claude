@@ -232,6 +232,12 @@ const DENIED: Record<string, string[]> = {
     String.raw`git $'\163tash'`,
     String.raw`find . -exec echo {} \; -exec git stash \;`,
   ],
+  'never `launchctl kickstart -k`': [
+    'launchctl kickstart -k gui/501/x',
+    'launchctl kickstart -kp gui/501/x',
+    'launchctl kickstart -p -k gui/501/x',
+    'sudo /bin/launchctl kickstart -k system/x',
+  ],
   'never force-push': [
     'git push --force origin x',
     'git push -f',
@@ -307,6 +313,10 @@ const ALLOWED: string[] = [
   'git restore --staged --pathspec-from-file=f; git checkout --pathspec-file-nul main',
   `${'mise x -C r -- '.repeat(MISE_RUNS)}echo hi\n${'mise x -C r --\n'.repeat(MISE_RUNS)}echo hi`,
   'git push origin mod',
+  'launchctl kickstart gui/501/x',
+  'launchctl kickstart -p gui/501/task-k',
+  'launchctl print gui/501/x',
+  'launchctl bootout gui/501/x',
   'pkill node',
   'git reset HEAD~1',
   'git commit -m "never git stash"',

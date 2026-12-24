@@ -27,21 +27,21 @@ jobs:
       # here is the extracted mise binary's, the bare `mise-v<version>-macos-arm64` line
       # of that release's SHASUMS256.txt. The tools `mise install` then fetches for
       # mise.toml carry no hash here (no mise.lock), nor does the claude installer.
-      - uses: jdx/mise-action@8418fedb1110381a0d3ba51a7a415d7c1b884550 # v5.2.2
+      - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
-          sha256: 9e27709db5eb1e900d83149418d3067309f2a5004d4994d94246ab658ba4a3ce
-          version: 2026.10.17
+          sha256: a1dfc4c8035be4b7d49f7c059cc5a665c218076b190fd05bec1965667d598eea
+          version: 2026.12.16
       # The gate's validate and test steps run the claude CLI; neither needs auth. The installer takes
       # the version to install, pinned here; it lands in ~/.local/bin.
       - run: |
-          curl -fsSL https://claude.ai/install.sh | bash -s 2.1.336
+          curl -fsSL https://claude.ai/install.sh | bash -s 2.1.358
           echo ~/.local/bin >> "$GITHUB_PATH"
       # skills/show runs and imports @jlg/hud, which is not published: package.json takes it from bun's global link
       # (`link:@jlg/hud`), so clone jgeschwendt/typescript at the pinned sha, build hud's dist, which its types resolve
       # from, and `bun link` it; bump the sha when show needs a newer hud.
       - run: |
           git clone --quiet https://github.com/jgeschwendt/typescript.git ../../typescript/main
-          git -C ../../typescript/main checkout --quiet 7703cd3700b86742efec2c7e85148558154ec87b
+          git -C ../../typescript/main checkout --quiet 6285ba3955749681186fec6252d8c1c4c06f09db
           mise x -- bun install --cwd ../../typescript/main --frozen-lockfile
           mise x -- bun run --cwd ../../typescript/main/packages/hud build
           mise x -- bun link --cwd ../../typescript/main/packages/hud

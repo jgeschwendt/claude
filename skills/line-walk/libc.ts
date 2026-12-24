@@ -10,7 +10,7 @@ const FULLFSYNC = 51;
 // Mac: a second open of one file in one process gets -1 and errno 35, a FIFO errno 45; a spawned child inherits no
 // descriptor; F_FULLFSYNC 0 on an APFS file and directory, -1 and errno 19 on /dev/null, about 4 ms a call⁆
 const { symbols } = dlopen('/usr/lib/libSystem.B.dylib', {
-  [ERRNO]: { args: [], returns: FFIType.ptr },
+  [ERRNO]: { returns: FFIType.ptr },
   // fcntl is variadic; F_FULLFSYNC takes no third argument, so the fixed two are its whole call
   fcntl: { args: [FFIType.i32, FFIType.i32], returns: FFIType.i32 },
   flock: { args: [FFIType.i32, FFIType.i32], returns: FFIType.i32 },
@@ -19,7 +19,7 @@ const { symbols } = dlopen('/usr/lib/libSystem.B.dylib', {
 /**
 the errno libc's last failed call set on this thread
 */
-const errnoOf = (): number => read.i32(symbols[ERRNO]() ?? 0, 0);
+const errnoOf = (): number => read.i32(symbols[ERRNO]() ?? 0);
 /**
 `descriptor`'s file, `path` by name, flushed through the drive's cache, or a throw naming it and the errno
 */

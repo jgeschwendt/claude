@@ -1,0 +1,8 @@
+diff --git a/skills/ab/run.ts b/skills/ab/run.ts
+--- a/skills/ab/run.ts
++++ b/skills/ab/run.ts
+@@ -211,3 +211,3 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
+   const isPassing = async ({ answer, name, task, wt }: Judged): Promise<boolean> => {
+-    const bare = answer.replaceAll(/^\s*```(?:json)?\s*|\s*```\s*$/gu, '');
++    const bare = answer.replaceAll(/^\s*```(?:json)?\s*|\s*```$/gu, '');
+     const verdict =

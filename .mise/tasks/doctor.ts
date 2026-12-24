@@ -198,6 +198,25 @@ check('memory', [
     : `note: always-loaded memory ${chars} chars`,
 ]);
 
+/**
+Records what one transcript entry shows used: the tools an answer called, or a hook's run and its duration
+*/
+const tally = (entry: Infer<typeof entryShape>): void => {
+  const blocks = entry.type === 'assistant' ? (entry.message?.content ?? []) : [];
+  for (const block of blocks) {
+    tools.add(block.name);
+  }
+  const run = entry.type === 'attachment' ? entry.attachment : undefined;
+  if (
+    !run ||
+    !/^hook_(?:cancelled|error_during_execution|non_blocking_error|success)$/u.test(run.type)
+  ) {
+    return;
+  }
+  const key = `${run.hookEvent} ${run.hookName}`;
+  hooks.set(key, [...(hooks.get(key) ?? []), run.durationMs]);
+};
+
 const transcripts = await scan('*/*.jsonl', `${home}/projects`);
 await Promise.all(
   transcripts
@@ -215,19 +234,7 @@ await Promise.all(
         ),
       );
       for (const entry of entries) {
-        const blocks = entry.type === 'assistant' ? (entry.message?.content ?? []) : [];
-        for (const block of blocks) {
-          tools.add(block.name);
-        }
-        const run = entry.type === 'attachment' ? entry.attachment : undefined;
-        if (
-          !run ||
-          !/^hook_(?:cancelled|error_during_execution|non_blocking_error|success)$/u.test(run.type)
-        ) {
-          continue;
-        }
-        const key = `${run.hookEvent} ${run.hookName}`;
-        hooks.set(key, [...(hooks.get(key) ?? []), run.durationMs]);
+        tally(entry);
       }
     }),
 );

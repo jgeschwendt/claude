@@ -16,10 +16,10 @@ const { dirname } = process.getBuiltinModule('node:path');
 
 const BAD_REQUEST = 400;
 /**
-setup's tries at `launchctl bootstrap`, and the time they may take
+setup's tries at `launchctl bootstrap`, and its pause between two
 */
 const BOOTSTRAP_TRIES = 20;
-const BOOTSTRAP_MS = 10_000;
+const BOOTSTRAP_PAUSE_MS = 250;
 /**
 how long a request is held before its socket is cut
 */
@@ -1189,67 +1189,70 @@ test('a stop signal and a panic both drain, and log why', async () => {
   );
 });
 
-test(
-  'serve runs the daemon in place; setup writes the launchd job and loads it',
-  async () => {
-    resolved();
-    Object.assign(Bun.env, { SHOW_PORT: '0', XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
-    expect(await show('serve')).toEqual([0, '']);
-    process.emit('SIGINT', 'SIGINT');
-    await Bun.sleep(LONG_MS);
-    const home = mkdtempSync('/tmp/show-');
-    mkdirSync(`${home}/Library/LaunchAgents`, { recursive: true });
-    // a spawned child gets the environment the process started with, so the stub carries its own paths
-    // a bootstrap that fails `fails` times (launchd still unloading the old job) and then loads it
-    const launchctl = (fails: number): void => {
-      writeFileSync(`${home}/tries`, '');
-      writeFileSync(
-        `${home}/launchctl`,
-        `#!/bin/sh\necho "$*" >> ${home}/calls; [ "$1" = bootout ] && exit 0\necho >> ${home}/tries; [ $(wc -l < ${home}/tries) -gt ${fails} ] || { echo 'Bootstrap failed: 5: Input/output error' >&2; exit 5; }\n`,
-      );
-      chmodSync(`${home}/launchctl`, EXECUTABLE);
-    };
-    const { HOME, PATH } = Bun.env;
-    Object.assign(Bun.env, { HOME: home, PATH: home });
-    try {
-      // a job that would come up without hud is refused before anything changes
-      Object.assign(Bun.env, { SHOW_HUD: '/nope.ts' });
-      expect(await show('setup')).toEqual([
-        1,
-        "show: hud: no hud server at /nope.ts: SHOW_HUD=<hud's src/serve.ts> show setup",
-      ]);
-      // an override that is there rides the job
-      writeFileSync(`${home}/hud.ts`, '');
-      Object.assign(Bun.env, { SHOW_HUD: `${home}/hud.ts` });
-      launchctl(0);
-      await show('setup');
-      expect(readFileSync(`${home}/Library/LaunchAgents/io.jlg.show.plist`, 'utf8')).toBe(
-        plist('null', `${home}/hud.ts`),
-      );
-      resolved();
-      launchctl(2);
-      expect(await show('setup')).toEqual([
-        0,
-        `loaded io.jlg.show from ${home}/Library/LaunchAgents/io.jlg.show.plist`,
-      ]);
-      // two failures, then the load
-      expect(readFileSync(`${home}/tries`, 'utf8')).toHaveLength(['fail', 'fail', 'load'].length);
-      launchctl(BOOTSTRAP_TRIES);
-      expect(await said('setup')).toEndWith(': Bootstrap failed: 5: Input/output error');
-      expect(readFileSync(`${home}/tries`, 'utf8')).toHaveLength(BOOTSTRAP_TRIES);
-    } finally {
-      Object.assign(Bun.env, { HOME, PATH });
-    }
-    // with no override the job carries no path: the daemon resolves `@jlg/hud` at every boot
+test('serve runs the daemon in place; setup writes the launchd job and loads it', async () => {
+  resolved();
+  Object.assign(Bun.env, { SHOW_PORT: '0', XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
+  expect(await show('serve')).toEqual([0, '']);
+  process.emit('SIGINT', 'SIGINT');
+  await Bun.sleep(LONG_MS);
+  const home = mkdtempSync('/tmp/show-');
+  mkdirSync(`${home}/Library/LaunchAgents`, { recursive: true });
+  // a spawned child gets the environment the process started with, so the stub carries its own paths
+  // a bootstrap that fails `fails` times (launchd still unloading the old job), each ending by `end`, and then loads it
+  const launchctl = (fails: number, end = 'exit 5'): void => {
+    writeFileSync(`${home}/tries`, '');
+    writeFileSync(
+      `${home}/launchctl`,
+      `#!/bin/sh\necho "$*" >> ${home}/calls; [ "$1" = bootout ] && exit 0\necho >> ${home}/tries; [ $(wc -l < ${home}/tries) -gt ${fails} ] || { echo 'Bootstrap failed: 5: Input/output error' >&2; ${end}; }\n`,
+    );
+    chmodSync(`${home}/launchctl`, EXECUTABLE);
+  };
+  // the stub answers by its count of tries, not by time, so setup's pauses are counted and not slept
+  using paused = spyOn(Bun, 'sleepSync').mockReturnValue();
+  const { HOME, PATH } = Bun.env;
+  Object.assign(Bun.env, { HOME: home, PATH: home });
+  try {
+    // a job that would come up without hud is refused before anything changes
+    Object.assign(Bun.env, { SHOW_HUD: '/nope.ts' });
+    expect(await show('setup')).toEqual([
+      1,
+      "show: hud: no hud server at /nope.ts: SHOW_HUD=<hud's src/serve.ts> show setup",
+    ]);
+    // an override that is there rides the job
+    writeFileSync(`${home}/hud.ts`, '');
+    Object.assign(Bun.env, { SHOW_HUD: `${home}/hud.ts` });
+    launchctl(0);
+    await show('setup');
     expect(readFileSync(`${home}/Library/LaunchAgents/io.jlg.show.plist`, 'utf8')).toBe(
-      plist('null'),
+      plist('null', `${home}/hud.ts`),
     );
-    expect(readFileSync(`${home}/calls`, 'utf8')).toMatch(
-      /^bootout gui\/\d+\/io\.jlg\.show\nbootstrap gui\/\d+ .*\n/u,
+    resolved();
+    launchctl(2);
+    expect(await show('setup')).toEqual([
+      0,
+      `loaded io.jlg.show from ${home}/Library/LaunchAgents/io.jlg.show.plist`,
+    ]);
+    // two failures, then the load
+    expect(readFileSync(`${home}/tries`, 'utf8')).toHaveLength(['fail', 'fail', 'load'].length);
+    // killed by a signal, launchctl has no exit code, and has still failed
+    launchctl(BOOTSTRAP_TRIES, 'kill -KILL $$');
+    expect(await said('setup')).toEndWith(': Bootstrap failed: 5: Input/output error');
+    expect(readFileSync(`${home}/tries`, 'utf8')).toHaveLength(BOOTSTRAP_TRIES);
+    // a pause after every failure but the last: the two before the load, then all but one of the tries
+    expect(paused.mock.calls).toEqual(
+      Array.from({ length: 2 + BOOTSTRAP_TRIES - 1 }, () => [BOOTSTRAP_PAUSE_MS]),
     );
-  },
-  BOOTSTRAP_MS,
-);
+  } finally {
+    Object.assign(Bun.env, { HOME, PATH });
+  }
+  // with no override the job carries no path: the daemon resolves `@jlg/hud` at every boot
+  expect(readFileSync(`${home}/Library/LaunchAgents/io.jlg.show.plist`, 'utf8')).toBe(
+    plist('null'),
+  );
+  expect(readFileSync(`${home}/calls`, 'utf8')).toMatch(
+    /^bootout gui\/\d+\/io\.jlg\.show\nbootstrap gui\/\d+ .*\n/u,
+  );
+});
 
 test('the launchd job keeps show alive under the repo pinned bun', () => {
   const text = plist('/usr/local/bin/mise', '/hud.ts');

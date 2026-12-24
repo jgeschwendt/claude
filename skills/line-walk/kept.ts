@@ -3,7 +3,7 @@
 // removal not committed, an index deleted or emptied a moment. So before a record goes, Git is asked afresh, and a unit
 // still tracked, or held by HEAD, a local branch or the newest stash, keeps it; Git failing, nothing goes.
 import type { Context } from './context';
-import { type Listed, listedNow, stdoutOf } from './units';
+import { type Listed, listedNow, pathOf, stdoutOf, walkNameOf } from './units';
 
 // `git cat-file`'s answer for a path a tree holds: a file, or a directory with something in it, which the top of a
 // commit that removed every file is not
@@ -17,9 +17,9 @@ const keptOf = async (
   context: Listed & Pick<Context, 'ladder'>,
 ): Promise<ReadonlySet<string>> => {
   const { ladder, scopes } = context;
-  const walks = new Set(ladder.walks.map((walk) => `${walk}:${scopes.join(' ')}`));
+  const walks = new Set(ladder.walks.map((walk) => walkNameOf(walk, scopes)));
   const paths = [...units].flatMap((unit) =>
-    (walks.has(unit) ? scopes : [unit]).map((path) => ({ path, unit })),
+    (walks.has(unit) ? scopes : [pathOf(unit)]).map((path) => ({ path, unit })),
   );
   const listed = await listedNow(context);
   // each branch's tree once, however many branches share it; an unborn HEAD's paths are missing, no error. One lookup a unit and tree, in one Git ⁅measured 2026-12-23 · 1,000 units over 201 branches, the machine busy: 30 s, so 0.15 ms each⁆

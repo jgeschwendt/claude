@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>thinking — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="thinking">
+
+<header class="appbar">
+  <h1 class="appbar-title">thinking <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /thinking</p>
+  <p class="lead docs-lead">A problem with competing explanations or real tradeoffs is worked as numbered thoughts, each
+    open to audit, and answered only as firmly as it was checked. It is not for lookups or a fix with one obvious answer;
+    whether a config change helps is measured with <a href="/skills/ab/">/ab</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#checks">checks</a>
+    <a class="pill" href="#limits">limits</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">The instructions are
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/thinking/SKILL.md">SKILL.md</a>; there is no program
+      behind them. The chain is as long as the stakes: a few thoughts for a reversible call, every step for one that
+      cannot be undone.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 5">
+      <li class="fig-box"><span class="fig-when">① frame</span><code>the problem, restated</code><span class="fig-does">drop the cause the question already assumes, and say what done looks like</span><span class="fig-leaves">premises not yet checked</span></li>
+      <li class="fig-box"><span class="fig-when">② rivals</span><code>every fit, the dull one too</code><span class="fig-does">each gets the observation that would rule it out, before any evidence is gathered</span><span class="fig-leaves">what to look for</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">③ ground</span><code>run it, read it, ask</code><span class="fig-does">fetch the observations that tell the rivals apart</span><span class="fig-leaves">claims, each with its check</span></li>
+      <li class="fig-box"><span class="fig-when">④ gate</span><code>the strongest rival</code><span class="fig-does">every claim the answer rests on is checked, and the best rival is tested as if held</span><span class="fig-leaves">an answer that survived</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ conclude</span><code>answer + confidence</code><span class="fig-does">with what would change it and what stays unverified</span><span class="fig-leaves">challenged with new evidence: back to ③</span></li>
+    </ol>
+    <figcaption>One chain, in the reply where the owner can cite or dispute any thought in it.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="checks" data-component="checks">
+  <header>
+    <h2 class="h2">Checks</h2>
+    <p class="docs-note">Strongest first. The kind of check behind a claim caps how confident the answer may be.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>check</th><th>what it is</th><th>what it can carry</th></tr></thead>
+    <tbody>
+      <tr><td>external</td><td>running, measuring, reading the real file, asking</td><td>a claim the answer rests on;
+        nothing weaker overturns it</td></tr>
+      <tr><td>factored</td><td>reaching the result by another route, with the draft out of view</td><td>a claim the answer
+        rests on</td></tr>
+      <tr><td>introspective</td><td>re-reading one's own chain</td><td>nothing alone; never high confidence</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="limits" data-component="limits">
+  <header>
+    <h2 class="h2">Limits</h2>
+    <p class="docs-note">One context cannot be independent of itself, so the highest stakes leave it.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>an irreversible call</strong> — a fresh agent gets the evidence without the chain or the favourite, and
+      the two conclusions are compared.</li>
+    <li><strong>an irreversible choice between options</strong> — goes to <a
+      href="https://github.com/jgeschwendt/claude/blob/main/workflows/gigadecide.js">/gigadecide</a>.</li>
+    <li><strong>a failure of unknown cause</strong> — goes to <a
+      href="https://github.com/jgeschwendt/claude/blob/main/workflows/gigadebug.js">/gigadebug</a>.</li>
+    <li><strong>evidence that cannot be had</strong> — the answer is what is safe under every live rival, or the cheapest
+      probe that would settle it.</li>
+    <li><strong>doubt with nothing new behind it</strong> — buys one factored check of the claim that matters most; the
+      verdict moves on the result, never on the pushback.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/thinking">source · skills/thinking</a>
+</nav>
+
+</main>
+</body>
+</html>

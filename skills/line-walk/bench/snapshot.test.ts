@@ -1,7 +1,7 @@
 // The survey end to end against a fixture Hugging Face API on port 0 (fixtures/models.json: its rows keep the API's
 // notation): what it asks, what it keeps, what it filters and what it refuses; then the filter over every combination
 // of the fields it reads.
-import { afterAll, expect, onTestFinished, test } from 'bun:test';
+import { afterAll, expect, onTestFinished, spyOn, test } from 'bun:test';
 import { list, object, parse, record, string, unknown } from 'verax';
 import { HOSTILE } from '#characters';
 import { survey } from './snapshot';
@@ -26,18 +26,24 @@ const FIXTURES = parse(
 // what may not reach a terminal raw, the line breaks between a stream's own lines aside
 const CONTROLS = /[^\P{Cc}\n]|\p{Bidi_Control}/u;
 const MEMSIZE = '68719476736';
+// survey.json's 60 % of it, whole bytes
+const OWN_LIMIT = 41_231_686_041;
 const NOT_FOUND = 404;
 const UNAVAILABLE = 503;
 // one byte over the survey's 32 MiB bound
 const HUGE = 33_554_433;
+// a request's bound
+const TIMEOUT_MS = 30_000;
 // the filter test's rows a query
 const FILTER_ROWS = 5;
 // the cut test's candidates, two past the ten the summary lists, and the summary's last two lines
 const MANY = 12;
+const SHOWN = 10;
 const TAIL = 2;
-// the order test's rows: every combination of the axes, twice, their downloads spread over four values so ties occur
+// the order test's rows: every combination of the axes, twice, their downloads spread so the four that pass hold two values, each twice
 const COPIES = 2;
-const SPREAD = 4;
+const SPREAD = 16;
+const PASSING = 4;
 
 const fixture = (id: string, over: Fixture = {}): Fixture => ({
   ...FIXTURES.base,
@@ -114,13 +120,23 @@ const hrefOf = (search: string): string | undefined =>
 test('keeps each raw response with its sha256 and filters every repo once, the candidates by downloads', async () => {
   const { argv, out } = await rig('filter', FIXTURES.ledger);
   asked.length = 0;
+  using timed = spyOn(AbortSignal, 'timeout');
   const summary = await survey(argv);
   const searches = ['one', 'two'];
+  // each request bounded
+  expect(timed.mock.calls).toEqual([[TIMEOUT_MS], [TIMEOUT_MS]]);
   const raws = await Promise.all(
     searches.map(async (_search, index) => Bun.file(`${out}/raw/${index}.json`).bytes()),
   );
   const { summary: lines, ...expected } = FIXTURES.expected;
-  expect(await read(out)).toEqual({
+  const snapshot = await read(out);
+  const text = await Bun.file(`${out}/snapshot.json`).text();
+  // a file read by eye: indented, its reasons in order
+  expect(text).toBe(`${JSON.stringify(snapshot, undefined, 2)}\n`);
+  expect(Object.keys(parse(snapshot['rejected'], fixtureShape))).toEqual(
+    Object.keys(parse(expected['rejected'], fixtureShape)),
+  );
+  expect(snapshot).toEqual({
     ...expected,
     queries: searches.map((search, index) => ({
       query: { search, sort: 'downloads' },
@@ -133,12 +149,13 @@ test('keeps each raw response with its sha256 and filters every repo once, the c
   expect(asked.map(({ agent }) => agent)).toEqual(['model-survey/1', 'model-survey/1']);
   const { url } = asked[0] ?? { url: new URL(api) };
   const { searchParams } = url;
-  const sent = ['filter', 'limit', 'direction'].map((name) => searchParams.get(name));
+  const sent = ['filter', 'limit', 'direction', 'sort'].map((name) => searchParams.get(name));
   expect([url.pathname, ...sent, searchParams.has('author')]).toEqual([
     '/api/models',
     'mlx',
     String(FILTER_ROWS),
     '-1',
+    'downloads',
     false,
   ]);
   expect(searchParams.getAll('expand[]')).toEqual([
@@ -160,10 +177,28 @@ test('a killed run’s part is replaced; past ten candidates the summary cuts', 
   routes.set('mlx-community', json(ids));
   const { argv, out } = await rig('cut');
   await Bun.write(`${out}.part/raw/7.json`, 'stale');
+  const fs = process.getBuiltinModule('node:fs/promises');
+  const { rename } = fs;
+  // what the part holds as it is renamed in: the whole snapshot, so none killed before is ever taken for one
+  const held: string[] = [];
+  using renamed = spyOn(fs, 'rename').mockImplementation(async (from, to) => {
+    held.push(...(await fs.readdir(from, { recursive: true })));
+    await rename(from, to);
+  });
   const summary = await survey(argv);
+  expect(renamed).toHaveBeenCalledTimes(1);
+  const made = await fs.readdir(out, { recursive: true });
+  expect(new Set(held)).toEqual(new Set(made));
+  expect(held).toContain('snapshot.json');
   expect(summary.split('\n').slice(-TAIL)).toEqual(['… 2 more', `${out}/snapshot.json`]);
+  expect(summary.split('\n')).toHaveLength(SHOWN + 1 + TAIL);
   expect(await Bun.file(`${out}/raw/7.json`).exists()).toBe(false);
+  expect(await Bun.file(`${out}.part/raw/7.json`).exists()).toBe(false);
   expect(asked.at(-1)?.url.searchParams.get('author')).toBe('mlx-community');
+  // ten are all shown, and none said cut
+  routes.set('mlx-community', json(ids.slice(TAIL)));
+  const whole = await rig('cut');
+  expect(await survey(whole.argv)).not.toContain('more');
 });
 
 test('a card forging lines or driving the terminal is printed as text, by its summary and by its failure', async () => {
@@ -176,6 +211,18 @@ test('a card forging lines or driving the terminal is printed as text, by its su
   const summary = await survey(argv);
   expect(summary.split('\n')).toHaveLength(forged.length + 2);
   expect(summary).not.toMatch(CONTROLS);
+  // the routine's own plan, eight queries of a hundred rows, is within the bounds; its fraction leaves a part of a byte
+  const own = argv.with(argv.indexOf('--plan') + 1, `${import.meta.dir}/survey.json`);
+  for (const search of ['', 'A3B', 'coder', 'lmstudio-community']) {
+    routes.set(search, json([]));
+  }
+  const surveyed = Bun.spawn([
+    process.execPath,
+    `${import.meta.dir}/survey.ts`,
+    ...own.with(own.indexOf('--out') + 1, `${out}-own`),
+  ]);
+  expect(await surveyed.stdout.text()).toEndWith(`-own/snapshot.json\n`);
+  expect(await read(`${out}-own`)).toMatchObject({ limitBytes: OWN_LIMIT });
   // the entry, its directory named by the same text and already there, so it refuses naming it
   const named = argv.with(argv.indexOf('--out') + 1, `${out}/${HOSTILE}`);
   await Bun.write(`${out}/${HOSTILE}/kept`, '');
@@ -192,31 +239,80 @@ test('a card forging lines or driving the terminal is printed as text, by its su
 test('every failed query fails the survey together, each named, and nothing is written', async () => {
   routes.set('broken', () => new Response('down', { status: UNAVAILABLE }));
   routes.set('huge', () => new Response(new Uint8Array(HUGE)));
+  // just within the bound, so read, and no JSON
+  routes.set('whole', () => new Response(new Uint8Array(HUGE - 1)));
   const { argv, out } = await rig('failing');
   const failure = await failureOf(survey(argv));
-  expect(failure).toMatch(/search=broken.*HTTP 503/v);
+  expect(failure).toMatch(/search=broken\S*: HTTP 503\n/v);
   expect(failure).toContain('at most 1 rows');
   expect(failure).toContain('33554433 bytes, over 33554432');
+  expect(failure.split(' bytes, over ')).toHaveLength(2);
   expect(await Bun.file(`${out}/snapshot.json`).exists()).toBe(false);
+  // one alone fails it too
+  routes.set('mlx-community', () => new Response('down', { status: UNAVAILABLE }));
+  const alone = await rig('cut');
+  expect(await failureOf(survey(alone.argv))).toContain('HTTP 503');
 });
 
 test('refuses a bad argv or a plan past its bounds before asking anything', async () => {
   const { argv } = await rig('many');
   const bounds = await rig('bounds');
-  const badMemsize = argv.with(argv.indexOf('--memsize') + 1, '64G');
+  const none = await rig('none');
+  const [trailed, led] = ['64G', 'x64'].map((memsize) =>
+    argv.with(argv.indexOf('--memsize') + 1, memsize),
+  );
   asked.length = 0;
   const failures = await Promise.all(
-    [argv, badMemsize, argv.slice(TAIL), [...argv, '--extra', 'x'], bounds.argv].map(async (each) =>
-      failureOf(survey(each)),
+    [argv, trailed, led, argv.slice(TAIL), [...argv, '--extra', 'x'], bounds.argv, none.argv].map(
+      async (each = []) => failureOf(survey(each)),
     ),
   );
-  const [queries, memsize, missing, extra, bounded] = failures;
+  const [queries, trailing, leading, missing, extra, bounded, least] = failures;
   expect(queries).toContain('1 to 8 queries');
-  expect(memsize).toContain('a byte count');
+  expect(trailing).toContain('a byte count');
+  expect(leading).toContain('a byte count');
+  expect(least).toMatch(/Unknown field on Plan/v);
+  for (const part of ['a fraction in (0, 1]', '1 to 100 rows', 'field on Query', 'Expected Sort']) {
+    expect(least).toContain(part);
+  }
   expect(missing).toContain('api');
   expect(extra).toContain('--extra');
   expect(bounded).toMatch(/fraction in \(0, 1\][\s\S]*1 to 100 rows[\s\S]*1 to 8 queries/v);
   expect(asked).toHaveLength(0);
+});
+
+test('a template takes tools when a Jinja tag names them before it closes, read once however many openings a hostile one holds', async () => {
+  // read from each opening on, this many take minutes
+  const OPENINGS = 524_288;
+  const openings = '{{'.repeat(OPENINGS);
+  const taking = [
+    '{{tools}}',
+    '{% if tools',
+    '{{{{ x\ntools }}',
+    '{{ toolset }} {% if tools %}',
+    `${openings}tools`,
+  ];
+  const plain = [
+    'tools',
+    '{ tools }',
+    '{{ toolset }}',
+    '{{ x } tools',
+    openings,
+    '}'.repeat(OPENINGS),
+  ];
+  const rows = [...taking, ...plain].map((template, at) => ({
+    config: Object.fromEntries([['chat_template_jinja', template]]),
+    downloads: 1,
+    id: `org/t${String(at).padStart(2, '0')}`,
+  }));
+  routes.set('forward', json(rows));
+  routes.set('backward', json([]));
+  const { argv, out } = await rig('orders');
+  await survey(argv);
+  const { candidates, rejected } = await read(out);
+  const ids = parse(candidates, fixtureRowsShape).map(({ id }) => id);
+  expect(ids).toEqual(rows.slice(0, taking.length).map(({ id }) => id));
+  expect(rejected).toEqual({ 'no tool calling': plain.length });
 });
 
 /**
@@ -232,12 +328,12 @@ const combinations = (): Fixture[] => {
   return rows;
 };
 /**
-the filter restated independently: a candidate takes tools, is open, fits in half of MEMSIZE and is tagged mlx
+the filter restated independently: a candidate takes tools, is open, is just half of MEMSIZE and is tagged mlx
 */
 const isPassing = (row: Fixture): boolean =>
   JSON.stringify(row).includes('if tools') &&
   row['gated'] === false &&
-  JSON.stringify(row['safetensors']).includes('21474836480') &&
+  JSON.stringify(row['safetensors']).includes('34359738368') &&
   JSON.stringify(row['tags']).includes('mlx');
 
 test('the filter reads every combination, listed in two orders, the same way: candidates sorted, each passing every check', async () => {
@@ -253,12 +349,16 @@ test('the filter reads every combination, listed in two orders, the same way: ca
   const snapshot = await read(out);
   const candidates = parse(snapshot['candidates'], fixtureRowsShape);
   const ids = candidates.map(({ id }) => String(id));
-  const expected = rows.filter((row) => isPassing(fixture(String(row['id']), row)));
-  expect(ids.toSorted((left, right) => left.localeCompare(right))).toEqual(
-    expected.map(({ id }) => String(id)).toSorted((left, right) => left.localeCompare(right)),
+  // the more downloaded first, then by id: rows are made in id order
+  const byDownloads = Map.groupBy(
+    rows.filter((row) => isPassing(fixture(String(row['id']), row))),
+    ({ downloads }) => Number(downloads),
   );
-  const downloads = candidates.map((candidate) => Number(candidate['downloads']));
-  expect(downloads).toEqual(downloads.toSorted((left, right) => right - left));
+  const [most = [], least = [], ...others] = [...byDownloads].toSorted(
+    ([left], [right]) => right - left,
+  );
+  expect(ids).toEqual([most, least].flatMap(([, each = []]) => each.map(({ id }) => String(id))));
+  expect([ids.length, others]).toEqual([PASSING, []]);
   let total = ids.length;
   const counts = Object.values(parse(snapshot['rejected'], fixtureShape));
   for (const count of counts) {

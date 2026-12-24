@@ -36,10 +36,10 @@ import {
   choicesOf,
   leans,
   optionsOf,
-  partOf,
   picked,
   spoken,
 } from './catalog.tsx';
+import { partOf } from './part.tsx';
 import { entryShape, statusShape, summaryShape, threadShape } from './shapes.ts';
 
 /**
@@ -697,7 +697,6 @@ function App({ initial }: Readonly<{ initial: State }>): ReactNode {
     );
   }
   const { events, plan, preset, slug, status } = state;
-  const [title, overview] = plan;
   const questions = asking(plan);
   function thread(question: Asked): Thread | undefined {
     return preset?.[question.id]?.thread ?? threadOf(slug, question, state.threads);
@@ -728,11 +727,11 @@ function App({ initial }: Readonly<{ initial: State }>): ReactNode {
         <a className="back" href="/">
           {'← All plans'}
         </a>
-        <h1>{title}</h1>
+        <h1>{plan[0]}</h1>
         <p className="meta">{'Tap a choice, write to the agent, send any question at any time.'}</p>
       </header>
       <section className="overview">
-        {(state.bare === true ? [] : overview).map((item, index) => (
+        {(state.bare === true ? [] : plan[1]).map((item, index) => (
           <figure key={index}>
             {item[1].title === undefined ? undefined : <h2>{item[1].title}</h2>}
             {partOf(item)}

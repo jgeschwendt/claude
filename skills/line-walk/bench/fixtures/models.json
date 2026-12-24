@@ -3,10 +3,11 @@
     "config": [
       null,
       { "chat_template_jinja": "{%- if tools %}<tools>{% endif %}" },
-      { "chat_template_jinja": "{{ messages }}" }
+      { "chat_template_jinja": "{{ messages }}" },
+      { "tokenizer_config": { "chat_template": "{%- if tools %}<tools>{% endif %}" } }
     ],
     "gated": [false, "manual"],
-    "safetensors": [null, { "totalFileSize": 21474836480 }, { "totalFileSize": 42949672960 }],
+    "safetensors": [null, { "totalFileSize": 34359738368 }, { "totalFileSize": 42949672960 }],
     "tags": [["mlx"], ["gguf"]]
   },
   "base": {
@@ -35,7 +36,7 @@
         "downloads": 10,
         "id": "org/named",
         "lastModified": "2026-12-01T00:00:00.000Z",
-        "license": "apache-2.0",
+        "license": "unknown",
         "queries": [0],
         "revision": "org/named-sha"
       }
@@ -55,7 +56,7 @@
     "summary": [
       "survey: 2 candidates · 7 rejected · weights ≤ 32.0 GiB",
       "org/listed · 10.0 GiB · mit, other · house",
-      "org/named · 10.0 GiB · apache-2.0"
+      "org/named · 10.0 GiB · unknown"
     ]
   },
   "ledger": "{\"model\":\"org/known\",\"revision\":\"org/known-sha\",\"units\":[]}\n\n",
@@ -71,6 +72,7 @@
       "limit": 1,
       "queries": [
         { "search": "broken", "sort": "downloads" },
+        { "search": "whole", "sort": "downloads" },
         { "search": "long", "sort": "downloads" },
         { "search": "huge", "sort": "downloads" }
       ]
@@ -98,12 +100,18 @@
         { "search": "q8", "sort": "downloads" }
       ]
     },
+    "none": {
+      "extra": 0,
+      "fraction": 0,
+      "limit": 0,
+      "queries": [{ "extra": 0, "sort": "likes" }]
+    },
     "orders": {
       "fraction": 0.5,
-      "limit": 72,
+      "limit": 96,
       "queries": [
-        { "search": "forward", "sort": "downloads" },
-        { "search": "backward", "sort": "downloads" }
+        { "search": "backward", "sort": "downloads" },
+        { "search": "forward", "sort": "downloads" }
       ]
     }
   },
@@ -119,7 +127,9 @@
         "id": "org/listed"
       },
       {
+        "cardData": { "license": null },
         "config": {
+          "chat_template_jinja": "{{ messages }}",
           "tokenizer_config": {
             "chat_template": [{ "name": "tool_use", "template": "{% for tool in tools %}" }]
           }
@@ -135,7 +145,14 @@
       },
       { "id": "org/gguf", "tags": ["gguf"] },
       { "config": { "chat_template_jinja": "{{ messages }}" }, "id": "org/plain" },
-      { "cardData": null, "config": null, "id": "org/bare" },
+      {
+        "cardData": null,
+        "config": {
+          "note": "{% if tools %}",
+          "tokenizer_config": { "note": "{% if tools %}" }
+        },
+        "id": "org/bare"
+      },
       { "cardData": {}, "id": "org/sizeless", "safetensors": null }
     ]
   }

@@ -3,7 +3,16 @@
   "private": true,
   "type": "module",
   "imports": {
+    "#aborted": "./aborted.ts",
     "#characters": "./characters.ts",
-    "#shown": "./shown.ts"
+    "#claim": "./claim.ts",
+    "#ladder": "./ladder.ts",
+    "#ledger": "./ledger.ts",
+    "#pool": "./pool.ts",
+    "#scratch": "./scratch.ts",
+    "#shown": "./shown.ts",
+    "#streams": "./streams.ts",
+    "#units": "./units.ts",
+    "#walker": "./walker.ts"
   }
 }

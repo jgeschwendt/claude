@@ -1,6 +1,6 @@
 // sweep: what a killed run left in the ledger, cleared as it opens: in units/, a record's part file whose writer is
-// gone; in claims/, a claim no live holder locks, and a `.part` file whose writer is gone. A file whose writer may live
-// is left, so a run in flight keeps its own; a pid reused keeps a dead writer's file, never harms it.
+// gone; in claims/, a claim no live holder locks, an empty one aside, and a `.part` file whose writer is gone. A file
+// whose writer may live is left, so a run in flight keeps its own; a pid reused keeps a dead writer's file, never harms it.
 import { held } from './claim';
 import { FILES_AT_ONCE, pooled } from './pool';
 
@@ -29,8 +29,9 @@ const sweepOne = async (directory: string, name: string, isClaims: boolean): Pro
     await (isPossiblyLive(Number(pid)) ? undefined : fs.rm(path, { force: true }));
     return;
   }
-  // a claim taken and let go, which removes it; a held one answers its holder and stays. What the lock guards is only the dead holder's pid, read and dropped.
-  await (isClaims ? held(path, async () => fs.readFile(path, 'utf8')) : undefined);
+  // a claim taken and let go at once, which removes it; a held one answers its holder and stays. An empty one is left: its taker is between its open and its lock, which this one would have refused as if a walk held it, or was killed there, and the next taker locks the file.
+  const isEmpty = Bun.file(path).size === 0;
+  await (isClaims && !isEmpty ? held(path, Promise.resolve.bind(Promise)) : undefined);
 };
 const sweep = async (state: string): Promise<void> => {
   // one directory at a time, a pool over its files, since a claim swept is a descriptor held

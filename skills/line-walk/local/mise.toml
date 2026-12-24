@@ -1,8 +1,8 @@
 [tools]
 # pi's find and grep: install.ts puts these binaries on pi's PATH
 fd = "10.5.2"
-# pi's runtime: install.ts writes this node's path into the pi launcher
-node = "24.22.3"
+# pi's runtime: install.ts links it as bin/node, which pi's `env node` shebang finds first on its PATH
+node = "24.24.0"
 ripgrep = "16.0.0"
 # oMLX's Python and its lock (omlx/uv.lock)
-uv = "0.13.13"
+uv = "0.14.0"

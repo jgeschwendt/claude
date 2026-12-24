@@ -1,10 +1,23 @@
 // End-to-end checks on a run's walkers: sharing one ledger, watched by the run's one watchdog, and what outlives one;
 // the driver in-process through `run` on the rig's fake walkers.
 import { expect, spyOn, test } from 'bun:test';
+import { ladderOf } from './ladder';
 import { forgetOpen, ledgerOf, save, sha256 } from './ledger';
-import { SKILL, calls, invoke, recordOf, rejectionOf, rig, stream, toldOf, watchdogs } from './rig';
+import {
+  SKILL,
+  calls,
+  invoke,
+  recordOf,
+  rejectionOf,
+  rig,
+  stream,
+  toldOf,
+  walkDigest,
+  watchdogs,
+} from './rig';
 import { unitsOf } from './units';
-import { WALKERS, walkOne, watchdogFor } from './walker';
+import { walkOne } from './walk-one';
+import { WALKERS, watchdogFor } from './walker';
 
 // a group no process can lead (past macOS's pids), so a watchdog's kill at its end finds nothing
 const NO_GROUP = 99_999_999;
@@ -151,7 +164,7 @@ test('a walker whose watchdog died untold is killed with its group, the child it
   expect(await reader.exited).toBe(0);
 });
 
-test("a walk is not held by what left its walker's group: the pipes a live descendant keeps open are cut, the answer already in them kept", async () => {
+test("a walk is not held by what left its walker's group: the pipes a live descendant keeps open are cut, an answer that came in them after its end kept", async () => {
   const { env, repository, root } = await rig({ 'escaped.ts': 'e\n' });
   const walked = await invoke(env, [repository, 'escaped.ts', '--jobs', '1']);
   const pid = Number(await Bun.file(`${root}/escaped-pid`).text());
@@ -164,12 +177,30 @@ test("a walk is not held by what left its walker's group: the pipes a live desce
 test("a pi run's end is not held by what left its oMLX's group: the pipes a live descendant keeps open are cut", async () => {
   const { env, repository, state } = await rig({ 'a.ts': 'a\n' });
   await Bun.write(`${state}/base/mode`, 'escaped');
-  const walked = await invoke(env, [repository, 'a.ts', '--walker', 'pi', '--jobs', '1']);
+  // nothing left to walk, so the run is its oMLX's boot and end alone
+  const ledger = await ledgerOf(`${repository}/.git`);
+  const digest = sha256('a\n');
+  const top = sha256(`a.ts\0${digest}`);
+  const ladder = ladderOf(await Bun.file(`${SKILL}/SKILL.md`).text());
+  const walks = ('refusal' in ladder ? [] : ladder.walks).map((walk) => ({
+    digest: walkDigest(walk, top),
+    unit: `${walk}:a.ts`,
+  }));
+  const fresh = [{ digest, unit: 'a.ts' }, ...walks];
+  await Promise.all(fresh.map(async (unit) => save(ledger, { ...unit, findings: [], written: 1 })));
+  // the entry, whose exit a pipe still read would hold for the descendant's minute
+  const argv = [`${SKILL}/walk.ts`, repository, 'a.ts', '--walker', 'pi', '--jobs', '1'];
+  await using walked = Bun.spawn([process.execPath, ...argv], { env, stderr: 'pipe' });
+  const [code, stderr, stdout] = await Promise.all([
+    walked.exited,
+    walked.stderr.text(),
+    walked.stdout.text(),
+  ]);
   const pid = Number(await Bun.file(`${state}/base/escaped-pid`).text());
   // still alive, so the stop ended without it; a throw when it is gone
   process.kill(pid, 'SIGKILL');
-  expect([walked.code, walked.stderr]).toEqual([0, '']);
-  expect(walked.stdout).toContain('file a.ts 0 findings\n');
+  expect([code, stderr]).toEqual([0, '']);
+  expect(stdout).toBe('fixed point after 1 pass: 0 walked, 0 errors\n');
 });
 
 test('a judged record of a unit gone from the tree is kept unclaimed: a pass takes no claim to forget nothing', async () => {

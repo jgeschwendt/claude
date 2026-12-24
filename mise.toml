@@ -1,7 +1,7 @@
 [tools]
-bun = "1.4.4"
+bun = "1.5.0"
 "github:jgeschwendt/stele" = "0.4.0"
-hk = "2.5.0"
+hk = "2.18.0"
 
 [tasks.check]
 description = "Run the gate: install from the lock, then scripts/test.ts (chart-data check, format check, lint, typecheck, unit tests, validate and the mod's tests, in parallel), then the stele graph"
@@ -16,6 +16,8 @@ run = [
 description = "Format the repo with oxfmt (bun fmt)"
 run = "bun fmt"
 
+# not `bun lint`: it reads this config, but skips max-statements as @jlg/oxlint writes it (max, then the flag, in two
+# slots) and does not know typescript/no-unsafe-class-instance-assignment ⁅verified 2026-12-24 · Bun 1.5.0, oxlint 1.99.0⁆
 [tasks.lint]
 description = "Lint with oxlint, type-aware"
 run = "bun --bun oxlint"

@@ -34,8 +34,11 @@ const EXPAND = [
   'sha',
   'tags',
 ];
-// a template that renders tools names them inside a Jinja tag
-const TOOLS = /\{[%\{][^\}]*\btools\b/v;
+// a template that renders tools names them inside a Jinja tag: each stretch from a tag's opening to the next `}`, then the
+// word sought in it, so a stretch is read twice however many openings it holds, where one expression reads on from each
+// ⁅measured 2026-12-24 · 160 KiB of `{{` in one expression: 13.7 s⁆
+const TAG = /\{[%\{][^\}]*/gv;
+const TOOLS = /\btools\b/v;
 // a fixed, generic client name: nothing about the owner reaches the API
 const AGENT = 'model-survey/1';
 // the candidates the summary lists before it cuts
@@ -45,7 +48,7 @@ const GIB = 1_073_741_824;
 const queryShape = object('Query', {
   author: optional(string()),
   search: optional(string()),
-  sort: enums('Sort', ['downloads', 'lastModified', 'trendingScore']),
+  sort: enums('Sort', ['downloads', 'trendingScore']),
 });
 const queriesShape = refine(
   list(queryShape),
@@ -59,7 +62,7 @@ const planShape = object('Plan', {
 });
 // a card's licence is one id or several
 const licenseShape = union([string(), list(string())]);
-const rowShape = object('Row', {
+const rowShape = object({
   bytes: optional(float()),
   downloads: float(),
   gated: union([boolean(), string()]),
@@ -71,7 +74,7 @@ const rowShape = object('Row', {
   tags: list(string()),
   templates: list(string()),
 });
-const ledgerShape = object('LedgerRow', { model: string(), revision: string() });
+const ledgerShape = object({ model: string(), revision: string() });
 type Query = Infer<typeof queryShape>;
 type Row = Infer<typeof rowShape>;
 type Fetched = { query: Query; raw: Uint8Array; rows: Row[]; sha256: string; url: string };
@@ -177,6 +180,11 @@ const fetched = async (api: string, query: Query, limit: number): Promise<Fetche
   return { query, raw, rows: listed.map((row) => rowOf(row)), sha256: sha256(raw), url };
 };
 /**
+whether `template` renders tools
+*/
+const isTooled = (template: string): boolean =>
+  template.matchAll(TAG).some(([tag]) => TOOLS.test(tag));
+/**
 why `row` is no candidate, the first reason in alphabetical order, or undefined when it is one
 */
 const reasonOf = (row: Row, limitBytes: number, known: ReadonlySet<string>): string | undefined =>
@@ -185,7 +193,7 @@ const reasonOf = (row: Row, limitBytes: number, known: ReadonlySet<string>): str
       ['gated', row.gated !== false],
       ['in the ledger', known.has(`${row.id}@${row.revision}`)],
       ['no chat template', row.templates.length === 0],
-      ['no tool calling', row.templates.every((template) => !TOOLS.test(template))],
+      ['no tool calling', row.templates.every((template) => !isTooled(template))],
       ['not tagged mlx', !row.tags.includes('mlx')],
       ['over the memory limit', (row.bytes ?? 0) > limitBytes],
       ['weights unknown', row.bytes === undefined],
@@ -260,7 +268,7 @@ const knownOf = (text: string): Set<string> =>
   new Set(
     text
       .split('\n')
-      .filter((line) => line.trim() !== '')
+      .filter((line) => line !== '')
       .map((line) => {
         const row: unknown = JSON.parse(line);
         const { model, revision } = parse(
@@ -323,7 +331,7 @@ const fetchedAll = async (
   }
   return settled.flatMap((result) => (result.status === 'fulfilled' ? [result.value] : []));
 };
-const argvShape = object('Argv', {
+const argvShape = object({
   api: string(),
   ledger: string(),
   memsize: refine(string(), 'a byte count', (memsize) => /^[1-9]\d*$/v.test(memsize)),

@@ -29,7 +29,7 @@ const engineTyped = process
 export default defineConfig({
   ignorePatterns: [
     '**/*.d.ts',
-    'docs/**',
+    '**/docs/**',
     'node_modules',
     'plugins/*/.claude-plugin/types/**',
     ...(engineTyped ? [] : ['plugins/subether/hooks/**', 'plugins/subether/tests/**']),

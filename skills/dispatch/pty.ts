@@ -1,12 +1,11 @@
 #!/usr/bin/env bun
 // pty.ts <verb> …: hold a TUI (default `claude agents`) in a pty behind a Unix socket, so an agent with only a shell
 // can read its screen and type into it. Exit 1 with one line on stderr when a verb cannot do or verify its work.
-import { Terminal } from '@xterm/headless';
+import { hold } from './hold';
 import { CTRL_R, CTRL_U, CTRL_X, DOWN, ESC, UP } from './keys';
 
 const POLL_MS = 50;
 const PRIVATE_DIR = 0o700;
-const PRIVATE_SOCKET = 0o177;
 const SETTLE_MS = 1000;
 const START_MS = 5000;
 const fs = process.getBuiltinModule('node:fs');
@@ -112,43 +111,8 @@ const verbs: Record<string, (...argv: string[]) => Promise<string>> = {
     return '';
   },
   hold: async (...argv) => {
-    const size = { cols: Number(cols), rows: Number(rows) };
-    const term = new Terminal({ ...size, allowProposedApi: true, scrollback: 0 });
-    const child = Bun.spawn(argv, {
-      terminal: {
-        ...size,
-        data: (_terminal, bytes) => {
-          term.write(bytes);
-        },
-      },
-    });
-    const kill = (): void => {
-      fs.rmSync(sock, { force: true });
-      child.kill();
-    };
-    fs.rmSync(sock, { force: true });
-    process.umask(PRIVATE_SOCKET);
-    Bun.serve({
-      fetch: async (request) => {
-        if (request.url.endsWith('/send')) {
-          child.terminal?.write(await request.text());
-        }
-        if (request.url.endsWith('/close')) {
-          kill();
-        }
-        const screen = term.buffer.active;
-        const lines = Array.from({ length: term.rows }, (_value, row) =>
-          screen.getLine(row)?.translateToString(true),
-        );
-        return new Response(lines.join('\n'));
-      },
-      unix: sock,
-    });
-    for (const signal of ['SIGHUP', 'SIGINT', 'SIGTERM']) {
-      process.on(signal, kill);
-    }
-    await child.exited;
-    kill();
+    await hold(argv, { cols: Number(cols), rows: Number(rows) }, sock);
+    // its server would keep the process up
     return process.exit(0);
   },
   open: async (...argv) => {

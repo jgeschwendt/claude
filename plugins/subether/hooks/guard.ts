@@ -20,6 +20,8 @@ const DENY = {
     'never force-push — push a new branch or a new commit, or lease the exact commit you replace: --force-with-lease=<ref>:<sha>',
   inplace:
     "edit files with Edit or Write, never `sed -i` or `perl -i` — an in-place rewrite skips the diff he reviews and the tool log's record of the change",
+  kickstart:
+    'never `launchctl kickstart -k` — it keeps the launch constraint of the binary it replaces and can strand the job at exit 78: `launchctl bootout <domain>/<label>`, wait until `launchctl print <domain>/<label>` fails, then `launchctl bootstrap <domain> <plist>`',
   pkill:
     "pkill -f matches every process's full argv — kill by resolved PID: `lsof -ti :<port>` or `pgrep -x <name>`, inspect, then `kill <pid>`",
   poll: 'never wait in the foreground — a loop that sleeps until a condition holds runs with run_in_background (it notifies you when it exits) or as a Monitor',
@@ -219,6 +221,7 @@ const GIT_VALUED =
 const HARD = /^--ha(?:rd?)?(?:=|$)/u;
 const HEX = /^[xu]/u;
 const INDEX_FORCE = /^--f|^-[^-]*f/u;
+const KICKSTART_KILL = /^-[^-]*k/u;
 const LEASED = /^--force-with-lease=[^:]+:[\da-f]{7,40}$/u;
 const INLINE_ALIAS =
   /^GIT_CONFIG_(?:KEY_\d+|PARAMETERS)=(?:.*[\s'"])?(?:alias|include(?:if)?)\./isu;
@@ -556,20 +559,14 @@ const subshell = (scan: Scan, index: number): number | undefined => {
   if ((char !== '(' && char !== ')') || group.ender !== ')') {
     return undefined;
   }
-  if (char === '(') {
-    group.parens += 1;
-    flush(scan);
-    return index;
-  }
   // counts a pending `esac`
   end(scan);
-  if (group.parens > 0) {
-    group.parens -= 1;
-    flush(scan);
-  } else if (group.cases > 0) {
-    flush(scan);
-  } else {
+  if (char === ')' && group.parens === 0 && group.cases <= 0) {
     shut(scan);
+  } else {
+    // a `case` pattern's `)` closes no subshell
+    group.parens = Math.max(0, group.parens + (char === '(' ? 1 : -1));
+    flush(scan);
   }
   return index;
 };
@@ -796,6 +793,11 @@ the commands judged by their arguments, each with its guard
 const JUDGED = new Map<string, (words: readonly string[], isAlias: boolean) => Guard | undefined>([
   ['git', git],
   [
+    'launchctl',
+    ([sub, ...rest]): Guard | undefined =>
+      sub === 'kickstart' && hasFlag(rest, READ, KICKSTART_KILL) ? 'kickstart' : undefined,
+  ],
+  [
     // its switches end at the script or `--`; any word after is the script's
     'perl',
     (words): Guard | undefined =>
@@ -936,7 +938,7 @@ class Reader {
 
   /**
   the guard the command at `at` trips: an `eval`, `sh -c` or `find -exec` reads on, a foreground `sleep` in a loop
-  polls, `git`, `perl`, `pkill` and `sed` judge
+  polls, `git`, `launchctl`, `perl`, `pkill` and `sed` judge
   */
   private command(argv: readonly string[], at: number, isAlias: boolean): Guard | undefined {
     const name = basename(argv[at] ?? '');

@@ -1,4 +1,4 @@
-amends "package://github.com/jdx/hk/releases/download/v2.5.0/hk@2.5.0#/Config.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Config.pkl"
 // --no-error-on-unmatched-pattern is load-bearing on both pre-commit steps: hk
 // selects files by glob, but bun fmt and oxlint then apply their own ignores, and
 // when every selected file is ignored (a commit touching only .stele/ lock and

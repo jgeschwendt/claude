@@ -1,0 +1,14 @@
+diff --git a/skills/ab/run.ts b/skills/ab/run.ts
+--- a/skills/ab/run.ts
++++ b/skills/ab/run.ts
+@@ -143,7 +143,5 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
+     await addWorktree(source, wt);
+-    try {
+-      return await work(wt);
+-    } finally {
+-      removeWorktree(source, wt);
+-    }
++    const done = await work(wt);
++    removeWorktree(source, wt);
++    return done;
+   };

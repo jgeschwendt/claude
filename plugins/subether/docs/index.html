@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>subether — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script type="module" src="charts/atoms.js"></script>
+<script type="module" src="charts/call.js"></script>
+<script type="module" src="charts/hooks.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23634776'/%3E%3Cg transform='translate(2.4 2.4) scale(0.0437)' fill='white'%3E%3Cpath d='M40,88H73a32,32,0,0,0,62,0h81a8,8,0,0,0,0-16H135a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16Zm64-24A16,16,0,1,1,88,80,16,16,0,0,1,104,64ZM216,168H199a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16h97a32,32,0,0,0,62,0h17a8,8,0,0,0,0-16Zm-48,24a16,16,0,1,1,16-16A16,16,0,0,1,168,192Z'/%3E%3C/g%3E%3C/svg%3E" />
+<style>
+/* the d3 charts (docs/charts/*.js): kind slots validated with the dataviz validator, light on #ffffff, dark on #08090a */
+.chart {
+  --kind-1: #8a4b01; --kind-2: #9085fb; --kind-3: #1f7101; --kind-4: #8f2e8a;
+  --kind-5: #999008; --kind-6: #950e4f; --kind-7: #098db2;
+  font-size: 12px; margin: var(--ui-space-5) 0 0; position: relative;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .chart {
+    --kind-1: #ae6105; --kind-2: #7063d6; --kind-3: #3e9727; --kind-4: #ac4aa6;
+    --kind-5: #a09600; --kind-6: #c24173; --kind-7: #0897be;
+  }
+}
+:root[data-theme="dark"] .chart {
+  --kind-1: #ae6105; --kind-2: #7063d6; --kind-3: #3e9727; --kind-4: #ac4aa6;
+  --kind-5: #a09600; --kind-6: #c24173; --kind-7: #0897be;
+}
+.chart-bar { align-items: center; display: flex; flex-wrap: wrap; gap: var(--ui-space-3); justify-content: space-between; margin-bottom: var(--ui-space-3); }
+.chart-legend { color: var(--ui-fg-muted); display: flex; flex-wrap: wrap; gap: 4px 14px; list-style: none; margin: 0; padding: 0; }
+.chart-legend li { align-items: center; display: flex; gap: 6px; }
+.chart-key { display: block; flex: none; }
+.chart-keystub { fill: none; stroke: var(--ui-fg-faint); stroke-dasharray: 3 2; }
+.chart-keyline { stroke-width: 2; }
+.chart-keyline.is-dash { stroke-dasharray: 3 2; }
+.chart-icon { color: var(--ui-fg-muted); }
+.chart-toggle { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: var(--ui-radius-sm); color: var(--ui-fg-muted); cursor: pointer; font: inherit; padding: 2px 10px; }
+.chart-frame { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: var(--ui-radius-lg); overflow-x: auto; padding: 16px; }
+.chart-frame svg { display: block; max-width: none; font-family: var(--ui-font-mono); font-size: 12px; }
+.chart-links path { fill: none; stroke: var(--ui-fg-faint); stroke-opacity: 0.55; stroke-width: 2; }
+.chart-heads text { fill: var(--ui-fg-faint); font-family: var(--ui-font-sans); font-size: 11px; letter-spacing: var(--ui-tracking-caps); text-transform: uppercase; }
+.chart-node { cursor: default; outline: none; }
+.chart-node rect:first-child { fill: var(--ui-surface-raised); stroke: var(--ui-border-strong); }
+.chart-node text { fill: var(--ui-fg); }
+.chart-node:focus-visible rect:first-child { stroke: var(--ui-accent); stroke-width: 2; }
+svg.is-focus .chart-links path:not(.is-lit) { stroke-opacity: 0.12; }
+svg.is-focus .chart-links path.is-lit { stroke: var(--ui-fg); stroke-opacity: 0.9; }
+svg.is-focus .chart-node:not(.is-lit) { opacity: 0.3; }
+svg.is-focus .chart-node.is-lit rect:first-child { stroke: var(--ui-fg); }
+.chart-tip { background: var(--ui-surface-raised); border: 1px solid var(--ui-border); border-radius: var(--ui-radius-md); box-shadow: var(--ui-shadow-md); color: var(--ui-fg-muted); max-width: 26rem; padding: 8px 12px; pointer-events: none; position: absolute; z-index: 2; }
+.chart-tip strong { color: var(--ui-fg); display: block; margin-bottom: 4px; }
+.chart-tip dl { display: grid; gap: 2px 10px; grid-template-columns: auto 1fr; margin: 0; }
+.chart-tip dt { color: var(--ui-fg-faint); }
+.chart-tip dd { color: var(--ui-fg); font-family: var(--ui-font-mono); margin: 0; overflow-wrap: anywhere; }
+.chart-hit { fill: transparent; }
+.chart-halo { fill: var(--ui-fg); paint-order: stroke; stroke: var(--ui-surface); stroke-linejoin: round; stroke-width: 4px; }
+.chart-halo.is-small, .chart-heads text.is-group, .chart-panel-note, .chart-axis-title { font-family: var(--ui-font-sans); font-size: 11px; letter-spacing: 0; text-transform: none; }
+.chart-halo.is-small { fill: var(--ui-fg-muted); }
+.chart-heads text.is-title { fill: var(--ui-fg); font-size: 13px; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.chart-rule { stroke: var(--ui-border-strong); }
+.chart-ring { fill: var(--ui-surface); stroke-width: 2; }
+.chart-arrow { fill: none; stroke: var(--ui-fg-muted); stroke-width: 1.5; }
+.chart-head { fill: none; stroke: var(--ui-fg-muted); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.5; }
+.chart-hitline { fill: none; stroke: transparent; stroke-width: 14; }
+svg.is-focus .chart-edge:not(.is-lit) { opacity: 0.25; }
+/* atoms.js: the state matrix */
+.chart-colhead { fill: var(--ui-fg-muted); }
+.chart-colband { fill: var(--ui-accent-soft); opacity: 0; }
+.chart-col.is-lit .chart-colband { opacity: 1; }
+.chart-col.is-lit .chart-colhead { fill: var(--ui-fg); font-weight: 600; }
+.chart-band { fill: transparent; }
+.chart-row.is-lit .chart-band { fill: var(--ui-accent-soft); }
+.chart-row.is-stub .chart-band { stroke: var(--ui-fg-faint); stroke-dasharray: 4 3; }
+.chart-name { fill: var(--ui-fg); }
+.chart-dim { fill: var(--ui-fg-muted); font-family: var(--ui-font-sans); }
+.chart-row.is-stub text { fill: var(--ui-fg-faint); }
+svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
+.chart-cell, .chart-col, .chart-edge, .chart-mark, .chart-seg, .chart-strip { outline: none; }
+.chart-cell:focus-visible .chart-hit, .chart-mark:focus-visible .chart-hit { stroke: var(--ui-accent); stroke-width: 2; }
+/* call.js: one tool call */
+.chart-node text.chart-owner { fill: var(--ui-fg-muted); font-family: var(--ui-font-sans); font-size: 11px; }
+.chart-final { fill: none; stroke: var(--ui-border-strong); }
+.chart-initial { fill: var(--ui-fg-muted); }
+.chart-edge:focus-visible .chart-hitline { stroke: var(--ui-accent); stroke-width: 2; }
+/* lib.js: the data tables */
+.chart-table { overflow-x: auto; }
+.chart-table td { font-family: var(--ui-font-mono); font-size: 12px; vertical-align: top; }
+.chart-table td:last-child { font-family: var(--ui-font-sans); min-width: 16rem; }
+/* the screen map: where a mod can draw */
+.se-site code { background: none; border: 0; color: var(--ui-fg); font: 13px var(--ui-font-mono); padding: 0; }
+.se-site .fig-does code { color: inherit; font-size: 12px; }
+.se-key { display: flex; flex-wrap: wrap; gap: var(--ui-space-2); list-style: none; margin: 0 0 var(--ui-space-3); padding: 0; }
+.se-screen { display: grid; gap: var(--ui-space-3); grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); min-width: 58rem; }
+.se-screen ul { display: flex; flex-direction: column; gap: var(--ui-space-1); list-style: none; margin: 0; padding: 0; }
+.se-screen ul.se-row { align-items: stretch; flex-direction: row; }
+.se-row > * { flex: 1; }
+.se-window { border: 1px solid var(--ui-border-strong); border-radius: var(--ui-radius-lg); display: grid; gap: var(--ui-space-3); grid-column: 1 / -1; grid-template-columns: subgrid; padding: var(--ui-space-3); }
+.se-main { display: flex; flex-direction: column; gap: var(--ui-space-4); }
+.se-group { display: flex; flex-direction: column; gap: var(--ui-space-1); }
+.se-site { align-content: flex-start; align-items: baseline; background: var(--ui-surface-raised); border: 1px solid var(--ui-border-strong); border-radius: var(--ui-radius-md); column-gap: var(--ui-space-3); display: flex; flex-wrap: wrap; padding: var(--ui-space-1) var(--ui-space-3); }
+.se-site.is-redraw { background: none; border-style: dashed; }
+.se-site.is-engine { background: var(--ui-surface); border-color: transparent; }
+.se-site.fig-accent { background: var(--ui-accent); border-color: var(--ui-accent); }
+.se-site.fig-accent.is-redraw { border-color: var(--ui-accent-fg); }
+.se-site.fig-accent code { color: var(--ui-accent-fg); }
+.se-pane { flex-direction: column; flex-wrap: nowrap; row-gap: var(--ui-space-1); }
+.se-wide { grid-column: 1 / -1; }
+</style>
+</head>
+<body data-page="subether">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<!-- Phosphor Icons (regular), MIT (c) 2023 Phosphor Icons — via jgeschwendt/ui icons/ -->
+<symbol id="ph-circle-half" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,16.37a86.4,86.4,0,0,1,16,3V212.67a86.4,86.4,0,0,1-16,3Zm32,9.26a87.81,87.81,0,0,1,16,10.54V195.83a87.81,87.81,0,0,1-16,10.54ZM40,128a88.11,88.11,0,0,1,80-87.63V215.63A88.11,88.11,0,0,1,40,128Zm160,50.54V77.46a87.82,87.82,0,0,1,0,101.08Z"/></symbol>
+<symbol id="ph-moon" viewBox="0 0 256 256" fill="currentColor"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol>
+<symbol id="ph-sliders-horizontal" viewBox="0 0 256 256" fill="currentColor"><path d="M40,88H73a32,32,0,0,0,62,0h81a8,8,0,0,0,0-16H135a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16Zm64-24A16,16,0,1,1,88,80,16,16,0,0,1,104,64ZM216,168H199a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16h97a32,32,0,0,0,62,0h17a8,8,0,0,0,0-16Zm-48,24a16,16,0,1,1,16-16A16,16,0,0,1,168,192Z"/></symbol>
+<symbol id="ph-sun" viewBox="0 0 256 256" fill="currentColor"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
+</svg>
+
+<header class="appbar">
+  <h1 class="appbar-title">
+    <svg class="icon" aria-hidden="true"><use href="#ph-sliders-horizontal" /></svg>
+    subether <small>· design</small>
+  </h1>
+  <span class="spacer"></span>
+  <div class="segmented" role="group" aria-label="theme">
+    <button type="button" data-theme-set="light" aria-pressed="false" title="light">
+      <svg class="icon icon-sm" aria-hidden="true"><use href="#ph-sun" /></svg>light
+    </button>
+    <button type="button" data-theme-set="auto" aria-pressed="true" title="follow the system">
+      <svg class="icon icon-sm" aria-hidden="true"><use href="#ph-circle-half" /></svg>auto
+    </button>
+    <button type="button" data-theme-set="dark" aria-pressed="false" title="dark">
+      <svg class="icon icon-sm" aria-hidden="true"><use href="#ph-moon" /></svg>dark
+    </button>
+  </div>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">the harness's Claude Code mod</p>
+  <p class="lead docs-lead"><code class="code">subether</code> is built on native mod events: the gauge row
+    under the prompt, the recall seed and its pane, the Bash and <code class="code">.yml</code> guards, the
+    agent brief, the daily tool log and the session-end take. The shift band is planned. Its
+    contract is
+    <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/README.md">plugins/subether/README.md</a>;
+    its gate is the repo's (<a class="link" href="/#gate">claude · design, Gate</a>).</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#native">native</a>
+    <a class="pill" href="#install">install</a>
+    <a class="pill" href="#events">events</a>
+    <a class="pill" href="#screen">screen</a>
+    <a class="pill" href="#gauge">gauge</a>
+    <a class="pill" href="#pane">pane</a>
+    <a class="pill" href="#guards">guards</a>
+    <a class="pill" href="#log">log</a>
+    <a class="pill" href="#state">state</a>
+    <a class="pill" href="#plan">plan</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="native" data-component="native">
+  <header>
+    <h2 class="h2">Native events</h2>
+    <p class="docs-note">Every hook is on a native event, none on <code class="code">classic.*</code>.</p>
+  </header>
+  <p>A <a class="link" href="https://code.claude.com/docs/en/plugins/mods/overview">mod</a> is a
+    plugin whose TypeScript handlers run inside Claude Code on its own events — a tool call, a
+    submitted prompt, a part of the interface being drawn — and can watch, change or answer them. The
+    <code class="code">classic.*</code> events relay the settings hooks to a mod, and where Claude Code's
+    built-in guard loads, an installed mod's hooks on them never run (the mods docs' events page)
+    ⁅verified 2026-12-08⁆; so subether hooks none of them.</p>
+  <ul class="stack claims" role="list">
+    <li><strong>the stand-in</strong> — no native event injects at session start, so the first
+      <code class="code">prompt.submit</code> attaches its <code class="code">context</code> block
+      instead (<a class="link" href="#pane">pane</a>).</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="install" data-component="install">
+  <header>
+    <h2 class="h2">Install</h2>
+    <p class="docs-note">Loaded in place from the checkout until cutover; installed from the repo's
+      marketplace after.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>now</strong> — <code class="code">user/settings.json</code> lists
+      <code class="code">plugins/subether</code> in <code class="code">env.CLAUDE_CODE_PLUGIN_DIRS</code>,
+      which loads it in place as <code class="code">--plugin-dir</code> does, so an edit reaches the
+      next session or <code class="code">/reload-plugins</code> with no version bump.</li>
+    <li><strong>at cutover</strong> — <code class="code">claude plugin install
+      subether@jgeschwendt</code> from the marketplace
+      (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.claude-plugin/marketplace.json">.claude-plugin/marketplace.json</a>),
+      then the <code class="code">CLAUDE_CODE_PLUGIN_DIRS</code> entry is dropped. A relative-path plugin
+      of a marketplace added from a local path loads in place too (the plugins-loading docs)
+      ⁅verified 2026-12-08⁆, so no
+      <code class="code">version</code> bump per change; check its <code class="code">installPath</code>
+      then.</li>
+  </ul>
+  <pre class="snippet">claude plugin validate plugins/subether --strict
+claude plugin test plugins/subether</pre>
+</section>
+
+<section class="docs-section" id="events" data-component="events">
+  <header>
+    <h2 class="h2">Events</h2>
+    <p class="docs-note">What
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/register.tsx">plugins/subether/hooks/register.tsx</a>
+      wires: every registration is in the hook graph, its table behind the toggle. Session events go to
+      agent-tap's own plugin.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail">
+      <li class="fig-box"><span class="fig-when">① at start</span><code>session.start</code><span class="fig-does">the gauge's first reading and 15 s poll; the pane opens</span></li>
+      <li class="fig-box"><span class="fig-when">② first prompt</span><code>prompt.submit</code><span class="fig-does"><code>sandman recall</code> → one context block</span></li>
+      <li class="fig-box"><span class="fig-when">③ each typed prompt</span><code>prompt.submit</code><span class="fig-does">a <code>prompt</code> line in the tool log</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">④ each tool call</span><code>tool.call</code><span class="fig-does">log → guard → tool</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ each reading</span><code>session.measure</code><span class="fig-does">the gauge; the window → <code>window.json</code></span></li>
+      <li class="fig-box"><span class="fig-when">⑥ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason</span></li>
+    </ol>
+    <figcaption>One session, event by event: the native events subether acts on and what it does at each. A
+      failure inside one is a dim log line, never a stalled session.</figcaption>
+  </figure>
+  <figure class="figure">
+    <div class="chart" id="hook-graph"><noscript><p class="docs-note">The hook graph needs JavaScript; its data is <a class="link" href="data/hooks.json">docs/data/hooks.json</a>.</p></noscript></div>
+    <figcaption>The hook graph: every registration in register.tsx, what it reads and writes, and where its effects land. Data: <a href="data/hooks.json">docs/data/hooks.json</a>, checked by the gate.</figcaption>
+  </figure>
+  <p class="docs-note">Every binary runs from <code class="code">~/.local/bin</code> and never
+    raises: a failure is one dim log line
+    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/sandman.ts">plugins/subether/hooks/sandman.ts</a>).</p>
+</section>
+
+<section class="docs-section" id="screen" data-component="screen">
+  <header>
+    <h2 class="h2">Screen</h2>
+    <p class="docs-note">Every place a mod can draw, and the ones subether does. A name is a render site, drawn by a
+      <code>ui.render</code> hook matching it as <code>component</code>; a <code>$.</code> name is a call that puts its own
+      text there. The vendor's guide is
+      <a class="link" href="https://code.claude.com/docs/en/plugins/mods/interface">Draw in the interface with a mod</a>.</p>
+  </header>
+  <figure class="figure fig">
+    <ul class="se-key" aria-label="key">
+      <li class="se-site"><span class="fig-does">a mod adds</span></li>
+      <li class="se-site is-redraw"><span class="fig-does">a mod can redraw</span></li>
+      <li class="se-site is-engine"><span class="fig-does">the engine's own</span></li>
+      <li class="se-site fig-accent"><span class="fig-does">subether draws</span></li>
+    </ul>
+    <div class="se-screen">
+      <div class="se-window">
+        <div class="se-main">
+          <div class="se-group">
+            <span class="fig-when">top of the session</span>
+            <ul class="se-row">
+              <li class="se-site is-redraw"><code>Welcome</code><span class="fig-does">the logo, version and folder</span></li>
+              <li class="se-site is-redraw"><code>InfoNotice</code><span class="fig-does">a dim line under the logo</span></li>
+              <li class="se-site"><code>$.ui.toast</code><span class="fig-does">top right, gone in seconds</span></li>
+            </ul>
+          </div>
+          <div class="se-group">
+            <span class="fig-when">transcript</span>
+            <ul>
+              <li class="se-site is-redraw"><code>UserMessage</code><span class="fig-does">a prompt, a task's notification or another agent's message</span></li>
+              <li class="se-site is-redraw"><code>AssistantMessage</code><span class="fig-does">one block of a reply</span></li>
+              <li class="se-site is-redraw"><code>CodeBlock</code><span class="fig-does">a fenced block in a reply</span></li>
+            </ul>
+            <ul class="se-row">
+              <li class="se-site is-redraw"><code>ToolUse</code><span class="fig-does">a call's row</span></li>
+              <li class="se-site is-redraw"><code>ToolProgress</code><span class="fig-does">live, under a running call</span></li>
+              <li class="se-site is-redraw"><code>ToolResult</code><span class="fig-does">its result</span></li>
+            </ul>
+            <ul>
+              <li class="se-site is-redraw"><code>ToolGroup</code><span class="fig-does">a run of calls folded into one count</span></li>
+              <li class="se-site is-redraw"><code>CommandOutput</code><span class="fig-does">what a slash command printed</span></li>
+              <li class="se-site"><code>Placed</code><span class="fig-does">a row of the mod's own, put there by <code>$.ui.place</code></span></li>
+              <li class="se-site fig-accent"><code>$.ui.log</code><span class="fig-does">a dim line; subether's failures</span></li>
+              <li class="se-site is-redraw"><code>TurnDuration</code><span class="fig-does">the line that closes a turn</span></li>
+            </ul>
+          </div>
+          <div class="se-group">
+            <span class="fig-when">dialogs, while one is open</span>
+            <ul class="se-row">
+              <li class="se-site"><code>Ask</code><span class="fig-does">above a permission prompt</span></li>
+              <li class="se-site"><code>$.ui.notice</code><span class="fig-does">one line with it</span></li>
+              <li class="se-site"><code>AskUserQuestion</code><span class="fig-does">above a question's choices</span></li>
+            </ul>
+          </div>
+          <div class="se-group">
+            <span class="fig-when">prompt</span>
+            <ul>
+              <li class="se-site is-redraw"><code>Spinner</code><span class="fig-does">the line that animates while a turn runs</span></li>
+              <li class="se-site"><code>AbovePrompt</code><span class="fig-does">the band, a row a mod; <code>AbovePromptList</code> orders the rows. subether's shift row, planned</span></li>
+            </ul>
+            <ul class="se-row">
+              <li class="se-site is-engine"><span class="fig-does">the prompt box</span></li>
+              <li class="se-site is-redraw"><code>Placeholder</code><span class="fig-does">its dim example, text only</span></li>
+              <li class="se-site"><code>BesidePrompt</code><span class="fig-does">a cell at its right; <code>BesidePromptList</code> orders the cells</span></li>
+            </ul>
+            <ul class="se-row">
+              <li class="se-site"><code>$.prompt.suggest</code><span class="fig-does">a dim suggestion in the box</span></li>
+              <li class="se-site"><code>$.prompt.paint</code><span class="fig-does">decorations over the draft</span></li>
+              <li class="se-site is-redraw"><code>CommandRow</code><span class="fig-does">a command's label in the slash menu</span></li>
+            </ul>
+          </div>
+          <div class="se-group">
+            <span class="fig-when">under the prompt</span>
+            <ul class="se-row">
+              <li class="se-site is-redraw"><code>StatusLine</code><span class="fig-does">the settings' status line</span></li>
+              <li class="se-site"><code>$.ui.status</code><span class="fig-does">one pinned line a mod</span></li>
+            </ul>
+            <ul class="se-row">
+              <li class="se-site is-redraw fig-accent"><code>PromptHint</code><span class="fig-does">the hint line; subether's gauge, the hint beneath</span></li>
+              <li class="se-site is-redraw"><code>SessionMode</code><span class="fig-does">the mode labels at its right</span></li>
+            </ul>
+            <ul>
+              <li class="se-site is-redraw"><code>AgentRow</code><span class="fig-does">one agent's row in the agent list</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="se-site fig-accent se-pane"><code>Pane</code><span class="fig-does">a sidebar in a wide fullscreen terminal, else a frame above the prompt; opened by <code>$.ui.open</code>, one tab each</span><span class="fig-does">subether's recall pane</span></div>
+        <ul class="se-wide">
+          <li class="se-site"><code>Underlay</code><span class="fig-does">behind all of it, seen where the window is blank, fullscreen only; <code>UnderlayList</code> orders the layers</span></li>
+        </ul>
+      </div>
+      <div class="se-group se-wide">
+        <span class="fig-when">outside the terminal's window</span>
+        <ul class="se-row">
+          <li class="se-site"><code>$.ui.notify</code><span class="fig-does">the terminal's own notification</span></li>
+          <li class="se-site"><code>Backdrop</code><span class="fig-does">desktop and mobile apps: behind the conversation, set by <code>$.theme.set</code></span></li>
+          <li class="se-site"><code>ContextMenu</code><span class="fig-does">desktop app: rows in the right-click menu</span></li>
+        </ul>
+      </div>
+    </div>
+    <figcaption>A terminal session top to bottom, each site where it shows. The gate holds the sites to the ones the
+      engine's types declare.</figcaption>
+  </figure>
+  <ul class="stack claims" role="list">
+    <li><strong>terminal only</strong> — <code>Ask</code>, <code>CodeBlock</code>, <code>InfoNotice</code>,
+      <code>Placeholder</code>, <code>StatusLine</code>, <code>ToolProgress</code>, <code>TurnDuration</code>,
+      <code>Underlay</code> and <code>Welcome</code>; every other site in the window is raised in at least one app too.</li>
+    <li><strong>adding to a dialog</strong> — the tree holds the engine's own drawing once, the mod's part above it: a mod
+      explains a permission prompt or a question, never replaces it.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="gauge" data-component="gauge">
+  <header>
+    <h2 class="h2">Gauge</h2>
+    <p class="docs-note">The row under the prompt, in the hint line's place, the engine's hint kept
+      beneath:
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/gauge.tsx">plugins/subether/hooks/gauge.tsx</a>.</p>
+  </header>
+  <pre class="snippet">Fable 5 (low) ██████████▎░░░░░░░░░░░ 52% ≈46m · $1.20 · 5h 31%† ↻ 10:50pm</pre>
+  <ul class="stack claims" role="list">
+    <li><strong>the row</strong> — model, the main loop's last <code class="code">turn.step</code>
+      effort, an ⅛-block bar against <code class="code">autoCompactThreshold</code> (else the window)
+      toned at 50/75/90, an ETA from 15 s token samples, session cost, the five-hour limit with its
+      local reset, <code class="code">†</code> past 200k tokens. Each segment only with its data; the
+      bar takes the columns the rest leaves, less a 4-column margin.</li>
+    <li><strong>the reading</strong> — <code class="code">session.measure</code> and, in interactive
+      sessions, a 15 s <code class="code">$.session.usage()</code> poll; until the first reading the
+      row yields to the engine's hint.</li>
+    <li><strong>the window clock</strong> — each reading with a five-hour window writes
+      <code class="code">window.json</code> (<code class="code">$CLAUDE_WINDOW_FILE</code>, else
+      <code class="code">$XDG_STATE_HOME/claude/window.json</code>) for
+      <code class="code">sandman shift clock</code>, through a temp file moved into place: only a
+      window resetting within 6 h, never behind the stored live one, a percentage outside 0–100 logged
+      and not written.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="pane" data-component="pane">
+  <header>
+    <h2 class="h2">Recall pane</h2>
+    <p class="docs-note">The session's memory in the right pane
+      <code class="code">subether · recall</code>, to sandman's design
+      (<a class="link" href="https://gigantic.dev/sandman/recall.html#pane">recall.html#pane</a>):
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/context.ts">plugins/subether/hooks/context.ts</a>
+      seeds and keeps the pulls,
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/pane.tsx">plugins/subether/hooks/pane.tsx</a>
+      draws.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>the seed</strong> — the first <code class="code">prompt.submit</code> under each session id
+      that carries an ask and is not <code class="code">isMeta</code> — its <code class="code">origin.kind</code>
+      <code class="code">composer</code>, <code class="code">bridge</code>, <code class="code">slack-ping</code>,
+      <code class="code">sdk</code>, <code class="code">scheduled-trigger</code> or <code class="code">coordinator</code>
+      (so again after <code class="code">/clear</code>, and a <code class="code">--bg</code> or
+      <code class="code">-p</code> session's opening brief); a task notification, a peer's message or any other
+      harness prompt passes and leaves the slot — runs <code class="code">sandman recall</code>
+      (5 s; it bounds itself at 4) on <code class="code">{cwd, interactive, prompt, session, surface}</code>,
+      <code class="code">interactive</code> whether a terminal draws the session and
+      <code class="code">surface</code> the first that does. It writes the session's start mark, the one the
+      take and the encode read, and prints within 9,000 characters; the stdout is one
+      <code class="code">context</code> block, capped at 10,000 as a guard, cut at a line break and the cut
+      named. Tried once per id; a lost seed (a non-zero exit, a run that cannot start or is killed at 5 s) is
+      never silent: a log line, a <code class="code">guard</code> line in sandman's ledger
+      (<code class="code">tool</code> <code class="code">sandman recall</code>, the error its rationale) and, in
+      the seed's place, a note naming the error and the pull. The prompt always goes through.</li>
+    <li><strong>the pulls</strong> — each Bash <code class="code">sandman recall</code> or MCP
+      <code class="code">recall</code> whose result carries a <code class="code">recall · </code> header.</li>
+    <li><strong>the rows</strong> — <code class="code">recall · &lt;n&gt; pulls · &lt;sent&gt; sent</code>, then
+      a row per recall, newest first and open: <code class="code">▾ &lt;hh:mm&gt;  seed|agent  &lt;cue&gt;  &lt;n&gt; sent</code>
+      (or <code class="code">failed</code> and its error); open, the path (the scorer,
+      <code class="code">hybrid, no decision model</code> or <code class="code">lexical</code>, any failed stage
+      named) and the seconds, a failed stage's cause, the seed's <code class="code">due · &lt;n&gt;</code>
+      open (each row's id, date or <code class="code">waiting: &lt;event&gt;</code> and what, an overdue
+      date in orange, then the count left to <code class="code">due</code>) and its
+      <code class="code">always · &lt;n&gt;</code>, the sent lines under their bank or, a knowledge page's or
+      playbook's, <code class="code">knowledge · &lt;topic&gt;</code>, each pressed open to its description and its
+      <code class="code">show</code> line, and the considered count not sent.</li>
+    <li><strong>next</strong> — recall.html#pane's keys (o open, p pin, m mute, r recall again) and the
+      next scores under the cut, which the stdout does not carry.</li>
+    <li><strong>opening</strong> — unasked at an interactive session's start, placed from 144
+      columns; <code class="code">/subether</code> opens it at any width, mid-turn too.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="guards" data-component="guards">
+  <header>
+    <h2 class="h2">Guards</h2>
+    <p class="docs-note">The house rules on <code class="code">tool.call</code>:
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/guard.ts">plugins/subether/hooks/guard.ts</a>.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>denied</strong> — <code class="code">pkill -f</code>, <code class="code">launchctl
+      kickstart -k</code>, tree discards, <code class="code">git
+      reset --hard</code>, force pushes (a lease naming the sha it replaces,
+      <code class="code">--force-with-lease=&lt;ref&gt;:&lt;sha&gt;</code>, passes), <code class="code">git stash</code>, <code class="code">git
+      clean</code>, and an Edit/Write to a <code class="code">*.yml</code> path, with
+      <code class="code">subether: &lt;house rule&gt;.</code> as the reason; the full table is the
+      README's.</li>
+    <li><strong>read as Bash reads it</strong> — quotes removed; each <code class="code">$(…)</code>,
+      backtick, <code class="code">sh -c</code>, <code class="code">eval</code> string and
+      <code class="code">find -exec</code> a command of its own; argv read past assignments, keywords and
+      wrappers (<code class="code">sudo</code>, <code class="code">env</code>, <code class="code">mise
+      x</code>, …). Quoted text never trips it; quoting never hides a command.</li>
+    <li><strong>fail closed</strong> — a command nested past 16 levels or 64 groups, or one it cannot
+      read, is denied as unreadable; a hook that throws or times out before passing the call on denies
+      it through its <code class="code">.catch</code>.</li>
+    <li><strong>marked</strong> — each denial first runs <code class="code">sandman mark</code> on
+      <code class="code">{"kind":"guard","rationale":"&lt;rule&gt;: &lt;first 200 chars&gt;","session","tool"}</code>,
+      5 s, one <code class="code">guard</code> line in sandman's ledger; a failed mark is one dim log line
+      and the call is still denied.</li>
+    <li><strong>not seen</strong> — a saved alias, variable indirection, arguments fed from a pipe,
+      <code class="code">env -S</code>, package runners.</li>
+  </ul>
+  <figure class="figure">
+    <div class="chart" id="call-machine"><noscript><p class="docs-note">This chart needs JavaScript; its data is <a class="link" href="data/call.json">docs/data/call.json</a>.</p></noscript></div>
+    <figcaption>One tool call as a state machine: requested, guarded (Bash, Edit, Write), checked, asked, running, and where it ends — done, failed or denied, each writing its call line. Data: <a href="data/call.json">docs/data/call.json</a>, its writes held to the hook graph's effects, checked by the gate.</figcaption>
+  </figure>
+  <p class="docs-note">The brief
+    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/brief.ts">plugins/subether/hooks/brief.ts</a>):
+    an <code class="code">agent.spawn</code> that is not a fork gets the house rules subagents broke most
+    appended to its prompt, once; a fork, a resume and a failed brief pass as they came.</p>
+</section>
+
+<section class="docs-section" id="log" data-component="log">
+  <header>
+    <h2 class="h2">Tool log</h2>
+    <p class="docs-note">One JSON line per tool call and per typed prompt, one file per day:
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/toollog.ts">plugins/subether/hooks/toollog.ts</a>.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>where</strong> — <code class="code">~/.local/state/subether/tools/&lt;yyyy-mm-dd&gt;.jsonl</code>
+      (<code class="code">$CLAUDE_TOOL_LOG_DIR</code>, else
+      <code class="code">$XDG_STATE_HOME/subether/tools</code>), the day local to the call's start.</li>
+    <li><strong>what</strong> — two line kinds, the key order the README's.
+      <code class="code">call</code>: every call, built-in and MCP, main loop and subagents, denials
+      included: when, session, agent, cwd, tool, id, duration, outcome
+      (<code class="code">denied</code>/<code class="code">error</code>/<code class="code">ok</code>),
+      the size of what the model read, Bash's flags, and the arguments.
+      <code class="code">prompt</code>: a prompt typed at the composer, unjudged: when, session, head
+      (the first 120 characters, newlines as spaces); none for a meta prompt, a slash command, a dropped
+      prompt, one over 400 characters, a <code class="code">#&nbsp;</code> brief or a
+      <code class="code">--bg</code> session's opening brief.</li>
+    <li><strong>the cut</strong> — every string argument cut at 2,000 characters with
+      <code class="code">…[cut &lt;n&gt; chars]</code>. Never result content.</li>
+    <li><strong>how</strong> — appended after the call settles through <code class="code">cat
+      &gt;&gt;</code> (O_APPEND, so sessions' lines land whole), not awaited; a failed append is one
+      dim log line.</li>
+  </ul>
+  <p>The live view, a day's calls by hour and outcome, and latency per tool, is on bifrost · portals (<code class="code">/system/portals</code>), over the real day file.</p>
+</section>
+
+<section class="docs-section" id="state" data-component="state">
+  <header>
+    <h2 class="h2">State</h2>
+    <p class="docs-note">No module-level mutable state: every value lives in a
+      <code class="code">$.state</code> atom under <code class="code">subether</code>, typed in
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/types/index.d.ts">plugins/subether/types/index.d.ts</a>.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>in use</strong> — <code class="code">effort</code> (the gauge's flag),
+      <code class="code">gauge</code> (the last usage reading), <code class="code">opened</code>
+      (whether a composer prompt was seen, to tell a <code class="code">--bg</code> brief apart),
+      <code class="code">recalls</code> (the seed and the pulls, failures too),
+      <code class="code">samples</code> (the token trend for the ETA), <code class="code">toggled</code>
+      (the pane's rows pressed from their default).</li>
+    <li><strong>declared, planned</strong> — <code class="code">last</code> and
+      <code class="code">shift</code> (the band, chunk 8).</li>
+    <li><strong>reset</strong> — <code class="code">/clear</code>, <code class="code">/resume</code>
+      and <code class="code">/branch</code> reset every atom to its default: the next prompt seeds
+      again, the pane empties and the gauge waits for its next reading.</li>
+  </ul>
+  <figure class="figure">
+    <div class="chart" id="atom-matrix"><noscript><p class="docs-note">This chart needs JavaScript; its data is <a class="link" href="data/hooks.json">docs/data/hooks.json</a>.</p></noscript></div>
+    <figcaption>Every <code class="code">$.state</code> atom against the hooks that read or write it, what resets it and whether it is live. Data: <a href="data/hooks.json">docs/data/hooks.json</a>, checked by the gate.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="plan" data-component="plan">
+  <header>
+    <h2 class="h2">Plan</h2>
+  </header>
+  <h3 class="h3">Next</h3>
+  <p class="docs-note">The only plan, in order; each chunk is one branch state the owner reads before
+    the next starts. A landing that changes it edits it here.</p>
+  <ol class="stack" id="next">
+    <li><strong>Cap mark</strong>: a seed cut at the context cap also runs <code class="code">sandman
+      mark</code>, one <code class="code">guard</code> line in sandman's ledger.</li>
+    <li><strong>Line judge</strong> ⁅since 2026-11-10 · "i will use jev to check all the lines once at
+      the end instead of on the fly"⁆: Jev judges the <a class="link" href="#log">tool log</a>'s call and
+      prompt lines in one pass at the end rather than per call, and becomes the classifier that selects context for
+      <code class="code">sandman recall</code>.</li>
+    <li><strong>Context</strong> (chunk 7): the other first-prompt source,
+      <code class="code">sandman report --hook</code>, beside the seed.</li>
+    <li><strong>Band</strong> (chunk 8): the shift row above the prompt — the <code class="code">last</code>
+      and <code class="code">shift</code> atoms, a 15 s timer, the <code class="code">AbovePrompt</code> render,
+      <code class="code">/shift</code> and <code class="code">/trail</code>.</li>
+    <li><strong>README and cutover</strong>: below.</li>
+  </ol>
+  <h3 class="h3">Cutover</h3>
+  <ol class="stack">
+    <li>AGENTS "Working here" and <a class="link" href="/#subether">docs/index.html#subether</a>
+      brought to the installed mod.</li>
+    <li>The README behaviour table brought level with the tree; the version bumped.</li>
+    <li><code class="code">settings.json</code>: <code class="code">enabledPlugins</code> gains
+      <code class="code">subether@jgeschwendt</code>; <code class="code">env.CLAUDE_CODE_PLUGIN_DIRS</code>
+      dropped.</li>
+    <li>The PR, then <code class="code">claude plugin install subether@jgeschwendt</code> — owner's
+      step.</li>
+  </ol>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/plugins/subether">source · plugins/subether</a>
+  <a class="pill" href="https://code.claude.com/docs/en/plugins/mods/overview">mods · overview</a>
+</nav>
+
+</main>
+<script>
+/* The theme contract of jgeschwendt/ui theme.js — same localStorage key, so a
+   theme chosen on the ui pages is the theme this one opens in. */
+const THEME_KEY = "ui-theme";
+function applyTheme(mode) {
+  const root = document.documentElement;
+  if (mode === "auto") {
+    root.removeAttribute("data-theme");
+    localStorage.removeItem(THEME_KEY);
+  } else {
+    root.dataset.theme = mode;
+    localStorage.setItem(THEME_KEY, mode);
+  }
+  for (const b of document.querySelectorAll("[data-theme-set]")) {
+    b.setAttribute("aria-pressed", String(b.dataset.themeSet === mode));
+  }
+}
+for (const b of document.querySelectorAll("[data-theme-set]")) {
+  b.addEventListener("click", () => applyTheme(b.dataset.themeSet));
+}
+applyTheme(localStorage.getItem(THEME_KEY) || "auto");
+</script>
+</body>
+</html>

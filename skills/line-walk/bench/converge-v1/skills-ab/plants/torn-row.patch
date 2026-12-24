@@ -1,0 +1,8 @@
+diff --git a/skills/ab/run.ts b/skills/ab/run.ts
+--- a/skills/ab/run.ts
++++ b/skills/ab/run.ts
+@@ -340,3 +340,3 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
+           Bun.write(`${out}/raw/${name}.diff`, diff),
+-          writeWhole(rowPath(name), JSON.stringify(row)),
++          Bun.write(rowPath(name), JSON.stringify(row)),
+         ]);

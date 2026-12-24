@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>collapse — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="collapse">
+
+<header class="appbar">
+  <h1 class="appbar-title">collapse <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /collapse &lt;target&gt;</p>
+  <p class="lead docs-lead">Code, its tests or a UI is restructured until whole paths fall away, then cut to its smallest
+    form with every feature kept. To shorten a text, use <a href="/skills/riff/">/riff</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#scope">scope</a>
+    <a class="pill" href="#limits">limits</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">The instructions are
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/collapse/SKILL.md">SKILL.md</a>; there is no program
+      behind them. Structure comes before cutting, because a path that no longer exists needs no shortening.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 5">
+      <li class="fig-box"><span class="fig-when">① baseline</span><code>mise run check</code><span class="fig-does">the gate is green, coverage is 100 %, the size is counted and the old behaviour is captured</span><span class="fig-leaves">counts and an oracle</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">② collapse paths</span><code>one owner, one place</code><span class="fig-does">state and jobs move to where they belong, so the code that synced or repeated them is deleted</span><span class="fig-leaves">fewer paths</span></li>
+      <li class="fig-box"><span class="fig-when">③ cut</span><code>one form per thing</code><span class="fig-does">what is left loses its duplicate branches, forwarding wrappers and unused options; tests merge, assertions stay</span><span class="fig-leaves">fewer statements</span></li>
+      <li class="fig-box"><span class="fig-when">④ prove</span><code>old against new</code><span class="fig-does">the oracle finds no difference, the count is taken again and the gate runs</span><span class="fig-leaves">an empty diff, 100 %</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ report</span><code>before → after</code><span class="fig-does">the paths gone and what replaced them, the cuts reverted, the cuts left for the owner</span><span class="fig-leaves">counts</span></li>
+    </ol>
+    <figcaption>One pass over one target. The oracle from ① is what lets ④ say that nothing changed but the size.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="scope" data-component="scope">
+  <header>
+    <h2 class="h2">Scope</h2>
+    <p class="docs-note">How far the change reaches decides who designs it.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>the collapse</th><th>designed by</th><th>built by</th></tr></thead>
+    <tbody>
+      <tr><td>stays inside one module</td><td>the session</td><td>the session</td></tr>
+      <tr><td>moves, merges or deletes components, or spans modules</td><td><a
+        href="https://github.com/jgeschwendt/claude/blob/main/workflows/gigaredesign.js">gigaredesign</a>, shown to the
+        owner</td><td><a
+        href="https://github.com/jgeschwendt/claude/blob/main/workflows/execute-plan.js">/execute-plan</a>, from its
+        plan</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="limits" data-component="limits">
+  <header>
+    <h2 class="h2">Limits</h2>
+    <p class="docs-note">Shorter is the aim only while behaviour, coverage and meaning hold.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>a dropped feature</strong> — never taken; it is raised as the owner's decision, through
+      <a href="/skills/show/">/show</a> when there is more than one.</li>
+    <li><strong>a hasty abstraction</strong> — refused: a shared form needs a job the code already repeats, not one it
+      might.</li>
+    <li><strong>a red baseline</strong> — reported, not collapsed over, since nothing after it could be proved.</li>
+    <li><strong>a shorter line that formats longer</strong> — reverted: counts are taken after formatting.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/collapse">source · skills/collapse</a>
+</nav>
+
+</main>
+</body>
+</html>

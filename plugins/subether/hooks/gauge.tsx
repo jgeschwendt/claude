@@ -1,5 +1,5 @@
 /**
-The gauge row under the prompt: the retired Rust statusline's line (docs/subether.html#gauge), drawn at the hint line's site
+The gauge row under the prompt: the retired Rust statusline's line (../docs/index.html#gauge), drawn at the hint line's site
 instead of a statusLine command, the engine's hint kept beneath.
 */
 import {
@@ -234,14 +234,13 @@ const persist = async (
     Number.isSafeInteger(at) &&
     isLive(at, now);
   if (
-    path === undefined ||
-    (isAhead && (at > five.resetsAt || (at === five.resetsAt && was > five.used)))
+    path !== undefined &&
+    !(isAhead && (at > five.resetsAt || (at === five.resetsAt && was > five.used)))
   ) {
-    return;
+    await writeWindow($, path, { at: now, ...five }).catch((error: unknown) => {
+      $.ui.log(`gauge: window: ${path}: ${String(error)}`);
+    });
   }
-  await writeWindow($, path, { at: now, ...five }).catch((error: unknown) => {
-    $.ui.log(`gauge: window: ${path}: ${String(error)}`);
-  });
 };
 
 /**

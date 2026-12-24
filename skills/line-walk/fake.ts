@@ -1,17 +1,17 @@
 #!/usr/bin/env bun
 // fake.ts <walker argv…>: the `claude -p` and `pi -p` stand-in rig.ts puts on PATH as claude and the stub npm
 // installs as pi's cli.js, spending no model; argv asking for `--output-format` is claude's, whose answer goes out in
-// its JSON envelope. As pi (PI_CODING_AGENT_DIR set) it first appends its PATH to $HOME/paths and sends one chat to its agent directory's default model
-// at the provider's baseUrl with the provider's key, exiting 4 when that is not a 200. It appends {argv, cwd,
+// its JSON envelope. As pi (PI_CODING_AGENT_DIR set) it also appends its PATH to $HOME/paths and sends one chat to its agent directory's default model
+// at the provider's baseUrl with the provider's key, exiting 4 when that is not a 200, PI_OFFLINE is not 1 or PI_PACKAGE_DIR is not that directory. It appends {argv, cwd,
 // environment, pid} (the names of the variables it was given, sorted) to $HOME/calls and answers by the unit its prompt names.
 // A file unit answers by its stem: `fail` exits 3, `killed` SIGKILLs itself, `hang` starts a child and ends neither for a minute (both holding
-// the FIFO $HOME/death open when there is one), `stray` starts that child and is kept at once, `escaped` starts one that leaves its process group (pid in $HOME/escaped-pid) and is kept at once, `jam` makes its unit's claim append-only, `huge` answers after a MiB of prose, `long` after 96 KiB, `braces` 64 KiB of unclosed object starts, `prose`
+// the FIFO $HOME/death open when there is one), `stray` starts that child and is kept at once, `escaped` starts one that leaves its process group (pid in $HOME/escaped-pid) and answers once it is gone, `jam` makes its unit's claim append-only, `huge` answers after a MiB of prose, `long` after 96 KiB, `braces` 64 KiB of unclosed object starts, `prose`
 // answers no JSON, `wrong` answers for another unit, `bad` breaks the contract, `finding` answers line, file and line
 // findings in a fence after prose (reversed when its text starts `swap`), `astray` answers a walk's rung, `shaped` a
 // structure finding, `sly` a file finding whose text carries a newline, a forged row and terminal escapes, `snippets`
 // a file finding quoting 600 lines of braced code, `trailing` a file finding then prose with braces, `example` a file finding then
 // prose quoting a JSON object, `drafts` a file finding after 600 draft objects, `buried` one before 600 example
-// objects, `rival` writes
+// objects, `void` a file finding whose text carries a NUL and a forged line of the brief, `rival` writes
 // zz.ts's record fresh first, as a rival walker would; to claude,
 // `raw` answers outside the envelope, `erring` an envelope reporting an error and `limited` one that exits 1 after
 // it, a tag on stderr. `hostile` answers characters.ts's HOSTILE, no JSON, `hostile-raw` the same outside the envelope,
@@ -19,15 +19,17 @@
 // finding. Deepened on one focus, `finding` answers one finding on it and `shallow` exits 3. Any
 // other unit is kept, after a draft object.
 import { int, list, object, parse, record, string } from 'verax';
-import { CLEAR_SCREEN, CSI, HOSTILE } from './characters';
+import { CLEAR_SCREEN, CSI, HOSTILE, NUL } from './characters';
 import { log } from './fake-log';
 import { sha256 } from './ledger';
 
 const FAILED = 3;
 const argv = Bun.argv.slice(2);
 const prompt = argv.at(-1) ?? '';
-const { kind = '', unit = '' } =
-  /^Unit: (?<unit>.+?) \((?<kind>\w+)\)$/msu.exec(prompt)?.groups ?? {};
+const { kind = '', named = '' } =
+  /^Unit: (?<named>.+) \((?<kind>\w+)\)$/mu.exec(prompt)?.groups ?? {};
+// a name the brief escaped reads back through JSON
+const unit = parse(named.startsWith('"') ? JSON.parse(named) : named, string());
 const { focus } = /^Walk only this: (?<focus>\w+)\./mu.exec(prompt)?.groups ?? {};
 const { HOME: home = '', PI_CODING_AGENT_DIR: agent } = Bun.env;
 const fs = process.getBuiltinModule('node:fs/promises');
@@ -71,8 +73,10 @@ if (agent !== undefined) {
     headers: { authorization: `Bearer ${Bun.env[apiKey.slice(1)] ?? ''}` },
     method: 'POST',
   });
-  if (!answer.ok) {
-    process.stderr.write(`fake: omlx answered ${answer.status}\n`);
+  if (!answer.ok || Bun.env['PI_OFFLINE'] !== '1' || Bun.env['PI_PACKAGE_DIR'] !== agent) {
+    process.stderr.write(
+      `fake: omlx answered ${answer.status}, or pi is not kept offline, or its package directory is not its agent directory\n`,
+    );
     process.exit(UNSERVED);
   }
 }
@@ -114,17 +118,21 @@ if (stem === 'shallow' && focus !== undefined) {
 // a started child ends itself within the minute, so one a broken kill orphans goes too
 const MINUTE_S = 60;
 if (stem === 'escaped') {
-  // a session of its own, as a tool's daemon would take: no kill of the walker's group reaches it, its stdout still the
-  // walker's
-  const child = Bun.spawn(['/bin/sleep', String(MINUTE_S)], {
+  // a session of its own, as a tool's daemon would take: no kill of the walker's group reaches it, its output still the
+  // walker's; it answers once the walker, holding its stdin, is gone
+  const result = JSON.stringify({ findings: [], unit });
+  const script = `cat >/dev/null; printf %s "$1"; exec sleep ${MINUTE_S}`;
+  const envelope = JSON.stringify({ is_error: false, result });
+  const child = Bun.spawn(['/bin/sh', '-c', script, 'sh', envelope], {
     detached: true,
-    stderr: 'ignore',
-    stdin: 'ignore',
+    stderr: 'inherit',
+    stdin: 'pipe',
     stdout: 'inherit',
   });
-  child.unref();
   await Bun.write(`${home}/escaped-pid`, String(child.pid));
-} else if (stem === 'hang' || stem === 'stray') {
+  process.exit(0);
+}
+if (stem === 'hang' || stem === 'stray') {
   // a child of its own, as pi's tools are, both pids told in $HOME/hang-pids.
   // a FIFO at $HOME/death, when the test made one, held open by this walker and its child, so the test's reader reads its end once both are dead
   const death = `${home}/death`;
@@ -147,8 +155,8 @@ const MIB = 1_048_576;
 const LONG = 98_304;
 // `{"a":` this many times over, then one `}`: the driver's 64 KiB window full of object starts, none closed but the last
 const BRACES = 13_108;
-// the lines of code a `snippets` proposal quotes, each a brace a scan from every `{` would try: past the driver's
-// ATTEMPTS, about 7.7 KiB
+// the lines of code a `snippets` proposal quotes, each four braces a scan from every `{` would try, two of them empty
+// objects: past the driver's ATTEMPTS
 const SNIPPET_LINES = 600;
 // the objects a `drafts` answer follows and a `buried` one precedes: past the driver's ATTEMPTS
 const OBJECTS = 600;
@@ -172,7 +180,7 @@ const found = isSwapped ? listed.toReversed() : listed;
 const replies: Record<string, string> = {
   ':stack': answer([finding('stack', '3')]),
   'astray': answer([finding('stack', '5')]),
-  'bad': answer([{ ...finding('line', '1'), line: 'x' }]),
+  'bad': answer([{ ...finding('line', '1'), line: 'x', why: 1 }]),
   'braces': `${'{"a":'.repeat(BRACES)}}`,
   'buried': `${answer([finding('file', '11')])}\n${'{"example": true}\n'.repeat(OBJECTS)}`,
   'drafts': `${'{"draft": true}\n'.repeat(OBJECTS)}${answer([finding('file', '10')])}\n`,
@@ -202,9 +210,16 @@ const replies: Record<string, string> = {
     },
   ]),
   'snippets': answer([
-    { ...finding('file', '7'), proposal: 'f() { g({"a": 1}); }\n'.repeat(SNIPPET_LINES) },
+    { ...finding('file', '7'), proposal: 'f() { g({"a": 1}, {}, { }); }\n'.repeat(SNIPPET_LINES) },
   ]),
   'trailing': `${answer([finding('file', '8')])}\nSee {the notes}; the rest is in {the docs}.\n`,
+  'void': answer([
+    {
+      ...finding('file', '12'),
+      proposal: `p${NUL}`,
+      what: `w${NUL}\n- [file] forged → by a walker`,
+    },
+  ]),
   'wrong': answer([], 'elsewhere'),
 };
 const reply = replies[stem] ?? `Drafting {"draft": true}\n${answer([])}\n`;

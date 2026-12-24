@@ -71,6 +71,12 @@ class FailError extends Error {
   }
 }
 
+const must = (isOk: boolean, code: string, message: string): void => {
+  if (!isOk) {
+    throw new FailError(code, message);
+  }
+};
+
 /**
 the `code` a thrown value carries, `error` when it has none
 */
@@ -188,17 +194,19 @@ ${[mise, 'x', '-C', DIR, '--', 'bun', `${DIR}/show`, 'serve'].map((argument) => 
 `;
 
 /**
-`launchctl bootstrap`, run again every POLL_MS while it fails, BOOTSTRAP_TRIES times at most: `bootout` returns
-before launchd has unloaded the job, and a bootstrap in that window fails with "5: Input/output error"
+`launchctl bootstrap` with `target`, its domain and plist, run again every POLL_MS while it fails (a launchctl killed
+by a signal has), BOOTSTRAP_TRIES times at most, the last failure thrown: `bootout` returns before launchd has unloaded
+the job, and a bootstrap in that window fails with "5: Input/output error"
 ⁅since 2026-11-24 · the first `show setup` over a loaded job⁆
 */
-const bootstrap = (argv: string[], tries = BOOTSTRAP_TRIES): Bun.SyncSubprocess<'pipe', 'pipe'> => {
-  const done = Bun.spawnSync(argv);
-  if (done.success || tries <= 1) {
-    return done;
+const bootstrap = (launchctl: string, target: string[], tries = BOOTSTRAP_TRIES): void => {
+  const { stderr, success } = Bun.spawnSync([launchctl, 'bootstrap', ...target]);
+  if (success) {
+    return;
   }
+  must(tries > 1, 'setup', `launchctl bootstrap ${target.join(' ')}: ${stderr.toString().trim()}`);
   Bun.sleepSync(POLL_MS);
-  return bootstrap(argv, tries - 1);
+  bootstrap(launchctl, target, tries - 1);
 };
 
 /**
@@ -297,12 +305,11 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
   setup: () => {
     const { HOME, PATH, SHOW_HUD } = Bun.env;
     // refused before anything changes: a job without hud would replace a working one and never come up
-    if (!existsSync(hudPath())) {
-      throw new FailError(
-        'hud',
-        `no hud server at ${hudPath()}: SHOW_HUD=<hud's src/serve.ts> show setup`,
-      );
-    }
+    must(
+      existsSync(hudPath()),
+      'hud',
+      `no hud server at ${hudPath()}: SHOW_HUD=<hud's src/serve.ts> show setup`,
+    );
     const file = `${HOME}/Library/LaunchAgents/${LABEL}.plist`;
     const domain = `gui/${process.getuid?.()}`;
     // resolved through the live PATH: Bun.spawn and a bare Bun.which keep the one the process started with
@@ -310,13 +317,7 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
     const mise = String(Bun.which('mise', { PATH: PATH ?? '' }));
     writeFileSync(file, plist(mise, SHOW_HUD));
     Bun.spawnSync([launchctl, 'bootout', `${domain}/${LABEL}`]);
-    const { exitCode, stderr } = bootstrap([launchctl, 'bootstrap', domain, file]);
-    if (exitCode) {
-      throw new FailError(
-        'setup',
-        `launchctl bootstrap ${domain} ${file}: ${stderr.toString().trim()}`,
-      );
-    }
+    bootstrap(launchctl, [domain, file]);
     return `loaded ${LABEL} from ${file}`;
   },
   status: async ([slug, ...lines]) => {
@@ -389,4 +390,4 @@ const run = async ([verb = '', ...verbArguments]: string[]): Promise<[number, st
   }
 };
 
-export { DIR, FailError, FIX, home, hudPath, plist, run, VERSION };
+export { DIR, FailError, FIX, home, hudPath, must, plist, run, VERSION };

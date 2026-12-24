@@ -1,10 +1,10 @@
 #!/usr/bin/env bun
-// session.ts [--erase] — the last call of /end and /delete: close THIS session from a detached child, so the tool call
+// session.ts [--erase] — the last call of /end and /forget: close THIS session from a detached child, so the tool call
 // returns before the CLI dies. A background job is removed from the sessions list, which stops it. `--erase` runs
 // `sandman forget` first, and the child, once the CLI is gone, forgets again (an exit regrows the transcript, verified
-// 2026-11-19 on a `claude stop`) and removes what forget leaves, unless the CLI outlives 60 s: a live session is
-// never forgotten.
-// Exit 0: armed, its one line is what the skill reports on; 1: no safe identity; 2: forget failed. Both close nothing.
+// 2026-11-19 on a `claude stop`) and removes what forget leaves. A CLI that outlives 60 s, or a step that fails, is a
+// macOS notification: by then no session is left to say it.
+// Exit 0: armed, the rest is the child's; 1: no safe identity; 2: forget failed. Both close nothing.
 import { unknown as anything, parse, record } from 'verax';
 
 const POLL_MS = 300;
@@ -17,6 +17,8 @@ const {
   CLAUDE_PID: cli,
   CLAUDE_TOOL_LOG_DIR: toolLog,
   END_EXIT_LIMIT_MS: limit = '60000',
+  END_FLUSH_MS: flush = '1000',
+  END_TERM_GRACE_MS: grace = '2000',
   HOME: home,
   XDG_STATE_HOME: state = `${home}/.local/state`,
 } = process.env;
@@ -84,7 +86,7 @@ if (
 if (!Bun.argv.includes('--child')) {
   if (isErase && run('sandman', 'forget', sid) !== 0) {
     await say(
-      `✻ sandman forget failed: nothing closed or erased. Type /exit, then run sandman forget ${sid}.`,
+      `✻ sandman forget failed, perhaps partway: nothing closed. Type /exit, then run sandman forget ${sid}.`,
     );
     process.exit(2);
   }
@@ -92,7 +94,7 @@ if (!Bun.argv.includes('--child')) {
     detached: true,
     stdio: ['ignore', 'ignore', 'ignore'],
   }).unref();
-  await say(isErase ? `▸ erased ${sid}; the exit is watched` : `▸ ending ${short}`);
+  await say(isErase ? `▸ erasing ${sid}; the rest goes once it has exited` : `▸ ending ${short}`);
   process.exit(0);
 }
 
@@ -103,38 +105,43 @@ if (job !== undefined && job !== '') {
   run('claude', 'rm', short);
 } else {
   const INT_GAP_MS = 400;
-  const TERM_GRACE_MS = 2000;
   hasSignalled('SIGINT');
   await Bun.sleep(INT_GAP_MS);
   hasSignalled('SIGINT');
-  await Bun.sleep(TERM_GRACE_MS);
+  await Bun.sleep(Number(grace));
   if (hasSignalled(0)) {
     hasSignalled('SIGTERM');
   }
 }
-if (isErase && (await hasExited(Date.now() + Number(limit)))) {
-  const FLUSH_MS = 1000;
-  await Bun.sleep(FLUSH_MS);
-  run('sandman', 'forget', sid);
-  const fs = process.getBuiltinModule('node:fs/promises');
+const fs = process.getBuiltinModule('node:fs/promises');
+const claude = `${home}/.claude`;
+// the override's composition is read from the CLI's strings only ⁅unverified 2026-11-19⁆
+const temporary = `${tmpdir}/claude-${process.getuid?.()}`;
+const logs = toolLog ?? `${state}/subether/tools`;
 
-  /**
-  `path` without the lines whose `key` is this session, rewritten through a temp file only when one is dropped
-  */
-  const scrub = async (path: string, key: string): Promise<void> => {
-    const text = await attempt(async () => Bun.file(path).text(), '');
-    const lines = text.split('\n');
-    const kept = lines.filter((line) => !line.includes(sid) || field(line, key) !== sid);
-    if (kept.length === lines.length) {
-      return;
-    }
-    await Bun.write(`${path}.${sid}`, kept.join('\n'));
-    await fs.rename(`${path}.${sid}`, path);
-  };
-  const claude = `${home}/.claude`;
-  // the override's composition is read from the CLI's strings only ⁅unverified 2026-11-19⁆
-  const temporary = `${tmpdir}/claude-${process.getuid?.()}`;
-  const logs = toolLog ?? `${state}/subether/tools`;
+/**
+`path` without the lines whose `key` is this session, rewritten through a temp file only when one is dropped
+*/
+const scrub = async (path: string, key: string): Promise<void> => {
+  const text = await attempt(async () => Bun.file(path).text(), '');
+  const lines = text.split('\n');
+  const kept = lines.filter((line) => !line.includes(sid) || field(line, key) !== sid);
+  if (kept.length === lines.length) {
+    return;
+  }
+  await Bun.write(`${path}.${sid}`, kept.join('\n'));
+  await fs.rename(`${path}.${sid}`, path);
+};
+
+/**
+Whether everything the exit left of this session is gone
+*/
+const hasErased = async (): Promise<boolean> => {
+  if (!(await hasExited(Date.now() + Number(limit)))) {
+    return false;
+  }
+  await Bun.sleep(Number(flush));
+  const isForgotten = run('sandman', 'forget', sid) === 0;
   const [keys = [], days = []] = await Promise.all(
     [temporary, logs].map(async (directory) => attempt(async () => fs.readdir(directory), [])),
   );
@@ -154,4 +161,17 @@ if (isErase && (await hasExited(Date.now() + Number(limit)))) {
     scrub(`${claude}/history.jsonl`, 'sessionId'),
     ...days.map(async (day) => scrub(`${logs}/${day}`, 'session')),
   ]);
+  return isForgotten;
+};
+if (isErase && !(await attempt(hasErased, false))) {
+  run(
+    'osascript',
+    '-e',
+    'on run argv',
+    '-e',
+    'display notification (item 1 of argv) with title "/forget did not finish"',
+    '-e',
+    'end run',
+    `Once the session has exited, run: sandman forget ${sid}`,
+  );
 }

@@ -1,20 +1,22 @@
-// rig: the scratch world walk.test.ts drives the walker in — a scratch HOME with fake.ts as `claude` on its PATH, the pi
+// rig: the scratch world the end-to-end tests drive the walker in —a scratch HOME with fake.ts as `claude` on its PATH, the pi
 // walker installed in-process from stub tools (mise, uv, npm, rg, fd) with fake-omlx.ts as oMLX, a committed repository,
 // and the driver run in-process through `run`, its argv and io, so coverage reaches it.
 import { expect, onTestFinished } from 'bun:test';
 import { int, list, object, parse, string } from 'verax';
 import type { Watch } from './context';
-import { invocationOf } from './invocation';
-import { type UnitRecord, load, sha256 } from './ledger';
+import { type UnitRecord, ledgerOf, load, save, sha256 } from './ledger';
 import { rosterOf, snapshotOf } from './local';
 import { run } from './run';
+import { REMOVE, RUN } from './scratch';
 import { install } from './setup';
 import { bannerOf } from './shown';
-import type { Environment } from './units';
+import { type Environment, fociOf, unitsOf } from './units';
 
 const SKILL = import.meta.dir;
 const FAKE = `${SKILL}/fake.ts`;
 const FAKE_OMLX = `${SKILL}/fake-omlx.ts`;
+// the seconds `settled` gives Git, far past a test's own timeout
+const GIT_TIMEOUT = 60;
 // a pi walker's argv before the brief: no session kept, nothing discovered (MCP server, project resource, context file,
 // extension, skill, prompt template), the one extension given confining its four read tools to the repository
 const PI_FLAGS = [
@@ -46,30 +48,26 @@ const STUBS = {
     'esac',
   ].join('\n'),
   npm: [
-    '[ "$LW_FAIL" != npm ] || { echo "npm: asked to fail" >&2; exit 3; }',
+    '[ "$LW_FAIL" != npm ] || { printf "%0999d npm: asked to fail" 0 >&2; exit 3; }',
+    '[ -s "$3/package.json" ] && [ -s "$3/package-lock.json" ] || exit 4',
     'cli="$3/node_modules/@earendil-works/pi-coding-agent/dist/bundle"',
     'mkdir -p "$cli" && cp "$LW_STUBS/cli.js" "$cli/cli.js"',
   ].join('\n'),
   uv: [
     '[ "$LW_FAIL" != uv ] || { echo "uv: asked to fail" >&2; exit 3; }',
-    'mkdir -p "$UV_PROJECT_ENVIRONMENT/bin" && cp "$LW_STUBS/omlx" "$UV_PROJECT_ENVIRONMENT/bin/omlx"',
+    'if [ "$1" = venv ]; then',
+    '  for venv; do :; done; mkdir -p "$venv/bin" && ln -s "$BASH" "$venv/bin/python"; exit',
+    'fi',
+    // as uv does: metadata first, by which a later sync counts the package installed, whatever its files; `half` tells the FIFO of that name and holds it between the two, to be killed there
+    '[ ! -e "$UV_PROJECT_ENVIRONMENT/metadata" ] || exit 0',
+    ': >"$UV_PROJECT_ENVIRONMENT/metadata"',
+    '[ "$LW_FAIL" != half ] || { exec 4>"$HOME/half"; echo half >&4; exec /bin/sleep 60; }',
+    // `stray` leaves a child holding its output open
+    '[ "$LW_FAIL" != stray ] || { /bin/sleep 60 & }',
+    'cp "$LW_STUBS/omlx" "$UV_PROJECT_ENVIRONMENT/bin/omlx"',
   ].join('\n'),
 };
 const fs = process.getBuiltinModule('node:fs');
-// the one directory holding every scratch of the run
-const RUN = fs.realpathSync(
-  fs.mkdtempSync(`${process.getBuiltinModule('node:os').tmpdir()}/line-walk-rig-`),
-);
-// `$0` removed whole, a directory a test left read-only too
-const REMOVE = 'find "$0" -type d -exec chmod u+rwx {} +; rm -rf "$0"';
-// RUN removed once this process is gone, killed or not: a shell reading its pipe to the end. On its stdout, so whoever reads the run's output to its end finds RUN gone
-const REAPER = Bun.spawn(['/bin/sh', '-c', `trap '' HUP INT TERM; read -r _; ${REMOVE}`, RUN], {
-  detached: true,
-  stderr: 'inherit',
-  stdin: 'pipe',
-  stdout: 'inherit',
-});
-REAPER.unref();
 const callShape = object('call', {
   argv: list(string()),
   cwd: string(),
@@ -103,7 +101,7 @@ const stream = (): Stream => {
         box.wakes.add(wake);
         wake();
       }),
-    write: (text) => {
+    write: (text): void => {
       box.text += text;
       for (const wake of box.wakes) {
         wake();
@@ -195,8 +193,8 @@ const stubbed = async (): Promise<void> => {
       'echo "Mach Virtual Memory Statistics: (page size of 16384 bytes)"',
       'echo "Pages free:                   $LW_FREE."',
       'echo "Pages active:                 1."',
-      'echo "Pages inactive:               0."',
-      'echo "Pages speculative:            0."',
+      'echo "Pages inactive:               1."',
+      'echo "Pages speculative:            1."',
       '',
     ].join('\n'),
     'stubs/cli.js': `#!${process.execPath}\nawait import(${JSON.stringify(FAKE)});\n`,
@@ -332,6 +330,43 @@ const invoke = async (
   return { code, stderr: stderr.text(), stdout: stdout.text() };
 };
 /**
+each unit of `repository`'s tree as it now stands, under `scopes`, recorded walked clean, plain and under every focus of
+the short ladder, or `only` one of the two, in the ledger of its Git directory, so a run over it walks only what the
+test is about: from an empty ledger to its first idle, then again after an edit, is dozens of processes a loaded machine
+stretches past bun's 5 s ⁅measured 2026-12-23 · three files: 38 walks, 5.1 s at load 20⁆
+*/
+const settled = async (
+  { env, repository }: Pick<Rig, 'env' | 'repository'>,
+  {
+    gitDirectory = `${repository}/.git`,
+    only,
+    scopes = ['.'],
+  }: { gitDirectory?: string; only?: 'foci' | 'plain'; scopes?: readonly string[] } = {},
+): Promise<void> => {
+  const said = stream().write;
+  const { units } = await unitsOf({
+    io: { env, now: Date.now, skill: SHORT, stderr: said, stdout: said },
+    ladder: { files: ['line', 'file'], ranks: [], text: '', walks: ['stack'] },
+    repository,
+    scopes,
+    timeout: GIT_TIMEOUT,
+  });
+  const state = await ledgerOf(gitDirectory);
+  await Promise.all(
+    units.flatMap((unit) =>
+      [...(only === 'foci' ? [] : [undefined]), ...(only === 'plain' ? [] : fociOf(unit))].map(
+        async (focus) =>
+          save(state, { digest: unit.digest, findings: [], focus, unit: unit.unit, written: 1 }),
+      ),
+    ),
+  );
+};
+/**
+the digest `walk` is walked at over a tree whose top's is `top`: cochange's says it is told Git's history too
+*/
+const walkDigest = (walk: string, top: string): string =>
+  walk === 'cochange' ? sha256(`history\0${top}`) : top;
+/**
 each call the fake walkers logged under `root`
 */
 const calls = async (
@@ -375,7 +410,7 @@ its directory; a throw when none hears it
 const teller = (): { tell: (...paths: readonly string[]) => void; watch: Watch } => {
   const watches = new Map<symbol, (path: string) => boolean>();
   return {
-    tell: (...paths) => {
+    tell: (...paths): void => {
       for (const path of paths) {
         const heard = watches.values().map((hear) => hear(path));
         // every watch told, in the order made
@@ -416,16 +451,9 @@ const watchdogs = (): number[] => {
   const argv = ['pgrep', '-P', String(process.pid), '-f', "trap '' HUP INT TERM; groups="];
   return Bun.spawnSync(argv).stdout.toString().split('\n').filter(Boolean).map(Number);
 };
-// a walk's --jobs as `flags` resolve it, or why they are refused
-const jobsOf = (...flags: readonly string[]): number | string => {
-  const invocation = invocationOf(['repo', ...flags]);
-  if (typeof invocation === 'string') {
-    return invocation;
-  }
-  return invocation.mode === 'walk' ? invocation.jobs : invocation.mode;
-};
 
 export {
+  FAKE,
   GIT,
   PI_FLAGS,
   ROSTER,
@@ -439,17 +467,18 @@ export {
   holding,
   installed,
   invoke,
-  jobsOf,
   recordFile,
   recordOf,
   rejectionOf,
   removed,
   rig,
   scratchDirectory,
+  settled,
   shortSkill,
   stream,
   takes,
   teller,
   toldOf,
+  walkDigest,
   watchdogs,
 };

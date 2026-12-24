@@ -2,7 +2,7 @@
 # Reference, as v1's samples were taken: one walk, `one.sh <variant: low|medium|high|unbounded|wide> <unit> <rep>`.
 # BENCH is a scratch directory holding `repo/` (a checkout of the tag bench/line-walk-v1), and one pi agent directory
 # per variant (`budget/`, `unbounded/`, `wide/`: settings.json and models.json, whose maxTokens is manifest.json's
-# cap); PI is pi's CLI. The agent directories hold the oMLX key: they live only in BENCH, never here.
+# cap in `wide/`, 32000 in the others); PI is pi's CLI. The agent directories hold the oMLX key: they live only in BENCH, never here.
 : "${BENCH:?a scratch directory}" "${PI:?the pi cli}"
 V=$(dirname "$0")
 v=$1 u=$2 r=$3

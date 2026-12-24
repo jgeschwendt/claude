@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>forget — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="forget">
+
+<header class="appbar">
+  <h1 class="appbar-title">forget <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /forget</p>
+  <p class="lead docs-lead">A session erases its own record and closes, for material that should never have been written
+    down. There is no undo; <a href="/skills/end/">/end</a> closes a session and keeps its transcript.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#erase">erase</a>
+    <a class="pill" href="#limits">limits</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">What the agent does and says is
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/forget/SKILL.md">SKILL.md</a>'s; the erasure is
+      <code>--erase</code> on /end's
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/end/session.ts">session.ts</a>, which shares its
+      identity check and its <a href="/skills/end/#close">close</a>.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 6">
+      <li class="fig-box"><span class="fig-when">① stop</span><code>/forget</code><span class="fig-does">ends the processes this session started, by their own pids, then says what will survive</span><span class="fig-leaves">the last words</span></li>
+      <li class="fig-box"><span class="fig-when">② forget</span><code>sandman forget</code><span class="fig-does">runs while the session is still open; a failure stops here</span><span class="fig-leaves">▸ erasing &lt;id&gt;</span></li>
+      <li class="fig-box"><span class="fig-when">③ close</span><code>--child</code><span class="fig-does">a detached child removes the background job, or interrupts the CLI</span><span class="fig-leaves">the CLI exits</span></li>
+      <li class="fig-box"><span class="fig-when">④ wait</span><code>60 s</code><span class="fig-does">checks every 300 ms that the CLI is gone</span><span class="fig-leaves">still up: a notification</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">⑤ forget again</span><code>sandman forget</code><span class="fig-does">the exit wrote the transcript back, so it is erased once nothing can write it</span><span class="fig-leaves">no transcript</span></li>
+      <li class="fig-box"><span class="fig-when">⑥ the rest</span><code>~/.claude · logs</code><span class="fig-does">removes the files and log lines that are not sandman's</span><span class="fig-leaves">nothing under this id</span></li>
+    </ol>
+    <figcaption>One erasure. ② is in the session's own call; ③ to ⑥ belong to a child that outlives it.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="erase" data-component="erase">
+  <header>
+    <h2 class="h2">Erase</h2>
+    <p class="docs-note">In the order it happens. Everything is found by the session id, never by what the text says.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>when</th><th>what goes</th><th>how</th></tr></thead>
+    <tbody>
+      <tr><td>before the close</td><td>the ledger's lines first, then the transcript and its archived copies, then the
+        traces, memories and knowledge pages kept from it</td><td><code>sandman forget</code>; every store it touches is
+        on <a href="https://gigantic.dev/sandman/#forget">its page</a></td></tr>
+      <tr><td>1 s after the exit</td><td>the transcript the exit wrote back, and what a memory run in flight wrote
+        meanwhile</td><td><code>sandman forget</code> again</td></tr>
+      <tr><td>then, together</td><td>under <code>~/.claude</code>: <code>debug/&lt;id&gt;.txt</code>, and the
+        <code>&lt;id&gt;</code> directory in <code>dev-mods</code>, <code>file-history</code>, <code>session-env</code>,
+        <code>tasks</code> and <code>uploads</code>; its directories under the CLI's temporary
+        <code>claude-&lt;uid&gt;</code></td><td>removed whole</td></tr>
+      <tr><td>then, together</td><td>its lines in <code>~/.claude/history.jsonl</code> and in every day of the
+        <a href="/plugins/subether/#log">tool log</a></td><td>the file is written beside itself without them, then
+        renamed over</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="stack claims" role="list">
+    <li><strong>the ledger goes first</strong> — the archiving that every exit triggers finds no start mark for the
+      session, so it archives nothing.</li>
+    <li><strong>what survives in sandman</strong> — text already merged into another memory, which cannot be unpicked,
+      and a deferred intention, which stays without its link to the session.</li>
+    <li><strong>what survives elsewhere</strong> — another session's history or tool-log line that mentions this one, the text on screen or in
+      the terminal's scrollback, and whatever the session wrote or sent outside its own record.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="limits" data-component="limits">
+  <header>
+    <h2 class="h2">Limits</h2>
+    <p class="docs-note">The refusals and their exit codes are <a href="/skills/end/#refusals">/end's</a>: an unsafe
+      identity or a failed first forget closes nothing.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>only a failure is heard</strong> — no session is left to report ③ to ⑥, so one that does not finish is a
+      macOS notification naming <code>sandman forget &lt;id&gt;</code> to run; a finished one says nothing.</li>
+    <li><strong>a CLI that will not exit</strong> — past 60 s the child stops without ⑤ and ⑥, since the live session would
+      only write its record again. <code>sandman forget &lt;id&gt;</code> by hand, once it is gone, covers ⑤ alone.</li>
+    <li><strong>the temporary directory</strong> — where the CLI puts it when <code>CLAUDE_CODE_TMPDIR</code> is set was
+      read from its strings, not seen ⁅unverified 2026-11-19⁆.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/forget">source · skills/forget</a>
+</nav>
+
+</main>
+</body>
+</html>

@@ -1,6 +1,5 @@
-// settle: passes until one walks nothing, the fixed point, bounded by --passes, or until --forever's end stops one.
-// Resolves 1 when its summary counts an
-// error or the bound was hit, 0 otherwise; given `idle` (a quiet --forever round), a settle that walked nothing prints
+// settle: passes until one walks nothing, the fixed point, bounded by --passes, or until the run's end stops one
+// (its signal, --forever's bound, oMLX's or the watchdog's death). Resolves 1 when its summary counts an error or the bound was hit, 0 otherwise; given `idle` (a quiet --forever round), a settle that walked nothing prints
 // no summary and resolves `idle`, the code of the round before. Beside the code, `held`: the units its last pass found
 // claimed elsewhere, so a --forever round that walks nothing rests held, never idle, while a rival holds one, and
 // `isEmpty`: whether that pass found no unit at all, which is said in the fixed point's place.
@@ -30,7 +29,10 @@ const settle = async (context: Context, idle?: number): Promise<Settled> => {
     return total.errors > 0 ? 1 : 0;
   };
   // the walks and errors summed over the passes; the units held, left open or stopped are the last pass's
-  const step = async (round: number, sum: Tally): Promise<Settled> => {
+  const step = async (
+    round: number,
+    sum: Pick<Tally, 'attempted' | 'errors'>,
+  ): Promise<Settled> => {
     const { isEmpty, ...tally } = await pass(context);
     const total = {
       ...tally,
@@ -48,7 +50,7 @@ const settle = async (context: Context, idle?: number): Promise<Settled> => {
     }
     return step(round + 1, total);
   };
-  return step(1, { attempted: 0, errors: 0, held: 0, open: 0, skipped: 0, stopped: 0 });
+  return step(1, { attempted: 0, errors: 0 });
 };
 
 export { settle };

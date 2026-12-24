@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>end — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="end">
+
+<header class="appbar">
+  <h1 class="appbar-title">end <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /end [condition]</p>
+  <p class="lead docs-lead">A session finishes what it owes, gives its last report and closes itself. The transcript is
+    archived as on any exit; <a href="/skills/forget/">/forget</a> is the ending that keeps nothing.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#close">close</a>
+    <a class="pill" href="#refusals">refusals</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">What the agent does and says is
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/end/SKILL.md">SKILL.md</a>'s; what closes the
+      session is <a href="https://github.com/jgeschwendt/claude/blob/main/skills/end/session.ts">session.ts</a>'s.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 5">
+      <li class="fig-box"><span class="fig-when">① owed</span><code>/end [condition]</code><span class="fig-does">finish what is in flight, or what the condition names; a push, a send or a deletion is parked for the owner's word</span><span class="fig-leaves">unmet: says why, stays open</span></li>
+      <li class="fig-box"><span class="fig-when">② report</span><code>done · parked · needs you</code><span class="fig-does">only what changed since the last report</span><span class="fig-leaves">the last words</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">③ the last call</span><code>session.ts</code><span class="fig-does">proves which process is this session, then starts a detached child and returns</span><span class="fig-leaves">▸ ending &lt;id&gt;</span></li>
+      <li class="fig-box"><span class="fig-when">④ the child</span><code>claude rm</code><span class="fig-does">a background job is stopped and taken off the list; an interactive one is interrupted twice, then terminated</span><span class="fig-leaves">the CLI exits</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ the exit</span><code>session.end</code><span class="fig-does"><a href="/plugins/subether/#events">subether</a> hands the transcript to <code>sandman take</code></span><span class="fig-leaves">the archived transcript</span></li>
+    </ol>
+    <figcaption>One ending, from the ask to the archive. A message from the owner before ③ cancels it.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="close" data-component="close">
+  <header>
+    <h2 class="h2">Close</h2>
+    <p class="docs-note">A session cannot outlive its own exit, so the work is a child's.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>detached</strong> — the call returns its one line before the CLI dies, so the reply on screen is whole.</li>
+    <li><strong>two kinds of session</strong> — <code>CLAUDE_JOB_DIR</code> set is a background job, removed with
+      <code>claude rm</code>; otherwise the CLI gets <code>SIGINT</code> twice, 400 ms apart, and <code>SIGTERM</code> if
+      it is still up 2 s later.</li>
+    <li><strong>shared with /forget</strong> — <code>--erase</code> adds the erasure
+      (<a href="/skills/forget/#erase">forget, Erase</a>); the identity check and the close are the same code.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="refusals" data-component="refusals">
+  <header>
+    <h2 class="h2">Refusals</h2>
+    <p class="docs-note">Killing the wrong process is worse than staying open: each refusal closes nothing.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>exit</th><th>when</th><th>the line says</th></tr></thead>
+    <tbody>
+      <tr><td><code>1</code></td><td>the session id is not a UUID, or <code>CLAUDE_PID</code> is not a live
+        <code>claude</code>, or it is the daemon or its pty host</td><td>type <code>/exit</code>, or
+        <code>claude stop &lt;id&gt;</code> for a background job</td></tr>
+      <tr><td><code>2</code></td><td><code>--erase</code> alone: <code>sandman forget</code> failed</td><td>type
+        <code>/exit</code>, then run <code>sandman forget</code></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/end">source · skills/end</a>
+</nav>
+
+</main>
+</body>
+</html>

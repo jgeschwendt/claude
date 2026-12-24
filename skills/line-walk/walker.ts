@@ -1,14 +1,13 @@
-// walkOne: one unit through its walker — `claude -p` on opus or `pi -p` on the run's own oMLX, each read-only: its tool
+// walker: what one unit's walk (walk-one.ts) is made of — `claude -p` on opus or `pi -p` on the run's own oMLX, each read-only: its tool
 // allowlist, and for claude nothing of the owner's loaded — on all its rungs, or deepened on one focus, its brief
-// bounded; its stdout parsed at the boundary: the walker's envelope read, then the last JSON object in the answer,
-// held to the contract, or an error carrying the reason and the raw tail.
+// bounded; its stdout parsed at the boundary: the walker's envelope read, then the newest JSON object in the answer
+// that holds to the contract, or an error carrying the reason and the raw tail.
 import { type Schema, is, record, unknown, validate } from 'verax';
 import type { Context, Walker } from './context';
 import { type Finding, answerShapeOf } from './ledger';
+import { cutTo, escaped, nameOf, shown, tailOf, thrownOf } from './shown';
 import type { Unit } from './units';
 
-const MS = 1000;
-const TAIL = 400;
 // how long a child's pipes are read once its group was killed: what it wrote is in them already, so only a descendant
 // that left the group (setsid) still holds them open, and they are cancelled
 const PIPES_MS = 1000;
@@ -22,34 +21,34 @@ const WINDOW = 65_536;
 const ENVELOPE = 1_048_576;
 // the object starts the answer is sought from, the last this many in the window: each is scanned to its object's end
 // (or the window's) and parsed only when it closes there, so a window of starts costs this many scans, never one per
-// brace (64 KiB of `{"a":` took 3.3 s parsed to the window's end each) ⁅measured 2026-12-21 · 512 starts each scanned
-// over 64 KiB of strings: 442 ms⁆; an answer holding more objects than this is read as no answer
+// brace (64 KiB of `{"a":` took 3.3 s parsed to the window's end each) ⁅measured 2026-12-24 · 512 starts each scanned
+// over 64 KiB of `{}`, the worst of twelve shapes: 637 ms⁆; an answer holding more objects than this is read as no answer
 const ATTEMPTS = 512;
-// a `{` that can start an object: a key's `"` or an empty object's `}` next, past JSON's whitespace. Inside a JSON
-// string a `"` is escaped and a raw newline, tab or return cannot stand, so a brace there matches only when the string
-// ends on it (and spaces): code a proposal quotes, `if (x) {` then a newline, never counts
-const OBJECT_START = /\{(?=[\t\n\r ]*["}])/gu;
-// what the scan for an object's end steps over: a whole string, its escapes included, or a brace
-const TOKEN = /"(?:[^"\\]|\\.)*"|[{}]/gu;
+// a `{` that can start an answer, which has keys: a key's `"` next, past JSON's whitespace. Inside a JSON string a `"`
+// is escaped and a raw newline, tab or return cannot stand, so a brace there matches only when the string ends on it
+// (and spaces): code a proposal quotes, `if (x) {` then a newline or `{}`, never counts
+const OBJECT_START = /\{(?=[\t\n\r ]*")/gu;
+// what the scan for an object's end steps over: a whole string, its escapes included, or a brace. A string never closed runs to the end at once, never sought again from each quote it escapes, a scan quadratic in a cut-off answer
+const TOKEN = /"(?:[^"\\]|\\[\s\S])*(?:"|\\?$)|[{}]/gu;
 // how a token moves the scan's depth: a string not at all
 const DEPTH: Readonly<Record<string, number>> = { '{': 1, '}': -1 };
 // the generated or vendored files a brief names, the rest counted, so a vendored tree costs a bounded brief
 const MARKED_SHOWN = 50;
-// the earlier findings a brief lists, each line and the list cut to these, so the argv the brief rides stays bounded whatever a walker wrote: the list well under macOS's 1 MiB ARG_MAX, a line any finding's gist
+// the earlier findings a brief lists, each line, a verdict's reason in it and the list cut to these, so the argv the brief rides stays bounded whatever a walker wrote: the list well under macOS's 1 MiB ARG_MAX, a line any finding's gist
 const EARLIER_CHARS = 16_384;
 const LINE_CHARS = 1024;
+const REASON_CHARS = 512;
 // pi's thinking levels, its `--thinking <level>`
 const LEVELS = ['off', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max'] as const;
 type Level = (typeof LEVELS)[number];
 /**
-what one walk asks: the findings the unit proposed before, never to be proposed again, and for a deepening its one
-rung, walk or `structure`
+what one walk asks: what the brief tells of Git's history, the cochange walk's (cochange.ts), the findings the unit
+proposed before, never to be proposed again, and for a deepening its one rung, walk or `structure`
 */
-type Asked = { earlier: readonly Finding[]; focus?: string };
+type Asked = { cochanged?: string; earlier: readonly Finding[]; focus?: string };
 // a walk's answer, its failure, or `stopped`: --until came while it ran, so it is left unwalked
 type Walked = { error: string } | { findings: Finding[] } | { stopped: true };
 
-const tailOf = (text: string): string => text.trim().slice(-TAIL);
 /**
 the `leader`'s whole process group sent `SIGKILL`, the leader gone or not: a walker is read-only, so nothing is lost.
 Bun reaps off the JS thread, so a child's `exitCode` can read `null` after its exit; a group with no live member then
@@ -66,8 +65,10 @@ const killGroup = (leader: number): void => {
   }
 };
 /**
-`stream` read to its end, `box.tail` kept to its last `size` characters as it streams, so a runaway output costs a
-bounded buffer; `onText` told after each chunk. `cut` aborting cancels the stream, what was read kept
+`stream` read to its end, then `box.tail` its last `size` characters; as it streams, up to twice that is held, cut only
+past it, so a runaway output costs a bounded buffer and a trickle no copy of it a chunk ⁅measured 2026-12-24 · 8 MiB in
+64-byte chunks, 1 MiB cut at each: 3.2 s⁆; `onText` told of each chunk before it is cut, so a line with more after it
+in one read than is kept is still seen. `cut` aborting cancels the stream, what was read kept
 */
 const follow = async (
   stream: ReadableStream<Uint8Array>,
@@ -81,8 +82,11 @@ const follow = async (
   const decoder = new TextDecoder();
   const kept = new WritableStream<Uint8Array>({
     write: (chunk): void => {
-      box.tail = `${box.tail}${decoder.decode(chunk, { stream: true })}`.slice(-size);
+      box.tail += decoder.decode(chunk, { stream: true });
       onText();
+      if (box.tail.length > 2 * size) {
+        box.tail = box.tail.slice(-size);
+      }
     },
   });
   try {
@@ -92,6 +96,7 @@ const follow = async (
       throw error;
     }
   }
+  box.tail = box.tail.slice(-size);
 };
 /**
 a killed group's pipes, their `reading` (follow, under `cut`) awaited to its end, cut once PIPES_MS have passed
@@ -160,16 +165,16 @@ const watchdogFor = (): AsyncDisposable & Watchdog => {
     void child.stdin.flush();
   };
   return {
-    add: (group) => {
+    add: (group): void => {
       tell(`+ ${group}\n`);
     },
-    delete: (group) => {
+    delete: (group): void => {
       if (!lost.signal.aborted) {
         tell(`- ${group}\n`);
       }
     },
     lost: lost.signal,
-    [Symbol.asyncDispose]: async () => {
+    [Symbol.asyncDispose]: async (): Promise<void> => {
       box.isGone = true;
       await child.stdin.end();
       await child.exited;
@@ -213,8 +218,8 @@ const lastObject = (stdout: string, shape: Schema): unknown => {
     .matchAll(OBJECT_START)
     .toArray()
     .slice(-ATTEMPTS)
-    .map(({ index }) => ({ end: endOf(text, index) ?? -1, index }))
-    .filter(({ end }) => end !== -1)
+    // one never closed is cut empty, so no JSON
+    .map(({ index }) => ({ end: endOf(text, index) ?? index, index }))
     .toSorted((left, right) => right.end - left.end)
     .values()
     .map(({ end, index }) => tryParse(text.slice(index, end)))
@@ -223,14 +228,19 @@ const lastObject = (stdout: string, shape: Schema): unknown => {
   return parsed.find((value) => is(value, shape)) ?? parsed[0];
 };
 /**
-the walker's stdout held to the contract for `unit`: answered for it, on its own rungs; each failure named by its path
+the walker's stdout held to the contract for `unit`: answered for it, on its own rungs; each failure named by its path,
+a blank one by its likely cause: pi exits 0 in silence on a turn its output cap or its context ended ⁅verified
+2026-12-24 · pi 1.11.0 against a stub model⁆
 */
 const answerOf = (stdout: string, unit: string, rungs: readonly string[]): Walked => {
+  if (stdout.trim() === '') {
+    return { error: 'the walker answered nothing: its output cap or its context may be spent' };
+  }
   const shape = answerShapeOf(unit, rungs);
   const result = validate(lastObject(stdout, shape), shape);
   if (result.issues !== undefined) {
     const why = result.issues.map(({ message, path }) => `${path.join('.')}: ${message}`);
-    return { error: `malformed walk (${why.join('; ')}): ${tailOf(stdout)}` };
+    return { error: `malformed walk (${thrownOf(why.join('; '))}): ${tailOf(stdout)}` };
   }
   return { findings: result.value.findings };
 };
@@ -238,7 +248,7 @@ const answerOf = (stdout: string, unit: string, rungs: readonly string[]): Walke
 `claude -p --output-format json`'s envelope: its `result` when `is_error` is false, else why not
 */
 const resultOf = (stdout: string): ReturnType<Walker['read']> => {
-  const envelope = tryParse(stdout.trim());
+  const envelope = tryParse(stdout);
   if (!is(envelope, record(unknown()))) {
     return { error: `claude answered no JSON envelope: ${tailOf(stdout)}` };
   }
@@ -316,8 +326,8 @@ const WALKERS: Record<(typeof WALKER_NAMES)[number], Walker> = {
       prompt,
     ],
     command: 'pi',
-    // the run's oMLX: its key, the agent directory pointing pi at it, and pi kept offline (local.ts)
-    environment: ['OMLX_API_KEY', 'PI_CODING_AGENT_DIR', 'PI_OFFLINE'],
+    // the run's oMLX: its key, the agent directory pointing pi at it, pi's package directory too, and pi kept offline (local.ts)
+    environment: ['OMLX_API_KEY', 'PI_CODING_AGENT_DIR', 'PI_OFFLINE', 'PI_PACKAGE_DIR'],
     isLocal: true,
     jobs: 2,
     // its stdout is the answer's text itself
@@ -327,12 +337,15 @@ const WALKERS: Record<(typeof WALKER_NAMES)[number], Walker> = {
 };
 
 /**
-one earlier finding as the brief lists it, with its verdict, cut to LINE_CHARS
+one earlier finding as the brief lists it, one line of LINE_CHARS at most that an argv takes whatever a walker wrote: its
+verdict told whole, the reason (a duplicate's names its original) up to REASON_CHARS, and its text cut to the room they leave
 */
-const earlierLineOf = ({ line, proposal, reason, rung, verdict, what }: Finding): string => {
-  const judged = verdict === undefined ? 'open' : `${verdict}: ${reason ?? ''}`;
-  const whole = `- [${rung}] ${line === undefined ? '' : `${line} `}${what} → ${proposal} (${judged})`;
-  return whole.length > LINE_CHARS ? `${whole.slice(0, LINE_CHARS - 1)}…` : whole;
+const earlierLineOf = ({ line, proposal, reason = '', rung, verdict, what }: Finding): string => {
+  const judged =
+    verdict === undefined ? ' (open)' : ` (${verdict}: ${cutTo(escaped(reason), REASON_CHARS)})`;
+  const at = line === undefined ? '' : `${line} `;
+  const text = escaped(`- [${rung}] ${at}${what} → ${proposal}`);
+  return `${cutTo(text, LINE_CHARS - judged.length)}${judged}`;
 };
 /**
 the brief's list of earlier findings, the newest that fit EARLIER_CHARS, the older told by count and size; none, `- none`
@@ -361,7 +374,7 @@ const markedOf = (marked: readonly string[]): string => {
   }
   const rest = marked.length - MARKED_SHOWN;
   const lines = [
-    ...marked.slice(0, MARKED_SHOWN).map((path) => `- ${path}`),
+    ...marked.slice(0, MARKED_SHOWN).map((path) => `- ${nameOf(path)}`),
     ...(rest > 0 ? [`- … ${rest} more, each marked in .gitattributes`] : []),
   ];
   return `\n\nGenerated or vendored, by .gitattributes: not ours to edit, never propose a change to them:\n\n${lines.join('\n')}`;
@@ -370,8 +383,11 @@ const markedOf = (marked: readonly string[]): string => {
 the brief for `unit`, its per-unit placeholders filled in one pass, so no filled text is read as a placeholder: all
 its rungs, or under `focus` that one alone; the earlier findings listed, a deepening's even when there are none
 */
-const promptOf = (unit: Unit, brief: string, { earlier, focus }: Asked): string => {
+const promptOf = (unit: Unit, brief: string, { cochanged = '', earlier, focus }: Asked): string => {
   const values: Record<string, string> = {
+    // the unit as the answer's JSON holds it, a quote or newline of its name escaped there
+    answered: shown(unit.unit),
+    cochanged,
     earlier:
       focus === undefined && earlier.length === 0
         ? ''
@@ -384,7 +400,7 @@ const promptOf = (unit: Unit, brief: string, { earlier, focus }: Asked): string 
       focus === undefined
         ? `Walk only these, in order: ${unit.rungs.join(', ')}.`
         : `Walk only this: ${focus}.`,
-    unit: unit.unit,
+    unit: nameOf(unit.unit),
   };
   return brief.replaceAll(/\{\{(?<key>\w+)\}\}/gu, (whole, key: string) => values[key] ?? whole);
 };
@@ -409,7 +425,13 @@ neither, killed by `signal` from outside (the OOM killer, a kill by hand)
 const killedOf = (
   signal: NonNullable<Bun.Subprocess['signalCode']>,
   { stderr, timed }: { stderr: string; timed: AbortSignal },
-  { bound, died, io, timeout, walker }: Context,
+  {
+    bound,
+    died,
+    io,
+    timeout,
+    walker,
+  }: Pick<Context, 'bound' | 'died' | 'io' | 'timeout' | 'walker'>,
 ): Walked => {
   const isDied = died?.aborted === true;
   if (!isDied && (io.signal?.aborted === true || bound?.timed.aborted === true)) {
@@ -438,69 +460,9 @@ const exitedOf = (
   const parts = [`${command} exited ${code}`, tailOf(said ?? ''), tailOf(stderr)];
   return { error: parts.filter(Boolean).join(': ') };
 };
-/**
-`unit` walked by its walker in the repository, on all its rungs at the breadth level or on `focus` at the depth level,
-killed past the timeout or when its oMLX dies (an error), on the run's stop signal or at --forever's --until (stopped,
-no walk)
-*/
-const walkOne = async (unit: Unit, context: Context, asked: Asked): Promise<Walked> => {
-  const { bound, brief, given, io, repository, thinking, timeout, walker, watchdog } = context;
-  const { focus } = asked;
-  const prompt = promptOf(unit, brief, asked);
-  const level = focus === undefined ? thinking.breadth : thinking.depth;
-  // its own process group, so what it spawns (pi's tools, claude's) dies with it, told to the run's watchdog, which
-  // kills the group at once when the driver dies: a walker is read-only, so nothing needs a drain
-  const child = Bun.spawn([walker.command, ...walker.args(prompt, level)], {
-    cwd: repository,
-    detached: true,
-    env: allowedOf({ ...io.env, ...given }, walker),
-    stderr: 'pipe',
-    stdin: 'ignore',
-    stdout: 'pipe',
-  });
-  // a watchdog that cannot be told it (its shell dead, its death not yet read) leaves the walker unwatched: its group
-  // killed here, before the throw, so none outlives the run
-  try {
-    watchdog.add(child.pid);
-  } catch (error) {
-    killGroup(child.pid);
-    throw error;
-  }
-  const timed = AbortSignal.timeout(timeout * MS);
-  const ends = [io.signal, bound?.timed, timed];
-  const ending = AbortSignal.any(ends.filter((signal) => signal !== undefined));
-  const kill = (): void => {
-    killGroup(child.pid);
-  };
-  ending.addEventListener('abort', kill, { once: true });
-  // each stream's tail kept as it is read, stdout's as much as the walker keeps, stderr's WINDOW: the answer is sought there alone
-  const [stdout, stderr] = [{ tail: '' }, { tail: '' }];
-  const cut = new AbortController();
-  const reading = Promise.all([
-    follow(child.stdout, stdout, { cut: cut.signal, size: walker.kept }),
-    follow(child.stderr, stderr, { cut: cut.signal, size: WINDOW }),
-  ]);
-  const code = await child.exited;
-  // what it left behind, a tool's background job holding its pipes, dies with it; then the group is the watchdog's no
-  // more. A descendant that left the group outlives it, its pipes read no longer than PIPES_MS, so neither the walk, its
-  // timeout nor a stop waits on it
-  killGroup(child.pid);
-  watchdog.delete(child.pid);
-  await readOut(reading, cut);
-  ending.removeEventListener('abort', kill);
-  if (child.signalCode !== null) {
-    return killedOf(child.signalCode, { stderr: stderr.tail, timed }, context);
-  }
-  const read =
-    code === 0
-      ? walker.read(stdout.tail)
-      : exitedOf(code, { stderr: stderr.tail, stdout: stdout.tail }, walker);
-  const rungs = focus === undefined ? unit.rungs : [focus];
-  return 'error' in read ? read : answerOf(read.text, unit.unit, rungs);
-};
 
 if (process.env.NODE_ENV === 'test') {
-  const { expect, test } = await import('bun:test');
+  const { expect, jest, spyOn, test } = await import('bun:test');
   const CASES = 500;
   const LONGEST = 12;
   const MOST_FINDINGS = 3;
@@ -538,6 +500,70 @@ if (process.env.NODE_ENV === 'test') {
     );
     expect(found).toEqual(answers);
   });
+  test('an answer cut off inside a string is scanned once to its end, whatever quotes the string escapes, and is no answer', () => {
+    const tail = String.raw`"code \"x\" {`;
+    const tails = [tail, `${tail}\\`];
+    const cut = tails.map((rest) => `{"a": ${rest}`);
+    expect(cut.map((text) => text.match(TOKEN))).toEqual(tails.map((rest) => ['{', '"a"', rest]));
+    const shape = answerShapeOf('a', ['file']);
+    expect(cut.map((text) => lastObject(text, shape))).toEqual([undefined, undefined]);
+  });
+  test('of several answers the newest is taken, and of several objects none of them one, the newest', () => {
+    const shape = answerShapeOf('a', ['file']);
+    const answered = ['w1', 'w2'].map((what) => ({
+      findings: [{ proposal: 'p', rung: 'file', what, why: 'y' }],
+      unit: 'a',
+    }));
+    const said = answered.map((answer) => JSON.stringify(answer)).join('\n');
+    expect(lastObject(said, shape)).toEqual(answered[1]);
+    expect(lastObject('{"draft": 1} {"draft": 2}', shape)).toEqual({ draft: 2 });
+  });
+  test("a walker's stream is kept whole across its chunks, a character split between two included", async () => {
+    const [bytes, box] = [Buffer.from('aéb'), { tail: '' }];
+    const chunks = new ReadableStream<Uint8Array>({
+      start: (controller): void => {
+        controller.enqueue(bytes.subarray(0, 2));
+        controller.enqueue(bytes.subarray(2));
+        controller.close();
+      },
+    });
+    await follow(chunks, box, { size: bytes.length });
+    expect(box.tail).toBe('aéb');
+  });
+  test("a walker's stream in a trickle holds twice what is kept at most, and ends as its last characters", async () => {
+    const [box, lengths] = [{ tail: '' }, new Set<number>()];
+    const onText = (): void => {
+      lengths.add(box.tail.length);
+    };
+    const digits = new Blob(['0123456789']);
+    const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>({
+      transform: (chunk, controller): void => {
+        for (const at of chunk.keys()) {
+          controller.enqueue(chunk.subarray(at, at + 1));
+        }
+      },
+    });
+    const fed = digits.stream().pipeTo(writable);
+    await Promise.all([fed, follow(readable, box, { onText, size: 2 })]);
+    // told of the character past twice as it is cut
+    expect([box.tail, Math.max(...lengths)]).toEqual(['89', 2 * 2 + 1]);
+  });
+  const CHARS = 65_536;
+  const STARTS = 512;
+  test("the answer is sought in the last 64 KiB and among the last 512 object starts there, and a failure tells the walker's last 400 characters, or that it answered nothing", () => {
+    const answer = '{"findings": [], "unit": "a"}';
+    const shape = answerShapeOf('a', ['file']);
+    const isFoundIn = (stdout: string): boolean => is(lastObject(stdout, shape), shape);
+    const found = [answer.padEnd(CHARS), answer + '{"d": 1}'.repeat(STARTS - 1)];
+    const missed = [answer.padEnd(CHARS + 1), answer + '{"d": 1}'.repeat(STARTS)];
+    expect(found.map((stdout) => isFoundIn(stdout))).toEqual([true, true]);
+    expect(missed.map((stdout) => isFoundIn(stdout))).toEqual([false, false]);
+    expect(answerOf(' \n', 'a', ['file'])).toEqual({
+      error: 'the walker answered nothing: its output cap or its context may be spent',
+    });
+    const failed = answerOf(`y${'x'.repeat(STARTS)}`, 'a', ['file']);
+    expect(JSON.stringify(failed)).toMatch(/\): …x{399}"\}$/u);
+  });
   test("a walker's stream that fails uncut is the walk's error, never read as its end", async () => {
     const failing = new ReadableStream<Uint8Array>({
       start: (controller): void => {
@@ -550,25 +576,135 @@ if (process.env.NODE_ENV === 'test') {
     ]);
     expect(read).toMatchObject({ reason: new Error('EIO'), status: 'rejected' });
   });
+  // a finding whose line in a brief is `length` characters
+  const linedOf = (length: number): Finding => {
+    const bare = { proposal: '', rung: 'file', what: '', why: '' };
+    return { ...bare, proposal: 'x'.repeat(length - earlierLineOf(bare).length) };
+  };
+  test("an earlier finding past its line of 1,024 is told with its verdict and its reason, itself cut past 512, a duplicate's link first in it: its text is cut, and shown as cut", () => {
+    expect(earlierLineOf(linedOf(LINE_CHARS))).toMatch(/^.{1016}x \(open\)$/u);
+    const longer = linedOf(LINE_CHARS + 1);
+    expect(earlierLineOf(longer)).toMatch(/^- \[file\].{1008}… \(open\)$/u);
+    const linked = `duplicate of b.ts #2: ${'r'.repeat(REASON_CHARS)}`;
+    const reasons = ['', linked.slice(0, REASON_CHARS), linked];
+    const told = reasons.map((reason) => earlierLineOf({ ...longer, reason, verdict: 'reject' }));
+    expect(told.map(({ length }) => length)).toEqual(reasons.map(() => LINE_CHARS));
+    expect(told[0]).toMatch(/x… \(reject: \)$/u);
+    expect(told[1]).toMatch(/x… \(reject: duplicate of b\.ts #2: r{490}\)$/u);
+    expect(told[2]).toMatch(/x… \(reject: duplicate of b\.ts #2: r{489}…\)$/u);
+  });
+  test('a brief lists the earlier findings that fit to the character, a list of 16,384, the rest told by count', () => {
+    const whole = linedOf(LINE_CHARS);
+    // each line but the last with its newline
+    const rest = Array.from({ length: EARLIER_CHARS / LINE_CHARS - 1 }, () =>
+      linedOf(LINE_CHARS - 1),
+    );
+    expect(earlierListOf([whole, ...rest])).toHaveLength(EARLIER_CHARS);
+    const older = `- … 1 older cut (${LINE_CHARS} chars)\n- [file] `;
+    expect(earlierListOf([whole, whole, ...rest])).toStartWith(older);
+    // one character over
+    expect(earlierListOf([whole, whole, ...rest.slice(1)])).toStartWith(older);
+  });
+  test('a brief adds nothing for a unit with no earlier finding or marked file, and under a focus asks for that rung alone', () => {
+    const unit: Unit = { digest: '', kind: 'file', marked: [], rungs: ['line', 'file'], unit: 'a' };
+    const filledOf = (focus?: string): string =>
+      promptOf(unit, '{{earlier}}{{marked}}{{rungs}}', { earlier: [], focus });
+    expect(filledOf()).toBe('line | file');
+    expect(filledOf('file')).toEndWith(':\n\n- nonefile');
+  });
+  test("a killed group's pipes are read to their end, and cut a second on when it does not come", async () => {
+    const cut = new AbortController();
+    const reading = new Promise((resolve) => {
+      cut.signal.addEventListener('abort', resolve);
+    });
+    jest.useFakeTimers();
+    const over = readOut(reading, cut);
+    jest.advanceTimersByTime(PIPES_MS - 1);
+    expect(cut.signal.aborted).toBe(false);
+    jest.advanceTimersByTime(1);
+    expect(cut.signal.aborted).toBe(true);
+    jest.useRealTimers();
+    await over;
+  });
+  test('a brief names the first fifty marked files, the rest counted', () => {
+    const paths = Array.from({ length: MARKED_SHOWN + 1 }, (_unused, at) => `v${at}.ts`);
+    expect(markedOf(paths.slice(1))).toEndWith(`\n- v${MARKED_SHOWN}.ts`);
+    expect(markedOf(paths)).toEndWith('\n- … 1 more, each marked in .gitattributes');
+  });
+  test("a killed walk blames its oMLX's death before the timeout, and a failed one's blank stdout says nothing", () => {
+    const io = { env: {}, now: Date.now, skill: '', stderr: String, stdout: String };
+    const [died, timed] = [AbortSignal.abort(), AbortSignal.abort()];
+    const context = { died, io, timeout: 1, walker: WALKERS.pi };
+    expect(killedOf('SIGKILL', { stderr: 'why\n', timed }, context)).toEqual({
+      error: 'pi ended by SIGKILL (its oMLX died): why',
+    });
+    expect(exitedOf(1, { stderr: 'why\n', stdout: '\n' }, WALKERS.opus)).toEqual({
+      error: 'claude exited 1: why',
+    });
+  });
   test('a watchdog let go refuses to be told a group, which it would never watch', async () => {
+    using spawned = spyOn(Bun, 'spawn');
     const watchdog = watchdogFor();
+    // of a group of its own, which a kill of the driver's never reaches; asked of it alone: `ps -ax -ww`, which reads every process's arguments, once hung 16 s on a busy machine ⁅measured 2026-12-24⁆
+    const pid: unknown = Reflect.get(new Object(spawned.mock.results[0]?.value), 'pid');
+    const ps = Bun.spawnSync(['/bin/ps', '-o', 'pgid=', '-p', String(pid)]);
+    expect(Number(ps.stdout.toString())).toBe(Number(pid));
     await watchdog[Symbol.asyncDispose]();
+    // its shell gone by then
+    expect(spawned.mock.results[0]?.value).toHaveProperty('exitCode', 0);
     expect(() => {
       watchdog.add(1);
-    }).toThrow("the run's watchdog is let go, yet told + 1");
+    }).toThrow(/^the run's watchdog is let go, yet told \+ 1$/u);
+  });
+  test("a watchdog gone before the driver's end of its pipe reads closed was let go, never lost", async () => {
+    const { spawn } = Bun;
+    using spawned = spyOn(Bun, 'spawn').mockImplementationOnce(() => {
+      const child = spawn(['/bin/sh', '-c', 'read -r _'], { stdin: 'pipe' });
+      const { exited, stdin } = child;
+      const end = async (): Promise<void> => {
+        await stdin.end();
+        await exited;
+      };
+      return Object.defineProperty(child, 'stdin', { value: { end } });
+    });
+    const watchdog = watchdogFor();
+    expect(spawned).toHaveBeenCalledTimes(1);
+    await watchdog[Symbol.asyncDispose]();
+    expect(watchdog.lost.aborted).toBe(false);
+  });
+  test('a watchdog whose shell ends by itself is lost, its exit code told', async () => {
+    const { spawn } = Bun;
+    using spawned = spyOn(Bun, 'spawn').mockImplementationOnce(() =>
+      spawn(['/bin/sh', '-c', 'exit 3'], { stdin: 'pipe' }),
+    );
+    await using watchdog = watchdogFor();
+    expect(spawned).toHaveBeenCalledTimes(1);
+    const why = await new Promise((resolve) => {
+      watchdog.lost.addEventListener('abort', () => {
+        resolve(watchdog.lost.reason);
+      });
+    });
+    expect(why).toContain(' died mid-run (exit 3): stopped,');
   });
 }
 
 export {
+  type Asked,
   LEVELS,
   type Level,
   WALKERS,
   WALKER_NAMES,
+  WINDOW,
+  type Walked,
+  type Watchdog,
+  allowedOf,
+  answerOf,
+  exitedOf,
   follow,
   killGroup,
+  killedOf,
+  promptOf,
   readOut,
   tryParse,
-  type Watchdog,
-  walkOne,
   watchdogFor,
 };

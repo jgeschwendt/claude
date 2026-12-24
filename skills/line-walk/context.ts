@@ -21,7 +21,7 @@ what a run is given by its process: the environment its children inherit (PATH f
 clock (epoch ms: --until counts from its read at the run's start and is checked against it before each walk), the skill
 directory holding brief.md, lessons.md and SKILL.md, its two streams (stderr takes a message, its entry banners it),
 the signal that ends it (walk.ts's from SIGTERM, SIGINT and SIGHUP), and how --forever hears the disk: the OS's own
-watch (forever.ts) unless given, as only a test gives one
+watch (watched.ts) unless given, as only a test gives one
 */
 type Io = {
   env: Environment;

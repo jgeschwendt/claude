@@ -1,0 +1,9 @@
+diff --git a/skills/ab/run.ts b/skills/ab/run.ts
+--- a/skills/ab/run.ts
++++ b/skills/ab/run.ts
+@@ -317,4 +317,3 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
+             : (sh(['git', '-C', wt, 'add', '-N', '.']), sh(['git', '-C', wt, 'diff']).text);
+-        const isSuccess =
+-          !result.is_error && (await isPassing({ answer: result.result ?? '', name, task, wt }));
++        const isSuccess = await isPassing({ answer: result.result ?? '', name, task, wt });
+         const {

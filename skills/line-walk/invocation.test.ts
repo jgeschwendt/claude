@@ -5,6 +5,15 @@ import { expect, test } from 'bun:test';
 import { invocationOf } from './invocation';
 import { LEVELS, WALKERS, WALKER_NAMES } from './walker';
 
+test('--jobs defaults to the walker: opus 8, pi 2; an explicit --jobs wins', () => {
+  const OPUS = 8;
+  const PI = 2;
+  const GIVEN = 4;
+  const flags = [[], ['--walker', 'opus'], ['--walker', 'pi'], ['--walker', 'pi', '--jobs', '4']];
+  const parsed = flags.map((each) => invocationOf(['repo', ...each]));
+  expect(parsed).toMatchObject([OPUS, OPUS, PI, GIVEN].map((jobs) => ({ jobs })));
+});
+
 const SEED = 24_301;
 const CASES = 4000;
 const MAX_WORDS = 9;
@@ -33,6 +42,10 @@ const KEYS = ['jobs', 'passes', 'timeout'] as const;
 const IN_RANGE = ['1', '2', '10', '32', '33', '999999'];
 // --jobs' own ceiling, the walker processes a run holds at once
 const MAX_JOBS = 32;
+// a walk's passes, each child's seconds and --forever's walks, unless given
+const PASSES = 10;
+const TIMEOUT = 600;
+const WALKS = 1000;
 const OUT_OF_RANGE = ['0', '-1', '01', '1.5', '1e3', '1000000', ' 1', '', 'x'];
 // a finding's identity prefix as --verdict takes it after `<n>@`, and ones it refuses
 const SHA256_HEX = 64;
@@ -243,6 +256,38 @@ test('every argv parses to an invocation that renders back to itself in any orde
       .toArray()
       .toSorted((left, right) => left.localeCompare(right)),
   ).toEqual(['refused', 'report', 'until', 'verdict', 'walk']);
+});
+
+test("a walk takes the page's defaults, or what its flags name, a bad one told by its value; a unit --report quoted is read back, any other word taken as is", () => {
+  const defaults = { passes: PASSES, rewalkOpen: false, thinking: {}, timeout: TIMEOUT };
+  expect(invocationOf(['repo'])).toMatchObject(defaults);
+  const pi = ['repo', '--walker=pi', '--forever'];
+  expect(invocationOf(pi)).toMatchObject({ forever: { walks: WALKS }, thinking: {} });
+  const flags = ['--until=01:02', '--walks=2', '--breadth=low', '--depth=high'];
+  expect(invocationOf([...pi, ...flags])).toMatchObject({
+    forever: { until: { hour: 1, minute: 2 }, walks: 2 },
+    thinking: { breadth: 'low', depth: 'high' },
+  });
+  for (const [refused, reason] of [
+    [['repo', '--depth=low'], '--depth is the deepening --forever runs; give it with --forever'],
+    [[...pi, '--depth=wat'], `--breadth and --depth take ${LEVELS.join(', ')}, not wat`],
+    [[...pi, '--until=101:02'], '--until takes a local time HH:MM, not 101:02'],
+    [[...pi, '--until=01:022'], '--until takes a local time HH:MM, not 01:022'],
+    [['repo', '--report', '--verdict'], '--report and --verdict stand alone'],
+    [['repo', '--report', '--jobs=1'], '--report and --verdict stand alone'],
+  ] as const) {
+    expect(invocationOf(refused)).toBe(reason);
+  }
+  for (const [word, unit] of [
+    [String.raw`"a\nb"`, 'a\nb'],
+    [' "a"', ' "a"'],
+    ['"a', '"a'],
+    ['7', '7'],
+  ] as const) {
+    expect(invocationOf(['repo', '--verdict', word, '1@abcd', 'accept', 'r'])).toMatchObject({
+      unit,
+    });
+  }
 });
 
 test("a count from 1 to 999999, --jobs to 32, parses to its number in any of its places, a verdict's beside a 4 to 64 hex identity prefix; any other is refused", () => {

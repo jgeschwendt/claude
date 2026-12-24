@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ab — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="ab">
+
+<header class="appbar">
+  <h1 class="appbar-title">ab <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /ab &lt;the change&gt;</p>
+  <p class="lead docs-lead">Runs the same tasks with and without one Claude Code config change, and passes or fails it by
+    a rule fixed before the first run. For a choice no batch of tasks can measure, a design or a library, use
+    <a href="https://github.com/jgeschwendt/claude/blob/main/workflows/gigadecide.js">/gigadecide</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#parts">parts</a>
+    <a class="pill" href="#measure">measure</a>
+    <a class="pill" href="#refusals">refusals</a>
+    <a class="pill" href="#limits">limits</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">The agent writes the spec and explains the result, by
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/SKILL.md">SKILL.md</a>; everything between is
+      the runner's, one command: <code>ab.ts &lt;spec.json&gt; &lt;out&gt;</code>.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 6">
+      <li class="fig-box"><span class="fig-when">① spec</span><code>spec.json</code><span class="fig-does">arm A is today, arm B is today plus the change; tasks with their checks, and the pass rule</span><span class="fig-leaves">the question</span></li>
+      <li class="fig-box"><span class="fig-when">② load</span><code>run-loaded</code><span class="fig-does">the runner starts itself again under a declared load of at most 30 minutes</span><span class="fig-leaves">exit 75: nothing ran</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">③ pin</span><code>out/spec.json</code><span class="fig-does">the spec is copied before any run; a later run with a different one is refused</span><span class="fig-leaves">a rule set before data</span></li>
+      <li class="fig-box"><span class="fig-when">④ preflight</span><code>probe-A, probe-B</code><span class="fig-does">the marker must show under B alone, and each edit check must fail on unedited code</span><span class="fig-leaves">or no batch</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ runs</span><code>claude -p</code><span class="fig-does">tasks × arms × repeats, each in its own session, a task on a repo in its own worktree</span><span class="fig-leaves">one row a run</span></li>
+      <li class="fig-box"><span class="fig-when">⑥ verdict</span><code>summary.md</code><span class="fig-does">B's means against A's, under the pinned rule</span><span class="fig-leaves">PASS, FAIL or INCOMPLETE</span></li>
+    </ol>
+    <figcaption>One batch. The same command on the same output directory resumes it: preflight runs again, finished runs
+      do not.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="parts" data-component="parts">
+  <header>
+    <h2 class="h2">Parts</h2>
+    <p class="docs-note">The effects are in one file; the shapes and the arithmetic are pure.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>file</th><th>owns</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/ab.ts"><code>ab.ts</code></a></td>
+        <td>the entry: hands the arguments, the environment and the two streams to <code>run</code></td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/fake.ts"><code>fake.ts</code></a></td>
+        <td>the <code>claude</code> stand-in the tests put on <code>PATH</code>, so the whole runner is tested end to end
+        and spends no tokens</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/rows.ts"><code>rows.ts</code></a></td>
+        <td>the shapes: the spec, <code>claude</code>'s result, a transcript line, a row; the <code>claude -p</code>
+        command line; the tool counts</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/run.ts"><code>run.ts</code></a></td>
+        <td>every effect: the pin, the worktrees, the child processes, the checks, the concurrency cap, the files
+        written</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/summary.ts"><code>summary.ts</code></a></td>
+        <td>the table, B against A, and the verdict</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><a href="https://github.com/jgeschwendt/claude/tree/main/skills/ab/examples/bones">examples/bones</a> is a real spec,
+    three questions and three edits. It needs a <code>bones</code> command and names repos by absolute path: a model to
+    copy, not a batch to rerun anywhere.</p>
+</section>
+
+<section class="docs-section" id="measure" data-component="measure">
+  <header>
+    <h2 class="h2">Measure</h2>
+    <p class="docs-note">The unit is the whole task, because a saving on one step can be spent on the next.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>total tokens per task</strong> — input, cache creation, cache read and output summed, with success beside
+      it. A hook that shortened file reads cost +49.5 % total tokens per task at the same 12/12 success: the model came
+      back for what was cut ⁅measured 2026-12-14 · bones A/B, 24 runs⁆.</li>
+    <li><strong>two rules</strong> — <code>tokens</code>: B cuts the mean total by at least <code>cut</code> and succeeds
+      at least as often. <code>quality</code>: B succeeds more often, its mean total at most <code>rise</code>
+      higher.</li>
+    <li><strong>checks outside the model</strong> — a <code>jq</code> expression on the answer, or a command that exits 0,
+      run by the runner. No model grades another.</li>
+    <li><strong>a failed check is a result</strong> — the run keeps its row and counts against its arm. A run that timed
+      out or printed nothing has no row: the verdict is INCOMPLETE until a rerun fills it.</li>
+    <li><strong>no tools means no MCP</strong> — a task or probe with an empty tool list also drops the MCP servers, whose
+      schemas otherwise load up front: 354k tokens a call against 15k ⁅measured 2026-12-15 · one haiku "hi" per flag
+      set⁆.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="refusals" data-component="refusals">
+  <header>
+    <h2 class="h2">Refusals</h2>
+    <p class="docs-note">Each stops a batch whose numbers would mean nothing. All exit <code>1</code>; the first two cost
+      no model call, preflight costs its two probes.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>caught at</th><th>refused</th><th>because</th></tr></thead>
+    <tbody>
+      <tr><td>reading the spec</td><td>an unknown key, or <code>minutes</code> over 30</td><td>a typo would run as a
+        default; <code>run-loaded</code> takes no longer load</td></tr>
+      <tr><td>before the runs</td><td><code>--safe-mode</code> on an arm, no probe on B, or a spec that differs from the
+        pinned one</td><td>safe mode drops the hooks under test; an unproven change measures nothing; a rule edited after
+        data is no rule</td></tr>
+      <tr><td>preflight</td><td>the marker shows under A or is missing under B, an edit check (a command, on a task
+        with a repo) passes on unedited code, or its worktree cannot be made</td><td>the arms do not differ, or the check cannot tell done from not done</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="limits" data-component="limits">
+  <header>
+    <h2 class="h2">Limits</h2>
+    <p class="docs-note">What the verdict does not say.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>means, not significance</strong> — the runner compares two means. Whether the gap clears the noise between
+      repeats is the agent's reading; a marginal PASS goes to the owner.</li>
+    <li><strong>not isolated</strong> — both arms run on the owner's full config, whose permissions let through tools the
+      task did not list. The <code>stray</code> column counts them.</li>
+    <li><strong>committed code only</strong> — a worktree is made at <code>HEAD</code>, so uncommitted work in the repo is
+      not what is tested.</li>
+    <li><strong>bounded</strong> — four runs at once and 600 s a run, unless the spec sets <code>concurrency</code> or
+      <code>timeout</code>.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/ab">source · skills/ab</a>
+</nav>
+
+</main>
+</body>
+</html>

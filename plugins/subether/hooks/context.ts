@@ -66,7 +66,20 @@ const seed = async (
 };
 
 /**
-Seeds once per session id on a prompt that carries an ask (`ASK`), a meta prompt skipped; any other prompt passes and leaves the slot for the next: the stdout within the cap, else its head to the last line break and the cut named. A lost seed (a non-zero exit, a run that cannot start or is killed at `TIMEOUT`) is never silent: one log
+`text` within the cap, else its head to the last line break and the cut named, and logged
+*/
+const capped = ($: EngineInterface, text: string): string => {
+  if (text.length <= CAP) {
+    return text;
+  }
+  const reason = `context cap: sandman recall printed ${text.length} chars, cap ${CAP}`;
+  // chunk 4 · a guard mark: `sandman mark` on `{"kind":"guard","rationale":<reason>,…}`
+  $.ui.log(reason);
+  return `${text.slice(0, text.lastIndexOf('\n', CAP) + 1 || CAP)}… [${reason}]`;
+};
+
+/**
+Seeds once per session id on a prompt that carries an ask (`ASK`), a meta prompt skipped; any other prompt passes and leaves the slot for the next: the stdout, `capped`. A lost seed (a non-zero exit, a run that cannot start or is killed at `TIMEOUT`) is never silent: one log
 line, a `guard` line in sandman's ledger, a note in the seed's place naming the error and the pull, and its error
 recorded; nothing printed attaches nothing
 */
@@ -84,16 +97,7 @@ const context: Hook<'prompt.submit'> = async ($, e, next) => {
     await mark($, 'sandman recall', `seed lost: ${String(error)}`);
     return { error: String(error), stdout: '' };
   });
-  const text = stdout.trim();
-  const reason = `context cap: sandman recall printed ${text.length} chars, cap ${CAP}`;
-  const isCut = text.length > CAP;
-  const kept = isCut
-    ? `${text.slice(0, text.lastIndexOf('\n', CAP) + 1 || CAP)}… [${reason}]`
-    : text;
-  if (isCut) {
-    // chunk 4 · a guard mark: `sandman mark` on `{"kind":"guard","rationale":<reason>,…}`
-    $.ui.log(reason);
-  }
+  const kept = capped($, stdout.trim());
   const at = await $.clock.now();
   await update($, recalls, (was) => [
     ...was,

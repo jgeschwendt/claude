@@ -1,8 +1,9 @@
 #!/usr/bin/env bun
-// The chart data gate: docs/data/hooks.json, the hook graph's data, against the source it describes — every `on(` call
+// The docs gate: every page beside a mod's or skill's source listed on docs/index.html, the
+// cover; the render sites on subether's page, the engine's own list; subether's docs/data/hooks.json, the hook graph's data, against the source it describes — every `on(` call
 // in register.tsx (event, matcher, function, file, catch shape), every atom in types/index.d.ts, every read and write a
 // listed atom, every function exported by its file; call.json a well-formed state machine, its owners a fixed set and
-// each write one of its hook's effects; line-walk.html's ladder tables, cell for cell, SKILL.md's. Regexes over the source text; each mismatch is one line, exit 1.
+// each write one of its hook's effects; line-walk's page's ladder tables, cell for cell, SKILL.md's. Regexes over the source text; each mismatch is one line, exit 1.
 import { boolean, float, list, nullable, optional, parse, string, unknown } from 'verax';
 import { loose } from '#loose';
 
@@ -46,8 +47,9 @@ const machineShape = loose('call.json', {
   transitions: list(transitionShape),
 });
 
-const data = parse(await Bun.file('docs/data/hooks.json').json(), dataShape);
-const machine = parse(await Bun.file('docs/data/call.json').json(), machineShape);
+const DATA = 'plugins/subether/docs/data';
+const data = parse(await Bun.file(`${DATA}/hooks.json`).json(), dataShape);
+const machine = parse(await Bun.file(`${DATA}/call.json`).json(), machineShape);
 const [register, types] = await Promise.all([
   Bun.file(`${HOOKS}/register.tsx`).text(),
   Bun.file('plugins/subether/types/index.d.ts').text(),
@@ -173,11 +175,11 @@ const effectsOf = new Map(
 );
 
 /**
-line-walk.html's ladder tables, row by row, against SKILL.md's, the one source its figure and the driver read
+line-walk's page's ladder tables, row by row, against SKILL.md's, the one source its figure and the driver read
 */
 const [skill, page] = await Promise.all([
   Bun.file('skills/line-walk/SKILL.md').text(),
-  Bun.file('docs/line-walk.html').text(),
+  Bun.file('skills/line-walk/docs/index.html').text(),
 ]);
 const { ladder = '' } = /^## The ladder\n(?<ladder>[^]*?)^## /mu.exec(skill)?.groups ?? {};
 const skillRows = ladder
@@ -204,9 +206,47 @@ const pageRows = section
 const ladderErrors =
   JSON.stringify(skillRows) === JSON.stringify(pageRows) && skillRows.length > 0
     ? []
-    : ["docs/line-walk.html's ladder tables differ from skills/line-walk/SKILL.md's"];
+    : ["skills/line-walk/docs/index.html's ladder tables differ from its SKILL.md's"];
+
+/**
+each page beside its source, listed on the cover at the address scripts/pages.ts serves it
+*/
+const cover = await Bun.file('docs/index.html').text();
+const colocated = new Bun.Glob('{plugins,skills}/*/docs/index.html');
+const names = [...colocated.scanSync('.')]
+  .map((path) => path.replace(/\/docs\/index\.html$/u, ''))
+  .toSorted((one, other) => one.localeCompare(other));
+
+/**
+the render sites subether's page draws, against the engine's types where a session has written them (not in CI)
+*/
+const engine = Bun.file('plugins/subether/.claude-plugin/types/claude-code/index.d.ts');
+const engineTypes = (await engine.exists()) ? await engine.text() : undefined;
+const subetherPage = await Bun.file('plugins/subether/docs/index.html').text();
+const { screen = '' } =
+  /<section[^>]*id="screen"[^>]*>(?<screen>[^]*?)<\/section>/u.exec(subetherPage)?.groups ?? {};
+const { union = '' } =
+  /type RenderComponent = (?<union>[^;]*);/u.exec(engineTypes ?? '')?.groups ?? {};
+const drawn = new Set(
+  screen
+    .matchAll(/<code>(?<site>[A-Z]\w+)<\/code>/gu)
+    .map(({ groups: { site = '' } = {} }) => site),
+);
+const sites = new Set(
+  union.matchAll(/'(?<site>\w+)'/gu).map(({ groups: { site = '' } = {} }) => site),
+);
+const siteErrors =
+  engineTypes === undefined || (sites.size > 0 && sites.symmetricDifference(drawn).size === 0)
+    ? []
+    : [
+        `subether's page and the engine's types differ on render sites: ${[...sites.symmetricDifference(drawn)].join(', ')}`,
+      ];
 
 const errors = [
+  ...siteErrors,
+  ...names
+    .filter((name) => !cover.includes(`href="${name}/"`))
+    .map((name) => `docs/index.html does not list ${name}/`),
   ...ladderErrors,
   ...wired
     .filter((key) => !listed.includes(key))

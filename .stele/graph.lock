@@ -20,7 +20,7 @@
           "text": "link never overwrites — items link one by one into real ~/.claude/rules, skills and workflows directories (user files at the top); an item path that is a real file or directory or a foreign link is reported `drift` and left alone; only a missing item is linked, and only a link already into this checkout is re-pointed",
           "verified": {
             "digest": null,
-            "sha": "e9eaf34b46da16389e806e5854c7bfec72097242"
+            "sha": "30041381f7e2c5a7e748093e00fb2f7431533466"
           }
         }
       ],
@@ -59,7 +59,7 @@
       },
       "id": "docs",
       "kind": "container",
-      "purpose": "index.html, the harness design page; subether.html, the mod's; line-walk.html, the skill's; d3 charts: hook graph, atoms, call; ladder, budget, coverage; live data views: bifrost's /system/portals.",
+      "purpose": "index.html, the harness design and page list; each skill's and mod's page is beside its source; charts.js and figure.css, what they share; live data views: bifrost's /system/portals.",
       "source": "docs/AGENTS.md"
     }
   },

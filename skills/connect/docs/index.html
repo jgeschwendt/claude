@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>connect — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="connect">
+
+<header class="appbar">
+  <h1 class="appbar-title">connect <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /connect &lt;the brief&gt;</p>
+  <p class="lead docs-lead">A session without claude.ai connectors or artifacts hands the work to a one-off process that
+    has them, and takes back only the answer. A figure for a docs page needs neither: that is
+    <a href="/skills/artifacts/">/artifacts</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#workers">workers</a>
+    <a class="pill" href="#limits">limits</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">There is no program: the two commands and the rules for a brief are
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/connect/SKILL.md">SKILL.md</a>'s.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 5">
+      <li class="fig-box"><span class="fig-when">① the ask</span><code>/connect</code><span class="fig-does">a read goes ahead; a send, a deploy, a share or a deletion is put to the owner as the exact action</span><span class="fig-leaves">no word: nothing is sent</span></li>
+      <li class="fig-box"><span class="fig-when">② the brief</span><code>"&lt;brief&gt;"</code><span class="fig-does">all the worker will know: what to do, and what to return</span><span class="fig-leaves">one argument</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">③ the worker</span><code>env -u … claude -p</code><span class="fig-does">a new process, in the background, without the variable that hides the tools</span><span class="fig-leaves">the work, done in the service</span></li>
+      <li class="fig-box"><span class="fig-when">④ the result</span><code>jq -r .result</code><span class="fig-does">keeps the worker's last message and drops the rest of its output</span><span class="fig-leaves">the answer, the ids touched</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ the report</span><code>what it did</code><span class="fig-does">told from the result, not from the brief</span><span class="fig-leaves">the owner's answer</span></li>
+    </ol>
+    <figcaption>One errand. Only ② goes in and only ④ comes back: tool names, schemas and mail bodies stay in the worker.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="workers" data-component="workers">
+  <header>
+    <h2 class="h2">Workers</h2>
+    <p class="docs-note">Both sets of tools are off by default in mise's global <code>[env]</code>, because every session
+      would pay for them and few use them.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>worker</th><th>off by default</th><th>the worker starts with</th><th>what staying off saves</th></tr></thead>
+    <tbody>
+      <tr><td>artifacts</td><td><code>CLAUDE_CODE_DISABLE_ARTIFACT=1</code></td><td>that unset, and
+        <code>CLAUDE_CODE_ARTIFACT=1</code>, since a headless run has no artifacts without it</td><td>7.0k tokens of
+        every interactive request ⁅measured 2026-12-20⁆</td></tr>
+      <tr><td>connectors</td><td><code>ENABLE_CLAUDEAI_MCP_SERVERS=false</code></td><td>that unset, and
+        <code>MCP_CONNECTION_NONBLOCKING=0</code>, so it waits for the connectors before it begins</td><td>391 tool names, 17 KB, in every session
+        ⁅measured 2026-12-15⁆</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="stack claims" role="list">
+    <li><strong>a process, not a subagent</strong> — an Agent-tool subagent inherits the session's environment and cannot
+      get the tools back; only a new process can start without the variable.</li>
+    <li><strong>a variable, not a setting</strong> — <code>disableClaudeAiConnectors</code> set to <code>true</code> at any
+      scope beats a spawn's own <code>false</code>, so no worker could undo it.</li>
+    <li><strong>two workers</strong> — each command lifts one variable and inherits the other, so an errand that reads
+      mail and publishes a page is two briefs.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="limits" data-component="limits">
+  <header>
+    <h2 class="h2">Limits</h2>
+    <p class="docs-note">The worker is trusted with a service and seen only through its last message.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>no memory</strong> — each worker starts from its brief alone; a follow-up is a new worker with a new
+      brief.</li>
+    <li><strong>no gate on a write</strong> — asking the owner first is the skill's rule; nothing in the command
+      enforces it.</li>
+    <li><strong>no exit code</strong> — the pipe reports <code>jq</code>'s, not the worker's: an empty line or
+      <code>null</code> is a failed worker, not an empty answer.</li>
+    <li><strong>Slack signs its messages</strong> — the connector adds a "Sent using Claude" line that cannot be dropped,
+      so the owner hears of it before a send where attribution matters.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/connect">source · skills/connect</a>
+</nav>
+
+</main>
+</body>
+</html>

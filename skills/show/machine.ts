@@ -87,7 +87,7 @@ const px = (value: number): string => value.toFixed(1);
 const wide = (text: string, em: number): number => Math.ceil(text.length * em);
 
 /**
-what `run` returns, or the xstate error it threw as a `config` problem
+what `run` returns, or the error it threw, xstate's or `flat`'s, as a `config` problem
 */
 const tried = <T>(run: () => T): Outcome<T> => {
   try {
@@ -114,16 +114,18 @@ const configOf = ({ config, items = [], loop }: Spec): Record<string, unknown> =
   };
 
 /**
-the first state of a nested, parallel or history kind, described as a problem
+`machine` itself; throws on the first state of a nested, parallel or history kind, as xstate does on a bad config
 */
-const nestedProblem = (machine: Machine): string | undefined => {
+const flat = (machine: Machine): Machine => {
   const nested = Object.values(machine.root.states).find(
     (node) => node.type !== 'atomic' && node.type !== 'final',
   );
-  return (
-    nested &&
-    `config: state "${nested.key}" is ${nested.type}; nested, parallel and history states are not drawn, so flatten the machine`
-  );
+  if (nested) {
+    throw new Error(
+      `state "${nested.key}" is ${nested.type}; nested, parallel and history states are not drawn, so flatten the machine`,
+    );
+  }
+  return machine;
 };
 
 /**
@@ -296,15 +298,10 @@ const draw = ({ machine, ...rest }: MachineProps): Drawn => {
   const spec: Spec = Array.isArray(machine)
     ? { ...rest, items: machine }
     : { ...rest, config: machine };
-  const made = tried(() => build(configOf(spec)));
-  if (!('value' in made)) {
-    return made;
-  }
-  const nested = nestedProblem(made.value);
-  if (nested !== undefined) {
-    return { problem: nested };
-  }
-  const found = tried(() => inspect(spec, made.value));
+  const found = tried(() => {
+    const made = build(configOf(spec));
+    return inspect(spec, flat(made));
+  });
   if (!('value' in found)) {
     return found;
   }

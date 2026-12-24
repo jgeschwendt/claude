@@ -9,11 +9,13 @@ import { FILES_AT_ONCE, pooled } from './pool';
 import { sweep } from './sweep';
 
 const VERDICTS = ['accept', 'reject'] as const;
-const verdictShape = enums('Verdict', VERDICTS);
+const verdictShape = enums(VERDICTS);
 // a duplicate's original: its unit and identity (identityOf), the root of any chain, its verdict and reason copied
-const originalShape = object('Original', { identity: string(), unit: string() });
-const findingShape = object('Finding', {
+const originalShape = object({ identity: string(), unit: string() });
+const findingShape = object({
   duplicateOf: optional(originalShape),
+  // the ledger's write count when it was judged, its verdict's age: none in one judged before it was kept, whose record's count stands in
+  judged: optional(int()),
   line: optional(int()),
   proposal: string(),
   reason: optional(string()),
@@ -21,10 +23,11 @@ const findingShape = object('Finding', {
   verdict: optional(verdictShape),
   what: string(),
   why: string(),
-  // in history alone: the write count of the walk that proposed it, its age there; none before it was kept, the oldest
+  // in history alone: the write count of the record it was judged in, its age there; none before it was kept, the oldest
   written: optional(int()),
 });
-const recordShape = object('Record', {
+const rungsShape = list(string());
+const recordShape = object({
   digest: string(),
   error: optional(string()),
   findings: list(findingShape),
@@ -32,6 +35,8 @@ const recordShape = object('Record', {
   focus: optional(string()),
   // the plain record's, or a deepening's whose plain record is gone: the unit's judged findings carried from its records' earlier digests, so a re-walk is briefed with them; none before history began, read as empty
   history: optional(list(findingShape)),
+  // the rungs the plain walk was asked, so one the ladder gains since stales it (pass.ts); none in a deepening's, nor in one from before they were kept, which reads as asked them all
+  rungs: optional(rungsShape),
   unit: string(),
   // the ledger's write count when it was walked, its age: none before the count began, the oldest
   written: optional(int()),
@@ -47,24 +52,17 @@ const sha256 = (data: string | Uint8Array): string => {
   const hasher = new Bun.CryptoHasher('sha256');
   return hasher.update(data).digest('hex');
 };
+// a verdict's age, the higher the newer
+const ageOf = ({ judged, written }: Finding): number => judged ?? written ?? 0;
 // a finding's identity: the sha256 of what its walker proposed, which no verdict or renumbering changes
 const identityOf = ({ line, proposal, rung, what }: Finding): string =>
   sha256(JSON.stringify([rung, line, what, proposal]));
 /**
-`findings` each once by identity and verdict, the first of equals kept in place
+the unit's findings judged across its `records`, by identity: one judged twice, in two records or carried and judged
+again, holds its newest verdict alone. The oldest verdict first, by the write count it was judged at, else its walk's,
+equal ones in the order given: what each record carries, then its own
 */
-const distinct = (findings: readonly Finding[]): Finding[] =>
-  Map.groupBy(findings, (finding) =>
-    JSON.stringify([identityOf(finding), finding.verdict, finding.reason]),
-  )
-    .values()
-    .flatMap((equals) => equals.slice(0, 1))
-    .toArray();
-/**
-a unit's judged history across its `records`: what each carries, then its own judged findings, the oldest walk's
-first by its write count, equal ones in the order given, each once where it is newest, the newest HISTORY
-*/
-const historyOf = (records: readonly UnitRecord[]): Finding[] => {
+const judgedOf = (records: readonly UnitRecord[]): ReadonlyMap<string, Finding> => {
   const judged = records
     .flatMap(({ findings, history = [], written }) => [
       ...history,
@@ -73,8 +71,32 @@ const historyOf = (records: readonly UnitRecord[]): Finding[] => {
         (finding) => ({ ...finding, written }),
       ),
     ])
-    .toSorted((left, right) => (left.written ?? 0) - (right.written ?? 0));
-  return distinct(judged.toReversed()).slice(0, HISTORY).toReversed();
+    .toSorted((left, right) => ageOf(left) - ageOf(right));
+  const newest = new Map<string, Finding>();
+  for (const finding of judged) {
+    const identity = identityOf(finding);
+    // taken out first, so it stands where its newest verdict does
+    newest.delete(identity);
+    newest.set(identity, finding);
+  }
+  return newest;
+};
+/**
+a unit's judged history across its `records` (judgedOf), the newest HISTORY
+*/
+const historyOf = (records: readonly UnitRecord[]): Finding[] =>
+  judgedOf(records).values().toArray().slice(-HISTORY);
+/**
+the highest write count `records` hold, a walk's or a verdict's: the next one counts on from it
+*/
+const writesOf = (records: readonly UnitRecord[]): number => {
+  const highest = { count: 0 };
+  // record by record: a wide ledger's counts spread into one call would overflow its arguments
+  for (const { findings, history = [], written = 0 } of records) {
+    const verdicts = [findings, history].flat().map(({ judged = 0 }) => judged);
+    highest.count = Math.max(highest.count, written, ...verdicts);
+  }
+  return highest.count;
 };
 
 /**
@@ -84,7 +106,7 @@ const answerShapeOf = (
   unit: string,
   rungs: readonly string[],
 ): Schema<{ findings: Finding[]; unit: string }> => {
-  const proposalShape = object('Proposal', {
+  const proposalShape = object({
     line: optional(int()),
     proposal: string(),
     rung: enums('Rung', rungs),
@@ -192,14 +214,9 @@ const forgetOpen = async (
   if (stored === undefined || isJudged(stored)) {
     return 0;
   }
-  await fs.rm(recordPath(state, unit, focus), { force: true });
+  await fs.rm(recordPath(state, unit, focus));
   return stored.findings.length;
 };
-/**
-the highest write count among `records`, 0 for none
-*/
-const latestOf = (records: readonly UnitRecord[]): number =>
-  Math.max(0, ...records.map(({ written = 0 }) => written));
 /**
 `body` run under `unit`'s claim (claim.ts), let go after whether it resolved or threw; undefined, `body` never run,
 while a live process holds it
@@ -217,13 +234,12 @@ export {
   all,
   answerShapeOf,
   claimed,
-  distinct,
   type Finding,
   forgetOpen,
   historyOf,
   identityOf,
   isJudged,
-  latestOf,
+  judgedOf,
   ledgerOf,
   load,
   readListed,
@@ -233,4 +249,5 @@ export {
   type UnitRecord,
   type VerdictWord,
   verdictShape,
+  writesOf,
 };

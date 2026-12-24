@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>show — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="show">
+
+<header class="appbar">
+  <h1 class="appbar-title">show <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /show</p>
+  <p class="lead docs-lead">An agent puts a decision, findings or a table in front of the owner as a live page, and the
+    two talk through it question by question until each is settled. An answer that fits in a line stays in the terminal;
+    a figure for a docs page is <a href="/skills/artifacts/">/artifacts</a>'s.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#turns">turns</a>
+    <a class="pill" href="#catalog">catalog</a>
+    <a class="pill" href="#parts">parts</a>
+    <a class="pill" href="#state">state</a>
+    <a class="pill" href="#daemon">daemon</a>
+    <a class="pill" href="#refusals">refusals</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">How the agent runs the loop and writes a good plan is
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/SKILL.md">SKILL.md</a>'s; this page is what
+      happens underneath.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 6">
+      <li class="fig-box"><span class="fig-when">① open</span><code>show open</code><span class="fig-does">the daemon checks the plan, saves it and draws it; a browser tab opens only when none is showing it</span><span class="fig-leaves">the plan's url</span></li>
+      <li class="fig-box"><span class="fig-when">② the page</span><code>/&lt;slug&gt;</code><span class="fig-does">the owner picks, writes, asks, comments through hud or resolves, on any question at any time</span><span class="fig-leaves">one post, or one hud comment</span></li>
+      <li class="fig-box"><span class="fig-when">③ the record</span><code>answers.jsonl</code><span class="fig-does">the daemon checks the picks against the plan and appends one event</span><span class="fig-leaves">answer | comment | resolve</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">④ the wait</span><code>show wait</code><span class="fig-does">blocks in the background until there is an event past its cursor, marks the thread read, prints the event and exits, which wakes the agent</span><span class="fig-leaves">one JSON line</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ the answer</span><code>reply · status · update</code><span class="fig-does">the agent acts, then answers on the question; the open page changes with no reload</span><span class="fig-leaves">the question's next turn</span></li>
+      <li class="fig-box"><span class="fig-when">⑥ settled</span><code>resolve · close</code><span class="fig-does">a settled question folds away; a finished plan leaves the index and is moved aside</span><span class="fig-leaves">.closed/&lt;slug&gt;-&lt;ms&gt;</span></li>
+    </ol>
+    <figcaption>One plan, from open to close. ② to ⑤ repeat for as many rounds as a question takes, with the wait started
+      again after every event.</figcaption>
+  </figure>
+  <ul class="stack claims" role="list">
+    <li><strong>a question is a thread, not a ballot</strong> — a message is a full answer without a pick, every choice
+      stays on the page after it is answered, and the newest answer on a choice wins.</li>
+    <li><strong>one event, one exit</strong> — a background command wakes an agent by ending, so <code>wait</code> ends
+      on each event. Its cursor moves only once the event is in hand: a wait cut off by a restart asks again from the
+      same place.</li>
+    <li><strong>said once</strong> — a Send is posted to the daemon and also written on the question's hud thread. The
+      daemon expects that second copy and does not report it as a comment.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="turns" data-component="turns">
+  <header>
+    <h2 class="h2">Turns</h2>
+    <p class="docs-note">Every question waits on someone. The page groups questions by turn in this order, and
+      <code>show list</code> counts all but the resolved.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>turn</th><th>the question is there when</th><th>on the page</th></tr></thead>
+    <tbody>
+      <tr><td>the owner's</td><td>nobody has written yet, or the agent wrote last</td><td>first, a fresh reply on top</td></tr>
+      <tr><td>agent working</td><td>the agent's last reply carried <code>--working</code> and the owner has not written since</td><td>under its own heading</td></tr>
+      <tr><td>waiting on the agent</td><td>the owner wrote last</td><td>under its own heading</td></tr>
+      <tr><td>resolved</td><td>either side resolved it; the owner's next answer or comment reopens it</td><td>folded, with
+        the last answer beside its title</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="catalog" data-component="catalog">
+  <header>
+    <h2 class="h2">Catalog</h2>
+    <p class="docs-note">A plan is <code>[title, overview, questions]</code>, a question <code>[title, body]</code> under
+      its id, and every node inside them a part, <code>[kind, props]</code>.
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/catalog.tsx">catalog.tsx</a> holds the
+      contract and the bodies, <a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/part.tsx">part.tsx</a>
+      draws each kind with its own.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <colgroup><col style="width: 6.5rem" /></colgroup>
+    <thead><tr><th>kind</th><th>props</th><th>held to</th></tr></thead>
+    <tbody>
+      <tr><td><code>chart</code></td><td><code>kind</code> bar | split, <code>rows</code> [[label, value], …]</td><td>values of 0 or more</td></tr>
+      <tr><td><code>choice</code></td><td><code>id</code>, <code>options</code> keyed by value, <code>pick?</code> one | many</td><td>a question's body only, after its context; at most one lean ★ unless <code>pick</code> is many</td></tr>
+      <tr><td><code>code</code></td><td><code>code</code>, <code>lang?</code></td><td>a language shiki knows</td></tr>
+      <tr><td><code>compare</code></td><td><code>pair</code> [today, alternative], <code>lang?</code></td><td>a language shiki knows</td></tr>
+      <tr><td><code>figure</code></td><td><code>svg</code></td><td>not empty; the markup goes in raw, its author being the local agent</td></tr>
+      <tr><td><code>list</code></td><td><code>items</code> [text, …]</td><td>one item at least</td></tr>
+      <tr><td><code>machine</code></td><td><code>machine</code> an xstate config or a list of steps, <code>loop?</code>, <code>walk?</code></td><td>flat states only; <code>loop</code> only with steps; each event of the walk one its state takes</td></tr>
+      <tr><td><code>note</code></td><td><code>text</code></td><td>not empty</td></tr>
+      <tr><td><code>tabs</code></td><td><code>tabs</code> [[label, code, lang?], …]</td><td>two at least, labels distinct</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="stack claims" role="list">
+    <li><strong>titles</strong> — every kind takes <code>title?</code>; in the overview only a <code>note</code> may go
+      without one.</li>
+    <li><strong>one shape of question</strong> — context on top, the thread under it, then the choices and the message
+      box. A context after a choice is refused.</li>
+    <li><strong>checked before it is served</strong> — a bad plan comes back with every problem named by question and
+      field, as in <code>land.body[0] choice.options</code>, and nothing changes.</li>
+    <li><strong>drawn on the server</strong> — highlighting (shiki) and machines (xstate, dagre) never reach the browser
+      bundle. The plan on disk stays as the agent wrote it; the drawn markup is made again at every boot.</li>
+    <li><strong>its own specimen sheet</strong> — <code>/ui</code> shows every part of
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/example.json">example.json</a> beside its
+      source, then the states a question passes through. Its buttons record nothing; a hud comment on it reaches
+      <code>show wait ui</code>.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="parts" data-component="parts">
+  <header>
+    <h2 class="h2">Parts</h2>
+    <p class="docs-note">Four programs, each the only owner of what it holds.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>part</th><th>owns</th><th>speaks over</th></tr></thead>
+    <tbody>
+      <tr><td>the CLI<br /><a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/cli.ts">cli.ts</a></td>
+        <td>the agent's verbs, the wait's cursor, the launchd job</td>
+        <td>a unix socket, <code>show.sock</code>, one request a call</td></tr>
+      <tr><td>the daemon<br /><a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/server.tsx">server.tsx</a></td>
+        <td>plans, events and turns; renders each page</td>
+        <td>that socket, and a loopback port of its own that takes only what hud relays</td></tr>
+      <tr><td>hud<br /><a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/hud.ts">hud.ts</a> starts it</td>
+        <td>every thread, and the browser's way in</td>
+        <td><code>127.0.0.1:7469</code>, or <code>SHOW_PORT</code>; relays each page to the daemon</td></tr>
+      <tr><td>the page<br /><a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/client.tsx">client.tsx</a>,
+        <a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/page.tsx">page.tsx</a></td>
+        <td>unsent picks and words, nothing else</td>
+        <td>posts for a Send; show's WebSocket for the plan and its status; hud's <code>&lt;hud-link&gt;</code> element
+          for the threads</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="stack claims" role="list">
+    <li><strong>no browser streams</strong> — live changes ride WebSockets, hud's and show's. Chromium allows six
+      streams per host and port across every tab, so with an EventSource or a streamed fetch a seventh open plan would
+      hang; <a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/streams.test.ts">a test</a> fails on
+      either in the page's code.</li>
+    <li><strong>checked at each boundary</strong> — what one part reads of another's data is parsed against
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/show/shapes.ts">shapes.ts</a>, so a field that
+      changes shape fails where it enters.</li>
+    <li><strong>one voice for the agent</strong> — while the daemon is connected to hud, hud takes the agent's moves from
+      it alone.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="state" data-component="state">
+  <header>
+    <h2 class="h2">State</h2>
+    <p class="docs-note">Disk is the truth: the daemon's memory is what a boot reads back from
+      <code>${XDG_STATE_HOME:-~/.local/state}/show/</code>, a directory only its owner can open.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>file</th><th>holds</th><th>written by</th></tr></thead>
+    <tbody>
+      <tr><td><code>&lt;slug&gt;/answers.jsonl</code></td><td>the owner's events in order; an event's <code>n</code> is its place here</td><td>the daemon, appended</td></tr>
+      <tr><td><code>&lt;slug&gt;/cursor</code></td><td>how many of those events a wait has taken</td><td><code>show wait</code></td></tr>
+      <tr><td><code>&lt;slug&gt;/plan.json</code></td><td>the plan as the agent wrote it</td><td>the daemon, on <code>open</code> and <code>update</code></td></tr>
+      <tr><td><code>&lt;slug&gt;/status.json</code></td><td>the status lines, the session that opened the plan, the questions resolved and in work</td><td>the daemon</td></tr>
+      <tr><td><code>threads.json</code></td><td>every plan's threads</td><td>hud</td></tr>
+      <tr><td><code>.closed/</code></td><td>each closed plan's directory, whole</td><td>the daemon; nothing prunes it</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="stack claims" role="list">
+    <li><strong>whole or not at all</strong> — the plan and its status are written beside, then renamed over; a boot
+      clears what a kill left half written.</li>
+    <li><strong>an old plan never stops a boot</strong> — one the current contract refuses stays on disk, unserved, with a
+      <code>skip</code> line in the log.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="daemon" data-component="daemon">
+  <header>
+    <h2 class="h2">Daemon</h2>
+    <p class="docs-note">launchd's <code>io.jlg.show</code> keeps it up once <code>show setup</code> has run; the same
+      verb restarts it. It and hud live and die together.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>when</th><th>what happens</th><th>bound</th></tr></thead>
+    <tbody>
+      <tr><td>a second daemon starts</td><td>it is refused by a file lock held for the first one's life</td><td>at once</td></tr>
+      <tr><td>a stop signal</td><td>it takes no more requests, lets those in flight finish, ends hud and exits 0</td><td>5 s for the requests</td></tr>
+      <tr><td>hud's source changes on disk</td><td>it drains and exits 0, so launchd starts it on the new code</td><td>once the files sit still for 500 ms</td></tr>
+      <tr><td>hud dies</td><td>it logs why and exits 1; launchd starts both</td><td>at once</td></tr>
+      <tr><td>it is killed outright</td><td>hud sees its input close and ends, so nothing is left holding the port</td><td>at once</td></tr>
+      <tr><td>it is away under a <code>wait</code></td><td>the wait asks again, at a pause that doubles from 250 ms to 2 s</td><td>gives up after 2 minutes</td></tr>
+      <tr><td>it is away under an open page</td><td>the page reconnects, and reloads itself if the version has changed</td><td>every 1 s</td></tr>
+      <tr><td><code>show.log</code> grows</td><td>it is moved to <code>show.log.1</code>, over the last one</td><td>1 MiB</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="stack claims" role="list">
+    <li><strong>the version is a hash of the source</strong> — an edited skill and a daemon still running the old code
+      disagree at the next verb, and the error names the fix.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="refusals" data-component="refusals">
+  <header>
+    <h2 class="h2">Refusals</h2>
+    <p class="docs-note">An error is one line, <code>show: &lt;code&gt;: &lt;message&gt;</code>, at exit 1. The code is
+      the contract; the message is for reading.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <colgroup><col style="width: 7.5rem" /></colgroup>
+    <thead><tr><th>code</th><th>when</th></tr></thead>
+    <tbody>
+      <tr><td><code>ambiguous</code></td><td>a reply's thread prefix matches more than one thread</td></tr>
+      <tr><td><code>booting</code>, <code>stopping</code></td><td>the daemon is up but not serving; only <code>health</code> answers</td></tr>
+      <tr><td><code>down</code></td><td>no daemon on the socket; the request was provably not sent</td></tr>
+      <tr><td><code>exists</code></td><td><code>open</code> on a slug already open: update it, or name another</td></tr>
+      <tr><td><code>hud</code></td><td>hud refused the move, or no hud could be found or started</td></tr>
+      <tr><td><code>invalid</code></td><td>a plan, slug or text that fails its check</td></tr>
+      <tr><td><code>no_thread</code></td><td>a reply on a question the owner has not written on: the agent never speaks first there</td></tr>
+      <tr><td><code>not_found</code></td><td>no such plan, question or thread, or the plan was closed under a wait</td></tr>
+      <tr><td><code>running</code></td><td><code>serve</code> while another daemon holds the lock</td></tr>
+      <tr><td><code>setup</code></td><td>launchd did not take the job, after 20 tries 250 ms apart</td></tr>
+      <tr><td><code>unknown</code></td><td>the connection was cut mid-request; it is never retried but by <code>wait</code>, which changes nothing</td></tr>
+      <tr><td><code>version</code></td><td>the CLI and the daemon run different code</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="docs-note">In the browser, a request from another host or origin is refused, and a Send the daemon will not
+    take says why under the question.</p>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/show">source · skills/show</a>
+</nav>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>dispatch — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="dispatch">
+
+<header class="appbar">
+  <h1 class="appbar-title">dispatch <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /dispatch [what to do with which sessions]</p>
+  <p class="lead docs-lead">An agent with only a shell works the background-sessions list as a person would: reads it,
+    removes finished sessions, renames them. A session closing itself is <a href="/skills/end/">/end</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#holder">holder</a>
+    <a class="pill" href="#verbs">verbs</a>
+    <a class="pill" href="#limits">limits</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">Which sessions may go, and what to call the rest, is
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/SKILL.md">SKILL.md</a>'s; the screen and
+      the keys are <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/pty.ts">pty.ts</a>'s.</p>
+  </header>
+  <figure class="figure fig">
+    <ol class="fig-rail" style="--stations: 5">
+      <li class="fig-box"><span class="fig-when">① open</span><code>pty.ts open</code><span class="fig-does">starts <code>claude agents</code> in a terminal no one sees, held by a detached process</span><span class="fig-leaves">a socket</span></li>
+      <li class="fig-box"><span class="fig-when">② judge</span><code>claude agents --json</code><span class="fig-does">decides from the records: each session's state, its transcript, its pull requests</span><span class="fig-leaves">safe · owner's call · keep</span></li>
+      <li class="fig-box"><span class="fig-when">③ ask</span><code>three groups</code><span class="fig-does">the owner approves removals by name or by list</span><span class="fig-leaves">no word: nothing removed</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">④ act</span><code>remove · rename</code><span class="fig-does">finds the row, types the keys, and reads the screen until it shows the change</span><span class="fig-leaves">removed &lt;name&gt;, or exit 1</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ close</span><code>pty.ts close</code><span class="fig-does">ends the list and its holder</span><span class="fig-leaves">no process, no socket</span></li>
+    </ol>
+    <figcaption>One clean-up. The records decide and the screen acts; a removed session leaves the list and keeps its transcript.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="holder" data-component="holder">
+  <header>
+    <h2 class="h2">Holder</h2>
+    <p class="docs-note">A full-screen program needs a terminal that stays open, and an agent's shell calls each end. The
+      holder, <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/hold.ts">hold.ts</a>, is what
+      stays.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>one process, one list</strong> — it runs the program in a pty, 200 columns by 50 rows unless told
+      otherwise, and keeps the drawn screen in memory with a headless terminal, so a read is plain text.</li>
+    <li><strong>a socket in front</strong> — every verb is a short-lived call to it. The socket is the job's own
+      <code>tmp/dispatch.sock</code> in a background job, else <code>dispatch/pty.sock</code> in the system's temporary
+      directory; <code>--sock</code> names another.</li>
+    <li><strong>private</strong> — whoever reaches the socket can type into the list, so it is mode <code>600</code>, in
+      a directory made <code>700</code>.</li>
+    <li><strong>no leftovers</strong> — it removes the socket and stops the program on <code>close</code>, on a signal,
+      and when the program quits. A killed holder leaves its socket, which the next <code>open</code> replaces.</li>
+    <li><strong>any program</strong> — <code>open -- &lt;command&gt;</code> holds something else. The tests hold a
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/fake.ts">stand-in list</a>, which reads its
+      keys from the same <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/keys.ts">keys.ts</a>
+      that <code>pty.ts</code> types from.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="verbs" data-component="verbs">
+  <header>
+    <h2 class="h2">Verbs</h2>
+    <p class="docs-note">Typing a key proves nothing, so a verb that changes the list waits about a second for the screen
+      to show it. If it does not, the verb exits <code>1</code> with one line.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>verb</th><th>types</th><th>done when</th><th>else the line says</th></tr></thead>
+    <tbody>
+      <tr><td>open</td><td>—</td><td>the holder answers within 5 s</td><td><code>a holder already answers on
+        &lt;socket&gt;</code> or <code>no holder answered on &lt;socket&gt;</code></td></tr>
+      <tr><td>screen</td><td>—</td><td>the screen is printed</td><td>—</td></tr>
+      <tr><td>select</td><td>up to the top, then down</td><td>the row's name starts with the prefix</td>
+        <td><code>no row's name starts with &lt;prefix&gt;</code></td></tr>
+      <tr><td>remove</td><td>select, then ctrl+x twice</td><td>one row fewer has that name</td>
+        <td><code>&lt;name&gt; is still listed: the confirm lapsed or was refused</code></td></tr>
+      <tr><td>rename</td><td>select, ctrl+r, ctrl+u, the name, enter</td><td>the field reads exactly the new
+        name, then closes</td><td><code>ctrl+r opened no edit field on &lt;name&gt;</code>, <code>the field does not read
+        &lt;new&gt;</code> or <code>&lt;new&gt; was not saved</code>; the last two press escape first</td></tr>
+      <tr><td>send</td><td>the bytes given, <code>\x1b</code> style escapes read</td><td>they are sent;
+        nothing is checked</td><td>—</td></tr>
+      <tr><td>close</td><td>—</td><td>the holder has the request</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="docs-note">With no holder running, every verb but <code>open</code> says <code>no holder answers on
+    &lt;socket&gt;</code>.</p>
+</section>
+
+<section class="docs-section" id="limits" data-component="limits">
+  <header>
+    <h2 class="h2">Limits</h2>
+    <p class="docs-note">The list has no interface but its screen, so the program depends on how that screen is drawn.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>names, not ids</strong> — a row shows only its name, cut with <code>…</code> when long. A prefix two rows
+      share takes the first one met going up from the cursor, then down.</li>
+    <li><strong>the list's own words</strong> — it looks for <code>❯</code>, <code>ctrl+x again to remove</code> and
+      <code>enter to save</code>. A release that rewords them makes <code>remove</code> and <code>rename</code> unreliable;
+      ⁅verified 2026-11-22⁆ on Claude Code 2.1.330.</li>
+    <li><strong>no approval in the program</strong> — <code>remove</code> asks nothing. The owner's word at ③ is the only
+      guard.</li>
+    <li><strong>where new sessions start</strong> — one dispatched from the held list starts in the directory
+      <code>open</code> ran in.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/dispatch">source · skills/dispatch</a>
+</nav>
+
+</main>
+</body>
+</html>

@@ -2,7 +2,7 @@ You walk one unit of a codebase and propose; you never edit. Read the unit, and 
 
 Unit: {{unit}} ({{kind}})
 
-{{scope}} Every other rung and walk below is a unit of its own.{{earlier}}{{marked}}
+{{scope}} Every other rung and walk below is asked separately.{{earlier}}{{marked}}{{cochanged}}
 
 The rungs and walks, each asking whether its unit is as good as it can be, alone and together with its neighbours, and in the right place:
 
@@ -17,4 +17,4 @@ Weigh these earlier walks' lessons, each accepted or rejected by the owner's ses
 {{lessons}}
 
 Answer with one JSON object and nothing else:
-{"unit": "{{unit}}", "findings": [{"rung": "<exactly one of: {{rungs}}>", "line": <number, file units only>, "what": "<the defect>", "why": "<why the proposal is better>", "proposal": "<replacement text, or the move>"}]}
+{"unit": {{answered}}, "findings": [{"rung": "<exactly one of: {{rungs}}>", "line": <number, file units only>, "what": "<the defect>", "why": "<why the proposal is better>", "proposal": "<replacement text, or the move>"}]}

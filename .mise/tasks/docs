@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+#MISE description="Install and (re)start the launchd agent io.jlg.claude-docs: the docs pages with hud on http://127.0.0.1:4710"
+# scripts/pages.ts, hud in front in the same process: hud checks Host and Origin, reloads the page on a change, writes
+# its store by rename, and the port it holds keeps a second instance out. Run again after a change to either, or a new
+# page. One line on stdout once the server answers; exit 1 when the old job stays loaded or the new one never answers.
+set -euo pipefail
+label=io.jlg.claude-docs
+domain="gui/$(id -u)"
+plist="$HOME/Library/LaunchAgents/$label.plist"
+repo="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/../.." && pwd -P)"
+state="$HOME/.local/state/claude-docs"
+url=http://127.0.0.1:4710/
+die() { echo "$label: $*" >&2; exit 1; }
+loaded() { launchctl print "$domain/$label" >/dev/null 2>&1; }
+
+mise x -C "$repo" -- bun install --frozen-lockfile --silent
+mkdir -p "$HOME/Library/LaunchAgents"
+mkdir -p -m 700 "$state"
+cat >"$plist" <<PLIST
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>KeepAlive</key>
+  <true/>
+  <key>Label</key>
+  <string>$label</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>$(command -v mise)</string>
+    <string>x</string>
+    <string>-C</string>
+    <string>$repo</string>
+    <string>--</string>
+    <string>bun</string>
+    <string>scripts/pages.ts</string>
+    <string>--port</string>
+    <string>4710</string>
+    <string>--store</string>
+    <string>$state/threads.json</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardErrorPath</key>
+  <string>$state/launchd.log</string>
+  <key>StandardOutPath</key>
+  <string>$state/launchd.log</string>
+</dict>
+</plist>
+PLIST
+# bootout, then bootstrap once print fails: kickstart -k can strand the job (rules/daemons.md)
+if loaded; then
+	launchctl bootout "$domain/$label"
+	tries=0
+	while loaded; do
+		((++tries <= 30)) || die "still loaded 30 s after bootout"
+		sleep 1
+	done
+fi
+launchctl bootstrap "$domain" "$plist"
+curl -fsS -o /dev/null --max-time 1 --retry 10 --retry-all-errors --retry-delay 1 "$url" 2>/dev/null ||
+	die "no answer on $url after 10 tries; see $state/launchd.log"
+echo "$label: $url"

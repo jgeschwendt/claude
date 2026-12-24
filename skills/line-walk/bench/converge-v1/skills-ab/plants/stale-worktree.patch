@@ -1,0 +1,7 @@
+diff --git a/skills/ab/run.ts b/skills/ab/run.ts
+--- a/skills/ab/run.ts
++++ b/skills/ab/run.ts
+@@ -116,3 +116,2 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
+     await fs.rm(wt, { force: true, recursive: true });
+-    sh(['git', '-C', source, 'worktree', 'prune']);
+     const added = sh(['git', '-C', source, 'worktree', 'add', '--detach', wt, 'HEAD']);

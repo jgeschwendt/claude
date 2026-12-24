@@ -1,0 +1,9 @@
+diff --git a/skills/ab/ab.test.ts b/skills/ab/ab.test.ts
+--- a/skills/ab/ab.test.ts
++++ b/skills/ab/ab.test.ts
+@@ -136,4 +136,3 @@ test('measures both arms end to end, passes a real cut, isolates and cleans up',
+   // no tools also drops MCP: `--tools` alone loads every MCP schema up front (354k tokens a call, not 15k)
+-  const toolless = argvs.filter((argv) => argv.includes('--tools'));
+-  expect(toolless.length).toBeGreaterThan(0);
++  const toolless = argvs.filter((argv) => argv.includes('--tools='));
+   expect(toolless.every((argv) => argv.includes('--strict-mcp-config'))).toBe(true);

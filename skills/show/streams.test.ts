@@ -10,7 +10,7 @@ test('the page opens no browser stream', async () => {
   const texts = await Promise.all(
     [
       ...outputs,
-      ...['catalog.tsx', 'client.tsx', 'page.tsx', 'ui.ts'].map((name) =>
+      ...['catalog.tsx', 'client.tsx', 'page.tsx', 'part.tsx', 'ui.ts'].map((name) =>
         Bun.file(`${DIR}/${name}`),
       ),
     ].map(async (file) => file.text()),

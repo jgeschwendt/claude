@@ -1,0 +1,8 @@
+diff --git a/skills/ab/summary.ts b/skills/ab/summary.ts
+--- a/skills/ab/summary.ts
++++ b/skills/ab/summary.ts
+@@ -27,3 +27,3 @@ const summarize = ({ planned, rows, spec }: Batch): string => {
+     const base = mean(allA, pick);
+-    return base === 0 ? 0 : ((mean(allB, pick) - base) / base) * PERCENT;
++    return ((mean(allB, pick) - base) / base) * PERCENT;
+   };

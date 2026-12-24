@@ -14,7 +14,7 @@ const USAGE = `usage: walk.ts <repo> [<path>…] [--walker opus|pi] [--jobs <n>]
 const COUNT = /^[1-9]\d{0,5}$/u;
 // the most walker processes a run holds at once, each with its own children
 const MAX_JOBS = 32;
-// --forever's walk cap unless --walks names one: past a night of oMLX walks at 2 jobs ⁅measured 2026-12-19 · one walk on oMLX 119–248 s⁆
+// --forever's walk cap unless --walks names one: past a night of oMLX walks at 2 jobs ⁅measured 2026-12-19 · one walk of the bench on oMLX 83–222 s⁆
 const WALKS = 1000;
 // --until's local time of day
 const CLOCK = /^(?<hour>[01]\d|2[0-3]):(?<minute>[0-5]\d)$/u;
@@ -37,8 +37,8 @@ const OPTIONS = {
   'walker': { type: 'string' },
   'walks': { type: 'string' },
 } as const;
-const walkerShape = enums('Walker', WALKER_NAMES);
-const levelShape = enums('Level', LEVELS);
+const walkerShape = enums(WALKER_NAMES);
+const levelShape = enums(LEVELS);
 
 // a local time of day
 type Clock = { hour: number; minute: number };
@@ -88,7 +88,7 @@ const unitOf = (word: string): string => {
   return typeof parsed === 'string' ? parsed : word;
 };
 /**
-the ruling after `--verdict <unit> <n>@<id>`: accept or reject and its reason, or dup and the original's unit, number
+the ruling after `--verdict <unit> <n>@<id>`: accept or reject and its reason, never blank, as each later brief tells it, or dup and the original's unit, number
 and identity prefix
 */
 const rulingOf = (word: string, rest: readonly string[]): Ruling | string => {
@@ -102,7 +102,7 @@ const rulingOf = (word: string, rest: readonly string[]): Ruling | string => {
   if (!is(word, verdictShape)) {
     return `--verdict takes accept, reject or dup, not ${word}`;
   }
-  return rest.length === 1 ? { reason: first, verdict: word } : VERDICT_FORM;
+  return rest.length === 1 && first.trim() !== '' ? { reason: first, verdict: word } : VERDICT_FORM;
 };
 /**
 `--verdict`'s words after the repository
@@ -219,14 +219,35 @@ const walkOf = (repository: string, scopes: readonly string[], values: Values): 
         walker,
       };
 };
+/**
+`--report`, which takes no words after the repository
+*/
+const reportOf = (repository: string, words: readonly string[]): Report | string =>
+  words.length === 0 ? { mode: 'report', repository } : '--report takes the repo alone';
 type Parsed = { positionals: string[]; values: Values };
 const parsedOf = (argv: readonly string[]): Parsed | string => {
   const { parseArgs } = process.getBuiltinModule('node:util');
   try {
-    return parseArgs({ allowPositionals: true, args: [...argv], options: OPTIONS, strict: true });
+    return parseArgs({ allowPositionals: true, args: [...argv], options: OPTIONS });
   } catch (error) {
     return Error.isError(error) ? error.message : String(error);
   }
+};
+/**
+the invocation `values` and `words` make on `repository`: a report or a verdict alone, else a walk
+*/
+const modeOf = (
+  repository: string,
+  words: readonly string[],
+  values: Values,
+): Invocation | string => {
+  if (values.report !== true && values.verdict !== true) {
+    return walkOf(repository, words, values);
+  }
+  if (Object.keys(values).length > 1) {
+    return '--report and --verdict stand alone';
+  }
+  return values.report === true ? reportOf(repository, words) : verdictOf(repository, words);
 };
 
 const invocationOf = (argv: readonly string[]): Invocation | string => {
@@ -234,23 +255,8 @@ const invocationOf = (argv: readonly string[]): Invocation | string => {
   if (typeof parsed === 'string') {
     return parsed;
   }
-  const { positionals, values } = parsed;
-  const [repository, ...rest] = positionals;
-  if (repository === undefined) {
-    return 'no repository';
-  }
-  const { report, verdict, ...walkValues } = values;
-  const modes = [report, verdict].filter(Boolean).length;
-  if (modes > 0 && (modes > 1 || Object.keys(walkValues).length > 0)) {
-    return '--report and --verdict stand alone';
-  }
-  if (report === true) {
-    return rest.length === 0 ? { mode: 'report', repository } : '--report takes the repo alone';
-  }
-  if (verdict === true) {
-    return verdictOf(repository, rest);
-  }
-  return walkOf(repository, rest, values);
+  const [repository, ...words] = parsed.positionals;
+  return repository === undefined ? 'no repository' : modeOf(repository, words, parsed.values);
 };
 
 export { type Clock, type Forever, type Ruling, TIMEOUT, USAGE, invocationOf };

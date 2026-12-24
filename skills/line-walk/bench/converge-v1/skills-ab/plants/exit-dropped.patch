@@ -1,0 +1,7 @@
+diff --git a/skills/ab/ab.ts b/skills/ab/ab.ts
+--- a/skills/ab/ab.ts
++++ b/skills/ab/ab.ts
+@@ -5,2 +5,2 @@ import { run } from './run';
+-process.exitCode = await run(Bun.argv.slice(2), {
++await run(Bun.argv.slice(2), {
+   env: Bun.env,

@@ -1,0 +1,8 @@
+diff --git a/skills/ab/SKILL.md b/skills/ab/SKILL.md
+--- a/skills/ab/SKILL.md
++++ b/skills/ab/SKILL.md
+@@ -42,3 +42,3 @@ A saving is measured end to end per task — turns × the cached context each tu
+   "repeats": 2,
+-  "rule": { "cut": 0.15, "kind": "tokens" },
++  "rule": { "cut": 15, "kind": "tokens" },
+   "tasks": [

@@ -56,9 +56,8 @@ const boundOf = (
     if (stopped.aborted) {
       return;
     }
-    const delay = Math.max(0, Math.min(WAKE_MS, deadline - now()));
     if (!isEnded()) {
-      setTimeout(wake, delay).unref();
+      setTimeout(wake, Math.min(WAKE_MS, deadline - now())).unref();
     }
   };
   if (until !== undefined) {
@@ -67,7 +66,7 @@ const boundOf = (
   return {
     isEnded,
     signal,
-    spend: () => {
+    spend: (): void => {
       spent.walks += 1;
       if (spent.walks >= walks) {
         capped.abort();

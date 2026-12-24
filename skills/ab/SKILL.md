@@ -20,7 +20,7 @@ bun "${CLAUDE_SKILL_DIR}/ab.ts" <spec.json> <out>   # re-runs itself under run-l
 
 1. **Two arms.** A is today, `"args": []`; B is A plus the change and nothing else, by its kind: a hook or setting `["--settings", <inline JSON or a file>]`; a rule or CLAUDE.md line `["--append-system-prompt-file", "{dir}/<file>"]`, its text written beside the spec; an MCP server `["--mcp-config", <inline JSON or a file>]`; a plugin `["--plugin-dir", "{dir}/<dir>"]`; a model, B's own `model`; `--effort`. A file is named by `{dir}`, which the runner fills with the spec's directory: each run starts in its own scratch cwd, so a bare relative path misses. The model is pinned on every run (`model`, default `opus` per `rules/models.md`), the arm's own when it is the change.
 2. **Pre-register the pass rule** in the spec before any run, and never edit it after: the runner pins the spec in `<out>/spec.json` and refuses a changed one. The kind follows the claim. A claim to save tokens or cost: `{"kind": "tokens", "cut": 0.15}`, B cuts mean total tokens per task by ≥ 15 % with no success loss. A claim of better or more correct work: `{"kind": "quality", "rise": <bound>}`, B raises success with tokens at most that fraction higher.
-3. **Tasks that favour B**, so a miss is a real miss: the work the change claims to help, at least three, `"repeats": 2` or more. Each has an answer key or check set from the code first, never from a run: `{"jq": "<expr>"}` on the JSON answer, or `{"run": [argv…]}` from the spec's directory, exit 0 for a pass, `{wt}` filled with the run's worktree. A task with `repo` runs in its own `git worktree add --detach … HEAD`, removed after; the main checkout is never touched. The runner refuses the batch if any edit check passes on unedited code.
+3. **Tasks that favour B**, so a miss is a real miss: the work the change claims to help, at least three, `"repeats": 2` or more. Each has an answer key or check set from the code first, never from a run: `{"jq": "<expr>"}` on the JSON answer, or `{"run": [argv…]}` from the spec's directory, exit 0 for a pass, `{wt}` filled with the run's worktree. A task with `repo` runs in its own `git worktree add --detach … HEAD`, removed after; the main checkout is never touched. The runner refuses the batch if a `repo` task's `run` check passes on unedited code; it cannot test a `jq` check so.
 4. **A probe on B**: a prompt and a marker that shows in the transcript only when the change is in effect (a hook's output string, a code word placed in the rule's file, the model id), never a word either arm might say. The runner runs it under both arms and refuses the batch unless the marker shows under B alone.
 5. **Run, then judge against the rule.** Report the summary table, the verdict, and the two or three transcript observations that explain it (read `raw/<run>.json`, the transcripts by `session` under `~/.claude/projects/`, and `raw/<run>.diff`). A definitive PASS (every task moves the same way, past the noise between repeats) lands without asking: the owner always accepts a definitive improvement. A marginal one goes to him with its numbers. ⁅since 2026-12-15 · "i will always accept a definitive improvement"⁆
 
@@ -31,7 +31,7 @@ bun "${CLAUDE_SKILL_DIR}/ab.ts" <spec.json> <out>   # re-runs itself under run-l
   "arms": [
     { "args": [] },
     {
-      "args": ["--settings", "b.json"],
+      "args": ["--settings", "{dir}/b.json"],
       "probe": { "marker": "…", "prompt": "…", "tools": ["Read"] }
     }
   ],

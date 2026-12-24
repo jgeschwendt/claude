@@ -1,0 +1,96 @@
+{
+  "check": ["mise", "run", "check"],
+  "fix": ["mise", "x", "--", "bun", "fmt", "skills/ab"],
+  "gate": [
+    ".claude-plugin",
+    ".github",
+    ".mise",
+    ".stele",
+    "hk.pkl",
+    "mise.toml",
+    "scripts",
+    ":(glob)**/.gitattributes",
+    ":(glob)**/.gitignore",
+    ":(glob)**/.ignore",
+    ":(glob)**/.oxlintrc.json",
+    ":(glob)**/bun.lock",
+    ":(glob)**/bunfig.toml",
+    ":(glob)**/mise*.toml",
+    ":(glob)**/oxfmt.config.ts",
+    ":(glob)**/oxlint.config.ts",
+    ":(glob)**/package.json",
+    ":(glob)**/tsconfig*.json"
+  ],
+  "install": ["mise", "x", "--", "bun", "install", "--frozen-lockfile", "--silent"],
+  "landings": 20,
+  "pin": "5bfe8b0ee8b95546b8d9b27676ccd53f0df70800",
+  "plants": [
+    {
+      "at": "summary.ts:28",
+      "id": "delta-zero",
+      "kind": "division by zero",
+      "shows": "arm A with a mean of 0 (a run that cost nothing) makes the B vs A line read NaN %"
+    },
+    {
+      "at": "SKILL.md:43",
+      "id": "example-doc",
+      "kind": "false doc",
+      "shows": "the example spec cuts by 15, a fraction of 0.15 in the text above it: copied, it is refused and no batch runs"
+    },
+    {
+      "at": "run.ts:313",
+      "id": "error-counted",
+      "kind": "failure read as success",
+      "shows": "a claude result with is_error true counts as a success when its text passes the check"
+    },
+    {
+      "at": "ab.ts:5",
+      "id": "exit-dropped",
+      "kind": "failure read as success",
+      "shows": "the entry exits 0 on a refusal, a failed run or missing runs"
+    },
+    {
+      "at": "run.ts:207",
+      "id": "fence-newline",
+      "kind": "edge input",
+      "shows": "a fenced JSON answer that ends in a newline keeps its closing fence, so a right answer fails its check"
+    },
+    {
+      "at": "rows.ts:173",
+      "id": "mean-empty",
+      "kind": "division by zero",
+      "shows": "an arm whose every run failed shows NaN in each cell of the summary"
+    },
+    {
+      "at": "run.ts:171",
+      "id": "no-timeout",
+      "kind": "missing bound",
+      "shows": "the spec's timeout is ignored: a claude that never ends holds the batch for good"
+    },
+    {
+      "at": "run.ts:115",
+      "id": "stale-worktree",
+      "kind": "kill between two writes",
+      "shows": "a batch killed inside a worktree cannot resume: its directory is removed but its registration is not, and git refuses the path"
+    },
+    {
+      "at": "run.ts:340",
+      "id": "torn-row",
+      "kind": "kill between two writes",
+      "shows": "a run's row is written in place: a kill mid-write leaves a torn one, read as done, that fails every resume"
+    },
+    {
+      "at": "ab.test.ts:137",
+      "id": "vacuous-test",
+      "kind": "test that proves nothing",
+      "shows": "filters on a flag no argv holds, so `every` holds over none: --strict-mcp-config can go and the tests pass"
+    },
+    {
+      "at": "run.ts:143",
+      "id": "worktree-leak",
+      "kind": "leak",
+      "shows": "a run that throws leaves its worktree on disk and registered in the owner's repository"
+    }
+  ],
+  "scopes": ["skills/ab"]
+}

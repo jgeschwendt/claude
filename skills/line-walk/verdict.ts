@@ -1,18 +1,29 @@
 // verdict: one finding judged, its (unit, focus) record rewritten whole under the unit's claim: accept or reject with
 // its reason, or a duplicate of another finding, taking the root original's verdict and reason with a link to it by
-// identity. Findings are named as --report names them, `<n>@<id>`: numbered across a unit's records, and a prefix of
-// the identity. Refused: an unknown unit or index, a number whose finding no longer has that identity (a re-walk
-// since --report), named, an unjudged original, a finding as its own duplicate, a re-judged original that has duplicates (they would
-// keep its old verdict, so they are re-judged first), and a unit a walker holds.
+// identity (when that root is the finding itself, walked away and proposed again, it is the original again, unlinked).
+// Findings are named as --report names them, `<n>@<id>`: numbered across a unit's records, and a prefix of the
+// identity. Refused: an unknown unit or index, a number whose finding no longer has that identity (a re-walk since
+// --report), named, an unjudged original, a finding as its own duplicate (itself by unit and number: two of one text
+// are two findings), an original whose duplicates would keep another verdict than its new one (they are re-judged
+// first), and a unit a walker holds.
 import type { Io } from './context';
 import type { Ruling } from './invocation';
-import { type Finding, type UnitRecord, all, claimed, identityOf, save } from './ledger';
+import {
+  type Finding,
+  type UnitRecord,
+  type VerdictWord,
+  all,
+  claimed,
+  identityOf,
+  save,
+  writesOf,
+} from './ledger';
 import { type Numbered, lineOf, numbered, refOf } from './report';
 import { escaped, nameOf } from './shown';
 
 type Named = { identity: string; index: number; unit: string };
 type Judged = Named & Ruling;
-type Ruled = Pick<Finding, 'duplicateOf' | 'reason' | 'verdict'>;
+type Ruled = Pick<Finding, 'duplicateOf'> & { reason: string; verdict: VerdictWord };
 
 /**
 finding #`index` of `unit` as a line names it, `<unit> #<index>`, the unit's name escaped as --report's is
@@ -37,26 +48,65 @@ const foundOf = (
     : `${citedOf({ index, unit })} is now #${refOf(index, found.finding)} ${lineOf(found.finding)}, not @${identity}: see --report`;
 };
 /**
-the findings across `records` that are duplicates of `found`, each as --report numbers it
+whether `link`, a duplicate's, is to `found`'s unit and text
 */
-const duplicatesOf = (records: readonly UnitRecord[], found: Numbered): string[] => {
-  const identity = identityOf(found.finding);
+const isLinkTo = ({ finding, record }: Numbered, link: Ruled['duplicateOf']): boolean =>
+  link?.unit === record.unit && link.identity === identityOf(finding);
+/**
+whether `finding` is judged and no duplicate, so can be one's original
+*/
+const isOriginal = ({ duplicateOf, verdict }: Finding): boolean =>
+  verdict !== undefined && duplicateOf === undefined;
+/**
+whether a link to `found`'s unit and text is to `found` alone: no other finding there with that text, a twin, is an
+original. So it is once the original was walked away and proposed again
+*/
+const isSole = (records: readonly UnitRecord[], { finding, record }: Numbered): boolean =>
+  records
+    .filter(({ unit }) => unit === record.unit)
+    .flatMap(({ findings }) => findings)
+    .every(
+      (other) =>
+        other === finding || !isOriginal(other) || identityOf(other) !== identityOf(finding),
+    );
+/**
+the duplicates across `records` that `ruled` would leave at odds with `found`, their original, each as --report numbers
+it: all of them when it is judged; when it is not, or a duplicate itself, those that stand from before it was walked
+away and proposed again, unless `ruled` is the verdict they took from it. None while a twin is their original
+*/
+const strandedOf = (records: readonly UnitRecord[], found: Numbered, ruled: Ruled): string[] => {
+  const isJudged = isOriginal(found.finding);
+  if (!isJudged && !isSole(records, found)) {
+    return [];
+  }
   return numbered(records)
     .filter(
-      ({ finding: { duplicateOf } }) =>
-        duplicateOf?.unit === found.record.unit && duplicateOf.identity === identity,
+      ({ finding }) =>
+        finding !== found.finding &&
+        isLinkTo(found, finding.duplicateOf) &&
+        (isJudged || ruled.duplicateOf !== undefined || finding.verdict !== ruled.verdict),
     )
     .map(({ number, record }) => citedOf({ index: number, unit: record.unit }));
 };
 /**
-what `found` is ruled: a verdict and its reason, or a duplicate's, its original's verdict and reason linked to the root
+`ruled`, or when the root it links is `found` itself (isSole), the original again: that verdict and its own reason, no
+link
+*/
+const rootedOf = (records: readonly UnitRecord[], found: Numbered, ruled: Ruled): Ruled => {
+  if (!isLinkTo(found, ruled.duplicateOf) || !isSole(records, found)) {
+    return ruled;
+  }
+  const { reason, verdict } = ruled;
+  // a duplicate's copy of the reason starts with its link to this finding, by whatever number it had
+  const link = `duplicate of ${nameOf(found.record.unit)} #`;
+  const own = reason.startsWith(link) ? reason.indexOf(': ', link.length) + 2 : 0;
+  return { duplicateOf: undefined, reason: reason.slice(own), verdict };
+};
+/**
+what `judged` rules: a verdict and its reason, or a duplicate's, its original's verdict and reason linked to the root
 original, a duplicate's own link when the original named is one
 */
-const ruledOf = (
-  records: readonly UnitRecord[],
-  found: Numbered,
-  judged: Judged,
-): Ruled | string => {
+const ruledOf = (records: readonly UnitRecord[], judged: Judged): Ruled | string => {
   if (judged.verdict !== 'dup') {
     return { duplicateOf: undefined, reason: judged.reason, verdict: judged.verdict };
   }
@@ -65,17 +115,18 @@ const ruledOf = (
     return original;
   }
   const { duplicateOf, reason = '', verdict } = original.finding;
-  if (verdict === undefined) {
-    return `${citedOf(judged.original)} is not judged; judge it before its duplicates`;
+  const isSame = judged.original.unit === judged.unit && judged.original.index === judged.index;
+  // a duplicate named as its own original keeps the root it links
+  if (isSame && duplicateOf === undefined) {
+    return `${citedOf(judged)} cannot be a duplicate of itself`;
   }
-  const root = duplicateOf ?? {
-    identity: identityOf(original.finding),
-    unit: original.record.unit,
-  };
-  return root.unit === judged.unit && root.identity === identityOf(found.finding)
-    ? `${citedOf(judged)} cannot be a duplicate of itself`
+  return verdict === undefined
+    ? `${citedOf(judged.original)} is not judged; judge it before its duplicates`
     : {
-        duplicateOf: root,
+        duplicateOf: duplicateOf ?? {
+          identity: identityOf(original.finding),
+          unit: original.record.unit,
+        },
         reason:
           duplicateOf === undefined
             ? `duplicate of ${citedOf(judged.original)}: ${reason}`
@@ -94,18 +145,22 @@ const rulingFor = (
   if (typeof found === 'string') {
     return found;
   }
-  const duplicates = duplicatesOf(records, found);
-  if (duplicates.length > 0) {
-    return `${citedOf(judged)} is the original of ${duplicates.join(', ')}; re-judge them first`;
+  const named = ruledOf(records, judged);
+  if (typeof named === 'string') {
+    return named;
   }
-  const ruled = ruledOf(records, found, judged);
-  return typeof ruled === 'string' ? ruled : { found, ruled };
+  const ruled = rootedOf(records, found, named);
+  const stranded = strandedOf(records, found, ruled);
+  return stranded.length === 0
+    ? { found, ruled }
+    : `${citedOf(judged)} is the original of ${stranded.join(', ')}; re-judge them first`;
 };
 /**
 the verdict written, the claim held
 */
 const judge = async (state: string, judged: Judged, io: Io): Promise<number> => {
-  const ruling = rulingFor(await all(state), judged);
+  const records = await all(state);
+  const ruling = rulingFor(records, judged);
   if (typeof ruling === 'string') {
     io.stderr(ruling);
     return 1;
@@ -114,16 +169,20 @@ const judge = async (state: string, judged: Judged, io: Io): Promise<number> => 
     found: { at, finding, record },
     ruled,
   } = ruling;
-  await save(state, { ...record, findings: record.findings.with(at, { ...finding, ...ruled }) });
-  const link = ruled.duplicateOf === undefined ? '' : ` · ${escaped(ruled.reason ?? '')}`;
-  io.stdout(`${citedOf(judged)} ${ruled.verdict ?? ''}${link}\n`);
+  // the next write count, so of two verdicts on one text the newer is known, whichever record each is in
+  await save(state, {
+    ...record,
+    findings: record.findings.with(at, { ...finding, ...ruled, judged: writesOf(records) + 1 }),
+  });
+  const link = ruled.duplicateOf === undefined ? '' : ` · ${escaped(ruled.reason)}`;
+  io.stdout(`${citedOf(judged)} ${ruled.verdict}${link}\n`);
   return 0;
 };
 
 const verdict = async (state: string, judged: Judged, io: Io): Promise<number> => {
   const code = await claimed(state, judged.unit, async () => judge(state, judged, io));
   if (code === undefined) {
-    io.stderr(`${nameOf(judged.unit)} is being walked; judge it after`);
+    io.stderr(`${nameOf(judged.unit)} is held by a walk or another verdict; judge it after`);
     return 1;
   }
   return code;

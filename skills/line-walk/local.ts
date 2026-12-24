@@ -1,17 +1,17 @@
 // local: the pi walker's runtime, pinned in local/ (oMLX by its wheel's URL and uv.lock, pi by package-lock.json, node,
 // uv, ripgrep and fd by mise.toml, the models by roster.json) and installed by install.ts under the state directory,
-// stamped with the pins' digest. A walk run on pi checks the stamp, takes the state directory's run lock (one local run
-// at a time), refuses when pi's search tools do not answer (tools.ts) or free memory is short of the incumbent's
-// weights and a margin, serves itself its own oMLX (omlx.ts) for its length, and points pi at it through a fresh agent directory: the roster's models at the child's port, the key by
-// environment, the incumbent, the roster's first, as pi's default model.
+// stamped with the pins' digest. Here is what a walk run on pi (with-omlx.ts) is let or refused by, the stamp, the
+// state directory's run lock (one local run at a time) and free memory for the incumbent's weights and a margin, and
+// the fresh agent directory its pi is pointed at its own oMLX through (served.ts): the roster's models at the child's
+// port, the key by environment, the incumbent, the roster's first, as pi's default model.
 import { type Infer, int, list, object, parse, string } from 'verax';
 import { held } from './claim';
 import type { Context, Io } from './context';
 import { sha256 } from './ledger';
-import { freePort, serve } from './omlx';
-import { failingOf, pathOf } from './tools';
+import { tailOf, wordOf } from './shown';
 import { type Environment, byCodeUnit } from './units';
 
+const EXECUTABLE = 0o755;
 const GIB = 1_073_741_824;
 // free memory kept beyond the incumbent's weights before oMLX boots: its KV cache, the walkers and the machine's own
 // work
@@ -20,9 +20,8 @@ const MARGIN_GIB = 4;
 const PAGES = ['free', 'inactive', 'speculative'];
 // vm_stat's bound: it reads kernel counters, in milliseconds
 const VM_STAT_MS = 10_000;
-const TAIL = 400;
 
-const modelShape = object('Model', {
+const modelShape = object({
   contextWindow: int(),
   id: string(),
   maxTokens: int(),
@@ -89,7 +88,13 @@ const pinsOf = async (skill: string): Promise<string> => {
 };
 /**
 a fresh pi agent directory for a run on `port`, removed when disposed: the roster's models served by oMLX, the key
-read from OMLX_API_KEY, the incumbent the default
+read from OMLX_API_KEY, the incumbent the default; and in its bin/, which pi looks in before its PATH, the installed
+ripgrep and fd each leaving out every Git directory, in any case, whatever glob the model gives: ripgrep reads its
+--iglob after every --glob, and fd's --exclude stands above its pattern. pi runs ripgrep with --no-config, so no
+config file would ⁅verified 2026-12-24 · pi 1.11.0, ripgrep 16.0.0, fd 10.5.2⁆. It is pi's package directory too
+(PI_PACKAGE_DIR), whose package.json names a repository's own pi directory: .pi by default, where pi as it starts,
+whatever its flags, renames commands to prompts and locks settings.json; here the agent directory's name, which no
+repository holds, so pi writes nothing there ⁅verified 2026-12-24 · pi 1.11.0's config.js and a run⁆
 */
 const agentOf = async (
   environment: Environment,
@@ -110,16 +115,22 @@ const agentOf = async (
     })),
     name: 'oMLX',
   };
+  const piConfig = { configDir: directory.slice(directory.lastIndexOf('/') + 1) };
   const settings = { defaultModel: roster[0].id, defaultProvider: 'omlx' };
+  const leaving = { fd: "'--exclude=.[gG][iI][tT]'", rg: "'--iglob=!.git'" };
+  await fs.mkdir(`${directory}/bin`);
   await Promise.all([
-    Bun.write(
-      `${directory}/models.json`,
-      `${JSON.stringify({ providers: { omlx } }, undefined, 2)}\n`,
-    ),
-    Bun.write(`${directory}/settings.json`, `${JSON.stringify(settings, undefined, 2)}\n`),
+    ...Object.entries(leaving).map(async ([name, flag]) => {
+      const tool = wordOf(`${stateOf(environment)}/bin/${name}`);
+      const script = `#!/bin/sh\nexec ${tool} ${flag} "$@"\n`;
+      return fs.writeFile(`${directory}/bin/${name}`, script, { mode: EXECUTABLE });
+    }),
+    Bun.write(`${directory}/models.json`, JSON.stringify({ providers: { omlx } })),
+    Bun.write(`${directory}/package.json`, JSON.stringify({ piConfig })),
+    Bun.write(`${directory}/settings.json`, JSON.stringify(settings)),
   ]);
   return {
-    async [Symbol.asyncDispose]() {
+    async [Symbol.asyncDispose](): Promise<void> {
       await fs.rm(directory, { force: true, recursive: true });
     },
     directory,
@@ -143,8 +154,7 @@ inactive and speculative pages; a report missing any is refused
 const freeOf = async (environment: Environment): Promise<number> => {
   const child = Bun.spawn(['vm_stat'], {
     env: environment,
-    stderr: 'pipe',
-    stdout: 'pipe',
+    stderr: 'ignore',
     timeout: VM_STAT_MS,
   });
   const [stdout, code] = await Promise.all([child.stdout.text(), child.exited]);
@@ -155,7 +165,7 @@ const freeOf = async (environment: Environment): Promise<number> => {
   });
   if (code !== 0 || page === undefined || pages.includes(undefined)) {
     throw new Error(
-      `vm_stat exited ${code} without its page size and ${PAGES.join(', ')} pages: ${stdout.trim().slice(-TAIL)}`,
+      `vm_stat exited ${code} without its page size and ${PAGES.join(', ')} pages: ${tailOf(stdout)}`,
     );
   }
   return Number(page) * pages.reduce((sum, count) => sum + Number(count), 0);
@@ -166,9 +176,7 @@ the bytes of `model`'s weights as installed: every file under its link in models
 const sizeOf = async (home: string, { id }: Model): Promise<number> => {
   const directory = `${home}/models/${id}`;
   const glob = new Bun.Glob('**/*');
-  const paths = await Array.fromAsync(
-    glob.scan({ cwd: directory, followSymlinks: true, onlyFiles: true }),
-  );
+  const paths = await Array.fromAsync(glob.scan({ cwd: directory, followSymlinks: true }));
   return paths.reduce((sum, path) => sum + Bun.file(`${directory}/${path}`).size, 0);
 };
 /**
@@ -194,41 +202,8 @@ const refused = ({ stderr }: Io, why: string): number => {
   stderr(why);
   return 1;
 };
-type Walk = (context: Context) => Promise<number>;
-/**
-`walk` on pi with its own oMLX child and a fresh agent directory, each gone when it ends: refused (1) when oMLX is not
-ready, and 1 when the child died under it
-*/
-const servedWalk = async (context: Context, walk: Walk, home: string): Promise<number> => {
-  const { io } = context;
-  const [roster, key, port] = [
-    await rosterOf(io.skill),
-    await Bun.file(`${home}/key`).text(),
-    await freePort(),
-  ];
-  await using agent = await agentOf(io.env, roster, port);
-  await using served = await serve({ home, io, key: key.trim(), model: roster[0].id, port });
-  // stopped while oMLX booted or warmed: drained, its oMLX stopped as the handle goes, nothing walked
-  if (io.signal?.aborted === true) {
-    io.stdout('stopped before oMLX was ready: nothing walked\n');
-    return 0;
-  }
-  if (served.why !== undefined) {
-    return refused(io, served.why);
-  }
-  const code = await walk({
-    ...context,
-    died: served.died,
-    given: {
-      OMLX_API_KEY: key.trim(),
-      PATH: pathOf(home),
-      PI_CODING_AGENT_DIR: agent.directory,
-      PI_OFFLINE: '1',
-    },
-    io: { ...io, signal: served.signal },
-  });
-  return served.died.aborted ? 1 : code;
-};
+// what of a run its oMLX is served from; the walk itself takes the caller's whole context
+type Served = Pick<Context, 'io' | 'repository' | 'state'>;
 /**
 `body`'s code under the run lock of the state directory `home`, which one pi run (each boots an oMLX) or install holds
 at a time; refused (1) while another does
@@ -242,27 +217,18 @@ const alone = async (io: Io, home: string, body: () => Promise<number>): Promise
         `another pi run or install holds ${home}/run.lock (pid ${outcome.holder}); one at a time`,
       );
 };
-/**
-`walk` on pi: refused (1) unless the state directory is stamped with these pins, no other pi run or install holds its
-run lock, pi's tools answer in the repository (tools.ts) and free memory holds the incumbent; else served (servedWalk)
-under that lock
-*/
-const withOmlx = async (context: Context, walk: Walk): Promise<number> => {
-  const { io, repository } = context;
-  const home = stateOf(io.env);
-  const unstamped = await unstampedOf(io, home);
-  if (unstamped !== undefined) {
-    return refused(io, unstamped);
-  }
-  return alone(io, home, async () => {
-    const [incumbent] = await rosterOf(io.skill);
-    const failing = await failingOf({ cwd: repository, skill: io.skill }, home);
-    const why =
-      failing === undefined
-        ? await shortOf(io.env, home, incumbent)
-        : `${failing}: run bun ${io.skill}/install.ts`;
-    return why === undefined ? servedWalk(context, walk, home) : refused(io, why);
-  });
-};
 
-export { type Roster, alone, hubOf, pinsOf, rosterOf, snapshotOf, stateOf, withOmlx };
+export {
+  type Roster,
+  type Served,
+  agentOf,
+  alone,
+  hubOf,
+  pinsOf,
+  refused,
+  rosterOf,
+  shortOf,
+  snapshotOf,
+  stateOf,
+  unstampedOf,
+};

@@ -1,7 +1,0 @@
-[
-  {
-    "name": "monitor",
-    "description": "**/afk** broadcast: the owner stepped away or returned",
-    "command": "${CLAUDE_PLUGIN_ROOT}/monitor.sh"
-  }
-]

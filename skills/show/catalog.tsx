@@ -118,7 +118,7 @@ const machineProps = refine(
   (entry) => entry.loop === undefined || Array.isArray(entry.machine),
 );
 /**
-every context, a new component adds its part here and its body below; the overview requires a title but a note's
+every context: a new one adds its part here, its body below, its kind to part.tsx; the overview takes only a note untitled
 */
 const contexts = [
   tuple([literal('chart'), props('chart', { kind: enums(['bar', 'split']), rows: some(row) })]),
@@ -497,52 +497,23 @@ function spoken(question: Asked, { message, notes, picks }: Said): string {
     .join(' — ');
 }
 
-/**
-the part of a body item or overview context only its kind draws
-*/
-function partOf([kind, own]: Shown): ReactNode {
-  if (kind === 'chart') {
-    return own.kind === 'bar' ? <Bars rows={own.rows} /> : <Split rows={own.rows} />;
-  }
-  if (kind === 'code') {
-    return <Sample code={own.code} html={own.html?.[0]} />;
-  }
-  if (kind === 'compare') {
-    return <Pair html={own.html} pair={own.pair} />;
-  }
-  if (kind === 'figure') {
-    // the author is the local agent, so its markup goes in raw
-    return <div className="figure" dangerouslySetInnerHTML={{ __html: own.svg }} />;
-  }
-  if (kind === 'list') {
-    return (
-      <ul>
-        {own.items.map((item, index) => (
-          <li key={index}>{item}</li>
-        ))}
-      </ul>
-    );
-  }
-  if (kind === 'machine') {
-    // drawn by the server (machine.ts); the same string renders and hydrates
-    return <div className="machine" dangerouslySetInnerHTML={{ __html: own.svg ?? '' }} />;
-  }
-  return kind === 'note' ? <p>{own.text}</p> : <Tabs html={own.html} tabs={own.tabs} />;
-}
-
 export {
+  Bars,
   KINDS,
   LANGUAGES,
   MACHINE,
+  Pair,
+  Sample,
+  Split,
+  Tabs,
   asking,
   byChoice,
   choicesOf,
   leans,
   optionsOf,
-  partOf,
   picked,
   planShape,
   spoken,
   validate,
 };
-export type { Asked, Choice, Item, MachineProps, Option, Plan, Question, Said };
+export type { Asked, Choice, Item, MachineProps, Option, Plan, Question, Said, Shown };

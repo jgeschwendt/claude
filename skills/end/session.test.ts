@@ -20,27 +20,27 @@ type Run = {
 };
 
 /**
-A scratch HOME whose stub `ps` prints `$ARGS` for `$CLI` alone, and whose stub `claude` and `sandman` append their argv
-to `calls` and exit `$RC`
+A scratch HOME whose stub `ps` prints `$ARGS` for `$CLI` alone and appends its caller's pid to `pids-$CLI`, and whose
+other stubs append their argv to `calls` and exit `$RC`, or 1 once `$HOME/broken` exists
 */
 const rig = async (): Promise<string> => {
   const root = await Bun.$`realpath $(mktemp -d)`.text();
   const home = root.trim();
-  const log = 'echo "$(basename "$0") $*" >>"$HOME/calls"; exit "$RC"';
-  const ps = '[ "$4" = "$CLI" ] && echo "$ARGS"';
+  const log = 'echo "$(basename "$0") $*" >>"$HOME/calls"; [ ! -e "$HOME/broken" ] && exit "$RC"';
+  const ps = 'echo "$PPID" >>"$HOME/pids-$CLI"; [ "$4" = "$CLI" ] && echo "$ARGS"';
   await Promise.all(
-    Object.entries({ claude: log, ps, sandman: log }).map(async ([stub, body]) =>
+    Object.entries({ claude: log, osascript: log, ps, sandman: log }).map(async ([stub, body]) =>
       Bun.write(`${home}/bin/${stub}`, `#!/bin/sh\n${body}\n`),
     ),
   );
-  await Bun.$`chmod 755 ${home}/bin/claude ${home}/bin/ps ${home}/bin/sandman`;
+  await Bun.$`chmod -R 755 ${home}/bin`;
   return home;
 };
 
 /**
 session.ts run as `sid` on the CLI stand-in `cli`: its exit code and stdout
 */
-const end = ({ argv = [], cli, extra = {}, home, sid }: Run): [number, string] => {
+const end = ({ argv = [], cli, extra = {}, home, sid }: Run): [number | null, string] => {
   const environment = {
     ARGS: 'claude',
     CLAUDE_CODE_SESSION_ID: sid,
@@ -80,6 +80,24 @@ const until = async (isDone: () => Promise<boolean>): Promise<void> => {
   await until(isDone);
 };
 
+const isRunning = (pid: string): boolean => {
+  try {
+    return process.kill(Number(pid), 0);
+  } catch {
+    return false;
+  }
+};
+
+/**
+Resolves once the one run of session.ts on `cli` is over: it and the child it left, the two callers of `ps`, are gone
+*/
+const finished = async (home: string, cli: Bun.Subprocess): Promise<void> =>
+  until(async () => {
+    const text = await read(`${home}/pids-${cli.pid}`);
+    const callers = text.trim().split('\n', 2);
+    return callers.length === 2 && callers.every((pid) => !isRunning(pid));
+  });
+
 /**
 A stand-in's state: running, or how it ended
 */
@@ -95,6 +113,8 @@ const files = (sid: string): string[] => [
   `tmp/claude-${process.getuid?.()}/-p/${sid}/tasks/x`,
 ];
 
+const alarm = (sid: string): string =>
+  `osascript -e on run argv -e display notification (item 1 of argv) with title "/forget did not finish" -e end run Once the session has exited, run: sandman forget ${sid}`;
 const line = (key: string, sid: string, note = ''): string => JSON.stringify({ [key]: sid, note });
 
 // Refusals exit 1 and close nothing: the daemon and its pty host by subcommand word, a dead pid, a sid that is no UUID.
@@ -134,7 +154,7 @@ macos('ends an interactive session by its pid alone', async () => {
 });
 
 // /end on a background job removes it and does nothing more; an erase whose CLI outlives the limit forgets only
-// before the close, so its child gives up and a later exit is not forgotten.
+// before the close, so its child gives up, saying so, and a later exit is not forgotten.
 macos(
   'removes a background job, and an erase gives up on a CLI that never exits',
   async () => {
@@ -145,18 +165,40 @@ macos(
       end({ cli, extra: job, home, sid: BG }),
       end({ argv: ['--erase'], cli, extra: job, home, sid: KEEP }),
     ];
-    await Bun.sleep(QUIET_MS);
+    // killed before the child has given up, the CLI is one that exited in time
+    await until(async () => {
+      const made = await calls(home);
+      return made.includes(alarm(KEEP)) && made.includes('claude rm aaaaaaaa');
+    });
     const running = state(cli);
     cli.kill();
     await Bun.sleep(2 * QUIET_MS);
     expect([runs, running, await calls(home)]).toEqual([
       [
         [0, '▸ ending aaaaaaaa\n'],
-        [0, `▸ erased ${KEEP}; the exit is watched\n`],
+        [0, `▸ erasing ${KEEP}; the rest goes once it has exited\n`],
       ],
       'running',
-      ['claude rm aaaaaaaa', 'claude rm cccccccc', `sandman forget ${KEEP}`],
+      ['claude rm aaaaaaaa', 'claude rm cccccccc', alarm(KEEP), `sandman forget ${KEEP}`],
     ]);
+  },
+  TIMEOUT_MS,
+);
+
+// A second forget that fails, after the session that could report it has gone, is a notification.
+macos(
+  'an erase that fails after the exit says so',
+  async () => {
+    const home = await rig();
+    const cli = Bun.spawn(['sleep', '60']);
+    end({ argv: ['--erase'], cli, home, sid: FG });
+    await Bun.write(`${home}/broken`, '');
+    const want = [alarm(FG), `sandman forget ${FG}`, `sandman forget ${FG}`];
+    await until(async () => {
+      const made = await calls(home);
+      return made.length === want.length;
+    });
+    expect(await calls(home)).toEqual(want);
   },
   TIMEOUT_MS,
 );
@@ -193,30 +235,27 @@ macos(
       ...logs.map(async (path) => Bun.write(`${home}/${path}`, shared('session'))),
     ]);
     const [bg, fg] = [Bun.spawn(['sleep', '60']), Bun.spawn(['sleep', '60'])];
-    const job = { CLAUDE_JOB_DIR: `${home}/.claude/jobs/aaaaaaaa` };
+    // the stand-ins die at the first signal and write nothing after it, so these two waits have nothing to wait for
+    const brief = { END_FLUSH_MS: '0', END_TERM_GRACE_MS: '0' };
+    const job = { ...brief, CLAUDE_JOB_DIR: `${home}/.claude/jobs/aaaaaaaa` };
     const runs = [
       end({ argv: ['--erase'], cli: bg, extra: job, home, sid: BG }),
-      end({ argv: ['--erase'], cli: fg, home, sid: FG }),
+      end({ argv: ['--erase'], cli: fg, extra: brief, home, sid: FG }),
     ];
-    await until(async () => {
-      const made = await calls(home);
-      return made.includes('claude rm aaaaaaaa');
-    });
+    const readShared = async (): Promise<string[]> =>
+      Promise.all(['.claude/history.jsonl', ...logs].map(async (path) => read(`${home}/${path}`)));
+    // one after the other: two at once rewrite the same shared files, and the later rename undoes the earlier
+    await finished(home, fg);
     bg.kill();
+    // both children gone, nothing is left that could still remove a thing
+    await finished(home, bg);
     const want = ['claude rm aaaaaaaa', ...[BG, BG, FG, FG].map((sid) => `sandman forget ${sid}`)];
-    await until(async () => {
-      const made = await calls(home);
-      return made.length === want.length;
-    });
-    await Bun.sleep(QUIET_MS);
     const found = await Bun.$`cd ${home} && find .claude tmp .local -type f`.text();
-    const texts = await Promise.all(
-      ['.claude/history.jsonl', ...logs].map(async (path) => read(`${home}/${path}`)),
-    );
+    const texts = await readShared();
     expect([runs, state(fg), await calls(home), sorted(found.trim().split('\n')), texts]).toEqual([
       [
-        [0, `▸ erased ${BG}; the exit is watched\n`],
-        [0, `▸ erased ${FG}; the exit is watched\n`],
+        [0, `▸ erasing ${BG}; the rest goes once it has exited\n`],
+        [0, `▸ erasing ${FG}; the rest goes once it has exited\n`],
       ],
       'SIGINT',
       want,

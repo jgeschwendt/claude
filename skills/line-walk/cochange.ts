@@ -1,12 +1,12 @@
-// cochangedOf: the cochange walk's evidence, which no walker can fetch, having no Git: the pairs of files it reaches that the same commits changed, counted from one `git log` as the walk begins, for its brief. The walk goes stale by content alone, as every walk does, so a commit that leaves its files as they are is counted when it is next walked.
+// cochangedOf: the cochange walk's evidence, which no walker can fetch, having no Git: the pairs of files it reaches that the same commits changed, counted from one `git log` as the walk begins, for its brief. Content alone begins a round, so a commit that leaves its files as they are is counted when the walk is next made.
 import type { Context } from './context';
 import { cutTo, nameOf } from './shown';
 import { type Unit, byCodeUnit, git } from './units';
 
-// how far back, and how wide a commit may be and still say its files belong together: a day's sync or an import changes everything at once. ⁅measured 2026-12-24 · the three repositories walked: claude 69 commits, half of 12 files or fewer, a quarter of 33 or more, the widest 159, 51 kept; bifrost 68, the widest 17, and nociceptor 57, the widest 18, all kept; the log 14 to 52 ms⁆
+// how far back, and how wide a commit may be and still say its files belong together: a day's sync or an import changes everything at once. ⁅measured 2026-12-24 · the three repositories walked: claude 69 commits, half of 12 files or fewer, a quarter of 33 or more, the widest 159, 51 kept; two others 68, the widest 17, and 57, the widest 18, all kept; the log 14 to 52 ms⁆
 const COMMITS = 1000;
 const WIDE = 30;
-// a pair changed together once is an accident; of the rest the most often, each line cut ⁅measured 2026-12-24 · 148 such pairs in claude, 100 in bifrost, 203 in nociceptor; past the 40th each is at 4 commits or fewer⁆
+// a pair changed together once is an accident; of the rest the most often, each line cut ⁅measured 2026-12-24 · 148 such pairs in claude, 100 and 203 in the others; past the 40th each is at 4 commits or fewer⁆
 const LEAST = 2;
 const PAIRS = 40;
 const LINE_CHARS = 1024;

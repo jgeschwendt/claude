@@ -1,8 +1,8 @@
 // End-to-end checks on what a run's scopes hold: a scope or a repository with nothing to walk costs no walk and never
-// passes for one at its fixed point; the driver in-process through `run` on the rig's fake walkers.
+// passes for a settled one; the driver in-process through `run` on the rig's fake walkers.
 import { expect, test } from 'bun:test';
 import { COMBINING_ACUTE, E_ACUTE, HOSTILE } from './characters';
-import { ledgerOf, load, save, sha256 } from './ledger';
+import { type UnitRecord, ledgerOf, load, save, sha256 } from './ledger';
 import { pooled } from './pool';
 import { GIT, invoke, recordFile, rig, watchdogs } from './rig';
 import { shown } from './shown';
@@ -14,9 +14,9 @@ const SHA1 = 40;
 /**
 a record of old/b.ts, holding one open proposal
 */
-const LEFT = {
+const LEFT: UnitRecord = {
   digest: 'd',
-  findings: [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }],
+  findings: [{ proposal: 'p', rung: 'file', weight: 'structure', what: 'w', why: 'y' }],
   unit: 'old/b.ts',
 };
 /**
@@ -88,7 +88,7 @@ test("no two lists of scopes name one walk, whatever a scope is called, and one 
   expect(walkNameOf('stack', ['a"b', 'lib'])).toBe('stack:a"b lib');
 });
 
-test('directories are walked deepest first, by depth and never by the length of a name; a change in any of them stales the walks', async () => {
+test('directories are walked deepest first, by depth and never by the length of a name, and once each, their digests as ledgers hold them', async () => {
   const { env, repository } = await rig({
     'a/b/y.ts': 'y\n',
     'lengthy/x.ts': 'x\n',
@@ -100,10 +100,10 @@ test('directories are walked deepest first, by depth and never by the length of 
     .map(({ groups }) => groups?.['name']);
   expect(walked.toArray()).toEqual(['a/b', 'a', 'lengthy', '.']);
   await Bun.write(`${repository}/lengthy/x.ts`, 'changed\n');
-  // the stack walk, stale, its proposal still open
-  const again = await invoke(env, [repository, '--jobs', JOBS]);
-  expect(again.stdout).toContain(': 3 walked, 1 awaiting verdicts ');
-  // a directory's digest is stored, so its form holds: another would stale every ledger's directories and walks
+  // the three files and the stack walk, over its open proposal
+  const again = await invoke(env, [repository, '--jobs', JOBS, '--rewalk-open']);
+  expect(again.stdout).toContain('\n4 walked, 0 errors\n');
+  // a directory's digest is stored, so its form holds: another would read as a change in every ledger
   const digestOf = async (unit: string): Promise<string> => {
     const stored = await load(`${repository}/.git/line-walk`, unit);
     return stored?.digest ?? '';
@@ -112,7 +112,7 @@ test('directories are walked deepest first, by depth and never by the length of 
   const entries = [`a\0${above}`, `lengthy\0${lengthy}`, `z.ts\0${sha256('z\n')}`];
   expect(await digestOf('.')).toBe(sha256(entries.join('\n')));
   expect(await digestOf('a/b')).toBe(sha256(`y.ts\0${sha256('y\n')}`));
-  expect(lengthy).toBe(sha256(`x.ts\0${sha256('changed\n')}`));
+  expect(lengthy).toBe(sha256(`x.ts\0${sha256('x\n')}`));
 });
 
 test("a conflicted path is walked once, not once a merge stage, and a file named as one of Linguist's marks as any other", async () => {
@@ -124,7 +124,7 @@ test("a conflicted path is walked once, not once a merge stage, and a file named
   await Bun.$`${GIT} -C ${repository} update-index --index-info < ${Buffer.from(removed + stages)}`;
   const { stdout } = await invoke(env, [repository, name, '--jobs', '1']);
   expect(stdout).toBe(
-    `file ${name} 0 findings\nwalk stack:${name} 1 findings\nfixed point after 2 passes: 2 walked, 0 errors\n`,
+    `file ${name} 0 findings\nwalk stack:${name} 1 findings\n2 walked, 0 errors\nround 1 not settled: 1 to judge · ${name} · 0 files changed since\n`,
   );
   const stack = await load(`${repository}/.git/line-walk`, `stack:${name}`);
   expect(stack?.digest).toBe(sha256(`${name}\0${sha256('a\n')}`));
@@ -145,13 +145,11 @@ test('a symlink is no unit, whatever it points at, nor is a directory of them al
   const walked = stdout.split('\n').filter((line) => /^(?:file|directory) /u.test(line));
   expect(walked).toEqual(['file a.ts 0 findings', 'directory . 0 findings']);
   await Bun.write(`${root}/outside.ts`, 'changed\n');
-  const rested = 'fixed point after 1 pass: 0 walked, 0 errors\n';
-  expect(await invoke(env, [repository])).toMatchObject({ stdout: rested });
+  const rested = '0 walked, 0 errors\nround 1 not settled: 1 to judge · . · 0 files changed since';
+  expect(await invoke(env, [repository])).toMatchObject({ stdout: `${rested}\n` });
   await Bun.$`ln -sfn b.ts ${repository}/links/in.ts`;
   const relinked = await invoke(env, [repository, '--jobs', '1']);
-  expect(relinked.stdout).toStartWith(
-    'directory . 0 findings\nfixed point after 2 passes: 1 walked',
-  );
+  expect(relinked.stdout).toBe(`${rested.replace('0 files', '1 files')}: links/in.ts\n`);
 });
 
 test('a run whose every tracked file is generated, vendored, binary, a symlink or gone from the worktree is refused; beside a file to walk, such a scope is not', async () => {
@@ -243,8 +241,8 @@ test('a scope naming exactly what Git tracks is walked, however it is composed o
       return { refused, told: told.flat(), tracked };
     }),
   );
-  const fresh = 'fixed point after 1 pass: 0 walked, 0 errors\n';
   for (const { refused, told, tracked } of walked) {
+    const fresh = `0 walked, 0 errors\nround 1 not settled: 1 to judge · ${tracked} · 0 files changed since\n`;
     expect(told[0]).toContain(`file ${tracked} 0 findings\n`);
     // typed decomposed, it is composed where Git composes; typed composed, the decomposed one Git tracks is told
     const composed = tracked === spellings[0] ? fresh : refused;
@@ -252,7 +250,7 @@ test('a scope naming exactly what Git tracks is walked, however it is composed o
   }
 });
 
-test("a file or directory named as a walk is a unit of its own beside the walk, and a scope holding a space none of two scopes': each has its record, so the run settles", async () => {
+test("a file or directory named as a walk is a unit of its own beside the walk, and a scope holding a space none of two scopes': each has its record, so none is walked twice a round", async () => {
   const { env, repository } = await rig({
     'b': 'b\n',
     'stack:.': 'a\n',
@@ -266,10 +264,9 @@ test("a file or directory named as a walk is a unit of its own beside the walk, 
   const walked = await walk('.');
   expect(walked).toContain('file ./stack:. 0 findings\nfile ./stack:x/finding.ts 3 findings\n');
   expect(walked).toContain('directory ./stack:x 0 findings\n');
-  expect(walked).toContain(
-    'walk stack:. 1 findings\nfixed point after 2 passes: 7 walked, 0 errors\n',
-  );
-  expect(await walk('.')).toBe('fixed point after 1 pass: 0 walked, 0 errors\n');
+  const stood = 'round 1 not settled: 4 to judge · . · 0 files changed since\n';
+  expect(walked).toEndWith(`walk stack:. 1 findings\n7 walked, 0 errors\n${stood}`);
+  expect(await walk('.')).toBe(`0 walked, 0 errors\n${stood}`);
   // named as --report names it
   const { stdout } = await invoke(env, [repository, '--report']);
   const [, identity = ''] = /^\.\/stack:x\/finding\.ts #1(?<at>@\w+) /mu.exec(stdout) ?? [];
@@ -278,8 +275,12 @@ test("a file or directory named as a walk is a unit of its own beside the walk, 
     stdout: './stack:x/finding.ts #1 reject\n',
   });
   // the scope is the path itself
-  expect(await walk('stack:.')).toStartWith('walk stack:stack:. 1 findings\n');
-  expect(await walk('x y')).toStartWith(String.raw`walk "stack:\"x y\"" 1 findings`);
+  expect(await walk('stack:.')).toStartWith(
+    'file ./stack:. 0 findings\nwalk stack:stack:. 1 findings\n',
+  );
+  expect(await walk('x y')).toStartWith(
+    `file x y 0 findings\n${String.raw`walk "stack:\"x y\"" 1 findings`}\n`,
+  );
   // gone, its record is forgotten as any is
   await Bun.$`${GIT} -C ${repository} rm -q ${'stack:.'}`;
   const commit = ['-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'gone'];
@@ -300,7 +301,7 @@ test("a removed scope's hostile name is told escaped, in one line, as the record
     code: 0,
     stderr: '',
     stdout: [
-      `${shown(HOSTILE)}: Git tracks no file there any more; its records are forgotten, but the judged`,
+      `${shown(HOSTILE)}: Git tracks no file there any more; its records are forgotten, but those judged or that may hold a fault`,
       `forgot ${shown(`${HOSTILE}/b.ts`)}: 1 open proposals, its unit left the tree`,
       'nothing to walk: no file is left under the scopes',
       '',
@@ -315,7 +316,7 @@ test('a scope whose files were removed is let through once, to forget the record
     code: 0,
     stderr: '',
     stdout: [
-      'old: Git tracks no file there any more; its records are forgotten, but the judged',
+      'old: Git tracks no file there any more; its records are forgotten, but those judged or that may hold a fault',
       'forgot old/b.ts: 1 open proposals, its unit left the tree',
       'nothing to walk: no file is left under the scopes',
       '',
@@ -343,5 +344,7 @@ test('a scope whose files were removed is let through once, to forget the record
   const both = await invoke(env, [repository, 'old', 'src', '--jobs', JOBS]);
   expect([both.code, both.stderr]).toEqual([0, '']);
   expect(both.stdout).toStartWith(forgetting.stdout.split('\n').slice(0, 2).join('\n'));
-  expect(both.stdout).toEndWith('fixed point after 2 passes: 3 walked, 0 errors\n');
+  expect(both.stdout).toContain(
+    '\n3 walked, 0 errors\nround 1 not settled: 1 to judge · old src · ',
+  );
 });

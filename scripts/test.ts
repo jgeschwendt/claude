@@ -16,8 +16,21 @@ if (GATE !== undefined && GATE !== '') {
   process.exit(1);
 }
 
-// its test files shared by two processes, no more: CI has three cores ⁅measured 2026-12-23 · 55 s in one process, 36 s in two⁆
-const LINE_WALK = ['bun', 'test', '--coverage', '--parallel=2', '--cwd', 'skills/line-walk'];
+const cores = navigator.hardwareConcurrency;
+// line-walk's test files are shared by a quarter of the cores, two at least, as on CI's three, and four at most: more gain nothing, since every core waits on macOS starting the tests' processes ⁅measured 2026-12-25 · 16 cores: 86 s in two, 47 s in four, 46 s in eight⁆
+const PAIR = 2;
+const FOUR = 4;
+const shared = Math.max(PAIR, Math.min(FOUR, Math.floor(cores / FOUR)));
+const LINE_WALK = [
+  'bun',
+  'test',
+  '--coverage',
+  `--parallel=${shared}`,
+  // proofs.test.ts's ten at once starve the tests beside them, 4.6 s of their 5, and end no sooner ⁅measured 2026-12-25⁆
+  '--max-concurrency=2',
+  '--cwd',
+  'skills/line-walk',
+];
 const STEPS: Record<string, string[]> = {
   // `test` leads in ab, line-walk and show: `bun --cwd <dir> test` runs the `test` script, this gate, forking without
   // end
@@ -56,7 +69,7 @@ const RECORD_BYTES = 1_048_576;
 const SAMPLE_MS = 1000;
 const SOFT_MS = 5000;
 const machine: Machine = {
-  cores: navigator.hardwareConcurrency,
+  cores,
   env: Bun.env,
   limits: { hardMs: HARD_MS, recordBytes: RECORD_BYTES, sampleMs: SAMPLE_MS, softMs: SOFT_MS },
   // the gate alone does not push it past 16 cores: a run's 136 s of CPU are some 3 threads running over a minute ⁅measured 2026-12-24 · `mise run check` under `time`, on a busy machine⁆
@@ -87,12 +100,15 @@ const areRestGreen = async (): Promise<boolean> => {
   const isOk = await isGreen(value);
   return (await areRestGreen()) && isOk;
 };
-// line-walk's two processes hold two of the cores from the start, which take the next steps once it ends
-const isPairGreen = async (): Promise<boolean> => {
+// line-walk's processes hold a core each from the start, which take the next steps once it ends
+const isLineWalkGreen = async (): Promise<boolean> => {
   const isOk = await isGreen(['line-walk', LINE_WALK]);
-  const rest = await Promise.all([areRestGreen(), areRestGreen()]);
+  const rest = await Promise.all(Array.from({ length: shared }, areRestGreen));
   return rest.every(Boolean) && isOk;
 };
-const others = Math.max(1, navigator.hardwareConcurrency - 2);
-const results = await Promise.all([isPairGreen(), ...Array.from({ length: others }, areRestGreen)]);
+const others = Math.max(1, cores - shared);
+const results = await Promise.all([
+  isLineWalkGreen(),
+  ...Array.from({ length: others }, areRestGreen),
+]);
 process.exitCode = results.every(Boolean) ? 0 : 1;

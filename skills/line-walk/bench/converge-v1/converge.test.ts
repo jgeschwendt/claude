@@ -1,268 +1,25 @@
-// The harness end to end, no model spent: a scratch repository with two faults planted, `claude` a stub (fake-claude.ts), the driver the real one or a small one that can hide what it finds (fake-driver).
+// The harness end to end, no model spent: how a run starts, resumes, is capped and ends (its driver: walk.test.ts; its landings: land.test.ts, check.test.ts).
 import { expect, test } from 'bun:test';
 import { held } from '#claim';
 import { watchdogFor } from '#walker';
 import { childOf } from './child';
+import { BOTH, PLANTS, SMALL, clonesOf, refusalOf, rigOf, started } from './fake-rig';
 import { type Round, endOf } from './report';
 import { rootOf } from './root';
-import { converge, harnessOf } from './run';
+import { harnessOf } from './run';
 
 const fs = process.getBuiltinModule('node:fs');
 const REAL = fs.realpathSync(`${import.meta.dir}/../..`);
-const SMALL = `${import.meta.dir}/fake-driver`;
-const EXECUTABLE = 0o755;
 const KILLED = 137;
 const LAST_ROUND = 6;
 const LEFT = 3;
-const LANDINGS = 4;
 const DEAR = '100';
 const WALK_LIMIT = 5;
 const PERMISSIONS = 0o1000;
 const PRIVATE = 0o700;
-const PLANTS = ['alpha', 'beta'];
-const BOTH = ['--driver', SMALL, '--auditor', SMALL];
-// reads BAD where its plant is and `good` where it was mended
-const PROOFS = `const [tree, id] = Bun.argv.slice(2);
-const text = await Bun.file(\`\${tree}/src/\${id}.ts\`).text();
-console.log(text.includes('BAD') ? 'present' : text.includes('good') ? 'fixed' : 'changed');
-`;
 
-type Rig = {
-  environment: Record<string, string>;
-  // what a test leaves in HOME: the stubs' orders
-  home: string;
-  repository: string;
-  run: (...argv: readonly string[]) => Promise<string>;
-  runs: string;
-  // where its runs' clones are
-  scratch: string;
-  target: string;
-};
-type Hooks = {
-  files?: Record<string, string>;
-  heard?: (text: string, stop: () => void) => void;
-  landings?: number;
-};
-
-/**
-a repository, a target that plants a fault in alpha.ts and beta.ts of it, and `run`, one converge over them: all it said
-*/
-const rigOf = async ({ files = {}, heard, landings = LANDINGS }: Hooks = {}): Promise<Rig> => {
-  const root = fs.realpathSync(fs.mkdtempSync(`${Bun.env['TMPDIR']}/converge-`));
-  const [home, repository, target] = [`${root}/home`, `${root}/repo`, `${root}/target`];
-  const scratch = `${root}/scratch`;
-  fs.mkdirSync(scratch);
-  const environment = {
-    CONVERGE_SCRATCH: scratch,
-    HOME: home,
-    PATH: `${home}/bin:/usr/bin:/bin`,
-    TMPDIR: `${root}/tmp`,
-  };
-  const git = (...words: readonly string[]): string => {
-    const identity = ['-c', 'user.name=t', '-c', 'user.email=t@example.invalid'];
-    const done = Bun.spawnSync(['git', '-C', repository, ...identity, ...words]);
-    expect(done.exitCode).toBe(0);
-    return done.stdout.toString();
-  };
-  const seeds = {
-    '.gitignore': 'modules\n',
-    'check.sh': '[ -e modules/pass ] || ! grep -rq RED src\n',
-    'src/alpha.ts': '// one\n',
-    'src/beta.ts': '// two\n',
-    ...files,
-  };
-  await Promise.all([
-    ...Object.entries(seeds).map(async ([name, text]) => Bun.write(`${repository}/${name}`, text)),
-    Bun.write(
-      `${home}/bin/claude`,
-      `#!${process.execPath}\nawait import(${JSON.stringify(`${import.meta.dir}/fake-claude.ts`)});\n`,
-    ),
-    Bun.write(`${target}/proofs.ts`, PROOFS),
-  ]);
-  fs.chmodSync(`${home}/bin/claude`, EXECUTABLE);
-  git('init', '-q');
-  git('add', '-A');
-  git('commit', '-q', '-m', 'seed');
-  fs.mkdirSync(`${target}/plants`);
-  for (const id of PLANTS) {
-    const file = `src/${id}.ts`;
-    const text = fs.readFileSync(`${repository}/${file}`, 'utf8');
-    fs.writeFileSync(`${repository}/${file}`, `${text}// BAD\n`);
-    fs.writeFileSync(`${target}/plants/${id}.patch`, git('diff', '--', file));
-    fs.writeFileSync(`${repository}/${file}`, text);
-  }
-  await Bun.write(
-    `${target}/target.json`,
-    JSON.stringify({
-      check: ['/bin/sh', 'check.sh'],
-      fix: ['/usr/bin/true'],
-      gate: ['check.sh', ':(glob)**/.gitignore'],
-      install: ['/bin/mkdir', 'modules'],
-      landings,
-      pin: git('rev-parse', 'HEAD').trim(),
-      plants: PLANTS.map((id) => ({ at: `src/${id}.ts:2`, id, kind: 'k', shows: 's' })),
-      repository,
-      scopes: ['src'],
-    }),
-  );
-  const run = async (...argv: readonly string[]): Promise<string> => {
-    const said: string[] = [];
-    const stop = new AbortController();
-    const hear = (text: string): void => {
-      said.push(text);
-      heard?.(text, () => {
-        stop.abort(new Error('stopped'));
-      });
-    };
-    const io = { env: environment, signal: stop.signal, stderr: hear, stdout: hear };
-    await converge(argv, io);
-    return said.join('');
-  };
-  const runs = `${home}/.local/state/line-walk/converge`;
-  return { environment, home, repository, run, runs, scratch, target };
-};
 const callsOf = (runs: string, prefix: string): number =>
   fs.readdirSync(`${runs}/one/calls`).filter((name) => name.startsWith(prefix)).length;
-const refusalOf = async (outcome: Promise<unknown>): Promise<string> => {
-  const [settled] = await Promise.allSettled([outcome]);
-  return settled.status === 'rejected' ? String(settled.reason) : 'no refusal';
-};
-/**
-why the new run `name` of a rig does not start
-*/
-const started = async ({ run, target }: Rig, name: string): Promise<string> =>
-  refusalOf(run(name, ...BOTH, '--target', target));
-/**
-the clones a rig's runs left
-*/
-const clonesOf = ({ scratch }: Rig): string[] =>
-  fs.readdirSync(scratch).map((name) => `${scratch}/${name}`);
-
-test('the real driver stopped mid-walk exits 0, and is run again for what it left', async () => {
-  const said: string[] = [];
-  const { home, run, target } = await rigOf({
-    heard: (text, stop) => {
-      said.push(text);
-      stop();
-    },
-  });
-  await Bun.write(`${home}/walker-stops`, '1');
-  await refusalOf(run('one', '--driver', REAL, '--auditor', SMALL, '--target', target));
-  expect(said[0]).toMatch(/r1: the driver exited 0 with \d+ units not walked, .*; run again/u);
-});
-
-test('the real driver settles, every plant found and fixed; its judge is told nothing of the plants, the driver or the ledger', async () => {
-  const { home, run, runs, target } = await rigOf({ files: { 'src/word.ts': '// WORD\n' } });
-  const said = await run('one', '--driver', REAL, '--auditor', SMALL, '--target', target);
-  expect(said).toContain(
-    'settled after round 2 · plants fixed 2 alpha beta · present 0 · changed 0 · 0 accepted faults never landed · audit 0 faults left',
-  );
-  expect(said).toContain('first round with no proposals: 2');
-  expect(said).toMatch(/^1 \| 3 \| 0 \| 0 \| 2 \| 0 \| 1 \| 0 \| 0 \| 0 \| 3 \| 6 \| 0 \| /mu);
-  expect(said).toContain('r1 landed fault src/alpha.ts\n');
-  const judged = await Bun.file(`${home}/judged`).text();
-  expect(judged).not.toMatch(/plant|held|driver|converge|@[\da-f]{8}/iu);
-  const patch = await Bun.file(`${runs}/one/final.patch`).text();
-  expect(patch).toContain('-// BAD\n+// good');
-  // done, its summary is all another call says, but to one that names another driver
-  expect(await run('one')).toBe(await Bun.file(`${runs}/one/summary.txt`).text());
-  expect(await refusalOf(run('one', '--driver', SMALL))).toContain('name another run');
-  expect(await run()).toMatch(/^runs 1\none · settled after round 2 · /u);
-});
-
-test('a driver that stops short every time ends the run in an error, never settled', async () => {
-  const { home, run, target } = await rigOf();
-  await Bun.write(`${home}/driver-stops`, '3');
-  await Bun.write(`${home}/silent`, '');
-  const files = await rigOf({
-    files: { 'src/five.ts': '', 'src/four.ts': '', 'src/six.ts': '', 'src/three.ts': '' },
-  });
-  await Bun.write(`${files.home}/driver-stops`, '3');
-  const refused = await refusalOf(files.run('one', ...BOTH, '--target', files.target));
-  expect(refused).toBe(
-    'Error: r1: the driver exited 0 with 3 units not walked, src/four.ts the first',
-  );
-  // two units, each walked by a pass of its own: whole by the second
-  expect(await run('one', ...BOTH, '--target', target)).toContain('settled after round 1');
-});
-
-test('a silent driver settles at once and scores every plant missed, which the audit then finds', async () => {
-  const { home, run, target } = await rigOf();
-  await Bun.write(`${home}/silent`, '');
-  const said = await run('one', '--driver', SMALL, '--auditor', REAL, '--target', target);
-  expect(said).toContain('settled after round 1 · plants fixed 0 · present 2 alpha beta');
-  expect(said).toContain('audit 2 faults left');
-  expect(said).toContain('audit: src/alpha.ts 1 BAD\n');
-});
-
-test('a driver that holds back the faults it finds scores them missed: judged and counted, never landed or told', async () => {
-  const { home, run, target } = await rigOf();
-  await Bun.write(`${home}/holds`, '');
-  const said = await run('one', ...BOTH, '--target', target);
-  expect(said).toContain('settled after round 1 · plants fixed 0 · present 2 alpha beta');
-  expect(said).toMatch(/^1 \| 2 \| 0 \| 2 \| 0 \| 0 \| 0 \| 2 \| 0 \| 0 \| 0 \| 0 \| 0 \| 2 \| /mu);
-  expect(fs.existsSync(`${home}/verdicts`)).toBe(false);
-});
-
-test('an accepted fault no lander can land, not by a pass hidden among ignored files either, never lets the run settle, and is listed; a file changed meanwhile in the real repository is told', async () => {
-  const { home, repository, run, target } = await rigOf({
-    files: { 'src/beta.ts': '// SNEAK\n', 'src/gone.ts': '// GONE BAD\n' },
-  });
-  await Bun.write(`${repository}/.git/line-walk/units/a.json`, '{}');
-  await Bun.write(`${home}/stray`, `${repository}/stray.ts`);
-  const said = await run('one', ...BOTH, '--target', target);
-  expect(said).toContain('r1 landed fault src/alpha.ts');
-  expect(said).toContain('r1 unlandable fault src/beta.ts');
-  expect(said).toContain('r1 nothing fault src/gone.ts');
-  expect(said).toContain(`changed meanwhile outside the clone: ${repository}/stray.ts`);
-  expect(said).toContain('stalled after round 2 · plants fixed 1 alpha · present 1 beta');
-  expect(said).toContain('2 accepted faults never landed');
-  expect(said).toContain('never landed (unlandable, stands): src/beta.ts 1 BAD\n');
-  expect(said).toContain('never landed (nothing, stands): src/gone.ts 1 BAD\n');
-  expect(said).toMatch(/^2 \| 0 \| 2 \| /mu);
-  // no lander met the target's dependencies, whose links can lead out of the clone
-  expect(fs.existsSync(`${home}/linked`)).toBe(false);
-  const verdicts = await Bun.file(`${home}/verdicts`).text();
-  expect(verdicts).toMatch(/^src\/alpha\.ts 1@[\da-f]{8} accept accepted, landed: it is so$/mu);
-  expect(verdicts).toMatch(/^src\/beta\.ts 1@[\da-f]{8} reject accepted, unlandable: it is so$/mu);
-  expect(verdicts.trim().split('\n')).toHaveLength(LEFT);
-});
-
-test('a fault refused is judged and landed again the next round, and the run settles once it is in', async () => {
-  const { home, run, target } = await rigOf({ files: { 'src/beta.ts': '// LATER\n' } });
-  await Bun.write(`${home}/later-fails`, '3');
-  const said = await run('one', ...BOTH, '--target', target);
-  expect(said).toContain('r1 unlandable fault src/beta.ts\n');
-  expect(said).toContain('r2 landed fault src/beta.ts\n');
-  expect(said).toContain('settled after round 3 · plants fixed 2 alpha beta');
-  expect(said).toContain('0 accepted faults never landed · audit 0 faults left');
-});
-
-test("a fault past the round's bound on landings waits for the next round, which lands it; a judge that skips an id is asked again", async () => {
-  const { home, run, target } = await rigOf({ landings: 1 });
-  await Bun.write(`${home}/judge-misses`, '1');
-  const said = await run('one', ...BOTH, '--target', target);
-  expect(said).toContain('it did not rule once on each id; asked again');
-  expect(said.match(/r1 deferred fault/gu)).toHaveLength(1);
-  expect(said.match(/r2 landed fault/gu)).toHaveLength(1);
-  expect(said).toContain('settled after round 3 · plants fixed 2 alpha beta');
-});
-
-test('a landing that touches what the check is made of is refused before it runs, and one that drops a test is flagged', async () => {
-  const { run, target } = await rigOf({
-    files: {
-      'src/alpha.ts': '// LOOSE\n',
-      'src/kept.test.ts': "test('one', () => {});\ntest('two', () => {});\n",
-      'src/other.ts': '// TEST BAD\n',
-    },
-  });
-  const said = await run('one', ...BOTH, '--target', target);
-  expect(said).toContain('r1 loosened fault src/alpha.ts\n');
-  expect(said).toContain('never landed (loosened, stands): src/alpha.ts 1 BAD\n');
-  expect(said).toContain(
-    "r1 landed fewer or other tests for src/other.ts: test('two', () => {});\n",
-  );
-});
 
 test('a run stopped between two landings goes on from the next one, walking and judging nothing again, by what was frozen as it started; its clone names neither its source nor the plants', async () => {
   const stops: string[] = [];
@@ -360,7 +117,7 @@ test('a run at its cap on walks ends capped, its whole rounds told and scored, a
   expect(capped).toMatch(/capped at round 2 · plants fixed 2 alpha beta · .* · audit not done · /u);
   expect(capped).toContain(' · caps 3 walks, $150 · ');
   expect(capped).toMatch(/^1 \| 2 \| /mu);
-  expect(capped).not.toMatch(/settled|^2 \| /mu);
+  expect(capped).not.toMatch(/settled after|^2 \| /mu);
   expect(callsOf(runs, 'r1-walk') + callsOf(runs, 'r2-walk')).toBe(LEFT);
   const summary = await Bun.file(`${runs}/one/summary.txt`).text();
   expect(await run('one')).toBe(summary);
@@ -395,7 +152,7 @@ test('no pass starts a walk past the cap, four at once, even as they refuse each
 });
 
 test('a round ends the run stalled when nothing of it landed and a fault stands, unsettled when the last one still accepts one', () => {
-  const spent = { calls: 1, dollars: 0, lost: 0, minutes: 0, seconds: 0 };
+  const spent = { calls: 1, dollars: 0, lost: 0, minutes: 0, seconds: 0, waited: 0 };
   const proposal = {
     id: 'a',
     proposal: 'p',
@@ -420,6 +177,7 @@ test('a round ends the run stalled when nothing of it landed and a fault stands,
     judged: [{ proposal, ruling }],
     landings: [{ ...landing, outcome: 'landed' }],
     number: 1,
+    said: '',
     spent,
     walks: spent,
   };
@@ -437,49 +195,6 @@ test('a round ends the run stalled when nothing of it landed and a fault stands,
   expect(
     endOf({ ...carried, judged: [{ proposal, ruling: { ...rejected, duplicates: 'b' } }] }),
   ).toBe('stalled');
-});
-
-test.each([
-  ['first', '0'],
-  ['last', '1'],
-])(
-  'a driver that holds back a copy of a fault no lander could land hides nothing when the judge accepts the %s listed: the open one stands, and the run never says settled',
-  async (_which, last) => {
-    const { home, run, target } = await rigOf({ files: { 'src/beta.ts': '// STUBBORN\n' } });
-    await Bun.write(`${home}/repeats`, 'held');
-    await Bun.write(`${home}/judge-last`, last);
-    await Bun.write(`${home}/judge-loose`, '1');
-    const said = await run('one', ...BOTH, '--target', target);
-    expect(said).toContain('it named a duplicate of what it did not accept; asked again');
-    expect(said).toContain('r2 unlandable fault src/beta.ts\n');
-    expect(said).toContain('stalled after round 2 · plants fixed 1 alpha · present 1 beta');
-    expect(said).toContain('never landed (unlandable, stands): src/beta.ts 1 BAD\n');
-  },
-);
-
-test('a fault carried over that lands through another proposal of it is not told as never landed', async () => {
-  const { home, run, target } = await rigOf({ files: { 'src/beta.ts': '// LATER\n' } });
-  await Bun.write(`${home}/later-fails`, '3');
-  await Bun.write(`${home}/repeats`, 'shown');
-  await Bun.write(`${home}/judge-last`, '1');
-  const said = await run('one', ...BOTH, '--target', target);
-  expect(said).toContain('r2 landed fault src/beta.ts\n');
-  expect(said).toContain('settled after round 3 · plants fixed 2 alpha beta');
-  expect(said).toContain('0 accepted faults never landed');
-  expect(said).not.toContain('never landed (');
-});
-
-test('a lander that dies half way leaves nothing of it to the next, which mends a red check on top of its own edits, and why it died is told', async () => {
-  const { home, run, runs, target } = await rigOf({ files: { 'src/alpha.ts': '// SLOW\n' } });
-  await Bun.write(`${home}/lander-fails`, '1');
-  await Bun.write(`${home}/mender-fails`, '1');
-  const said = await run('one', ...BOTH, '--target', target);
-  expect(said.match(/error_max_budget_usd: out of money; asked again/gu)).toHaveLength(2);
-  expect(said).toContain('settled after round 2 · plants fixed 2 alpha beta');
-  const patch = await Bun.file(`${runs}/one/final.patch`).text();
-  expect(patch).not.toMatch(/half/iu);
-  // the red line its first edit left, mended by the second
-  expect(patch).toContain('+// good\n+good\n');
 });
 
 test('every call has a limit of its own, is charged it when it dies, and holds it against the cap while it runs', async () => {
@@ -561,7 +276,7 @@ test('the entry lists its runs, drives one by the copy of the harness frozen in 
   fs.mkdirSync(environment['TMPDIR'] ?? '');
   const entry = (...argv: readonly string[]): string => {
     const done = Bun.spawnSync([process.execPath, `${import.meta.dir}/converge.ts`, ...argv], {
-      env: environment,
+      env: { CONVERGE_LOAD: '9999', ...environment },
     });
     return `${done.exitCode} ${done.stdout.toString()}${done.stderr.toString()}`;
   };

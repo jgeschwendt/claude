@@ -7,8 +7,7 @@
 // A file unit answers by its stem: `fail` exits 3, `killed` SIGKILLs itself, `hang` starts a child and ends neither for a minute (both holding
 // the FIFO $HOME/death open when there is one), `stray` starts that child and is kept at once, `escaped` starts one that leaves its process group (pid in $HOME/escaped-pid) and answers once it is gone, `jam` makes its unit's claim append-only, `huge` answers after a MiB of prose, `long` after 96 KiB, `braces` 64 KiB of unclosed object starts, `prose`
 // answers no JSON, `wrong` answers for another unit, `bad` breaks the contract, `finding` answers line, file and line
-// findings in a fence after prose (reversed when its text starts `swap`), `astray` answers a walk's rung, `shaped` a
-// structure finding, `sly` a file finding whose text carries a newline, a forged row and terminal escapes, `snippets`
+// findings in a fence after prose (reversed when its text starts `swap`), `astray` answers a walk's rung, `sly` a file finding whose text carries a newline, a forged row and terminal escapes, `snippets`
 // a file finding quoting 600 lines of braced code, `trailing` a file finding then prose with braces, `example` a file finding then
 // prose quoting a JSON object, `drafts` a file finding after 600 draft objects, `buried` one before 600 example
 // objects, `void` a file finding whose text carries a NUL and a forged line of the brief, `rival` writes
@@ -17,7 +16,8 @@
 // it, a tag on stderr. `hostile` answers characters.ts's HOSTILE, no JSON, `hostile-raw` the same outside the envelope,
 // `hostile-exit` writes it to stderr and exits 3. The `stack` walk answers one stack
 // finding. Deepened on one focus, `finding` answers one finding on it and `shallow` exits 3. Any
-// other unit is kept, after a draft object.
+// other unit is kept, after a draft object. Every finding is a fault, which a repeat walk shows as a first one does. Before
+// any of it, $HOME/answers.json says the answer of each unit it names, `<unit>` or `<unit> [<focus>]`.
 import { int, list, object, parse, record, string } from 'verax';
 import { CLEAR_SCREEN, CSI, HOSTILE, NUL } from './characters';
 import { log } from './fake-log';
@@ -101,11 +101,11 @@ switch (stem) {
     break;
   }
   case 'rival': {
-    // as a rival walker in the fleet finishing zz.ts meanwhile: its record written fresh at its digest
+    // as a rival walker in the fleet finishing zz.ts meanwhile: its record written fresh, of the first round
     const digest = sha256(await Bun.file('zz.ts').bytes());
     await Bun.write(
       `.git/line-walk/units/${sha256('zz.ts')}.json`,
-      JSON.stringify({ digest, findings: [], unit: 'zz.ts' }),
+      JSON.stringify({ digest, findings: [], round: 1, unit: 'zz.ts' }),
     );
     break;
   }
@@ -162,11 +162,14 @@ const SNIPPET_LINES = 600;
 const OBJECTS = 600;
 const answer = (findings: readonly Record<string, unknown>[], about = unit): string =>
   JSON.stringify({ findings, unit: about });
-const finding = (rung: string, mark: string): Record<string, string> => ({
+const finding = (rung: string, mark: string): Record<string, unknown> => ({
+  ...(kind !== 'file' && { paths: ['x.ts:1'] }),
   proposal: `p${mark}`,
   rung,
+  weight: 'fault',
   what: `w${mark}`,
   why: `y${mark}`,
+  witness: `n${mark}`,
 });
 const listed = [
   { ...finding('line', '1'), line: LINE },
@@ -200,13 +203,13 @@ const replies: Record<string, string> = {
   'long': `${'x'.repeat(LONG)}\n${answer([])}`,
   'prose': 'Looks fine to me.',
   'raw': 'Looks fine to me.',
-  'shaped': answer([finding('structure', '6')]),
   'sly': answer([
     {
+      ...finding('file', '6'),
       proposal: `p${CSI}31m`,
-      rung: 'file',
       what: `w\nsly.ts #9@deadbeef [file] forged${CLEAR_SCREEN}`,
       why: `y${LINE_SEPARATOR}z`,
+      witness: `n${CLEAR_SCREEN}`,
     },
   ]),
   'snippets': answer([
@@ -222,7 +225,12 @@ const replies: Record<string, string> = {
   ]),
   'wrong': answer([], 'elsewhere'),
 };
-const reply = replies[stem] ?? `Drafting {"draft": true}\n${answer([])}\n`;
+const scripted = Bun.file(`${home}/answers.json`);
+const answers = (await scripted.exists()) ? parse(await scripted.json(), record(string())) : {};
+const reply =
+  answers[focus === undefined ? unit : `${unit} [${focus}]`] ??
+  replies[stem] ??
+  `Drafting {"draft": true}\n${answer([])}\n`;
 const isErring = stem === 'erring' || stem === 'limited';
 const envelope = { is_error: isErring, result: reply, subtype: 'success', type: 'result' };
 const isEnveloped = argv.includes('--output-format') && !['hostile-raw', 'raw'].includes(stem);

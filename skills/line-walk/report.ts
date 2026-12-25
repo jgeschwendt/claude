@@ -1,14 +1,21 @@
-// report: the open proposals across the ledger (no verdict yet), in the ladder's ranks — walks first, then structure,
-// then the rungs top down, then what a rung or walk the ladder no longer has left — each named `<n>@<id>` as --verdict takes it, numbered within its unit and its identity's
-// prefix beside the number, so a re-walk that renumbers the unit is caught; units in code-unit order, so the same
-// ledger prints the same bytes.
-import type { Io } from './context';
-import { type Finding, type UnitRecord, all, identityOf } from './ledger';
+// report: how the newest round of each scopes stands (rounds.ts), then the open proposals across the ledger (no verdict
+// yet), or with --held those a repeat walk held back in their place, then the accepted faults still to land; each list in the
+// ladder's ranks — walks first, then the rungs top down, then what a rung or walk the ladder no longer has left — and each
+// finding named `<n>@<id>` as --verdict takes it, numbered within its unit and its identity's prefix beside the
+// number, so a re-walk that renumbers the unit is caught; units in code-unit order, so the same ledger prints the same bytes.
+import type { Context } from './context';
+import { type Finding, type UnitRecord, all, identityOf, isBack, isOpen } from './ledger';
+import { newestOf, roundsIn } from './rounds';
 import { nameOf, shown } from './shown';
-import { byCodeUnit } from './units';
+import { isToLand, standingLineOf, standingOf } from './standing';
+import { byCodeUnit, unitsOf } from './units';
 
 // the identity's hex a reference shows: one in four billion collides within a unit
 const IDENTITY_SHOWN = 8;
+// what follows each list
+const JUDGE =
+  'next: walk.ts <repo> --verdict <unit> <n>@<id> accept|reject "<reason>" | dup <unit> <m>@<id>\n';
+const LAND = 'next: walk.ts <repo> --verdict <unit> <n>@<id> landed, each once its fix is in\n';
 
 type Numbered = { at: number; finding: Finding; number: number; record: UnitRecord };
 
@@ -41,31 +48,58 @@ a finding as --verdict names it: `<number>@<the first IDENTITY_SHOWN hex of its 
 const refOf = (number: number, finding: Finding): string =>
   `${number}@${identityOf(finding).slice(0, IDENTITY_SHOWN)}`;
 /**
-a finding's rung, line and change in one phrase, the walker's text shown escaped
+a finding's rung, weight (none from before walks weighed), place and change in one phrase, the walker's text shown escaped
 */
-const lineOf = ({ line, proposal, rung, what }: Finding): string =>
-  `[${rung}] ${line === undefined ? '' : `${line} `}${shown(what)} → ${shown(proposal)}`;
-
-const report = async (state: string, ranks: readonly string[], io: Io): Promise<number> => {
+const lineOf = ({ end, line, paths, proposal, rung, ...finding }: Finding): string => {
+  const { weight, weighed = weight, what } = finding;
+  const lines = line === undefined || end === undefined || end === line ? line : `${line}-${end}`;
+  const at = [weighed, lines, ...(paths ?? []).map((path) => nameOf(path))];
+  const said = at.filter((each) => each !== undefined).map((each) => `${each} `);
+  return `[${rung}] ${said.join('')}${shown(what)} → ${shown(proposal)}`;
+};
+/**
+`listed` in `ranks`' order as the report's rows, a fault's witness after its why
+*/
+const rowsOf = (listed: readonly Numbered[], ranks: readonly string[]): string => {
   // a rung or walk the ladder no longer has after all it has
   const rankOf = ({ finding: { rung } }: Numbered): number =>
     ranks.includes(rung) ? ranks.indexOf(rung) : ranks.length;
   // a rank's findings stay in `numbered`'s order, by unit then number: the sort is stable
-  const open = numbered(await all(state))
-    .filter(({ finding }) => finding.verdict === undefined)
-    .toSorted((left, right) => rankOf(left) - rankOf(right));
-  const units = new Set(open.map(({ record }) => record.unit));
-  // a focus record's findings are on its focus alone, so their rung is the focus
-  const rows = open.map(
-    ({ finding, number, record }) =>
-      `${nameOf(record.unit)} #${refOf(number, finding)} ${lineOf(finding)} (${shown(finding.why)})\n`,
+  return listed
+    .toSorted((left, right) => rankOf(left) - rankOf(right))
+    .map(({ finding, number, record }) => {
+      const { why, witness } = finding;
+      const seen = witness === undefined ? '' : ` witness ${shown(witness)}`;
+      return `${nameOf(record.unit)} #${refOf(number, finding)} ${lineOf(finding)} (${shown(why)})${seen}\n`;
+    })
+    .join('');
+};
+// what a report or a verdict is made with
+type Reported = Omit<Parameters<typeof unitsOf>[0], 'scopes'> & Pick<Context, 'state'>;
+
+const report = async (context: Reported, isHeld: boolean): Promise<number> => {
+  const { ranks } = context.ladder;
+  const records = await all(context.state);
+  const findings = numbered(records);
+  const listed = findings.filter(({ finding }) => (isHeld ? isBack(finding) : isOpen(finding)));
+  const units = new Set(listed.map(({ record }) => record.unit));
+  const landing = findings.filter(({ finding }) => isToLand(finding));
+  const newest = newestOf(await roundsIn(context.state));
+  // how each stands on the tree now
+  const lines = newest.values().map(async (round) => {
+    const now = await unitsOf({ ...context, scopes: round.scopes });
+    return standingLineOf(standingOf(round, records, now));
+  });
+  context.io.stdout(
+    [
+      `${isHeld ? 'held' : 'proposals'} ${listed.length} · ${units.size} units\n`,
+      ...(await Promise.all(lines)),
+      rowsOf(listed, ranks),
+      listed.length > 0 ? JUDGE : '',
+      landing.length > 0 ? `to land ${landing.length}\n${rowsOf(landing, ranks)}${LAND}` : '',
+    ].join(''),
   );
-  const next =
-    open.length === 0
-      ? ''
-      : 'next: walk.ts <repo> --verdict <unit> <n>@<id> accept|reject "<reason>" | dup <unit> <m>@<id>\n';
-  io.stdout(`proposals ${open.length} · ${units.size} units\n${rows.join('')}${next}`);
   return 0;
 };
 
-export { type Numbered, lineOf, numbered, refOf, report };
+export { type Numbered, type Reported, lineOf, numbered, refOf, report };

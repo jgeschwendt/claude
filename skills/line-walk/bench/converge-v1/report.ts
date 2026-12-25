@@ -9,8 +9,15 @@ type Caps = { dollars: number; walks: number };
 // what one call may take, in dollars: claude stops it at the end of the turn that passes this
 const WALK_LIMIT = 5;
 const ASK_LIMIT = 10;
-// `lost`: the calls that left no envelope, each charged its limit
-type Spent = { calls: number; dollars: number; lost: number; minutes: number; seconds: number };
+// `lost`: the calls that left no envelope, each charged its limit; `waited`: the minutes waited for a quiet Mac, not in `minutes`
+type Spent = {
+  calls: number;
+  dollars: number;
+  lost: number;
+  minutes: number;
+  seconds: number;
+  waited: number;
+};
 type Judged = { proposal: Proposal; ruling: Ruling };
 type Round = {
   // the ids of the faults that stood open before it, judged again among `judged`
@@ -18,6 +25,8 @@ type Round = {
   judged: readonly Judged[];
   landings: readonly Landing[];
   number: number;
+  // how the driver itself says it stands after its verdicts, empty of one that says nothing
+  said: string;
   spent: Spent;
   walks: Spent;
 };
@@ -26,6 +35,10 @@ type Result = {
   audit: { faults?: readonly string[]; spent: Spent };
   caps: Caps;
   end: End;
+  // why the target's whole gate is red on the last tree and not on the planted one
+  gate: readonly string[];
+  // a round's at most
+  landings: number;
   // the round it ended in, which a cap may have cut short
   number: number;
   plants: readonly { id: string; score: Scores[string] }[];
@@ -49,7 +62,10 @@ const COLUMNS = [
   'walks',
   'walker s',
   'min',
+  'waited min',
   '$',
+  'settled?',
+  "settled, by the driver's word?",
 ];
 const CENTS = 2;
 const ROUNDS = 6;
@@ -141,9 +157,22 @@ const lostOf = ({ judged, landings, number }: Round): string[] =>
       const landed = judged.find(({ proposal }) => proposal.id === id);
       return `r${number} landed fewer or other tests for ${landed?.proposal.unit}: ${lost.join(' · ')}`;
     });
+/**
+what a round accepted past its bound on landings: a baseline lands all of it, so this one is no whole measure
+*/
+const boundIn = ({ judged, landings, number }: Round, bound: number): string[] => {
+  const past = landings.filter(({ outcome }) => outcome === 'deferred').map(({ id }) => id);
+  const faults = judged.filter((each) => isFault(each) && past.includes(each.proposal.id));
+  return past.length === 0
+    ? []
+    : [
+        `r${number} reached the bound of ${bound} landings: ${past.length} accepted not tried, ${faults.length} of them faults, which wait for the next round`,
+      ];
+};
 const countOf = (from: readonly Judged[], weight: string): number =>
   from.filter(({ ruling }) => ruling.weight === weight).length;
-const rowOf = ({ carried, judged, landings, number, spent, walks }: Round): string => {
+const rowOf = (round: Round): string => {
+  const { carried, judged, landings, number, said, spent, walks } = round;
   const accepted = judged.filter(({ ruling }) => ruling.verdict === 'accept');
   const shown = accepted.filter((each) => isShown(each));
   const landed = landings.filter(({ outcome }) => outcome === 'landed');
@@ -162,11 +191,15 @@ const rowOf = ({ carried, judged, landings, number, spent, walks }: Round): stri
     walks.calls,
     walks.seconds.toFixed(0),
     spent.minutes.toFixed(0),
+    spent.waited.toFixed(0),
     spent.dollars.toFixed(CENTS),
+    endOf(round) === 'settled' ? 'yes' : 'no',
+    said || 'says nothing',
   ].join(' | ');
 };
 const summaryOf = (result: Result): string => {
-  const { audit, caps, end, number, plants, rounds, spent, start } = result;
+  const { audit, caps, end, gate, landings, number, plants, rounds, spent, start } = result;
+  const whole = gate.length === 0 ? 'green' : `red (${gate.join('; ')})`;
   const ended = end === CAPPED ? 'capped at' : `${end} after`;
   const left = audit.faults === undefined ? 'not done' : `${audit.faults.length} faults left`;
   const scores = (['fixed', 'present', 'changed'] as const).map((score) => {
@@ -178,10 +211,11 @@ const summaryOf = (result: Result): string => {
   const lost = spent.lost > 0 ? ` (${spent.lost} left no envelope, charged at the limit)` : '';
   const refused = refusedOf(rounds);
   return [
-    `${ended} round ${number} · plants ${scores.join(' · ')} · ${refused.length} accepted faults never landed · audit ${left} · ${start.driver}@${start.driverDigest}`,
-    `first round with no proposals: ${quiet} · ${spent.calls} claude calls${lost} · ${spent.minutes.toFixed(0)} min · $${spent.dollars.toFixed(CENTS)}, the audit's $${audit.spent.dollars.toFixed(CENTS)} in it · caps ${caps.walks} walks, $${caps.dollars} · passed at most by the last turn of each call in flight, a walk's limit $${WALK_LIMIT}, another call's $${ASK_LIMIT} · frozen ${start.digest}`,
+    `${ended} round ${number} · plants ${scores.join(' · ')} · ${refused.length} accepted faults never landed · audit ${left} · whole gate ${whole} · ${start.driver}@${start.driverDigest}`,
+    `first round with no proposals: ${quiet} · ${spent.calls} claude calls${lost} · ${spent.minutes.toFixed(0)} min and ${spent.waited.toFixed(0)} waiting for a quiet Mac · $${spent.dollars.toFixed(CENTS)}, the audit's $${audit.spent.dollars.toFixed(CENTS)} in it · caps ${caps.walks} walks, $${caps.dollars} · passed at most by the last turn of each call in flight, a walk's limit $${WALK_LIMIT}, another call's $${ASK_LIMIT} · frozen ${start.digest}`,
     COLUMNS.join(' | '),
     ...rounds.map((round) => rowOf(round)),
+    ...rounds.flatMap((round) => boundIn(round, landings)),
     ...refused,
     ...rounds.flatMap((round) => lostOf(round)),
     ...(audit.faults ?? []).map((fault) => `audit: ${fault}`),

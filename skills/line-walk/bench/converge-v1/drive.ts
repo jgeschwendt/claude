@@ -1,5 +1,5 @@
 // drive: one run, from its clone to its summary: rounds of walk, judgment and landings, then the proofs and the audit. Each step's outcome is kept (ground.ts), so a run killed anywhere and started again takes up at the step it was in, its clone put back to the head that step began from.
-import { string } from 'verax';
+import { list, string } from 'verax';
 import { pooled } from '#pool';
 import type { Start } from './files';
 import { type Io, groundOf } from './ground';
@@ -23,14 +23,14 @@ import { walkerOf } from './walk';
 
 const drive = async (directory: string, start: Start, io: Io): Promise<string> => {
   const fs = process.getBuiltinModule('node:fs/promises');
-  const ground = await groundOf(directory, io);
+  const ground = groundOf(directory, io);
   const { clone, git, restore, root, spentOf, step, tree } = ground;
   const planter = await planterOf(ground, start.repository);
   const base = await step('planted', string(), planter.plant);
   if (!(await fs.exists(tree))) {
     throw new Error(`the run's clone ${tree} is gone: start another run`);
   }
-  const { ranks, tell, walk } = await walkerOf(ground, planter.target.scopes, io);
+  const { ranks, stands, tell, walk } = await walkerOf(ground, planter.target.scopes, io);
   const judge = judgeOf(ground);
   const land = landerOf(ground, { planter, repository: start.repository });
 
@@ -86,6 +86,8 @@ const drive = async (directory: string, start: Start, io: Io): Promise<string> =
       );
       io.stdout(`${round} ${landing.outcome} ${ruling.weight} ${unit}${strays.join('')}\n`);
     });
+    // a run resumed after them has the round's first tree, for which the driver refuses each one told landed
+    await restore(headNow());
     return { head: headNow(), landings };
   };
   /**
@@ -103,10 +105,12 @@ const drive = async (directory: string, start: Start, io: Io): Promise<string> =
     });
     const shown = judged.filter((each) => isShown(each));
     const { head, landings } = await landAll(name, shown, state.head);
-    // the driver was told of an open one in its own round
+    // the driver was told of an open one in its own round, and again when it keeps what is still to land
     await tell(
       name,
-      shown.filter(({ proposal }) => walked.proposals.includes(proposal)),
+      shown.filter(
+        ({ proposal }) => proposal.weight !== undefined || walked.proposals.includes(proposal),
+      ),
       landings,
     );
     const round: Round = {
@@ -114,6 +118,7 @@ const drive = async (directory: string, start: Start, io: Io): Promise<string> =
       judged,
       landings: landings.values().toArray(),
       number,
+      said: await stands(name),
       spent: await spentOf(`${name}-`),
       walks: await spentOf(`${name}-walk`),
     };
@@ -170,11 +175,15 @@ const drive = async (directory: string, start: Start, io: Io): Promise<string> =
   const scores = await step(`scores-${done.head}`, scoresShape, planter.prove);
   const faults = done.end === CAPPED ? undefined : await orCapped(audit(done.head));
   const end = faults === undefined ? CAPPED : done.end;
+  // what a landing's own check left out, against the tree every landing began from; last, with nothing left to pay for should it pause
+  const gate = await step(`gate-${done.head}`, list(string()), async () => planter.gate(base));
   const result = {
     ...done,
     audit: { faults, spent: await spentOf('audit-') },
     caps: io.caps,
     end,
+    gate,
+    landings: planter.target.landings,
     plants: planter.target.plants.map(({ id, kind }) => ({
       id,
       kind,

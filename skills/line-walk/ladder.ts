@@ -6,15 +6,13 @@ import { nameOf } from './shown';
 const DIRECTORY = 'directory';
 // the walk whose evidence is Git's history, given in its brief (cochange.ts)
 const COCHANGE = 'cochange';
-// --forever's last focus for each file and directory unit, its best structure from scratch: no ladder rung, so walked only when deepened, and ranked between the walks and the rungs
-const STRUCTURE = 'structure';
 // the section, from its heading to the next one or the end
 const SECTION = /^## The ladder\n(?<text>[\s\S]*?)(?=^## |(?![\s\S]))/mu;
 
 type Ladder = {
   // the containment rungs a file unit walks, micro first
   files: readonly string[];
-  // the report's order: the walks, structure, then the containment rungs macro first
+  // the report's order: the walks, then the containment rungs macro first
   ranks: readonly string[];
   text: string;
   walks: readonly string[];
@@ -53,10 +51,10 @@ const ladderOf = (skill: string): Ladder | { refusal: string } => {
   }
   return {
     files,
-    ranks: [...walks, STRUCTURE, ...rungs.toReversed()],
+    ranks: [...walks, ...rungs.toReversed()],
     text,
     walks,
   };
 };
 
-export { COCHANGE, DIRECTORY, type Ladder, STRUCTURE, ladderOf };
+export { COCHANGE, DIRECTORY, type Ladder, ladderOf };

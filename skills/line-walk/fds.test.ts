@@ -30,7 +30,7 @@ test("a run under half of launchd's 256 descriptors sweeps 160 leftover claims, 
   // a forget costs 1.3 ms of a run's CPU, and the test below holds that fan-out ⁅measured 2026-12-24 · 160 forgets⁆
   await Promise.all(
     [...Object.keys(files), GONE_UNIT].map(async (unit) => {
-      const findings = [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }];
+      const findings = [{ proposal: 'p', rung: 'file', weight: 'structure', what: 'w', why: 'y' }];
       return Bun.write(
         recordFile(repository, unit),
         JSON.stringify({ digest: 'gone', findings, unit }),
@@ -67,7 +67,7 @@ test('a pooled fan-out that fails takes no item after it, lets those in flight f
   await Promise.all(
     Array.from({ length: GONE }, async (_unused, at) => {
       const unit = `gone/g${at}.ts`;
-      const findings = [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }];
+      const findings = [{ proposal: 'p', rung: 'file', weight: 'structure', what: 'w', why: 'y' }];
       return Bun.write(
         recordFile(repository, unit),
         JSON.stringify({ digest: 'gone', findings, unit }),

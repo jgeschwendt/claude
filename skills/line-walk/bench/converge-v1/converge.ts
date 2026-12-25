@@ -7,6 +7,7 @@
 //   converge.ts <run> --smoke --driver … --auditor …
 //                                     what no fake can show, under $15: one real walk, judge and lander on the target, each told as it is confirmed (smoke.ts)
 //   --walks <n>, --dollars <n>       a run's caps, 400 and 150 unless given: at either it ends `capped`, its summary written; given again and higher, it goes on from there
+//   A check or a proof waits, an hour at most, for the last minute's load to be at or below the cores, or $CONVERGE_LOAD (quiet.ts). A run it leaves `paused`, exit 1, goes on when run again
 import { streamsOf } from '#streams';
 import { converge, harnessOf } from './run';
 
@@ -20,10 +21,24 @@ for (const name of ['SIGHUP', 'SIGINT', 'SIGTERM'] as const) {
   });
 }
 
+const os = process.getBuiltinModule('node:os');
+const timers = process.getBuiltinModule('node:timers/promises');
+const { CONVERGE_LOAD: most = os.availableParallelism() } = Bun.env;
+const mac = {
+  cores: Number(most),
+  load: (): number => Math.max(...os.loadavg().slice(0, 1)),
+  now: (): number => performance.now(),
+  sleep: async (ms: number, signal: AbortSignal): Promise<void> =>
+    timers.setTimeout(ms, undefined, { signal }),
+};
+
 const main = async (argv: readonly string[]): Promise<void> => {
+  if (!(mac.cores > 0)) {
+    throw new Error(`CONVERGE_LOAD is no load: ${most}`);
+  }
   const harness = await harnessOf(argv, Bun.env);
   await (harness === import.meta.path
-    ? converge(argv, { ...io, env: Bun.env, signal: stop.signal })
+    ? converge(argv, { ...io, env: Bun.env, mac, signal: stop.signal })
     : import(harness));
 };
 

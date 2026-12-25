@@ -1,4 +1,4 @@
-// End-to-end checks on --forever's rounds, the driver in-process through `run` on the rig's fake walkers: what a
+// End-to-end checks on --forever's turns, each called a round below where it has no number, the driver in-process through `run` on the rig's fake walkers: what a
 // round woken by the watch reads, and how the run ends when its watch or a timer misbehaves. A test tells the run its
 // file events itself (rig.ts's teller, or fs.watch replaced) and never waits on macOS for one: it loses and delays them
 // machine-wide while its fseventsd is busy ⁅measured 2026-12-23 · beside a cargo-mutants run, four processes each writing
@@ -105,7 +105,7 @@ const rested = async (files: Record<string, string>): ReturnType<typeof rig> => 
   return world;
 };
 /**
-each focus of `world`'s tree as it now stands recorded fresh but `unit`'s structure, its record gone, so a round an edit
+each focus of `world`'s tree as it now stands recorded fresh but `unit`'s file rung, its record gone, so a round an edit
 wakes deepens that one and rests again; the records' paths, to tell
 */
 const deepenedBut = async (
@@ -116,7 +116,7 @@ const deepenedBut = async (
   await settled(world, { only: 'foci', scopes });
   const fs = process.getBuiltinModule('node:fs/promises');
   const units = `${world.repository}/.git/line-walk/units`;
-  const gone = `${units}/${recordName({ focus: 'structure', unit })}`;
+  const gone = `${units}/${recordName({ focus: 'file', unit })}`;
   await fs.rm(gone);
   const names = await fs.readdir(units);
   return [gone, ...names.map((name) => `${units}/${name}`)];
@@ -126,9 +126,17 @@ whether the run came to rest again: idle is said once a rest, so a second one fo
 */
 const isIdleAgain = (text: string): boolean => count(text, 'idle') > 1;
 /**
-whether a round an event woke has walked all that was stale, told before its deepening, where a test of that ends the run
+whether a pass an event woke has walked all it had to, told before its deepening, where a test of that ends the run
 */
-const isSettledAgain = (text: string): boolean => count(text, 'fixed point') > 1;
+const isWalkedAgain = (text: string): boolean => count(text, ' errors\n') > 1;
+/**
+`world`'s stack walk answering no finding, so no proposal holds its round open and a change is walked at once
+*/
+const quieted = async ({ root }: Pick<Awaited<ReturnType<typeof rig>>, 'root'>): Promise<void> => {
+  const kept = JSON.stringify({ findings: [], unit: 'stack:.' });
+  const answers = { 'stack:.': kept, 'stack:. [stack]': kept };
+  await Bun.write(`${root}/answers.json`, JSON.stringify(answers));
+};
 
 const MINUTE_MS = 60_000;
 const OWNED = 0o755;
@@ -167,7 +175,7 @@ test('--forever by default watches with fs.watch: its event wakes a round, its e
       Reflect.apply(hear, undefined, ['change', name]);
     }
   }
-  await stdout.until(isSettledAgain);
+  await stdout.until(isWalkedAgain);
   expect(count(stdout.text(), 'file a.ts 0 findings\n')).toBe(1);
   expect(count(stdout.text(), 'file new.ts 0 findings\n')).toBe(1);
   watcher.emit('error', new Error('deaf'));
@@ -185,7 +193,8 @@ const reread = (wait = TEN_MINUTES_MS): void => {
   jest.advanceTimersByTime(DEBOUNCE_MS);
 };
 
-const AT_REST = 'fixed point after 1 pass: 0 walked, 0 errors\nidle: nothing left to deepen\n';
+const SETTLED = '0 walked, 0 errors\nsettled at round 1 · . · 0 files changed since\n';
+const AT_REST = `${SETTLED}idle: nothing left to deepen\n`;
 
 test('--forever at rest reads everything again within ten minutes, and says nothing when it finds nothing', async () => {
   const world = await rested({ 'a.ts': 'a\n' });
@@ -239,6 +248,7 @@ test('--forever at rest finds within ten minutes what no event told: an edit, a 
 
 test('--forever going on round after round finds what no event told too, without coming to rest first', async () => {
   const world = await rig({ 'a.ts': 'a\n' });
+  await quieted(world);
   jest.useFakeTimers();
   try {
     // the clock brought to 1 ms from the re-read before any walk starts: brought there at once with a walk in flight, it would pass that walk's own timeout, as long as the wait, and kill it
@@ -291,15 +301,16 @@ test('--forever re-derives only what an event reached: a round woken by an edit 
   expect([await running, stderr.text()]).toEqual([0, '']);
 });
 
-test('--forever re-derives only what an event reached: a round woken by an edit reads no record of a unit it did not reach', async () => {
+test('--forever re-derives only what an event reached: a turn woken by a record gone reads no record of a unit it did not reach', async () => {
   const world = await rested({ 'a.ts': 'a\n', 'other/b.ts': 'b\n' });
   const parses = spyOn(JSON, 'parse');
   const { running, stderr, stdout, stop, tell } = await started(world);
   try {
     await stdout.until((text) => text.includes('idle'));
     parses.mockClear();
-    await Bun.write(`${world.repository}/a.ts`, 'changed\n');
-    tell(`${world.repository}/a.ts`);
+    const gone = `${world.repository}/.git/line-walk/units/${recordName({ focus: 'line', unit: 'a.ts' })}`;
+    await Bun.file(gone).delete();
+    tell(gone);
     await stdout.until(isIdleAgain);
     const read = parses.mock.calls
       .map(([text]) => text)
@@ -351,17 +362,18 @@ const clockAt = (time: string, boot = 0): (() => number) => {
   };
 };
 
+const endedOf = (left: string, round: string): string =>
+  `0 walked, ${left} left unwalked: the run ended, 0 errors\nround ${round} · 0 files changed since\nended: --until 10:00\n`;
 test('--forever ends by itself, cleanly, at --until, local time from the run clock, read before oMLX boots and before each walk, its walks in flight ended unwalked', async () => {
   const { env, repository, root } = await rig({ 'fail.ts': 'f\n', 'hang.ts': 'h\n' });
   const until = [repository, '--forever', '--walker', 'pi', '--jobs', '1', '--until', '10:00'];
-  const ended =
-    'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\nended: --until 10:00\n';
   // a second before 10:00 and a two-second boot: the deadline passed while oMLX booted, so nothing is walked
   const BOOT_MS = 2000;
   expect(await invoke(env, until, { now: clockAt('09:59:59', BOOT_MS) })).toEqual({
     code: 0,
     stderr: '',
-    stdout: ended,
+    // the two files, the top and the walk
+    stdout: endedOf('4', '1 not settled: 4 to walk · .'),
   });
   expect(await Bun.file(`${root}/calls`).exists()).toBe(false);
   // the deadline comes mid-walk, its timer advanced once hang.ts's walker runs: the walk is ended, its unit left
@@ -376,7 +388,8 @@ test('--forever ends by itself, cleanly, at --until, local time from the run clo
     });
     await walking.until((text) => text !== '');
     jest.advanceTimersByTime(TO_DEADLINE_MS);
-    expect(await running).toEqual({ code: 0, stderr: '', stdout: ended });
+    const stdout = endedOf('2', '2 not settled: 2 to walk · hang.ts');
+    expect(await running).toEqual({ code: 0, stderr: '', stdout });
   } finally {
     jest.useRealTimers();
   }
@@ -384,7 +397,7 @@ test('--forever ends by itself, cleanly, at --until, local time from the run clo
   // at 10:00 itself, the next 10:00 is tomorrow's, so the cap ends it
   const tomorrow = await invoke(env, [...until, '--walks', '1'], { now: clockAt('10:00') });
   expect(tomorrow.stdout).toBe(
-    'file fail.ts error\nstopped short of the fixed point after 1 pass: 1 walked, 1 errors\nended: the walk cap, 1 walks\n',
+    'file fail.ts error\n1 walked, 3 left unwalked: the run ended, 1 errors\nround 1 not settled: 4 to walk · . · 0 files changed since\nended: the walk cap, 1 walks\n',
   );
 });
 
@@ -523,7 +536,7 @@ test('--forever reports a deepening that errs per focus, walks it once, briefed 
   }
   expect(await running).toBe(1);
   const said = stdout.text();
-  for (const focus of ['line', 'file', 'structure']) {
+  for (const focus of ['line', 'file']) {
     expect(count(said, `file shallow.ts [${focus}]`)).toBe(1);
     expect(said).toContain(`file shallow.ts [${focus}] error\n`);
   }
@@ -532,7 +545,7 @@ test('--forever reports a deepening that errs per focus, walks it once, briefed 
   const brief = made
     .map(({ argv }) => argv.at(-1) ?? '')
     .find((prompt) => prompt.includes('Unit: shallow.ts (file)\n\nWalk only this: line.'));
-  expect(brief).toContain('propose none of them again:\n\n- none\n');
+  expect(brief).toContain('whose fix failed or was reverted:\n\n- none\n');
 });
 
 test('walk.ts --forever whose watch is refused at its start (the ledger removed while oMLX boots) closes the watches it made and exits 1', async () => {
@@ -580,7 +593,7 @@ test("--forever sees an edit to a file whose name macOS's watch reports decompos
     await stdout.until((text) => text.includes('idle'));
     await Bun.write(`${world.repository}/${decomposed}`, 'changed\n');
     tell(`${world.repository}/${decomposed}`);
-    await stdout.until(isSettledAgain);
+    await stdout.until(isWalkedAgain);
   } finally {
     stop.abort();
   }
@@ -600,7 +613,7 @@ test("--forever sees an edit to a file renames of it and its directory left in a
     await stdout.until((text) => text.includes('idle'));
     await Bun.write(`${world.repository}/lib/A.ts`, 'changed\n');
     tell(`${world.repository}/lib/A.ts`);
-    await stdout.until(isSettledAgain);
+    await stdout.until(isWalkedAgain);
   } finally {
     stop.abort();
   }
@@ -652,7 +665,7 @@ test('--forever whose unit a rival holds is held, not idle, and walks it within 
       await stdout.until((text) => text.includes('held:') || text.includes('idle'));
       // the rest deepened; a.ts, never walked plain, has no focus to deepen, so the batch holds none of it
       expect(stdout.text()).toContain(
-        'fixed point after 2 passes: 2 walked, 1 claimed elsewhere, 0 errors\n',
+        '\n2 walked, 1 claimed elsewhere, 0 errors\nround 1 not settled: 1 to walk · . · 0 files changed since\n',
       );
       expect(stdout.text()).toEndWith(
         'held: 1 claimed elsewhere, retried at the next ledger change or within a minute\n',
@@ -672,14 +685,14 @@ test('--forever whose unit a rival holds is held, not idle, and walks it within 
   }
 });
 
-// a file's foci on the short skill: its two rungs, then structure
-const FOCI = 3;
+// a file's foci on the short skill: its two rungs
+const FOCI = 2;
 /**
 a rested world of a.ts alone (rested), its `foci` unwalked and its claim held by `holder`, so a round of --forever is
 held on it; `finish` writes the holder's records of them, at once, and gives their paths
 */
 const heldOn = async (
-  foci: readonly string[] = ['line', 'file', 'structure'],
+  foci: readonly string[] = ['line', 'file'],
 ): Promise<
   Awaited<ReturnType<typeof rig>> & {
     finish: () => string[];
@@ -842,7 +855,7 @@ test('--forever stays held while the records a rival wrote are not told: its pic
     expect([await running, stderr.text()]).toEqual([0, '']);
     // neither round said a thing: held already said, nothing walked
     expect(stdout.text()).toBe(
-      'fixed point after 1 pass: 0 walked, 0 errors\nheld: 1 claimed elsewhere, retried at the next ledger change or within a minute\n',
+      `${SETTLED}held: 1 claimed elsewhere, retried at the next ledger change or within a minute\n`,
     );
     // the pending one let go at the end
     expect(retries.letGo(HELD_RETRY_MS)).toEqual([true, true, true]);
@@ -867,7 +880,7 @@ test('--forever held then woken by an event lets its retry go as the round begin
     expect(letGo(HELD_RETRY_MS)).toEqual([false]);
     tell(...world.finish());
     // one wake a burst: each event lets the last one's go
-    expect(letGo(DEBOUNCE_MS)).toEqual([true, true, false]);
+    expect(letGo(DEBOUNCE_MS)).toEqual([true, false]);
     jest.advanceTimersByTime(DEBOUNCE_MS);
     // a microtask, so the round has begun and still reads the ledger
     await Promise.resolve();
@@ -940,7 +953,9 @@ test('--forever walks again a file it forgot once it is back, its record gone th
   const { repository } = world;
   const state = `${repository}/.git/line-walk`;
   const units = `${state}/units`;
-  const findings = [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }];
+  const findings: Finding[] = [
+    { proposal: 'p', rung: 'file', weight: 'structure', what: 'w', why: 'y' },
+  ];
   await save(state, { digest: sha256('b\n'), findings, unit: 'b.ts', written: 1 });
   const { running, stderr, stdout, stop, tell } = await started(world, { flags: ['b.ts'] });
   const fs = process.getBuiltinModule('node:fs/promises');
@@ -1010,8 +1025,8 @@ test("--forever lists again when the Git directory's info/attributes changes wha
 const FINDING = 'a\nb\nc\n';
 const LINE = 3;
 const SHOWN = 8;
-// finding.ts's walks after its change: the plain re-walk, then its two rungs and structure
-const FOCI_AFTER = 4;
+// finding.ts's walks after its change: the plain re-walk, then its two rungs
+const WALKS_AFTER = 1 + FOCI;
 
 /**
 a finding marked `mark` at `rung`, judged by `verdict` for `reason`
@@ -1064,13 +1079,13 @@ test('--forever whose round throws reports it once and rests, its code 1 for goo
   expect(stdout.text()).toContain('file a.ts 0 findings\n');
 });
 
-test('--forever deepens past the fixed point, oldest unit first, one focus at a time, then idles once', async () => {
+test('--forever deepens past the round, open proposals or not, oldest unit first, one focus at a time, no directory, then idles once', async () => {
   const world = await rig({ 'finding.ts': FINDING });
   await invoke(world.env, [world.repository, '--jobs', '1']);
-  // a record written before the write count, the directory's as an older ledger holds it, reads as the oldest
+  // a record written before the write count, the walk's as an older ledger holds it, reads as the oldest
   const state = `${world.repository}/.git/line-walk`;
-  const plain = await load(state, '.');
-  await save(state, { ...(plain ?? recordOf('.')), written: undefined });
+  const plain = await load(state, 'stack:.');
+  await save(state, { ...(plain ?? recordOf('stack:.')), written: undefined });
   const { running, stderr, stdout, stop } = await started(world, {
     flags: ['--jobs', '1'],
   });
@@ -1082,13 +1097,11 @@ test('--forever deepens past the fixed point, oldest unit first, one focus at a 
   expect([await running, stderr.text()]).toEqual([0, '']);
   expect(stdout.text()).toBe(
     [
-      'fixed point after 1 pass: 0 walked, 0 errors',
-      'directory . [directory] 0 findings',
-      'directory . [structure] 0 findings',
+      '0 walked, 0 errors',
+      'round 1 not settled: 4 to judge · . · 0 files changed since',
+      'walk stack:. [stack] 1 findings',
       'file finding.ts [line] 1 findings',
       'file finding.ts [file] 1 findings',
-      'file finding.ts [structure] 1 findings',
-      'walk stack:. [stack] 1 findings',
       'idle: nothing left to deepen',
       '',
     ].join('\n'),
@@ -1105,16 +1118,16 @@ test('--forever thinks at --breadth on its first pass and at --depth on every de
     stop.abort();
   }
   expect([await running, stderr.text()]).toEqual([0, '']);
-  // finding.ts and the stack walk, one at a time, then their four foci
+  // finding.ts and the stack walk, one at a time, then their three foci
   const made = await calls(world.root);
   const thought = made.map(({ argv }) => argv[argv.indexOf('--thinking') + 1]);
-  expect(thought).toEqual(['low', 'low', 'high', 'high', 'high', 'high']);
+  expect(thought).toEqual(['low', 'low', 'high', 'high', 'high']);
 });
 
 test("--forever briefs a deepening with every earlier finding of its unit, open or judged, a verdict's reason beside it", async () => {
   const world = await rig({ 'finding.ts': FINDING });
   await invoke(world.env, [world.repository, '--jobs', '1']);
-  const line = identityOf({ line: LINE, proposal: 'p1', rung: 'line', what: 'w1', why: 'y1' });
+  const line = identityOf({ line: LINE, proposal: 'p1', rung: 'line', what: 'w1' });
   const accept = ['--verdict', 'finding.ts', `1@${line.slice(0, SHOWN)}`, 'accept', 'fewer tokens'];
   const judged = await invoke(world.env, [world.repository, ...accept]);
   expect(judged.code).toBe(0);
@@ -1128,22 +1141,21 @@ test("--forever briefs a deepening with every earlier finding of its unit, open 
   }
   expect([await running, stderr.text()]).toEqual([0, '']);
   const made = await calls(world.root);
-  const structure = made
+  const deepened = made
     .map(({ argv }) => argv.at(-1) ?? '')
-    .find((prompt) => prompt.includes('Unit: finding.ts (file)\n\nWalk only this: structure.'));
-  expect(structure).toContain(
+    .find((prompt) => prompt.includes('Unit: finding.ts (file)\n\nWalk only this: file.'));
+  expect(deepened).toContain(
     [
-      "This unit's earlier proposals, open or judged; propose none of them again:",
+      'whose fix failed or was reverted:',
       '',
-      '- [line] 3 w1 → p1 (accept: fewer tokens)',
+      '- [line] 3 w1 → p1 (accept fault: fewer tokens)',
       '- [file] w2 → p2 (open)',
       '- [line] 6 w4 → p4 (open)',
       '- [line] wline → pline (open)',
-      '- [file] wfile → pfile (open)',
       '',
     ].join('\n'),
   );
-  expect(count(structure ?? '', 'w2 → p2')).toBe(1);
+  expect(count(deepened ?? '', 'w2 → p2')).toBe(1);
 });
 
 // a finding this long is cut to a brief's 1024 characters a line, and a history of thirty past the list's 16,384
@@ -1162,7 +1174,7 @@ test("--forever's brief too long for its bound is cut from the oldest history: e
   // the judged finding the oldest of the history as well, as a deepening killed between its two writes leaves it
   await save(state, { ...plain, findings: [again, open], history: [again, ...old] });
   const fs = process.getBuiltinModule('node:fs/promises');
-  await fs.rm(`${state}/units/${recordName({ focus: 'structure', unit: 'finding.ts' })}`);
+  await fs.rm(`${state}/units/${recordName({ focus: 'file', unit: 'finding.ts' })}`);
   const { running, stderr, stdout, stop } = await started(world);
   try {
     await stdout.until((text) => text.includes('idle'));
@@ -1175,7 +1187,7 @@ test("--forever's brief too long for its bound is cut from the oldest history: e
   const prompt = made[0]?.argv.at(-1) ?? '';
   expect(prompt).toMatch(/\n\n- … \d+ older cut \(\d+ chars\)\n- \[line\] wold/u);
   expect(prompt).toContain(
-    'x… (reject: moot)\n- [line] wagain → pagain (accept: kept)\n- [file] wnow → pnow (open)\n\n',
+    'x… (reject: moot)\n- [line] wagain → pagain (accept fault: kept)\n- [file] wnow → pnow (open)\n\n',
   );
   expect([count(prompt, 'wagain'), count(prompt, 'wold0-')]).toEqual([1, 0]);
 });
@@ -1183,9 +1195,9 @@ test("--forever's brief too long for its bound is cut from the oldest history: e
 test("a deepening over a judged finding of an earlier digest carries the verdict into the unit's clean plain record first, so it outlives its own record's rewrite", async () => {
   const world = await rested({ 'finding.ts': FINDING });
   const state = `${world.repository}/.git/line-walk`;
-  const structure = { focus: 'structure', unit: 'finding.ts' };
-  const judged = judgedOf('structure', 's', ['reject', 'moot']);
-  await save(state, { ...structure, digest: 'older', findings: [judged], written: 1 });
+  const focused = { focus: 'file', unit: 'finding.ts' };
+  const judged = judgedOf('file', 's', ['reject', 'moot']);
+  await save(state, { ...focused, digest: 'older', findings: [judged], written: 1 });
   const { running, stderr, stdout, stop } = await started(world, { flags: ['--walks', '4'] });
   try {
     await stdout.until((text) => text.includes('idle'));
@@ -1193,23 +1205,23 @@ test("a deepening over a judged finding of an earlier digest carries the verdict
     stop.abort();
   }
   expect([await running, stderr.text()]).toEqual([0, '']);
-  expect(count(stdout.text(), 'file finding.ts [structure] 1 findings\n')).toBe(1);
+  expect(count(stdout.text(), 'file finding.ts [file] 1 findings\n')).toBe(1);
   expect(await load(state, 'finding.ts')).toMatchObject({
     digest: sha256(FINDING),
     findings: [],
     history: [{ ...judged, written: 1 }],
   });
   // there alone, so it is carried once
-  const deepened = await load(state, 'finding.ts', 'structure');
+  const deepened = await load(state, 'finding.ts', 'file');
   expect(deepened?.history).toBeUndefined();
 });
 
 test("a deepening ended between its two writes loses no verdict: the history is in the unit's plain record before the deepening's own is written over", async () => {
   const world = await rested({ 'finding.ts': FINDING });
   const state = `${world.repository}/.git/line-walk`;
-  const judged = judgedOf('structure', 's', ['reject', 'moot']);
-  const structure = { focus: 'structure', unit: 'finding.ts' };
-  await save(state, { ...structure, digest: 'older', findings: [judged], written: 1 });
+  const judged = judgedOf('file', 's', ['reject', 'moot']);
+  const focused = { focus: 'file', unit: 'finding.ts' };
+  await save(state, { ...focused, digest: 'older', findings: [judged], written: 1 });
   const fs = process.getBuiltinModule('node:fs/promises');
   const { rename } = fs;
   using renames = spyOn(fs, 'rename')
@@ -1228,7 +1240,7 @@ test('a deepening is briefed with an earlier finding holding a NUL, escaped, so 
   const open = { proposal: `p${NUL}`, rung: 'file', what: 'w', why: 'y' };
   await save(state, { ...plain, findings: [open] });
   const fs = process.getBuiltinModule('node:fs/promises');
-  await fs.rm(`${state}/units/${recordName({ focus: 'structure', unit: 'finding.ts' })}`);
+  await fs.rm(`${state}/units/${recordName({ focus: 'file', unit: 'finding.ts' })}`);
   const { running, stderr } = await started(world, { flags: ['--walks', '1'] });
   expect([await running, stderr.text()]).toEqual([0, '']);
   const [made] = await calls(world.root);
@@ -1265,22 +1277,22 @@ test("a deepening whose unit's plain record went after the round read it keeps t
   const world = await rested({ 'finding.ts': FINDING });
   const state = `${world.repository}/.git/line-walk`;
   const units = `${state}/units`;
-  const structure = { focus: 'structure', unit: 'finding.ts' };
-  const judged = judgedOf('structure', 's', ['reject', 'moot']);
+  const focused = { focus: 'file', unit: 'finding.ts' };
+  const judged = judgedOf('file', 's', ['reject', 'moot']);
   const { running, stderr, stdout, stop, tell } = await started(world);
   try {
     await stdout.until((text) => text.includes('idle'));
     // as a rival's pass on another listing forgets it, its event not heard yet
     const fs = process.getBuiltinModule('node:fs/promises');
     await fs.rm(`${units}/${recordName({ unit: 'finding.ts' })}`);
-    await save(state, { ...structure, digest: 'older', findings: [judged] });
-    tell(`${units}/${recordName(structure)}`);
-    await stdout.until((text) => text.includes('file finding.ts [structure] 1 findings\n'));
+    await save(state, { ...focused, digest: 'older', findings: [judged] });
+    tell(`${units}/${recordName(focused)}`);
+    await stdout.until((text) => text.includes('file finding.ts [file] 1 findings\n'));
   } finally {
     stop.abort();
   }
   expect([await running, stderr.text()]).toEqual([0, '']);
-  expect(await load(state, 'finding.ts', 'structure')).toMatchObject({
+  expect(await load(state, 'finding.ts', 'file')).toMatchObject({
     digest: sha256(FINDING),
     history: [judged],
   });
@@ -1291,7 +1303,15 @@ test('--forever keeps the record of a file tracked since its last listing, whose
   const { repository } = world;
   const state = `${repository}/.git/line-walk`;
   const { running, stderr, stdout, stop, tell } = await started(world);
-  const open = { proposal: 'p', rung: 'file', what: 'w', why: 'y' };
+  // held back, so it keeps no round waiting, and no fault, so its record would go with its unit
+  const open: Finding = {
+    held: true,
+    proposal: 'p',
+    rung: 'file',
+    weight: 'structure',
+    what: 'w',
+    why: 'y',
+  };
   try {
     await stdout.until((text) => text.includes('idle'));
     // tracked, and walked by a rival, the index never told of; then a round, woken by the record and an edit
@@ -1310,39 +1330,23 @@ test('--forever keeps the record of a file tracked since its last listing, whose
 });
 
 test("--forever reopens a changed file's foci, its re-walk and each deepening briefed with the unit's judged history, a focus's verdict included", async () => {
-  const world = await rig({ 'finding.ts': FINDING });
-  const state = await ledgerOf(`${world.repository}/.git`);
-  // every (unit, focus) fresh at its digest, so the run idles at once: finding.ts's plain finding accepted, its
-  // structure finding rejected
-  const file = sha256(FINDING);
-  const top = sha256(`finding.ts\0${file}`);
-  const seeds: UnitRecord[] = [
-    {
-      digest: file,
-      findings: [judgedOf('file', '1', ['accept', 'fewer tokens'])],
-      unit: 'finding.ts',
-    },
-    { digest: file, findings: [], focus: 'line', unit: 'finding.ts' },
-    { digest: file, findings: [], focus: 'file', unit: 'finding.ts' },
-    {
-      digest: file,
-      findings: [judgedOf('structure', 's', ['reject', 'moot'])],
-      focus: 'structure',
-      unit: 'finding.ts',
-    },
-    { digest: top, findings: [], unit: '.' },
-    { digest: top, findings: [], focus: 'directory', unit: '.' },
-    { digest: top, findings: [], focus: 'structure', unit: '.' },
-    { digest: top, findings: [], unit: 'stack:.' },
-    { digest: top, findings: [], focus: 'stack', unit: 'stack:.' },
+  const world = await rested({ 'finding.ts': FINDING });
+  const state = `${world.repository}/.git/line-walk`;
+  // every (unit, focus) fresh, so the run idles at once: finding.ts's plain finding accepted, its file rung's rejected
+  const seeds = [
+    { findings: [judgedOf('line', '1', ['accept', 'fewer tokens'])] },
+    { findings: [judgedOf('file', 's', ['reject', 'moot'])], focus: 'file' },
   ];
-  await Promise.all(seeds.map(async (record, at) => save(state, { ...record, written: at + 1 })));
+  await Promise.all(
+    seeds.map(async ({ findings, focus }) => {
+      const plain = (await load(state, 'finding.ts', focus)) ?? recordOf('finding.ts');
+      await save(state, { ...plain, findings });
+    }),
+  );
   const { running, stderr, stdout, stop, tell } = await started(world);
   try {
     await stdout.until((text) => text.includes('idle'));
-    expect(stdout.text()).toBe(
-      'fixed point after 1 pass: 0 walked, 0 errors\nidle: nothing left to deepen\n',
-    );
+    expect(stdout.text()).toBe(AT_REST);
     await Bun.write(`${world.repository}/finding.ts`, 'changed\n');
     tell(`${world.repository}/finding.ts`);
     await stdout.until(isIdleAgain);
@@ -1350,16 +1354,16 @@ test("--forever reopens a changed file's foci, its re-walk and each deepening br
     stop.abort();
   }
   expect([await running, stderr.text()]).toEqual([0, '']);
-  expect(count(stdout.text(), 'file finding.ts [structure] 1 findings\n')).toBe(1);
+  expect(count(stdout.text(), 'file finding.ts [file] 1 findings\n')).toBe(1);
   expect(count(stdout.text(), 'walk stack:. [stack] 1 findings\n')).toBe(1);
   const made = await calls(world.root);
   const rewalks = made
     .map(({ argv }) => argv.at(-1) ?? '')
     .filter((prompt) => prompt.includes('Unit: finding.ts (file)'));
-  expect(rewalks).toHaveLength(FOCI_AFTER);
+  expect(rewalks).toHaveLength(WALKS_AFTER);
   for (const prompt of rewalks) {
-    expect(prompt).toContain('- [file] w1 → p1 (accept: fewer tokens)');
-    expect(prompt).toContain('- [structure] ws → ps (reject: moot)');
+    expect(prompt).toContain('- [line] w1 → p1 (accept fault: fewer tokens)');
+    expect(prompt).toContain('- [file] ws → ps (reject: moot)');
   }
 });
 

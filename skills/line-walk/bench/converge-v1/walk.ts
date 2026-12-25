@@ -1,5 +1,5 @@
 // walkerOf: a driver run over a clone as its users run it, held to have walked it whole, what it proposed read from its ledger, and the verdicts told back to it.
-import { type Infer, type ObjectOf, literal, parse } from 'verax';
+import { type Infer, type ObjectOf, literal, parse, string } from 'verax';
 import { ladderOf } from '#ladder';
 import { identityOf } from '#ledger';
 import { pooled } from '#pool';
@@ -31,6 +31,7 @@ type UnitRecord = ObjectOf<typeof recordFields>;
 type Driver = {
   // the rungs and walks in its report's order
   ranks: readonly string[];
+  stands: (round: string) => Promise<string>;
   tell: (
     round: string,
     shown: readonly Judged[],
@@ -52,21 +53,78 @@ const recordsIn = async (at: string): Promise<UnitRecord[]> => {
   );
 };
 /**
-the proposals of the records written after `since` in the ledger of the clone `at`, each with an id that tells a judge nothing; the shown before the held, in the ids' order
+the finding `raw`, the `index`th of its unit's record, and `ref`, how the driver's --verdict names it
+*/
+const namedOf = (
+  raw: unknown,
+  index: number,
+): ObjectOf<typeof findingFields> & Pick<Proposal, 'ref'> => {
+  const finding = taken(raw, findingFields);
+  return { ...finding, ref: `${index + 1}@${identityOf(finding).slice(0, ID)}` };
+};
+/**
+of the units `due` in the clone `at`, those with no clean record at the content they have now, or of the newest round of a driver that has them, which walks a directory once
+*/
+const leftOf = async (at: string, due: Infer<typeof dueShape>): Promise<string[]> => {
+  const records = await recordsIn(at);
+  const rounds = await filesIn(`${at}/.git/line-walk`, 'rounds/*.json');
+  const newest = Math.max(0, ...rounds.map((file) => Number(/\d+/u.exec(file)?.[0])));
+  const isWalked = ({ digest, kind, unit }: (typeof due)[number]): boolean =>
+    records.some(
+      ({ error, round, ...record }) =>
+        record.unit === unit &&
+        error === undefined &&
+        (newest === 0 ? record.digest === digest : kind === 'directory' || round === newest),
+    );
+  return due.filter((each) => !isWalked(each)).map(({ unit }) => unit);
+};
+/**
+the proposals of the records written after `since` in the ledger of the clone `at`, but those carried from an earlier round, proposed then, each with an id that tells a judge nothing; the shown before the held, in the ids' order
 */
 const proposalsIn = async (at: string, since: number): Promise<Walked> => {
   const records = await recordsIn(at);
   const proposals = records
     .filter(({ written }) => written > since)
     .flatMap(({ findings, unit }) =>
-      findings.map((raw, index) => {
-        const finding = taken(raw, findingFields);
-        const ref = `${index + 1}@${identityOf(finding).slice(0, ID)}`;
-        return { ...finding, id: crypto.randomUUID().slice(0, ID), ref, unit };
-      }),
+      findings
+        .map((raw, index) => namedOf(raw, index))
+        .filter(({ round }) => round === undefined)
+        .map((finding) =>
+          Object.assign(finding, {
+            id: crypto.randomUUID().slice(0, ID),
+            unit,
+            // a witness of its own would tell a judge the walker called it a fault
+            why: [finding.why, finding.witness].filter(Boolean).join(' '),
+          }),
+        ),
     )
     .toSorted((left, right) => byCodeUnit(keyOf(left), keyOf(right)));
   return { proposals, written: Math.max(since, ...records.map(({ written }) => written)) };
+};
+/**
+what a ruling is told the driver as, one call each: its verdict and the judge's weight, then what landed; to a driver that has no weights, an accepted change that did not land is a reject, with why
+*/
+const wordsOf = (
+  weight: string | undefined,
+  ruling: Judged['ruling'],
+  outcome?: Landing['outcome'],
+): string[][] => {
+  const reason = `${outcome === undefined ? 'judged' : `accepted, ${outcome}`}: ${ruling.why}`;
+  const isIn = outcome === 'landed';
+  return weight === undefined
+    ? [[isIn ? 'accept' : 'reject', reason]]
+    : [[ruling.verdict, reason, '--weight', ruling.weight], ...(isIn ? [['landed']] : [])];
+};
+/**
+how the driver names `proposal` now in the ledger of the clone `at`, since a walk may have renumbered it, or nothing once it has let it go: a fault judged something less, or a duplicate, that was then walked over
+*/
+const refNow = async (at: string, { ref, unit }: Proposal): Promise<string | undefined> => {
+  const records = await recordsIn(at);
+  const refs = records
+    .filter((record) => record.unit === unit)
+    .flatMap(({ findings }) => findings.map((raw, index) => namedOf(raw, index).ref));
+  const identity = ref.slice(ref.indexOf('@'));
+  return refs.includes(ref) ? ref : refs.find((each) => each.endsWith(identity));
 };
 
 const walkerOf = async (
@@ -76,7 +134,7 @@ const walkerOf = async (
 ): Promise<Driver> => {
   const ladder = ladderOf(await Bun.file(`${directory}/frozen/driver/SKILL.md`).text());
   /**
-  the units of the clone `at` with no clean record at the content they have now, by the driver's own list and its ledger: its exit code cannot tell, since a driver stopped half way exits 0
+  the units of the clone `at` not walked (leftOf), by the driver's own list and its ledger: its exit code cannot tell, since a driver stopped half way exits 0
   */
   const unwalkedOf = async (round: string, { at, name }: Walk): Promise<string[]> => {
     const log = `${logs}/${round}-due`;
@@ -86,13 +144,7 @@ const walkerOf = async (
     if (code !== 0) {
       throw new Error(await refusalOf(`${round}: the driver's list of units`, code, log));
     }
-    const due = parse(await Bun.file(log).json(), dueShape);
-    const records = await recordsIn(at);
-    const isWalked = (unit: string, digest: string): boolean =>
-      records.some(
-        (record) => record.unit === unit && record.digest === digest && record.error === undefined,
-      );
-    return due.filter(({ digest, unit }) => !isWalked(unit, digest)).map(({ unit }) => unit);
+    return leftOf(at, parse(await Bun.file(log).json(), dueShape));
   };
   /**
   one pass of the driver `name`: why it is no whole walk, or nothing
@@ -136,7 +188,31 @@ const walkerOf = async (
       return proposalsIn(asked.at, asked.since);
     });
   /**
-  the round's verdicts told to the driver, whose next briefs carry them; an accepted change that did not land is a reject, with why
+  the driver asked `what` with `words`: what it said. It may refuse a landing, one that touched nothing it walked: that is told here, and shows in how it says it stands; any other refusal is thrown
+  */
+  const asked = async (what: string, ...words: readonly string[]): Promise<string> => {
+    const command = [process.execPath, `${directory}/frozen/driver/walk.ts`, tree, ...words];
+    const log = `${logs}/asked`;
+    const code = await child(command, { cwd: root, log, seconds: ASK_S });
+    if (code !== 0) {
+      const refusal = await refusalOf(what, code, log);
+      if (words.at(-1) !== 'landed') {
+        throw new Error(refusal);
+      }
+      stderr(refusal);
+    }
+    return Bun.file(log).text();
+  };
+  /**
+  how the driver itself says the round stands, its --report's word: nothing of a driver that has no rounds
+  */
+  const stands = async (round: string): Promise<string> =>
+    step(`${round}-stands`, string(), async () => {
+      const text = await asked(`${round}: the driver's report`, '--report');
+      return /^(?:settled at|round \d+ not settled).*?(?= · )/mu.exec(text)?.[0] ?? '';
+    });
+  /**
+  the round's verdicts told to the driver, whose next briefs carry them. The rejected first, so a copy of an accepted one, the same text, never undoes its verdict
   */
   const tell = async (
     round: string,
@@ -144,21 +220,24 @@ const walkerOf = async (
     landings: ReadonlyMap<string, Landing>,
   ): Promise<void> => {
     await step(`${round}-told`, literal(true), async () => {
-      await pooled(shown, 1, async ({ proposal: { id, ref, unit }, ruling }) => {
-        const { outcome } = landings.get(id) ?? {};
-        const word = outcome === 'landed' ? 'accept' : 'reject';
-        const reason = `${outcome === undefined ? 'judged' : `accepted, ${outcome}`}: ${ruling.why}`;
-        const command = [process.execPath, `${directory}/frozen/driver/walk.ts`, tree, '--verdict'];
-        const how = { cwd: root, log: `${logs}/verdict`, seconds: ASK_S };
-        const code = await child([...command, unit, ref, word, reason], how);
-        if (code !== 0) {
-          throw new Error(await refusalOf(`a verdict on ${unit} ${ref}`, code, how.log));
+      const ordered = shown.toSorted((left, right) =>
+        byCodeUnit(right.ruling.verdict, left.ruling.verdict),
+      );
+      await pooled(ordered, 1, async ({ proposal, ruling }) => {
+        const { id, ref, unit, weight, what } = proposal;
+        const now = weight === undefined ? ref : await refNow(tree, proposal);
+        if (now === undefined) {
+          stderr(`${round}: the driver let go of ${unit} ${what}, so it is not told of it`);
+          return;
         }
+        const told = wordsOf(weight, ruling, landings.get(id)?.outcome);
+        const named = `a verdict on ${unit} ${now}`;
+        await pooled(told, 1, async (words) => asked(named, '--verdict', unit, now, ...words));
       });
       return true;
     });
   };
-  return { ranks: 'ranks' in ladder ? ladder.ranks : [], tell, walk };
+  return { ranks: 'ranks' in ladder ? ladder.ranks : [], stands, tell, walk };
 };
 
 export { recordsIn, walkerOf };

@@ -91,7 +91,7 @@ const walkOne = async (
       ? walker.read(stdout.tail)
       : exitedOf(code, { stderr: stderr.tail, stdout: stdout.tail }, walker);
   const rungs = focus === undefined ? unit.rungs : [focus];
-  return 'error' in read ? read : answerOf(read.text, unit.unit, rungs);
+  return 'error' in read ? read : answerOf(read.text, unit.unit, rungs, unit.kind !== 'file');
 };
 
 export { walkOne };

@@ -35,7 +35,7 @@ const sweepOne = async (directory: string, name: string, isClaims: boolean): Pro
 };
 const sweep = async (state: string): Promise<void> => {
   // one directory at a time, a pool over its files, since a claim swept is a descriptor held
-  await pooled(['units', 'claims'], 1, async (subdirectory) => {
+  await pooled(['units', 'rounds', 'claims'], 1, async (subdirectory) => {
     const directory = `${state}/${subdirectory}`;
     const entries = await fs.readdir(directory, { withFileTypes: true });
     const files = entries.filter((entry) => entry.isFile()).map(({ name }) => name);

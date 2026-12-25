@@ -1,8 +1,9 @@
 // End-to-end checks on a run's walkers: sharing one ledger, watched by the run's one watchdog, and what outlives one;
 // the driver in-process through `run` on the rig's fake walkers.
 import { expect, spyOn, test } from 'bun:test';
+import { forgetGone } from './forget';
 import { ladderOf } from './ladder';
-import { forgetOpen, ledgerOf, save, sha256 } from './ledger';
+import { ledgerOf, save, sha256 } from './ledger';
 import {
   SKILL,
   calls,
@@ -10,9 +11,9 @@ import {
   recordOf,
   rejectionOf,
   rig,
+  settled,
   stream,
   toldOf,
-  walkDigest,
   watchdogs,
 } from './rig';
 import { unitsOf } from './units';
@@ -63,7 +64,9 @@ test("the run's watchdog SIGKILLed mid-run stops the run, says so and fails it: 
   expect(ran.stderr).toBe(
     `line-walk: the run's watchdog (pid ${shell}) died mid-run (SIGKILL): stopped, since a driver death now would orphan its walkers\n`,
   );
-  expect(ran.stdout).toBe('stopped short of the fixed point after 1 pass: 0 walked, 0 errors\n');
+  expect(ran.stdout).toBe(
+    '0 walked, 2 left unwalked: the run ended, 0 errors\nround 1 not settled: 2 to walk · hang.ts · 0 files changed since\n',
+  );
   expect([await world.reader.exited, await recordOf(world.repository, 'hang.ts')]).toEqual([
     0,
     undefined,
@@ -178,16 +181,11 @@ test("a pi run's end is not held by what left its oMLX's group: the pipes a live
   const { env, repository, state } = await rig({ 'a.ts': 'a\n' });
   await Bun.write(`${state}/base/mode`, 'escaped');
   // nothing left to walk, so the run is its oMLX's boot and end alone
-  const ledger = await ledgerOf(`${repository}/.git`);
-  const digest = sha256('a\n');
-  const top = sha256(`a.ts\0${digest}`);
   const ladder = ladderOf(await Bun.file(`${SKILL}/SKILL.md`).text());
-  const walks = ('refusal' in ladder ? [] : ladder.walks).map((walk) => ({
-    digest: walkDigest(walk, top),
-    unit: `${walk}:a.ts`,
-  }));
-  const fresh = [{ digest, unit: 'a.ts' }, ...walks];
-  await Promise.all(fresh.map(async (unit) => save(ledger, { ...unit, findings: [], written: 1 })));
+  await settled(
+    { env, repository },
+    { ladder: 'refusal' in ladder ? undefined : ladder, only: 'plain', scopes: ['a.ts'] },
+  );
   // the entry, whose exit a pipe still read would hold for the descendant's minute
   const argv = [`${SKILL}/walk.ts`, repository, 'a.ts', '--walker', 'pi', '--jobs', '1'];
   await using walked = Bun.spawn([process.execPath, ...argv], { env, stderr: 'pipe' });
@@ -200,7 +198,7 @@ test("a pi run's end is not held by what left its oMLX's group: the pipes a live
   // still alive, so the stop ended without it; a throw when it is gone
   process.kill(pid, 'SIGKILL');
   expect([code, stderr]).toEqual([0, '']);
-  expect(stdout).toBe('fixed point after 1 pass: 0 walked, 0 errors\n');
+  expect(stdout).toBe('0 walked, 0 errors\nsettled at round 1 · a.ts · 0 files changed since\n');
 });
 
 test('a judged record of a unit gone from the tree is kept unclaimed: a pass takes no claim to forget nothing', async () => {
@@ -214,7 +212,18 @@ test('a judged record of a unit gone from the tree is kept unclaimed: a pass tak
   await Bun.$`mkfifo ${`${state}/claims/${sha256('gone.ts')}`} ${`${state}/claims/${sha256('moved.ts')}`}`;
   expect(await rejectionOf(invoke(env, [repository, '--jobs', '1']))).toBe('');
   // one judged only after the pass read it is kept under its claim too
-  expect(await forgetOpen(state, { unit: 'gone.ts' })).toBe(0);
+  await save(state, { ...judged, unit: 'later.ts' });
+  const read = { digest: 'd', findings: [], unit: 'later.ts' };
+  const forgotten = await forgetGone(new Set(), [read], {
+    io: { env, now: Date.now, skill: SKILL, stderr: stream().write, stdout: stream().write },
+    jobs: 1,
+    ladder: { files: [], ranks: [], text: '', walks: [] },
+    repository,
+    scopes: ['.'],
+    state,
+    timeout: TIMEOUT,
+  });
+  expect(forgotten.size).toBe(0);
   expect([
     await recordOf(repository, 'gone.ts'),
     await recordOf(repository, 'moved.ts'),
@@ -251,7 +260,6 @@ test('a walk tells the watchdog its group as it starts and as it ends', async ()
     io: { env, now: Date.now, skill: SKILL, stderr: said, stdout: said },
     jobs: 1,
     ladder,
-    passes: 1,
     repository,
     rewalkOpen: false,
     scopes: ['.'],

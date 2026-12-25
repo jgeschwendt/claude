@@ -3,7 +3,6 @@ import { expect, onTestFinished, spyOn, test } from 'bun:test';
 import { boundOf } from './bound';
 import type { Context } from './context';
 import { ledgerOf } from './ledger';
-import { walkStale } from './pass';
 import {
   GIT,
   SKILL,
@@ -17,6 +16,7 @@ import {
   toldOf,
 } from './rig';
 import { run } from './run';
+import { walkStale } from './stale';
 import { walkOne } from './walk-one';
 import { WALKERS } from './walker';
 
@@ -87,8 +87,8 @@ test.each(['a stop', '--until', "its oMLX's death"])(
       errored: new Set(),
       io: { env, now, signal, skill: SKILL, stderr: said.write, stdout: said.write },
       jobs: 1,
+      known: new Map(),
       ladder: { files: [], ranks: [], text: '', walks: ['cochange'] },
-      passes: 1,
       repository,
       rewalkOpen: false,
       scopes: ['.'],
@@ -114,7 +114,7 @@ test.each(['a stop', '--until', "its oMLX's death"])(
         unit: 'cochange:.',
       },
       context,
-      {},
+      { at: { number: 1, rounds: [], tree: new Map() } },
     );
     await asked;
     const ends = {

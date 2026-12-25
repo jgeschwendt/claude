@@ -99,13 +99,13 @@ test("a walk that errs under --rewalk-open keeps the open proposals it was to wa
   // the unit and the stack walk, erred and open: never walked over without the flag
   const next = await invoke(env, argv);
   expect(next.stdout).toBe(
-    'fixed point after 1 pass: 0 walked, 2 awaiting verdicts (--rewalk-open), 0 errors\n',
+    '0 walked, 2 awaiting verdicts (--rewalk-open), 0 errors\nround 2 not settled: 2 to walk · finding.ts · 0 files changed since\n',
   );
 });
 
-// a `finding` file's walks as fake.ts answers them and a --forever deepening left them: its plain record (its first
-// finding judged, the rest open, written before the write count), its two rungs and structure, the top's directory and
-// structure, and the stack walk's plain and deepened records, each at its write count
+// a `finding` file's walks as a ledger from before findings were weighed and rounds were kept holds them, deepened: its plain
+// record (its first finding judged, the rest open, written before the write count), its two rungs' and a focus since dropped,
+// `structure`, the top's directory's and its `structure`, and the stack walk's plain and deepened records, each at its write count
 const NEXT =
   'next: walk.ts <repo> --verdict <unit> <n>@<id> accept|reject "<reason>" | dup <unit> <m>@<id>';
 const LINE = 3;
@@ -118,6 +118,7 @@ const finding = (rung: string, mark: string, line?: number): Finding => ({
   what: `w${mark}`,
   why: `y${mark}`,
 });
+const weighed = (mark: string): Finding => ({ ...finding('file', mark), weight: 'structure' });
 const idOf = (mark: string, rung: string, line?: number): string =>
   identityOf(finding(rung, mark, line)).slice(0, IDENTITY_SHOWN);
 // in write order: the plain record of finding.ts first, written before the count began, each after it at its place
@@ -169,11 +170,11 @@ test("--report numbers a unit's open findings across its records: the plain walk
       'proposals 7 · 2 units',
       `stack:. #1@${idOf('3', 'stack')} [stack] "w3" → "p3" ("y3")`,
       `stack:. #2@${idOf('3', 'stack')} [stack] "w3" → "p3" ("y3")`,
-      `finding.ts #6@${idOf('structure', 'structure')} [structure] "wstructure" → "pstructure" ("ystructure")`,
       `finding.ts #2@${idOf('2', 'file')} [file] "w2" → "p2" ("y2")`,
       `finding.ts #5@${idOf('file', 'file')} [file] "wfile" → "pfile" ("yfile")`,
       `finding.ts #3@${idOf('4', 'line', LATER_LINE)} [line] 6 "w4" → "p4" ("y4")`,
       `finding.ts #4@${idOf('line', 'line')} [line] "wline" → "pline" ("yline")`,
+      `finding.ts #6@${idOf('structure', 'structure')} [structure] "wstructure" → "pstructure" ("ystructure")`,
       NEXT,
       '',
     ].join('\n'),
@@ -210,7 +211,11 @@ test("two findings of one unit with one text are two: either takes its own verdi
   expect(await judge(...own, 'dup', ...own)).toBe(
     'line-walk: stack:. #2 cannot be a duplicate of itself\n',
   );
-  await judge('stack:.', first, 'accept', 'r');
+  // one walked before findings were weighed is accepted with a weight alone, so no fault goes unsaid
+  expect(await judge('stack:.', first, 'accept', 'r')).toBe(
+    'line-walk: stack:. #1 was walked before findings were weighed: accept it with --weight fault, structure or wording\n',
+  );
+  await judge('stack:.', first, 'accept', 'r', '--weight', 'structure');
   const other = ['finding.ts', `2@${idOf('2', 'file')}`] as const;
   await judge(...other, 'dup', 'stack:.', first);
   // judged for the first time, no one's original
@@ -254,7 +259,7 @@ test("a finding holding a NUL and a newline is briefed escaped, open or judged, 
 test("an original walked away and proposed again keeps its duplicate's verdict: named that one's duplicate it is the original again, unlinked, and another verdict waits for the duplicate's", async () => {
   const { env, repository } = await rig({ 'a.ts': 'a\n' });
   const state = await ledgerOf(`${repository}/.git`);
-  const [open, other] = [finding('file', '1'), finding('file', '2')];
+  const [open, other] = [weighed('1'), weighed('2')];
   const root = { identity: identityOf(open), unit: 'a.ts' };
   const reason = 'duplicate of a.ts #4: r: s';
   const linked = { ...other, duplicateOf: root, reason, verdict: 'accept' } as const;
@@ -274,13 +279,15 @@ test("an original walked away and proposed again keeps its duplicate's verdict: 
   expect(await judge('a.ts', own, 'dup', 'b.ts', survivor)).toBe('a.ts #1 accept\n');
   // the original's own reason, its verdict's age the ledger's next write
   const JUDGED = 3;
-  const again = { ...open, judged: JUDGED, reason: 'r: s', verdict: 'accept' } as const;
-  expect(await load(state, 'a.ts')).toEqual({
-    digest: 'd',
-    findings: [again],
-    unit: 'a.ts',
-    written: 1,
-  });
+  const ruled = {
+    judged: JUDGED,
+    reason: 'r: s',
+    verdict: 'accept',
+    weighed: 'structure',
+  } as const;
+  const again = { ...open, ...ruled };
+  const rooted = { digest: 'd', findings: [again], unit: 'a.ts', written: 1 };
+  expect(await load(state, 'a.ts')).toEqual(rooted);
   expect(await judge('a.ts', own, 'reject', 'q')).toBe(stranded);
   expect(await judge('b.ts', survivor, 'reject', 'own')).toBe('b.ts #1 reject\n');
   expect(await judge('a.ts', own, 'reject', 'q')).toBe('a.ts #1 reject\n');
@@ -289,7 +296,7 @@ test("an original walked away and proposed again keeps its duplicate's verdict: 
 test("an original proposed again in two of its unit's records, both open: either named the duplicate of its survivor is the original again, never linked to its own text", async () => {
   const { env, repository } = await rig({ 'a.ts': 'a\n' });
   const state = await ledgerOf(`${repository}/.git`);
-  const open = finding('file', '1');
+  const open = weighed('1');
   const duplicateOf = { identity: identityOf(open), unit: 'a.ts' };
   const linked = { duplicateOf, reason: 'duplicate of a.ts #1: r', verdict: 'accept' } as const;
   await save(state, { digest: 'd', findings: [open], unit: 'a.ts' });

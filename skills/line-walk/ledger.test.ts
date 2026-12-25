@@ -2,8 +2,8 @@
 // the drive in, and the write count a later run goes on from.
 import { expect, spyOn, test } from 'bun:test';
 import { ledgerOf, load, save } from './ledger';
-import { isFresh } from './pass';
 import { invoke, recordOf, rig, scratchDirectory } from './rig';
+import { isFresh } from './stale';
 import type { Unit } from './units';
 
 const fs = process.getBuiltinModule('node:fs/promises');
@@ -25,9 +25,9 @@ const unitOf = (unit: string): Unit => ({
 test("nor is a unit read as errored for another's focus", () => {
   const errored = new Set(['a\0line\0d', 'b\0\0d']);
   expect([
-    isFresh(undefined, unitOf('a'), { errored, focus: 'line' }),
-    isFresh(undefined, unitOf('b'), { errored }),
-    isFresh(undefined, unitOf('aline'), { errored }),
+    isFresh(undefined, unitOf('a'), { errored, focus: 'line', number: 1 }),
+    isFresh(undefined, unitOf('b'), { errored, number: 1 }),
+    isFresh(undefined, unitOf('aline'), { errored, number: 1 }),
   ]).toEqual([true, true, false]);
 });
 

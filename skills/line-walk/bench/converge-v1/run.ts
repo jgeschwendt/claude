@@ -6,7 +6,7 @@ import { type Watchdog, watchdogFor } from '#walker';
 import { drive } from './drive';
 import { type Named, type Start, startOf } from './files';
 import { CAPPED, type Caps } from './report';
-import { cleared } from './root';
+import { cleared, rootOf } from './root';
 import { capsShape } from './shapes';
 import { smoke } from './smoke';
 
@@ -16,6 +16,7 @@ const SITTING_MS = 21_600_000;
 type Environment = Record<string, string | undefined>;
 type Io = {
   env: Environment;
+  mac: Parameters<typeof drive>[2]['mac'];
   signal: AbortSignal;
   stderr: (text: string) => void;
   stdout: (text: string) => void;
@@ -138,7 +139,7 @@ const sitting = async (
     );
     await using watchdog: AsyncDisposable & Watchdog = watchdogFor();
     const signal = AbortSignal.any([io.signal, watchdog.lost, AbortSignal.timeout(SITTING_MS)]);
-    return await work({ ...io, signal, watchdog });
+    return await work({ ...io, root: await rootOf(directory, io.env), signal, watchdog });
   });
   if ('holder' in outcome) {
     throw new Error(`another run (pid ${outcome.holder}) holds the bench: one at a time`);

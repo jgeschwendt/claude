@@ -12,7 +12,7 @@ const CENTS = 2;
 
 const smoke = async (directory: string, start: Start, io: Io): Promise<string> => {
   const fs = process.getBuiltinModule('node:fs/promises');
-  const ground = await groundOf(directory, { ...io, tries: 1 });
+  const ground = groundOf(directory, { ...io, tries: 1 });
   const { child, git, logs, recorder, root, spentOf, tree } = ground;
   const { seed, target } = await planterOf(ground, start.repository);
   await seed();

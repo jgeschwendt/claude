@@ -17,14 +17,15 @@ import {
   forgetOpen,
   historyOf,
   identityOf,
+  isOpen,
   ledgerOf,
   readListed,
   writesOf,
 } from './ledger';
-import { walkStale } from './pass';
 import { pooled } from './pool';
 import { type Numbered, numbered, refOf, report } from './report';
 import { GIT, commit, scratchDirectory } from './rig';
+import { walkStale } from './stale';
 import { byCodeUnit } from './units';
 import { verdict } from './verdict';
 
@@ -72,7 +73,8 @@ const disk: { held: Map<string, UnitRecord>; renames: number } = {
   held: new Map(),
   renames: Infinity,
 };
-const told = ({ reason = '', verdict: word }: Finding): string => `${word}: ${reason}`;
+const told = ({ reason = '', verdict: word, weight, weighed = weight }: Finding): string =>
+  `${word}${word === 'accept' ? ` ${weighed}` : ''}: ${reason}`;
 const keyOf = (unit: string, finding: Finding): string => `${unit}\0${identityOf(finding)}`;
 // the unit and text a duplicate links, as keyOf has them
 const rootOf = ({ finding: { duplicateOf: link } }: Numbered): string =>
@@ -82,7 +84,7 @@ const sorted = (texts: Iterable<string>): string[] => [...texts].toSorted(byCode
 const isOriginal = ({ finding }: Numbered): boolean =>
   finding.verdict !== undefined && finding.duplicateOf === undefined;
 /**
-what a brief for `unit` is to tell of what the ledger holds as it is given: each text judged, with its verdict, and for a deepening each other, open
+what a brief for `unit` is to tell of what the ledger holds as it is given: each text judged, with its verdict, and each other that is a fault, or for a deepening any other not held back, open
 */
 const listedFor = (
   account: World['account'],
@@ -94,10 +96,18 @@ const listedFor = (
     .flatMap(({ findings, history = [] }) => [history, findings].flat())
     .toArray();
   const texts = new Map(held.map((finding) => [identityOf(finding), finding]));
+  const shown = held.filter(
+    (finding) => finding.held !== true && (isDeepened || finding.weight === 'fault'),
+  );
+  const open = new Set(shown.map((finding) => identityOf(finding)));
   return texts
-    .values()
-    .map((finding) => ({ finding, ruled: account.get(keyOf(unit, finding)) }))
-    .filter(({ ruled }) => isDeepened || ruled !== undefined)
+    .entries()
+    .map(([identity, finding]) => ({
+      finding,
+      isTold: open.has(identity),
+      ruled: account.get(keyOf(unit, finding)),
+    }))
+    .filter(({ isTold, ruled }) => isTold || ruled !== undefined)
     .map(
       ({ finding: { proposal, rung }, ruled = 'open' }) => `- [${rung}] w → ${proposal} (${ruled})`,
     )
@@ -140,7 +150,17 @@ const worldOf = async (): Promise<World> => {
     }
     const findings = rungs
       .split(' | ')
-      .flatMap((rung) => ['p1', 'p2'].map((proposal) => ({ proposal, rung, what: 'w', why: 'y' })))
+      .flatMap((rung) =>
+        ['p1', 'p2'].map((proposal) => ({
+          paths: ['a.ts:1'],
+          proposal,
+          rung,
+          weight: isDrawn() ? 'fault' : 'structure',
+          what: 'w',
+          why: 'y',
+          witness: 'n',
+        })),
+      )
       .filter(() => isDrawn());
     return [JSON.stringify({ findings, unit })];
   };
@@ -159,9 +179,9 @@ const worldOf = async (): Promise<World> => {
       },
     },
     jobs: 1,
+    known: new Map(),
     // its rungs and walks one of LADDERS from the first step on
     ladder: { files: [], ranks: [], text: '', walks: [] },
-    passes: 2,
     repository,
     rewalkOpen: false,
     scopes: ['.'],
@@ -203,11 +223,17 @@ const walked = async (world: World, step: number): Promise<void> => {
   disk.renames = pick([0, 1, Infinity, Infinity]) ?? 0;
   const walk = { digest: `d${step}`, kind: 'file', marked: [], rungs, unit } as const;
   const known = records.filter((record) => record.unit === unit);
-  expect(['error', 'walked']).toContain(await walkStale(walk, context, { focus, known }));
+  // a round of its own, past every one before it, of a tree no one kept
+  const at = {
+    number: 1 + Math.max(0, ...records.map(({ round = 0 }) => round)),
+    rounds: [],
+    tree: new Map(),
+  };
+  expect(['error', 'walked']).toContain(await walkStale(walk, context, { at, focus, known }));
   disk.renames = Infinity;
 };
 /**
-a run's round over the tree as it stands: its fixed point, then one deepening
+a run's turn over the tree as it stands: one pass, then one deepening
 */
 const ran = async (world: World): Promise<void> => {
   await deepen(restarted(world, random(FILES.length) === 0), { rest: 'go' });
@@ -292,7 +318,7 @@ const judged = async (world: World, step: number): Promise<void> => {
   const ruling = isDrawn()
     ? ({ reason: `r${step}`, verdict: word } as const)
     : ({ original: namedOf(original), verdict: 'dup' } as const);
-  const code = await verdict(context.state, { ...namedOf(found), ...ruling }, context.io);
+  const code = await verdict(context, { ...namedOf(found), ...ruling });
   const after = await all(context.state);
   if (code === 1) {
     const [was, is] = [before, after].map((records) =>
@@ -324,17 +350,21 @@ const forgotten = async ({ context: { state }, records, replaced }: World): Prom
 /**
 each open finding of `records`, by its record and text
 */
-const openIn = (records: readonly UnitRecord[]): { key: string; record: string }[] =>
+const openIn = (
+  records: readonly UnitRecord[],
+): { isFault: boolean; key: string; record: string; text: string }[] =>
   records.flatMap((record) =>
     record.findings
-      .filter(({ verdict: word }) => word === undefined)
+      .filter((finding) => isOpen(finding))
       .map((finding) => ({
+        isFault: finding.weight === 'fault',
         key: `${recordKeyOf(record)}\0${identityOf(finding)}`,
         record: recordKeyOf(record),
+        text: keyOf(record.unit, finding),
       })),
   );
 /**
-the account against the ledger: each judged text once in its unit's history, with its newest verdict; each proposal open before the step still so, unless its record was judged, walked or forgotten; --report listing each open finding by the reference --verdict takes, and each brief the step gave telling what it was to
+the account against the ledger: each judged text once in its unit's history, with its newest verdict; each proposal open before the step still so, unless its record was judged, walked or forgotten, a fault unless judged; --report listing each open finding by the reference --verdict takes, and each brief the step gave telling what it was to
 */
 const agreed = async (world: World): Promise<void> => {
   const { account, briefs, context, records: before, replaced, said } = world;
@@ -349,16 +379,21 @@ const agreed = async (world: World): Promise<void> => {
   const accounts = account.entries().map(([key, ruled]) => `${key} ${ruled}`);
   expect(sorted(histories)).toEqual(sorted(accounts));
   const still = new Set(openIn(records).map(({ key }) => key));
-  const lost = openIn(before).filter(({ key, record }) => !still.has(key) && !replaced.has(record));
+  // a fault goes by its verdict alone, whatever its record went through
+  const lost = openIn(before).filter(
+    ({ isFault, key, record, text }) =>
+      !still.has(key) && (isFault ? !account.has(text) : !replaced.has(record)),
+  );
   expect(lost).toEqual([]);
   expect(briefs.map((brief) => sorted(brief.told))).toEqual(
     briefs.map(({ listed }) => sorted(listed)),
   );
-  await report(context.state, context.ladder.ranks, context.io);
+  await report(context, false);
   const open = numbered(records)
-    .filter(({ finding }) => finding.verdict === undefined)
+    .filter(({ finding }) => isOpen(finding))
     .map(({ finding, number, record }) => `${record.unit} #${refOf(number, finding)}`);
-  const rows = said.stdout.split('\n').filter((line) => line.includes(' #'));
+  const [listed = ''] = said.stdout.split('\nto land ', 1);
+  const rows = listed.split('\n').filter((line) => line.includes(' #'));
   expect(sorted(rows.map((row) => row.split(' [', 1).join('')))).toEqual(sorted(open));
   replaced.clear();
   briefs.length = 0;

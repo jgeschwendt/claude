@@ -1,4 +1,4 @@
-// A small driver for converge.test.ts, with walk.ts's arguments, ledger and exit codes: it walks each changed file of its scope, one at a time. A file in $HOME makes it hide what its walkers find: `silent` drops the findings, `holds` keeps them back and says so in its ledger. `repeats` makes each later pass propose again what it found in the files unchanged since, held back when it says `held`. `driver-stops` holds how many passes end after one walk, exit 0, as a driver sent SIGTERM ends. `verdict-fails` refuses every verdict; else they are kept in $HOME/verdicts.
+// A small driver for the harness's tests, with walk.ts's arguments, ledger and exit codes: it walks each changed file of its scope, one at a time. A file in $HOME makes it hide what its walkers find: `silent` drops the findings, `holds` keeps them back and says so in its ledger. `repeats` makes each later pass propose again what it found in the files unchanged since, held back when it says `held`. `driver-stops` holds how many passes end after one walk, exit 0, as a driver sent SIGTERM ends. `verdict-fails` refuses every verdict, and `landing-fails` each fault told landed, its ledger then telling weights; else they are kept in $HOME/verdicts. Its --report says nothing of rounds: it has none.
 import {
   type Infer,
   boolean,
@@ -16,6 +16,7 @@ import { type Unit, hashOf, unitsOf } from './units';
 const fs = process.getBuiltinModule('node:fs');
 const { HOME: home = '' } = Bun.env;
 const [clone = '', scope = '', ...rest] = Bun.argv.slice(2);
+const refusesLandings = fs.existsSync(`${home}/landing-fails`);
 const kept = `${clone}/.git/line-walk/units`;
 const findingsShape = list(record(unknown()));
 const recordShape = object('record', {
@@ -33,14 +34,15 @@ const envelopeShape = object('envelope', {
 const answerShape = object('answer', { findings: findingsShape, unit: string() });
 
 /**
-of what a walker found, what this driver's ledger tells
+of what a walker found, what this driver's ledger tells: no weight, as one from before findings were weighed
 */
 const toldOf = (findings: readonly Record<string, unknown>[]): unknown[] => {
   if (fs.existsSync(`${home}/silent`)) {
     return [];
   }
   const held = fs.existsSync(`${home}/holds`) ? { held: 'quiet' } : {};
-  return findings.map((finding) => Object.assign(finding, held));
+  const weight = refusesLandings ? {} : { weight: undefined };
+  return findings.map((finding) => Object.assign(finding, weight, held));
 };
 /**
 `unit` walked and its record kept, a failed walk's told instead
@@ -100,9 +102,14 @@ const pass = async (): Promise<void> => {
   repeat(again, last + units.length + 1);
 };
 
-if (scope !== '--verdict') {
+if (scope === '--report') {
+  process.stdout.write('proposals 0\n');
+} else if (scope !== '--verdict') {
   await pass();
-} else if (fs.existsSync(`${home}/verdict-fails`)) {
+} else if (
+  fs.existsSync(`${home}/verdict-fails`) ||
+  (refusesLandings && rest.at(-1) === 'landed')
+) {
   process.stderr.write('no such finding\n');
   process.exitCode = 1;
 } else {

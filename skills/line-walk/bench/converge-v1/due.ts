@@ -22,4 +22,5 @@ const listed = await lister.unitsOf({
   scopes,
   timeout: TIMEOUT_S,
 });
-process.stdout.write(JSON.stringify(listed.units.map(({ digest, unit }) => ({ digest, unit }))));
+const due = listed.units.map(({ digest, kind, unit }) => ({ digest, kind, unit }));
+process.stdout.write(JSON.stringify(due));

@@ -5,9 +5,9 @@ import { tailOf, thrownOf } from '#shown';
 import { WALKERS, allowedOf, tryParse } from '#walker';
 import { type Bounds, childOf } from './child';
 import { filesIn } from './files';
+import { type Mac, type Quiet, quietOf } from './quiet';
 import { recorded } from './recorder';
 import { type Caps, type Spent, limitOf } from './report';
-import { rootOf } from './root';
 import { answerIn, envelopeFields, stepFields, sum, taken } from './shapes';
 
 // a claude with no whole answer is asked this often
@@ -47,6 +47,9 @@ const CLAUDE = [
 
 type Io = Bounds & {
   caps: Caps;
+  mac: Mac;
+  // where its clones are (root.ts)
+  root: string;
   stderr: (text: string) => void;
   stdout: (text: string) => void;
   // how often a judge or a lander is asked until it answers
@@ -63,6 +66,7 @@ type Call<T> = {
 type How = { cwd: string; input?: string; log?: string; path?: string; seconds: number };
 type Ground = {
   ask: <T>(name: string, call: Call<T>) => Promise<T>;
+  calm: Quiet['calm'];
   child: (command: readonly string[], how: How) => Promise<number>;
   clone: (from: string, sha: string, to: string) => Promise<void>;
   directory: string;
@@ -72,16 +76,17 @@ type Ground = {
   restore: (sha: string) => Promise<void>;
   root: string;
   spentOf: (prefix: string) => Promise<Spent>;
+  stderr: (text: string) => void;
   step: <T>(name: string, shape: Schema<T>, body: () => Promise<T>) => Promise<T>;
   tree: string;
 };
 
-const groundOf = async (
+const groundOf = (
   directory: string,
-  { caps, env: given, signal, stderr, tries = TRIES, watchdog }: Io,
-): Promise<Ground> => {
+  { caps, env: given, mac, root, signal, stderr, tries = TRIES, watchdog }: Io,
+): Ground => {
+  const { calm, waited } = quietOf(mac, { signal, stderr });
   const fs = process.getBuiltinModule('node:fs/promises');
-  const root = await rootOf(directory, given);
   const tree = `${root}/tree`;
   const logs = `${directory}/logs`;
   // of the caller's variables, what a walker is given
@@ -114,7 +119,7 @@ const groundOf = async (
     return done.stdout.toString().trimEnd();
   };
   /**
-  the step `name`: its outcome read back when it has one, else `body`'s, written whole beside how long it took
+  the step `name`: its outcome read back when it has one, else `body`'s, written whole beside how long it took and waited
   */
   const step = async <T>(name: string, shape: Schema<T>, body: () => Promise<T>): Promise<T> => {
     const file = `${directory}/steps/${name}.json`;
@@ -122,14 +127,15 @@ const groundOf = async (
       const kept = taken(await Bun.file(file).json(), stepFields);
       return parse(kept.value, shape);
     }
-    const started = performance.now();
+    const [started, before] = [mac.now(), waited()];
     const value = await body();
-    await Bun.write(`${file}.part`, JSON.stringify({ ms: performance.now() - started, value }));
+    const took = { ms: mac.now() - started - waited() + before, waited: waited() - before };
+    await Bun.write(`${file}.part`, JSON.stringify({ ...took, value }));
     await fs.rename(`${file}.part`, file);
     return value;
   };
   /**
-  what the calls of claude and the steps whose names start with `prefix` took; a call killed before it answered is charged its whole limit
+  what the calls of claude and the steps whose names start with `prefix` took, a step kept inside another in a directory of its own (`edits/…`) not counted twice; a call killed before it answered is charged its whole limit
   */
   const spentOf = async (prefix: string): Promise<Spent> => {
     const calls = await filesIn(`${directory}/calls`, `${prefix}*`);
@@ -153,6 +159,7 @@ const groundOf = async (
       lost: unanswered.length,
       minutes: sum(times.map(({ ms }) => ms)) / MINUTE_MS,
       seconds: sum(answered.map((envelope) => envelope.duration_ms)) / MS,
+      waited: sum(times.map((time) => time.waited)) / MINUTE_MS,
     };
   };
   /**
@@ -202,6 +209,7 @@ const groundOf = async (
   };
   return {
     ask,
+    calm,
     child,
     clone,
     directory,
@@ -211,6 +219,7 @@ const groundOf = async (
     restore,
     root,
     spentOf,
+    stderr,
     step,
     tree,
   };

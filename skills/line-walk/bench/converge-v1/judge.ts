@@ -73,8 +73,8 @@ const judgeOf =
       const cwd = `${root}/judged`;
       await clone(tree, sha, cwd);
       await fs.rm(`${cwd}/.git`, { recursive: true });
-      const seen = proposals.map(({ id, line, proposal, rung, unit, what, why }) =>
-        JSON.stringify({ id, line, proposal, rung, unit, what, why }),
+      const seen = proposals.map(({ end, id, line, paths, proposal, rung, unit, what, why }) =>
+        JSON.stringify({ end, id, line, paths, proposal, rung, unit, what, why }),
       );
       const prompt = await filled('judge.md', {
         landed: landed.join('\n') || 'nothing yet',

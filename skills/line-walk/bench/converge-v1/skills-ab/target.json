@@ -1,6 +1,14 @@
 {
-  "check": ["mise", "run", "check"],
+  "check": {
+    "tests": ["mise", "x", "--", "bun", "test", "--coverage", "--cwd", "skills/ab"],
+    "format": ["mise", "x", "--", "bun", "fmt", "--check"],
+    "lint": ["mise", "x", "--", "bun", "--bun", "oxlint"],
+    "types": ["mise", "x", "--", "bunx", "tsc", "-p", "."],
+    "stele": ["mise", "x", "--", "stele", "check"],
+    "stele-emit": ["mise", "x", "--", "stele", "emit", "--check"]
+  },
   "fix": ["mise", "x", "--", "bun", "fmt", "skills/ab"],
+  "full": ["mise", "run", "check"],
   "gate": [
     ".claude-plugin",
     ".github",
@@ -22,7 +30,7 @@
     ":(glob)**/tsconfig*.json"
   ],
   "install": ["mise", "x", "--", "bun", "install", "--frozen-lockfile", "--silent"],
-  "landings": 20,
+  "landings": 60,
   "pin": "5bfe8b0ee8b95546b8d9b27676ccd53f0df70800",
   "plants": [
     {

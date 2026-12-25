@@ -1,16 +1,17 @@
 // invocationOf: walk.ts's argv into one of its three shapes, or the reason it is refused.
 import { enums, is } from 'verax';
 import type { Thinking, Walker } from './context';
-import { type VerdictWord, verdictShape } from './ledger';
+import { type VerdictWord, type Weight, verdictShape, weightShape } from './ledger';
 import { LEVELS, WALKERS, WALKER_NAMES, tryParse } from './walker';
 
 // a walk's default bound on each child, in seconds, and the bound on --report's and --verdict's own Git call
 const TIMEOUT = 600;
-const USAGE = `usage: walk.ts <repo> [<path>…] [--walker opus|pi] [--jobs <n>] [--passes <n>] [--timeout <s>] [--breadth <level>] [--rewalk-open]
+const USAGE = `usage: walk.ts <repo> [<path>…] [--walker opus|pi] [--jobs <n>] [--timeout <s>] [--breadth <level>] [--rewalk-open]
        walk.ts <repo> [<path>…] --walker pi --forever [--until <HH:MM>] [--walks <n>] [--depth <level>] [and the flags above]
-       walk.ts <repo> --report
-       walk.ts <repo> --verdict <unit> <n>@<id> accept|reject <reason>
-       walk.ts <repo> --verdict <unit> <n>@<id> dup <unit> <m>@<id>`;
+       walk.ts <repo> --report [--held]
+       walk.ts <repo> --verdict <unit> <n>@<id> accept|reject <reason> [--weight fault|structure|wording]
+       walk.ts <repo> --verdict <unit> <n>@<id> dup <unit> <m>@<id>
+       walk.ts <repo> --verdict <unit> <n>@<id> landed`;
 const COUNT = /^[1-9]\d{0,5}$/u;
 // the most walker processes a run holds at once, each with its own children
 const MAX_JOBS = 32;
@@ -21,13 +22,20 @@ const CLOCK = /^(?<hour>[01]\d|2[0-3]):(?<minute>[0-5]\d)$/u;
 // a finding as --verdict names it: its number within the unit and a prefix of its identity, as --report prints them
 const REF = /^(?<index>[1-9]\d{0,5})@(?<identity>[\da-f]{4,64})$/u;
 const VERDICT_FORM =
-  '--verdict takes <unit> <n>@<id> accept|reject <reason> or <unit> <n>@<id> dup <unit> <m>@<id>, as --report prints each <n>@<id>';
+  '--verdict takes <unit> <n>@<id> accept|reject <reason>, <unit> <n>@<id> dup <unit> <m>@<id> or <unit> <n>@<id> landed, as --report prints each <n>@<id>';
+// every set of options that is no walk: one of theirs stands in no other
+const ALONE: readonly (readonly string[])[] = [
+  ['held', 'report'],
+  ['report'],
+  ['verdict'],
+  ['verdict', 'weight'],
+];
 const OPTIONS = {
   'breadth': { type: 'string' },
   'depth': { type: 'string' },
   'forever': { type: 'boolean' },
+  'held': { type: 'boolean' },
   'jobs': { type: 'string' },
-  'passes': { type: 'string' },
   'report': { type: 'boolean' },
   // walk a unit again over the open proposals its record holds, which a walk otherwise leaves for their verdicts
   'rewalk-open': { type: 'boolean' },
@@ -36,6 +44,7 @@ const OPTIONS = {
   'verdict': { type: 'boolean' },
   'walker': { type: 'string' },
   'walks': { type: 'string' },
+  'weight': { type: 'string' },
 } as const;
 const walkerShape = enums(WALKER_NAMES);
 const levelShape = enums(LEVELS);
@@ -48,7 +57,6 @@ type Walk = {
   forever?: Forever;
   jobs: number;
   mode: 'walk';
-  passes: number;
   repository: string;
   rewalkOpen: boolean;
   scopes: readonly string[];
@@ -56,13 +64,15 @@ type Walk = {
   timeout: number;
   walker: Walker;
 };
-type Report = { mode: 'report'; repository: string };
+// `isHeld`: what repeat walks held back, in the proposals' place
+type Report = { isHeld: boolean; mode: 'report'; repository: string };
 // a finding named: its number within its unit and a prefix of its identity, so a re-walk that renumbers is caught
 type Ref = { identity: string; index: number };
-// a finding's ruling: a verdict with its reason, or a duplicate of another finding, which takes that one's
+// a finding's ruling: a verdict with its reason, and the judge's own weight if given, a duplicate of another finding, which takes that one's, or its change landed
 type Ruling =
   | { original: Ref & { unit: string }; verdict: 'dup' }
-  | { reason: string; verdict: VerdictWord };
+  | { reason: string; verdict: VerdictWord; weight?: Weight }
+  | { verdict: 'landed' };
 type Verdict = Ref & Ruling & { mode: 'verdict'; repository: string; unit: string };
 type Invocation = Report | Verdict | Walk;
 type Values = {
@@ -88,11 +98,15 @@ const unitOf = (word: string): string => {
   return typeof parsed === 'string' ? parsed : word;
 };
 /**
-the ruling after `--verdict <unit> <n>@<id>`: accept or reject and its reason, never blank, as each later brief tells it, or dup and the original's unit, number
-and identity prefix
+the ruling after `--verdict <unit> <n>@<id>`: accept or reject and its reason, never blank, as each later brief tells it, dup and the original's unit, number
+and identity prefix, or landed alone
 */
-const rulingOf = (word: string, rest: readonly string[]): Ruling | string => {
+const rulingOf = (words: readonly string[], weight?: string): Ruling | string => {
+  const [word = '', ...rest] = words;
   const [first = '', second = ''] = rest;
+  if (weight !== undefined && !(is(word, verdictShape) && is(weight, weightShape))) {
+    return `--weight takes fault, structure or wording beside accept or reject, not ${word} ${weight}`;
+  }
   if (word === 'dup') {
     const original = refOf(second);
     return original !== undefined && rest.length === 2
@@ -100,20 +114,28 @@ const rulingOf = (word: string, rest: readonly string[]): Ruling | string => {
       : VERDICT_FORM;
   }
   if (!is(word, verdictShape)) {
-    return `--verdict takes accept, reject or dup, not ${word}`;
+    return word === 'landed' && rest.length === 0
+      ? { verdict: word }
+      : `--verdict takes accept, reject, dup or landed alone, not ${word}`;
   }
-  return rest.length === 1 && first.trim() !== '' ? { reason: first, verdict: word } : VERDICT_FORM;
+  return rest.length === 1 && first.trim() !== ''
+    ? { reason: first, verdict: word, ...(is(weight, weightShape) && { weight }) }
+    : VERDICT_FORM;
 };
 /**
 `--verdict`'s words after the repository
 */
-const verdictOf = (repository: string, words: readonly string[]): Verdict | string => {
-  const [unit = '', named = '', word = '', ...rest] = words;
+const verdictOf = (
+  repository: string,
+  words: readonly string[],
+  { weight }: Values,
+): Verdict | string => {
+  const [unit = '', named = '', ...rest] = words;
   const ref = refOf(named);
   if (ref === undefined) {
     return VERDICT_FORM;
   }
-  const ruling = rulingOf(word, rest);
+  const ruling = rulingOf(rest, weight);
   return typeof ruling === 'string'
     ? ruling
     : { ...ruling, ...ref, mode: 'verdict', repository, unit: unitOf(unit) };
@@ -191,7 +213,6 @@ const walkOf = (repository: string, scopes: readonly string[], values: Values): 
   const walker = WALKERS[name];
   const counts = {
     jobs: values.jobs ?? String(walker.jobs),
-    passes: values.passes ?? '10',
     timeout: values.timeout ?? String(TIMEOUT),
   };
   // an empty path, as an unset variable quoted gives, would read as the directory itself: a slip walks no whole repository
@@ -210,7 +231,6 @@ const walkOf = (repository: string, scopes: readonly string[], values: Values): 
         ...(settings.forever !== undefined && { forever: settings.forever }),
         jobs: Number(counts.jobs),
         mode: 'walk',
-        passes: Number(counts.passes),
         repository,
         rewalkOpen: values['rewalk-open'] === true,
         scopes: scopes.length === 0 ? ['.'] : scopes,
@@ -222,8 +242,14 @@ const walkOf = (repository: string, scopes: readonly string[], values: Values): 
 /**
 `--report`, which takes no words after the repository
 */
-const reportOf = (repository: string, words: readonly string[]): Report | string =>
-  words.length === 0 ? { mode: 'report', repository } : '--report takes the repo alone';
+const reportOf = (
+  repository: string,
+  words: readonly string[],
+  { held }: Values,
+): Report | string =>
+  words.length === 0
+    ? { isHeld: held === true, mode: 'report', repository }
+    : '--report takes the repo alone';
 type Parsed = { positionals: string[]; values: Values };
 const parsedOf = (argv: readonly string[]): Parsed | string => {
   const { parseArgs } = process.getBuiltinModule('node:util');
@@ -234,20 +260,26 @@ const parsedOf = (argv: readonly string[]): Parsed | string => {
   }
 };
 /**
-the invocation `values` and `words` make on `repository`: a report or a verdict alone, else a walk
+the invocation `values` and `words` make on `repository`: a report or a verdict (ALONE), else a walk
 */
 const modeOf = (
   repository: string,
   words: readonly string[],
   values: Values,
 ): Invocation | string => {
-  if (values.report !== true && values.verdict !== true) {
+  const given = Object.keys(values);
+  if (ALONE.flat().every((name) => !given.includes(name))) {
     return walkOf(repository, words, values);
   }
-  if (Object.keys(values).length > 1) {
-    return '--report and --verdict stand alone';
+  const isAlone = ALONE.some(
+    (names) => names.length === given.length && names.every((name) => given.includes(name)),
+  );
+  if (!isAlone) {
+    return '--report stands alone or with --held, --verdict alone or with --weight';
   }
-  return values.report === true ? reportOf(repository, words) : verdictOf(repository, words);
+  return values.report === true
+    ? reportOf(repository, words, values)
+    : verdictOf(repository, words, values);
 };
 
 const invocationOf = (argv: readonly string[]): Invocation | string => {

@@ -43,9 +43,14 @@ const LEVELS = ['off', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max'] as co
 type Level = (typeof LEVELS)[number];
 /**
 what one walk asks: what the brief tells of Git's history, the cochange walk's (cochange.ts), the findings the unit
-proposed before, never to be proposed again, and for a deepening its one rung, walk or `structure`
+proposed before, for a deepening its one rung or walk, and what a repeat walk may show (repeat.ts)
 */
-type Asked = { cochanged?: string; earlier: readonly Finding[]; focus?: string };
+type Asked = {
+  cochanged?: string;
+  earlier: readonly Finding[];
+  focus?: string;
+  repeat?: string;
+};
 // a walk's answer, its failure, or `stopped`: --until came while it ran, so it is left unwalked
 type Walked = { error: string } | { findings: Finding[] } | { stopped: true };
 
@@ -228,15 +233,15 @@ const lastObject = (stdout: string, shape: Schema): unknown => {
   return parsed.find((value) => is(value, shape)) ?? parsed[0];
 };
 /**
-the walker's stdout held to the contract for `unit`: answered for it, on its own rungs; each failure named by its path,
+the walker's stdout held to the contract it was `asked` (answerShapeOf): answered for its unit, on its own rungs; each failure named by its path,
 a blank one by its likely cause: pi exits 0 in silence on a turn its output cap or its context ended ⁅verified
 2026-12-24 · pi 1.11.0 against a stub model⁆
 */
-const answerOf = (stdout: string, unit: string, rungs: readonly string[]): Walked => {
+const answerOf = (stdout: string, ...asked: Parameters<typeof answerShapeOf>): Walked => {
   if (stdout.trim() === '') {
     return { error: 'the walker answered nothing: its output cap or its context may be spent' };
   }
-  const shape = answerShapeOf(unit, rungs);
+  const shape = answerShapeOf(...asked);
   const result = validate(lastObject(stdout, shape), shape);
   if (result.issues !== undefined) {
     const why = result.issues.map(({ message, path }) => `${path.join('.')}: ${message}`);
@@ -268,7 +273,7 @@ const WALKER_NAMES = ['opus', 'pi'] as const;
 // oMLX, and stdout reader
 const WALKERS: Record<(typeof WALKER_NAMES)[number], Walker> = {
   // read-only for real, not by the tool list alone: --safe-mode and no setting source drop the owner's CLAUDE.md, hooks,
-  // plugins and skills, --strict-mcp-config with no --mcp-config every MCP server (bifrost's and sandman's write tools),
+  // plugins and skills, --strict-mcp-config with no --mcp-config every MCP server (some hold write tools),
   // --disable-slash-commands the built-in skills, and dontAsk denies whatever is not pre-approved instead of asking;
   // --bare would drop more, but reads no OAuth login, so it fails under the owner's ⁅verified 2026-12-21 · claude
   // 2.1.354 --help; one probe's init event listed Read, Grep and Glob, no MCP server, built-in plugins only⁆
@@ -338,11 +343,13 @@ const WALKERS: Record<(typeof WALKER_NAMES)[number], Walker> = {
 
 /**
 one earlier finding as the brief lists it, one line of LINE_CHARS at most that an argv takes whatever a walker wrote: its
-verdict told whole, the reason (a duplicate's names its original) up to REASON_CHARS, and its text cut to the room they leave
+verdict told whole, an accepted one's weight too, since a fault may be proposed again, the reason (a duplicate's names its original) up to REASON_CHARS, and its text cut to the room they leave
 */
-const earlierLineOf = ({ line, proposal, reason = '', rung, verdict, what }: Finding): string => {
+const earlierLineOf = (finding: Finding): string => {
+  const { line, proposal, reason = '', rung, verdict, weight, weighed = weight, what } = finding;
+  const ruled = verdict === 'accept' ? `accept ${weighed ?? 'fault'}` : verdict;
   const judged =
-    verdict === undefined ? ' (open)' : ` (${verdict}: ${cutTo(escaped(reason), REASON_CHARS)})`;
+    ruled === undefined ? ' (open)' : ` (${ruled}: ${cutTo(escaped(reason), REASON_CHARS)})`;
   const at = line === undefined ? '' : `${line} `;
   const text = escaped(`- [${rung}] ${at}${what} → ${proposal}`);
   return `${cutTo(text, LINE_CHARS - judged.length)}${judged}`;
@@ -383,7 +390,11 @@ const markedOf = (marked: readonly string[]): string => {
 the brief for `unit`, its per-unit placeholders filled in one pass, so no filled text is read as a placeholder: all
 its rungs, or under `focus` that one alone; the earlier findings listed, a deepening's even when there are none
 */
-const promptOf = (unit: Unit, brief: string, { cochanged = '', earlier, focus }: Asked): string => {
+const promptOf = (
+  unit: Unit,
+  brief: string,
+  { cochanged = '', earlier, focus, repeat = '' }: Asked,
+): string => {
   const values: Record<string, string> = {
     // the unit as the answer's JSON holds it, a quote or newline of its name escaped there
     answered: shown(unit.unit),
@@ -391,9 +402,10 @@ const promptOf = (unit: Unit, brief: string, { cochanged = '', earlier, focus }:
     earlier:
       focus === undefined && earlier.length === 0
         ? ''
-        : `\n\nThis unit's earlier proposals, open or judged; propose none of them again:\n\n${earlierListOf(earlier)}`,
+        : `\n\nThis unit's earlier proposals, open or judged; propose none of them again, but an accepted fault you still see in the code, whose fix failed or was reverted:\n\n${earlierListOf(earlier)}`,
     kind: unit.kind,
     marked: markedOf(unit.marked),
+    repeat,
     // the answer line names the rungs a finding may carry, so a walk never answers with a containment rung
     rungs: (focus === undefined ? unit.rungs : [focus]).join(' | '),
     scope:
@@ -485,6 +497,7 @@ if (process.env.NODE_ENV === 'test') {
     findings: Array.from({ length: random(MOST_FINDINGS) }, () => ({
       proposal: pick(inner),
       rung: 'file',
+      weight: 'structure',
       what: pick(inner),
       why: pick(inner),
     })),
@@ -511,7 +524,7 @@ if (process.env.NODE_ENV === 'test') {
   test('of several answers the newest is taken, and of several objects none of them one, the newest', () => {
     const shape = answerShapeOf('a', ['file']);
     const answered = ['w1', 'w2'].map((what) => ({
-      findings: [{ proposal: 'p', rung: 'file', what, why: 'y' }],
+      findings: [{ proposal: 'p', rung: 'file', weight: 'structure', what, why: 'y' }],
       unit: 'a',
     }));
     const said = answered.map((answer) => JSON.stringify(answer)).join('\n');

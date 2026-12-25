@@ -5,7 +5,7 @@
 // directory holding only such files, yet in its directories' digests and named to each directory and walk that reaches
 // it. A symlink is no unit either: its text is in its directories' digests, its target a unit where Git tracks it.
 import type { Context } from './context';
-import { COCHANGE, DIRECTORY, STRUCTURE } from './ladder';
+import { COCHANGE, DIRECTORY } from './ladder';
 import { type UnitRecord, sha256 } from './ledger';
 import { FILES_AT_ONCE, pooled } from './pool';
 import { type Listing, digestOf, isLink, keyIn, track } from './seen';
@@ -88,10 +88,9 @@ const isInScope = (scopes: readonly string[], path: string): boolean =>
 const byCodeUnit = (left: string, right: string): number =>
   Number(left > right) - Number(left < right);
 /**
-what --forever deepens `unit` on, one at a time: its rungs, then `structure` for a file or directory
+what --forever deepens `unit` on, one at a time: its rungs; a directory, walked but once, on none
 */
-const fociOf = ({ kind, rungs }: Unit): readonly string[] =>
-  kind === 'walk' ? rungs : [...rungs, STRUCTURE];
+const fociOf = ({ kind, rungs }: Unit): readonly string[] => (kind === 'directory' ? [] : rungs);
 /**
 `environment` without Git's own variables: a hook's GIT_DIR, GIT_WORK_TREE or GIT_INDEX_FILE would answer for another
 repository or index than the one given, GIT_LITERAL_PATHSPECS list nothing under any scope and exit 0, and each unit
@@ -233,13 +232,15 @@ const listingOf = async (context: Listed): Promise<Listing> => {
 /**
 the tracked text files under the scopes (repo-relative), sorted, each with its content's digest and whether it is
 marked; a tracked file deleted from the worktree has nothing to walk, as a binary has; --forever's digests kept
-(seen.ts); `listed`, every path Git lists and the directories holding them, unread or not
+(seen.ts); `listed`, every path Git lists and the directories holding them, unread or not; `tree`, each file's digest by
+its path
 */
 const filesOf = async (
   context: Listed,
 ): Promise<{
   files: { digest: string; isMarked: boolean; path: string }[];
   listed: ReadonlySet<string>;
+  tree: ReadonlyMap<string, string>;
 }> => {
   const { repository, seen } = context;
   const { marked, paths } = await listingOf(context);
@@ -247,7 +248,9 @@ const filesOf = async (
     const digest = await digestOf(repository, path, seen);
     return digest === '' ? [] : [{ digest, isMarked: marked.has(path), path }];
   });
-  return { files: read.flat(), listed: listedOf(paths) };
+  const files = read.flat();
+  const tree = new Map(files.map(({ digest, path }) => [path, digest]));
+  return { files, listed: listedOf(paths), tree };
 };
 /**
 whether `record` is of a unit this run's scopes would walk if it were still there: a path under them, or a walk of the
@@ -315,15 +318,19 @@ none at all when no unmarked file but a symlink is there to propose a change to,
 `listed`, each path Git lists under them and its directories, whether or not it was read into a unit, and the walks
 while it lists any, so a file unread a moment costs no walk's record. Under --forever
 the listing and file digests come kept (seen.ts), yet this rebuilds every directory digest and unit in memory each
-call: the one part of a round not O(changed), kept whole since an incremental Merkle tree would be a second owner of
-the tree's shape ⁅measured 2026-12-24 · 10,000 files, 10,122 units, every digest kept, load 27: 8 ms a call, twice a
-round⁆
+call: the one part of a turn not O(changed), kept whole since an incremental Merkle tree would be a second owner of
+the tree's shape ⁅measured 2026-12-24 · 10,000 files, 10,122 units, every digest kept, load 27: 8 ms a call⁆. `tree`,
+each file's digest by its path, a marked one's and a symlink's too: what a round is of (rounds.ts)
 */
 const unitsOf = async (
   context: Listed,
-): Promise<{ listed: ReadonlySet<string>; units: Unit[] }> => {
+): Promise<{
+  listed: ReadonlySet<string>;
+  tree: ReadonlyMap<string, string>;
+  units: Unit[];
+}> => {
   const { ladder, scopes } = context;
-  const { files, listed: paths } = await filesOf(context);
+  const { files, listed: paths, tree } = await filesOf(context);
   const walks = ladder.walks.map((walk) => ({ unit: walkNameOf(walk, scopes), walk }));
   // each path by its unit's name too, so a scope and a record are both looked up as they are: a record of a path with a colon would else read as missing, and Git be asked about every branch each pass (kept.ts)
   const listed =
@@ -340,10 +347,11 @@ const unitsOf = async (
   const directories = directoriesOf(files);
   const top = directories.at(-1);
   if (top === undefined) {
-    return { listed, units: [] };
+    return { listed, tree, units: [] };
   }
   return {
     listed,
+    tree,
     units: [
       ...own.map(({ digest, path }): Unit => ({
         digest,
@@ -378,7 +386,9 @@ export {
   fociOf,
   git,
   isInScope,
+  isWalks,
   listedNow,
+  listedOf,
   pathOf,
   reachOf,
   spelledIn,

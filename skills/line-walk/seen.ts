@@ -1,6 +1,6 @@
-// Seen: what a --forever run has read, kept current by its watches, so a round re-reads only what changed: the tracked
+// Seen: what a --forever run has read, kept current by its watches, so a turn re-reads only what changed: the tracked
 // paths an event reached, the Git listing after an index or attributes event, the ledger records an event reached or a
-// walk of its own wrote (a plain record rewritten for its history alone waits for its event: pass.ts); the rest of the
+// walk of its own wrote (a plain record rewritten for its history alone waits for its event: stale.ts); the rest of the
 // tree, the listing and the ledger are read once, and again whole after a gap (an event naming no path). A plain run
 // keeps none and reads all of it each pass.
 import { type UnitRecord, all, readListed, recordName, sha256 } from './ledger';
@@ -52,7 +52,7 @@ const seenOf = (): Seen => ({
   tracked: new Set(),
 });
 /**
-the Git listing dropped, so the next round lists again: an index event, a `.gitattributes` change or a gap
+the Git listing dropped, so the next turn lists again: an index event, a `.gitattributes` change or a gap
 */
 const dropListing = (seen: Seen): void => {
   seen.listing = undefined;
@@ -216,9 +216,9 @@ const track = (seen: Seen, paths: readonly string[], isCaseless: boolean): void 
 };
 /**
 whether `name`, a path the watch reported relative to the repository (empty when it named none, a gap), changes what a
-round reads: always a gap or a `.gitattributes`, tracked or not, else when it reaches a tracked path: itself, or the
+turn reads: always a gap or a `.gitattributes`, tracked or not, else when it reaches a tracked path: itself, or the
 tracked paths under it as a directory, looked up by its key (keyIn); each it reaches is
-forgotten from `seen`, so the next round reads it again, and the listing with it when the event is a gap or reaches a
+forgotten from `seen`, so the next turn reads it again, and the listing with it when the event is a gap or reaches a
 `.gitattributes`
 */
 const isChanged = (seen: Seen, name: string): boolean => {
@@ -287,7 +287,7 @@ if (process.env.NODE_ENV === 'test') {
     read.mockReturnValueOnce(fileOf(`${text}x\0`));
     expect(await digestOf('/', 'any')).toBe(sha256(`${text}x\0`));
   });
-  test('a digest whose file changed during its read is not kept, so the next round reads it again', async () => {
+  test('a digest whose file changed during its read is not kept, so the next turn reads it again', async () => {
     const seen = seenOf();
     track(seen, ['a.ts'], false);
     const read = spyOn(Bun, 'file').mockImplementationOnce(() => {
@@ -335,7 +335,7 @@ if (process.env.NODE_ENV === 'test') {
     });
     // told each time the tracked set is listed, as a scan per event would list it
     using listed = spyOn(seen.tracked, Symbol.iterator);
-    // the index is no tracked path, so its event forgets nothing here: forever.ts's own watch of the Git directory wakes the round that lists what it tracks
+    // the index is no tracked path, so its event forgets nothing here: forever.ts's own watch of the Git directory wakes the turn that lists what it tracks
     expect([
       isChanged(seen, '.git/index'),
       isChanged(seen, 'node_modules/x/y.js'),
@@ -361,6 +361,7 @@ if (process.env.NODE_ENV === 'test') {
 export {
   type Listing,
   type Seen,
+  bytesOf,
   digestOf,
   dropListing,
   isChanged,

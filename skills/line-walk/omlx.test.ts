@@ -329,13 +329,12 @@ test('a pi run stopped while its oMLX boots walks nothing and is no failure; one
   expect(await muted).toEqual(stopped);
   // a run aborted before it began waits for no start
   expect(await walk('mute', AbortSignal.abort())).toEqual(stopped);
-  // the death ends the run: no unit after the dying walk is started, none of 10 passes spent re-throwing the abort
-  // ⁅measured 2026-12-21 · 23 units re-thrown a pass to --passes' 10, 0.5 s quiet, past bun's 5 s at load 8⁆
+  // the death ends the run: no unit after the dying walk is started, none of them an error
   const died = await walk('die');
   expect(died.code).toBe(1);
   expect(died.stderr).toContain(`line-walk: oMLX exited 9 mid-run; it last said: ${BOOTED}\n`);
   expect(died.stdout).toBe(
-    'file a.ts error\nstopped short of the fixed point after 1 pass: 1 walked, 1 errors\n',
+    'file a.ts error\n1 walked, 4 left unwalked: the run ended, 1 errors\nround 1 not settled: 5 to walk · . · 0 files changed since\n',
   );
   // oMLX killed under a walk in flight: the walk it ends errs, never reads as the run's stop
   await Promise.all([Bun.write(`${state}/base/mode`, ''), Bun.write(`${state}/base/calls`, '')]);

@@ -2,8 +2,6 @@
 import { wordOf } from '#shown';
 import { CAPPED, type Caps, type Spent, limitOf } from './report';
 
-const EXECUTABLE = 0o755;
-
 type Run = {
   caps: Caps;
   directory: string;
@@ -29,38 +27,22 @@ const recorded = async (name: string, run: Run): Promise<string> => {
   if (claude === null) {
     throw new Error('no claude on PATH');
   }
-  const kept = wordOf(`${directory}/calls`);
-  // each call's file is read once: in flight or answered, it is counted
-  const stub = `#!/bin/sh
-out=$(mktemp ${kept}/${name}-XXXXXX) || exit 1
-(cd ${kept} && LC_ALL=C exec awk 'BEGIN {
-  for (at = 1; at < ARGC; at++) {
-    walk = ARGV[at] ~ /-walk-/
-    cost = walk ? ${limitOf('-walk-')} : ${limitOf('')}
-    while ((getline line < ARGV[at]) > 0)
-      if (match(line, /"total_cost_usd": *[0-9.eE+-]+/)) {
-        cost = substr(line, RSTART, RLENGTH)
-        sub(/.*:/, "", cost)
-      }
-    close(ARGV[at])
-    walks += walk
-    spent += cost
-  }
-  exit walks > ${caps.walks} || spent > ${caps.dollars}
-}' *) || {
-  rm "$out"
-  ${isWalk ? `: >${wordOf(refused)}` : ':'}
-  echo "the run's caps have no room for this call" >&2
-  exit 75
-}
-${wordOf(claude)} --max-budget-usd ${limit} "$@" >"$out"
-code=$?
-cat "$out"
-exit $code
-`;
+  const terms = {
+    askLimit: limitOf(''),
+    calls: `${directory}/calls`,
+    claude,
+    dollars: caps.dollars,
+    limit,
+    name,
+    refused: isWalk ? refused : '',
+    walkLimit: limitOf('-walk-'),
+    walks: caps.walks,
+  };
   const bin = `${directory}/bin/${name}`;
-  await Bun.write(`${bin}/claude`, stub);
-  await fs.chmod(`${bin}/claude`, EXECUTABLE);
+  const words = Object.entries(terms).map(([key, value]) => `${key}=${wordOf(String(value))}\n`);
+  await Bun.write(`${bin}/terms`, words.join(''));
+  await fs.rm(`${bin}/claude`, { force: true });
+  await fs.symlink(`${import.meta.dir}/recorder.sh`, `${bin}/claude`);
   return `${bin}:`;
 };
 

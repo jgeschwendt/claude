@@ -24,26 +24,25 @@ const WARMUP = 3;
 // one word in RARE is random base-36 text rather than the pool's
 const RARE = 16;
 const RADIX = 36;
-const RULINGS = ['accept', 'dup', 'maybe', 'reject'];
+const RULINGS = ['accept', 'dup', 'landed', 'maybe', 'reject'];
 // the flags that take the next word as their value
 const VALUED = new Set([
   '--breadth',
   '--depth',
   '--jobs',
-  '--passes',
   '--timeout',
   '--until',
   '--walker',
   '--walks',
+  '--weight',
 ]);
 // --until's values: local times, and ones it refuses
 const CLOCKS = ['00:00', '06:30', '23:59', '24:00', '6:30', '06:60', 'noon'];
-const KEYS = ['jobs', 'passes', 'timeout'] as const;
+const KEYS = ['jobs', 'timeout'] as const;
 const IN_RANGE = ['1', '2', '10', '32', '33', '999999'];
 // --jobs' own ceiling, the walker processes a run holds at once
 const MAX_JOBS = 32;
-// a walk's passes, each child's seconds and --forever's walks, unless given
-const PASSES = 10;
+// a walk's seconds a child and --forever's walks, unless given
 const TIMEOUT = 600;
 const WALKS = 1000;
 const OUT_OF_RANGE = ['0', '-1', '01', '1.5', '1e3', '1000000', ' 1', '', 'x'];
@@ -70,9 +69,9 @@ const WORDS = [
   '--breadth',
   '--depth',
   '--forever',
+  '--held',
   '--jobs',
   '--jobs=3',
-  '--passes',
   '--report',
   '--rewalk-open',
   '--timeout',
@@ -81,6 +80,8 @@ const WORDS = [
   '--walker',
   '--walker=pi',
   '--walks',
+  '--weight',
+  '--weight=fault',
   ...CLOCKS,
   '-x',
   '.',
@@ -134,7 +135,11 @@ const argvOf = (random: Random): string[] => {
   }
   const numbers = [...REFS, ...NOT_REFS];
   const ruling = pick(random, RULINGS);
-  const words = ['--verdict', 'repo', 'a', pick(random, numbers), ruling, wordOf(random)];
+  const named = pick(random, numbers);
+  if (ruling === 'landed') {
+    return ['--verdict', 'repo', 'a', named, ruling];
+  }
+  const words = ['--verdict', 'repo', 'a', named, ruling, wordOf(random)];
   const verdict = ruling === 'dup' ? [...words, pick(random, numbers)] : words;
   const redrawn = Math.floor(random() * verdict.length * 2);
   if (redrawn < verdict.length) {
@@ -162,30 +167,31 @@ const twoDigits = (part: number): string => String(part).padStart(2, '0');
 // an invocation's flags, each with its value, and its positionals: what parses back to it
 const partsOf = (invocation: Invocation): { flags: string[][]; positionals: string[] } => {
   if (invocation.mode === 'report') {
-    return { flags: [['--report']], positionals: [invocation.repository] };
+    const flags = [['--report'], ...(invocation.isHeld ? [['--held']] : [])];
+    return { flags, positionals: [invocation.repository] };
   }
   if (invocation.mode === 'verdict') {
-    const tail =
-      invocation.verdict === 'dup'
-        ? [
-            'dup',
-            invocation.original.unit,
-            `${invocation.original.index}@${invocation.original.identity}`,
-          ]
-        : [invocation.verdict, invocation.reason];
     const { identity, index, repository, unit } = invocation;
+    const positionals = [repository, unit, `${index}@${identity}`];
+    if (invocation.verdict === 'landed') {
+      return { flags: [['--verdict']], positionals: [...positionals, 'landed'] };
+    }
+    if (invocation.verdict === 'dup') {
+      const { original } = invocation;
+      const root = [original.unit, `${original.index}@${original.identity}`];
+      return { flags: [['--verdict']], positionals: [...positionals, 'dup', ...root] };
+    }
+    const { reason, verdict, weight } = invocation;
     return {
-      flags: [['--verdict']],
-      positionals: [repository, unit, `${index}@${identity}`, ...tail],
+      flags: [['--verdict'], ...(weight === undefined ? [] : [['--weight', weight]])],
+      positionals: [...positionals, verdict, reason],
     };
   }
-  const { forever, jobs, passes, repository, rewalkOpen, scopes, thinking, timeout, walker } =
-    invocation;
+  const { forever, jobs, repository, rewalkOpen, scopes, thinking, timeout, walker } = invocation;
   const name = WALKER_NAMES.find((each) => WALKERS[each] === walker) ?? '';
   const flags = [
     ['--walker', name],
     ['--jobs', String(jobs)],
-    ['--passes', String(passes)],
     ['--timeout', String(timeout)],
     ...(forever === undefined ? [] : [['--forever'], ['--walks', String(forever.walks)]]),
     ...(forever?.until === undefined
@@ -259,7 +265,8 @@ test('every argv parses to an invocation that renders back to itself in any orde
 });
 
 test("a walk takes the page's defaults, or what its flags name, a bad one told by its value; a unit --report quoted is read back, any other word taken as is", () => {
-  const defaults = { passes: PASSES, rewalkOpen: false, thinking: {}, timeout: TIMEOUT };
+  const defaults = { rewalkOpen: false, thinking: {}, timeout: TIMEOUT };
+  const alone = '--report stands alone or with --held, --verdict alone or with --weight';
   expect(invocationOf(['repo'])).toMatchObject(defaults);
   const pi = ['repo', '--walker=pi', '--forever'];
   expect(invocationOf(pi)).toMatchObject({ forever: { walks: WALKS }, thinking: {} });
@@ -273,8 +280,27 @@ test("a walk takes the page's defaults, or what its flags name, a bad one told b
     [[...pi, '--depth=wat'], `--breadth and --depth take ${LEVELS.join(', ')}, not wat`],
     [[...pi, '--until=101:02'], '--until takes a local time HH:MM, not 101:02'],
     [[...pi, '--until=01:022'], '--until takes a local time HH:MM, not 01:022'],
-    [['repo', '--report', '--verdict'], '--report and --verdict stand alone'],
-    [['repo', '--report', '--jobs=1'], '--report and --verdict stand alone'],
+    [['repo', '--report', '--verdict'], alone],
+    [['repo', '--report', '--jobs=1'], alone],
+    [['repo', '--held'], alone],
+    [['repo', '--weight=fault'], alone],
+    [
+      ['repo', '--verdict', '--weight=fault', 'a', '1@abcd', 'landed'],
+      '--weight takes fault, structure or wording beside accept or reject, not landed fault',
+    ],
+    [
+      ['repo', '--verdict', 'a', '1@abcd', 'landed', 'r'],
+      '--verdict takes accept, reject, dup or landed alone, not landed',
+    ],
+    [['repo', '--report', 'src'], '--report takes the repo alone'],
+    [
+      ['repo', '--verdict', '--weight=big', 'a', '1@abcd', 'accept', 'r'],
+      '--weight takes fault, structure or wording beside accept or reject, not accept big',
+    ],
+    [
+      ['repo', '--verdict', '--weight=fault', 'a', '1@abcd', 'dup', 'b', '1@abcd'],
+      '--weight takes fault, structure or wording beside accept or reject, not dup fault',
+    ],
   ] as const) {
     expect(invocationOf(refused)).toBe(reason);
   }

@@ -1,6 +1,6 @@
 # A small driver
 
-The ladder a run reads its report order from, for `converge.test.ts`.
+The ladder a run reads its report order from, for the harness's tests.
 
 ## The ladder
 

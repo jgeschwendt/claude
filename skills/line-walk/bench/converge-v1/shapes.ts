@@ -20,15 +20,17 @@ import {
 const words = list(string());
 const plantShape = object('plant', { at: string(), id: string(), kind: string(), shows: string() });
 const targetShape = object('target', {
-  // the target's own gate, run in the clone
-  check: words,
+  // the parts of its gate an edit to the scopes can turn red, by name, run on each landing
+  check: record(words),
   // its formatter, run before each check, since a lander has no shell
   fix: words,
+  // its whole gate, run on the planted tree and on the last
+  full: words,
   // what the check is made of, as Git pathspecs: a landing that touches any is refused
   gate: words,
   // its dependencies, installed afresh for each check
   install: words,
-  // a round's landings at most, each a lander and the whole check; the faults past it wait for the next round
+  // a round's landings at most, faults first; the summary tells when it was reached, and the faults past it wait for the next round
   landings: int(),
   pin: string(),
   plants: list(plantShape),
@@ -38,19 +40,26 @@ const targetShape = object('target', {
 });
 const WEIGHTS = ['fault', 'structure', 'wording'] as const;
 const VERDICTS = ['accept', 'reject'] as const;
-const proposalShape = object('proposal', {
-  // why the driver kept it from its judge, a driver that holds proposals back
-  held: optional(string()),
-  id: string(),
+// a finding of the driver's ledger: the fields read of it, whatever else a later one holds
+const findingFields = {
+  end: optional(int()),
+  // there when the driver kept it from its judge, a driver that holds proposals back
+  held: optional(unknown()),
   line: optional(int()),
+  paths: optional(words),
   proposal: string(),
-  // as the driver's --verdict names it
-  ref: string(),
+  // on one carried from an earlier round's walk alone, so on no proposal
+  round: optional(int()),
   rung: string(),
-  unit: string(),
+  // the walker's own, never shown to the judge, of a driver that has its findings weighed: one that takes --weight and the verdict landed
+  weight: optional(string()),
   what: string(),
   why: string(),
-});
+  witness: optional(string()),
+};
+// `ref`: as the driver's --verdict names it
+const proposalFields = { ...findingFields, id: string(), ref: string(), unit: string() };
+const proposalShape = object('proposal', proposalFields);
 const walkShape = object('walk', { proposals: list(proposalShape), written: int() });
 const rulingShape = object('ruling', {
   // the accepted proposal a rejected one repeats, else empty
@@ -88,28 +97,24 @@ const startShape = object('start', {
 });
 // a run's caps as last given
 const capsShape = object('caps', { dollars: float(), walks: int() });
-// a unit the driver lists (due.ts), its digest the tree's now
-const dueShape = list(object('due', { digest: string(), unit: string() }));
+// a unit the driver lists (due.ts), its digest the tree's now, and its kind when the driver says it
+const dueUnit = object('due', { digest: string(), kind: optional(string()), unit: string() });
+const dueShape = list(dueUnit);
 const scoresShape = record(enums(['changed', 'fixed', 'present']));
 type Landing = Infer<typeof landingShape>;
 type Proposal = Infer<typeof proposalShape>;
 type Ruling = Infer<typeof rulingShape>;
 type Scores = Infer<typeof scoresShape>;
+type Target = Infer<typeof targetShape>;
 type Weight = (typeof WEIGHTS)[number];
 
-// a record of the driver's ledger, a finding of it, and `claude -p --output-format json`'s envelope: the fields read of each, whatever else a later one holds
-const findingFields = {
-  held: optional(string()),
-  line: optional(int()),
-  proposal: string(),
-  rung: string(),
-  what: string(),
-  why: string(),
-};
+// a record of the driver's ledger, and `claude -p --output-format json`'s envelope: the fields read of each, whatever else a later one holds
 const recordFields = {
   digest: string(),
   error: optional(string()),
   findings: list(unknown()),
+  // the driver's round it was walked in, of a driver that has them
+  round: optional(int()),
   unit: string(),
   written: int(),
 };
@@ -125,7 +130,8 @@ const envelopeFields = {
   subtype: optional(string()),
   total_cost_usd: float(),
 };
-const stepFields = { ms: float(), value: unknown() };
+// `waited`: the ms it waited for a quiet Mac, not in its `ms`
+const stepFields = { ms: float(), value: unknown(), waited: float() };
 const anyRecord = record(unknown());
 /**
 `value`'s `fields`, checked, and nothing of the rest
@@ -184,6 +190,7 @@ export {
   type Proposal,
   type Ruling,
   type Scores,
+  type Target,
   WEIGHTS,
   type Weight,
   answerFields,

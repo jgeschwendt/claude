@@ -10,11 +10,14 @@ const GONE = ['lib/finding.ts', 'lib/deep/blob.ts'];
 // the units a walk of lib finds recorded open and stale beside lib/a.ts: those, the directory only one of them is in, then the scope's own directory and walk
 const OPEN = [...GONE, 'lib/deep', 'lib', 'stack:lib'];
 const GIT_TIMEOUT = 60;
-const LEFT_OPEN =
-  'fixed point after 1 pass: 0 walked, 2 awaiting verdicts (--rewalk-open), 0 errors\n';
+// an open proposal, no fault, so its record goes with its unit
+const FOUND = { proposal: 'p', weight: 'structure', what: 'w', why: 'y' } as const;
+// a walk of lib over it, no unit of a tree older than its rounds walked in one, so lib/a.ts is walked, and none of the open: `left` of them is there to walk
+const openOf = (left: number, walked = 1, changed = '0 files changed since'): string =>
+  `${walked === 1 ? 'file lib/a.ts 0 findings\n' : ''}${walked} walked, ${left} awaiting verdicts (--rewalk-open), 0 errors\nround 1 not settled: ${left} to walk · lib · ${changed}\n`;
 
 /**
-a rig tracking lib/a.ts, walked, and each of OPEN's files, every OPEN unit recorded with one open proposal: a walk of lib finds nothing to walk
+a rig tracking lib/a.ts, walked, and each of OPEN's files, every OPEN unit recorded with one open proposal
 */
 const recorded = async (): Promise<World> => {
   const world = await rig({
@@ -28,7 +31,7 @@ const recorded = async (): Promise<World> => {
   await Promise.all(
     OPEN.map(async (unit) => {
       const rung = unit === 'stack:lib' ? 'stack' : 'file';
-      const findings = [{ proposal: 'p', rung, what: 'w', why: 'y' }];
+      const findings = [{ ...FOUND, rung }];
       return save(state, { digest: 'd', findings, unit });
     }),
   );
@@ -80,7 +83,7 @@ test.each(Object.entries(HIDDEN))(
     expect(await invoke(world.env, [world.repository, 'lib'])).toEqual({
       code: 0,
       stderr: '',
-      stdout: LEFT_OPEN,
+      stdout: openOf(1),
     });
     expect(await heldIn(world.repository)).toEqual(OPEN);
   },
@@ -105,17 +108,22 @@ test("no record goes while Git answers for less than the tree: its index deleted
   expect(await heldIn(repository)).toEqual(OPEN);
 
   await Bun.write(`${index}.lock`, '');
-  const open = { code: 0, stderr: '', stdout: LEFT_OPEN.replace('2 await', '5 await') };
-  expect(await walk()).toEqual(open);
+  // the two files and the walk
+  const OPEN_UNITS = 3;
+  expect(await walk()).toEqual({ code: 0, stderr: '', stdout: openOf(OPEN_UNITS) });
   await fs.rm(`${index}.lock`);
   await Bun.$`${GIT} -C ${repository} sparse-checkout set --no-cone /lib/a.ts`.quiet();
   // the two files gone from the worktree are nothing to walk; lib/deep holds no other
-  expect(await walk()).toEqual({ code: 0, stderr: '', stdout: LEFT_OPEN });
+  expect(await walk()).toEqual({
+    code: 0,
+    stderr: '',
+    stdout: openOf(1, 0, `2 files changed since: ${GONE.toReversed().join(', ')}`),
+  });
   await Bun.$`${GIT} -C ${repository} sparse-checkout disable`.quiet();
   const other = await invoke(env, [repository, 'other.ts']);
   expect([other.code, other.stdout.includes('forgot')]).toEqual([0, false]);
   const foreign = { GIT_INDEX_FILE: `${repository}/none`, GIT_LITERAL_PATHSPECS: '1' };
-  expect(await walk(foreign)).toEqual(open);
+  expect(await walk(foreign)).toEqual({ code: 0, stderr: '', stdout: openOf(OPEN_UNITS, 0) });
   expect(await heldIn(repository)).toEqual(OPEN);
 });
 
@@ -130,7 +138,7 @@ test('a scope named with a colon has its directory walked, and a quiet pass over
   await Bun.write(git, `#!/bin/sh\necho "$3" >> "$HOME/asked"\nexec ${GIT[0]} "$@"\n`);
   await Bun.$`chmod 755 ${git}`;
   const quiet = await invoke(env, walk);
-  expect(quiet.stdout).toStartWith('fixed point after 1 pass: 0 walked');
+  expect(quiet.stdout).toStartWith('0 walked, 0 errors\n');
   const asked = await Bun.file(`${env['HOME']}/asked`).text();
   expect(asked).toContain('ls-files\n');
   expect(asked).not.toContain('for-each-ref\n');
@@ -152,7 +160,7 @@ test('a record goes once its removal is committed and no branch or stash holds i
   // a focus's record goes with its unit's plain one, its proposals counted
   const state = `${repository}/.git/line-walk`;
   const [unit = ''] = GONE;
-  const finding = { proposal: 'q', rung: 'line', what: 'w', why: 'y' };
+  const finding = { ...FOUND, rung: 'line' };
   await save(state, { digest: 'd', findings: [finding], focus: 'line', unit });
   const { stdout } = await invoke(env, [repository, 'lib', '--jobs', '1']);
   for (const forgot of [`${unit}: 2`, 'lib/deep/blob.ts: 1', 'lib/deep: 1']) {

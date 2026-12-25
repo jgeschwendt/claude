@@ -1,4 +1,4 @@
-// walking: a walk run's walks, to the fixed point (settle.ts) or with --forever on past it (forever.ts), a pi run's
+// walking: a walk run's walks, one pass (pass.ts) or with --forever on past it (forever.ts), a pi run's
 // beside its own oMLX (with-omlx.ts), under the run's one watchdog (walker.ts), let go once they are over however they end.
 // The watchdog dying mid-run stops the run, said at once, and fails it (1): a driver death after would orphan walkers.
 // A run with no unit to walk (`isEmpty`, scoped.ts) is one pass that forgets, with no oMLX, --forever or not.
@@ -6,7 +6,7 @@ import { whenAborted } from './aborted';
 import type { Context } from './context';
 import { forever } from './forever';
 import type { Forever } from './invocation';
-import { settle } from './settle';
+import { pass } from './pass';
 import { watchdogFor } from './walker';
 import { withOmlx } from './with-omlx';
 
@@ -26,7 +26,7 @@ const walking = async (
     if (spec !== undefined && !isEmpty) {
       return forever(walked, spec);
     }
-    const { code } = await settle(walked);
+    const { code } = await pass(walked);
     return code;
   };
   // awaited before the return, so the watchdog is let go once the walks are over, never as they begin

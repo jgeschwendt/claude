@@ -20,14 +20,14 @@ test('a valid answer quoting code full of braces, 1,200 empty objects among them
 
 test("the answer's search is bounded to the last 512 object starts: an answer after 600 drafts is found, one before 600 examples is no answer", async () => {
   const { env, repository } = await rig({ 'buried.ts': 'b\n', 'drafts.ts': 'd\n' });
-  const walked = await invoke(env, [repository, 'buried.ts', 'drafts.ts', '--passes', '1']);
+  const walked = await invoke(env, [repository, 'buried.ts', 'drafts.ts']);
   expect(walked.stdout).toContain('file drafts.ts 1 findings\n');
   expect(walked.stderr).toStartWith('line-walk: buried.ts: malformed walk (');
 });
 
 test("a walker's output is read as it streams, a bounded tail kept: pi's answer after a MiB of thought is found; claude's envelope past its 1 MiB is no envelope", async () => {
   const { env, repository } = await rig({ 'huge.ts': 'h\n' });
-  const argv = [repository, 'huge.ts', '--jobs', '1', '--passes', '1'];
+  const argv = [repository, 'huge.ts', '--jobs', '1'];
   const opus = await invoke(env, argv);
   expect(opus.stderr).toStartWith('line-walk: huge.ts: claude answered no JSON envelope: ');
   const pi = await invoke(env, [...argv, '--walker', 'pi']);

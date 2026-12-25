@@ -1,8 +1,8 @@
 // run(argv, io): walk.ts behind its entry. Bad argv is refused with the usage (2); a SKILL.md whose ladder is not one it can walk (ladder.ts), a path that is not a Git repository's top level (placed.ts), or a scope outside it or holding nothing (scoped.ts) is refused (1). Otherwise it reports,
-// records a verdict, or walks to the fixed point (`--forever`: and on, to its --until or walk cap, bound.ts), resolving
-// 1 when a walk erred, --passes ran out (walking.ts) or a verdict was refused.
-import type { Io } from './context';
-import { USAGE, invocationOf } from './invocation';
+// records a verdict or a landing, or walks what its round still wants (`--forever`: and on, to its --until or walk cap,
+// bound.ts), resolving 1 when a walk erred (walking.ts) or a verdict was refused.
+import type { Context, Io } from './context';
+import { TIMEOUT, USAGE, invocationOf } from './invocation';
 import { ladderOf } from './ladder';
 import { ledgerOf } from './ledger';
 import { placedOf } from './placed';
@@ -34,11 +34,12 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   }
   const { repository } = placed;
   const state = await ledgerOf(placed.gitDirectory);
+  const asked = { io, ladder, repository, state, timeout: TIMEOUT };
   if (invocation.mode === 'report') {
-    return report(state, ladder.ranks, io);
+    return report(asked, invocation.isHeld);
   }
   if (invocation.mode === 'verdict') {
-    return verdict(state, invocation, io);
+    return verdict(asked, invocation);
   }
   const { timeout } = invocation;
   const path = process.getBuiltinModule('node:path');
@@ -54,15 +55,15 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     Bun.file(`${io.skill}/brief.md`).text(),
     Bun.file(`${io.skill}/lessons.md`).text(),
   ]);
-  const context = {
+  const context: Omit<Context, 'watchdog'> = {
     brief: template
       .replace('{{ladder}}', () => ladder.text)
       .replace('{{lessons}}', () => lessons.trim()),
     errored: new Set<string>(),
     io,
     jobs: invocation.jobs,
+    known: new Map(),
     ladder,
-    passes: invocation.passes,
     repository,
     rewalkOpen: invocation.rewalkOpen,
     scopes,

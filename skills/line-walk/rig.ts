@@ -3,7 +3,7 @@
 // and the driver run in-process through `run`, its argv and io, so coverage reaches it.
 import { expect, onTestFinished } from 'bun:test';
 import { int, list, object, parse, string } from 'verax';
-import type { Watch } from './context';
+import { begin } from './begin';
 import { type UnitRecord, ledgerOf, load, save, sha256 } from './ledger';
 import { rosterOf, snapshotOf } from './local';
 import { run } from './run';
@@ -79,6 +79,7 @@ type Stream = {
   until: (isDone: (text: string) => boolean) => Promise<void>;
   write: (text: string) => void;
 };
+type Watch = NonNullable<Parameters<typeof run>[1]['watch']>;
 type Run = { code: number; stderr: string; stdout: string };
 type Rig = { env: Environment; repository: string; root: string; state: string };
 
@@ -330,8 +331,8 @@ const invoke = async (
   return { code, stderr: stderr.text(), stdout: stdout.text() };
 };
 /**
-each unit of `repository`'s tree as it now stands, under `scopes`, recorded walked clean, plain and under every focus of
-the short ladder, or `only` one of the two, in the ledger of its Git directory, so a run over it walks only what the
+each unit of `repository`'s tree as it now stands, under `scopes`, that `isWalked` names, recorded walked clean in a round begun on it,
+plain and under every focus of `ladder`, the short one unless given, or `only` one of the two (its foci alone begin no round), in the ledger of its Git directory, so a run over it walks only what the
 test is about: from an empty ledger to its first idle, then again after an edit, is dozens of processes a loaded machine
 stretches past bun's 5 s ⁅measured 2026-12-23 · three files: 38 walks, 5.1 s at load 20⁆
 */
@@ -339,33 +340,44 @@ const settled = async (
   { env, repository }: Pick<Rig, 'env' | 'repository'>,
   {
     gitDirectory = `${repository}/.git`,
+    isWalked = (): boolean => true,
+    ladder = { files: ['line', 'file'], ranks: [], text: '', walks: ['stack'] },
     only,
     scopes = ['.'],
-  }: { gitDirectory?: string; only?: 'foci' | 'plain'; scopes?: readonly string[] } = {},
+  }: {
+    gitDirectory?: string;
+    isWalked?: (unit: string) => boolean;
+    ladder?: Parameters<typeof unitsOf>[0]['ladder'];
+    only?: 'foci' | 'plain';
+    scopes?: readonly string[];
+  } = {},
 ): Promise<void> => {
   const said = stream().write;
-  const { units } = await unitsOf({
+  const { tree, units } = await unitsOf({
     io: { env, now: Date.now, skill: SHORT, stderr: said, stdout: said },
-    ladder: { files: ['line', 'file'], ranks: [], text: '', walks: ['stack'] },
+    ladder,
     repository,
     scopes,
     timeout: GIT_TIMEOUT,
   });
   const state = await ledgerOf(gitDirectory);
+  // one more than the rounds begun before it, in another scope
+  const before = fs.readdirSync(`${state}/rounds`).length;
+  const last = { digest: '', findings: [], round: before, unit: '' };
+  if (only !== 'foci') {
+    await begin({ repository, scopes, state }, tree, { records: [last], rounds: [] });
+  }
+  const walked = { findings: [], round: before + 1, written: 1 };
   await Promise.all(
-    units.flatMap((unit) =>
-      [...(only === 'foci' ? [] : [undefined]), ...(only === 'plain' ? [] : fociOf(unit))].map(
-        async (focus) =>
-          save(state, { digest: unit.digest, findings: [], focus, unit: unit.unit, written: 1 }),
+    units
+      .filter(({ unit }) => isWalked(unit))
+      .flatMap((unit) =>
+        [...(only === 'foci' ? [] : [undefined]), ...(only === 'plain' ? [] : fociOf(unit))].map(
+          async (focus) => save(state, { digest: unit.digest, focus, unit: unit.unit, ...walked }),
+        ),
       ),
-    ),
   );
 };
-/**
-the digest `walk` is walked at over a tree whose top's is `top`: cochange's says it is told Git's history too
-*/
-const walkDigest = (walk: string, top: string): string =>
-  walk === 'cochange' ? sha256(`history\0${top}`) : top;
 /**
 each call the fake walkers logged under `root`
 */
@@ -479,6 +491,5 @@ export {
   takes,
   teller,
   toldOf,
-  walkDigest,
   watchdogs,
 };

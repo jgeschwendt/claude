@@ -1,5 +1,6 @@
 // What a walk run carries from its entry to every pass and walker.
 import type { Ladder } from './ladder';
+import type { Round } from './rounds';
 import type { Seen } from './seen';
 import type { Environment } from './units';
 import type { Level, Watchdog } from './walker';
@@ -61,7 +62,7 @@ type Bound = {
   why: () => string;
 };
 /**
-the walker's thinking level for the first pass (breadth) and for --forever's deepening (depth); unset passes none
+the walker's thinking level for a pass (breadth) and for --forever's deepening (depth); unset passes none
 */
 type Thinking = { breadth?: Level; depth?: Level };
 /**
@@ -79,8 +80,9 @@ type Context = {
   given?: Environment;
   io: Io;
   jobs: number;
+  // the rounds the run has read, by file name: none is ever rewritten (rounds.ts)
+  known: Map<string, Round>;
   ladder: Ladder;
-  passes: number;
   repository: string;
   rewalkOpen: boolean;
   scopes: readonly string[];

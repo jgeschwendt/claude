@@ -4,7 +4,7 @@ import { expect, jest, spyOn, test } from 'bun:test';
 import { int, object, parse } from 'verax';
 import { WAKE_MS } from './bound';
 import { CLEAR_SCREEN, CSI, ESC } from './characters';
-import { type Finding, load, recordName, save, sha256 } from './ledger';
+import { type Finding, type UnitRecord, load, recordName, save, sha256 } from './ledger';
 import {
   PI_FLAGS,
   type Run,
@@ -40,13 +40,35 @@ const BINARY = Buffer.from('PNG\0data');
 const FOUND = 3;
 const LINE = 3;
 const LATER_LINE = 6;
-// units beyond the walks: three files and three directories in the first test, four changed by its edit, seven files and the top in the error test
+// units beyond the walks: three files and three directories in the first test, six files and the top in the error test
 const FIRST_UNITS = 6;
-const CHANGED_UNITS = 4;
-const ERROR_UNITS = 8;
-const ERRORS = 6;
+const ERROR_UNITS = 7;
+const ERRORS = 5;
 const JOBS = '4';
-// for the skill's own ladder deepened, a file's seven foci
+// a `finding` file's three findings as an answer lists them, the first weighed as its test asks, the rest no fault
+const lineFinding = (weight: 'fault' | 'structure'): Finding => ({
+  line: LINE,
+  proposal: 'p1',
+  rung: 'line',
+  weight,
+  what: 'w1',
+  why: 'y1',
+  ...(weight === 'fault' && { witness: 'n1' }),
+});
+const lesser: readonly Finding[] = [
+  { proposal: 'p2', rung: 'file', weight: 'structure', what: 'w2', why: 'y2' },
+  { line: LATER_LINE, proposal: 'p4', rung: 'line', weight: 'structure', what: 'w4', why: 'y4' },
+];
+/**
+`unit` answered `findings` by the fake walkers from now on
+*/
+const answering = async (
+  root: string,
+  unit: string,
+  findings: readonly Finding[],
+): Promise<unknown> =>
+  Bun.write(`${root}/answers.json`, JSON.stringify({ [unit]: JSON.stringify({ findings, unit }) }));
+// for the skill's own ladder deepened, a file's six foci
 const WIDE_JOBS = '8';
 // the first test's third write, one walk at a time: src/lib/plain.ts's, after README.md and src/finding.ts
 const PLAIN_WRITTEN = 3;
@@ -135,7 +157,8 @@ test.each(Object.entries(PREFIXES))(
         'directory src 0 findings',
         'directory . 0 findings',
         'walk stack:. 1 findings',
-        `fixed point after 2 passes: ${FIRST_UNITS + 1} walked, 0 errors`,
+        `${FIRST_UNITS + 1} walked, 0 errors`,
+        `round 1 not settled: ${FOUND + 1} to judge · . · 0 files changed since`,
         '',
       ].join('\n'),
     });
@@ -152,6 +175,7 @@ test.each(Object.entries(PREFIXES))(
     expect(await recordOf(repository, 'src/lib/plain.ts')).toEqual({
       digest: sha256('plain\n'),
       findings: [],
+      round: 1,
       rungs: ['line', 'file'],
       unit: 'src/lib/plain.ts',
       written: PLAIN_WRITTEN,
@@ -159,36 +183,35 @@ test.each(Object.entries(PREFIXES))(
     expect(await claimsIn(repository)).toEqual([]);
 
     const again = await invoke(env, [repository], { skill });
-    expect(again.stdout).toBe('fixed point after 1 pass: 0 walked, 0 errors\n');
-  },
-);
-
-test.each(Object.keys(PREFIXES))(
-  "%s re-walks a changed file and its ancestors alone, a walk's open proposal left for its verdict",
-  async (walker) => {
-    const { env, repository, root } = await rig(TREE);
-    const skill = await shortSkill(root);
-    await settled({ env, repository }, { only: 'plain' });
-    const findings = [{ proposal: 'p', rung: 'stack', what: 'w', why: 'y' }];
-    await save(`${repository}/.git/line-walk`, { digest: 'older', findings, unit: 'stack:.' });
-    await Bun.write(`${repository}/src/lib/plain.ts`, 'plainer\n');
-    // walked at once, so in any order: the order is the first run's to show
-    const changed = await invoke(env, [repository, '--walker', walker, '--jobs', JOBS], { skill });
-    expect(unitLines(changed.stdout).slice(0, CHANGED_UNITS).toSorted(byCodeUnit)).toEqual([
-      'directory . 0 findings',
-      'directory src 0 findings',
-      'directory src/lib 0 findings',
-      'file src/lib/plain.ts 0 findings',
-    ]);
-    expect(changed.stdout).not.toContain('README.md');
-    // the stack walk's open proposal waits for its verdict
-    expect(changed.stdout).toContain(
-      `fixed point after 2 passes: ${CHANGED_UNITS} walked, 1 awaiting verdicts`,
+    expect(again.stdout).toBe(
+      `0 walked, 0 errors\nround 1 not settled: ${FOUND + 1} to judge · . · 0 files changed since\n`,
     );
   },
 );
 
-test(".gitattributes' linguist-generated and linguist-vendored files get no unit, nor a directory of them alone, whose record stays; they still stale the directories above and are named to them; =false and unspecified mark nothing", async () => {
+test.each(Object.keys(PREFIXES))(
+  '%s walks every file and walk again once one file changed, no directory',
+  async (walker) => {
+    const { env, repository, root } = await rig(TREE);
+    const skill = await shortSkill(root);
+    await settled({ env, repository }, { only: 'plain' });
+    await Bun.write(`${repository}/src/lib/plain.ts`, 'plainer\n');
+    // walked at once, so in any order: the order is the first run's to show
+    const changed = await invoke(env, [repository, '--walker', walker, '--jobs', JOBS], { skill });
+    const lines = changed.stdout.split('\n');
+    expect(lines.filter((line) => line.endsWith(' findings')).toSorted(byCodeUnit)).toEqual([
+      'file README.md 0 findings',
+      `file src/finding.ts ${FOUND} findings`,
+      'file src/lib/plain.ts 0 findings',
+      'walk stack:. 1 findings',
+    ]);
+    expect(changed.stdout).toEndWith(
+      `4 walked, 0 errors\nround 2 not settled: ${FOUND + 1} to judge · . · 0 files changed since\n`,
+    );
+  },
+);
+
+test(".gitattributes' linguist-generated and linguist-vendored files get no unit, nor a directory of them alone, whose record stays; a change to one is one since the round, and they are named to the directories above; =false and unspecified mark nothing", async () => {
   const MARKED_SHOWN = 50;
   const vendored = Array.from({ length: MARKED_SHOWN + 1 })
     .keys()
@@ -207,9 +230,9 @@ test(".gitattributes' linguist-generated and linguist-vendored files get no unit
   });
   const skill = await shortSkill(root);
   // a vendored directory's record from when it was walked: still in the tree, so its open proposal stays to be judged
-  const walked = {
+  const walked: Pick<UnitRecord, 'digest' | 'findings'> = {
     digest: 'd',
-    findings: [{ proposal: 'p', rung: 'directory', what: 'w', why: 'y' }],
+    findings: [{ proposal: 'p', rung: 'directory', weight: 'structure', what: 'w', why: 'y' }],
   };
   await Bun.write(recordFile(repository, 'vendor'), JSON.stringify({ ...walked, unit: 'vendor' }));
   const first = await invoke(env, [repository, '--jobs', SEQUENTIAL], { skill });
@@ -224,7 +247,9 @@ test(".gitattributes' linguist-generated and linguist-vendored files get no unit
   // and the short ladder's one walk
   expect(unitLines(first.stdout)).toEqual([
     ...units,
-    `fixed point after 2 passes: ${units.length + 1} walked, 0 errors`,
+    `${units.length + 1} walked, 0 errors`,
+    // the walk's, and the vendored directory's from before
+    'round 1 not settled: 2 to judge · . · 0 files changed since',
     '',
   ]);
   const heading = 'Generated or vendored, by .gitattributes: not ours to edit';
@@ -247,15 +272,15 @@ test(".gitattributes' linguist-generated and linguist-vendored files get no unit
   await Bun.write(`${repository}/src/vendor/v.ts`, 'vendored again\n');
   const changed = await invoke(env, [repository, '--jobs', SEQUENTIAL, '--rewalk-open'], { skill });
   expect(unitLines(changed.stdout)).toEqual([
-    'directory src 0 findings',
-    'directory . 0 findings',
-    'fixed point after 2 passes: 3 walked, 0 errors',
+    ...units.filter((line) => line.startsWith('file ')),
+    `${units.length - 1} walked, 0 errors`,
+    'round 2 not settled: 2 to judge · . · 0 files changed since',
     '',
   ]);
   expect(await recordOf(repository, 'vendor')).toEqual({ ...walked, unit: 'vendor' });
 });
 
-test('reports open proposals walks first, records a verdict, refuses an unknown unit or index, forgets an open record that left the tree', async () => {
+test('reports open proposals walks first, records a verdict, refuses an unknown unit or index, forgets a record that left the tree but one judged or with a fault to judge', async () => {
   const { env, repository, root } = await rig({
     'src/deep/finding.ts': 'd\n',
     'src/finding.ts': 'a\nb\nc\n',
@@ -268,13 +293,14 @@ test('reports open proposals walks first, records a verdict, refuses an unknown 
     stderr: '',
     stdout: [
       'proposals 7 · 3 units',
-      `stack:src #1@${ID.stack} [stack] "w3" → "p3" ("y3")`,
-      `src/deep/finding.ts #2@${ID.file} [file] "w2" → "p2" ("y2")`,
-      `src/finding.ts #2@${ID.file} [file] "w2" → "p2" ("y2")`,
-      `src/deep/finding.ts #1@${ID.line} [line] 3 "w1" → "p1" ("y1")`,
-      `src/deep/finding.ts #3@${ID.later} [line] 6 "w4" → "p4" ("y4")`,
-      `src/finding.ts #1@${ID.line} [line] 3 "w1" → "p1" ("y1")`,
-      `src/finding.ts #3@${ID.later} [line] 6 "w4" → "p4" ("y4")`,
+      'round 1 not settled: 7 to judge · src · 0 files changed since',
+      `stack:src #1@${ID.stack} [stack] fault x.ts:1 "w3" → "p3" ("y3") witness "n3"`,
+      `src/deep/finding.ts #2@${ID.file} [file] fault "w2" → "p2" ("y2") witness "n2"`,
+      `src/finding.ts #2@${ID.file} [file] fault "w2" → "p2" ("y2") witness "n2"`,
+      `src/deep/finding.ts #1@${ID.line} [line] fault 3 "w1" → "p1" ("y1") witness "n1"`,
+      `src/deep/finding.ts #3@${ID.later} [line] fault 6 "w4" → "p4" ("y4") witness "n4"`,
+      `src/finding.ts #1@${ID.line} [line] fault 3 "w1" → "p1" ("y1") witness "n1"`,
+      `src/finding.ts #3@${ID.later} [line] fault 6 "w4" → "p4" ("y4") witness "n4"`,
       NEXT,
       '',
     ].join('\n'),
@@ -300,8 +326,13 @@ test('reports open proposals walks first, records a verdict, refuses an unknown 
     ],
   });
   const after = await at([repository, '--report']);
-  expect(after.stdout).toStartWith('proposals 5 · 2 units\nsrc/deep/finding.ts #2@');
-  expect(after.stdout).not.toContain('src/finding.ts #1');
+  const [listed = '', landing] = after.stdout.split('to land 1\n', 2);
+  expect(listed).toStartWith('proposals 5 · 2 units\nround 1 not settled: 5 to judge · src · ');
+  expect(listed).not.toContain('src/finding.ts #1');
+  // the accepted fault, named as --verdict takes it
+  expect(landing).toBe(
+    `src/finding.ts #1@${ID.line} [line] fault 3 "w1" → "p1" ("y1") witness "n1"\nnext: walk.ts <repo> --verdict <unit> <n>@<id> landed, each once its fix is in\n`,
+  );
 
   const unknown = await at([repository, '--verdict', 'nowhere.ts', '1@abcd', 'accept', 'r']);
   expect(unknown.code).toBe(1);
@@ -313,7 +344,8 @@ test('reports open proposals walks first, records a verdict, refuses an unknown 
 
   await removed(repository, 'src');
   await at([repository, 'src', '--jobs', JOBS]);
-  expect(await recordFile(repository, 'src/deep/finding.ts').exists()).toBe(false);
+  // its faults not judged, it stays for their verdicts
+  expect(await recordFile(repository, 'src/deep/finding.ts').exists()).toBe(true);
   expect(await recordFile(repository, 'src').exists()).toBe(false);
   expect(await recordFile(repository, 'src/finding.ts').exists()).toBe(true);
   expect(await recordFile(repository, 'stack:src').exists()).toBe(true);
@@ -337,8 +369,9 @@ test("--report prints a walker's what, proposal and why escaped, so its newlines
   expect(report.stdout).toBe(
     [
       'proposals 2 · 2 units',
-      `stack:sly.ts #1@${ID.stack} [stack] "w3" → "p3" ("y3")`,
-      `sly.ts #1@${id} [file] ${String.raw`"w\nsly.ts #9@deadbeef [file] forged\u001b[2J"`} → ${String.raw`"p\u009b31m" ("y\u2028z")`}`,
+      'round 1 not settled: 2 to judge · sly.ts · 0 files changed since',
+      `stack:sly.ts #1@${ID.stack} [stack] fault x.ts:1 "w3" → "p3" ("y3") witness "n3"`,
+      `sly.ts #1@${id} [file] fault ${String.raw`"w\nsly.ts #9@deadbeef [file] forged\u001b[2J"`} → ${String.raw`"p\u009b31m" ("y\u2028z") witness "n\u001b[2J"`}`,
       NEXT,
       '',
     ].join('\n'),
@@ -350,10 +383,12 @@ test("every driver line prints a unit's name as is, or escaped when it holds wha
   const [failing, odd] = [`${directory}/fail.ts`, `${directory}/odd.ts`];
   const [gone, sly] = [`${directory}/finding.js`, `${directory}/finding.ts`];
   const shown = JSON.stringify;
-  const { env, repository } = await rig(
+  const { env, repository, root } = await rig(
     Object.fromEntries([failing, gone, odd, sly].map((unit) => [unit, 'a\nb\nc\n'])),
   );
   const claims = `${repository}/.git/line-walk/claims`;
+  // no fault of it, so its record goes with it
+  await answering(root, gone, [lineFinding('structure'), ...lesser]);
   // a FIFO takes no flock, so odd.ts's walk throws under its claim
   await Bun.$`mkdir -p ${claims} && mkfifo ${`${claims}/${sha256(odd)}`}`;
   const runs = [await invoke(env, [repository, '--jobs', JOBS])];
@@ -385,7 +420,7 @@ test("every driver line prints a unit's name as is, or escaped when it holds wha
       `line-walk: ${shown(odd)}: Error: flock ${claims}/`,
       `${shown(sly)} #1 accept\n`,
       `${shown(sly)} #2 accept · duplicate of ${shown(sly)} #1: r\n`,
-      `line-walk: ${shown(sly)} #1 is now #${first} [line] 3 "w1" → "p1", not @0000: see --report\n`,
+      `line-walk: ${shown(sly)} #1 is now #${first} [line] fault 3 "w1" → "p1", not @0000: see --report\n`,
       `line-walk: ${shown(sly)} #1 is the original of ${shown(sly)} #2; re-judge them first\n`,
       `line-walk: ${shown(gone)} #1 is not judged; judge it before its duplicates\n`,
       `line-walk: ${shown(sly)} has no finding #9 (3 findings): see --report\n`,
@@ -455,7 +490,7 @@ test('a path an unresolved merge left conflicted, listed by Git once per stage, 
   expect(count(walked.stdout, 'file c.ts ')).toBe(1);
   // the file and the walks, none contending with a twin of itself for its claim
   expect(walked.stdout).toEndWith(
-    `fixed point after 2 passes: ${SHORT_WALKS + 1} walked, 0 errors\n`,
+    `\n${SHORT_WALKS + 1} walked, 0 errors\nround 1 not settled: 1 to judge · c.ts · 0 files changed since\n`,
   );
 });
 
@@ -541,23 +576,28 @@ test("a duplicate takes its root original's verdict and reason, linked by identi
 test('a verdict names its finding by number and identity: after a re-walk renumbered the unit, the old name is refused, naming what the number holds now', async () => {
   const { env, repository, root } = await rig({ 'finding.ts': 'a\nb\nc\n', 'other.ts': 'o\n' });
   const skill = await shortSkill(root);
+  const listed = [lineFinding('structure'), ...lesser];
+  await answering(root, 'finding.ts', listed);
   await invoke(env, [repository, 'finding.ts', '--jobs', JOBS], { skill });
   const reported = await invoke(env, [repository, '--report'], { skill });
-  expect(reported.stdout).toContain(`finding.ts #1@${ID.line} [line] 3 "w1" → "p1" ("y1")\n`);
+  expect(reported.stdout).toContain(
+    `finding.ts #1@${ID.line} [line] structure 3 "w1" → "p1" ("y1")\n`,
+  );
   await Bun.write(`${repository}/finding.ts`, 'swap\n');
+  await answering(root, 'finding.ts', listed.toReversed());
   await invoke(env, [repository, 'finding.ts', '--jobs', JOBS, '--rewalk-open'], { skill });
   const verdict = async (...words: readonly string[]): Promise<Run> =>
     invoke(env, [repository, '--verdict', 'finding.ts', ...words], { skill });
   expect(await verdict(`1@${ID.line}`, 'accept', 'r')).toEqual({
     code: 1,
-    stderr: `line-walk: finding.ts #1 is now #1@${ID.later} [line] 6 "w4" → "p4", not @${ID.line}: see --report\n`,
+    stderr: `line-walk: finding.ts #1 is now #1@${ID.later} [line] structure 6 "w4" → "p4", not @${ID.line}: see --report\n`,
     stdout: '',
   });
   // a dup's original is named the same way; the full identity is a prefix too
   expect(await verdict(`3@${ID.line}`, 'reject', 'moot')).toMatchObject({ code: 0 });
   const dup = await verdict(`1@${ID.later}`, 'dup', 'finding.ts', `1@${ID.line}`);
   expect(dup.stderr).toBe(
-    `line-walk: finding.ts #1 is now #1@${ID.later} [line] 6 "w4" → "p4", not @${ID.line}: see --report\n`,
+    `line-walk: finding.ts #1 is now #1@${ID.later} [line] structure 6 "w4" → "p4", not @${ID.line}: see --report\n`,
   );
   const full = sha256(JSON.stringify(['line', LINE, 'w1', 'p1']));
   expect(await verdict(`1@${ID.later}`, 'dup', 'finding.ts', `3@${full}`)).toMatchObject({
@@ -565,20 +605,17 @@ test('a verdict names its finding by number and identity: after a re-walk renumb
   });
 });
 
-test("a stale record's open proposals are never walked over: the unit waits for their verdicts, counted, in a pass and --forever alike, unless --rewalk-open; a gone unit's are told", async () => {
+test("a stale record's open proposals are never walked over: the unit waits for their verdicts, counted, in a pass and --forever alike, unless --rewalk-open; a gone unit's faults wait on", async () => {
   const { env, repository, root } = await rig({ 'finding.ts': 'a\nb\nc\n' });
   const skill = await shortSkill(root);
   const scope = [repository, 'finding.ts', '--jobs', JOBS];
   await invoke(env, scope, { skill });
   const before = await recordOf(repository, 'finding.ts');
   await Bun.write(`${repository}/finding.ts`, 'a\n');
-  // finding.ts and the stack walk, the short ladder's one, hold open proposals: nothing is walked
+  // finding.ts and the stack walk, the short ladder's one, hold open proposals: no round follows theirs, so nothing is walked
+  const quiet = `0 walked, 0 errors\nround 1 not settled: ${FOUND + 1} to judge · finding.ts · 1 files changed since: finding.ts\n`;
   const waited = await invoke(env, scope, { skill });
-  expect(waited).toEqual({
-    code: 0,
-    stderr: '',
-    stdout: 'fixed point after 1 pass: 0 walked, 2 awaiting verdicts (--rewalk-open), 0 errors\n',
-  });
+  expect(waited).toEqual({ code: 0, stderr: '', stdout: quiet });
   expect(await recordOf(repository, 'finding.ts')).toEqual(before);
 
   const [stdout, stderr] = [stream(), stream()];
@@ -594,14 +631,12 @@ test("a stale record's open proposals are never walked over: the unit waits for 
   await stdout.until((text) => text.includes('idle'));
   stop.abort();
   expect(await running).toBe(0);
-  expect(stdout.text()).toStartWith(
-    'fixed point after 1 pass: 0 walked, 2 awaiting verdicts (--rewalk-open), 0 errors\n',
-  );
+  expect(stdout.text()).toStartWith(quiet);
   expect(await recordOf(repository, 'finding.ts')).toEqual(before);
 
   const forced = await invoke(env, [...scope, '--rewalk-open'], { skill });
   expect(forced.stdout).toContain(`file finding.ts ${FOUND} findings\n`);
-  expect(forced.stdout).toEndWith('fixed point after 2 passes: 2 walked, 0 errors\n');
+  expect(forced.stdout).toContain('\n2 walked, 0 errors\nround 2 not settled: ');
 
   // gone from the worktree alone, as mid-save or mid-checkout, it is still tracked: its proposals stay
   const fs = process.getBuiltinModule('node:fs/promises');
@@ -609,17 +644,18 @@ test("a stale record's open proposals are never walked over: the unit waits for 
   const missing = await invoke(env, [repository, '--jobs', JOBS], { skill });
   expect(missing.stdout).not.toContain('forgot');
   expect(await recordOf(repository, 'finding.ts')).toMatchObject({ unit: 'finding.ts' });
-  // once its removal is committed, they are told and dropped
+  // once its removal is committed too, as each may be a fault: the run is refused, with nothing to walk or forget
   await removed(repository, 'finding.ts');
   const gone = await invoke(env, [repository, '--jobs', JOBS], { skill });
-  expect(gone.stdout).toStartWith(
-    `.: Git tracks no file there any more; its records are forgotten, but the judged\nforgot finding.ts: ${FOUND} open proposals, its unit left the tree\n`,
-  );
+  expect(gone).toMatchObject({ code: 1, stdout: '' });
+  const report = await invoke(env, [repository, '--report'], { skill });
+  expect(report.stdout).toStartWith(`proposals ${FOUND + 1} · 2 units\n`);
 });
 
-test("a re-walk at a new digest is briefed with the unit's judged history, the newest 30, never its open findings; a unit gone keeps it", async () => {
+test("a re-walk at a new digest is briefed with the unit's judged history, the newest 30, never an open finding but a fault; a unit gone keeps it", async () => {
   const { env, repository, root } = await rig({ 'finding.ts': 'a\nb\nc\n' });
   const skill = await shortSkill(root);
+  await answering(root, 'finding.ts', [lineFinding('fault'), ...lesser]);
   const walk = async (body: string): Promise<string> => {
     await Bun.write(`${repository}/finding.ts`, body);
     await invoke(env, [repository, '--jobs', SEQUENTIAL, '--rewalk-open'], { skill });
@@ -627,7 +663,8 @@ test("a re-walk at a new digest is briefed with the unit's judged history, the n
     const prompts = made.map(({ argv }) => argv.at(-1) ?? '');
     return prompts.findLast((prompt) => prompt.includes('Unit: finding.ts (file)')) ?? '';
   };
-  const earlier = "This unit's earlier proposals, open or judged; propose none of them again:";
+  const earlier =
+    "This unit's earlier proposals, open or judged; propose none of them again, but an accepted fault you still see in the code, whose fix failed or was reverted:";
   // a unit with no history is briefed with nothing extra
   expect(await walk('a\nb\nc\n')).not.toContain(earlier);
   const reason = "deny.toml's default, per the tool's source";
@@ -639,8 +676,10 @@ test("a re-walk at a new digest is briefed with the unit's judged history, the n
     reason,
     rung: 'line',
     verdict: 'reject',
+    weight: 'fault',
     what: 'w1',
     why: 'y1',
+    witness: 'n1',
   };
 
   // the rejection carries with its reason; the two open findings do not
@@ -681,7 +720,8 @@ test("a re-walk at a new digest is briefed with the unit's judged history, the n
   const huge = history.map((finding, at) =>
     Object.assign(structuredClone(finding), { what: `${at}`.padEnd(LINE_CHARS, 'x') }),
   );
-  await Bun.write(recordFile(repository, 'finding.ts'), JSON.stringify({ ...full, history: huge }));
+  const heavy = JSON.stringify({ ...full, findings: [], history: huge });
+  await Bun.write(recordFile(repository, 'finding.ts'), heavy);
   const bounded = await walk('a\nb\n');
   const listed = bounded.slice(
     bounded.indexOf(earlier) + earlier.length + 2,
@@ -710,7 +750,6 @@ test('a failed or malformed walk is stored as an error, reported, and walked aga
     'fail.ts': 'f\n',
     'ok.ts': 'o\n',
     'prose.ts': 'p\n',
-    'shaped.ts': 's\n',
     'wrong.ts': 'w\n',
   });
   const first = await invoke(env, [repository, '--walker', 'pi', '--jobs', JOBS]);
@@ -720,11 +759,7 @@ test('a failed or malformed walk is stored as an error, reported, and walked aga
     .split('\n')
     .toSorted((left, right) => left.localeCompare(right, 'en'));
   expect(lines).toHaveLength(ERRORS);
-  const [astray, bad, fail, prose, shaped, wrong] = lines;
-  // `structure` is a deepening's focus, never a plain walk's rung
-  expect(shaped).toStartWith(
-    'line-walk: shaped.ts: malformed walk (findings.0.rung: Expected Rung: ',
-  );
+  const [astray, bad, fail, prose, wrong] = lines;
   // the short ladder's file rungs
   expect(astray).toStartWith(
     'line-walk: astray.ts: malformed walk (findings.0.rung: Expected Rung: line | file, received "stack"): ',
@@ -740,7 +775,7 @@ test('a failed or malformed walk is stored as an error, reported, and walked aga
   );
   expect(first.stdout).toContain('file fail.ts error\n');
   expect(first.stdout).toContain(
-    `fixed point after 2 passes: ${SHORT_WALKS + ERROR_UNITS} walked, ${ERRORS} errors`,
+    `\n${SHORT_WALKS + ERROR_UNITS} walked, ${ERRORS} errors\nround 1 not settled: ${ERRORS} to walk · `,
   );
   const failed = await recordOf(repository, 'fail.ts');
   expect(failed).toMatchObject({ findings: [] });
@@ -749,7 +784,9 @@ test('a failed or malformed walk is stored as an error, reported, and walked aga
   const second = await invoke(env, [repository, '--walker', 'pi', '--jobs', JOBS]);
   expect(second.code).toBe(1);
   expect(second.stdout.match(/ error$/gmu)).toHaveLength(ERRORS);
-  expect(second.stdout).toContain(`fixed point after 2 passes: ${ERRORS} walked, ${ERRORS} errors`);
+  expect(second.stdout).toContain(
+    `\n${ERRORS} walked, ${ERRORS} errors\nround 1 not settled: ${ERRORS} to walk · `,
+  );
 });
 
 test('opus, the default walker: an envelope that does not parse or reports an error is a walk error; its result is held to the contract', async () => {
@@ -793,7 +830,7 @@ test("a window full of object starts costs the answer's search a bounded count o
   const { env, repository } = await rig({ 'braces.ts': 'b\n' });
   const parses = spyOn(JSON, 'parse');
   try {
-    const walked = await invoke(env, [repository, 'braces.ts', '--walker', 'pi', '--passes', '1']);
+    const walked = await invoke(env, [repository, 'braces.ts', '--walker', 'pi']);
     expect(walked.stderr).toStartWith('line-walk: braces.ts: malformed walk (');
     const tried = parses.mock.calls.filter(([text]) => text.startsWith('{"a":'));
     // of the ATTEMPTS starts scanned, the last alone, `{"a":}`, closes
@@ -833,11 +870,11 @@ test.each(['SIGTERM', 'SIGINT', 'SIGHUP'] as const)(
     ]);
     // exited by itself, not by the signal, the walk in flight stopped, not erred, and nothing saved
     expect(child.signalCode).toBeNull();
-    expect([code, stderr, stdout]).toEqual([
-      0,
-      `line-walk: ${name}: stopping, the walks in flight ended\n`,
-      'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\n',
-    ]);
+    const stopping = `line-walk: ${name}: stopping, the walks in flight ended\n`;
+    expect([code, stderr]).toEqual([0, stopping]);
+    expect(stdout).toMatch(
+      /^0 walked, (?<left>\d+) left unwalked: the run ended, 0 errors\nround 1 not settled: \k<left> to walk · hang\.ts · 0 files changed since\n$/u,
+    );
     expect(await recordOf(repository, 'hang.ts')).toBeUndefined();
     // bounded by the test's own timeout, far short of the minute the fake hangs
     expect(await reader.exited).toBe(0);
@@ -866,7 +903,7 @@ test("a walker's group is killed once it exits: a child it left holding its stdo
   // the stray's child holds the FIFO open: `cat` reads its end, and exits, once it is dead
   await Bun.$`mkfifo ${`${root}/death`}`;
   const reader = Bun.spawn(['/bin/cat', `${root}/death`], { stdout: 'ignore' });
-  const walked = await invoke(env, [repository, 'stray.ts', '--jobs', SEQUENTIAL, '--passes', '1']);
+  const walked = await invoke(env, [repository, 'stray.ts', '--jobs', SEQUENTIAL]);
   expect(walked.stdout).toStartWith('file stray.ts 0 findings\n');
   // bounded by the test's own timeout, far short of the minute the child sleeps
   expect(await reader.exited).toBe(0);
@@ -884,7 +921,8 @@ test('an abort kills the walk in flight, and a --forever run ends on a signal ab
   expect(await aborting).toEqual({
     code: 0,
     stderr: '',
-    stdout: 'stopped short of the fixed point after 1 pass: 0 walked, 0 errors\n',
+    stdout:
+      '0 walked, 2 left unwalked: the run ended, 0 errors\nround 1 not settled: 2 to walk · hang.ts · 0 files changed since\n',
   });
   expect(await recordOf(repository, 'hang.ts')).toBeUndefined();
   const early = await invoke(env, [repository, 'hang.ts', '--forever', '--walker', 'pi'], {
@@ -950,7 +988,7 @@ test("a claim is a lock its holder's process holds: a held one is skipped and co
   expect(walked.stdout).not.toContain('file live.ts');
   // dead.ts and the one walk
   expect(walked.stdout).toEndWith(
-    'fixed point after 2 passes: 2 walked, 1 claimed elsewhere, 0 errors\n',
+    '\n2 walked, 1 claimed elsewhere, 0 errors\nround 1 not settled: 1 to walk · dead.ts live.ts · 0 files changed since\n',
   );
   expect(await claimsIn(repository)).toEqual([sha256('live.ts')]);
   const held = await invoke(env, [repository, '--verdict', 'live.ts', '1@abcd', 'accept', 'r']);
@@ -961,7 +999,7 @@ test("a claim is a lock its holder's process holds: a held one is skipped and co
   });
   // a FIFO takes no flock
   await Bun.$`mkfifo ${`${claims}/${sha256('odd.ts')}`}`;
-  const odd = await invoke(env, [repository, 'odd.ts', '--jobs', JOBS, '--passes', '1'], { skill });
+  const odd = await invoke(env, [repository, 'odd.ts', '--jobs', JOBS], { skill });
   expect(odd.code).toBe(1);
   expect(odd.stderr).toStartWith(`line-walk: odd.ts: Error: flock ${claims}/`);
   expect(odd.stderr).toContain(' failed with errno 45\n');
@@ -983,9 +1021,7 @@ test('a claim is let go whatever throws once it is locked: its pid write refused
   // each lock let go: another process takes it
   await takes(stuck);
   // the walker makes its claim append-only, so the holder's unlink is refused after its walk
-  const walked = await invoke(env, [repository, 'jam.ts', '--jobs', SEQUENTIAL, '--passes', '1'], {
-    skill,
-  });
+  const walked = await invoke(env, [repository, 'jam.ts', '--jobs', SEQUENTIAL], { skill });
   await Bun.$`chflags nouappnd ${jam}`;
   expect(walked.stderr).toStartWith(
     'line-walk: jam.ts: Error: EPERM: operation not permitted, unlink',
@@ -1078,13 +1114,13 @@ test('refuses bad argv with the usage, a SKILL.md without its ladder, a non-repo
   expect(refused.find(({ stderr }) => stderr.includes('--walker takes'))?.stderr).toStartWith(
     'line-walk: --walker takes opus or pi, not gpt\n',
   );
-  expect(refused.find(({ stderr }) => stderr.includes('or dup, not'))?.stderr).toStartWith(
-    'line-walk: --verdict takes accept, reject or dup, not maybe\n',
+  expect(refused.find(({ stderr }) => stderr.includes('alone, not'))?.stderr).toStartWith(
+    'line-walk: --verdict takes accept, reject, dup or landed alone, not maybe\n',
   );
   // a missing reason, an empty one, a blank one, a bad <n>, an <n> without its identity, a missing <m> and an <m> without its identity
   const MISFORMED = 7;
   const forms = refused.filter(({ stderr }) =>
-    stderr.startsWith('line-walk: --verdict takes <unit> <n>@<id> accept|reject <reason> or'),
+    stderr.startsWith('line-walk: --verdict takes <unit> <n>@<id> accept|reject <reason>, '),
   );
   expect(forms).toHaveLength(MISFORMED);
   expect(refused.find(({ stderr }) => stderr.includes('take off'))?.stderr).toStartWith(
@@ -1145,18 +1181,13 @@ test('refuses bad argv with the usage, a SKILL.md without its ladder, a non-repo
   }
 });
 
-test('a missing walker is an error per unit, and --passes bounds a run short of its fixed point', async () => {
+test('a missing walker is an error per unit', async () => {
   const { env, repository } = await rig({ 'a.ts': 'a\n' });
   const missing = await invoke({ ...env, PATH: '/usr/bin:/bin' }, [repository, 'a.ts']);
   expect(missing.code).toBe(1);
   expect(missing.stderr).toContain(
     'line-walk: a.ts: Error: Executable not found in $PATH: "claude"\n',
   );
-  const bounded = await invoke(env, [repository, '--passes', '1', '--jobs', JOBS]);
-  expect(bounded).toMatchObject({
-    code: 1,
-    stderr: 'line-walk: no fixed point after 1 pass: raise --passes, or stop what keeps changing\n',
-  });
 });
 
 test("a record is flushed to the drive before its rename, F_FULLFSYNC, and a flush refused is the walk's error, never a record renamed in", async () => {
@@ -1167,9 +1198,7 @@ test("a record is flushed to the drive before its rename, F_FULLFSYNC, and a flu
   const part = `${units}/${sha256('a.ts')}.json.${process.pid}.part`;
   await process.getBuiltinModule('node:fs/promises').mkdir(units, { recursive: true });
   await process.getBuiltinModule('node:fs/promises').symlink('/dev/null', part);
-  const walked = await invoke(env, [repository, 'a.ts', '--jobs', SEQUENTIAL, '--passes', '1'], {
-    skill,
-  });
+  const walked = await invoke(env, [repository, 'a.ts', '--jobs', SEQUENTIAL], { skill });
   expect(walked.stderr).toStartWith(
     `line-walk: a.ts: Error: F_FULLFSYNC ${part} failed with errno 19\n`,
   );
@@ -1178,7 +1207,7 @@ test("a record is flushed to the drive before its rename, F_FULLFSYNC, and a flu
   expect(names).not.toContain(`${sha256('a.ts')}.json`);
 });
 
-test('a walk that threw leaves no record, yet is walked once a run: a read-only ledger costs one walker call a unit, not one a pass', async () => {
+test('a walk that threw leaves no record, yet is walked once a run: a read-only ledger costs one walker call a unit', async () => {
   const { env, repository, root } = await rig({ 'a.ts': 'a\n' });
   const skill = await shortSkill(root);
   const units = `${repository}/.git/line-walk/units`;
@@ -1188,16 +1217,18 @@ test('a walk that threw leaves no record, yet is walked once a run: a read-only 
   await fs.chmod(units, READ_ONLY);
   // a.ts, the top directory and the one walk
   const UNITS = 3;
-  const walked = await invoke(env, [repository, '--passes', '3', '--jobs', JOBS], { skill });
+  const walked = await invoke(env, [repository, '--jobs', JOBS], { skill });
   expect(walked.code).toBe(1);
-  expect(walked.stdout).toBe(`fixed point after 2 passes: ${UNITS} walked, ${UNITS} errors\n`);
+  expect(walked.stdout).toBe(
+    `${UNITS} walked, ${UNITS} errors\nround 1 not settled: ${UNITS} to walk · . · 0 files changed since\n`,
+  );
   expect(count(walked.stderr, 'EACCES')).toBe(UNITS);
   expect(await calls(root)).toHaveLength(UNITS);
 });
 
 test('--forever holds no history: as many promises live at its last deepening round as at an early one', async () => {
-  // two files' 9 rounds, the last 7 past the early sample, well clear of the noise
-  const FILES = 2;
+  // four files' 9 rounds, the last 7 past the early sample, well clear of the noise
+  const FILES = 4;
   const { env, repository, root, state } = await rig(
     Object.fromEntries(Array.from({ length: FILES }, (_unused, at) => [`f${at}.ts`, `${at}\n`])),
   );
@@ -1211,10 +1242,10 @@ test('--forever holds no history: as many promises live at its last deepening ro
   const skill = await shortSkill(root);
   const { heapStats } = await import('bun:jsc');
   // the rounds sampled, each told by its one deepening line: an early one, and the last, after each file's foci (its
-  // two rungs and structure), the directory's two and the walk's one
+  // two rungs) and the walk's one
   const EARLY = 2;
-  const FOCI = 3;
-  const LAST = FILES * FOCI + FOCI;
+  const FOCI = 2;
+  const LAST = FILES * FOCI + 1;
   // JSC's collector scans the stack conservatively, so a stale pointer can keep a dead promise alive at either sample;
   // a held history would add one a round, 7 here ⁅measured 2026-12-19 · at twelve files, 81 → 115 with each round
   // awaiting the next; 77 → 76 without it, under the gate⁆
@@ -1268,13 +1299,15 @@ test("--forever re-walks a changed file, reports a failed round, keeps an erring
   // the rounds that print one: the first, the change's, the change's after the corrupt index's (which prints none)
   const SUMMARIES = 3;
   try {
-    await stdout.until((text) => text.includes('fixed point'));
-    expect(stdout.text()).toEndWith(', 1 errors\n');
+    await stdout.until((text) => text.includes(' errors\n'));
+    expect(stdout.text()).toContain(', 1 errors\n');
     await Bun.write(`${repository}/.git/noise`, 'ignored\n');
     await Bun.write(`${repository}/a.ts`, 'changed\n');
     tell(`${repository}/.git/noise`, `${repository}/a.ts`);
-    await stdout.until((text) => count(text, 'fixed point') === 2);
+    // fail.ts, erred this run and not walked again in it, keeps no change waiting, nor its round from standing unsettled
+    await stdout.until((text) => count(text, ' errors\n') === 2);
     expect(count(stdout.text(), 'file a.ts 0 findings')).toBe(1);
+    await stdout.until((text) => text.includes('round 2 not settled: 1 to walk · '));
     const index = await Bun.file(`${repository}/.git/index`).bytes();
     await Bun.write(`${repository}/.git/index`, 'corrupt');
     await Bun.write(`${repository}/a.ts`, 'again\n');
@@ -1283,10 +1316,12 @@ test("--forever re-walks a changed file, reports a failed round, keeps an erring
     await Bun.write(`${repository}/.git/index`, index);
     await Bun.write(`${repository}/fail.ts`, 'failing\n');
     tell(`${repository}/.git/index`, `${repository}/fail.ts`);
-    await stdout.until((text) => count(text, 'fixed point') === SUMMARIES);
-    expect(stdout.text()).toEndWith(', 1 errors\n');
+    await stdout.until((text) => count(text, ' errors\n') === SUMMARIES);
+    expect(count(stdout.text(), ', 1 errors\n')).toBe(2);
     // a round seen in flight by the open record of a unit outside the tree that it forgets
-    const findings = [{ proposal: 'p', rung: 'file', what: 'w', why: 'y' }];
+    const findings: Finding[] = [
+      { proposal: 'p', rung: 'file', weight: 'structure', what: 'w', why: 'y' },
+    ];
     await save(`${repository}/.git/line-walk`, { digest: 'd', findings, unit: 'a.ts/gone.ts' });
     await Bun.write(`${repository}/a.ts`, 'once more\n');
     const record = `.git/line-walk/units/${recordName({ unit: 'a.ts/gone.ts' })}`;
@@ -1335,7 +1370,7 @@ test('--forever digests the tree once, then re-reads only the tracked paths its 
     await Bun.write(`${repository}/untracked.txt`, 'u\n');
     await Bun.write(`${repository}/a.ts`, 'changed\n');
     tell(`${repository}/untracked.txt`, `${repository}/a.ts`);
-    await stdout.until((text) => count(text, 'fixed point') === 2);
+    await stdout.until((text) => text.includes('round 2 '));
   } finally {
     stop.abort();
   }
@@ -1399,7 +1434,9 @@ test('--forever ends by itself, cleanly, at its walk cap, no walk past it, its c
       'file a.ts 0 findings',
       'file b.ts 0 findings',
       'file fail.ts error',
-      `stopped short of the fixed point after 1 pass: ${CAP} walked, 1 errors`,
+      // later.ts, the top and the walk
+      `${CAP} walked, 3 left unwalked: the run ended, 1 errors`,
+      'round 1 not settled: 4 to walk · . · 0 files changed since',
       `ended: the walk cap, ${CAP} walks`,
       '',
     ].join('\n'),
@@ -1510,20 +1547,21 @@ process.exitCode = await run(${JSON.stringify(argv)}, {
   const resumed = await untilIdle();
   expect(resumed).toMatchObject({ code: 0, stderr: '' });
   expect(await claimsIn(repository)).toEqual([]);
-  // the short ladder's file rungs and structure
+  // the short ladder's file rungs
   const records = await Promise.all(
-    ['line', 'file', 'structure'].map(async (focus) =>
-      load(`${repository}/.git/line-walk`, 'a.ts', focus),
-    ),
+    ['line', 'file'].map(async (focus) => load(`${repository}/.git/line-walk`, 'a.ts', focus)),
   );
   expect(new Set(records.map((record) => record?.digest))).toEqual(new Set([sha256('a\n')]));
+  // the walk's own deepening answered one finding
+  const quiet =
+    '0 walked, 0 errors\nround 1 not settled: 1 to judge · a.ts · 0 files changed since\n';
   expect(await untilIdle()).toEqual({
     code: 0,
     stderr: '',
-    stdout: 'fixed point after 1 pass: 0 walked, 0 errors\nidle: nothing left to deepen\n',
+    stdout: `${quiet}idle: nothing left to deepen\n`,
   });
   const rerun = await invoke(env, [repository, 'a.ts'], { skill });
-  expect(rerun.stdout).toBe('fixed point after 1 pass: 0 walked, 0 errors\n');
+  expect(rerun.stdout).toBe(quiet);
 });
 
 test('a torn record refuses every mode, walk.ts in one bannered line, named, never skipped', async () => {

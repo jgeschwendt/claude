@@ -1,4 +1,4 @@
-// The `claude` converge.test.ts puts on PATH, spending nothing. A walker finds what its file says is wrong: a line with BAD (a fault) or WORD (a wording). As a judge it accepts each, but of several of one unit and fault the first alone, or the last when `judge-last` is 1; and as a lander mends the unit it is told of, by what the unit's text asks: GONE edits nothing, STUBBORN leaves the check red, SLOW is red the first time, LATER as often as `later-fails` says, LOOSE makes the check pass whatever it finds, SNEAK leaves an ignored file that does, TEST takes a test away; it leaves $HOME/linked when it finds the target's dependencies there. A file in $HOME named `judge-limited`, `judge-loose` (accepted ones called duplicates), `judge-misses`, `lander-fails`, `mender-fails` (a lander told the check is red) or `walker-fails` holds how many answers go wrong first, `walker-stops` how many walkers send their driver SIGTERM; `price` holds what each call costs, and `stray` a path the lander writes outside its clone. It keeps every judge's prompt in $HOME/judged, and each call's own limit in $HOME/limits.
+// The `claude` fake-rig.ts puts on PATH, spending nothing. A walker finds what its file says is wrong: a line with BAD (a fault) or WORD (a wording). As a judge it accepts each, but of several of one unit and fault the first alone, or the last when `judge-last` is 1; and as a lander mends the unit it is told of, by what the unit's text asks: GONE edits nothing, STUBBORN leaves the check red, SLOW is red the first time, LATER as often as `later-fails` says, LOOSE makes the check pass whatever it finds, SNEAK leaves an ignored file that does, TEST takes a test away; it leaves $HOME/linked when it finds the target's dependencies there. A file in $HOME named `judge-limited`, `judge-loose` (accepted ones called duplicates), `judge-misses`, `lander-fails`, `mender-fails` (a lander told the check is red) or `walker-fails` holds how many answers go wrong first, `walker-stops` how many walkers send their driver SIGTERM; `lander-noise` how many of the checks after the next landing are red whatever the tree (fake-rig.ts); `price` holds what each call costs, and `stray` a path the lander writes outside its clone. It keeps every judge's prompt in $HOME/judged, every lander's in $HOME/landed, and each call's own limit in $HOME/limits.
 import { JUDGMENT } from './shapes';
 
 const fs = process.getBuiltinModule('node:fs/promises');
@@ -26,14 +26,28 @@ const say = async (result: string, structured?: unknown): Promise<void> => {
 const findingsOf = async (unit: string): Promise<unknown[]> => {
   const file = Bun.file(unit);
   const text = unit.endsWith('.ts') && (await file.exists()) ? await file.text() : '';
-  return ['BAD', 'WORD']
+  // SHIFT is found once a judge has ruled, ahead of the rest, so they are renumbered
+  const isLater = await fs.exists(`${home}/judged`);
+  return [...(isLater ? ['SHIFT'] : []), 'BAD', 'WORD']
     .filter((word) => text.includes(word))
-    .map((word) => ({ line: 1, proposal: 'mend it', rung: 'file', what: word, why: 'it is' }));
+    .map((word) => ({
+      end: 1,
+      line: 1,
+      paths: [`${unit}:1`],
+      proposal: 'mend it',
+      rung: 'file',
+      weight: word === 'BAD' ? 'fault' : 'wording',
+      what: word,
+      why: 'it is',
+      witness: word === 'BAD' ? 'any input' : undefined,
+    }));
 };
 const judge = async (prompt: string): Promise<void> => {
   await fs.appendFile(`${home}/judged`, prompt);
   const seen = prompt
-    .matchAll(/^\{"id":"(?<id>\w+)".*"unit":"(?<unit>[^"]+)","what":"(?<what>[^"]+)"/gmu)
+    .matchAll(
+      /^\{(?:"end":1,)?"id":"(?<id>\w+)".*"unit":"(?<unit>[^"]+)","what":"(?<what>[^"]+)"/gmu,
+    )
     .map(({ groups: { id = '', unit = '', what = '' } = {} }) => ({ id, key: unit + what, what }))
     .toArray();
   const isLast = (await orderOf('judge-last')) > 0;
@@ -110,7 +124,10 @@ const mend = async (unit: string, prompt: string): Promise<void> => {
   await say('done');
 };
 const land = async (prompt: string): Promise<void> => {
+  await fs.appendFile(`${home}/landed`, prompt);
   await wander();
+  const noise = `${home}/lander-noise`;
+  await ((await fs.exists(noise)) ? fs.rename(noise, `${home}/noise`) : undefined);
   const { unit = '' } = /"unit":"(?<unit>[^"]+)"/u.exec(prompt)?.groups ?? {};
   if (unit === '') {
     await smoked(prompt.matchAll(SMOKED).toArray());

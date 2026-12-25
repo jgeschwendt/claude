@@ -1,12 +1,12 @@
 // verdict: one finding judged, its (unit, focus) record rewritten whole under the unit's claim: accept or reject with
 // its reason, or a duplicate of another finding, taking the root original's verdict and reason with a link to it by
-// identity (when that root is the finding itself, walked away and proposed again, it is the original again, unlinked).
+// identity (when that root is the finding itself, walked away and proposed again, it is the original again, unlinked). Or
+// an accepted finding told landed: the judge's word, refused only while nothing its round walked has changed.
 // Findings are named as --report names them, `<n>@<id>`: numbered across a unit's records, and a prefix of the
 // identity. Refused: an unknown unit or index, a number whose finding no longer has that identity (a re-walk since
 // --report), named, an unjudged original, a finding as its own duplicate (itself by unit and number: two of one text
 // are two findings), an original whose duplicates would keep another verdict than its new one (they are re-judged
 // first), and a unit a walker holds.
-import type { Io } from './context';
 import type { Ruling } from './invocation';
 import {
   type Finding,
@@ -15,15 +15,23 @@ import {
   all,
   claimed,
   identityOf,
+  isBlocking,
+  isOwed,
+  put,
   save,
   writesOf,
 } from './ledger';
-import { type Numbered, lineOf, numbered, refOf } from './report';
+import { pooled } from './pool';
+import { type Numbered, type Reported, lineOf, numbered, refOf } from './report';
+import { type Round, newestOf, roundsIn } from './rounds';
 import { escaped, nameOf } from './shown';
+import { aboutIn, movedIn } from './standing';
+import { unitsOf } from './units';
 
 type Named = { identity: string; index: number; unit: string };
 type Judged = Named & Ruling;
-type Ruled = Pick<Finding, 'duplicateOf'> & { reason: string; verdict: VerdictWord };
+type Verdict = Named & Exclude<Ruling, { verdict: 'landed' }>;
+type Ruled = Pick<Finding, 'duplicateOf' | 'weighed'> & { reason: string; verdict: VerdictWord };
 
 /**
 finding #`index` of `unit` as a line names it, `<unit> #<index>`, the unit's name escaped as --report's is
@@ -96,25 +104,30 @@ const rootedOf = (records: readonly UnitRecord[], found: Numbered, ruled: Ruled)
   if (!isLinkTo(found, ruled.duplicateOf) || !isSole(records, found)) {
     return ruled;
   }
-  const { reason, verdict } = ruled;
+  const { reason } = ruled;
   // a duplicate's copy of the reason starts with its link to this finding, by whatever number it had
   const link = `duplicate of ${nameOf(found.record.unit)} #`;
   const own = reason.startsWith(link) ? reason.indexOf(': ', link.length) + 2 : 0;
-  return { duplicateOf: undefined, reason: reason.slice(own), verdict };
+  return { ...ruled, duplicateOf: undefined, reason: reason.slice(own) };
 };
 /**
-what `judged` rules: a verdict and its reason, or a duplicate's, its original's verdict and reason linked to the root
-original, a duplicate's own link when the original named is one
+what `judged` rules: a verdict, its reason and the judge's weight if given, or a duplicate's, its original's verdict,
+reason and weight linked to the root original, a duplicate's own link when the original named is one
 */
-const ruledOf = (records: readonly UnitRecord[], judged: Judged): Ruled | string => {
+const ruledOf = (records: readonly UnitRecord[], judged: Verdict): Ruled | string => {
   if (judged.verdict !== 'dup') {
-    return { duplicateOf: undefined, reason: judged.reason, verdict: judged.verdict };
+    return {
+      duplicateOf: undefined,
+      reason: judged.reason,
+      verdict: judged.verdict,
+      weighed: judged.weight,
+    };
   }
   const original = foundOf(records, judged.original);
   if (typeof original === 'string') {
     return original;
   }
-  const { duplicateOf, reason = '', verdict } = original.finding;
+  const { duplicateOf, reason = '', verdict, weight, weighed = weight } = original.finding;
   const isSame = judged.original.unit === judged.unit && judged.original.index === judged.index;
   // a duplicate named as its own original keeps the root it links
   if (isSame && duplicateOf === undefined) {
@@ -132,55 +145,136 @@ const ruledOf = (records: readonly UnitRecord[], judged: Judged): Ruled | string
             ? `duplicate of ${citedOf(judged.original)}: ${reason}`
             : reason,
         verdict,
+        weighed,
       };
 };
 /**
-the finding `judged` names and what it is ruled, or why it is refused
+why `ruled` cannot stand on `found`, as the end of a line naming it, or nothing when it can: its duplicates would be stranded, or it is accepted with no
+weight, as one walked before findings were weighed has none, and a fault left unsaid would let its round settle
 */
-const rulingFor = (
+const refusalOf = (
   records: readonly UnitRecord[],
-  judged: Judged,
-): string | { found: Numbered; ruled: Ruled } => {
-  const found = foundOf(records, judged);
-  if (typeof found === 'string') {
-    return found;
+  found: Numbered,
+  { duplicateOf, verdict, weighed, ...ruled }: Ruled,
+): string | undefined => {
+  const { weight } = found.finding;
+  if (verdict === 'accept' && duplicateOf === undefined && (weighed ?? weight) === undefined) {
+    return 'was walked before findings were weighed: accept it with --weight fault, structure or wording';
   }
+  const stranded = strandedOf(records, found, { ...ruled, duplicateOf, verdict });
+  return stranded.length === 0
+    ? undefined
+    : `is the original of ${stranded.join(', ')}; re-judge them first`;
+};
+/**
+`found` as `judged` leaves it, or why it is refused. A new verdict is a change not landed yet, and keeps the judge's last weight unless it gives one; a fault stays one as the duplicate of something less
+*/
+const judgedAs = (
+  records: readonly UnitRecord[],
+  found: Numbered,
+  judged: Verdict,
+): Finding | string => {
   const named = ruledOf(records, judged);
   if (typeof named === 'string') {
     return named;
   }
-  const ruled = rootedOf(records, found, named);
-  const stranded = strandedOf(records, found, ruled);
-  return stranded.length === 0
-    ? { found, ruled }
-    : `${citedOf(judged)} is the original of ${stranded.join(', ')}; re-judge them first`;
+  const { finding } = found;
+  const { weighed = finding.weighed, ...rooted } = rootedOf(records, found, named);
+  const isFault = isBlocking({ ...finding, verdict: 'accept' });
+  const isLess = rooted.duplicateOf !== undefined && isFault;
+  const ruled: Ruled = { ...rooted, weighed: isLess ? 'fault' : weighed };
+  const refusal = refusalOf(records, found, ruled);
+  return refusal === undefined
+    ? { ...finding, ...ruled, judged: writesOf(records) + 1, landed: undefined }
+    : `${citedOf(judged)} ${refusal}`;
 };
 /**
-the verdict written, the claim held
+why the finding cannot be told landed, or nothing when it can: it is not accepted, or nothing its round walked has changed since, so no fix is in
 */
-const judge = async (state: string, judged: Judged, io: Io): Promise<number> => {
-  const records = await all(state);
-  const ruling = rulingFor(records, judged);
-  if (typeof ruling === 'string') {
-    io.stderr(ruling);
+const unlandedOf = async (
+  { finding, record }: Numbered,
+  rounds: readonly Round[],
+  context: Reported,
+): Promise<string | undefined> => {
+  if (finding.verdict !== 'accept') {
+    return 'is not accepted, so nothing of it lands';
+  }
+  const round = rounds.find(({ number }) => number === (finding.round ?? record.round));
+  if (round === undefined) {
+    return undefined;
+  }
+  const { tree } = await unitsOf({ ...context, scopes: round.scopes });
+  const scopes = round.scopes.map((scope) => nameOf(scope)).join(' ');
+  return movedIn(round, tree).length > 0
+    ? undefined
+    : `has not landed: nothing under ${scopes} changed since round ${round.number}, which found it; if its fix is elsewhere, reject it and say where`;
+};
+/**
+`found` told landed, or why it is refused. A fault still to land first marks the newest round of each scopes it is about
+(rounds.ts), which began before it landed; a kill between the two leaves it to land. A rival's round begun after these are read
+needs no mark: its walkers start later still, over the fix this verdict tells is in
+*/
+const landedAs = async (
+  found: Numbered,
+  judged: Named,
+  context: Reported,
+): Promise<Finding | string> => {
+  const { finding, record } = found;
+  const rounds = await roundsIn(context.state);
+  const refusal = await unlandedOf(found, rounds, context);
+  if (refusal !== undefined) {
+    return `${citedOf(judged)} ${refusal}`;
+  }
+  const about = [{ ...record, findings: isOwed(finding) ? [finding] : [] }];
+  const newest = newestOf(rounds).values().toArray();
+  const open = newest.filter(({ scopes }) => aboutIn(about, scopes).length > 0);
+  await pooled(open, 1, async ({ number }) =>
+    put(`${context.state}/rounds/${number}.landed`, record.unit),
+  );
+  return { ...finding, landed: true };
+};
+/**
+the record `judged`'s finding is in, that finding as it leaves it, a verdict at the next write count, so of two on one text
+the newer is known, whichever record each is in; or why it is refused
+*/
+const writtenFor = async (
+  records: readonly UnitRecord[],
+  judged: Judged,
+  context: Reported,
+): Promise<string | { finding: Finding; record: UnitRecord }> => {
+  const found = foundOf(records, judged);
+  if (typeof found === 'string') {
+    return found;
+  }
+  const { at, record } = found;
+  const finding =
+    judged.verdict === 'landed'
+      ? await landedAs(found, judged, context)
+      : judgedAs(records, found, judged);
+  return typeof finding === 'string'
+    ? finding
+    : { finding, record: { ...record, findings: record.findings.with(at, finding) } };
+};
+/**
+the verdict or landing written, the claim held
+*/
+const judge = async (context: Reported, judged: Judged): Promise<number> => {
+  const { io, state } = context;
+  const written = await writtenFor(await all(state), judged, context);
+  if (typeof written === 'string') {
+    io.stderr(written);
     return 1;
   }
-  const {
-    found: { at, finding, record },
-    ruled,
-  } = ruling;
-  // the next write count, so of two verdicts on one text the newer is known, whichever record each is in
-  await save(state, {
-    ...record,
-    findings: record.findings.with(at, { ...finding, ...ruled, judged: writesOf(records) + 1 }),
-  });
-  const link = ruled.duplicateOf === undefined ? '' : ` · ${escaped(ruled.reason)}`;
-  io.stdout(`${citedOf(judged)} ${ruled.verdict}${link}\n`);
+  await save(state, written.record);
+  const { duplicateOf, landed, reason = '', verdict: word = '' } = written.finding;
+  const link = duplicateOf === undefined ? '' : ` · ${escaped(reason)}`;
+  io.stdout(`${citedOf(judged)} ${landed === true ? 'landed' : word}${link}\n`);
   return 0;
 };
 
-const verdict = async (state: string, judged: Judged, io: Io): Promise<number> => {
-  const code = await claimed(state, judged.unit, async () => judge(state, judged, io));
+const verdict = async (context: Reported, judged: Judged): Promise<number> => {
+  const { io, state } = context;
+  const code = await claimed(state, judged.unit, async () => judge(context, judged));
   if (code === undefined) {
     io.stderr(`${nameOf(judged.unit)} is held by a walk or another verdict; judge it after`);
     return 1;

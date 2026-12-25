@@ -1,4 +1,5 @@
 // landerOf: one accepted change made in the clone by a lander with no shell, the target's formatter and check run after it, kept as a commit when green and put back when not.
+import { string } from 'verax';
 import { byCodeUnit } from '#units';
 import { filesIn, filled } from './files';
 import { type Ground, TRIES } from './ground';
@@ -14,6 +15,8 @@ const TEST = /^(?<sign>[+-])\s*(?<title>(?:it|test)(?:\.\w+)*\(.*)$/gmu;
 
 type Accepted = Judged & { head: string };
 type Stamps = ReadonlyMap<string, string>;
+// the landers left to ask for a change, and what is red of it so far
+const FIRST: { left: number; reasons: readonly string[] } = { left: TRIES, reasons: [] };
 
 /**
 the files whose stamp differs
@@ -40,23 +43,44 @@ const lostIn = (diff: string): string[] => {
 };
 
 /**
-one lander asked for `change` in the clone, on top of what is there: its own earlier edits when `isRed`, which a call that fails before it answers leaves as they were
+what a lander is told of an accepted change
+*/
+const toldOf = (
+  { end, line, paths, proposal: change, unit, what, why }: Judged['proposal'],
+  { weight, why: judge }: Judged['ruling'],
+): string => JSON.stringify({ change, end, judge, line, paths, unit, weight, what, why });
+/**
+all the clone holds, kept as a Git tree, and the clone put back to one
+*/
+const keep = ({ git, tree }: Ground): string => {
+  git(tree, 'add', '-A');
+  return git(tree, 'write-tree');
+};
+const putBack = ({ git, tree }: Ground, kept: string): void => {
+  git(tree, 'add', '-A');
+  git(tree, 'read-tree', '--reset', '-u', kept);
+  git(tree, 'clean', '-ffdqx');
+};
+/**
+one lander asked for `change` in the clone, on top of what is there: its own earlier edits when they are red for `reasons`, which a call that fails before it answers leaves as they were
 */
 const editing =
-  ({ ask, git, root, tree }: Ground, gate: readonly string[]) =>
-  async (name: string, change: string, isRed = false): Promise<void> => {
-    git(tree, 'add', '-A');
-    const had = git(tree, 'write-tree');
-    const red = `\nIt is in the tree already, and the check is red: search ${root}/check/out and ${root}/check/out.err for the failure, then mend it.\n`;
+  (ground: Ground, gate: readonly string[]) =>
+  async (name: string, change: string, reasons: readonly string[] = []): Promise<void> => {
+    const { ask, root, tree } = ground;
+    const had = keep(ground);
+    const red = `\nIt is in the tree already, and the check is red (${reasons.join('; ')}): search ${root}/check, a file for each part of the check and one with .err for its stderr, then mend it.\n`;
     await ask(name, {
       cwd: tree,
       flags: [...FLAGS, '--add-dir', `${root}/check`],
-      prompt: await filled('land.md', { change, gate: gate.join('\n'), red: isRed ? red : '' }),
+      prompt: await filled('land.md', {
+        change,
+        gate: gate.join('\n'),
+        red: reasons.length > 0 ? red : '',
+      }),
       read: () => true,
       undo: () => {
-        git(tree, 'add', '-A');
-        git(tree, 'read-tree', '--reset', '-u', had);
-        git(tree, 'clean', '-ffdqx');
+        putBack(ground, had);
       },
     });
   };
@@ -95,25 +119,30 @@ const landerOf = (
     return git(tree, 'diff', '--cached', '--name-only', '--', ...paths);
   };
   /**
-  one lander's edits, formatted and checked, and another's on top with the check's output while it is red; one that changes nothing ends it, and so does one that changes what the check is made of, before any of that is run
+  one lander's edits, formatted and checked, and another's on top with the check's output while they are to blame for a red one (check.ts); one that changes nothing ends it, and so does one that changes what the check is made of, before any of that is run. The edits are a step of their own: a run paused at the check pays for none of them again
   */
   const attempt = async (
     name: string,
     change: string,
-    left = TRIES,
+    { left, reasons } = FIRST,
   ): Promise<Landing['outcome']> => {
-    await edit(name, change, left < TRIES);
+    const edits = await step(`edits/${name}-${left}`, string(), async () => {
+      await edit(name, change, reasons);
+      return keep(ground);
+    });
+    putBack(ground, edits);
     if (editedIn(...gate) !== '') {
       return 'loosened';
     }
     if (editedIn() === '') {
       return left === TRIES ? 'nothing' : 'unlandable';
     }
-    if ((await planter.check()) === 0) {
+    const reds = await planter.blame(git(tree, 'rev-parse', 'HEAD'));
+    if (reds.length === 0) {
       // the formatter may have undone all of it
       return editedIn() === '' ? 'nothing' : 'landed';
     }
-    return left === 1 ? 'unlandable' : attempt(name, change, left - 1);
+    return left === 1 ? 'unlandable' : attempt(name, change, { left: left - 1, reasons: reds });
   };
   /**
   the proposal landed on `head` alone, as a commit with the last one's message, or not at all
@@ -122,9 +151,7 @@ const landerOf = (
     step(name, landingShape, async () => {
       await restore(head);
       const before = await stamps();
-      const { id, line, proposal: change, unit, what, why } = proposal;
-      const told = { change, judge: ruling.why, line, unit, weight: ruling.weight, what, why };
-      const outcome = await attempt(name, JSON.stringify(told));
+      const outcome = await attempt(name, toldOf(proposal, ruling));
       if (outcome === 'landed') {
         git(tree, 'commit', '-q', '-C', 'HEAD');
       }
@@ -132,7 +159,7 @@ const landerOf = (
       const lines = diffed('--shortstat').match(/\d+(?= (?:del|ins))/gu);
       return {
         head: git(tree, 'rev-parse', 'HEAD'),
-        id,
+        id: proposal.id,
         lines: sum((lines ?? []).map(Number)),
         lost: lostIn(diffed('--unified=0')),
         outcome,

@@ -228,7 +228,8 @@ test('a directory that is no repository has no history to tell, and that is an e
   expect('error' in told && told.error).toStartWith('git log: ');
 });
 
-test("a history with no pair says so; its record of content alone is walked once more, one told history goes stale by content, never by a commit; Git's failure is the walk's error", async () => {
+test("a history with no pair says so; its record of content alone begins one round more, one told history a round by content, never by a commit; Git's failure is the walk's error", async () => {
+  const NAMES = ['a.ts', 'b.ts'];
   const { commit, repository, walk } = await cochanging({ 'a.ts': 'a\n', 'b.ts': 'b\n' });
   const first = await walk();
   expect(first.brief).toContain(`\n\n${NONE}\n\n`);
@@ -238,13 +239,14 @@ test("a history with no pair says so; its record of content alone is walked once
   // as a run before it was told history left it
   await Bun.write(recordFile(repository, unit), JSON.stringify({ ...record, digest: top?.digest }));
   const again = await walk();
-  expect(again.ran.stdout).toBe(
-    'walk cochange:. 0 findings\nfixed point after 2 passes: 1 walked, 0 errors\n',
+  const stood = 'settled at round 2 · . · 0 files changed since\n';
+  expect(again.ran.stdout).toEndWith(
+    `walk cochange:. 0 findings\n${NAMES.length + 1} walked, 0 errors\n${stood}`,
   );
   await Bun.$`${GIT} -C ${repository} commit -q --allow-empty -m empty`;
   const rested = await walk();
-  expect(rested.ran.stdout).toBe('fixed point after 1 pass: 0 walked, 0 errors\n');
-  await commit(['a.ts', 'b.ts'], 'both\n');
+  expect(rested.ran.stdout).toBe(`0 walked, 0 errors\n${stood}`);
+  await commit(NAMES, 'both\n');
   const head = await Bun.$`${GIT} -C ${repository} rev-parse HEAD`.text();
   const object = `${repository}/.git/objects/${head.slice(0, 2)}/${head.trim().slice(2)}`;
   await Bun.$`mv ${object} ${object}.away`;

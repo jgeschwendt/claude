@@ -275,6 +275,9 @@ const DENIED: Record<string, string[]> = {
     "sh -c 'while x; do sleep 1; done'",
     "while x; do sh -c 'sleep 1'; done",
     'select x in a b; do timeout 5 sleep 1; done',
+    'caffeinate -t 165; tail -1 second.log',
+    'p=$(pgrep -x x | head -1); [ -n "$p" ] && caffeinate -di -w $p 2>&1; date',
+    'timeout 5 /usr/bin/caffeinate -t60 && date',
   ],
   'pkill -f matches every process': [
     'pkill -if node',
@@ -375,6 +378,8 @@ const ALLOWED: string[] = [
   'adb shell input keyevent X; sleep 1; adb exec-out screencap',
   'for f in a b; do echo $f; done',
   'while x; do :; done; sleep 1',
+  'caffeinate -t 600 make; caffeinate -i mise run check; caffeinate -d',
+  'caffeinate -dims -w $$ & mise run check',
 ];
 
 /**

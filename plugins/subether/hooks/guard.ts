@@ -24,7 +24,7 @@ const DENY = {
     'never `launchctl kickstart -k` — it keeps the launch constraint of the binary it replaces and can strand the job at exit 78: `launchctl bootout <domain>/<label>`, wait until `launchctl print <domain>/<label>` fails, then `launchctl bootstrap <domain> <plist>`',
   pkill:
     "pkill -f matches every process's full argv — kill by resolved PID: `lsof -ti :<port>` or `pgrep -x <name>`, inspect, then `kill <pid>`",
-  poll: 'never wait in the foreground — a loop that sleeps until a condition holds runs with run_in_background (it notifies you when it exits) or as a Monitor',
+  poll: 'never wait in the foreground — a loop that sleeps until a condition holds, or a `caffeinate -t`/`-w` with no command to run, runs with run_in_background (it notifies you when it exits) or as a Monitor',
   reset:
     'never mutate to inspect — `git reset --hard` discards the working tree; commit, or fast-forward with `git update-ref`',
   stash:
@@ -97,6 +97,10 @@ type Scan = {
   `source` is an unquoted heredoc's body
   */
   isBody: boolean;
+  /**
+  the commands a lone `&` ends, which the line does not wait for
+  */
+  jobs: WeakSet<string[]>;
   out: string[][];
   source: string;
 };
@@ -203,6 +207,7 @@ const ANSI_LETTERS = new Map([
 ]);
 const ASSIGNMENT = /^[A-Za-z_]\w*\+?=/u;
 const BLANKS = ' \t\r';
+const CAFFEINATE_WAIT = /^-[^-tw]*[tw]/u;
 const CASE_STEP = new Map([
   ['case', 1],
   ['esac', -1],
@@ -574,6 +579,9 @@ const subshell = (scan: Scan, index: number): number | undefined => {
 const plain = (scan: Scan, index: number): number => {
   const char = scan.source.charAt(index);
   if (OPERATORS.includes(char)) {
+    if (char === '&' && scan.source[index + 1] !== '&') {
+      scan.jobs.add(scan.group.argv);
+    }
     flush(scan);
   } else {
     add(scan, char);
@@ -850,6 +858,7 @@ One reading of a command line, the depth its nested commands have reached (past 
 class Reader {
   private depth = 0;
   private readonly isBackground: boolean;
+  private readonly jobs = new WeakSet<string[]>();
   private loops = 0;
 
   public constructor(isBackground: boolean) {
@@ -868,6 +877,7 @@ class Reader {
       group: fresh('', isBody),
       heredocs: [],
       isBody,
+      jobs: this.jobs,
       out: [],
       source,
     };
@@ -1014,26 +1024,38 @@ class Reader {
   }
 
   /**
+  `poll` for a command ending at the word at `at` that is a `caffeinate -t`/`-w` the call waits for
+  */
+  private idle(argv: string[], at: number): Guard | undefined {
+    const isWait =
+      !this.isBackground &&
+      !this.jobs.has(argv) &&
+      basename(argv[at] ?? '') === 'caffeinate' &&
+      argv.slice(at + 1).some((word) => CAFFEINATE_WAIT.test(word));
+    return isWait ? 'poll' : undefined;
+  }
+
+  /**
   The guard one command's argv trips: past `VAR=value` words, keywords and wrappers with their options, the command
   word matched by basename (a case-insensitive filesystem runs `GIT` as Git). An inline
   `GIT_CONFIG_KEY_<n>=alias.…` counts as `git -c alias.…`.
   */
-  private judge(argv: readonly string[]): Guard | undefined {
+  private judge(argv: string[]): Guard | undefined {
     let isAlias = false;
     let at = 0;
     for (let word = argv[at]; word !== undefined; word = argv[at]) {
       // only a `VAR=value` word matches
       isAlias ||= INLINE_ALIAS.test(word);
       const past = advance(argv, at, word);
-      if (past === undefined) {
-        return this.command(argv, at, isAlias);
+      if (past === undefined || past >= argv.length) {
+        return past === undefined ? this.command(argv, at, isAlias) : this.idle(argv, at);
       }
       at = past;
     }
     return undefined;
   }
 
-  private judged(argv: readonly string[]): Guard | undefined {
+  private judged(argv: string[]): Guard | undefined {
     return this.nested(() => this.judge(argv));
   }
 

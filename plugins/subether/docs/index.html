@@ -429,7 +429,9 @@ claude plugin test plugins/subether</pre>
       kickstart -k</code>, tree discards, <code class="code">git
       reset --hard</code>, force pushes (a lease naming the sha it replaces,
       <code class="code">--force-with-lease=&lt;ref&gt;:&lt;sha&gt;</code>, passes), <code class="code">git stash</code>, <code class="code">git
-      clean</code>, and an Edit/Write to a <code class="code">*.yml</code> path, with
+      clean</code>, <code class="code">sed -i</code> and <code class="code">perl -i</code>, a foreground
+      wait (a loop that sleeps, a <code class="code">caffeinate -t</code> or <code class="code">-w</code>
+      that wraps no command), and an Edit/Write to a <code class="code">*.yml</code> path, with
       <code class="code">subether: &lt;house rule&gt;.</code> as the reason; the full table is the
       README's.</li>
     <li><strong>read as Bash reads it</strong> — quotes removed; each <code class="code">$(…)</code>,

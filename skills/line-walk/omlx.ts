@@ -23,13 +23,13 @@ const GIB = 1_073_741_824;
 // oMLX may hold three quarters of the host's memory, a quarter kept for the system and the owner's apps: 48 GB of a
 // 64 GB Mac, the ceiling the incumbent was measured under (about 30 GB loaded). A pinned ceiling is oMLX's custom tier,
 // which skips its dynamic, system-wide one (process_memory_enforcer.py), so a 507 says the model overran this ceiling,
-// never that another process holds the memory: local.ts checks free memory before the boot ⁅verified 2026-12-21 · oMLX
-// 0.8.6rc1 source⁆
+// never that another process holds the memory: local.ts checks free memory before the boot ⁅verified 2026-12-26 · oMLX
+// 0.8.9 source⁆
 const GUARD = 0.75;
 // the last line oMLX logs before it listens. It binds its socket itself, logging `Uvicorn running on`, then loads its
 // app and runs the lifespan's startup, which ends in this line, then listens (cli.py's bind_listener; uvicorn's
-// config.py bind_socket, server.py startup) ⁅verified 2026-12-24 · oMLX 0.8.6rc1, uvicorn 0.56.0 source, and a first
-// boot of each of three fresh installs⁆. A connect to a port bound and not yet listening is neither taken nor refused:
+// config.py bind_socket, server.py startup) ⁅verified 2026-12-26 · oMLX 0.8.9, uvicorn 0.56.0 source, and the first
+// boot of a fresh install⁆. A connect to a port bound and not yet listening is neither taken nor refused:
 // macOS sends it again after 1, 2, 4 s, then ends it at 7.8 s ⁅measured 2026-12-24 · macOS 27.2, loopback⁆
 const STARTED = 'Application startup complete.';
 // no event tells the listen, the line's next step: a health that falls between is the kernel's to send again, one it ends asked again after these waits

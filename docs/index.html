@@ -77,6 +77,8 @@
       session</li>
     <li><a class="link" href="skills/forget/"><strong>forget</strong></a> — erases the conversation, then closes the
       session</li>
+    <li><a class="link" href="skills/gigawalk/"><strong>gigawalk</strong></a> — drives a folder of code to its best form
+      by argument, one agent attacking each part and another defending it</li>
     <li><a class="link" href="skills/line-walk/"><strong>line-walk</strong></a> — walks code from the line to the
       directory, proposing reductions</li>
     <li><a class="link" href="skills/riff/"><strong>riff</strong></a> — finds the fewest tokens that still say
@@ -90,7 +92,7 @@
   </ul>
   <h3 class="h3">Mods</h3>
   <ul class="stack" role="list">
-    <li><a class="link" href="plugins/subether/"><strong>subether</strong></a> — recall, guards, gauge and tool log</li>
+    <li><a class="link" href="plugins/subether/"><strong>subether</strong></a> — recall, guards, agent brief, hold on open errors, gauge and tool log</li>
   </ul>
 </section>
 
@@ -153,7 +155,7 @@
   <p><code class="code">subether</code> seeds a session's first prompt with <code class="code">sandman recall</code>,
     which also marks its start, and shows that and the agent's later pulls in a pane; guards Bash and
     <code class="code">*.yml</code> writes by the house rules and appends them to each new agent's brief; logs
-    every tool call and typed prompt; keeps the gauge row and five-hour window clock; and hands each ending
+    every tool call and typed prompt; keeps the gauge row and five-hour window clock; holds a session that has an error open in nociceptor; and hands each ending
     session to <code class="code">sandman take</code>. The shift band is planned. The repo is the local marketplace <code class="code">jgeschwendt</code>
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.claude-plugin/marketplace.json">.claude-plugin/marketplace.json</a>),
     listing <code class="code">subether</code>.</p>

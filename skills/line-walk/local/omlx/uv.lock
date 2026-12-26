@@ -553,14 +553,14 @@ wheels = [
 
 [[package]]
 name = "line-walk-omlx"
-version = "0.8.6rc1"
+version = "0.8.9"
 source = { virtual = "." }
 dependencies = [
     { name = "omlx" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "omlx", url = "https://github.com/jundot/omlx/releases/download/v0.8.6rc1/omlx-0.8.6rc1-cp313-cp313-macosx_15_0_universal2.whl" }]
+requires-dist = [{ name = "omlx", url = "https://github.com/jundot/omlx/releases/download/v0.8.9/omlx-0.8.9-cp313-cp313-macosx_15_0_universal2.whl" }]
 
 [[package]]
 name = "llguidance"
@@ -793,19 +793,25 @@ wheels = [
 
 [[package]]
 name = "mlx-audio"
-version = "0.6.5"
-source = { git = "https://github.com/Neywa-Labs/mlx-audio?rev=1157775c1999654b1ebde41ed03d88108e23f88b#1157775c1999654b1ebde41ed03d88108e23f88b" }
+version = "0.6.11"
+source = { git = "https://github.com/Neywa-Labs/mlx-audio?rev=a6fd88e302b25cbb65bba75fa95b62f9fe431e56#a6fd88e302b25cbb65bba75fa95b62f9fe431e56" }
 dependencies = [
+    { name = "anyio" },
+    { name = "certifi" },
+    { name = "filelock" },
+    { name = "fsspec" },
     { name = "huggingface-hub" },
     { name = "jinja2" },
     { name = "miniaudio" },
     { name = "mlx" },
     { name = "numpy" },
+    { name = "requests" },
     { name = "scipy" },
     { name = "sentencepiece" },
     { name = "sounddevice" },
     { name = "tqdm" },
     { name = "transformers", extra = ["chat-template"] },
+    { name = "urllib3" },
 ]
 
 [[package]]
@@ -919,8 +925,8 @@ wheels = [
 
 [[package]]
 name = "omlx"
-version = "0.8.6rc1"
-source = { url = "https://github.com/jundot/omlx/releases/download/v0.8.6rc1/omlx-0.8.6rc1-cp313-cp313-macosx_15_0_universal2.whl" }
+version = "0.8.9"
+source = { url = "https://github.com/jundot/omlx/releases/download/v0.8.9/omlx-0.8.9-cp313-cp313-macosx_15_0_universal2.whl" }
 dependencies = [
     { name = "cohere-melody" },
     { name = "ddgs" },
@@ -959,7 +965,7 @@ dependencies = [
     { name = "uvicorn" },
 ]
 wheels = [
-    { url = "https://github.com/jundot/omlx/releases/download/v0.8.6rc1/omlx-0.8.6rc1-cp313-cp313-macosx_15_0_universal2.whl", hash = "sha256:1da6257cf12d5e3e9040ee554a50bbdba27b82ba16255a0aaaa2eefe0c3b67a8" },
+    { url = "https://github.com/jundot/omlx/releases/download/v0.8.9/omlx-0.8.9-cp313-cp313-macosx_15_0_universal2.whl", hash = "sha256:05ae5e871baccf68597f26ca07d45b98be6a8e2a45f284fd5b62aad8f7fc1a47" },
 ]
 
 [package.metadata]
@@ -991,8 +997,8 @@ requires-dist = [
     { name = "mistral-common", specifier = ">=1.10" },
     { name = "mistral-common", extras = ["audio"], marker = "extra == 'bundle'", specifier = ">=1.10" },
     { name = "mlx", specifier = "==0.32.5" },
-    { name = "mlx-audio", git = "https://github.com/Neywa-Labs/mlx-audio?rev=1157775c1999654b1ebde41ed03d88108e23f88b" },
-    { name = "mlx-audio", extras = ["sts", "stt", "tts"], marker = "extra == 'audio'", git = "https://github.com/Neywa-Labs/mlx-audio?rev=1157775c1999654b1ebde41ed03d88108e23f88b" },
+    { name = "mlx-audio", git = "https://github.com/Neywa-Labs/mlx-audio?rev=a6fd88e302b25cbb65bba75fa95b62f9fe431e56" },
+    { name = "mlx-audio", extras = ["sts", "stt", "tts"], marker = "extra == 'audio'", git = "https://github.com/Neywa-Labs/mlx-audio?rev=a6fd88e302b25cbb65bba75fa95b62f9fe431e56" },
     { name = "mlx-embeddings", git = "https://github.com/Blaizzy/mlx-embeddings?rev=32981fa4e8064ed664b52071789dd18271fe4206" },
     { name = "mlx-lm", git = "https://github.com/ml-explore/mlx-lm?rev=0d4d3d04f8ab7ce4a51e7209e8615755a48ba94d" },
     { name = "mlx-vlm", git = "https://github.com/Neywa-Labs/mlx-vlm?rev=36494b42c7676081aa3c14878b3175b90c2fedf4" },

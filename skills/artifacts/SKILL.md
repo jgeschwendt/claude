@@ -5,7 +5,7 @@ when_to_use: >
   Use when a docs page (docs/index.html, docs/<name>.html) needs a figure,
   diagram or chart: "add a figure", "draw a diagram for the docs", "the docs
   need a chart", "/artifacts", or a brief that names a figure slot. Not for UI
-  mockups or taste previews before building (Claude Design), not for charts
+  mockups or taste previews before building (the show skill), not for charts
   inside a product (that product's own chart conventions), not for README or
   markdown (no figures there).
 argument-hint: '[page] [what the figure must show]'
@@ -104,7 +104,7 @@ Where a chart draws a command's output, its sample file is that command's output
 
 - Nothing goes under `docs/figures/`: no PNG, no canvas source, no export script, no `figures` task. A page still carrying exported figures converts them when next touched, deleting those files in the same change.
 - A figure stays commentable: DOM figures per element; a `<canvas>` through hud's box screenshot plus a context the figure attaches to the comment (its camera, view and the object under the pointer), so the agent reads what the owner saw. Never a static exported image.
-- Do not draw in Claude Design for a docs page; its place is previewing a UI or a look before anything is built. Excalidraw, tldraw and `docs/*.tldr` are retired: strip a `tldraft check` gate when next touched.
+- Excalidraw, tldraw and `docs/*.tldr` are retired: strip a `tldraft check` gate when next touched.
 - Do not add a figure the page did not need to satisfy a brief's "with figures"; say the content is a table or a sentence and write that instead.
 - Order a figure's data files and CSS declarations alphabetically unless order encodes meaning.
 

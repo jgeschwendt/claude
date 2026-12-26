@@ -11,6 +11,7 @@
   ],
   "events": [
     { "doc": "a subagent is about to spawn", "kind": "agent", "name": "agent.spawn" },
+    { "doc": "the main loop is about to stop", "kind": "turn", "name": "classic.Stop" },
     { "doc": "a slash command runs", "kind": "prompt", "name": "command.run" },
     { "doc": "a prompt is submitted, before the model sees it", "kind": "prompt", "name": "prompt.submit" },
     { "doc": "the session ends, under the end budget", "kind": "lifecycle", "name": "session.end" },
@@ -25,6 +26,12 @@
       "catch": "pass", "chunk": 10, "does": "append the house rules to the prompt of a new agent that is not a fork",
       "effects": [{ "kind": "reply", "target": "spawn prompt" }],
       "event": "agent.spawn", "file": "brief.ts", "fn": "brief", "id": "brief.brief", "matcher": { "fork": false },
+      "reads": [], "status": "live", "writes": []
+    },
+    {
+      "catch": "pass", "chunk": 11, "does": "hold the session while nociceptor open says it has an error open, once on damage",
+      "effects": [{ "kind": "process", "target": "nociceptor open" }, { "kind": "reply", "target": "stop block" }, { "kind": "ui", "target": "log line" }],
+      "event": "classic.Stop", "file": "hold.ts", "fn": "hold", "id": "hold.hold", "matcher": null,
       "reads": [], "status": "live", "writes": []
     },
     {

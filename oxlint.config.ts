@@ -9,10 +9,10 @@ Claude Code's hook payload fields, a snake_case wire format the mod matches on
 */
 const wireFields = '^(file_path|tool_use_id)$';
 /**
-the fields /ab and /line-walk read of a `claude -p` JSON result, and /ab of a transcript's content parts
+the fields /ab, /gigawalk and /line-walk read of a `claude -p` JSON result, and /ab of a transcript's content parts
 */
 const claudeFields =
-  '^(cache_creation_input_tokens|cache_read_input_tokens|duration_ms|input_tokens|is_error|num_turns|output_tokens|total_cost_usd)$';
+  '^(cache_creation_input_tokens|cache_read_input_tokens|duration_ms|input_tokens|is_error|num_turns|output_tokens|structured_output|total_cost_usd)$';
 /**
 the fields /line-walk writes to its own oMLX: the warm's chat request and oMLX's settings.json
 */
@@ -54,6 +54,11 @@ export default defineConfig({
           { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields, omlxFields] },
         ],
       },
+    },
+    {
+      // /gigawalk parses `claude -p --output-format json` too. (2026-12-26)
+      files: ['skills/gigawalk/**'],
+      rules: { 'names/case': ['error', { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields] }] },
     },
     {
       // pi loads an extension by its default export. (2026-12-23)

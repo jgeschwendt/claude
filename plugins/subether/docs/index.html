@@ -142,9 +142,9 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
 
 <header class="stack">
   <p class="eyebrow">the harness's Claude Code mod</p>
-  <p class="lead docs-lead"><code class="code">subether</code> is built on native mod events: the gauge row
+  <p class="lead docs-lead"><code class="code">subether</code> is built on mod events: the gauge row
     under the prompt, the recall seed and its pane, the Bash and <code class="code">.yml</code> guards, the
-    agent brief, the daily tool log and the session-end take. The shift band is planned. Its
+    agent brief, the hold on open errors, the daily tool log and the session-end take. The shift band is planned. Its
     contract is
     <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/README.md">plugins/subether/README.md</a>;
     its gate is the repo's (<a class="link" href="/#gate">claude · design, Gate</a>).</p>
@@ -156,6 +156,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
     <a class="pill" href="#gauge">gauge</a>
     <a class="pill" href="#pane">pane</a>
     <a class="pill" href="#guards">guards</a>
+    <a class="pill" href="#hold">hold</a>
     <a class="pill" href="#log">log</a>
     <a class="pill" href="#state">state</a>
     <a class="pill" href="#plan">plan</a>
@@ -165,14 +166,17 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
 <section class="docs-section" id="native" data-component="native">
   <header>
     <h2 class="h2">Native events</h2>
-    <p class="docs-note">Every hook is on a native event, none on <code class="code">classic.*</code>.</p>
+    <p class="docs-note">Every hook is on a native event but the <a class="link" href="#hold">hold</a>, on <code class="code">classic.Stop</code>.</p>
   </header>
   <p>A <a class="link" href="https://code.claude.com/docs/en/plugins/mods/overview">mod</a> is a
     plugin whose TypeScript handlers run inside Claude Code on its own events — a tool call, a
     submitted prompt, a part of the interface being drawn — and can watch, change or answer them. The
-    <code class="code">classic.*</code> events relay the settings hooks to a mod, and where Claude Code's
-    built-in guard loads, an installed mod's hooks on them never run (the mods docs' events page)
-    ⁅verified 2026-12-08⁆; so subether hooks none of them.</p>
+    <code class="code">classic.*</code> events relay the settings hooks to a mod. Where Claude Code's built-in guard loads, on
+    managed settings or a Team or Enterprise login, a user's mod's hooks on them never run (the mods docs'
+    admin page), so the hold does not either. Elsewhere <code class="code">classic.Stop</code> runs and its
+    block is obeyed, interactive in auto mode and under <code class="code">claude -p</code> in default and
+    auto ⁅verified 2026-12-26 · Claude Code 2.1.358, Max login, <code class="code">--plugin-dir</code>⁆;
+    installed from a marketplace it is unproven, so cutover checks it.</p>
   <ul class="stack claims" role="list">
     <li><strong>the stand-in</strong> — no native event injects at session start, so the first
       <code class="code">prompt.submit</code> attaches its <code class="code">context</code> block
@@ -198,7 +202,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
       of a marketplace added from a local path loads in place too (the plugins-loading docs)
       ⁅verified 2026-12-08⁆, so no
       <code class="code">version</code> bump per change; check its <code class="code">installPath</code>
-      then.</li>
+      then, and that the <a class="link" href="#hold">hold</a> still holds a session.</li>
   </ul>
   <pre class="snippet">claude plugin validate plugins/subether --strict
 claude plugin test plugins/subether</pre>
@@ -219,16 +223,18 @@ claude plugin test plugins/subether</pre>
       <li class="fig-box"><span class="fig-when">③ each typed prompt</span><code>prompt.submit</code><span class="fig-does">a <code>prompt</code> line in the tool log</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">④ each tool call</span><code>tool.call</code><span class="fig-does">log → guard → tool</span></li>
       <li class="fig-box"><span class="fig-when">⑤ each reading</span><code>session.measure</code><span class="fig-does">the gauge; the window → <code>window.json</code></span></li>
-      <li class="fig-box"><span class="fig-when">⑥ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason</span></li>
+      <li class="fig-box"><span class="fig-when">⑥ each stop</span><code>classic.Stop</code><span class="fig-does"><code>nociceptor open</code> → held while an error is open</span></li>
+      <li class="fig-box"><span class="fig-when">⑦ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason</span></li>
     </ol>
-    <figcaption>One session, event by event: the native events subether acts on and what it does at each. A
-      failure inside one is a dim log line, never a stalled session.</figcaption>
+    <figcaption>One session, event by event: the events subether acts on and what it does at each. A
+      failure inside one is a dim log line, never a stalled session, but for damage the
+      <a class="link" href="#hold">hold</a> finds.</figcaption>
   </figure>
   <figure class="figure">
     <div class="chart" id="hook-graph"><noscript><p class="docs-note">The hook graph needs JavaScript; its data is <a class="link" href="data/hooks.json">docs/data/hooks.json</a>.</p></noscript></div>
     <figcaption>The hook graph: every registration in register.tsx, what it reads and writes, and where its effects land. Data: <a href="data/hooks.json">docs/data/hooks.json</a>, checked by the gate.</figcaption>
   </figure>
-  <p class="docs-note">Every binary runs from <code class="code">~/.local/bin</code> and never
+  <p class="docs-note">Sandman runs from <code class="code">~/.local/bin</code> and never
     raises: a failure is one dim log line
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/sandman.ts">plugins/subether/hooks/sandman.ts</a>).</p>
 </section>
@@ -429,7 +435,9 @@ claude plugin test plugins/subether</pre>
       kickstart -k</code>, tree discards, <code class="code">git
       reset --hard</code>, force pushes (a lease naming the sha it replaces,
       <code class="code">--force-with-lease=&lt;ref&gt;:&lt;sha&gt;</code>, passes), <code class="code">git stash</code>, <code class="code">git
-      clean</code>, and an Edit/Write to a <code class="code">*.yml</code> path, with
+      clean</code>, <code class="code">sed -i</code> and <code class="code">perl -i</code>, a foreground
+      wait (a loop that sleeps, a <code class="code">caffeinate -t</code> or <code class="code">-w</code>
+      that wraps no command), and an Edit/Write to a <code class="code">*.yml</code> path, with
       <code class="code">subether: &lt;house rule&gt;.</code> as the reason; the full table is the
       README's.</li>
     <li><strong>read as Bash reads it</strong> — quotes removed; each <code class="code">$(…)</code>,
@@ -455,6 +463,48 @@ claude plugin test plugins/subether</pre>
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/brief.ts">plugins/subether/hooks/brief.ts</a>):
     an <code class="code">agent.spawn</code> that is not a fork gets the house rules subagents broke most
     appended to its prompt, once; a fork, a resume and a failed brief pass as they came.</p>
+</section>
+
+<section class="docs-section" id="hold" data-component="hold">
+  <header>
+    <h2 class="h2">Hold</h2>
+    <p class="docs-note">A session does not stop while it has an error open in nociceptor, the error
+      collector of gigantic-code/tools.</p>
+  </header>
+  <p>Each time the main loop is about to stop, the mod runs <code class="code">nociceptor open
+    loop:&lt;session id&gt;</code> at the session's project root, which a shell <code class="code">cd</code>
+    does not move, 5 s at most, and answers by its exit. <code class="code">/cd</code> and a worktree
+    move do move it: the unowned errors it answers for are then the new repo's.</p>
+  <ul class="stack claims" role="list">
+    <li><strong>0, none open</strong> — it stops.</li>
+    <li><strong>5, errors open</strong> — held, each time: the model reads the listing, then what each
+      needs, <code class="code">mark … resolved</code> once fixed or <code class="code">raise</code> to
+      hand it to a person, and, if damage is listed too, to tell the person of it.</li>
+    <li><strong>any other, damage alone or a ledger that does not read</strong> — held to tell the
+      person, who alone repairs it, unless a Stop hook, this one too, held this turn before.</li>
+    <li><strong>its answer again</strong> — a held model is asked to end with its last answer, since
+      <code class="code">claude -p</code> returns the last message alone; where that answer's form allows
+      no more text, what the person must know is asked for in a message before it, which such a caller does not
+      see and the model may only think; nociceptor keeps the error or the damage either way.</li>
+    <li><strong>nothing listed at the root</strong> — it is gone or past its 5 s, each a dim log line,
+      or its repo does not read: asked again from <code class="code">/</code>, where the session's own
+      errors and damage hold it still and the repo's unowned ones do not; with neither, a repo that does
+      not read holds it once, to tell the person.</li>
+    <li><strong>no answer there either</strong> — nociceptor not installed, or stalled: a second log
+      line, and the session stops.</li>
+    <li><strong>waiting on a background agent</strong> — is a stop like any other, and held.</li>
+    <li><strong>beside other Stop hooks</strong> — those of settings, and of mods loaded after this
+      one, run first and their answer stands, a block of theirs ahead of this one; where one ends the
+      session, <code class="code">continue: false</code>, nociceptor is not asked.</li>
+    <li><strong>a capped run</strong> — held on its last turn, a <code class="code">claude -p
+      --max-turns</code> ends as <code class="code">error_max_turns</code>, exit 1, without the answer it
+      had given ⁅verified 2026-12-26 · Claude Code 2.1.358⁆; the hook is not told of the cap.</li>
+    <li><strong>not held</strong> — an interrupt, an API error, and past 8 blocks in a row with no tool
+      call between them, where Claude Code ends the turn itself; a <code class="code">claude -p</code>
+      that may not run nociceptor ends so, its result empty. Nor is a
+      <code class="code">--json-schema</code> run, which ends at its structured answer ⁅verified
+      2026-12-26 · Claude Code 2.1.358⁆.</li>
+  </ul>
 </section>
 
 <section class="docs-section" id="log" data-component="log">
@@ -542,6 +592,7 @@ claude plugin test plugins/subether</pre>
       dropped.</li>
     <li>The PR, then <code class="code">claude plugin install subether@jgeschwendt</code> — owner's
       step.</li>
+    <li>From the install: a session with an error open is held (<a class="link" href="#hold">hold</a>).</li>
   </ol>
 </section>
 

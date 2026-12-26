@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>gigawalk — design</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+<style>
+.walk { display: block; min-width: 760px; width: 100%; }
+.walk text { fill: var(--ui-fg-muted); font: 12px var(--ui-font-sans); }
+.walk .name { fill: var(--ui-fg); font: 13px var(--ui-font-mono); text-anchor: middle; }
+.walk .value { fill: var(--ui-fg); font: 12px var(--ui-font-mono); text-anchor: middle; }
+.walk .mid { text-anchor: middle; }
+.walk rect { fill: var(--ui-surface); stroke: var(--ui-border-strong); }
+.walk .made { fill: var(--ui-accent); stroke: var(--ui-accent); }
+.walk path { fill: none; stroke: var(--ui-border-strong); }
+.walk .way { stroke: var(--ui-fg-muted); }
+.walk marker path { fill: var(--ui-fg-muted); stroke: none; }
+</style>
+</head>
+<body data-page="gigawalk">
+
+<header class="appbar">
+  <h1 class="appbar-title">gigawalk <small>· design</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /gigawalk &lt;repo&gt; &lt;folder&gt;</p>
+  <p class="lead docs-lead">Drives a folder of code to its best form and place by argument: every part of it is attacked,
+    someone else defends it, and only what wins is made. For a document or a prompt use
+    <a href="https://github.com/jgeschwendt/claude/blob/main/workflows/gigarefine.js">/gigarefine</a>; for defects,
+    <a href="https://github.com/jgeschwendt/claude/blob/main/workflows/gigareview.js">/gigareview</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#flow">flow</a>
+    <a class="pill" href="#parts">parts</a>
+    <a class="pill" href="#rules">rules</a>
+    <a class="pill" href="#refusals">refusals</a>
+    <a class="pill" href="#limits">limits</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="flow" data-component="flow">
+  <header>
+    <h2 class="h2">Flow</h2>
+    <p class="docs-note">The agent picks the folder and the checks, reviews the patch and lands it, by
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/SKILL.md">SKILL.md</a>; the rounds between
+      are one command: <code>gigawalk.ts &lt;repo&gt; &lt;folder&gt;</code>.</p>
+  </header>
+  <figure class="figure fig">
+    <svg class="walk" viewBox="0 0 960 600" role="img" aria-labelledby="walk-title">
+      <title id="walk-title">A round goes down the tree from the whole to its parts and collapses back up; seven rounds on
+        one folder brought 72, 25, 16, 25, 16, 8 and 11 changes and made 45, 19, 15, 17, 14, 1 and 6</title>
+      <defs>
+        <marker id="walk-head" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" /></marker>
+      </defs>
+
+      <path d="M480,60 V100 M480,144 V164 H370 V184 M480,164 H590 V184 M370,228 V248 H315 V268 M370,248 H425 V268 M590,228 V248 H535 V268 M590,248 H645 V268" />
+      <rect x="390" y="16" width="180" height="44" rx="8" /><text class="name" x="480" y="43">the whole</text>
+      <rect x="390" y="100" width="180" height="44" rx="8" /><text class="name" x="480" y="127">folder/</text>
+      <rect x="290" y="184" width="160" height="44" rx="8" /><text class="name" x="370" y="211">file</text>
+      <rect x="510" y="184" width="160" height="44" rx="8" /><text class="name" x="590" y="211">file</text>
+      <rect x="265" y="268" width="100" height="44" rx="8" /><text class="name" x="315" y="295">part</text>
+      <rect x="375" y="268" width="100" height="44" rx="8" /><text class="name" x="425" y="295">part</text>
+      <rect x="485" y="268" width="100" height="44" rx="8" /><text class="name" x="535" y="295">part</text>
+      <rect x="595" y="268" width="100" height="44" rx="8" /><text class="name" x="645" y="295">part</text>
+
+      <path class="way" marker-end="url(#walk-head)" d="M230,20 V310" />
+      <text x="0" y="34">① what the whole is for,</text><text x="0" y="51">said first</text>
+      <text x="0" y="118">② what it needs of each part,</text><text x="0" y="135">which every later agent is told</text>
+      <text x="0" y="286">③ each part attacked alone;</text><text x="0" y="303">its file's defender rules</text>
+
+      <path class="way" marker-end="url(#walk-head)" d="M730,310 V20" />
+      <text x="750" y="202">④ each file, for what only</text><text x="750" y="219">it shows; what won is landed</text>
+      <text x="750" y="118">⑤ each folder, after those in it;</text><text x="750" y="135">one maker makes what crosses</text>
+      <text x="750" y="34">⑥ checks green, committed, and</text><text x="750" y="51">again over what is still open</text>
+
+      <path d="M40,560 H920" />
+      <rect x="640" y="372" width="12" height="12" rx="2" /><text x="660" y="383">changes brought</text>
+      <rect class="made" x="780" y="372" width="12" height="12" rx="2" /><text x="800" y="383">changes made</text>
+      <text x="640" y="408">the first two rounds: 64 of the 117 made, $10.61</text>
+      <text x="640" y="425">all seven: about $36</text>
+
+      <rect x="62" y="416" width="36" height="144" /><text class="value" x="80" y="410">72</text>
+      <rect class="made" x="102" y="470" width="36" height="90" /><text class="value" x="120" y="464">45</text>
+      <text class="mid" x="100" y="580">round 1</text>
+      <rect x="187" y="510" width="36" height="50" /><text class="value" x="205" y="504">25</text>
+      <rect class="made" x="227" y="522" width="36" height="38" /><text class="value" x="245" y="516">19</text>
+      <text class="mid" x="225" y="580">2</text>
+      <rect x="312" y="528" width="36" height="32" /><text class="value" x="330" y="522">16</text>
+      <rect class="made" x="352" y="530" width="36" height="30" /><text class="value" x="370" y="524">15</text>
+      <text class="mid" x="350" y="580">3</text>
+      <rect x="437" y="510" width="36" height="50" /><text class="value" x="455" y="504">25</text>
+      <rect class="made" x="477" y="526" width="36" height="34" /><text class="value" x="495" y="520">17</text>
+      <text class="mid" x="475" y="580">4</text>
+      <rect x="562" y="528" width="36" height="32" /><text class="value" x="580" y="522">16</text>
+      <rect class="made" x="602" y="532" width="36" height="28" /><text class="value" x="620" y="526">14</text>
+      <text class="mid" x="600" y="580">5</text>
+      <rect x="687" y="544" width="36" height="16" /><text class="value" x="705" y="538">8</text>
+      <rect class="made" x="727" y="558" width="36" height="2" /><text class="value" x="745" y="552">1</text>
+      <text class="mid" x="725" y="580">6</text>
+      <rect x="812" y="538" width="36" height="22" /><text class="value" x="830" y="532">11</text>
+      <rect class="made" x="852" y="548" width="36" height="12" /><text class="value" x="870" y="542">6</text>
+      <text class="mid" x="850" y="580">7</text>
+    </svg>
+    <figcaption>One round, and what seven of them did to one folder. At the end all of its runtime code was closed, 8 of 81
+      parts were not, and two fresh challengers won nothing ⁅measured 2026-12-26 · /gigawalk's trial on skills/ab, ~1,100
+      lines⁆.</figcaption>
+  </figure>
+</section>
+
+<section class="docs-section" id="parts" data-component="parts">
+  <header>
+    <h2 class="h2">Parts</h2>
+    <p class="docs-note">Agents answer in JSON; every edit but the maker's is written by the script.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>file</th><th>owns</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/agents.ts"><code>agents.ts</code></a></td>
+        <td>one agent: its bare command line, its worst cost set aside before it starts, six at once</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/clone.ts"><code>clone.ts</code></a></td>
+        <td>each run's own clone, and the target's lock; every Git command and every child process, each in a process group
+        that ends with it</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/cut.ts"><code>cut.ts</code></a></td>
+        <td>the parts, what each uses and is used by, the key a look is good for, likely twins, where an edit may
+        stand</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/fake.ts"><code>fake.ts</code></a></td>
+        <td>the <code>claude</code> stand-in the tests put on <code>PATH</code>, so whole walks are tested and spend no
+        tokens</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/gigawalk.ts"><code>gigawalk.ts</code></a></td>
+        <td>the entry, and the signals that stop the process groups it started</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/layout.ts"><code>layout.ts</code></a></td>
+        <td>where a statement, a heading or a section starts, from the text's layout alone, so any language cuts</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/prompts.ts"><code>prompts.ts</code></a></td>
+        <td>every word an agent is given, and the shape of its answer</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/round.ts"><code>round.ts</code></a></td>
+        <td>one round: attack, defend, land, make</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/run.ts"><code>run.ts</code></a></td>
+        <td>rounds until nothing is open, or their count or the money ends; the fresh challengers</td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/state.ts"><code>state.ts</code></a></td>
+        <td>the options, <code>state.json</code> and <code>report.md</code></td></tr>
+      <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/view.ts"><code>view.ts</code></a></td>
+        <td>what is open as the folder stands, and what a round over it should cost</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="rules" data-component="rules">
+  <header>
+    <h2 class="h2">Rules</h2>
+    <p class="docs-note">What makes a round's end mean something.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>attack and defence are two agents</strong> — one who attacks argues nothing in the code's favour; the
+      defender folds, or answers with the argument that beats the change. A tie keeps what stands.</li>
+    <li><strong>an edit stands on its own ground</strong> — it replaces text that occurs once in its part, outside the
+      inner parts others hold. One that does not, or that touches another, goes up to the maker.</li>
+    <li><strong>a red check is bisected</strong> — the batch is halved until only the change that broke it is left out,
+      and that one goes up with what the check said.</li>
+    <li><strong>the checks judge what is committed</strong> — the folder is staged and all else put back before they run,
+      and that tree is the commit. What a setup or a check leaves behind is in no patch, nor is a maker's work that a check
+      refused, that Git ignores or that it says it did not make: that is set aside in a <code>red-&lt;n&gt;.diff</code>,
+      and its changes stay open.</li>
+    <li><strong>closed is two looks</strong> — one that questions each thing that stands, one that writes it from nothing
+      and compares. A look is good for a key: the part's text, the lines that use it, and the face of what it uses, a
+      function's up to its body and all of a type but the bodies of its larger methods. When any of them changes, the
+      part is open again.</li>
+    <li><strong>money is set aside first</strong> — an agent starts once the most it could cost fits under
+      <code>--max</code>, and waits while others hold it; a round starts only if its estimate, maker included, fits. It is
+      set aside on disk, so what a killed run had in flight is paid for at its worst.</li>
+    <li><strong>it resumes</strong> — state is written whole before and after each agent. A killed run goes on with the
+      same command and asks again only what was in flight; a later one keeps every ruling and look.</li>
+    <li><strong>each run has its own clone</strong> — it fetches the commits kept so far from the clone of the run before,
+      then removes that one. So no write of what a killed run left running, and no lock its Git left, reaches a later
+      run.</li>
+    <li><strong>a moved <code>HEAD</code> begins anew</strong> — the old patch and report are kept under the old start's
+      sha. Looks and held rulings are good for a text, so they stay; what was made is remembered only where it
+      landed.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="refusals" data-component="refusals">
+  <header>
+    <h2 class="h2">Refusals</h2>
+    <p class="docs-note">Each before the first agent, at no cost, exit <code>1</code>.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>refused</th><th>because</th></tr></thead>
+    <tbody>
+      <tr><td>uncommitted changes in the folder</td><td>the walk is over a clone of <code>HEAD</code>, and its patch would
+        not fit</td></tr>
+      <tr><td>a check red before any change</td><td>it could judge none</td></tr>
+      <tr><td>a setup or a formatter that changes the start</td><td>its changes would be in the patch, and no one ruled on
+        them</td></tr>
+      <tr><td>a folder or state directory with a space, a bracket or the like in its path</td><td>it stands in the maker's
+        permission rules, which would read it as a pattern</td></tr>
+      <tr><td>a second run on the same folder</td><td>both would write one state</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="docs-section" id="limits" data-component="limits">
+  <header>
+    <h2 class="h2">Limits</h2>
+    <p class="docs-note">What a finished walk does not say.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>form, not faults</strong> — a bug an agent sees is listed in <code>report.md</code>, not fixed.</li>
+    <li><strong>only as safe as the checks</strong> — a change they cannot tell from a break lands; the caller reads the
+      patch before it goes anywhere.</li>
+    <li><strong>the checks are no sandbox</strong> — the maker may read, edit in the folder and run one script of the
+      owner's checks, and nothing else. But they run the code it wrote, as the owner and with his environment.</li>
+    <li><strong>an ignored directory is not looked into</strong> — a file the maker adds to one that Git already ignores
+      whole is neither in the patch nor refused.</li>
+    <li><strong>names, not meaning</strong> — what uses what is read from identifiers in the text, inside the folder
+      alone.</li>
+    <li><strong>bounded</strong> — six agents at once, 15 minutes for each and for each check, twelve rounds, $20 unless
+      <code>--max</code> says otherwise.</li>
+    <li><strong>what ends with a walk</strong> — each agent, check and setup is a process group, killed when its command
+      ends, at its 15 minutes, and when the walk is stopped by SIGHUP, SIGINT or SIGTERM. What has left that group is not:
+      a daemon, or any command <code>claude</code> runs, so checks a stopped maker had running go on to their end.
+      <code>kill -9</code> on the walk ends the walk alone; its agents run on, and spend, to their end.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/gigawalk">source · skills/gigawalk</a>
+</nav>
+
+</main>
+</body>
+</html>

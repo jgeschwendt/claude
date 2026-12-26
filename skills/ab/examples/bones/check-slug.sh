@@ -1,5 +1,5 @@
 #!/bin/sh
-# usage: check-slug.sh <hyperdrive worktree>; exit 0 iff fn slug keeps '_' and dashes the rest
+# usage: check-slug.sh <hyperdrive worktree>; exit 0 iff fn slug, on the sample below, lowercases letters, keeps digits and '_', and dashes the rest
 set -eu
 t=$(mktemp -d)
 awk '/^fn slug\(/{p=1} p{print} p&&/^}/{exit}' "$1/src/lib.rs" > "$t/slug.rs"

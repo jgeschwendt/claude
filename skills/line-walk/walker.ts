@@ -13,6 +13,8 @@ import type { Unit } from './units';
 const PIPES_MS = 1000;
 // kill(2)'s answers for a process group with no live member left
 const GONE = new Set(['EPERM', 'ESRCH']);
+// a group is killed as often at most, a millisecond apart
+const KILLS = 1000;
 // the answer is sought in this much of the answer text's end, so a runaway output costs a bounded scan
 const WINDOW = 65_536;
 // how much of claude's stdout is kept for its JSON envelope, which must parse whole: the answer's window as a JSON
@@ -55,18 +57,29 @@ type Asked = {
 type Walked = { error: string } | { findings: Finding[] } | { stopped: true };
 
 /**
-the `leader`'s whole process group sent `SIGKILL`, the leader gone or not: a walker is read-only, so nothing is lost.
-Bun reaps off the JS thread, so a child's `exitCode` can read `null` after its exit; a group with no live member then
+whether the `leader`'s process group, the leader gone or not, had a live member to send `SIGKILL`: a walker is read-only,
+so nothing is lost. Bun reaps off the JS thread, so a child's `exitCode` can read `null` after its exit; a group with no live member then
 refuses the kill (`ESRCH`, or `EPERM` on macOS), and nothing is left to kill ⁅measured 2026-12-21 · 50 of 50 spawns
 of `true` read a `null` exitCode 30 ms on and were refused EPERM; a live grandchild under an exited leader died⁆
 */
-const killGroup = (leader: number): void => {
+const isGroupKilled = (leader: number): boolean => {
   try {
-    process.kill(-leader, 'SIGKILL');
+    return process.kill(-leader, 'SIGKILL');
   } catch (error) {
-    if (!(Error.isError(error) && 'code' in error && GONE.has(String(error.code)))) {
-      throw error;
+    if (Error.isError(error) && 'code' in error && GONE.has(String(error.code))) {
+      return false;
     }
+    throw error;
+  }
+};
+/**
+the `leader`'s group killed again until none is left, as macOS passes over a child whose fork is under way when its parent
+is killed ⁅measured 2026-12-26 · a shell starting a `sleep`, at background priority: one kill left it 900 times of
+1,707, this never of 914⁆
+*/
+const killGroup = (leader: number): void => {
+  for (let count = 0; count < KILLS && isGroupKilled(leader); count += 1) {
+    Bun.sleepSync(1);
   }
 };
 /**

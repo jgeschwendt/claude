@@ -134,6 +134,20 @@ const scrub = async (path: string, key: string): Promise<void> => {
 };
 
 /**
+Whether this erase now holds the lock on `~/.claude` itself, until its process ends: two that rewrite a shared file at
+once would each put back the lines the other dropped
+*/
+const hasLock = (): boolean => {
+  const LOCK_S = '60';
+  // a bare descriptor: a FileHandle closes, and so unlocks, once it is collected
+  const directory = process.getBuiltinModule('node:fs').openSync(claude, 'r');
+  // given a descriptor, lockf leaves the lock on the open file it shares with this process
+  return Bun.spawnSync(['lockf', '-s', '-t', LOCK_S, '3'], {
+    stdio: ['ignore', 'ignore', 'ignore', directory],
+  }).success;
+};
+
+/**
 Whether everything the exit left of this session is gone
 */
 const hasErased = async (): Promise<boolean> => {
@@ -145,19 +159,21 @@ const hasErased = async (): Promise<boolean> => {
   const [keys = [], days = []] = await Promise.all(
     [temporary, logs].map(async (directory) => attempt(async () => fs.readdir(directory), [])),
   );
-  const doomed = [
-    ...[
-      `debug/${sid}.txt`,
-      `dev-mods/${sid}`,
-      `file-history/${sid}`,
-      `session-env/${sid}`,
-      `tasks/${sid}`,
-      `uploads/${sid}`,
-    ].map((path) => `${claude}/${path}`),
-    ...keys.map((key) => `${temporary}/${key}/${sid}`),
-  ];
+  await Promise.all(
+    [
+      `${claude}/debug/${sid}.txt`,
+      `${claude}/dev-mods/${sid}`,
+      `${claude}/file-history/${sid}`,
+      `${claude}/session-env/${sid}`,
+      `${claude}/tasks/${sid}`,
+      `${claude}/uploads/${sid}`,
+      ...keys.map((key) => `${temporary}/${key}/${sid}`),
+    ].map(async (path) => fs.rm(path, { force: true, recursive: true })),
+  );
+  if (!hasLock()) {
+    return false;
+  }
   await Promise.all([
-    ...doomed.map(async (path) => fs.rm(path, { force: true, recursive: true })),
     scrub(`${claude}/history.jsonl`, 'sessionId'),
     ...days.map(async (day) => scrub(`${logs}/${day}`, 'session')),
   ]);

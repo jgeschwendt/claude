@@ -70,9 +70,9 @@
         <code>&lt;id&gt;</code> directory in <code>dev-mods</code>, <code>file-history</code>, <code>session-env</code>,
         <code>tasks</code> and <code>uploads</code>; its directories under the CLI's temporary
         <code>claude-&lt;uid&gt;</code></td><td>removed whole</td></tr>
-      <tr><td>then, together</td><td>its lines in <code>~/.claude/history.jsonl</code> and in every day of the
-        <a href="/plugins/subether/#log">tool log</a></td><td>the file is written beside itself without them, then
-        renamed over</td></tr>
+      <tr><td>last, one erasure at a time</td><td>its lines in <code>~/.claude/history.jsonl</code> and in every day of
+        the <a href="/plugins/subether/#log">tool log</a></td><td>under a lock on <code>~/.claude</code>, waited for
+        60 s at most, the file is written beside itself without them, then renamed over</td></tr>
     </tbody>
   </table>
   </div>

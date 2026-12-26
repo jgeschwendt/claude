@@ -226,7 +226,7 @@ Uncovered gaps: ${json(gaps)}
 report.md opens with one status line (STATUS: OK, PARTIAL or BLOCKED, then the load-bearing claim counts by status and the count of unverified context claims apart), then the answer, then the evidence. Every claim carries an inline citation that resolves to a source list, and its wording follows its status: a verified claim with two or more independent sources is asserted, one with a single source is attributed to it, a contradicted claim is shown with both sides, an unverified claim is labelled unverified. Lead with findings the reader may not want; keep what sources say, what you infer, and what follows visibly apart; date volatile facts "as of"; state no figure more precisely than its source does. Limitations name the uncovered gaps and the queries that found nothing. ${scope.resumed ? 'Lead the answer with what changed since the last run. ' : ''}If the run found nothing usable, the report says what was tried and what would unblock the next run. Before finishing, confirm every cited URL resolves (curl -sIL, then WebFetch or agent-browser when a host refuses curl) and cut a citation no fetch path confirms.
 
 ledger.md lists every claim with its id, status, independent count, load-bearing flag, note and sources (url, quote, fetched date), then every query run. A resumed ledger keeps its history: append, and record each status change with its date. Return both absolute paths.`,
-  { model: 'fable', phase: 'Synthesize', schema: WROTE },
+  { model: 'opus', phase: 'Synthesize', schema: WROTE },
 );
 
 return {

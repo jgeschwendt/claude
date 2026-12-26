@@ -1,10 +1,11 @@
 // subether: the first prompt's recall seed (the session's start mark too) and the recall pane, guards and the tool log,
-// the gauge and window clock and the session-end take; the shift band is to come.
+// the agent brief, the hold on open errors, the gauge and window clock and the session-end take; the shift band is to come.
 import type { Register } from 'claude-code';
 import { brief } from './brief';
 import { context, pull } from './context';
 import { hint, measure, start, step } from './gauge';
 import { bash, bashFailed, yml, ymlFailed } from './guard';
+import { hold } from './hold';
 import { command, opening, pane } from './pane';
 import { take } from './take';
 import { log, prompt } from './toollog';
@@ -12,6 +13,8 @@ import { log, prompt } from './toollog';
 export const register: Register = (on) => {
   // a new agent that is not a fork gets the house rules appended to its prompt; a failed brief passes the spawn on
   on('agent.spawn', { fork: false }, brief).catch(async ($, e, next) => next(e));
+  // the session is held while nociceptor says it has an error open; a hold that fails lets it stop
+  on('classic.Stop', hold).catch(async ($, e, next) => next(e));
   // `/subether` opens the recall pane asked
   on('command.run', { command: 'subether' }, command);
   // the first prompt with an ask, and the first under a new id (`/clear`), attaches the `sandman recall` seed, which

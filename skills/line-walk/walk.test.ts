@@ -840,15 +840,30 @@ test("a window full of object starts costs the answer's search a bounded count o
   }
 });
 
+// --timeout 60 as the signal takes it
+const MINUTE_MS = 60_000;
 test('a walk past its timeout is killed and stored as an error', async () => {
-  const { env, repository } = await rig({ 'hang.ts': 'h\n' });
-  const hung = await invoke(env, [repository, 'hang.ts', '--timeout', '1', '--jobs', JOBS]);
-  expect(hung.code).toBe(1);
-  expect(hung.stderr).toStartWith('line-walk: hang.ts: claude ended by SIGKILL (timeout 1 s)');
-  expect(hung.stdout).toContain('walk stack:hang.ts 1 findings');
-  expect(hung.stdout).not.toContain('directory');
+  const { env, repository, root } = await rig({ 'hang.ts': 'h\n' });
+  // fired here once hang.ts's walker runs, never by a clock a loaded machine's other walk would lose to
+  const late = new AbortController();
+  const timeouts = spyOn(AbortSignal, 'timeout').mockReturnValueOnce(late.signal);
+  try {
+    const pids = await toldOf(`${root}/hang-pids`);
+    const walking = invoke(env, [repository, 'hang.ts', '--timeout', '60', '--jobs', SEQUENTIAL]);
+    await pids.until((text) => text !== '');
+    late.abort();
+    const hung = await walking;
+    expect(hung.code).toBe(1);
+    expect(hung.stderr).toStartWith('line-walk: hang.ts: claude ended by SIGKILL (timeout 60 s)');
+    expect(hung.stdout).toContain('walk stack:hang.ts 1 findings');
+    expect(hung.stdout).not.toContain('directory');
+    // each walk its own
+    expect(timeouts.mock.calls).toEqual([[MINUTE_MS], [MINUTE_MS]]);
+  } finally {
+    timeouts.mockRestore();
+  }
   const record = await recordOf(repository, 'hang.ts');
-  expect(record?.error).toStartWith('claude ended by SIGKILL (timeout 1 s)');
+  expect(record?.error).toStartWith('claude ended by SIGKILL (timeout 60 s)');
 });
 
 test.each(['SIGTERM', 'SIGINT', 'SIGHUP'] as const)(

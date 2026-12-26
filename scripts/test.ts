@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 // The gate: the chart data against the source, fmt check, lint, tsc at the root, in the mod and in show, the unit
-// tests, ab's, line-walk's and show's tests each under its bunfig.toml's 100 % coverage threshold, validate and the mod's tests, run at once, one a core;
+// tests, ab's, gigawalk's, line-walk's and show's tests each under its bunfig.toml's 100 % coverage threshold, validate and the mod's tests, run at once, one a core;
 // each step's output is printed only when it fails, and the exit code is 1 when any did. A `bun test` step's test past
 // 5 s fails it on a quiet machine, and past 30 s on any (slow.ts). The mod's tsc needs the
 // declarations the engine writes into the mod's `.claude-plugin/types/` when an interactive session loads it (no command
@@ -32,11 +32,12 @@ const LINE_WALK = [
   'skills/line-walk',
 ];
 const STEPS: Record<string, string[]> = {
-  // `test` leads in ab, line-walk and show: `bun --cwd <dir> test` runs the `test` script, this gate, forking without
-  // end
+  // `test` leads in ab, gigawalk, line-walk and show: `bun --cwd <dir> test` runs the `test` script, this gate, forking
+  // without end
   'ab': ['bun', 'test', '--coverage', '--cwd', 'skills/ab'],
   'docs': ['bun', 'scripts/charts.ts'],
   'fmt': ['bun', 'fmt', '--check'],
+  'gigawalk': ['bun', 'test', '--coverage', '--cwd', 'skills/gigawalk'],
   'lint': ['bun', '--bun', 'oxlint'],
   'show': ['bun', 'test', '--coverage', '--cwd', 'skills/show'],
   // every commit is a day's `sync: MM/DD/YY`: a merged PR's own subjects fail the gate, so floodgate bounces it. grep,
@@ -54,6 +55,7 @@ const STEPS: Record<string, string[]> = {
     'bun',
     'test',
     '--path-ignore-patterns=skills/ab/**',
+    '--path-ignore-patterns=skills/gigawalk/**',
     '--path-ignore-patterns=skills/line-walk/**',
     '--path-ignore-patterns=skills/show/**',
     './.mise/tasks',

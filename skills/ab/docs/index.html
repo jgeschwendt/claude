@@ -43,21 +43,22 @@
   <figure class="figure fig">
     <ol class="fig-rail" style="--stations: 6">
       <li class="fig-box"><span class="fig-when">① spec</span><code>spec.json</code><span class="fig-does">arm A is today, arm B is today plus the change; tasks with their checks, and the pass rule</span><span class="fig-leaves">the question</span></li>
-      <li class="fig-box"><span class="fig-when">② load</span><code>run-loaded</code><span class="fig-does">the runner starts itself again under a declared load of at most 30 minutes</span><span class="fig-leaves">exit 75: nothing ran</span></li>
-      <li class="fig-box fig-accent"><span class="fig-when">③ pin</span><code>out/spec.json</code><span class="fig-does">the spec is copied before any run; a later run with a different one is refused</span><span class="fig-leaves">a rule set before data</span></li>
+      <li class="fig-box"><span class="fig-when">② load</span><code>run-loaded</code><span class="fig-does">the runner starts itself again under a declared load of at most 30 minutes</span><span class="fig-leaves">or exit 75: nothing ran</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">③ pin</span><code>out/spec.json</code><span class="fig-does">the spec is copied before any run; resuming with a different one is refused</span><span class="fig-leaves">a rule set before data</span></li>
       <li class="fig-box"><span class="fig-when">④ preflight</span><code>probe-A, probe-B</code><span class="fig-does">the marker must show under B alone, and each edit check must fail on unedited code</span><span class="fig-leaves">or no batch</span></li>
-      <li class="fig-box"><span class="fig-when">⑤ runs</span><code>claude -p</code><span class="fig-does">tasks × arms × repeats, each in its own session, a task on a repo in its own worktree</span><span class="fig-leaves">one row a run</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ runs</span><code>claude -p</code><span class="fig-does">tasks × arms × repeats, each in its own session and, on a repo, its own worktree</span><span class="fig-leaves">one row a run</span></li>
       <li class="fig-box"><span class="fig-when">⑥ verdict</span><code>summary.md</code><span class="fig-does">B's means against A's, under the pinned rule</span><span class="fig-leaves">PASS, FAIL or INCOMPLETE</span></li>
     </ol>
     <figcaption>One batch. The same command on the same output directory resumes it: preflight runs again, finished runs
-      do not.</figcaption>
+      do not. Four runs go at once, claude and then the check each with 600 s, unless the spec sets
+      <code>concurrency</code> or <code>timeout</code>.</figcaption>
   </figure>
 </section>
 
 <section class="docs-section" id="parts" data-component="parts">
   <header>
     <h2 class="h2">Parts</h2>
-    <p class="docs-note">The effects are in one file; the shapes and the arithmetic are pure.</p>
+    <p class="docs-note"><code>rows.ts</code> and <code>summary.ts</code> are pure.</p>
   </header>
   <div class="table-wrap">
   <table data-table>
@@ -70,7 +71,7 @@
         and spends no tokens</td></tr>
       <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/rows.ts"><code>rows.ts</code></a></td>
         <td>the shapes: the spec, <code>claude</code>'s result, a transcript line, a row; the <code>claude -p</code>
-        command line; the tool counts</td></tr>
+        command line; the tool counts; the table's columns</td></tr>
       <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/run.ts"><code>run.ts</code></a></td>
         <td>every effect: the pin, the worktrees, the child processes, the checks, the concurrency cap, the files
         written</td></tr>
@@ -98,31 +99,35 @@
       higher.</li>
     <li><strong>checks outside the model</strong> — a <code>jq</code> expression on the answer, or a command that exits 0,
       run by the runner. No model grades another.</li>
-    <li><strong>a failed check is a result</strong> — the run keeps its row and counts against its arm. A run that timed
-      out or printed nothing has no row: the verdict is INCOMPLETE until a rerun fills it.</li>
-    <li><strong>no tools means no MCP</strong> — a task or probe with an empty tool list also drops the MCP servers, whose
-      schemas otherwise load up front: 354k tokens a call against 15k ⁅measured 2026-12-15 · one haiku "hi" per flag
-      set⁆.</li>
+    <li><strong>a failed check is a result</strong> — the run keeps its row and counts against its arm. So does a run
+      claude reports as an error, its check skipped. A run that timed out, itself or in its check, printed nothing or left
+      no transcript has no row: the verdict is INCOMPLETE until a rerun fills it.</li>
+    <li><strong>no tools drops the owner's MCP</strong> — a task or probe with an empty tool list runs under
+      <code>--tools ""</code>, a flag that loads every MCP server's schemas up front, so the runner drops the owner's
+      servers too. One that an arm's own <code>--mcp-config</code> names stays.</li>
   </ul>
 </section>
 
 <section class="docs-section" id="refusals" data-component="refusals">
   <header>
     <h2 class="h2">Refusals</h2>
-    <p class="docs-note">Each stops a batch whose numbers would mean nothing. All exit <code>1</code>; the first two cost
+    <p class="docs-note">Each stops the batch before any task runs. All exit <code>1</code>; the first two cost
       no model call, preflight costs its two probes.</p>
   </header>
   <div class="table-wrap">
   <table data-table>
     <thead><tr><th>caught at</th><th>refused</th><th>because</th></tr></thead>
     <tbody>
-      <tr><td>reading the spec</td><td>an unknown key, or <code>minutes</code> over 30</td><td>a typo would run as a
-        default; <code>run-loaded</code> takes no longer load</td></tr>
-      <tr><td>before the runs</td><td><code>--safe-mode</code> on an arm, no probe on B, or a spec that differs from the
-        pinned one</td><td>safe mode drops the hooks under test; an unproven change measures nothing; a rule edited after
-        data is no rule</td></tr>
-      <tr><td>preflight</td><td>the marker shows under A or is missing under B, an edit check (a command, on a task
-        with a repo) passes on unedited code, or its worktree cannot be made</td><td>the arms do not differ, or the check cannot tell done from not done</td></tr>
+      <tr><td>reading the call and the spec</td><td>an unknown argument or key, a probe on A, no task, or
+        <code>minutes</code> over 30</td><td>a typo would run as a default; B's probe runs under both arms; no data would
+        read as a verdict; <code>run-loaded</code> takes no longer load</td></tr>
+      <tr><td>before preflight</td><td><code>--safe-mode</code> on an arm, no probe on B, two tasks with one id, or a spec
+        that differs from the pinned one</td><td>safe mode drops the hooks under test; an unproven change measures nothing;
+        the two would share runs and rows; a rule edited after data is no rule</td></tr>
+      <tr><td>preflight</td><td>the marker shows under A or is missing under B, a probe fails or claude reports it as an
+        error, an edit check (a command, on a task with a repo) passes on unedited code or times out, or its worktree
+        cannot be made</td><td>the arms do not differ, or were not shown to; the check cannot tell done from not done, or
+        could not be tried</td></tr>
     </tbody>
   </table>
   </div>
@@ -136,12 +141,12 @@
   <ul class="stack claims" role="list">
     <li><strong>means, not significance</strong> — the runner compares two means. Whether the gap clears the noise between
       repeats is the agent's reading; a marginal PASS goes to the owner.</li>
-    <li><strong>not isolated</strong> — both arms run on the owner's full config, whose permissions let through tools the
-      task did not list. The <code>stray</code> column counts them.</li>
+    <li><strong>not isolated</strong> — both arms run on the owner's config, whose permissions let through tools the
+      task did not list. The <code>stray</code> column counts every use of an unlisted tool, run or denied, by the
+      tool's name: a listed tool used outside its scope, as <code>git push</code> under <code>Bash(git diff:*)</code>, is
+      not counted.</li>
     <li><strong>committed code only</strong> — a worktree is made at <code>HEAD</code>, so uncommitted work in the repo is
       not what is tested.</li>
-    <li><strong>bounded</strong> — four runs at once and 600 s a run, unless the spec sets <code>concurrency</code> or
-      <code>timeout</code>.</li>
   </ul>
 </section>
 

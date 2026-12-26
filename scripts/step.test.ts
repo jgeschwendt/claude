@@ -90,8 +90,9 @@ test('busy at one sample while the step ran is busy', async () => {
     fs.rmSync(`${home}/seen`, { force: true });
     return isRunning ? BUSY : 0;
   };
+  // a sample at once ends it within half a millisecond, 0 ms in the report: past a limit below that alone
   const { isOk, text } = await run(['unit', argv], {
-    ...machine(0, home, { sampleMs: 1, softMs: 0 }),
+    ...machine(0, home, { sampleMs: 1, softMs: -1 }),
     load,
   });
   expect(text).toContain('load 4.1 on 4 cores');

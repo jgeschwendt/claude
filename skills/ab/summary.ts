@@ -1,19 +1,9 @@
 // summarize: a batch's `summary.md`, its table per task and arm, B against A, and the verdict under the spec's rule.
-import { type Row, SIDES, type Side, type Spec, cells, mean, signed } from './rows';
+import { COLUMNS, type Row, SIDES, type Side, type Spec, mean, signed } from './rows';
 
 const PERCENT = 100;
-const COLUMNS = [
-  'n',
-  'ok',
-  'total',
-  'cache read',
-  'cache creation',
-  'output',
-  'turns',
-  'cost $',
-  'seconds',
-  'stray',
-];
+// the digits a double keeps of any decimal: rounded to them, 0.07 × 100 is 7, not 7.000000000000001
+const DIGITS = 15;
 
 type Batch = { planned: number; rows: readonly Row[]; spec: Spec };
 /**
@@ -27,20 +17,25 @@ const summarize = ({ planned, rows, spec }: Batch): string => {
     const base = mean(allA, pick);
     return base === 0 ? 0 : ((mean(allB, pick) - base) / base) * PERCENT;
   };
+  const percent = (fraction: number): string => `${(fraction * PERCENT).toFixed(0)} %`;
+  const exact = (fraction: number): string =>
+    `${Number((fraction * PERCENT).toPrecision(DIGITS))} %`;
   const change = delta((row) => row.total);
   const [rateA, rateB] = [
     mean(allA, (row) => Number(row.success)),
     mean(allB, (row) => Number(row.success)),
   ];
   const { rule } = spec;
-  const isPass =
+  const { isPass, ruleText } =
     rule.kind === 'tokens'
-      ? -change >= rule.cut * PERCENT && rateB >= rateA
-      : rateB > rateA && change <= rule.rise * PERCENT;
-  const ruleText =
-    rule.kind === 'tokens'
-      ? `B cuts mean total tokens per task by at least ${(rule.cut * PERCENT).toFixed(0)} % with no success loss`
-      : `B raises success with mean total tokens per task at most ${(rule.rise * PERCENT).toFixed(0)} % higher`;
+      ? {
+          isPass: -change >= rule.cut * PERCENT && rateB >= rateA,
+          ruleText: `B cuts mean total tokens per task by at least ${exact(rule.cut)} with no success loss`,
+        }
+      : {
+          isPass: rateB > rateA && change <= rule.rise * PERCENT,
+          ruleText: `B raises success with mean total tokens per task at most ${exact(rule.rise)} higher`,
+        };
   const missing = planned - rows.length;
   const verdict = (): string => {
     if (missing > 0) {
@@ -51,19 +46,22 @@ const summarize = ({ planned, rows, spec }: Batch): string => {
   const stray = rows.reduce((sum, row) => sum + row.stray, 0);
   const groups = [...spec.tasks.map((task) => task.id), undefined];
   const table = groups.flatMap((task) =>
-    SIDES.map((side) => `| ${task ?? 'all'} | ${side} | ${cells(of(side, task)).join(' | ')} |`),
+    SIDES.map((side) => {
+      const group = of(side, task);
+      return `| ${task ?? 'all'} | ${side} | ${COLUMNS.map(({ cell }) => cell(group)).join(' | ')} |`;
+    }),
   );
   const turns = signed(delta((row) => row.turns));
   const cost = signed(delta((row) => row.cost));
-  const success = `${(rateA * PERCENT).toFixed(0)} % → ${(rateB * PERCENT).toFixed(0)} %`;
-  const isolation = `isolation: ${stray} tool uses outside --allowedTools got through on the owner's own permissions`;
+  const success = `${percent(rateA)} → ${percent(rateB)}`;
+  const isolation = `isolation: ${stray} tool uses outside --allowedTools, run or denied`;
   return [
     `# ab: ${spec.name}`,
     '',
     `rule: ${ruleText}`,
     '',
-    `| task | arm | ${COLUMNS.join(' | ')} |`,
-    `|${' --- |'.repeat(COLUMNS.length + SIDES.length)}`,
+    `| task | arm | ${COLUMNS.map(({ label }) => label).join(' | ')} |`,
+    `| --- | --- |${' --- |'.repeat(COLUMNS.length)}`,
     ...table,
     '',
     `B vs A: total ${signed(change)}, turns ${turns}, cost ${cost}, success ${success}`,

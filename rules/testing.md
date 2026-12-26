@@ -28,7 +28,7 @@ A test earns its place by failing when a behaviour someone relies on breaks. Cov
 
 - **Wait on events, assert counts and order, never elapsed time.** A deadline bounds a failure; it never measures success, and widening one is never the fix.
 - **One exception, the `claude` repo's gate; widen nowhere else.** The hard limit there is 30 s, and 5 s still binds on a quiet machine: a test past it passes only because the machine was busy (1-minute load above the core count), and is named and recorded. This repo first. ⁅since 2026-12-24 · busy-mac form: "higher limit under pressure"⁆
-- **No flakes.** A flake is debt paid when noticed: root-caused in the same task, on its own branch if the change did not cause it; never a requeue past it.
+- **No flakes.** A flake is a bug, root-caused in the task that notices it, on its own branch if the change did not cause it; a PR red on one waits for that fix, never merged or requeued past it. ⁅since 2026-12-26 · sandman-review form: "no flakes should merge, they must be fixed before merging - a flake is a bug"⁆
 - **Deliberate load runs under `run-loaded`**, and no timing is measured there.
 
 ## Gate

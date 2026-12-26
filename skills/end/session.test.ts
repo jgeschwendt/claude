@@ -2,6 +2,8 @@
 // `sleep` standing in for each session's CLI. macOS only, where the script runs.
 import { expect, test } from 'bun:test';
 
+const fs = process.getBuiltinModule('node:fs');
+
 const POLL_MS = 100;
 const QUIET_MS = 800;
 const TIMEOUT_MS = 20_000;
@@ -234,6 +236,8 @@ macos(
       Bun.write(`${home}/.claude/history.jsonl`, shared('sessionId')),
       ...logs.map(async (path) => Bun.write(`${home}/${path}`, shared('session'))),
     ]);
+    const lock = fs.openSync(`${home}/.claude`, 'r');
+    Bun.spawnSync(['lockf', '-t', '0', '3'], { stdio: ['ignore', 'ignore', 'inherit', lock] });
     const [bg, fg] = [Bun.spawn(['sleep', '60']), Bun.spawn(['sleep', '60'])];
     // the stand-ins die at the first signal and write nothing after it, so these two waits have nothing to wait for
     const brief = { END_FLUSH_MS: '0', END_TERM_GRACE_MS: '0' };
@@ -244,12 +248,18 @@ macos(
     ];
     const readShared = async (): Promise<string[]> =>
       Promise.all(['.claude/history.jsonl', ...logs].map(async (path) => read(`${home}/${path}`)));
-    // one after the other: two at once rewrite the same shared files, and the later rename undoes the earlier
-    await finished(home, fg);
     bg.kill();
-    // both children gone, nothing is left that could still remove a thing
-    await finished(home, bg);
     const want = ['claude rm aaaaaaaa', ...[BG, BG, FG, FG].map((sid) => `sandman forget ${sid}`)];
+    await until(async () => {
+      const made = await calls(home);
+      return made.length === want.length;
+    });
+    await Bun.sleep(QUIET_MS);
+    // both wait for the lock with the shared files whole, then go for them at once
+    expect(await readShared()).toEqual([shared('sessionId'), shared('session'), shared('session')]);
+    fs.closeSync(lock);
+    // both children gone, nothing is left that could still remove a thing
+    await Promise.all([finished(home, fg), finished(home, bg)]);
     const found = await Bun.$`cd ${home} && find .claude tmp .local -type f`.text();
     const texts = await readShared();
     expect([runs, state(fg), await calls(home), sorted(found.trim().split('\n')), texts]).toEqual([

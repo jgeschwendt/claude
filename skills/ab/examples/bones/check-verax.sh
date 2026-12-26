@@ -3,7 +3,7 @@
 # refuses other values, under the typescript repo's pinned bun
 set -u
 mise x -C "$1" -- bun -e '
-const { literal, parse } = await import(`${process.argv[1]}/packages/verax/src/index.ts`);
+import { literal, parse } from "./packages/verax/src/index.ts";
 const ok = (f) => { try { f(); return true; } catch { return false; } };
 const r = {
   negZero: ok(() => parse(-0, literal(0))),
@@ -13,4 +13,4 @@ const r = {
 };
 console.log(JSON.stringify(r));
 process.exit(Object.values(r).every(Boolean) ? 0 : 1);
-' "$1"
+'

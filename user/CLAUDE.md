@@ -80,7 +80,7 @@ Assumed of everything built, stated in no brief. A rules file's specific form wi
 
 ## Tools
 
-Name each repo-relative tool's target—`git -C <repo>`, `mise x -C <repo>`, `cd <repo> && stele …`—never ambient cwd, never a leading `cd` where the tool takes `-C`, nor `-C .` after one, the same ambient cwd; it resets under you and rarely errors if wrong: a nested checkout is a real repo accepting the write. `mise x -C <dir>` also chdirs into `<dir>`, so run only commands for that tree through it.
+Name each repo-relative tool's target—`git -C <repo>`, `mise x -C <repo>`, `cd <repo> && stele …`, joined by `&&`, never `;` or a newline, past which a failed `cd` runs the rest where it stood—never ambient cwd, never a leading `cd` where the tool takes `-C`, nor `-C .` after one, the same ambient cwd; it resets under you and rarely errors if wrong: a nested checkout is a real repo accepting the write. `mise x -C <dir>` also chdirs into `<dir>`, so run only commands for that tree through it.
 
 - `agent-browser` for autonomous web tasks unless project tools conflict. Co-browsing ("open this so we can work together") means his real Chrome via claude-in-chrome, never an automation window; if the extension won't connect, `osascript -e 'open location "<url>"'` shows him the page meanwhile.
 - Claude Code issues: `gh issue view`/`gh search issues` on `anthropics/claude-code`; `claudeissues.com` does not resolve.

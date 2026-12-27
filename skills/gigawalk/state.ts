@@ -109,12 +109,16 @@ const caseShape = object('case', {
   why: string(),
 });
 type Case = Infer<typeof caseShape>;
+// a round's dollars by the kind of agent, the first word of its label, to measure `estimate` by; a state from before it
+// was kept has none
+const kinds = optional(record(float()));
 const roundShape = object('round', {
   brought: int(),
   dollars: float(),
   files: int(),
   folders: int(),
   held: int(),
+  kinds,
   made: int(),
   parts: int(),
   unruled: int(),
@@ -130,6 +134,7 @@ const flightShape = object('flight', {
   files: int(),
   folders: int(),
   isLanded: boolean(),
+  kinds,
   parts: int(),
 });
 type Flight = Infer<typeof flightShape>;

@@ -252,13 +252,18 @@ const defendAsk = (
   };
 };
 
+type Rulings = Infer<typeof makerShape>;
+type Upward = {
+  // the try before this one, and what was wrong with it
+  first?: Rulings & { wrong: string };
+  folder: string;
+  live: readonly Live[];
+  script: string;
+};
 /**
-the maker on what was passed up: it rules on each, and makes what it folds on
+the maker on what was passed up: it rules on each, and makes what it folds on, or mends what a first one made
 */
-const makerAsk = (
-  scene: Scene,
-  { folder, live, script }: { folder: string; live: readonly Live[]; script: string },
-): Ask<Infer<typeof makerShape>> => ({
+const makerAsk = (scene: Scene, { first, folder, live, script }: Upward): Ask<Rulings> => ({
   // a repository's root is `.`, whose files are `./**`; the owner's checks are never in a rule, which may read as one
   // that allows more than they do
   allowed: [
@@ -266,7 +271,11 @@ const makerAsk = (
     `Bash(${script})`,
   ],
   label: 'make',
-  prompt: `The whole: ${scene.whole}\n\n${recalled(scene, () => true)}\n\nPassed up to you (one with \`red\` broke a check as written; one brought by a folder no one has defended against yet).\n${challenges(live)}\n\nRead the files you need; the parts' own changes are already in. ${RULE_EACH}: \`made\` true once you folded and made it, else false; \`reason\`, one or two sentences: why the new form stands, or the argument that beats the challenge. Alike ones are answered alike. Make nothing nobody asked for. Before you answer, the checks must pass: run \`${script}\`, just so, the one command you may.`,
+  prompt: `The whole: ${scene.whole}\n\n${recalled(scene, () => true)}\n\nPassed up to you (one with \`red\` broke a check as written; one brought by a folder no one has defended against yet).\n${challenges(live)}\n\nRead the files you need; the parts' own changes are already in. ${RULE_EACH}: \`made\` true once you folded and made it, else false; \`reason\`, one or two sentences: why the new form stands, or the argument that beats the challenge. Alike ones are answered alike. Make nothing nobody asked for. Before you answer, the checks must pass: run \`${script}\`, just so, the one command you may.${
+    first === undefined
+      ? ''
+      : `\n\nA maker before you ruled as below, and what it made is in the files as they stand, but it ${first.wrong}\n\nMend that, or take back only the change that causes it, and leave the rest as made. Then rule on every one again, \`made\` by how the files stand once you are done. Its rulings:\n${first.rulings.map((each) => JSON.stringify(each)).join('\n')}`
+  }`,
   shape: makerShape,
   system: `${DEFEND}\nYou alone make the changes that cross the parts of ${folder}, and write in it alone. Leave no trace of an old form: its tests, docs and every reference move with it.`,
   tools: [...READERS, 'Edit', 'Write', 'Bash'],
@@ -306,7 +315,7 @@ const verdictAsk = (
 export {
   type Ask,
   type Scene,
-  LIMIT,
+  type Upward,
   defendAsk,
   fileAsk,
   folderAsk,

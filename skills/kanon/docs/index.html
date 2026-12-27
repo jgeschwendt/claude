@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>kanōn — reference</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<link rel="stylesheet" href="/figure.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+<style>
+/* the search row stays in reach; what an address scrolls to stops below it */
+.finder { background: var(--ui-bg); border-bottom: 1px solid var(--ui-border); display: grid; gap: var(--ui-space-2) var(--ui-space-3); grid-template-columns: minmax(0, 1fr) auto; padding-block: var(--ui-space-3); position: sticky; top: 0; z-index: 1; }
+.finder .select { max-width: 16rem; width: auto; }
+.finder output { color: var(--ui-fg-muted); font-size: var(--ui-text-sm); grid-column: 1 / -1; }
+#entries, .entry, .family, .question { scroll-margin-top: 6.5rem; }
+
+summary { cursor: pointer; display: grid; gap: var(--ui-space-1) var(--ui-space-5); list-style: none; padding-left: var(--ui-space-5); position: relative; }
+summary::-webkit-details-marker { display: none; }
+summary::before { color: var(--ui-fg-faint); content: "+"; font-family: var(--ui-font-mono); left: 0; position: absolute; }
+[open] > summary::before { content: "−"; }
+summary:hover :is(h3, h4, h5) { color: var(--ui-accent); }
+summary :is(h3, h4, h5) { text-wrap: balance; }
+#entries { overflow-wrap: anywhere; }
+
+.question { border-bottom: 1px solid var(--ui-border); }
+.question > summary { align-items: baseline; grid-template-columns: 3fr 2fr 2rem; padding-block: var(--ui-space-4); }
+.question > summary::before { font-size: var(--ui-text-xl); top: var(--ui-space-4); }
+.question h3 { font-size: var(--ui-text-xl); font-weight: var(--ui-weight-medium); letter-spacing: var(--ui-tracking-tight); line-height: var(--ui-leading-tight); }
+.question[open] h3 { font-size: var(--ui-text-2xl); }
+.covers { color: var(--ui-fg-muted); font-size: 0.9375rem; }
+.count { color: var(--ui-fg-faint); font: var(--ui-text-sm) var(--ui-font-mono); text-align: right; }
+.question > .eyebrow { margin: var(--ui-space-6) 0 var(--ui-space-2) var(--ui-space-5); }
+.question > :last-child:not(summary) { margin-bottom: var(--ui-space-7); }
+
+.family { border-top: 1px solid var(--ui-border); }
+.eyebrow + .family { border-top: 0; }
+.family > summary { align-items: baseline; grid-template-columns: 1fr 2rem; padding-block: var(--ui-space-3); }
+.family > summary::before { top: var(--ui-space-3); }
+.family h4 { font-size: var(--ui-text-lg); font-weight: var(--ui-weight-medium); line-height: var(--ui-leading-tight); }
+.family > .entry, .family > .family { margin-left: var(--ui-space-5); }
+.family > .entry:last-child { margin-bottom: var(--ui-space-5); }
+
+.entry:not(:first-child) { border-top: 1px solid var(--ui-border); }
+.eyebrow + .entry:not(:first-child) { border-top: 0; }
+.entry > summary { align-items: baseline; column-gap: var(--ui-space-7); grid-template-columns: 1fr 1fr; padding-block: var(--ui-space-3); }
+.entry > summary::before { top: var(--ui-space-3); }
+.entry h5 { font-size: var(--ui-text-lg); font-weight: var(--ui-weight-medium); line-height: var(--ui-leading-tight); }
+.entry[open] h5 { font-size: var(--ui-text-xl); font-weight: var(--ui-weight-bold); letter-spacing: var(--ui-tracking-tight); }
+.mechanism { color: var(--ui-fg-muted); font-size: 0.9375rem; line-height: var(--ui-leading-body); }
+.work { color: var(--ui-fg-muted); font-size: var(--ui-text-sm); }
+.work :is(cite, a) { color: var(--ui-fg); }
+.work .by { color: var(--ui-fg-faint); }
+summary .work { display: block; }
+.when { color: var(--ui-fg-muted); font-size: 0.9375rem; grid-column: 1 / -1; }
+.when b { color: var(--ui-accent); font-weight: var(--ui-weight-medium); }
+
+.body { display: grid; font-size: var(--ui-text-lg); gap: var(--ui-space-5) var(--ui-space-7); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); line-height: 1.6; padding: var(--ui-space-3) 0 var(--ui-space-6) var(--ui-space-5); }
+.body > .wide { grid-column: 1 / -1; }
+.body h6 { color: var(--ui-fg-muted); font-size: var(--ui-text-sm); font-weight: var(--ui-weight-medium); margin-bottom: var(--ui-space-1); }
+.body .do h6 { color: var(--ui-accent); }
+.body .aside { color: var(--ui-fg-muted); font-size: 0.9375rem; }
+.source { border-top: 1px solid var(--ui-border); display: grid; gap: var(--ui-space-2) var(--ui-space-7); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-block: var(--ui-space-4); }
+.source > .work { grid-column: 1 / -1; }
+.source p { font-size: 0.9375rem; }
+.source p + p { margin-top: var(--ui-space-2); }
+.epigraph { align-self: start; border-left: 2px solid var(--ui-accent); margin: 0; padding-left: var(--ui-space-4); }
+.epigraph blockquote { font-size: var(--ui-text-lg); font-style: italic; line-height: 1.4; }
+.epigraph figcaption { color: var(--ui-fg-muted); display: grid; font-size: var(--ui-text-sm); }
+.epigraph blockquote + figcaption { margin-top: var(--ui-space-2); }
+.elsewhere > summary { color: var(--ui-fg-muted); font-size: 0.9375rem; }
+.elsewhere ul { display: grid; font-size: 0.9375rem; gap: var(--ui-space-3); line-height: var(--ui-leading-body); margin: var(--ui-space-3) 0 0; padding-left: var(--ui-space-5); }
+.foot { color: var(--ui-fg-faint); display: flex; flex-wrap: wrap; font-size: var(--ui-text-sm); gap: var(--ui-space-1) var(--ui-space-5); }
+
+@media (max-width: 640px) {
+  .finder { grid-template-columns: minmax(0, 1fr); }
+  .finder .select { max-width: none; width: 100%; }
+  #entries, .entry, .family, .question { scroll-margin-top: 9rem; }
+  .question > summary { grid-template-columns: 1fr 2rem; }
+  .question > summary > .covers { grid-column: 1; grid-row: 2; }
+  .entry > summary, .body, .source { grid-template-columns: minmax(0, 1fr); }
+  .family > .entry, .family > .family { margin-left: 0; }
+  .body { padding-left: 0; }
+}
+</style>
+</head>
+<body data-page="kanon">
+
+<header class="appbar">
+  <h1 class="appbar-title">kanōn <small>· reference</small></h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /kanōn</p>
+  <p class="lead docs-lead">How a story or a text decides when a thing is finished, who judges the judges, how the
+    loser's view is kept: structures from the world's epics, scripture, drama, tales, novels, argument and verse, for
+    whoever designs how work moves and is judged. A <em>kanōn</em> is Greek for the measuring rod. Where things live is
+    its sister's subject, <a href="/skills/taxonomy/">taxonomy</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#questions">questions</a>
+    <a class="pill" href="#making">how it was made</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="questions" data-component="questions">
+  <header>
+    <h2 class="h2">Questions</h2>
+    <p class="docs-note">Start from the one you have. Each opens on the structures to know first, then on smaller
+      questions; a structure opens on every text that shows it, and each text at the passage.</p>
+  </header>
+  <form class="finder" role="search">
+    <input class="input input-lg" type="search" name="q" placeholder="Search structures and their texts" aria-label="Search structures and their texts" autocomplete="off" />
+    <select class="select" name="work" aria-label="Work"><option value="">every work</option></select>
+    <output>Loading…</output>
+  </form>
+  <div id="entries"></div>
+</section>
+
+<section class="docs-section" id="making" data-component="making">
+  <header>
+    <h2 class="h2">How it was made</h2>
+    <p class="docs-note">And how far to trust it.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>read whole</strong> — the <a class="link" href="?work=Divine%20Comedy">Divine Comedy</a>, the
+      <a class="link" href="?work=Iliad">Iliad</a>, the <a class="link" href="?work=Odyssey">Odyssey</a>, the
+      <a class="link" href="?work=Aeneid">Aeneid</a>, the five books of Moses (<a class="link" href="?work=Genesis">Genesis</a>, <a class="link" href="?work=Exodus">Exodus</a>,
+      <a class="link" href="?work=Leviticus">Leviticus</a>, <a class="link" href="?work=Numbers">Numbers</a>,
+      <a class="link" href="?work=Deuteronomy">Deuteronomy</a>), the
+      <a class="link" href="?work=Rule%20of%20Benedict">Rule of Benedict</a>, the
+      <a class="link" href="?work=Analects">Analects</a>, the <a class="link" href="?work=Tao%20Te%20Ching">Tao Te
+      Ching</a> and <a class="link" href="?work=The%20Art%20of%20War">The Art of War</a>. The others were searched for
+      their likely places, so there is more in them than stands here: searching the Comedy had found 21 passages,
+      reading it found over 1,100.</li>
+    <li><strong>read twice</strong> — one reading of each of these but the Comedy missed about a fifth of what a second
+      reader then found in it; the Comedy had one reading, so more is in it still.</li>
+    <li><strong>nothing found is left out</strong> — a weak or common structure stays, ranked low. Two with one mechanism are one
+      structure that keeps both sources, each with its own place and account.</li>
+    <li><strong>checked at the source</strong> — a second reader opened the text of each source. One marked
+      <span class="badge badge-warn">only read about, not read</span> is the exception: it is a lead and not
+      evidence.</li>
+    <li><strong>parallels are weaker</strong> — what stands under “the same elsewhere” mostly rests on knowledge, not on
+      an opened text.</li>
+    <li><strong>hardly touched</strong> — the largest gaps: Manas, Antar, Kamban, most epics after 1700, Strindberg, Racine,
+      Chikamatsu's plays, Caribbean drama, and the texts of Bascom's dilemma tales.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/kanon">source · skills/kanon</a>
+</nav>
+
+</main>
+<script type="module">
+// The page is a function of its address: ?q= and ?work= say what is drawn, #id what is opened and scrolled to. What a
+// question, a family or a structure holds is drawn when it opens, and sources.json is fetched for the first that needs it.
+const form = document.querySelector('.finder');
+const status = form.querySelector('output');
+const list = document.querySelector('#entries');
+
+const load = async (name) => {
+  const response = await fetch(name);
+  if (!response.ok) throw new Error(`${name} did not load: ${response.status} ${response.statusText}`);
+  return response.json();
+};
+const { families, questions, structures } = await load('kanon.json').catch((error) => {
+  status.textContent = error.message;
+  throw error;
+});
+let sourcesAsked;
+/** every structure's sources by its id, each with the text a search reads */
+const loadSources = () =>
+  (sourcesAsked ??= load('sources.json').then((sources) => {
+    for (const source of Object.values(sources).flat()) {
+      const { account, author, place, quote, work } = source;
+      source.text = fold([work, author, place, account, quote].join(' '));
+    }
+    return sources;
+  }).catch((error) => {
+    sourcesAsked = undefined;
+    throw error;
+  }));
+
+/** an element; append() makes each string a text node, never HTML */
+const el = (tag, attributes, ...children) => {
+  const node = document.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, value);
+  node.append(...children);
+  return node;
+};
+/** a <details> whose body is drawn when it first opens */
+const bodies = new WeakMap();
+const details = (attributes, summary, body) => {
+  const node = el('details', attributes, el('summary', {}, ...summary));
+  bodies.set(node, body);
+  return node;
+};
+const fill = (node) => {
+  const body = bodies.get(node);
+  bodies.delete(node);
+  if (body) node.append(...body());
+};
+list.addEventListener('toggle', ({ target }) => target.open && fill(target), true);
+
+/** lower case, without accents, so `kanon` finds `kanōn` */
+const fold = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+/** a test for text that has every word, each at a word's start: `oath` is not in `loathe` */
+const finder = (words) => {
+  const patterns = words.map((word) => new RegExp(`(?<![a-z])${word.replace(/[\\^$.*+?()[\]{}|]/gu, '\\$&')}`, 'u'));
+  return (...parts) => patterns.every((pattern) => parts.some((part) => pattern.test(part)));
+};
+
+/** a structure by its id or an older one */
+const byId = new Map(structures.flatMap((structure) => [structure.id, ...(structure.was ?? [])].map((id) => [id, structure])));
+const familyOf = new Map(families.map((family) => [family.id, family]));
+const questionOf = new Map(questions.map((question) => [question.id, question]));
+const texts = new Map(structures.map(({ id, mechanism, name }) => [id, fold(`${name} ${mechanism}`)]));
+const rank = (one, other) => other.strength - one.strength || one.name.localeCompare(other.name);
+const inFamily = Map.groupBy(
+  structures.toSorted(rank).flatMap((structure) => [structure.family, ...(structure.alsoIn ?? [])].map((id) => ({ id, structure }))),
+  ({ id }) => id);
+/** the narrower families one is split into, none where it holds its structures itself */
+const partsOf = (family) => families.filter(({ under }) => under === family);
+const membersOf = (family) => [
+  ...new Set([...(inFamily.get(family) ?? []).map(({ structure }) => structure), ...partsOf(family).flatMap(({ id }) => membersOf(id))]),
+];
+
+/** where a source's address is a cover, a plain file or data, the page of the same text a reader can be led into */
+const pageOf = (address) =>
+  address
+    .replace(/^https:\/\/www\.gutenberg\.org\/(?:ebooks|cache\/epub)\/(\d+).*$/u, 'https://www.gutenberg.org/cache/epub/$1/pg$1-images.html')
+    .replace(/^https:\/\/suttacentral\.net\/api\/bilarasuttas\/([^/]+)\/([^/]+)$/u, 'https://suttacentral.net/$1/en/$2');
+/** pages no text fragment lands in: a PDF, a scan's cover, a page a script draws */
+const isBlind = (address) => /\.pdf$|archive\.org\/(?:details|download)\/[^/]+$|suttacentral\.net/u.test(address);
+/** the quote as text fragments; the browser goes to the first that is in the page. A phrase cannot cross a line of verse,
+    so after the whole quote come ranges from its first words to its last, then phrases from inside it */
+const fragment = (quote) => {
+  const words = quote.split(/\s+/u);
+  const cut = (from, to) => words.slice(from, to).join(' ');
+  const { length } = words;
+  return [
+    [quote],
+    ...[6, 4, 3].filter((count) => length >= count + 3).map((count) => [cut(0, count), cut(-3)]),
+    ...(length > 5 ? [[cut(1, 6)], [cut(2, 7)], [cut(4, 9)], [cut(-5)], [cut(-4)]] : []),
+  ]
+    .map((ends) => `text=${ends.map((end) => encodeURIComponent(end).replaceAll('-', '%2D')).join(',')}`)
+    .join('&');
+};
+
+const MARKS = {
+  part: ['badge', 'read in part'],
+  recalled: ['badge badge-warn', 'only read about, not read'],
+  simile: ['badge', 'a comparison in the text, not an event'],
+};
+const block = (title, className, ...children) => el('div', { class: className }, el('h6', {}, title), el('p', {}, ...children));
+
+const drawLink = ({ checked, quote }) => (address) => {
+  const page = pageOf(address);
+  const isAt = quote !== undefined && checked !== 'recalled' && !isBlind(page);
+  const says = checked === 'recalled' ? 'a page about it' : isAt ? 'open the text at the passage' : 'open the text';
+  const href = isAt ? `${page}${page.includes('#') ? '' : '#'}:~:${fragment(quote)}` : page;
+  return el('a', { href, rel: 'noreferrer', target: '_blank' }, `${says} · ${new URL(page).hostname.replace(/^www\./u, '')}`);
+};
+const drawSource = (source) => {
+  const { account, author, checked, date, place, quote, scholar, simile, source: address = '', take, work } = source;
+  const by = [author, date].filter(Boolean).join(', ');
+  const marks = [checked, ...(simile ? ['simile'] : [])].filter((mark) => mark in MARKS);
+  return el('li', { class: 'source' },
+    el('p', { class: 'work' }, el('a', { href: `?${new URLSearchParams({ work })}` }, el('cite', {}, work)),
+      ...(by ? [' ', el('span', { class: 'by' }, by)] : []), ` · ${place}`,
+      ...marks.flatMap((mark) => [' ', el('span', { class: MARKS[mark][0] }, MARKS[mark][1])])),
+    el('figure', { class: 'epigraph' },
+      ...(quote ? [el('blockquote', {}, quote)] : []),
+      el('figcaption', {}, ...(address.match(/https?:\/\/[^\s;]+/gu) ?? []).map(drawLink(source)))),
+    el('div', {},
+      el('p', {}, account),
+      ...(take ? [el('p', { class: 'aside' }, el('b', {}, 'Here: '), take)] : []),
+      ...(scholar ? [el('p', { class: 'aside' }, el('b', {}, 'On the source: '), scholar)] : [])));
+};
+const drawSources = async (holder, { id, sources: count }) => {
+  try {
+    const { [id]: own } = await loadSources();
+    const also = own.flatMap((source) => source.also ?? []);
+    holder.replaceChildren(
+      el('h6', {}, `Sources · ${count}`),
+      el('ul', { role: 'list' }, ...own.map(drawSource)),
+      ...(also.length > 0
+        ? [el('details', { class: 'elsewhere' },
+            el('summary', {}, `The same elsewhere · ${also.length}`),
+            el('ul', {}, ...also.map((text) => el('li', {}, text))))]
+        : []));
+  } catch (error) {
+    holder.replaceChildren(el('p', { class: 'aside' }, `${error.message}. Load the page again.`));
+  }
+};
+
+/** a text that names other structures by their ids, as core.not does at its end: each shown as its name, linked */
+const pointed = (text) =>
+  text.split(/([a-z0-9]+(?:-[a-z0-9]+)+|[a-z0-9]+(?=\.?$))/u).map((part) =>
+    byId.has(part) ? el('a', { href: `#${part}` }, byId.get(part).name) : part);
+/** a structure; `address` where its #id leads, one place of the several it may be drawn in; `at` lines that say where in its sources it was found */
+const drawStructure = (structure, { address = true, at = [] } = {}) => {
+  const { alsoIn = [], breaks, core, family, id, mechanism, name, take } = structure;
+  return details(address ? { class: 'entry', id } : { class: 'entry' },
+    [
+      el('div', {}, el('h5', {}, name), ...at.map((line) => el('span', { class: 'work' }, line))),
+      el('span', { class: 'mechanism' }, mechanism),
+      ...(core ? [el('span', { class: 'when' }, el('b', {}, 'Reach for it when: '), core.when)] : []),
+    ],
+    () => {
+      const holder = el('section', { class: 'wide' }, el('p', { class: 'aside' }, 'Loading the sources…'));
+      drawSources(holder, structure);
+      return [el('div', { class: 'body' },
+        block('What to do', 'do', ...pointed(take)),
+        ...(breaks ? [block('Where it breaks', 'breaks', ...pointed(breaks))] : []),
+        ...(core ? [block('When not', 'not', ...pointed(core.not))] : []),
+        holder,
+        el('p', { class: 'foot wide' },
+          el('a', { href: `#${id}` }, `#${id}`),
+          ...[family, ...alsoIn].map((each) => el('a', { href: `#${each}` }, familyOf.get(each).ask))))];
+    });
+};
+const drawFamily = ({ ask, id }) => {
+  const members = membersOf(id);
+  const parts = partsOf(id);
+  return details({ class: 'family', id },
+    [el('h4', {}, ask), el('span', { class: 'count' }, String(members.length))],
+    () => parts.length > 0 ? parts.map(drawFamily) : members.map((structure) => drawStructure(structure, { address: structure.family === id })));
+};
+const drawQuestion = ({ covers, id, question }) => {
+  const own = families.filter((family) => family.question === id && family.under === undefined);
+  const core = structures.filter((structure) => structure.core?.problem === id).toSorted(rank);
+  const count = new Set([...core, ...own.flatMap((family) => membersOf(family.id))]).size;
+  return details({ class: 'question', id },
+    [el('h3', {}, question), el('span', { class: 'covers' }, covers), el('span', { class: 'count' }, String(count))],
+    () => [
+      el('p', { class: 'eyebrow' }, 'know first'),
+      ...core.map((structure) => drawStructure(structure, { address: false })),
+      el('p', { class: 'eyebrow' }, 'then ask'),
+      ...own.map(drawFamily),
+    ]);
+};
+
+// a poem's parts stand in its own order, any other place by its words and numbers
+const PARTS = ['Inferno', 'Purgatorio', 'Paradiso'];
+const { compare } = new Intl.Collator('en', { numeric: true });
+const placed = (place) => place.replace(new RegExp(`^(?:${PARTS.join('|')})`, 'u'), (part) => String(PARTS.indexOf(part)));
+const byPlace = (one, other) => compare(placed(one), placed(other));
+/** the structures that have every word in their name and mechanism, or in those and one source; `hits` are the sources
+    that were needed, or in a work all of its own */
+const search = async (words, work) => {
+  const sources = await loadSources();
+  const has = finder(words);
+  return structures.flatMap((structure) => {
+    const own = sources[structure.id].filter((source) => work === '' || source.work === work);
+    const text = texts.get(structure.id);
+    const isOwn = has(text);
+    const hits = isOwn ? (work === '' ? [] : own) : own.filter((source) => has(text, source.text));
+    const places = [...new Set(hits.map(({ place }) => place))].toSorted(byPlace);
+    return own.length > 0 && (isOwn || hits.length > 0)
+      ? [{ hits, isNamed: has(fold(structure.name)), isOwn, places, structure }]
+      : [];
+  });
+};
+/** by place in a work; else those named so first, then those whose mechanism says it, then those a source does */
+const byWork = (one, other) => byPlace(one.places[0], other.places[0]);
+const byHit = (one, other) =>
+  Number(other.isNamed) - Number(one.isNamed) || Number(other.isOwn) - Number(one.isOwn) || rank(one.structure, other.structure);
+
+let drawn;
+const render = async () => {
+  if (drawn === location.search) return;
+  const now = location.search;
+  drawn = now;
+  const asked = new URLSearchParams(now);
+  const [q, work] = [asked.get('q') ?? '', asked.get('work') ?? ''];
+  if (form.q.value !== q) form.q.value = q;
+  form.work.value = work;
+  const words = fold(q).split(/\s+/u).filter(Boolean);
+  if (words.length === 0 && work === '') {
+    list.replaceChildren(...questions.map(drawQuestion));
+    status.textContent = `${structures.length.toLocaleString('en')} structures, ${structures.reduce((sum, { sources }) => sum + sources, 0).toLocaleString('en')} sources`;
+    return;
+  }
+  try {
+    const found = await search(words, work);
+    // another address was asked for meanwhile
+    if (drawn !== now) return;
+    list.replaceChildren(...found.toSorted(work === '' ? byHit : byWork).map(({ hits, places, structure }) =>
+      drawStructure(structure, { at: work === '' ? hits.map((hit) => `${hit.work} · ${hit.place}`) : [places.join(' · ')] })));
+    const pool = structures.filter(({ works }) => work === '' || works.includes(work));
+    status.textContent = `${found.length.toLocaleString('en')} of ${pool.length.toLocaleString('en')} structures${work === '' ? '' : ` in ${work}, in the order of its places`}`;
+  } catch (error) {
+    drawn = undefined;
+    status.textContent = error.message;
+  }
+};
+
+const go = async () => {
+  await render();
+  const hash = decodeURIComponent(location.hash.slice(1));
+  if (hash === '') return;
+  const structure = byId.get(hash);
+  const family = familyOf.get(structure?.family ?? hash);
+  const question = questionOf.get(family?.question ?? hash);
+  const id = structure?.id ?? hash;
+  if (question && !document.getElementById(id) && location.search !== '') {
+    // what is searched for hides it: the address wins
+    history.replaceState(null, '', `${location.pathname}#${id}`);
+    await render();
+  }
+  for (const step of [question, familyOf.get(family?.under), family, structure]) {
+    const node = step && document.getElementById(step.id);
+    if (!node) continue;
+    fill(node);
+    node.open = true;
+  }
+  const target = document.getElementById(id);
+  target?.scrollIntoView();
+  target?.querySelector('summary')?.focus({ preventScroll: true });
+};
+
+form.work.append(
+  ...[...Map.groupBy(structures.flatMap(({ works }) => works), (work) => work)]
+    .toSorted(([one], [other]) => compare(one, other))
+    .map(([work, { length }]) => el('option', { value: work }, `${work} · ${length}`)));
+form.addEventListener('submit', (event) => event.preventDefault());
+form.addEventListener('input', async () => {
+  const asked = new URLSearchParams([...new FormData(form)].filter(([, value]) => value.trim() !== ''));
+  history.replaceState(null, '', `${location.pathname}${asked.size > 0 ? `?${asked}` : ''}`);
+  await render();
+  // asked from deep in a question: the answer starts at its top
+  if (list.getBoundingClientRect().top < 0) list.scrollIntoView();
+});
+addEventListener('popstate', go);
+document.addEventListener('click', async (event) => {
+  const href = event.target.closest('a')?.getAttribute('href');
+  // a link to the address already shown moves no history
+  if (href === location.hash) go();
+  if (!href?.startsWith('?') || event.metaKey || event.ctrlKey || event.shiftKey) return;
+  event.preventDefault();
+  history.pushState(null, '', href);
+  await render();
+  list.scrollIntoView();
+});
+go();
+</script>
+</body>
+</html>

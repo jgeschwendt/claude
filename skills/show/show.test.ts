@@ -151,8 +151,12 @@ const json = (body: unknown, origin?: string): RequestInit => ({
   headers: { 'content-type': 'application/json', ...(origin !== undefined && { origin }) },
   method: 'POST',
 });
-const control = async (path: string, version = VERSION): Promise<Response> =>
+const control = async (
+  path: string,
+  { version = VERSION, ...init }: RequestInit & { version?: string } = {},
+): Promise<Response> =>
   fetch(`http://show${path}`, {
+    ...init,
     headers: { 'x-show-version': version },
     unix: `${stateHome()}/show/show.sock`,
   });
@@ -567,7 +571,7 @@ test('boots, refuses a second instance, reports its version and rotates its log'
     version: VERSION,
   });
   expect(existsSync(`${stateHome()}/show/show.log.1`)).toBe(true);
-  expect(await jsonOf(control('/plans', 'old'))).toEqual({
+  expect(await jsonOf(control('/plans', { version: 'old' }))).toEqual({
     error: { code: 'version', message: `daemon runs ${VERSION}, this CLI is old: ${FIX}` },
   });
   expect(await statusOf(control('/nope'))).toBe(NOT_FOUND);
@@ -1089,15 +1093,22 @@ test('open shows the plan in the browser when no tab has it, update never', asyn
     Reflect.deleteProperty(Bun.env, 'SHOW_NO_BROWSER');
     // a tab left on the slug keeps its socket through the close: the plan opened again is already shown
     const tab = new WebSocket(url.replace('http', 'ws'));
+    // hud in front opens the tab's socket before its own to the daemon: the first frame says the daemon has the tab
     await new Promise((resolve) => {
-      tab.addEventListener('open', resolve);
+      tab.addEventListener('message', resolve, { once: true });
     });
     await again();
     expect(await quiet()).toEqual([url]);
     tab.close();
-    await new Promise((resolve) => {
-      tab.addEventListener('close', resolve);
-    });
+    // and the daemon hears of the close after the tab does: asked past the CLI, which would open a browser
+    const plan = readJson(readFileSync(EXAMPLE, 'utf8'));
+    const gone = async (): Promise<void> => {
+      await show('close', 'lints-canon');
+      const body = JSON.stringify({ plan, session: '' });
+      const answer = await jsonOf(control('/plans', { body, method: 'POST' }));
+      await (fields(answer)['shown'] === false ? undefined : gone());
+    };
+    await gone();
     await again();
     expect(await landed(2)).toEqual([url, url]);
     Object.assign(Bun.env, { SHOW_OPENER: `${root}/missing` });

@@ -10,6 +10,7 @@ import { loose } from '#loose';
 
 const strings = list(string());
 const things = list(unknown());
+const texts = record(string());
 const ruleShape = object('rule', {
   cost: optional(float()),
   faults: optional(strings),
@@ -22,6 +23,8 @@ const ruleShape = object('rule', {
   says: optional(string()),
   unit: optional(string()),
   when: string(),
+  // files, and the text it writes in each before it answers
+  writes: optional(texts),
 });
 const schemaShape = loose('schema', { properties: record(unknown()) });
 const challengeShape = loose('challenge', { id: string(), what: string() });
@@ -47,6 +50,10 @@ const rule = rules.find(
     prompt.search(new RegExp(when, 'mu')) >= 0 && (isAlways === true || isFirst(index)),
 );
 const { cost = COST, faults = [], isKilling, proposals = [], says, unit: about } = rule ?? {};
+const written = Object.entries(rule?.writes ?? {});
+for (const [file, text] of written) {
+  fs.writeFileSync(file, text);
+}
 if (isKilling === true) {
   process.kill(process.ppid, 'SIGKILL');
 }

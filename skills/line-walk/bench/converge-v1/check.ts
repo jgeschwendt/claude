@@ -28,11 +28,32 @@ const reasonsIn = (name: string, said: string, code: number): string[] => {
   return reasons.length > 0 ? reasons : [`${name}: exit ${code}`];
 };
 
+/**
+the clone's commit `before` in `control`: cloned, or put back when this process left it there, as at a mend's red check and at the next landing's on the same head
+*/
+const controlOf = (
+  { clone, git, tree }: Ground,
+  control: string,
+): ((before: string) => Promise<void>) => {
+  let at = '';
+  return async (before) => {
+    const isThere = at === before;
+    at = before;
+    if (isThere) {
+      git(control, 'reset', '-q', '--hard', before);
+      git(control, 'clean', '-ffdqx');
+      return;
+    }
+    await clone(tree, before, control);
+  };
+};
+
 const checkerOf = (ground: Ground, { fix, install }: Target): Checker => {
-  const { calm, child, clone, git, logs, root, stderr, tree } = ground;
+  const { calm, child, git, logs, root, stderr, tree } = ground;
   const fs = process.getBuiltinModule('node:fs/promises');
   // the clone at the commit a landing began from
   const control = `${root}/control`;
+  const controlAt = controlOf(ground, control);
 
   /**
   `work` with the dependencies of the clone `at` installed afresh, from the lock and Bun's cache alone, and taken away after: nothing a lander left among them is run, and no link among them out of the clone is there for a claude to write through
@@ -79,7 +100,7 @@ const checkerOf = (ground: Ground, { fix, install }: Target): Checker => {
     if (first.length === 0) {
       return [];
     }
-    await clone(tree, before, control);
+    await controlAt(before);
     const held = await check(commands, control);
     if (held.length > 0) {
       return `the tree before the change is red too: ${held.join('; ')}`;

@@ -15,6 +15,10 @@ const REPOSITORY = `${import.meta.dir}/../..`;
 const AS = ['-c', 'user.name=t', '-c', 'user.email=t@localhost'];
 // dollars, more than the run it is spent in may
 const DEAR = 10;
+// and what an answer of the stand-in costs
+const CENT = 0.01;
+// and what 72,000 characters cost to read
+const READ_WHOLE = 0.19;
 // lines of a block too large to share a part
 const LARGE = 13;
 // of an inner block, two of which make a long one
@@ -500,6 +504,66 @@ test('a red check bisects the batch and leaves only what broke it; a maker that 
   expect(red.told).toContain(`set aside in ${base}/red-1.diff: the maker left a check red: `);
   expect(await read(red.base, 'red-1.diff')).toContain('+BROKEN');
   expect(await read(red.base, 'result.patch')).toBe('');
+  // one more try was asked for, and no third
+  const makers = await promptsOf(root);
+  expect(makers.filter((prompt) => prompt.includes('\n\nPassed up to you'))).toHaveLength(2);
+});
+// what the maker is asked for a second time only
+const AGAIN = 'A maker before you ruled as below';
+const UP = [brought('up make src/good.ts fine'), brought('up make src/note.txt BROKEN')];
+test('a maker that left a check red mends its own work once, and only what it takes back is not made', async () => {
+  const root = await rig({ 'src/note.txt': 'same\n' });
+  const answer = {
+    rulings: [
+      { id: 'r1p1', made: true, reason: 'stands' },
+      { id: 'r1p2', made: false, reason: 'breaks it' },
+    ],
+  };
+  await ruled(root, [
+    { ...ON_PART, proposals: UP },
+    {
+      says: JSON.stringify({ structured_output: answer, total_cost_usd: 1 }),
+      when: AGAIN,
+      writes: { 'src/note.txt': 'same\n' },
+    },
+  ]);
+  // what a check leaves beside the first maker's work is not the second's
+  const junk = 'test ! -f src/good.ts || echo junk >src/junk.ts';
+  const { base, out, told } = await walk(root, ['--rounds', '1', '--check', junk]);
+  expect([out.includes('2 brought, 1 made, 1 held, 0 unruled'), told]).toEqual([true, '']);
+  const patch = await read(base, 'result.patch');
+  expect(patch.match(/^\+.*$/gmu)).toEqual(['+++ b/src/good.ts', '+fine']);
+  expect(fs.existsSync(`${base}/red-1.diff`)).toBe(false);
+  const prompts = await promptsOf(root);
+  expect(prompts.at(-1)).toContain('but it left a check red: ! grep -rq BROKEN src: exit 1');
+  expect(prompts.at(-1)?.match(/^\{.*"made":true.*\}$/gmu)).toHaveLength(2);
+  // what each kind of agent came to is kept: the makers' cent and dollar as one
+  const state: unknown = await Bun.file(`${base}/state.json`).json();
+  const kinds = { defend: CENT, folder: CENT, make: 1 + CENT, needs: CENT };
+  expect(state).toMatchObject({ run: { rounds: [{ kinds }] } });
+});
+test("a second try that breaks a rule is refused, and with none to be had the first maker's work is set aside", async () => {
+  const root = await rig({ '.gitignore': '*.log\n', 'src/note.txt': 'same\n' });
+  await ruled(root, [
+    { ...ON_PART, proposals: UP },
+    { when: AGAIN, writes: { 'src/n.log': 'x\n' } },
+  ]);
+  const { base, out, told } = await walk(root, ['--rounds', '1']);
+  expect(out).toContain('2 brought, 0 made, 0 held, 2 unruled');
+  expect(told).toContain('red-1.diff: the maker wrote what Git ignores, src/n.log');
+  expect(fs.existsSync(`${ownOf(base)}/clone/src/n.log`)).toBe(false);
+  const poor = await rig({ 'src/note.txt': 'same\n' });
+  await ruled(poor, [
+    { ...ON_PART, proposals: [...UP, brought('up only')] },
+    { cost: DEAR, when: MAKER },
+  ]);
+  const spent = await walk(poor, ['--max', '10.2', '--rounds', '1']);
+  expect(spent.out).toContain('3 brought, 0 made, 1 held, 2 unruled');
+  expect(spent.told).toContain('red-1.diff: the maker left a check red: ');
+  expect(spent.told).toContain('and it was not mended: Error: make: Error: no agent fits the $0.');
+  const kept = await read(spent.base, 'red-1.diff');
+  expect(kept).toContain('+BROKEN');
+  expect(kept).toContain('+fine');
 });
 
 test('two looks at one text close it, each with its own question, and a later run keeps them', async () => {
@@ -575,12 +639,25 @@ test('what one agent does not answer stays open and stops no other; when none an
   expect(after.out).toContain('$0.04, $0.04 in all');
 });
 
+test("a round's estimate holds what each file's defender is given to read, the files it meets too", async () => {
+  // two users of a long file, or of nothing, with as much text
+  const estimated = async (used: string): Promise<number> => {
+    const long = `export const ${WORDS.replaceAll(' ', '_')} = [\n${'  12345678,\n'.repeat(HUGE / 2)}];\n`;
+    const users = Object.fromEntries(['c', 'd'].map((name) => [`src/${name}.ts`, `${used};\n`]));
+    const { out } = await walk(await rig({ 'src/long.ts': long, ...users }), ['--dry']);
+    return Number(/a round about \$(?<dollars>.*)/u.exec(out)?.groups?.['dollars']);
+  };
+  const apart = await estimated(WORDS.replaceAll(' ', '-'));
+  const met = await estimated(WORDS.replaceAll(' ', '_'));
+  expect(Math.round((met - apart) / READ_WHOLE)).toBe(2);
+});
 test('an agent waits for a slot of money, and a round that would not fit what is left does not start', async () => {
+  const words = WORDS.match(/\b\w{5}\b/gu) ?? [];
   const files = Object.fromEntries(
-    WORDS.split(' ').map((word) => [`src/${word}.ts`, `export const ${word} = 1;\n`]),
+    words.map((word) => [`src/${word}.ts`, `export const ${word} = 1;\n`]),
   );
   const root = await rig(files);
-  const { out } = await walk(root, ['--max', '3.5']);
+  const { out } = await walk(root, ['--max', '3']);
   expect(out.match(/^round/gmu)).toHaveLength(2);
   const dear = await rig();
   await ruled(dear, [{ cost: DEAR, when: PART }]);
@@ -793,6 +870,18 @@ test("a maker's work lands whole or not at all: not what Git ignores, nor what i
   // each is kept beside those of the runs before
   expect(await read(base, 'red-1.diff')).toContain('+++ b/src/n.log');
   expect(await read(base, 'red-1-2.diff')).toContain('+++ b/src/z.ts');
+});
+
+test("a maker's work is formatted before it is checked, and a formatter that fails on it leaves it red", async () => {
+  const root = await rig();
+  await ruled(root, [{ ...ON_PART, proposals: [brought('up make src/new.ts loose')] }]);
+  const tight = '! grep -q loose src/new.ts 2>/dev/null || echo tight >src/new.ts';
+  const { base, out, told } = await walk(root, ['--rounds', '1', '--format', tight]);
+  expect([out.includes('1 brought, 1 made'), told]).toEqual([true, '']);
+  expect(await read(base, 'result.patch')).toContain('+tight\n');
+  await ruled(root, [{ ...ON_PART, proposals: [brought('up make src/other.ts odd')] }]);
+  const failing = await walk(root, ['--rounds', '1', '--format', 'test ! -f src/other.ts']);
+  expect(failing.told).toContain('the maker left a check red: test ! -f src/other.ts: exit 1');
 });
 
 test('a proposal no one ruled on is reported in full, and two answers for one part are one', async () => {

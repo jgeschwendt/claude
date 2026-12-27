@@ -1,7 +1,6 @@
 // A target as it stands: its text files cut into `parts`, and each part, file and folder with its key and the looks that
-// key has had, so what is open, and about what a round over it costs, are read from one place.
-import { type Links, type Part, cut, digest, keyOf, link, sum } from './cut';
-import { LIMIT } from './prompts';
+// key has had, so what is open is read from one place.
+import { type Links, type Part, cut, digest, keyOf, link } from './cut';
 import type { State } from './state';
 
 const path = process.getBuiltinModule('node:path');
@@ -31,19 +30,9 @@ const SKIPS = new Map([
 ]);
 // the parts whose need one agent says
 const NEEDS = 100;
-// dollars a token an agent reads, and the characters of one ⁅measured 2026-12-26 · claude's own cost on four probes⁆
-const READ = 8e-6;
-const CHARS = 3;
-// dollars a round's agents came to, the text they read aside ⁅measured 2026-12-26 · /gigawalk's trial on skills/ab⁆
-const A_PART = 0.065;
-const A_FILE = 0.15;
-const A_FOLDER = 0.2;
-const A_BATCH = 0.2;
-const A_MAKER = 1.5;
 
 const isOpen = ({ seen }: Target): boolean => seen < LOOKS;
 const openIn = (tier: readonly Target[]): Target[] => tier.filter((each) => isOpen(each));
-const reading = (chars: number): number => (chars / CHARS) * READ;
 
 /**
 why a tracked file has no text to walk, when its name or mode says so
@@ -144,30 +133,4 @@ const unneeded = ({ parts }: View, needs: State['needs']): Part[][] => {
   );
 };
 
-/**
-the dollars a round over what is open in `view` should come to, its maker's among them
-*/
-const estimate = (view: View, needs: State['needs']): number => {
-  const { files, folders, parts } = view.targets;
-  // an agent given no more than the limit reads the rest by its tools, as far as it needs
-  const textIn = (names: readonly string[]): number =>
-    reading(
-      Math.min(
-        LIMIT,
-        sum(names, (file) => view.texts.get(file)?.length ?? 0),
-      ),
-    );
-  return (
-    A_MAKER +
-    sum(
-      unneeded(view, needs),
-      (batch) => A_BATCH + textIn([...new Set(batch.map(({ file }) => file))]),
-    ) +
-    openIn(parts).length * A_PART +
-    // its attacker reads it, then its defender
-    sum(openIn(files), (each) => A_FILE + textIn(each.files) + textIn(each.files)) +
-    sum(openIn(folders), (each) => A_FOLDER + textIn(each.files))
-  );
-};
-
-export { type Target, type Tracked, type View, estimate, openIn, reading, unneeded, viewOf };
+export { type Target, type Tracked, type View, openIn, unneeded, viewOf };

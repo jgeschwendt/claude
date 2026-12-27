@@ -4,6 +4,7 @@ import { type ClassicFields, type Engine, expect, mock, test } from 'claude-code
 const AGAIN =
   'Then end with your last answer again, whole and in the form it was asked for. What the person must know of this goes after it only if that form allows more text, else in a message before it.';
 const ARGV = ['/home/test/.local/bin/nociceptor', 'open', 'loop:s1'];
+const COLUMNS = 80;
 const DAMAGE = 1;
 const DAMAGED = 'damaged 1 · what · why\nfile: f: bad\n';
 const INVALID = 2;
@@ -24,14 +25,23 @@ const fixture: <T>(json: string) => T = JSON.parse;
 
 /**
 The engine beneath, its root `root`: nociceptor exiting `exitCode` with `stdout` and `stderr`, never starting in a folder of `gone`, a repo it cannot read in `/unread`;
-another Stop hook's answer, `rest`; the session that hook was asked for, then each run, and the log
+another Stop hook's answer, `rest`; the session's `kind`, none unless said; the session that hook was asked for, then each run, and the log
 */
 const engine = (
   on: On,
-  { exitCode = 0, gone = [''], rest = {}, root = '/w', stderr = 'nociceptor: said\n', stdout = '' },
+  ledger: {
+    exitCode?: number;
+    gone?: string[];
+    kind?: string;
+    rest?: object;
+    root?: string;
+    stderr?: string;
+    stdout?: string;
+  },
 ): { logs: string[]; runs: unknown[] } => {
+  const { gone = [''], rest = {}, root = '/w', stderr = 'nociceptor: said\n' } = ledger;
   const [logs, runs]: [string[], unknown[]] = [[], []];
-  mock.env(on, { HOME: '/home/test' });
+  mock.env(on, { CLAUDE_CODE_SESSION_KIND: ledger.kind ?? '', HOME: '/home/test' });
   on('classic.Stop', ($, e) => {
     runs.push(e.session_id);
     return rest;
@@ -41,11 +51,14 @@ const engine = (
     if (gone.includes(e.init?.cwd ?? '')) {
       return { deny: 'no such file' };
     }
+    // read at each run, so a test may change what the ledger says between two
+    const { exitCode = 0, stdout = '' } = ledger;
     const isUnread = e.init?.cwd === '/unread';
     const ran = isUnread ? { exitCode: DAMAGE, stdout: '' } : { exitCode, stdout };
     const whole = { isStderrTruncated: false, isStdoutTruncated: false };
     return { value: { ...ran, ...whole, stderr } };
   });
+  on('session.id', () => ({ value: 's1' }));
   on('session.root', () => (root === '' ? { deny: 'no root' } : { value: root }));
   on('ui.log', ($, e) => {
     logs.push(e.text);
@@ -183,4 +196,106 @@ test('a nociceptor that does not start: a log line each try, and it stops', asyn
     expect.stringContaining('nociceptor open failed in /w: '),
     expect.stringContaining('nociceptor open failed in /: '),
   ]);
+});
+
+/**
+`/<command>` from `kind`, the prompt unless said, over an engine that runs it as `RAN`
+*/
+const type = async (
+  $: Engine,
+  command: string,
+  kind: 'bridge' | 'composer' | 'sdk' = 'composer',
+): Promise<unknown> =>
+  $.command.run({
+    args: '',
+    command,
+    origin: { kind },
+    presentation: { columns: COLUMNS, isFullscreen: true },
+  });
+const RAN = { text: 'ran' };
+const refusal = (listed: string, command: string): { text: string } => ({
+  text: `${listed.trim()}\n\nNot yet: this session has errors open, listed above. Ask it to fix them or raise them to you, or type /${command} again: its own are then fixed in the background or raised to you, and the repo's may stay open.`,
+});
+
+test('/clear or /exit over open errors: refused once, then run', async ($, on) => {
+  const { runs } = engine(on, { exitCode: OPEN, stdout: LISTED });
+  // as typed, nothing of it changed
+  on('command.run', (_engine, e) => (e.args === '' ? RAN : { text: e.args }));
+  expect(await type($, 'clear')).toEqual(refusal(LISTED, 'clear'));
+  expect(runs).toEqual([[ARGV, { cwd: '/w', timeoutMs: LIST }]]);
+  expect(await type($, 'clear')).toEqual(RAN);
+  expect(await type($, 'exit')).toEqual(RAN);
+});
+
+test('/exit from the phone over open errors: refused again once another opens', async ($, on) => {
+  const ledger = { exitCode: OPEN, kind: 'other', stdout: LISTED };
+  engine(on, ledger);
+  on('command.run', () => RAN);
+  expect(await type($, 'exit', 'bridge')).toEqual(refusal(LISTED, 'exit'));
+  ledger.stdout = `${LISTED}loop:s1 · b · logged · s · w\n`;
+  expect(await type($, 'exit', 'bridge')).toEqual(refusal(ledger.stdout, 'exit'));
+  expect(await type($, 'exit', 'bridge')).toEqual(RAN);
+});
+
+test('an error fixed, the session stopped, then the same one open again: refused again', async ($, on) => {
+  const ledger = { exitCode: OPEN, stdout: LISTED };
+  engine(on, ledger);
+  on('command.run', () => RAN);
+  expect(await type($, 'clear')).toEqual(refusal(LISTED, 'clear'));
+  Object.assign(ledger, { exitCode: 0, stdout: 'open 0\n' });
+  expect(await stop($, false)).toEqual({});
+  Object.assign(ledger, { exitCode: OPEN, stdout: LISTED });
+  expect(await type($, 'clear')).toEqual(refusal(LISTED, 'clear'));
+  // the same beside damage that stays
+  Object.assign(ledger, { exitCode: DAMAGE, stdout: DAMAGED });
+  expect(await stop($, true)).toEqual({});
+  Object.assign(ledger, { exitCode: OPEN, stdout: LISTED });
+  expect(await type($, 'clear')).toEqual(refusal(LISTED, 'clear'));
+});
+
+test('held, refused, then held again over the same errors: typed again, run', async ($, on) => {
+  engine(on, { exitCode: OPEN, stdout: LISTED });
+  on('command.run', () => RAN);
+  expect(await stop($, false)).toHaveProperty('block');
+  expect(await type($, 'clear')).toEqual(refusal(LISTED, 'clear'));
+  expect(await stop($, false)).toHaveProperty('block');
+  expect(await type($, 'clear')).toEqual(RAN);
+});
+
+test('/clear with none open, damage alone, or a nociceptor that does not start: run', async ($, on) => {
+  const ledger = { exitCode: 0, gone: [''], stdout: 'open 0\n' };
+  engine(on, ledger);
+  on('command.run', () => RAN);
+  expect(await type($, 'clear')).toEqual(RAN);
+  Object.assign(ledger, { exitCode: DAMAGE, stdout: DAMAGED });
+  expect(await type($, 'clear')).toEqual(RAN);
+  ledger.gone.push('/', '/w');
+  expect(await type($, 'clear')).toEqual(RAN);
+});
+
+test('/clear from a root that is gone: asked again from /, and refused', async ($, on) => {
+  engine(on, { exitCode: OPEN, gone: ['/w'], stdout: LISTED });
+  on('command.run', () => RAN);
+  expect(await type($, 'clear')).toEqual(refusal(LISTED, 'clear'));
+});
+
+test('from a --bg session: /exit only detaches, so it runs; /clear is refused', async ($, on) => {
+  engine(on, { exitCode: OPEN, kind: 'bg', stdout: LISTED });
+  on('command.run', (_engine, e) => (e.args === '' ? RAN : { text: e.args }));
+  expect(await type($, 'exit')).toEqual(RAN);
+  expect(await type($, 'clear')).toEqual(refusal(LISTED, 'clear'));
+});
+
+test('/clear when the check fails: run', async ($, on) => {
+  engine(on, { exitCode: OPEN, root: '', stdout: LISTED });
+  on('command.run', () => RAN);
+  expect(await type($, 'clear')).toEqual(RAN);
+});
+
+test("a script's /clear, or the person's other commands: run, nociceptor not asked", async ($, on) => {
+  const { runs } = engine(on, { exitCode: OPEN, stdout: LISTED });
+  on('command.run', () => RAN);
+  expect(await type($, 'clear', 'sdk')).toEqual(RAN);
+  expect(await type($, 'compact')).toEqual(RAN);
+  expect(runs).toEqual([]);
 });

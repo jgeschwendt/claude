@@ -142,13 +142,13 @@
       <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/prompts.ts"><code>prompts.ts</code></a></td>
         <td>every word an agent is given, and the shape of its answer</td></tr>
       <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/round.ts"><code>round.ts</code></a></td>
-        <td>one round: attack, defend, land, make</td></tr>
+        <td>one round: attack, defend, land, make; and what it should cost</td></tr>
       <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/run.ts"><code>run.ts</code></a></td>
         <td>rounds until nothing is open, or their count or the money ends; the fresh challengers</td></tr>
       <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/state.ts"><code>state.ts</code></a></td>
         <td>the options, <code>state.json</code> and <code>report.md</code></td></tr>
       <tr><td><a href="https://github.com/jgeschwendt/claude/blob/main/skills/gigawalk/view.ts"><code>view.ts</code></a></td>
-        <td>what is open as the folder stands, and what a round over it should cost</td></tr>
+        <td>what is open as the folder stands</td></tr>
     </tbody>
   </table>
   </div>
@@ -166,9 +166,12 @@
       inner parts others hold. One that does not, or that touches another, goes up to the maker.</li>
     <li><strong>a red check is bisected</strong> — the batch is halved until only the change that broke it is left out,
       and that one goes up with what the check said.</li>
+    <li><strong>the maker mends once</strong> — when its work leaves a check red, a second one is given that work and what
+      the check said, to mend it or take back only the change that broke it, and rules on each change again. There is no
+      third.</li>
     <li><strong>the checks judge what is committed</strong> — the folder is staged and all else put back before they run,
       and that tree is the commit. What a setup or a check leaves behind is in no patch, nor is a maker's work that a check
-      refused, that Git ignores or that it says it did not make: that is set aside in a <code>red-&lt;n&gt;.diff</code>,
+      refused twice, that Git ignores or that it says it did not make: that is set aside in a <code>red-&lt;n&gt;.diff</code>,
       and its changes stay open.</li>
     <li><strong>closed is two looks</strong> — one that questions each thing that stands, one that writes it from nothing
       and compares. A look is good for a key: the part's text, the lines that use it, and the face of what it uses, a

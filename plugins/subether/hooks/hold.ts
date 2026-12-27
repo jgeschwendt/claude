@@ -1,9 +1,18 @@
 /**
 The hold: a session does not stop while `nociceptor open loop:<session>` says it answers for an error; contract:
 nociceptor's page, `crates/nociceptor/docs/index.html` in gigantic-code/tools. On `classic.Stop`, the one Stop event an
-answer blocks
+answer blocks; and the person's `/clear` or `/exit`, refused once over the same listing
 */
-import type { EngineInterface, Hook, ProcessRunResult } from 'claude-code';
+import {
+  type EngineInterface,
+  type Hook,
+  type ProcessRunResult,
+  atom,
+  read,
+  update,
+} from 'claude-code';
+
+const refused = atom({ key: 'refused', plugin: 'subether' } as const, '');
 
 /**
 `open`'s exit while errors are open; any other but 0 is damage, or a ledger that does not read
@@ -78,19 +87,40 @@ const hold: Hook<'classic.Stop'> = async ($, e, next) => {
   const owner = `loop:${e.session_id}`;
   const ran = rest.preventContinuation ? undefined : await answer($, owner);
   const isOpen = ran?.exitCode === OPEN;
+  if (!isOpen) {
+    // the same error, open again later, refuses again
+    await update($, refused, () => '');
+  }
   if (ran === undefined || ran.exitCode === 0 || (!isOpen && e.stop_hook_active)) {
     return rest;
   }
-  const isDamaged = !isOpen || ran.stdout.startsWith('damaged ');
   // a ledger that does not read lists nothing, and stderr says why; one killed says nothing
   const said = [
     rest.block,
     ran.stdout.trim() || ran.stderr.trim() || `nociceptor exited ${ran.exitCode}, saying nothing`,
     isOpen && toDo(owner, ran.at),
-    isDamaged && TO_TELL,
+    (!isOpen || ran.stdout.startsWith('damaged ')) && TO_TELL,
     AGAIN,
   ];
   return { ...rest, block: said.filter(Boolean).join('\n\n') };
 };
 
-export { hold };
+/**
+The command, refused while an error is open unless it was over this same listing: typed again, it runs. `/exit` from a
+`--bg` session only detaches
+*/
+const leave: Hook<'command.run'> = async ($, e, next) => {
+  if (e.command === 'exit' && (await $.env.get('CLAUDE_CODE_SESSION_KIND')) === 'bg') {
+    return next(e);
+  }
+  const ran = await answer($, `loop:${await $.session.id()}`);
+  if (ran?.exitCode !== OPEN || ran.stdout === (await read($, refused))) {
+    return next(e);
+  }
+  await update($, refused, () => ran.stdout);
+  return {
+    text: `${ran.stdout.trim()}\n\nNot yet: this session has errors open, listed above. Ask it to fix them or raise them to you, or type /${e.command} again: its own are then fixed in the background or raised to you, and the repo's may stay open.`,
+  };
+};
+
+export { hold, leave };

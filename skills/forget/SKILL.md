@@ -16,7 +16,7 @@ Kill only processes this session launched, by their own PIDs. Other sessions run
 Before the erasure, since the close can cut off anything written after it, tell the owner:
 
 - The conversation is about to be erased for good. Most of it goes now and the rest once the session has exited; a macOS notification appears only if that does not finish.
-- What survives is outside this session's files: a memory a consolidate already merged keeps that text in its body, and this reply may still be on his screen or in his terminal's scrollback.
+- What survives is outside this session's files: a memory a consolidate already merged keeps that text in its body, this session's id stays in subether's state folder, every error it had in nociceptor stays there under that id, resolved ones too, one left open is raised to him, one raised before keeps its reason, which can quote up to 500 characters of this session's last words, and this reply may still be on his screen or in his terminal's scrollback.
 
 ## 3. Erase and close
 

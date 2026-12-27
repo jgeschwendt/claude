@@ -44,6 +44,7 @@ type Ground = Disposable & {
   setAside: (name: string, why: string, ignored: readonly string[]) => Promise<string>;
   staged: () => Promise<string>;
   start: string;
+  tidy: () => Promise<void>;
   tracked: () => Promise<Tracked[]>;
 };
 
@@ -243,6 +244,13 @@ const openGround = async (target: string, io: Io): Promise<Ground> => {
     const names = await git(...command);
     return names.split('\0').filter(Boolean);
   };
+  /**
+  the clone as what is staged has it, all else gone but what Git ignores
+  */
+  const tidy = async (): Promise<void> => {
+    await git('checkout', '-q', '--', '.');
+    await git('clean', '-fdq');
+  };
   return {
     /**
     `head`, a commit of an earlier run's when it is not the start, fetched from that run's clone; once it is here whole,
@@ -369,14 +377,14 @@ const openGround = async (target: string, io: Io): Promise<Ground> => {
     staged: async (): Promise<string> => {
       await git('add', '-A', '--', folder);
       const tree = await git('write-tree');
-      await git('checkout', '-q', '--', '.');
-      await git('clean', '-fdq');
+      await tidy();
       return tree.trim();
     },
     start,
     [Symbol.dispose]: (): void => {
       lock.close();
     },
+    tidy,
     tracked: async (): Promise<Tracked[]> => {
       const names = await listed('ls-files', '-sz', '--', folder);
       return Promise.all(

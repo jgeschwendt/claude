@@ -10,14 +10,16 @@ import { inheriting } from './inheriting';
 const REMOVE = 'find "$0" -type d -exec chmod u+rwx {} +; rm -rf "$0"';
 // the variables a test's process keeps: its locale and zone, and bun's own word that it tests
 const KEPT = new Set(['LANG', 'NODE_ENV', 'TZ']);
+// not $TMPDIR, where every program of this Mac leaves files: each bun a test starts reads every directory above its script and its cwd whole ⁅measured 2026-12-27 · Bun 1.5.0, an empty script: 29 ms under a $TMPDIR of 46,156 entries, 8 ms here⁆; $LINE_WALK_SCRATCH in its place
+const SPARSE = '/var/tmp';
 
 /**
 the one directory holding every scratch of the run, this process moved into it
 */
 const cutOff = (): string => {
   const fs = process.getBuiltinModule('node:fs');
-  const { tmpdir } = process.getBuiltinModule('node:os');
-  const run = fs.realpathSync(fs.mkdtempSync(`${tmpdir()}/line-walk-rig-`));
+  const { LINE_WALK_SCRATCH: base = SPARSE } = process.env;
+  const run = fs.realpathSync(fs.mkdtempSync(`${base}/line-walk-rig-`));
   const ready = `${run}/ready`;
   Bun.spawnSync(['/usr/bin/mkfifo', ready]);
   // removed once this process is gone, killed or not: a shell reading its pipe to the end. On its stdout, so whoever reads the run's output to its end finds it gone

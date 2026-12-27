@@ -11,6 +11,8 @@ declare module 'claude-code' {
       opened: boolean;
       /** the session's recalls, oldest first: the seed its first prompt ran, then each pull the agent ran */
       recalls: Recall[];
+      /** the open errors `/clear` or `/exit` was last refused over, as nociceptor listed them, "" until one was and once a stop does not find errors open */
+      refused: string;
       /** the gauge's token trend for its ≈ETA, oldest first */
       samples: Sample[];
       /** planned · chunk 8: the sandman shift the band shows, from `~/.sandman/shifts/current.json`; no atom() yet */

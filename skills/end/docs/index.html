@@ -43,7 +43,7 @@
       <li class="fig-box"><span class="fig-when">② report</span><code>done · parked · needs you</code><span class="fig-does">only what changed since the last report</span><span class="fig-leaves">the last words</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">③ the last call</span><code>session.ts</code><span class="fig-does">proves which process is this session, then starts a detached child and returns</span><span class="fig-leaves">▸ ending &lt;id&gt;</span></li>
       <li class="fig-box"><span class="fig-when">④ the child</span><code>claude rm</code><span class="fig-does">a background job is stopped and taken off the list; an interactive one is interrupted twice, then terminated</span><span class="fig-leaves">the CLI exits</span></li>
-      <li class="fig-box"><span class="fig-when">⑤ the exit</span><code>session.end</code><span class="fig-does"><a href="/plugins/subether/#events">subether</a> hands the transcript to <code>sandman take</code></span><span class="fig-leaves">the archived transcript</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ the exit</span><code>session.end</code><span class="fig-does"><a href="/plugins/subether/#events">subether</a> hands the transcript to <code>sandman take</code> and starts <a href="/plugins/subether/#settle">settle</a>, which sees to errors left open</span><span class="fig-leaves">the archived transcript</span></li>
     </ol>
     <figcaption>One ending, from the ask to the archive. A message from the owner before ③ cancels it.</figcaption>
   </figure>
@@ -76,7 +76,7 @@
       <tr><td><code>1</code></td><td>the session id is not a UUID, or <code>CLAUDE_PID</code> is not a live
         <code>claude</code>, or it is the daemon or its pty host</td><td>type <code>/exit</code>, or
         <code>claude stop &lt;id&gt;</code> for a background job</td></tr>
-      <tr><td><code>2</code></td><td><code>--erase</code> alone: <code>sandman forget</code> failed</td><td>type
+      <tr><td><code>2</code></td><td><code>--erase</code> alone: the mark for settle or <code>sandman forget</code> failed</td><td>type
         <code>/exit</code>, then run <code>sandman forget</code></td></tr>
     </tbody>
   </table>

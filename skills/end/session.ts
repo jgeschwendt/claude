@@ -1,10 +1,10 @@
 #!/usr/bin/env bun
 // session.ts [--erase] — the last call of /end and /forget: close THIS session from a detached child, so the tool call
-// returns before the CLI dies. A background job is removed from the sessions list, which stops it. `--erase` runs
-// `sandman forget` first, and the child, once the CLI is gone, forgets again (an exit regrows the transcript, verified
-// 2026-11-19 on a `claude stop`) and removes what forget leaves. A CLI that outlives 60 s, or a step that fails, is a
-// macOS notification: by then no session is left to say it.
-// Exit 0: armed, the rest is the child's; 1: no safe identity; 2: forget failed. Both close nothing.
+// returns before the CLI dies. A background job is removed from the sessions list, which stops it. `--erase` keeps
+// subether's settle from resuming the session and runs `sandman forget` first, and the child, once the CLI is gone, forgets
+// again (an exit regrows the transcript, verified 2026-11-19 on a `claude stop`) and removes what forget leaves. A CLI
+// that outlives 60 s, or a step that fails, is a macOS notification: by then no session is left to say it.
+// Exit 0: armed, the rest is the child's; 1: no safe identity; 2: the mark or forget failed. Both close nothing.
 import { unknown as anything, parse, record } from 'verax';
 
 const POLL_MS = 300;
@@ -84,11 +84,17 @@ if (
   process.exit(1);
 }
 if (!Bun.argv.includes('--child')) {
-  if (isErase && run('sandman', 'forget', sid) !== 0) {
-    await say(
-      `✻ sandman forget failed, perhaps partway: nothing closed. Type /exit, then run sandman forget ${sid}.`,
-    );
-    process.exit(2);
+  if (isErase) {
+    // first, since the exit starts subether's settle; the record of a resume keeps off another, and counts in its day
+    const settled = Bun.file(`${state}/subether/settled/${sid}`);
+    const hasMarked = async (): Promise<boolean> =>
+      (await settled.exists()) || (await settled.write('erased')) > 0;
+    if (!(await attempt(hasMarked, false)) || run('sandman', 'forget', sid) !== 0) {
+      await say(
+        `✻ the erasure failed, perhaps partway: nothing closed. Type /exit, then run sandman forget ${sid}.`,
+      );
+      process.exit(2);
+    }
   }
   Bun.spawn([process.execPath, import.meta.path, '--child', ...Bun.argv.slice(2)], {
     detached: true,

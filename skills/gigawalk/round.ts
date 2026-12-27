@@ -2,7 +2,7 @@
 // the folders in it; each file's defender rules on what was brought; this script alone writes what is to land and lets
 // the checks judge it; the maker rules on, and makes, what crosses. Each step is kept as it ends, so a round a killed
 // run left goes on where it stood.
-import type { Agents } from './agents';
+import { type Agents, readOf } from './agents';
 import type { Ground, Io } from './clone';
 import {
   type Part,
@@ -14,7 +14,16 @@ import {
   sum,
   twinsOf,
 } from './cut';
-import { type Scene, defendAsk, fileAsk, folderAsk, makerAsk, partsAsk, topAsk } from './prompts';
+import {
+  type Scene,
+  type Upward,
+  defendAsk,
+  fileAsk,
+  folderAsk,
+  makerAsk,
+  partsAsk,
+  topAsk,
+} from './prompts';
 import { type Flight, type Live, type Options, type State, type Store, closeFlight } from './state';
 import { type Target, type View, openIn, unneeded } from './view';
 
@@ -31,13 +40,19 @@ const PACK_LINES = 110;
 const MAKER = 3;
 const FRESH = 1.2;
 const TAIL = 2500;
+// dollars past its prompt that an agent comes to by its answer, and by the reading its tools do, and those the maker does
+// for each open part. All three are fitted, on the high side, to the whole cost of rounds that kept none by kind
+// ⁅measured 2026-12-27 · five rounds over three folders, as in SKILL.md⁆; `kinds` in state.json is there to do better by
+const AN_ANSWER = 0.1;
+const BY_TOOLS = 0.4;
+const MADE_OF_A_PART = 0.03;
 
 /**
 the dollars no round may spend, as fresh challengers may follow it
 */
 const keptOf = ({ end, fresh }: Options): number => (end || fresh ? FRESH : 0);
 
-const sceneOf = ({ store: { state }, view }: Round): Scene => ({
+const sceneOf = ({ store: { state }, view }: Pick<Round, 'store' | 'view'>): Scene => ({
   ...view,
   cases: state.cases,
   needs: state.needs,
@@ -93,6 +108,34 @@ const packsOf = (targets: readonly Target[], parts: View['parts']): Target[][] =
   }
   return packs;
 };
+const packAsk = (scene: Scene, pack: readonly Target[]): ReturnType<typeof partsAsk> => {
+  const held = pack.flatMap(({ id }) => scene.parts.get(id) ?? []);
+  return partsAsk(scene, held, pack[0]?.seen ?? 0);
+};
+/**
+the dollars a round over what is open should come to: each agent it may ask by the prompt it would be given.
+Each file with an open part has a defender, though nothing may be brought against it; the maker goes by those parts
+*/
+const estimate = (round: Pick<Round, 'store' | 'view'>): number => {
+  const scene = sceneOf(round);
+  const { files, folders, parts } = round.view.targets;
+  const open = openIn(parts);
+  const defended = new Set(open.flatMap((part) => part.files));
+  const asks = [
+    ...unneeded(round.view, scene.needs).map((batch) => topAsk(scene, '', batch)),
+    ...packsOf(open, round.view.parts).map((pack) => packAsk(scene, pack)),
+    ...openIn(files).map(({ id, seen }) => fileAsk(scene, id, seen)),
+    ...openIn(folders).map(({ files: held, id: folder, seen }) =>
+      folderAsk(scene, { below: [], files: held, folder, seen, twins: [] }),
+    ),
+    ...defended.values().map((file) => defendAsk(scene, file, [])),
+  ];
+  const agents = sum(
+    asks,
+    (ask) => readOf(ask) + AN_ANSWER + (ask.tools.length > 0 ? BY_TOOLS : 0),
+  );
+  return agents + Math.min(MAKER, open.length * MADE_OF_A_PART);
+};
 /**
 `folders` by their depth, the deepest first
 */
@@ -129,9 +172,7 @@ const hear = (
   }
 };
 const attackPack = async (round: Round, pack: readonly Target[]): Promise<void> => {
-  const { agents, view } = round;
-  const held = pack.flatMap(({ id }) => view.parts.get(id) ?? []);
-  const { answers, faults } = await agents.ask(partsAsk(sceneOf(round), held, pack[0]?.seen ?? 0));
+  const { answers, faults } = await round.agents.ask(packAsk(sceneOf(round), pack));
   for (const target of pack) {
     const own = answers.filter(({ unit }) => unit === target.id);
     const proposals = own.flatMap((answer) => answer.proposals);
@@ -234,21 +275,28 @@ const landingOf = (round: Round): Map<Live, Patch[]> => {
   return landing;
 };
 /**
+the clone's work formatted, then staged as a tree, and what the owner's formatter says when it fails
+*/
+const formed = async ({ ground, options }: Round): Promise<{ tree: string; unformed: string }> => {
+  const unformed = await ground.redsOf(options.format === undefined ? [] : [options.format]);
+  return { tree: await ground.staged(), unformed };
+};
+/**
 the tree of the round's start with `some` in it, and what the checks find red in exactly that
 */
 const judge = async (
-  { ground, options, store, view }: Round,
+  round: Round,
   landing: ReadonlyMap<Live, Patch[]>,
   some: readonly Live[],
 ): Promise<{ red: string; tree: string }> => {
+  const { ground, options, store, view } = round;
   await ground.checkout(store.state.head);
   const writes = [...Map.groupBy(some, ({ file }) => file)].map(async ([file, own]) => {
     const patches = own.flatMap((live) => landing.get(live) ?? []);
     await Bun.write(`${ground.path}/${file}`, patched(view.texts.get(file) ?? '', patches));
   });
   await Promise.all(writes);
-  const unformed = await ground.redsOf(options.format === undefined ? [] : [options.format]);
-  const tree = await ground.staged();
+  const { tree, unformed } = await formed(round);
   return { red: unformed || (await ground.redsOf(options.check)), tree };
 };
 type Landed = { good: readonly Live[]; tree: string };
@@ -286,44 +334,69 @@ const land = async (round: Round): Promise<void> => {
   store.keep();
 };
 
-type Ruled = {
-  // what of its work Git would not take
-  ignored: readonly string[];
-  rulings: readonly { id: string; made: boolean; reason: string }[];
-  up: readonly Live[];
+type Rulings = { id: string; made: boolean; reason: string }[];
+/**
+a try of the maker, its work staged: what of it Git ignores, and why it can be no commit, nothing when it can
+*/
+type Tried = { ignored: string[]; isRed: boolean; rulings: Rulings; tree: string; wrong: string };
+/**
+what the maker is asked, and what Git ignored before it was
+*/
+type Trying = Upward & { known: readonly string[] };
+
+const faultOf = async (
+  { ground, options }: Round,
+  { ignored, rulings, unformed }: Pick<Tried, 'ignored' | 'rulings'> & { unformed: string },
+): Promise<Pick<Tried, 'isRed' | 'wrong'>> => {
+  if (ignored.length > 0) {
+    return { isRed: false, wrong: `wrote what Git ignores, ${ignored.join(', ')}` };
+  }
+  if (rulings.some((each) => each.made)) {
+    const red = unformed || (await ground.redsOf(options.check));
+    return { isRed: red !== '', wrong: red && `left a check red: ${red}` };
+  }
+  const changed = await ground.changed();
+  return { isRed: false, wrong: changed && `says it made nothing, yet changed: ${changed}` };
+};
+const tryUp = async (round: Round, asked: Trying): Promise<Tried> => {
+  const { agents, ground, options, store } = round;
+  const budget = Math.min(MAKER, options.max - store.state.run.spent - keptOf(options));
+  const { rulings } = await agents.ask(makerAsk(sceneOf(round), asked), budget);
+  // before the formatter runs, as what that leaves is not the maker's
+  const ignored = await ground.ignored(asked.known);
+  const { tree, unformed } = await formed(round);
+  return { ignored, rulings, tree, ...(await faultOf(round, { ignored, rulings, unformed })) };
 };
 /**
-the maker's rulings taken in, `made` ones only when its work, staged, can be a commit: why it cannot, or nothing
+one more try, on the tree that `first` left red; when none is to be had, for want of money or an answer, that one stands
 */
-const ruleUp = async (
-  { ground, options }: Round,
-  { ignored, rulings, up }: Ruled,
-): Promise<string> => {
-  const isAny = rulings.some((each) => each.made);
-  const red = isAny ? await ground.redsOf(options.check) : await ground.changed();
-  const why = isAny ? 'left a check red' : 'says it made nothing, yet changed';
-  const wrong =
-    ignored.length > 0 ? `wrote what Git ignores, ${ignored.join(', ')}` : red && `${why}: ${red}`;
-  for (const { id, made: isMade, reason } of rulings) {
-    const each = isMade && wrong !== '' ? undefined : up.find((one) => one.id === id);
-    Object.assign(each ?? {}, { state: isMade ? 'made' : 'held', why: reason });
+const tryAgain = async (round: Round, asked: Trying, first: Tried): Promise<Tried> => {
+  await round.ground.tidy();
+  try {
+    return await tryUp(round, { ...asked, first });
+  } catch (error) {
+    return { ...first, wrong: `${first.wrong}\nand it was not mended: ${String(error)}` };
   }
-  return wrong;
 };
 /**
 the maker's rulings on `up`, with its work committed; work that cannot be is set aside, and its changes stay open
 */
 const make = async (round: Round, up: readonly Live[]): Promise<void> => {
-  const { agents, ground, number, options, store } = round;
-  const before = await ground.ignored();
-  const script = await ground.scriptOf(options.check);
-  const { rulings } = await agents.ask(
-    makerAsk(sceneOf(round), { folder: ground.folder, live: up, script }),
-    Math.min(MAKER, options.max - store.state.run.spent - keptOf(options)),
-  );
-  const ignored = await ground.ignored(before);
-  const tree = await ground.staged();
-  const wrong = await ruleUp(round, { ignored, rulings, up });
+  const { ground, number, options, store } = round;
+  const asked = {
+    folder: ground.folder,
+    known: await ground.ignored(),
+    live: up,
+    script: await ground.scriptOf(options.check),
+  };
+  const first = await tryUp(round, asked);
+  const { ignored, rulings, tree, wrong } = first.isRed
+    ? await tryAgain(round, asked, first)
+    : first;
+  for (const { id, made: isMade, reason } of rulings) {
+    const each = isMade && wrong !== '' ? undefined : up.find((one) => one.id === id);
+    Object.assign(each ?? {}, { state: isMade ? 'made' : 'held', why: reason });
+  }
   if (wrong !== '') {
     throw new Error(await ground.setAside(`red-${number}`, `the maker ${wrong}`, ignored));
   }
@@ -343,6 +416,7 @@ const close = (round: Round): void => {
     files,
     folders,
     held: inState(round, 'held').length,
+    kinds: flight.kinds,
     made: inState(round, 'made').length,
     parts,
     unruled: inState(round, 'up').length,
@@ -362,6 +436,7 @@ const flightOf = ({ run }: State, { files, folders, parts }: View['targets']): F
   files: openIn(files).length,
   folders: openIn(folders).length,
   isLanded: false,
+  kinds: {},
   parts: openIn(parts).length,
 });
 /**
@@ -397,4 +472,4 @@ const walkRound = async (walk: Walk, view: View): Promise<void> => {
   await rule(round);
 };
 
-export { type Walk, keptOf, walkRound };
+export { type Walk, estimate, keptOf, walkRound };

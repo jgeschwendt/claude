@@ -6,7 +6,7 @@ import { agentsOf } from './agents';
 import { type Ground, type Io, type Result, openGround, unused } from './clone';
 import { linesIn, sum } from './cut';
 import { freshAsks, verdictAsk } from './prompts';
-import { type Walk, keptOf, walkRound } from './round';
+import { type Walk, estimate, keptOf, walkRound } from './round';
 import {
   type Options,
   type State,
@@ -17,7 +17,7 @@ import {
   reportOf,
   restart,
 } from './state';
-import { type Target, type View, estimate, openIn, viewOf } from './view';
+import { type Target, type View, openIn, viewOf } from './view';
 
 const SHA = 12;
 const VERDICTS = { fold: 'won', hold: 'held', same: 'same' } as const;
@@ -41,7 +41,7 @@ the cut and what is open in it, no model asked
 const dryOf = async (ground: Ground, store: Store): Promise<string> => {
   const view = await readView(ground, store);
   const { parts, skipped, targets } = view;
-  const dollars = estimate(view, store.state.needs).toFixed(2);
+  const dollars = estimate({ store, view }).toFixed(2);
   return [
     `gigawalk ${ground.folder} · open: ${openOf(targets.parts)} parts, ${openOf(targets.files)} files, ${openOf(targets.folders)} folders · a round about $${dollars}`,
     `skipped ${skipped.length}${skipped.map((each) => `\n  ${each}`).join('')}`,
@@ -105,7 +105,7 @@ rounds until one of the walk's ends
 const walkRounds = async (walk: Walk): Promise<Stop> => {
   const { ground, options, store } = walk;
   const view = await readView(ground, store);
-  const why = endOf(walk, view, estimate(view, store.state.needs) + keptOf(options));
+  const why = endOf(walk, view, estimate({ store, view }) + keptOf(options));
   if (why !== '') {
     return { view, why };
   }

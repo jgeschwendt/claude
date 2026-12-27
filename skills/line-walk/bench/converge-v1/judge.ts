@@ -62,7 +62,7 @@ const shownFirst = (judged: readonly Judged[]): Judged[] => {
 };
 
 const judgeOf =
-  ({ ask, clone, root, step, tree }: Ground) =>
+  ({ ask, git, root, step, tree }: Ground) =>
   async (round: string, { landed, proposals, sha }: Asked): Promise<Judged[]> => {
     const fs = process.getBuiltinModule('node:fs/promises');
     const ids = proposals.map(({ id }) => id).toSorted(byCodeUnit);
@@ -71,8 +71,10 @@ const judgeOf =
         return [];
       }
       const cwd = `${root}/judged`;
-      await clone(tree, sha, cwd);
-      await fs.rm(`${cwd}/.git`, { recursive: true });
+      await fs.rm(cwd, { force: true, recursive: true });
+      // the index to `sha`, then its files alone: no clone made to drop its Git directory
+      git(tree, 'read-tree', sha);
+      git(tree, 'checkout-index', '-a', `--prefix=${cwd}/`);
       const seen = proposals.map(({ end, id, line, paths, proposal, rung, unit, what, why }) =>
         JSON.stringify({ end, id, line, paths, proposal, rung, unit, what, why }),
       );

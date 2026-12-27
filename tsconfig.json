@@ -8,6 +8,13 @@
     "noEmit": true,
     "types": ["bun"]
   },
-  "exclude": ["node_modules", "plugins", "skills/show"],
-  "include": [".mise/tasks", "oxfmt.config.ts", "oxlint.config.ts", "scripts", "skills"]
+  "exclude": ["node_modules", "skills/show"],
+  "include": [
+    ".mise/tasks",
+    "oxfmt.config.ts",
+    "oxlint.config.ts",
+    "plugins/subether/settle",
+    "scripts",
+    "skills"
+  ]
 }

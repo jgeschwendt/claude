@@ -5,7 +5,6 @@ import { loose } from '#loose';
 import type { Ground, Io } from './clone';
 import { type Ask, jsonOf } from './prompts';
 import type { Store } from './state';
-import { reading } from './view';
 
 type Agents = {
   ask: <T>(asked: Ask<T>, budget?: number) => Promise<T>;
@@ -21,6 +20,9 @@ const ANSWER = MOST_OUT * OUT;
 // characters claude adds to a prompt, and dollars a reader with tools may spend past its own
 const ADDED = 7500;
 const TOOLS = 1;
+// dollars a token an agent reads, and the characters of one ⁅measured 2026-12-26 · claude's own cost on four probes⁆
+const READ = 8e-6;
+const CHARS = 3;
 const TAIL = 2500;
 // the exit codes of a command that may not be run, and of one not found
 const BARRED = 126;
@@ -34,6 +36,11 @@ const resultShape = loose('result', {
   total_cost_usd: optional(float()),
 });
 
+/**
+the dollars it takes an agent to read all it is given
+*/
+const readOf = ({ prompt, system }: Pick<Ask<unknown>, 'prompt' | 'system'>): number =>
+  ((prompt.length + system.length + ADDED) / CHARS) * READ;
 /**
 the `claude` command line of one agent, nothing of the owner's setup in it: its prompt goes by stdin
 */
@@ -111,13 +118,20 @@ const agentsOf = (ground: Ground, { keep, max, state }: Purse, { stderr }: Io): 
     freed.resolve(worst);
     freed = Promise.withResolvers<number>();
   };
+  const note = (label: string, cost: number): void => {
+    const { kinds = {} } = run.flight ?? {};
+    const kind = label.replace(/ .*$/u, '');
+    kinds[kind] = (kinds[kind] ?? 0) + cost;
+  };
   const answerOf = async <T>(asked: Ask<T>, worst: number): Promise<T> => {
     await reserve(worst);
     const { code, text, told } = await ground.child(commandOf(asked, worst - ANSWER), asked.prompt);
     const { structured_output: answer, total_cost_usd: cost } = resultOf(text);
     // one that gave up, or was not there to run, with nothing printed never began; any other that does not say its cost is
     // taken to have cost its worst, as (a timeout, a kill) it may have
-    settle(worst, cost ?? (text === '' && UNBEGUN.has(code) ? 0 : worst));
+    const paid = cost ?? (text === '' && UNBEGUN.has(code) ? 0 : worst);
+    settle(worst, paid);
+    note(asked.label, paid);
     if (answer === undefined) {
       throw new Error(`claude exited ${code} with no answer: ${told.slice(-TOLD)}`);
     }
@@ -128,13 +142,12 @@ const agentsOf = (ground: Ground, { keep, max, state }: Purse, { stderr }: Io): 
     one agent's answer, for `budget` dollars at most, or what its prompt and two full answers would come to
     */
     ask: async <T>(asked: Ask<T>, budget?: number): Promise<T> => {
-      const { label, prompt, system, tools } = asked;
-      const read = reading(prompt.length + system.length + ADDED);
-      const worst = budget ?? read + ANSWER + ANSWER + (tools.length > 0 ? TOOLS : 0);
+      const worst =
+        budget ?? readOf(asked) + ANSWER + ANSWER + (asked.tools.length > 0 ? TOOLS : 0);
       try {
         return await answerOf(asked, worst);
       } catch (error) {
-        throw new Error(`${label}: ${String(error)}`, { cause: error });
+        throw new Error(`${asked.label}: ${String(error)}`, { cause: error });
       }
     },
     /**
@@ -164,4 +177,4 @@ const agentsOf = (ground: Ground, { keep, max, state }: Purse, { stderr }: Io): 
   };
 };
 
-export { type Agents, agentsOf };
+export { type Agents, agentsOf, readOf };

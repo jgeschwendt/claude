@@ -3,8 +3,20 @@
 // cover; the render sites on subether's page, the engine's own list; subether's docs/data/hooks.json, the hook graph's data, against the source it describes — every `on(` call
 // in register.tsx (event, matcher, function, file, catch shape), every atom in types/index.d.ts, every read and write a
 // listed atom, every function exported by its file; call.json a well-formed state machine, its owners a fixed set and
-// each write one of its hook's effects; line-walk's page's ladder tables, cell for cell, SKILL.md's. Regexes over the source text; each mismatch is one line, exit 1.
-import { boolean, float, list, nullable, optional, parse, string, unknown } from 'verax';
+// each write one of its hook's effects; line-walk's page's ladder tables, cell for cell, SKILL.md's; kanōn's
+// kanon.json and sources.json, their ids and sources unique, every id they or its page point at there, each question with a core and its families, the two files' counts and works alike. Regexes over the source text; each mismatch is one line, exit 1.
+import {
+  boolean,
+  enums,
+  float,
+  list,
+  nullable,
+  optional,
+  parse,
+  record,
+  string,
+  unknown,
+} from 'verax';
 import { loose } from '#loose';
 
 const HOOKS = 'plugins/subether/hooks';
@@ -242,8 +254,165 @@ const siteErrors =
         `subether's page and the engine's types differ on render sites: ${[...sites.symmetricDifference(drawn)].join(', ')}`,
       ];
 
+/**
+kanōn's corpus: every id, old ones too, is an address on its page (`#id`), so they are one set with the ids the page itself
+has; a core's `not` ends on the id of the structure to use instead; a structure's `works` are its sources' titles, each
+spelt one way in the whole file, and `sources` their count; text.ts asks for a source by its find and place, one in the whole file.
+A family too big to read is split: its parts name it in `under`, one level deep, and hold what it held
+*/
+const coreShape = loose('core', { not: string(), problem: string() });
+const strings = list(string());
+const structureShape = loose('structure', {
+  alsoIn: optional(strings),
+  core: optional(coreShape),
+  family: string(),
+  id: string(),
+  sources: float(),
+  was: optional(strings),
+  works: strings,
+});
+const familyShape = loose('family', {
+  ask: string(),
+  id: string(),
+  question: string(),
+  under: optional(string()),
+});
+const questionShape = loose('question', { covers: string(), id: string(), question: string() });
+const kanonShape = loose('kanon.json', {
+  families: list(familyShape),
+  questions: list(questionShape),
+  structures: list(structureShape),
+});
+const sourceShape = loose('source', {
+  account: string(),
+  author: optional(string()),
+  checked: enums(['opened', 'part', 'read', 'recalled']),
+  date: optional(string()),
+  find: string(),
+  place: string(),
+  work: string(),
+});
+const KANON = 'skills/kanon/docs';
+const FEWEST_FAMILIES = 4;
+const MOST_FAMILIES = 10;
+const MOST_IN_FAMILY = 16;
+const kanon = parse(await Bun.file(`${KANON}/kanon.json`).json(), kanonShape);
+const sourcesOf = parse(await Bun.file(`${KANON}/sources.json`).json(), record(list(sourceShape)));
+const kanonPage = await Bun.file(`${KANON}/index.html`).text();
+/**
+each text that is in `texts` more than once
+*/
+const repeated = (texts: string[]): string[] =>
+  [...Map.groupBy(texts, (each) => each)]
+    .filter(([, { length }]) => length > 1)
+    .map(([text]) => text);
+/**
+the ids the page's own markup gives or links to
+*/
+const inPage = (attribute: string): string[] =>
+  kanonPage
+    .matchAll(new RegExp(` ${attribute}(?<id>[^"$]+)"`, 'gu'))
+    .map(({ groups: { id = '' } = {} }) => id)
+    .toArray();
+const questionIds = new Set(kanon.questions.map(({ id }) => id));
+const splitIds = new Set(kanon.families.flatMap(({ under }) => under ?? []));
+/**
+the families that hold structures: every one that is not split
+*/
+const familyIds = new Set(kanon.families.map(({ id }) => id).filter((id) => !splitIds.has(id)));
+const structureIds = new Set(kanon.structures.flatMap(({ id, was = [] }) => [id, ...was]));
+const addresses = [
+  ...kanon.questions.map(({ id }) => id),
+  ...kanon.families.map(({ id }) => id),
+  ...kanon.structures.flatMap(({ id, was = [] }) => [id, ...was]),
+  ...inPage('id="'),
+];
+const allSources = Object.values(sourcesOf).flat();
+const titles = [...new Set(allSources.map(({ work }) => work))];
+/**
+a title without case, accents, signs or a leading `the`, by which two spellings of it meet
+*/
+const plainly = (title: string): string =>
+  title
+    .normalize('NFD')
+    .toLowerCase()
+    .replace(/^the /u, '')
+    .replaceAll(/[^\p{L}\p{N}]/gu, '');
+const kanonErrors = [
+  ...repeated(addresses).map((id) => `id ${id} repeats`),
+  ...kanon.families
+    .filter(({ question }) => !questionIds.has(question))
+    .map(({ id, question }) => `family ${id}: question ${question} is not listed`),
+  ...kanon.families
+    .filter(
+      ({ question, under }) =>
+        under !== undefined &&
+        kanon.families.every(
+          (family) =>
+            family.id !== under || family.question !== question || family.under !== undefined,
+        ),
+    )
+    .map(({ id, under }) => `family ${id}: ${under ?? ''} is no family of its question's own`),
+  ...[...familyIds]
+    .map((id) => ({ count: kanon.structures.filter(({ family }) => family === id).length, id }))
+    .filter(({ count }) => count === 0 || count > MOST_IN_FAMILY)
+    .map(({ count, id }) => `family ${id} holds ${count} structures, not 1 to ${MOST_IN_FAMILY}`),
+  ...repeated(titles.map((title) => plainly(title))).map(
+    (plain) =>
+      `one work is spelt several ways: ${titles.filter((title) => plainly(title) === plain).join(' | ')}`,
+  ),
+  ...kanon.questions.flatMap(({ id }) => {
+    const count = kanon.families.filter(
+      (family) => family.question === id && family.under === undefined,
+    ).length;
+    return [
+      ...(kanon.structures.some(({ core }) => core?.problem === id)
+        ? []
+        : [`question ${id} has no core`]),
+      ...(count >= FEWEST_FAMILIES && count <= MOST_FAMILIES
+        ? []
+        : [`question ${id} has ${count} families, not ${FEWEST_FAMILIES} to ${MOST_FAMILIES}`]),
+    ];
+  }),
+  ...kanon.structures.flatMap(({ alsoIn = [], core, family, id, sources: count, works }) => {
+    const instead = /[a-z0-9-]+(?=\.?$)/u.exec(core?.not ?? '')?.[0] ?? '';
+    const own = sourcesOf[id] ?? [];
+    const ownWorks = new Set(own.map(({ work }) => work));
+    return [
+      ...[family, ...alsoIn]
+        .filter((each) => !familyIds.has(each))
+        .map((each) => `${id}: family ${each} is not listed, or is split`),
+      ...(core === undefined || questionIds.has(core.problem)
+        ? []
+        : [`${id}: core question ${core.problem} is not listed`]),
+      ...(core === undefined || structureIds.has(instead)
+        ? []
+        : [`${id}: core.not ends on no structure's id: ${instead}`]),
+      ...(own.length === count && count > 0
+        ? []
+        : [`${id}: ${count} sources counted, ${own.length} in sources.json`]),
+      ...(ownWorks.symmetricDifference(new Set(works)).size === 0
+        ? []
+        : [`${id}: its works are not its sources' works`]),
+    ];
+  }),
+  ...Object.keys(sourcesOf)
+    .filter((id) => kanon.structures.every((structure) => structure.id !== id))
+    .map((id) => `sources.json has ${id}, kanon.json does not`),
+  ...repeated(allSources.map(({ find, place }) => `${find} at ${place}`)).map(
+    (each) => `source ${each} repeats`,
+  ),
+  ...allSources
+    .filter(({ account, place, work }) => [account, place, work].includes(''))
+    .map(({ find }) => `source ${find} is without a work, a place or an account`),
+  ...inPage('href="#')
+    .filter((id) => !addresses.includes(id))
+    .map((id) => `the page links #${id}, which is not there`),
+].map((error) => `kanon: ${error}`);
+
 const errors = [
   ...siteErrors,
+  ...kanonErrors,
   ...names
     .filter((name) => !cover.includes(`href="${name}/"`))
     .map((name) => `docs/index.html does not list ${name}/`),

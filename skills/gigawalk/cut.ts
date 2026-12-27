@@ -211,6 +211,29 @@ const link = (parts: readonly Part[]): Map<string, Links> => {
   return links;
 };
 
+type Said = { at: Map<string, number[]>; lines: string[] };
+const saidIn = (part: Part): Said => {
+  const lines = speaking(part.file, part.code).split('\n');
+  const at = new Map<string, number[]>();
+  for (const [index, line] of lines.entries()) {
+    for (const word of wordsOf(line)) {
+      at.set(word, at.get(word) ?? []);
+      at.get(word)?.push(index);
+    }
+  }
+  return { at, lines };
+};
+// a part is asked for its lines by each part it uses, a data file by hundreds: where it says each word is worked out once
+const known = new WeakMap<Part, Said>();
+/**
+the lines of `part` that say one of `names`, in their order
+*/
+const linesNaming = (part: Part, names: ReadonlySet<string>): string[] => {
+  const said = known.get(part) ?? saidIn(part);
+  known.set(part, said);
+  const at = new Set([...names].flatMap((name) => said.at.get(name) ?? []));
+  return [...at].toSorted((left, right) => left - right).map((index) => said.lines[index] ?? '');
+};
 /**
 what `own` meets of each neighbour, all that a look at it is shown of them: the face of what it uses, the lines that
 name it in what uses it
@@ -228,10 +251,7 @@ const meets = (own: Part, { usedBy, uses }: Links = NO_LINKS): { part: Part; tex
     })),
     ...usedBy.map((part) => ({
       part,
-      text: speaking(part.file, part.code)
-        .split('\n')
-        .filter((line) => !wordsOf(line).isDisjointFrom(names))
-        .join('\n'),
+      text: linesNaming(part, names).join('\n'),
     })),
   ];
 };

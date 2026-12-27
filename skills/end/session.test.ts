@@ -205,17 +205,29 @@ macos(
   TIMEOUT_MS,
 );
 
-// A failed forget closes nothing.
+// A failed forget closes nothing; a mark for settle that fails, which comes first, does not even forget.
 macos('a failed erase closes nothing', async () => {
   const home = await rig();
   const cli = Bun.spawn(['sleep', '60']);
+  const [unmarked] = end({
+    argv: ['--erase'],
+    cli,
+    extra: { XDG_STATE_HOME: '/dev/null' },
+    home,
+    sid: KEEP,
+  });
   const [code] = end({ argv: ['--erase'], cli, extra: { RC: '1' }, home, sid: FG });
   await Bun.sleep(QUIET_MS);
-  expect([code, state(cli), await calls(home)]).toEqual([2, 'running', [`sandman forget ${FG}`]]);
+  expect([unmarked, code, state(cli), await calls(home)]).toEqual([
+    2,
+    2,
+    'running',
+    [`sandman forget ${FG}`],
+  ]);
   cli.kill();
 });
 
-// Both erase paths forget before and after the exit and remove exactly their own survivors: a background job is removed from the list, an interactive CLI interrupted; KEEP's files and lines, a line merely naming an erased sid and an unparsable one stay.
+// Both erase paths forget before and after the exit and remove exactly their own survivors, all but the mark for settle: a background job is removed from the list, an interactive CLI interrupted; KEEP's files and lines, a line merely naming an erased sid and an unparsable one stay.
 macos(
   'erases a background and an interactive session, nothing else',
   async () => {
@@ -229,12 +241,14 @@ macos(
     const logs = ['2026-11-18', '2026-11-19'].map(
       (day) => `.local/state/subether/tools/${day}.jsonl`,
     );
+    const marks = [BG, FG].map((sid) => `.local/state/subether/settled/${sid}`);
     await Promise.all([
       ...[BG, FG, KEEP]
         .flatMap((sid) => files(sid))
         .map(async (path) => Bun.write(`${home}/${path}`, '')),
       Bun.write(`${home}/.claude/history.jsonl`, shared('sessionId')),
       ...logs.map(async (path) => Bun.write(`${home}/${path}`, shared('session'))),
+      ...marks.slice(0, 1).map(async (path) => Bun.write(`${home}/${path}`, 'resumed')),
     ]);
     const lock = fs.openSync(`${home}/.claude`, 'r');
     Bun.spawnSync(['lockf', '-t', '0', '3'], { stdio: ['ignore', 'ignore', 'inherit', lock] });
@@ -262,6 +276,9 @@ macos(
     await Promise.all([finished(home, fg), finished(home, bg)]);
     const found = await Bun.$`cd ${home} && find .claude tmp .local -type f`.text();
     const texts = await readShared();
+    // what keeps settle from resuming them stays, one it had resumed as it was
+    const marked = await Promise.all(marks.map(async (path) => read(`${home}/${path}`)));
+    expect(marked).toEqual(['resumed', 'erased']);
     expect([runs, state(fg), await calls(home), sorted(found.trim().split('\n')), texts]).toEqual([
       [
         [0, `▸ erasing ${BG}; the rest goes once it has exited\n`],
@@ -269,7 +286,7 @@ macos(
       ],
       'SIGINT',
       want,
-      sorted([...files(KEEP), '.claude/history.jsonl', ...logs]),
+      sorted([...files(KEEP), '.claude/history.jsonl', ...logs, ...marks]),
       [kept('sessionId'), kept('session'), kept('session')].map((lines) => lines.join('\n')),
     ]);
   },

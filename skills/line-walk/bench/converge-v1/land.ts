@@ -50,14 +50,13 @@ const toldOf = (
   { weight, why: judge }: Judged['ruling'],
 ): string => JSON.stringify({ change, end, judge, line, paths, unit, weight, what, why });
 /**
-all the clone holds, kept as a Git tree, and the clone put back to one
+all the clone holds, kept as a Git tree, and the clone and its index put back to one, whatever is there
 */
 const keep = ({ git, tree }: Ground): string => {
   git(tree, 'add', '-A');
   return git(tree, 'write-tree');
 };
 const putBack = ({ git, tree }: Ground, kept: string): void => {
-  git(tree, 'add', '-A');
   git(tree, 'read-tree', '--reset', '-u', kept);
   git(tree, 'clean', '-ffdqx');
 };
@@ -68,7 +67,8 @@ const editing =
   (ground: Ground, gate: readonly string[]) =>
   async (name: string, change: string, reasons: readonly string[] = []): Promise<void> => {
     const { ask, root, tree } = ground;
-    const had = keep(ground);
+    // a first lander starts on the commit itself
+    const had = reasons.length > 0 ? keep(ground) : 'HEAD';
     const red = `\nIt is in the tree already, and the check is red (${reasons.join('; ')}): search ${root}/check, a file for each part of the check and one with .err for its stderr, then mend it.\n`;
     await ask(name, {
       cwd: tree,
@@ -97,7 +97,9 @@ const landerOf = (
   each file changed in the real repository, each record of its ledger, with size and time, and its head: what a lander that left its clone would move. Another session may move them too, so a difference is told for a person to read, never ends the run
   */
   const stamps = async (): Promise<Stamps> => {
-    const ledger = `${git(repository, 'rev-parse', '--absolute-git-dir')}/line-walk/units`;
+    const named = git(repository, 'rev-parse', '--absolute-git-dir', 'HEAD');
+    const [at, head = ''] = named.split('\n', 2);
+    const ledger = `${at}/line-walk/units`;
     const status = git(repository, 'status', '--porcelain', '-z', '--no-renames', '-uall');
     const changed = status.split('\0').filter(Boolean);
     const records = fs.existsSync(ledger) ? await filesIn(ledger, '*') : [];
@@ -106,28 +108,33 @@ const landerOf = (
       ...records.map((name) => `${ledger}/${name}`),
     ];
     const stamped = files.map((file): [string, string] => {
-      const at = fs.statSync(file, { throwIfNoEntry: false });
-      return [file, `${at?.size} ${at?.mtimeMs}`];
+      const stat = fs.statSync(file, { throwIfNoEntry: false });
+      return [file, `${stat?.size} ${stat?.mtimeMs}`];
     });
-    return new Map([['HEAD', git(repository, 'rev-parse', 'HEAD')], ...stamped]);
+    return new Map([['HEAD', head], ...stamped]);
   };
   /**
-  the files the clone holds changed, of those `paths` name when given
+  the files the clone's index holds changed, of those `paths` name when given
   */
-  const editedIn = (...paths: readonly string[]): string => {
+  const editedIn = (...paths: readonly string[]): string =>
+    git(tree, 'diff', '--cached', '--name-only', '--', ...paths);
+  /**
+  whether anything of a landing is left once it is formatted, which may undo all of it; what is goes in the index
+  */
+  const isLeft = (): boolean => {
     git(tree, 'add', '-A');
-    return git(tree, 'diff', '--cached', '--name-only', '--', ...paths);
+    return editedIn() !== '';
   };
   /**
   one lander's edits, formatted and checked, and another's on top with the check's output while they are to blame for a red one (check.ts); one that changes nothing ends it, and so does one that changes what the check is made of, before any of that is run. The edits are a step of their own: a run paused at the check pays for none of them again
   */
   const attempt = async (
     name: string,
-    change: string,
+    accepted: Accepted,
     { left, reasons } = FIRST,
   ): Promise<Landing['outcome']> => {
     const edits = await step(`edits/${name}-${left}`, string(), async () => {
-      await edit(name, change, reasons);
+      await edit(name, toldOf(accepted.proposal, accepted.ruling), reasons);
       return keep(ground);
     });
     putBack(ground, edits);
@@ -137,28 +144,30 @@ const landerOf = (
     if (editedIn() === '') {
       return left === TRIES ? 'nothing' : 'unlandable';
     }
-    const reds = await planter.blame(git(tree, 'rev-parse', 'HEAD'));
+    const reds = await planter.blame(accepted.head);
     if (reds.length === 0) {
-      // the formatter may have undone all of it
-      return editedIn() === '' ? 'nothing' : 'landed';
+      return isLeft() ? 'landed' : 'nothing';
     }
-    return left === 1 ? 'unlandable' : attempt(name, change, { left: left - 1, reasons: reds });
+    return left === 1 ? 'unlandable' : attempt(name, accepted, { left: left - 1, reasons: reds });
   };
   /**
   the proposal landed on `head` alone, as a commit with the last one's message, or not at all
   */
-  return async (name, { head, proposal, ruling }) =>
+  return async (name, accepted) =>
     step(name, landingShape, async () => {
+      const { head, proposal } = accepted;
       await restore(head);
       const before = await stamps();
-      const outcome = await attempt(name, toldOf(proposal, ruling));
-      if (outcome === 'landed') {
+      const outcome = await attempt(name, accepted);
+      const isIn = outcome === 'landed';
+      if (isIn) {
         git(tree, 'commit', '-q', '-C', 'HEAD');
       }
-      const diffed = (how: string): string => git(tree, 'diff', how, head, 'HEAD');
+      // what did not land moved no head
+      const diffed = (how: string): string => (isIn ? git(tree, 'diff', how, head, 'HEAD') : '');
       const lines = diffed('--shortstat').match(/\d+(?= (?:del|ins))/gu);
       return {
-        head: git(tree, 'rev-parse', 'HEAD'),
+        head: isIn ? git(tree, 'rev-parse', 'HEAD') : head,
         id: proposal.id,
         lines: sum((lines ?? []).map(Number)),
         lost: lostIn(diffed('--unified=0')),

@@ -25,11 +25,12 @@ const QUIET: Mac = {
     await Promise.resolve();
   },
 };
-// red while the tree holds RED, and whatever it holds, for another reason each time, on each `r` of $HOME/noise, a letter a check
+// red while the tree holds RED, and whatever it holds, for another reason each time, on each `r` of $HOME/noise, a letter a check; it leaves RED in the control (check.ts), a tracked file and a new one, so one not put back is red
 const CHECK = `n=$(cat "$HOME/noise" 2>/dev/null)
 printf %s "\${n#?}" >"$HOME/noise"
 case "$n" in r*) echo "(fail) noise \${#n} [5001.17ms]"; exit 1 ;; esac
-[ -e modules/pass ] || ! grep -rq RED src
+[ -e modules/pass ] || ! grep -rq RED src || exit 1
+case $PWD in */control) echo RED >src/left.ts; echo RED >>src/alpha.ts ;; esac
 `;
 // reads BAD where its plant is and `good` where it was mended
 const PROOFS = `const [tree, id] = Bun.argv.slice(2);
@@ -57,7 +58,7 @@ type Hooks = {
 
 const git = (root: string, ...words: readonly string[]): string => {
   const identity = ['-c', 'user.name=t', '-c', 'user.email=t@example.invalid'];
-  const done = Bun.spawnSync(['git', '-C', `${root}/repo`, ...identity, ...words]);
+  const done = Bun.spawnSync([`${GIT_BIN}/git`, '-C', `${root}/repo`, ...identity, ...words]);
   expect(done.exitCode).toBe(0);
   return done.stdout.toString();
 };

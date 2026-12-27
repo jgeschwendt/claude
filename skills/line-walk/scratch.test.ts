@@ -13,7 +13,7 @@ test('a suite whose files fail as they load leaves no scratch behind it', async 
   await Bun.write(`${root}/tmp/kept`, '');
   // each file cut off by itself, as under --parallel, but in one process, so the shells hold the output read here
   const suite = Bun.spawn([process.execPath, 'test', '--isolate', '--cwd', root], {
-    env: { PATH: '/usr/bin:/bin', TMPDIR: `${root}/tmp` },
+    env: { LINE_WALK_SCRATCH: `${root}/tmp`, PATH: '/usr/bin:/bin' },
     stderr: 'pipe',
     stdout: 'pipe',
   });

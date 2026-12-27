@@ -25,6 +25,16 @@ const engine = (
   const [ends, logs]: [SessionEndInput[], string[]] = [[], []];
   const runs: { argv: readonly string[]; stdin?: string; timeoutMs?: number }[] = [];
   mock.env(on, { HOME: '/home/test' });
+  // settle's start, beside the take, is not this test's
+  on('process.run', { argv: ['/bin/sh'] }, () => ({
+    value: {
+      exitCode: 0,
+      isStderrTruncated: false,
+      isStdoutTruncated: false,
+      stderr: '',
+      stdout: '',
+    },
+  }));
   on('process.run', ($, e) => {
     runs.push({ argv: e.argv, stdin: e.init?.stdin, timeoutMs: e.init?.timeoutMs });
     const ran = { exitCode, isStderrTruncated: false, isStdoutTruncated: false, stdout: '' };

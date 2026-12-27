@@ -43,6 +43,9 @@ const findingsOf = async (unit: string): Promise<unknown[]> => {
     }));
 };
 const judge = async (prompt: string): Promise<void> => {
+  if ((await fs.exists('.git')) || !(await fs.exists('src/alpha.ts'))) {
+    throw new Error('a judge is to have the tree, and no Git directory');
+  }
   await fs.appendFile(`${home}/judged`, prompt);
   const seen = prompt
     .matchAll(

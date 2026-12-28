@@ -1,0 +1,253 @@
+{
+ "potters-warning": [
+  {
+   "find": "flat-warning-still-escaped",
+   "work": "Jonah",
+   "place": "Jonah 3:4-10",
+   "account": "Jonah cries that in forty days Nineveh will be overthrown. The people fast, and the king orders all to turn from their evil way, for who knows whether God will relent. God sees that they turned and does not do it.",
+   "quote": "God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it.",
+   "source": "https://ebible.org/eng-web/JON03.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-phrase-for-one-slot": [
+  {
+   "find": "going-down-step-by-step",
+   "work": "Jonah",
+   "place": "Jonah 1:3-5",
+   "account": "Jonah goes down to Joppa, goes down into the ship, and has gone down into its innermost parts, where he sleeps through the storm.",
+   "quote": "But Jonah had gone down into the innermost parts of the ship and he was laying down, and was fast asleep.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "going-down-step-by-step",
+   "work": "Jonah",
+   "place": "Jonah 2:6",
+   "account": "In his prayer Jonah says that he went down to the bottoms of the mountains. There the movement turns: Yahweh has brought his life up from the pit.",
+   "quote": "I went down to the bottoms of the mountains. The earth barred me in forever; yet you have brought my life up from the pit, Yahweh my God.",
+   "source": "https://ebible.org/eng-web/JON02.htm",
+   "checked": "opened"
+  }
+ ],
+ "guilt-stops-at-the-doer": [
+  {
+   "find": "count-those-who-cannot-be-blamed",
+   "work": "Jonah",
+   "place": "Jonah 4:10-11",
+   "account": "Jonah is angry that Nineveh is spared. Yahweh says that Jonah was concerned for a vine he did not grow. Should he himself not be concerned for Nineveh, with more than a hundred and twenty thousand persons who cannot tell their right hand from their left, and many animals? The book ends on the question.",
+   "quote": "more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand, and also many animals",
+   "source": "https://ebible.org/eng-web/JON04.htm",
+   "scholar": "Whether these are children or the whole people is disputed (from memory, not checked). That they are counted as without blame is a reader’s inference.",
+   "checked": "opened"
+  }
+ ],
+ "company-of-single-skills": [
+  {
+   "find": "each-helper-made-for-one-step",
+   "work": "Jonah",
+   "place": "Jonah 1:17",
+   "account": "Yahweh prepares a huge fish to swallow Jonah, who is in it three days and three nights. When he has prayed, Yahweh speaks to it and it puts him on land (2:10).",
+   "quote": "Yahweh prepared a huge fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-helper-made-for-one-step",
+   "work": "Jonah",
+   "place": "Jonah 4:6-8",
+   "account": "God prepares a vine to shade Jonah, then a worm that makes it wither the next day at dawn, then a hot east wind when the sun has risen.",
+   "quote": "But God prepared a worm at dawn the next day, and it chewed on the vine so that it withered.",
+   "source": "https://ebible.org/eng-web/JON04.htm",
+   "checked": "opened"
+  }
+ ],
+ "check-the-news-before-you-strike": [
+  {
+   "find": "chance-points-questions-follow",
+   "work": "Jonah",
+   "place": "Jonah 1:7-10",
+   "account": "The mariners cast lots to know who is responsible, and the lot falls on Jonah. They ask his work, country and people. He answers that he fears Yahweh, who made the sea, and they ask what he has done.",
+   "quote": "So they cast lots, and the lot fell on Jonah. Then they asked him, “Tell us, please, for whose cause this evil is on us.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-part-named-in-figures-before-asking": [
+  {
+   "find": "ruler-does-it-before-ordering-it",
+   "work": "Jonah",
+   "place": "Jonah 3:6-7",
+   "account": "The king rises from his throne, takes off his robe, puts on sackcloth and sits in ashes. Then he makes his proclamation through Nineveh.",
+   "quote": "he arose from his throne, took off his royal robe, covered himself with sackcloth, and sat in ashes.",
+   "source": "https://ebible.org/eng-web/JON03.htm",
+   "checked": "opened"
+  }
+ ],
+ "custom-first-and-then-the-rule": [
+  {
+   "find": "people-first-decree-after",
+   "work": "Jonah",
+   "place": "Jonah 3:5-8",
+   "account": "The people of Nineveh believe and proclaim a fast, from the greatest to the least. Then the news reaches the king. His decree adds animals to the fast and tells everyone to turn from violence.",
+   "quote": "they proclaimed a fast and put on sackcloth, from their greatest even to their least. The news reached the king of Nineveh, and he arose from his throne",
+   "source": "https://ebible.org/eng-web/JON03.htm",
+   "checked": "opened"
+  }
+ ],
+ "proposed-with-an-open-perhaps": [
+  {
+   "find": "act-on-maybe",
+   "work": "Jonah",
+   "place": "Jonah 3:7-9",
+   "account": "The king of Nineveh orders fasting, sackcloth and a turn from violence. His reason is a question: who knows whether God will not relent, so that they might not perish.",
+   "quote": "Who knows whether God will not turn and relent, and turn away from his fierce anger, so that we might not perish?",
+   "source": "https://ebible.org/eng-web/JON03.htm",
+   "checked": "opened"
+  }
+ ],
+ "thanks-given-before-the-result": [
+  {
+   "find": "thanks-from-inside",
+   "work": "Jonah",
+   "place": "Jonah 2:1-10",
+   "account": "From the fish’s belly Jonah says that he called and Yahweh answered. He tells of the waters and the deep, says that his life has been brought up, and vows sacrifice. Then Yahweh speaks to the fish and it puts him on dry land.",
+   "quote": "But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to Yahweh.",
+   "source": "https://ebible.org/eng-web/JON02.htm",
+   "scholar": "Many scholars take the prayer to be an older thanksgiving psalm set into the story (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "others-keep-a-harder-rule": [
+  {
+   "find": "outsider-shows-up-the-insider",
+   "work": "Jonah",
+   "place": "Jonah 1:5-16",
+   "account": "The foreign sailors pray, try to spare Jonah’s life, and end by fearing Yahweh, sacrificing and making vows. Jonah, who says he fears Yahweh, is running from him.",
+   "quote": "Then the men feared Yahweh exceedingly; and they offered a sacrifice to Yahweh and made vows.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "scholar": "That the story means a contrast is a reader’s inference.",
+   "checked": "opened"
+  }
+ ],
+ "forecaster-does-not-score-himself": [
+  {
+   "find": "forecaster-sits-down-to-watch",
+   "work": "Jonah",
+   "place": "Jonah 4:5",
+   "account": "Jonah goes out of the city, makes a booth on its east side and sits in the shade until he might see what will become of the city.",
+   "quote": "there made himself a booth and sat under it in the shade, until he might see what would become of the city.",
+   "source": "https://ebible.org/eng-web/JON04.htm",
+   "scholar": "That Jonah hopes for the overthrow is a reader’s inference; the text says he was angry that it did not come.",
+   "checked": "opened"
+  }
+ ],
+ "guilty-party-names-the-remedy": [
+  {
+   "find": "guilty-party-names-the-remedy",
+   "work": "Jonah",
+   "place": "Jonah 1:11-12",
+   "account": "The sea grows more stormy, and the men ask Jonah what they shall do to him so that it will be calm. He tells them to throw him in, for he knows the storm is because of him.",
+   "quote": "Take me up, and throw me into the sea. Then the sea will be calm for you; for I know that because of me this great storm is on you.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  }
+ ],
+ "he-feared-that-it-would-work": [
+  {
+   "find": "objection-told-after-the-work",
+   "work": "Jonah",
+   "place": "Jonah 4:1-3",
+   "account": "Nineveh is spared and Jonah is angry. He says that this is what he said in his own country and why he fled: he knew that God is gracious and relents of doing harm. He asks to die.",
+   "quote": "Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm.",
+   "source": "https://ebible.org/eng-web/JON04.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-more-mild-try-after-the-yes": [
+  {
+   "find": "spend-every-milder-step-first",
+   "work": "Jonah",
+   "place": "Jonah 1:12-16",
+   "account": "Jonah tells the men to throw him into the sea. Nevertheless they row hard for land, but the sea grows stormier. They beg Yahweh not to lay innocent blood on them, throw Jonah in, and the sea stops raging.",
+   "quote": "Nevertheless the men rowed hard to get them back to the land; but they could not, for the sea grew more and more stormy against them.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  }
+ ],
+ "doubt-said-aloud-before-the-act": [
+  {
+   "find": "plea-before-an-uncertain-act",
+   "work": "Jonah",
+   "place": "Jonah 1:14-15",
+   "account": "The men cry to Yahweh not to let them die for this man’s life nor to lay innocent blood on them, since he has done as it pleased him. Then they throw Jonah into the sea.",
+   "quote": "don’t let us die for this man’s life, and don’t lay on us innocent blood; for you, Yahweh, have done as it pleased you.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  }
+ ],
+ "find-the-one-who-is-asleep": [
+  {
+   "find": "wake-the-one-not-helping",
+   "work": "Jonah",
+   "place": "Jonah 1:5-6",
+   "account": "The mariners each cry to their own god and lighten the ship. The ship master finds Jonah asleep below and tells him to arise and call on his God, for maybe that God will notice them.",
+   "quote": "What do you mean, sleeper? Arise, call on your God! Maybe your God will notice us, so that we won’t perish.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-order-given-again": [
+  {
+   "find": "same-order-given-again",
+   "work": "Jonah",
+   "place": "Jonah 1:1-3",
+   "account": "Yahweh’s word tells Jonah to arise, go to Nineveh and preach against it. Jonah rises up to flee to Tarshish instead, pays his fare and boards a ship.",
+   "quote": "But Jonah rose up to flee to Tarshish from the presence of Yahweh.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-order-given-again",
+   "work": "Jonah",
+   "place": "Jonah 3:1-3",
+   "account": "After the fish has put him on land, the word comes to Jonah a second time: arise, go to Nineveh. This time he goes, according to the word.",
+   "quote": "Yahweh’s word came to Jonah the second time, saying, “Arise, go to Nineveh, that great city, and preach to it the message that I give you.”",
+   "source": "https://ebible.org/eng-web/JON03.htm",
+   "checked": "opened"
+  }
+ ],
+ "load-over-board-to-save-the-ship": [
+  {
+   "find": "throw-off-the-load-to-save-the-ship",
+   "work": "Jonah",
+   "place": "Jonah 1:4-5",
+   "account": "The ship is likely to break up in the storm. The mariners cry each to his god and throw the cargo into the sea to lighten it. The storm still grows afterwards (1:11) and stops only when Jonah is thrown in (1:15).",
+   "quote": "They threw the cargo that was in the ship into the sea to lighten the ship.",
+   "source": "https://ebible.org/eng-web/JON01.htm",
+   "checked": "opened"
+  }
+ ],
+ "hard-judge-is-given-a-small-loss": [
+  {
+   "find": "critic-given-a-small-loss",
+   "work": "Jonah",
+   "place": "Jonah 4:6-11",
+   "account": "God makes a vine grow over Jonah and then has it killed, and Jonah wants to die. Yahweh says that Jonah cares for a vine he did not labor for. Should he himself not care for a city of more than a hundred and twenty thousand, and many animals?",
+   "quote": "You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night and perished in a night.",
+   "source": "https://ebible.org/eng-web/JON04.htm",
+   "checked": "opened"
+  }
+ ],
+ "ends-by-handing-the-reader-a-question": [
+  {
+   "find": "ends-on-a-question",
+   "work": "Jonah",
+   "place": "Jonah 4:10-11",
+   "account": "Yahweh asks Jonah whether he should not be concerned for Nineveh and its people and animals. The book ends there; what Jonah says or does is not told.",
+   "quote": "Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand, and also many animals?",
+   "source": "https://ebible.org/eng-web/JON04.htm",
+   "checked": "opened"
+  }
+ ]
+}

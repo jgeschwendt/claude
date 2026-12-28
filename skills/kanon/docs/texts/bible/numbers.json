@@ -1,0 +1,3579 @@
+{
+ "penalty-is-the-fault": [
+  {
+   "find": "demand-met-until-it-sickens",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:18-20, 31-34",
+   "account": "The people wept for meat. They are told that they will eat it a whole month, until it comes out at their nostrils and is loathsome. Quails fall all around the camp, everyone gathers at least ten homers, and while the meat is still between their teeth a great plague strikes.",
+   "quote": "but a whole month, until it comes out at your nostrils, and it is loathsome to you; because you have rejected Yahweh who is among you,",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "checked": "opened"
+  }
+ ],
+ "wait-as-long-as-you-delayed": [
+  {
+   "find": "day-of-fault-year-of-penalty",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:33-34",
+   "account": "The scouts were forty days in the land. For every day a year is set, so the people bear their iniquities forty years.",
+   "quote": "After the number of the days in which you spied out the land, even forty days, for every day a year, you will bear your iniquities, even forty years,",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  }
+ ],
+ "leaves-in-the-draught": [
+  {
+   "find": "dated-entries-out-of-order",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:1",
+   "account": "The count is ordered on the first day of the second month of the second year.",
+   "quote": "on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "dated-entries-out-of-order",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:1",
+   "account": "The Passover order comes eight chapters later and is dated to the first month of that same year.",
+   "quote": "in the first month of the second year after they had come out of the land of Egypt, saying,",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
+   "scholar": "That the book groups by subject and not by time is a reader's inference from the dates.",
+   "checked": "opened"
+  },
+  {
+   "find": "dated-entries-out-of-order",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:11",
+   "account": "The march is dated to the twentieth day of the second month.",
+   "quote": "In the second year, in the second month, on the twentieth day of the month, the cloud was taken up from over the tabernacle of the covenant.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "checked": "opened"
+  }
+ ],
+ "table-of-counts": [
+  {
+   "find": "totals-beside-the-parts",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:21-46 and 2:3-32; Numbers 3:22-39; Ezra 2:3-64 and Nehemiah 7:8-66 (with Ezra, Nehemiah)",
+   "account": "A census gives each group's count, then the sum; the camp list repeats the counts under new subtotals and lands on the same 603,550. Where a figure was damaged in copying, the sum exposes it: three Levite clans add to 22,300 but the text says 22,000. Ezra and Nehemiah hold one list twice with the same total, 42,360, yet their parts add to 29,818 and 31,089.",
+   "take": "Store the count and the total with the list, and where it matters store the list twice under different groupings. Never quietly correct a sum that disagrees: the mismatch is the only sign that something was lost. Re-add on every read.",
+   "quote": "all the males from a month old and upward, were twenty-two thousand",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "scholar": "The sums here were added from the English text. That the Levite gap is a lost letter in one Hebrew number is a common proposal, not proven (recalled).",
+   "checked": "opened",
+   "also": [
+    "Matthew 1:2-17, three groups stated as fourteen; counting the names in verses 12-16 after Jechoniah gives thirteen"
+   ]
+  }
+ ],
+ "hand-in-the-mouth": [
+  {
+   "find": "oath-staked-on-the-speakers-own-life",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:21-23, 28, 35",
+   "account": "Yahweh says \"as I live\" before he bars the people from the land, and again before he tells them how. He ends with \"I have spoken\".",
+   "quote": "As I live, says Yahweh, surely as you have spoken in my ears, so I will do to you.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "scholar": "That there is no higher one to swear by is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "jethro-judges": [
+  {
+   "find": "complaint-carried-to-the-tent",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:2-8",
+   "account": "The people quarrel with Moses over water. Moses and Aaron leave the assembly, go to the door of the Tent and fall on their faces. Yahweh appears and tells Moses what to do.",
+   "quote": "Moses and Aaron went from the presence of the assembly to the door of the Tent of Meeting, and fell on their faces.",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "complaint-carried-to-the-tent",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:5-7",
+   "account": "The daughters of Zelophehad ask for land. Moses brings their cause before Yahweh, who gives the ruling.",
+   "quote": "Moses brought their cause before Yahweh.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened"
+  }
+ ],
+ "spec-repeated-as-commanded": [
+  {
+   "find": "done-as-commanded",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:54",
+   "account": "After the orders on the count and the camp, the text says the people did according to all that was commanded.",
+   "quote": "According to all that Yahweh commanded Moses, so they did.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "done-as-commanded",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 2:34",
+   "account": "The camp order ends with the statement that they camped and set out as commanded.",
+   "quote": "According to all that Yahweh commanded Moses, so they encamped by their standards, and so they set out,",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "done-as-commanded",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:49",
+   "account": "The count of the serving Levites ends by saying each was counted according to his service and burden, as commanded.",
+   "quote": "Thus they were counted by him, as Yahweh commanded Moses.",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "done-as-commanded",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:20-22",
+   "account": "The setting apart of the Levites is ordered, then told again briefly as done, and then they go in to serve.",
+   "quote": "as Yahweh had commanded Moses concerning the Levites, so they did to them.",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "done-as-commanded",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:5",
+   "account": "The Passover is commanded and then recorded as kept, on its day and in its way.",
+   "quote": "According to all that Yahweh commanded Moses, so the children of Israel did.",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
+   "checked": "opened"
+  }
+ ],
+ "camp-around-the-centre": [
+  {
+   "find": "camp-around-the-centre",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:52-53; 2:1-34",
+   "account": "Twelve tribes camp in four blocks of three, one block to each side, each by its own flag. The tent stands in the middle at a distance, with a guard ring of Levites between. When they march, each keeps the place it camped in, so the resting plan and the moving plan are one.",
+   "quote": "As they encamp, so shall they set out, every man in his place, by their standards.",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "keepers-camp-between",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 2:2",
+   "account": "The tribes are to camp around the Tent of Meeting, but at a distance from it.",
+   "quote": "They shall encamp around the Tent of Meeting at a distance from it.",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "keepers-camp-between",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:23, 29, 35, 38",
+   "account": "Gershon camps on the west, Kohath on the south, Merari on the north. Moses, Aaron and his sons camp on the east, in front of the tent.",
+   "quote": "Those who encamp before the tabernacle eastward, in front of the Tent of Meeting toward the sunrise, shall be Moses, with Aaron and his sons,",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "keepers-camp-between",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:19",
+   "account": "The Levites are given to do the people's service in the tent and to make atonement for them, so that no plague comes when the people come near the sanctuary.",
+   "quote": "so that there will be no plague among the children of Israel when the children of Israel come near to the sanctuary.",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "place-in-camp-is-place-in-march",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 2:3-34",
+   "account": "Judah's camp lies east and sets out first, Reuben south and second, Ephraim west and third, Dan north and last. The Tent of Meeting travels in the middle of the camps.",
+   "quote": "As they encamp, so shall they set out, every man in his place, by their standards.",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "place-in-camp-is-place-in-march",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:13-28",
+   "account": "The first march goes by that order: Judah, Reuben, Ephraim, Dan. Dan is called the rear guard of all the camps.",
+   "quote": "The standard of the camp of the children of Dan, which was the rear guard of all the camps, set forward according to their armies.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "scholar": "In 2.17 the tent travels in the middle of the camps. Here its frame and curtains leave after Judah, and only the holy things go in the middle, after Reuben.",
+   "checked": "opened"
+  }
+ ],
+ "settle-the-remainder": [
+  {
+   "find": "settle-the-remainder",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:39-51",
+   "account": "One group is to stand in for another, a Levite for each firstborn. Both are counted: 22,000 against 22,273. The swap covers what it covers, and the 273 left over are bought out at five shekels each, 1,365 in all, with the money handed over and written down.",
+   "quote": "the two hundred seventy-three of the firstborn of the children of Israel who exceed the number of the Levites",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-for-one-and-the-remainder-paid",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:11-13, 40-51",
+   "account": "Yahweh takes the Levites instead of all the firstborn of Israel, who are his, and their livestock instead of Israel's firstborn livestock. The firstborn number 22,273 and the Levites 22,000. For the 273 who exceed the Levites, Moses takes five shekels each, 1,365 shekels, and gives the money to Aaron and his sons.",
+   "quote": "For the redemption of the two hundred seventy-three of the firstborn of the children of Israel who exceed the number of the Levites,",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "scholar": "The Levite family figures sum to 22,300; on that sum there would be no excess. The text does not say how the 273 were picked; later rabbinic tradition tells of a drawing of lots (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "one-for-one-and-the-remainder-paid",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:16-18",
+   "account": "The exchange is stated again when the Levites are put to work: they are taken in place of the firstborn.",
+   "quote": "I have taken the Levites instead of all the firstborn among the children of Israel.",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "recount-shows-the-term-is-over",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:1-4",
+   "account": "After the plague Moses and Eleazar are told to count all from twenty years old and upward who can go to war.",
+   "quote": "Take a census of all the congregation of the children of Israel, from twenty years old and upward, by their fathers’ houses",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "recount-shows-the-term-is-over",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:63-65",
+   "account": "Among those counted there is not a man from the count at Sinai. Yahweh had said they would die in the wilderness, and only Caleb and Joshua are left.",
+   "quote": "But among these there was not a man of them who were counted by Moses and Aaron the priest, who counted the children of Israel in the wilderness of Sinai.",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  }
+ ],
+ "wrap-then-carry": [
+  {
+   "find": "wrap-then-carry",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:5-20",
+   "account": "When camp breaks, the priests alone go in and cover each holy thing. Only when all is covered may the carriers come, each told exactly which load is his. The carriers may not touch or look at what is under the cover.",
+   "quote": "Aaron and his sons shall go in and appoint everyone to his service and to his burden",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "loads-given-by-name",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:31-32",
+   "account": "The sons of Merari carry boards, bars, pillars, sockets, pins, cords and instruments. The instruments of their burden are to be appointed to them by name.",
+   "quote": "You shall appoint the instruments of the duty of their burden to them by name.",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "scholar": "It is open whether the name is that of the object or of the man.",
+   "checked": "opened"
+  }
+ ],
+ "one-visible-signal": [
+  {
+   "find": "one-visible-signal",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:15-23; 10:2-9",
+   "account": "A cloud over the tent is the signal: down, all stay; up, all move. No length is given: two days, a month or a year. Beside it stand two trumpets with a small code: both call everyone, one calls the leaders, and the alarm call sends off the camps on the east, then at the second alarm those on the south. The alarm is not used to gather people.",
+   "quote": "Whether it was two days, or a month, or a year that the cloud stayed on the tabernacle",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
+   "checked": "opened",
+   "also": [
+    "1 Corinthians 14:8, an unclear trumpet call readies no one"
+   ]
+  },
+  {
+   "find": "move-only-when-the-sign-lifts",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:11-13",
+   "account": "In the second year the cloud is taken up from over the tabernacle. The people leave Sinai, and it stays next in the wilderness of Paran.",
+   "quote": "the cloud was taken up from over the tabernacle of the covenant.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "checked": "opened"
+  }
+ ],
+ "silence-is-consent-today-only": [
+  {
+   "find": "silence-is-consent-today-only",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 30:3-15",
+   "account": "A promise made by a dependent can be cancelled by the head of the house, but only on the day he hears of it. If he says nothing that day, it stands. If he cancels it later, the guilt for breaking it is his and not hers.",
+   "quote": "He has established them, because he said nothing to her in the day that he heard them.",
+   "source": "https://ebible.org/eng-web/NUM30.htm",
+   "checked": "opened"
+  }
+ ],
+ "shopping-for-a-verdict": [
+  {
+   "find": "shopping-for-a-verdict",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Balaam, Numbers 22-24, above all 23:11-14, 23:26-27, 24:10-13",
+   "account": "A king hires a seer to curse his enemy and gets a blessing. He moves him to another hill, where only part of the camp can be seen, and asks again; then to a third. Each time the answer comes back the same, and at last he withholds the pay.",
+   "quote": "You shall see just part of them, and shall not see them all. Curse them from there for me.",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "checked": "opened",
+   "also": [
+    "1 Kings 12:6-8, Rehoboam drops the elders' advice and asks his friends"
+   ]
+  },
+  {
+   "find": "raising-the-price-of-a-verdict",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:15-18",
+   "account": "After the first refusal Balak sends more princes, more honourable than the first, and promises great honour and anything Balaam asks. Balaam says a house full of silver and gold would not let him go beyond Yahweh's word.",
+   "quote": "Balak again sent princes, more, and more honorable than they.",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "raising-the-price-of-a-verdict",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 24:10-11",
+   "account": "After three blessings Balak strikes his hands together and sends Balaam away. He says he meant to promote him, but Yahweh has kept him from honour.",
+   "quote": "I thought to promote you to great honor; but, behold, Yahweh has kept you back from honor.",
+   "source": "https://ebible.org/eng-web/NUM24.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "another-hill-for-another-verdict",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 23:27-24:9",
+   "account": "After the second blessing Balak takes him to the top of Peor in the hope that God will allow a curse from there. Seven more altars are built, and Balaam blesses a third time.",
+   "quote": "Come now, I will take you to another place; perhaps it will please God that you may curse them for me from there.",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "asking-again-after-no",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:34-35",
+   "account": "Balaam offers to turn back. The angel tells him to go with the men, but to speak only the word that he will speak to him.",
+   "quote": "Go with the men; but you shall only speak the word that I shall speak to you.",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  }
+ ],
+ "city-of-refuge": [
+  {
+   "find": "city-of-refuge",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:11-28; Deuteronomy 19:3; Joshua 20:4-6 (with Deuteronomy, Joshua)",
+   "account": "Someone who has killed runs to one of the set cities, tells his case at the gate and is let in. The avenger may not touch him there. A hearing sorts accident from murder, and a murderer is put to death. If it was an accident he stays inside until the high priest dies, then goes home clear; outside the walls before that, he has no cover.",
+   "quote": "that the man slayer not die until he stands before the congregation for judgment",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-or-three-witnesses": [
+  {
+   "find": "one-witness-is-not-enough-to-kill",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:30",
+   "account": "A murderer is put to death on the testimony of witnesses. One witness may not testify alone against a person so that he dies.",
+   "quote": "but one witness shall not testify alone against any person so that he dies.",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "charge-the-successor-in-public": [
+  {
+   "find": "charge-the-successor-in-public",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:18-23; 1 Chronicles 28:11-20 (with 1 Chronicles)",
+   "account": "Moses, still in charge, stands Joshua before the priest and all the people, lays hands on him and passes authority to him in their sight. Joshua does not get the same direct line; he must ask through the priest. In Chronicles David also hands Solomon the plans in writing, then the charge to finish the work.",
+   "quote": "Set him before Eleazar the priest, and before all the congregation; and commission him in their sight.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened",
+   "also": [
+    "2 Timothy 2:2, teach what you heard to people able to teach others: four links named in one line"
+   ]
+  }
+ ],
+ "soak-your-own-altar": [
+  {
+   "find": "rivals-do-the-same-act-and-one-is-chosen",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:4-7, 16-19, 35",
+   "account": "Moses says that in the morning Yahweh will show who is his. Two hundred fifty men and Aaron each bring a censer with fire and incense to the door of the tent. Fire comes out and devours the two hundred fifty.",
+   "quote": "It shall be that the man whom Yahweh chooses, he shall be holy.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "scholar": "The passage weaves Korah's challenge together with that of Dathan and Abiram, which ends in another way; many scholars see two accounts joined (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "named-tokens-left-overnight",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 17:1-9",
+   "account": "Moses takes twelve rods, one from each prince, each with a name written on it; Aaron's name is on Levi's. Yahweh says that the rod of the man he chooses will bud. Moses lays them in the Tent, finds Aaron's in flower with ripe almonds the next day, and brings out all the rods. They look, and each man takes his own.",
+   "quote": "Moses brought out all the rods from before Yahweh to all the children of Israel. They looked, and each man took his rod.",
+   "source": "https://ebible.org/eng-web/NUM17.htm",
+   "checked": "opened"
+  }
+ ],
+ "weighed-out-weighed-in": [
+  {
+   "find": "roll-called-after-then-a-gift",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:48-54",
+   "account": "The captains tell Moses that they have counted their men and not one is lacking. They bring gold ornaments to make atonement for themselves; Moses and Eleazar put the gold in the Tent as a memorial.",
+   "quote": "Your servants have taken the sum of the men of war who are under our command, and there lacks not one man of us.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-builds-before-his-own-house": [
+  {
+   "find": "each-judge-his-own-men",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 25:4-5",
+   "account": "Yahweh tells Moses to hang the chiefs of the people before the sun. Moses tells the judges of Israel that each is to kill those of his men who joined themselves to Baal Peor.",
+   "quote": "Everyone kill his men who have joined themselves to Baal Peor.",
+   "source": "https://ebible.org/eng-web/NUM25.htm",
+   "scholar": "What Moses orders is not what he was told; the text does not explain the difference.",
+   "checked": "opened"
+  }
+ ],
+ "candle-on-scratched-steel": [
+  {
+   "find": "own-smallness-read-into-the-enemy",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:33",
+   "account": "The scouts say they saw the sons of Anak. They were as grasshoppers in their own sight, and so they were in the sight of those men.",
+   "quote": "We were in our own sight as grasshoppers, and so we were in their sight.",
+   "source": "https://ebible.org/eng-web/NUM13.htm",
+   "scholar": "That they could not know the other side's view is a reader's inference; the text tells of no talk with them.",
+   "checked": "opened"
+  }
+ ],
+ "the-literal-wish": [
+  {
+   "find": "sentenced-by-their-own-words",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:2-3, 28-32",
+   "account": "The people wished they had died in the wilderness and said that their little ones would be captured. Yahweh says that he will do to them as they have spoken: they will die in the wilderness. The little ones whom they called lost will be brought in.",
+   "quote": "surely as you have spoken in my ears, so I will do to you.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  }
+ ],
+ "rule-woven-in-the-towel": [
+  {
+   "find": "reminder-worn-on-the-edge",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:37-41",
+   "account": "The people are to put fringes on the borders of their garments with a cord of blue. They are to see it, remember all the commandments and do them, and not follow their own heart and eyes.",
+   "quote": "It shall be to you for a fringe, that you may see it, and remember all Yahweh’s commandments, and do them;",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-the-facts-are-now-in": [
+  {
+   "find": "scouts-same-facts-split-verdict",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:26-33; 14:6-10; paid off at Joshua 14:6-10",
+   "account": "Twelve scouts, one for each tribe, walk the same land and bring back fruit as proof. The first report is shared: good land, strong people, walled towns. Then they split ten to two on what to do. To win, the ten add to the facts: the land eats its people, and all in it are giants. The crowd believes them. Forty-five years later Caleb, one of the two, claims what he was promised for his answer.",
+   "take": "Make scouts hand in what they saw and what they advise as two separate parts. When the facts agree and the advice splits, do not count heads; ask what each side adds beyond the facts. Keep the losing advice with its names, so it can be paid later.",
+   "quote": "We were in our own sight as grasshoppers, and so we were in their sight.",
+   "source": "https://ebible.org/eng-web/NUM13.htm",
+   "checked": "opened",
+   "also": [
+    "Acts 27:9-11, the officer trusts the ship's owner over the warning, and the ship is lost"
+   ]
+  }
+ ],
+ "polled-while-it-happens": [
+  {
+   "find": "act-first-and-sanction-after",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 25:6-13",
+   "account": "While the people weep at the Tent, a man brings a Midianite woman in before them all. Phinehas rises from the congregation, takes a spear and kills both. The plague stops, after twenty-four thousand have died. Yahweh says he turned wrath away and gives him and his line the priesthood.",
+   "quote": "he rose up from the middle of the congregation, and took a spear in his hand.",
+   "source": "https://ebible.org/eng-web/NUM25.htm",
+   "scholar": "That he had no order is a reader's inference from the text's silence. The Talmud (Sanhedrin 82a) says that one who asks leave to do this is not told to do it (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "bare-outline-before-names": [
+  {
+   "find": "names-entered-after-the-deed",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 25:14-15",
+   "account": "The man slain is named as Zimri son of Salu, a prince of a Simeonite house. The woman is Cozbi daughter of Zur, head of a house in Midian.",
+   "quote": "Now the name of the man of Israel that was slain, who was slain with the Midianite woman, was Zimri, the son of Salu",
+   "source": "https://ebible.org/eng-web/NUM25.htm",
+   "checked": "opened"
+  }
+ ],
+ "ranks-of-proof": [
+  {
+   "find": "rank-by-how-the-word-arrives",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 12:6-8",
+   "account": "Yahweh says that he makes himself known to a prophet in a vision or a dream. With Moses, who is faithful in all his house, he speaks mouth to mouth, plainly and not in riddles. He asks why they were not afraid to speak against him.",
+   "quote": "With him, I will speak mouth to mouth, even plainly, and not in riddles; and he shall see Yahweh’s form.",
+   "source": "https://ebible.org/eng-web/NUM12.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-guild-one-pageant": [
+  {
+   "find": "work-split-by-part-of-the-thing",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:25-37",
+   "account": "Gershon has the tent, coverings, hangings and screens. Kohath has the ark, table, lamp stand, altars and vessels. Merari has the boards, bars, pillars, sockets, pins and cords.",
+   "quote": "Their duty shall be the ark, the table, the lamp stand, the altars, the vessels of the sanctuary with which they minister, the screen, and all its service.",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "work-split-by-part-of-the-thing",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:4-33",
+   "account": "The same split governs the carrying. Gershon carries the curtains and Merari the frame, both under Ithamar; Kohath carries the most holy things.",
+   "quote": "This is the service of the families of the Gershonites, in serving and in bearing burdens:",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "second-vote-before-the-irreversible": [
+  {
+   "find": "a-night-before-the-decisive-act",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:18",
+   "account": "The people are told to sanctify themselves for tomorrow, when they will eat meat.",
+   "quote": "Sanctify yourselves in preparation for tomorrow, and you will eat meat;",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "scholar": "That the meat came on that next day is not said.",
+   "checked": "opened"
+  },
+  {
+   "find": "a-night-before-the-decisive-act",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:5-7, 16",
+   "account": "Korah's company is told that Yahweh will show in the morning who is his. Each is to bring a censer tomorrow.",
+   "quote": "You and all your company go before Yahweh, you, and they, and Aaron, tomorrow.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "scholar": "That the night leaves room to withdraw is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "say-what-would-break-it": [
+  {
+   "find": "says-beforehand-what-would-prove-him-wrong",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:28-33",
+   "account": "Moses says how they shall know that he was sent and does not act from his own mind. If these men die the common death of all men, Yahweh has not sent him. If the ground opens and swallows them alive, they have despised Yahweh. As he finishes speaking the ground splits.",
+   "quote": "If these men die the common death of all men, or if they experience what all men experience, then Yahweh hasn’t sent me.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "minority-opinion-kept-for-overturning": [
+  {
+   "find": "two-against-ten",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:30-31",
+   "account": "Caleb stills the people and says that they are well able to take the land. The men who went with him say that they are not able.",
+   "quote": "Let’s go up at once, and possess it; for we are well able to overcome it!",
+   "source": "https://ebible.org/eng-web/NUM13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-against-ten",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:6-10, 24, 30, 38",
+   "account": "Joshua and Caleb tear their clothes and tell the people that the land is very good and need not be feared. The congregation threatens to stone them. They alone of the scouts stay alive, and they are promised the land.",
+   "quote": "But all the congregation threatened to stone them with stones.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  }
+ ],
+ "fasts-that-climb-and-stop": [
+  {
+   "find": "three-blocks-ever-narrower",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:22-27",
+   "account": "The angel stands in the road and the donkey turns into the field. He stands between two walls and she crushes Balaam's foot. He stands where there is no way to turn, and she lies down. Balaam strikes her each time.",
+   "quote": "Yahweh’s angel went further, and stood in a narrow place, where there was no way to turn either to the right hand or to the left.",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  }
+ ],
+ "name-the-men": [
+  {
+   "find": "speaker-states-his-standing-first",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 24:3-4",
+   "account": "Balaam names himself son of Beor, the man whose eyes are open, who hears the words of God and sees the vision of the Almighty.",
+   "quote": "Balaam the son of Beor says, the man whose eyes are open says;",
+   "source": "https://ebible.org/eng-web/NUM24.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "speaker-states-his-standing-first",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 24:15-16",
+   "account": "The next oracle opens in the same words and adds that he knows the knowledge of the Most High.",
+   "quote": "he says, who hears the words of God, knows the knowledge of the Most High, and who sees the vision of the Almighty",
+   "source": "https://ebible.org/eng-web/NUM24.htm",
+   "checked": "opened"
+  }
+ ],
+ "rhyme-that-overlaps-the-next-block": [
+  {
+   "find": "journey-log-from-stop-to-stop",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 33:1-49",
+   "account": "Moses writes the starting points of the journeys by Yahweh's command. Each line says where they left and where they camped, from Rameses to the plains of Moab. Short notes mark the springs at Elim, the lack of water at Rephidim and the death of Aaron with its date.",
+   "quote": "Moses wrote the starting points of their journeys by the commandment of Yahweh. These are their journeys according to their starting points.",
+   "source": "https://ebible.org/eng-web/NUM33.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-frame-one-slot-changes": [
+  {
+   "find": "same-round-three-times-then-more",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 23:1-24:13",
+   "account": "Three times Balak brings Balaam to a height, has seven altars built with a bull and a ram on each, and hears a blessing. The first two times Balaam goes apart to meet God. The third time he does not, and afterwards Balak sends him away.",
+   "quote": "Balak did as Balaam had said, and offered up a bull and a ram on every altar.",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "scholar": "What the repetition does for the reader is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "third-party-listens-for-error": [
+  {
+   "find": "order-then-the-detail-from-the-keeper-of-rules",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:19-23",
+   "account": "Moses orders the men to purify garments, skins, goats' hair and wood. Eleazar the priest then tells them the statute that Yahweh gave Moses for metals and for all that can stand fire.",
+   "quote": "Eleazar the priest said to the men of war who went to the battle, “This is the statute of the law which Yahweh has commanded Moses.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "scholar": "Moses' list has no metals; that Eleazar fills a gap is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "owners-perform-managers-correct": [
+  {
+   "find": "done-before-his-face",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:3-6",
+   "account": "Eleazar brings the heifer outside the camp and someone kills her before his face. He sprinkles the blood seven times himself. Someone burns her in his sight, and the priest throws in cedar, hyssop and scarlet.",
+   "quote": "he shall bring her outside of the camp, and one shall kill her before his face.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-hand-and-those-who-hired-it": [
+  {
+   "find": "the-adviser-behind-the-act",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:16",
+   "account": "Moses says that the women of Midian, through the counsel of Balaam, caused Israel to trespass in the matter of Peor, and so the plague came.",
+   "quote": "these caused the children of Israel, through the counsel of Balaam, to commit trespass against Yahweh in the matter of Peor",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "scholar": "Chapter 25 does not mention Balaam.",
+   "checked": "opened"
+  },
+  {
+   "find": "the-adviser-behind-the-act",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:8",
+   "account": "In the war on Midian Israel kills its five kings, and also Balaam son of Beor.",
+   "quote": "They also killed Balaam the son of Beor with the sword.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "scholar": "That he is killed for his counsel is a reader's inference; the verse gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "guilt-stops-at-the-doer": [
+  {
+   "find": "plea-to-narrow-then-clear-the-ground",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:20-34",
+   "account": "Yahweh tells Moses and Aaron to stand apart so that he may consume the congregation. They ask whether all should suffer for one man's sin. The people are told to get away from the tents of Korah, Dathan and Abiram and touch nothing of theirs, and they go. Then the ground opens and swallows them with their households, all of Korah's men and all their goods.",
+   "quote": "Depart, please, from the tents of these wicked men, and touch nothing of theirs, lest you be consumed in all their sins!",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "scholar": "The two hundred fifty with censers die apart from this, by fire (16.35). The text does not say outright where Korah himself dies.",
+   "checked": "opened"
+  },
+  {
+   "find": "exceptions-written-into-the-sentence",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:24",
+   "account": "The men who tested Yahweh will not see the land. Caleb will be brought in, because he had another spirit and followed fully.",
+   "quote": "But my servant Caleb, because he had another spirit with him, and has followed me fully, him I will bring into the land into which he went.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "exceptions-written-into-the-sentence",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:29-30",
+   "account": "All who were counted and complained are barred, except Caleb and Joshua.",
+   "quote": "except Caleb the son of Jephunneh, and Joshua the son of Nun.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "line-survives-the-rebel",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:9-11",
+   "account": "The register recalls that the earth swallowed Dathan and Abiram with Korah, and that they became a sign. The sons of Korah did not die.",
+   "quote": "Notwithstanding, the sons of Korah didn’t die.",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "line-survives-the-rebel",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:58",
+   "account": "Among the families of Levi, the Korahites are listed.",
+   "quote": "the family of the Mushites, and the family of the Korahites.",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  }
+ ],
+ "steps-before-the-gate": [
+  {
+   "find": "cleansed-and-presented-before-first-duty",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:6-15, 21-22",
+   "account": "The Levites are sprinkled, shaved and washed, presented before the assembly, offered and atoned for. After that they go in to do their service.",
+   "quote": "After that, the Levites went in to do their service in the Tent of Meeting before Aaron and before his sons:",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "checked": "opened"
+  }
+ ],
+ "exit-rite": [
+  {
+   "find": "set-words-at-start-and-stop",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:35-36",
+   "account": "When the ark goes forward Moses says \"Rise up, Yahweh\". When it rests he says \"Return, Yahweh\".",
+   "quote": "When it rested, he said, “Return, Yahweh, to the ten thousands of the thousands of Israel.”",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "scholar": "In the Hebrew text these two verses are set off by special marks (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "no-office-unappointed": [
+  {
+   "find": "line-with-one-penalty",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:51",
+   "account": "The Levites take the tabernacle down and set it up. The stranger who comes near is put to death.",
+   "quote": "The stranger who comes near shall be put to death.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "scholar": "\"Stranger\" here is usually read as anyone not authorised, not as a foreigner (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "line-with-one-penalty",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:10, 38",
+   "account": "Aaron and his sons are appointed to keep their priesthood, and the stranger who comes near dies. The rule is repeated where the camp before the tent is described.",
+   "quote": "You shall appoint Aaron and his sons, and they shall keep their priesthood, but the stranger who comes near shall be put to death.",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "line-with-one-penalty",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:40",
+   "account": "After Korah's company dies, the line is restated: nobody who is not of Aaron's offspring may come near to burn incense.",
+   "quote": "to the end that no stranger who isn’t of the offspring of Aaron, would come near to burn incense before Yahweh,",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "bad-news-before-the-one-concerned": [
+  {
+   "find": "rivals-called-out-together",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 12:4-5",
+   "account": "Yahweh suddenly tells Moses, Aaron and Miriam to come out to the tent, and all three come. He stands at the door in a pillar of cloud and calls Aaron and Miriam, who come forward.",
+   "quote": "You three come out to the Tent of Meeting!",
+   "source": "https://ebible.org/eng-web/NUM12.htm",
+   "checked": "opened"
+  }
+ ],
+ "answer-then-one-thing-more": [
+  {
+   "find": "parting-word-nobody-ordered",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 24:14-25",
+   "account": "Sent away, Balaam says he will tell Balak what this people will do to his people in later days. He speaks of a star out of Jacob that strikes Moab, then of Edom, Amalek, the Kenite and Asshur. Both men then go their ways.",
+   "quote": "Now, behold, I go to my people. Come, I will inform you what this people shall do to your people in the latter days.",
+   "source": "https://ebible.org/eng-web/NUM24.htm",
+   "checked": "opened"
+  }
+ ],
+ "cite-and-state-the-difference": [
+  {
+   "find": "do-as-you-did-last-time",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:33-35",
+   "account": "Og of Bashan comes out to battle. Yahweh tells Moses not to fear him and to do to him as he did to Sihon. They strike him and take his land.",
+   "quote": "You shall do to him as you did to Sihon king of the Amorites, who lived at Heshbon.",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "checked": "opened"
+  }
+ ],
+ "another-hand-takes-him-under": [
+  {
+   "find": "clean-hand-applies-it",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:18-19",
+   "account": "A clean person dips hyssop in the water and sprinkles the tent, the vessels, the persons there and the one who touched the dead. The unclean man then washes his clothes and bathes himself.",
+   "quote": "A clean person shall take hyssop, dip it in the water, and sprinkle it on the tent, on all the vessels, on the persons who were there",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-act-judged-two-ways": [
+  {
+   "find": "result-right-act-wrong",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:7-12",
+   "account": "Yahweh tells Moses to take the rod and speak to the rock. Moses says to the assembly, Shall we bring water out of this rock for you, and strikes it twice, and water flows. Yahweh says that because they did not believe him, to sanctify him before the people, they shall not bring the assembly into the land.",
+   "quote": "Because you didn’t believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "scholar": "The text names unbelief and failing to sanctify; that the fault lay in striking or in saying 'we' is a reader's inference, and commentators differ (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "result-right-act-wrong",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:12-14",
+   "account": "When Moses is told he will die, the same cause is repeated: he rebelled against the word at the waters, where he was to honour Yahweh as holy before the people's eyes.",
+   "quote": "because in the strife of the congregation, you rebelled against my word in the wilderness of Zin, to honor me as holy at the waters before their eyes.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened"
+  }
+ ],
+ "lead-on-the-feet-before-yes-or-no": [
+  {
+   "find": "answer-held-overnight",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:8-13",
+   "account": "Balaam tells the elders to lodge the night and he will bring word as Yahweh speaks. God tells him not to go; in the morning he sends them home.",
+   "quote": "Lodge here this night, and I will bring you word again, as Yahweh shall speak to me.",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "answer-held-overnight",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:19-21",
+   "account": "To the second party he says the same: stay the night, that he may know what else Yahweh will say. God tells him that night to go with them, but to do only what he is told. In the morning he goes.",
+   "quote": "Now therefore please stay here tonight as well, that I may know what else Yahweh will speak to me.",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  }
+ ],
+ "ruling-broken-by-plea": [
+  {
+   "find": "one-pleads-and-the-harm-stops",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:1-3",
+   "account": "Fire burns in the outskirts of the camp after the people complain. They cry to Moses, Moses prays, and the fire abates.",
+   "quote": "The people cried to Moses; and Moses prayed to Yahweh, and the fire abated.",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-pleads-and-the-harm-stops",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 12:11-14",
+   "account": "Aaron begs Moses for Miriam, and Moses cries to Yahweh to heal her. She is shut out seven days and then brought in again.",
+   "quote": "Moses cried to Yahweh, saying, “Heal her, God, I beg you!”",
+   "source": "https://ebible.org/eng-web/NUM12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-pleads-and-the-harm-stops",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:13-20",
+   "account": "Yahweh says he will strike the people and disinherit them. Moses, unasked, begs him to pardon them, and he does. But those who saw the signs and despised him will not see the land.",
+   "quote": "I have pardoned according to your word;",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-pleads-and-the-harm-stops",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:20-24",
+   "account": "Told to step aside so that the congregation may be consumed, Moses and Aaron fall on their faces and plead. The order is then only to clear the ground around the rebels' tents.",
+   "quote": "God, the God of the spirits of all flesh, shall one man sin, and will you be angry with all the congregation?",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "circular-witness": [
+  {
+   "find": "outside-text-cited-for-a-border",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:13-15",
+   "account": "The Arnon is said to be the border between Moab and the Amorites. Lines from The Book of the Wars of Yahweh about the Arnon valleys follow.",
+   "quote": "Therefore it is said in The Book of the Wars of Yahweh",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "scholar": "The book is not known to survive (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "outside-text-cited-for-a-border",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:26-30",
+   "account": "Heshbon is said to be Sihon's city, taken by him from the former king of Moab. A saying of those who speak in proverbs, about fire going out from Heshbon over Moab, is then quoted.",
+   "quote": "Therefore those who speak in proverbs say, “Come to Heshbon. Let the city of Sihon be built and established;",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "checked": "opened"
+  }
+ ],
+ "shape-of-a-petition": [
+  {
+   "find": "request-opens-with-kinship",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:14-18",
+   "account": "Moses' messengers tell the king of Edom that his brother Israel speaks, and recall Egypt, the cry to Yahweh and the way out. They say where they are and ask to pass. Edom refuses and threatens the sword. They offer to pay for water; Edom refuses again and comes out with many people, and Israel turns away.",
+   "quote": "Your brother Israel says: You know all the travail that has happened to us",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "checked": "opened"
+  }
+ ],
+ "case-the-law-missed": [
+  {
+   "find": "case-the-law-missed",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:1-8 and 36:1-10; 9:6-13",
+   "account": "Five sisters bring a case the law does not cover. The judge does not guess; he takes it up. They are found right, and the ruling is written as a general law. Later the wider clan shows a harm the new law causes, and it is amended, keeping the first gain and adding one limit.",
+   "quote": "Moses brought their cause before Yahweh.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened",
+   "also": [
+    "Numbers 9:6-13, men who missed the feast for good cause get a second date a month later",
+    "2 Chronicles 30:1-5, that second date used for a whole nation",
+    "1 Maccabees 2:32-41, a thousand die keeping the rest day, so the survivors allow defence on it"
+   ]
+  },
+  {
+   "find": "ruling-amended-by-one-narrow-limit",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 36:1-9",
+   "account": "The heads of Gilead say that if Zelophehad's daughters marry into other tribes, their land will go with them, and the jubilee will fix it there. Moses, by Yahweh's word, says that they speak what is right. The daughters may marry whom they think best, but only within their father's tribe, and this becomes the rule for every daughter who inherits.",
+   "quote": "Let them be married to whom they think best, only they shall marry into the family of the tribe of their father.",
+   "source": "https://ebible.org/eng-web/NUM36.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ruling-amended-by-one-narrow-limit",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 36:10-12",
+   "account": "The five daughters do as commanded and marry their father's brothers' sons. Their inheritance stays in the tribe.",
+   "quote": "Their inheritance remained in the tribe of the family of their father.",
+   "source": "https://ebible.org/eng-web/NUM36.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "unruled-case-held-until-the-ruling",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:6-12",
+   "account": "Men unclean through a dead body ask why they are kept from the Passover. Moses tells them to wait until he hears what Yahweh will command. The answer is a law for them and for later generations.",
+   "quote": "Wait, that I may hear what Yahweh will command concerning you.",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "unruled-case-held-until-the-ruling",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:32-36",
+   "account": "A man is found gathering sticks on the Sabbath and brought to Moses, Aaron and the congregation. He is kept in custody because what should be done to him has not been declared. Yahweh rules that he be stoned, and he is.",
+   "quote": "They put him in custody, because it had not been declared what should be done to him.",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "scholar": "Some hold that the penalty was known and only its manner was not (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "who-followed-is-clear-who-knew-is-not": [
+  {
+   "find": "bringers-of-the-report-answer-first",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:36-38",
+   "account": "The men who came back and made the congregation murmur with an evil report die by the plague before Yahweh. Joshua and Caleb remain alive.",
+   "quote": "even those men who brought up an evil report of the land, died by the plague before Yahweh.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  }
+ ],
+ "margin-before-the-line": [
+  {
+   "find": "ban-drawn-wider-than-the-danger",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 6:3-4",
+   "account": "The Nazirite drinks no wine, strong drink, vinegar or grape juice, and eats no grapes fresh or dried. He eats nothing made of the grapevine, from the seeds to the skins.",
+   "quote": "All the days of his separation he shall eat nothing that is made of the grapevine, from the seeds even to the skins.",
+   "source": "https://ebible.org/eng-web/NUM06.htm",
+   "scholar": "That the wide ban guards the ban on wine is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "treated-as-they-treat-him": [
+  {
+   "find": "what-you-send-returns",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 24:9",
+   "account": "Balaam's third blessing ends by saying that everyone who blesses Israel is blessed and everyone who curses Israel is cursed.",
+   "quote": "Everyone who blesses you is blessed. Everyone who curses you is cursed.",
+   "source": "https://ebible.org/eng-web/NUM24.htm",
+   "checked": "opened"
+  }
+ ],
+ "take-nothing-so-none-can-claim": [
+  {
+   "find": "leader-states-a-clean-account",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:15",
+   "account": "Moses is very angry and asks Yahweh not to respect their offering. He says that he has not taken one donkey from them or hurt one of them.",
+   "quote": "I have not taken one donkey from them, neither have I hurt one of them.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "shelter-holds-only-inside-the-line": [
+  {
+   "find": "shelter-holds-only-inside-the-line",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:26-28",
+   "account": "If the man slayer goes beyond the border of his city of refuge and the avenger finds and kills him there, the avenger is not guilty of blood. The man should have stayed until the high priest's death.",
+   "quote": "because he should have remained in his city of refuge until the death of the high priest.",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "late-veto-takes-the-guilt": [
+  {
+   "find": "late-veto-takes-the-guilt",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 30:15",
+   "account": "If the husband makes the vows void after he has heard them, he bears her iniquity.",
+   "quote": "But if he makes them null and void after he has heard them, then he shall bear her iniquity.",
+   "source": "https://ebible.org/eng-web/NUM30.htm",
+   "scholar": "That 'after he has heard them' means after the day of hearing has passed is a reading from 30:14; the verse itself does not say so.",
+   "checked": "opened"
+  }
+ ],
+ "the-old-bondage-looks-good": [
+  {
+   "find": "complaint-spreads-from-the-edge",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:4-10",
+   "account": "The mixed multitude craves, and Israel weeps again. They recall fish, melons and onions eaten in Egypt for nothing. Moses hears them weeping throughout their families, each at the door of his tent.",
+   "quote": "We remember the fish, which we ate in Egypt for nothing; the cucumbers, and the melons, and the leeks, and the onions, and the garlic;",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "complaint-spreads-from-the-edge",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:32-14:3",
+   "account": "The scouts bring an evil report to the people. All the congregation cries that night and says that it would be better to return to Egypt.",
+   "quote": "All the congregation lifted up their voice, and cried; and the people wept that night.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  }
+ ],
+ "rings-of-access": [
+  {
+   "find": "rings-of-access",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:1-7",
+   "account": "Aaron and his sons keep the altar and what is within the veil. The Levites are joined to them and serve the whole Tent, but may not come near the vessels or the altar, so that neither they nor the priests die. A stranger who comes near is put to death.",
+   "quote": "only they shall not come near to the vessels of the sanctuary and to the altar, that they not die, neither they nor you.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rings-of-access",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:22-23",
+   "account": "The people are no longer to come near the Tent of Meeting, lest they bear sin and die. The Levites do the service there instead.",
+   "quote": "Henceforth the children of Israel shall not come near the Tent of Meeting, lest they bear sin, and die.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-treaty-with-the-old-way": [
+  {
+   "find": "joined-by-small-steps",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 25:1-3",
+   "account": "At Shittim the people begin to play the prostitute with the daughters of Moab, who call them to the sacrifices of their gods. They eat and bow down. Israel is joined to Baal Peor, and Yahweh's anger burns.",
+   "quote": "for they called the people to the sacrifices of their gods. The people ate and bowed down to their gods.",
+   "source": "https://ebible.org/eng-web/NUM25.htm",
+   "checked": "opened"
+  }
+ ],
+ "advocate-would-gain-by-the-sentence": [
+  {
+   "find": "offer-that-would-raise-him-refused",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:12-19",
+   "account": "Yahweh says that he will strike the people and make of Moses a nation greater than they. Moses answers with reasons not to do it and asks for pardon for them.",
+   "quote": "I will strike them with the pestilence, and disinherit them, and will make of you a nation greater and mightier than they.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "scholar": "Moses does not mention the offer in his reply.",
+   "checked": "opened"
+  }
+ ],
+ "head-over-the-heads": [
+  {
+   "find": "head-over-the-heads",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:24, 30, 32, 35",
+   "account": "The three Levite families each have a prince. Eleazar, Aaron's son, is prince of the princes and oversees those who keep the sanctuary.",
+   "quote": "Eleazar the son of Aaron the priest shall be prince of the princes of the Levites, with the oversight of those who keep the requirements of the sanctuary.",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "head-over-the-heads",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:16, 28, 33",
+   "account": "Eleazar has charge of the oil, incense, continual meal offering and anointing oil, and of the whole tabernacle. Gershon and Merari work under Ithamar's hand.",
+   "quote": "Their duty shall be under the hand of Ithamar the son of Aaron the priest.",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "assigner-keeps-the-carrier-alive": [
+  {
+   "find": "assigner-keeps-the-carrier-alive",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:17-20",
+   "account": "Yahweh tells Moses and Aaron not to let the Kohathites be cut off from the Levites. That they may live, Aaron and his sons are to go in and appoint each man to his service and burden.",
+   "quote": "but do this to them, that they may live, and not die, when they approach the most holy things:",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "accuser-carries-no-risk": [
+  {
+   "find": "accuser-carries-no-risk",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:14, 29-31",
+   "account": "The process starts when the spirit of jealousy comes on a man, whether or not his wife is defiled. At the end the man is free from iniquity and the woman bears hers.",
+   "quote": "The man shall be free from iniquity, and that woman shall bear her iniquity.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "scholar": "The text sets no penalty for a mistaken suspicion; that this makes accusing free is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "no-less-and-no-more": [
+  {
+   "find": "no-less-and-no-more",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:18",
+   "account": "Balaam tells Balak's servants that no amount of silver and gold would let him go beyond the word of Yahweh.",
+   "quote": "I can’t go beyond the word of Yahweh my God, to do less or more.",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-less-and-no-more",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:38",
+   "account": "On arrival he tells Balak that he has no power to say anything of his own. He will speak the word God puts in his mouth.",
+   "quote": "Have I now any power at all to speak anything? I will speak the word that God puts in my mouth.",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-less-and-no-more",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 23:11-12",
+   "account": "When Balak protests at the first blessing, Balaam asks whether he must not take care to speak what is put in his mouth. After the second he says the same (23:26).",
+   "quote": "Must I not take heed to speak that which Yahweh puts in my mouth?",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-less-and-no-more",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 24:12-13",
+   "account": "Dismissed, he reminds Balak that he told the messengers this from the start: he can do neither good nor bad from his own mind.",
+   "quote": "I can’t go beyond Yahweh’s word, to do either good or bad from my own mind.",
+   "source": "https://ebible.org/eng-web/NUM24.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-speaks-another-acts",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 6:22-27",
+   "account": "Aaron and his sons are told how they shall bless Israel, in three sentences. So they put Yahweh's name on the people, and he says that he will bless them.",
+   "quote": "So they shall put my name on the children of Israel; and I will bless them.",
+   "source": "https://ebible.org/eng-web/NUM06.htm",
+   "scholar": "In Hebrew the three lines grow: three, five and seven words (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "blessing-cannot-be-recalled",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 23:19-20",
+   "account": "Balaam tells Balak that God does not lie or repent and makes good what he has said. He has received a command to bless, and cannot reverse it.",
+   "quote": "Behold, I have received a command to bless. He has blessed, and I can’t reverse it.",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-place-where-the-voice-is-heard": [
+  {
+   "find": "one-place-where-the-voice-is-heard",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:89",
+   "account": "When Moses goes into the Tent of Meeting to speak with Yahweh, he hears the voice from above the mercy seat, from between the two cherubim.",
+   "quote": "he heard his voice speaking to him from above the mercy seat that was on the ark of the Testimony, from between the two cherubim;",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "checked": "opened"
+  }
+ ],
+ "overloaded-leader-says-so-and-gets-seventy": [
+  {
+   "find": "overloaded-leader-says-so-and-gets-seventy",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:11-17, 24-25",
+   "account": "Moses says he cannot bear the people alone and would rather die. Yahweh has him gather seventy men whom he knows to be elders and officers. He takes of the Spirit that is on Moses and puts it on them, that Moses does not bear the burden alone.",
+   "quote": "and they shall bear the burden of the people with you, that you don’t bear it yourself alone.",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "checked": "opened"
+  }
+ ],
+ "leader-refuses-to-have-his-rank-guarded": [
+  {
+   "find": "leader-refuses-to-have-his-rank-guarded",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:27-29",
+   "account": "A young man runs to report that Eldad and Medad are prophesying in the camp. Joshua asks Moses to forbid them. Moses asks if he is jealous for his sake and wishes all the people were prophets.",
+   "quote": "Are you jealous for my sake? I wish that all Yahweh’s people were prophets, that Yahweh would put his Spirit on them!",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "checked": "opened"
+  }
+ ],
+ "pick-a-new-leader-to-go-back": [
+  {
+   "find": "pick-a-new-leader-to-go-back",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:1-5",
+   "account": "The people wish they had died in Egypt and say to one another that they should choose a leader and return. Moses and Aaron fall on their faces before the assembly.",
+   "quote": "Let’s choose a leader, and let’s return into Egypt.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "scholar": "The plan is not carried out in this passage.",
+   "checked": "opened"
+  }
+ ],
+ "wait-until-the-cohort-is-gone": [
+  {
+   "find": "the-roll-becomes-the-list-of-the-barred",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:29-33",
+   "account": "All who were counted, from twenty years old and upward, and who complained, shall fall in the wilderness, except Caleb and Joshua. Their little ones will be brought in, but wander in the wilderness forty years until those bodies are consumed.",
+   "quote": "and all who were counted of you, according to your whole number, from twenty years old and upward, who have complained against me,",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "scholar": "The age and wording match the count of Numbers 1.3.",
+   "checked": "opened"
+  }
+ ],
+ "claim-answered-by-the-post-already-held": [
+  {
+   "find": "claim-answered-by-the-post-already-held",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:3, 8-11",
+   "account": "Korah and his company say that all the congregation are holy and ask why Moses and Aaron lift themselves up. Moses asks whether it is a small thing that the sons of Levi were brought near to serve the tabernacle, and whether they seek the priesthood also.",
+   "quote": "You take too much on yourself, since all the congregation are holy, everyone of them, and Yahweh is among them!",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-shut-out-ask-and-a-way-in-is-made": [
+  {
+   "find": "the-shut-out-ask-and-a-way-in-is-made",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:6-11",
+   "account": "Men unclean by a dead body cannot keep the Passover. They come before Moses and Aaron that day and ask why they are kept back. Moses has them wait while he hears what Yahweh commands. The answer gives them, and anyone later who is so hindered or far away on a journey, a date in the second month.",
+   "quote": "Why are we kept back, that we may not offer the offering of Yahweh in its appointed season among the children of Israel?",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
+   "checked": "opened"
+  }
+ ],
+ "higher-one-appears-when-the-crowd-closes-in": [
+  {
+   "find": "higher-one-appears-when-the-crowd-closes-in",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:10",
+   "account": "The congregation threatens to stone them. Yahweh's glory appears in the tent to all Israel, and he speaks to Moses.",
+   "quote": "But all the congregation threatened to stone them with stones. Yahweh’s glory appeared in the Tent of Meeting to all the children of Israel.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "higher-one-appears-when-the-crowd-closes-in",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:19",
+   "account": "Korah assembles all the congregation opposite Moses and Aaron at the door of the tent. The glory appears to all.",
+   "quote": "Korah assembled all the congregation opposite them to the door of the Tent of Meeting. Yahweh’s glory appeared to all the congregation.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "higher-one-appears-when-the-crowd-closes-in",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:42",
+   "account": "The congregation assembles against the two again. They look toward the tent, the cloud covers it and the glory appears.",
+   "quote": "Behold, the cloud covered it, and Yahweh’s glory appeared.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "whose-fault-the-tiger": [
+  {
+   "find": "keepers-carry-the-fault",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:1",
+   "account": "Yahweh tells Aaron that he, his sons and his fathers' house shall bear the iniquity of the sanctuary. He and his sons shall bear the iniquity of their priesthood.",
+   "quote": "You and your sons and your fathers’ house with you shall bear the iniquity of the sanctuary",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "keepers-carry-the-fault",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:23",
+   "account": "The Levites do the service of the Tent of Meeting and bear their iniquity. It is a statute for all generations.",
+   "quote": "But the Levites shall do the service of the Tent of Meeting, and they shall bear their iniquity.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "scholar": "Whose iniquity 'their' means, the Levites' own or the people's, is not made clear.",
+   "checked": "opened"
+  }
+ ],
+ "share-of-dues-instead-of-land": [
+  {
+   "find": "share-of-dues-instead-of-land",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:20-24",
+   "account": "Aaron has no inheritance in the land; Yahweh is his portion. The Levites receive all the tithe in Israel in return for their service, and also have no inheritance among the people.",
+   "quote": "I have given all the tithe in Israel for an inheritance, in return for their service which they serve",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "share-of-dues-instead-of-land",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:62",
+   "account": "The Levites are counted apart from the rest of Israel. The reason given is that no inheritance was given to them.",
+   "quote": "for they were not counted among the children of Israel, because there was no inheritance given them among the children of Israel.",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-payment-in-place-of-the-sentence": [
+  {
+   "find": "no-payment-in-place-of-the-sentence",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:31-33",
+   "account": "No ransom is taken for the life of a murderer. None is taken for one who fled to a city of refuge, to let him return before the priest dies. Blood pollutes the land, and only the blood of the one who shed it atones.",
+   "quote": "You shall take no ransom for him who has fled to his city of refuge, that he may come again to dwell in the land before the death of the priest.",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "office-granted-to-a-line": [
+  {
+   "find": "office-granted-to-a-line",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:19",
+   "account": "The wave offerings are given to Aaron, his sons and his daughters as a portion for ever. It is called a covenant of salt for him and his offspring.",
+   "quote": "It is a covenant of salt forever before Yahweh to you and to your offspring with you.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "office-granted-to-a-line",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 25:12-13",
+   "account": "Because Phinehas was jealous for his God and made atonement, Yahweh gives him a covenant of peace. The priesthood is to be his and his offspring's after him.",
+   "quote": "It shall be to him, and to his offspring after him, the covenant of an everlasting priesthood",
+   "source": "https://ebible.org/eng-web/NUM25.htm",
+   "checked": "opened"
+  }
+ ],
+ "passage-on-stated-limits": [
+  {
+   "find": "passage-on-stated-limits",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:14-21",
+   "account": "Moses asks Edom for passage by the king's highway, with no field, vineyard or well touched. Edom refuses. Israel offers to pay for any water; Edom refuses again and comes out in force, and Israel turns away.",
+   "quote": "We will go along the king’s highway. We will not turn away to the right hand nor to the left, until we have passed your border.",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "passage-on-stated-limits",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:21-25",
+   "account": "Israel asks Sihon for the same passage by the king's highway, with no offer to pay. He refuses, gathers his people and attacks. Israel defeats him, takes his land and lives in his cities.",
+   "quote": "Sihon would not allow Israel to pass through his border, but Sihon gathered all his people together, and went out against Israel",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "checked": "opened"
+  }
+ ],
+ "asking-for-silence-instead": [
+  {
+   "find": "asking-for-silence-instead",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 23:25-26",
+   "account": "After the second blessing Balak says to Balaam neither to curse nor to bless them at all. Balaam answers that he told him he must do all that Yahweh speaks.",
+   "quote": "Neither curse them at all, nor bless them at all.",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "checked": "opened"
+  }
+ ],
+ "inquiry-dropped-when-answer-is-plain": [
+  {
+   "find": "inquiry-dropped-when-answer-is-plain",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 24:1-3",
+   "account": "Balaam sees that it pleases Yahweh to bless Israel. He does not go to use divination as at the other times, but looks toward the wilderness, sees Israel camped by tribes, and the Spirit of God comes on him.",
+   "quote": "he didn’t go, as at the other times, to use divination, but he set his face toward the wilderness.",
+   "source": "https://ebible.org/eng-web/NUM24.htm",
+   "checked": "opened"
+  }
+ ],
+ "successor-must-ask-the-priest": [
+  {
+   "find": "successor-must-ask-the-priest",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:20-21",
+   "account": "Moses is to give Joshua authority so that the people obey. Joshua is to stand before Eleazar, who inquires for him by the Urim, and at his word he and all Israel go out and come in.",
+   "quote": "He shall stand before Eleazar the priest, who shall inquire for him by the judgment of the Urim before Yahweh.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "scholar": "In 27:20 the Hebrew can be read as 'some of your authority', as older English versions have it (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "word-binds-the-speaker": [
+  {
+   "find": "word-binds-the-speaker",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 30:2",
+   "account": "When a man vows or swears to bind himself, he may not break his word. He does all that came out of his mouth.",
+   "quote": "he shall not break his word. He shall do according to all that proceeds out of his mouth.",
+   "source": "https://ebible.org/eng-web/NUM30.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "word-binds-the-speaker",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 30:9",
+   "account": "Everything by which a widow or a divorced woman has bound herself stands against her.",
+   "quote": "But the vow of a widow, or of her who is divorced, everything with which she has bound her soul shall stand against her.",
+   "source": "https://ebible.org/eng-web/NUM30.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-rule-for-native-and-stranger": [
+  {
+   "find": "one-rule-for-native-and-stranger",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:10",
+   "account": "The statute of the ashes is for the children of Israel and for the stranger who lives among them.",
+   "quote": "It shall be to the children of Israel, and to the stranger who lives as a foreigner among them, for a statute forever.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-rule-for-native-and-stranger",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:15",
+   "account": "The six cities are a refuge for Israel, for the stranger and for the foreigner living among them.",
+   "quote": "These six cities shall be refuge for the children of Israel, for the stranger, and for the foreigner living among them",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "share-may-not-leave-the-tribe": [
+  {
+   "find": "share-may-not-leave-the-tribe",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 36:7-9",
+   "account": "No inheritance of Israel is to move from tribe to tribe. Each tribe keeps the inheritance of its fathers.",
+   "quote": "So shall no inheritance move from one tribe to another tribe; for the tribes of the children of Israel shall each keep his own inheritance.",
+   "source": "https://ebible.org/eng-web/NUM36.htm",
+   "checked": "opened"
+  }
+ ],
+ "partner-shares-the-penalty": [
+  {
+   "find": "partner-shares-the-penalty",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:8-12",
+   "account": "Yahweh tells Moses, with Aaron his brother, to speak to the rock. Both gather the assembly; Moses speaks to the people and strikes the rock. Yahweh tells both that they shall not bring the assembly into the land.",
+   "quote": "Yahweh said to Moses and Aaron, “Because you didn’t believe in me",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "scholar": "What Aaron himself did wrong is not told.",
+   "checked": "opened"
+  },
+  {
+   "find": "partner-shares-the-penalty",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:24",
+   "account": "On Mount Hor Aaron is to die without entering the land, because the two of them rebelled at the waters of Meribah.",
+   "quote": "because you rebelled against my word at the waters of Meribah",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "scholar": "'You' is plural in the Hebrew (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "fault-rises-to-the-top": [
+  {
+   "find": "heads-answer-for-their-people",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 25:4",
+   "account": "Israel has joined itself to Baal Peor. Yahweh tells Moses to take all the chiefs of the people and hang them up before the sun, so that his anger turns away. Moses then tells the judges to kill, each one, his men who joined Baal Peor. That the chiefs were hanged is not told.",
+   "quote": "Take all the chiefs of the people, and hang them up to Yahweh before the sun",
+   "source": "https://ebible.org/eng-web/NUM25.htm",
+   "scholar": "The Hebrew 'them' may mean the guilty and not the chiefs (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "heads-answer-for-their-people",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:14-15",
+   "account": "The army returns with the women of Midian alive. Moses is angry with the captains of thousands and of hundreds, and asks them why.",
+   "quote": "Moses was angry with the officers of the army, the captains of thousands and the captains of hundreds, who came from the service of the war.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "small-finds-stay-with-the-finder": [
+  {
+   "find": "small-finds-stay-with-the-finder",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:32",
+   "account": "The count of the plunder is stated as being over and above the booty that the men of war took.",
+   "quote": "Now the plunder, over and above the booty which the men of war took, was six hundred seventy-five thousand sheep",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "small-finds-stay-with-the-finder",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:50-53",
+   "account": "The officers find that no man is missing and bring gold ornaments that each man found, as an offering to make atonement. It weighs 16,750 shekels. The text adds that the men of war had taken booty, every man for himself.",
+   "quote": "The men of war had taken booty, every man for himself.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "scholar": "That nobody asked for this gift is inferred: no order for it is told.",
+   "checked": "opened"
+  }
+ ],
+ "last-penalty-out-of-private-hands": [
+  {
+   "find": "finders-bring-and-do-not-judge",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:32-34",
+   "account": "Some find a man gathering sticks on the Sabbath. They bring him to Moses, Aaron and all the congregation. He is put in custody, because it had not been declared what should be done to him. Yahweh rules that he must die, and all the congregation stones him.",
+   "quote": "Those who found him gathering sticks brought him to Moses and Aaron, and to all the congregation.",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "checked": "opened"
+  }
+ ],
+ "proof-comes-after-the-doing": [
+  {
+   "find": "how-is-answered-by-watch",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:21-24",
+   "account": "Moses points to six hundred thousand men on foot and asks whether all flocks or all the fish of the sea would do. Yahweh asks if his hand has grown short and says that he will now see. Moses goes out and tells the people.",
+   "quote": "Has Yahweh’s hand grown short? Now you will see whether my word will happen to you or not.",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "checked": "opened"
+  }
+ ],
+ "claimant-asks-judges-allow": [
+  {
+   "find": "assembly-between-striker-and-avenger",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:19-21",
+   "account": "The avenger of blood himself puts the murderer to death when he meets him.",
+   "quote": "The avenger of blood shall himself put the murderer to death. When he meets him, he shall put him to death.",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "assembly-between-striker-and-avenger",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:24-25",
+   "account": "In the unwitting case the congregation judges between the striker and the avenger. It delivers the man out of the avenger's hand and restores him to his city of refuge.",
+   "quote": "then the congregation shall judge between the striker and the avenger of blood according to these ordinances.",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "suspicion-without-witness-goes-to-a-set-test": [
+  {
+   "find": "suspicion-without-witness-goes-to-a-set-test",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:11-31",
+   "account": "A husband is jealous, his wife is defiled or is not, and there is no witness. He brings her to the priest, who has her swear, writes the curses, wipes them into the water of bitterness and has her drink. If she is defiled, her body swells and she is a curse among her people; if she is clean, she is free and conceives.",
+   "quote": "If the woman isn’t defiled, but is clean; then she shall be free, and shall conceive offspring.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "scholar": "Some scholars read the rite as shielding the wife from a husband's or mob's own justice; others stress that it binds only her. Both are readers' inferences (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "sign-given-once-at-the-start": [
+  {
+   "find": "sign-given-once-at-the-start",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:25",
+   "account": "The Spirit rests on the seventy elders and they prophesy, but they do so no more.",
+   "quote": "When the Spirit rested on them, they prophesied, but they did so no more.",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "scholar": "Some old versions read \"and did not cease\" (from memory, not checked). That the prophesying serves as the sign of office, and that they keep the office after it, is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "closed-questions-and-a-sample": [
+  {
+   "find": "questions-set-before-the-scouting-and-a-sample",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:17-26",
+   "account": "Moses asks whether the people are strong or weak, few or many, the land good or bad, the cities camps or strongholds, the soil fertile or poor. They are to bring some of the fruit. After forty days they return and show a cluster of grapes, pomegranates and figs.",
+   "quote": "See the land, what it is; and the people who dwell therein, whether they are strong or weak, whether they are few or many;",
+   "source": "https://ebible.org/eng-web/NUM13.htm",
+   "checked": "opened"
+  }
+ ],
+ "error-has-a-way-back-defiance-has-none": [
+  {
+   "find": "error-has-a-way-back-defiance-has-none",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:22-31",
+   "account": "If the congregation errs without knowing, it brings a bull and a goat and is forgiven. If one person errs, he brings a female goat and is forgiven. Whoever acts with a high hand despises Yahweh's word and is cut off, and his iniquity is on him.",
+   "quote": "But the soul who does anything with a high hand, whether he is native-born or a foreigner, blasphemes Yahweh.",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "checked": "opened"
+  }
+ ],
+ "persons-matched-goods-swapped-whole": [
+  {
+   "find": "persons-matched-goods-swapped-whole",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:41, 45-47",
+   "account": "The Levites are taken instead of the firstborn, and their livestock instead of Israel's firstborn livestock. The firstborn sons in excess are redeemed at five shekels each. No count or payment is told for the animals.",
+   "quote": "and the livestock of the Levites instead of all the firstborn among the livestock of the children of Israel.",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "scholar": "That the animals were not counted is inferred from the silence of the text.",
+   "checked": "opened"
+  }
+ ],
+ "credited-as-if-earned": [
+  {
+   "find": "credited-as-if-grown",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:27-30",
+   "account": "The Levites' offering out of the tithe is credited to them as though it were grain of the threshing floor and the fullness of the wine press.",
+   "quote": "Your wave offering shall be credited to you, as though it were the grain of the threshing floor, and as the fullness of the wine press.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  }
+ ],
+ "balking-tool-with-a-good-record": [
+  {
+   "find": "balking-tool-with-a-good-record",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:27-33",
+   "account": "Balaam strikes the donkey a third time and wishes he had a sword. She asks if she was ever in the habit of doing this, and he says no. His eyes are opened and he sees the angel, who says that had she not turned away he would have killed Balaam and let her live.",
+   "quote": "Was I ever in the habit of doing so to you?” He said, “No.”",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "checked": "opened"
+  }
+ ],
+ "size-by-count-place-by-lot": [
+  {
+   "find": "size-by-count-place-by-lot",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:52-56",
+   "account": "The land is to be divided by the number of names, more to the more and less to the fewer. Yet it is to be divided by lot, between the more and the fewer.",
+   "quote": "Notwithstanding, the land shall be divided by lot. According to the names of the tribes of their fathers they shall inherit.",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "scholar": "How count and lot fit together is not spelled out here; that size goes by count and place by lot is the common reading (from memory, not checked), helped by 33:54.",
+   "checked": "opened"
+  },
+  {
+   "find": "size-by-count-place-by-lot",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 33:54",
+   "account": "Larger groups receive a larger inheritance and smaller groups a smaller one. Wherever the lot falls to any man, that is his.",
+   "quote": "Wherever the lot falls to any man, that shall be his.",
+   "source": "https://ebible.org/eng-web/NUM33.htm",
+   "checked": "opened"
+  }
+ ],
+ "who-is-counted-depends-on-the-use": [
+  {
+   "find": "count-rule-follows-the-use",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:2-4",
+   "account": "The count takes those from twenty years old and upward who are able to go out to war.",
+   "quote": "from twenty years old and upward, by their fathers’ houses, all who are able to go out to war in Israel.",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "count-rule-follows-the-use",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:57-62",
+   "account": "The Levites are counted separately, every male from a month old. They are not counted with the rest because they have no inheritance.",
+   "quote": "Those who were counted of them were twenty-three thousand, every male from a month old and upward",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "cut-off-follows-the-purpose",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:2-3",
+   "account": "The count of Israel takes males from twenty years old and upward, all who are able to go out to war.",
+   "quote": "from twenty years old and upward, all who are able to go out to war in Israel.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "cut-off-follows-the-purpose",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:15, 39-43",
+   "account": "The Levites who are to stand in for the firstborn are counted from a month old and upward. The firstborn are counted from the same age. The Levites come to twenty-two thousand.",
+   "quote": "You shall count every male from a month old and upward.",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "scholar": "The three family totals (7,500, 8,600, 6,200) sum to 22,300, not the 22,000 stated; many propose a copying slip in the Kohathite figure (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "cut-off-follows-the-purpose",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:2-3, 46-48",
+   "account": "The same Levites are counted again for the work, now from thirty to fifty years old. They come to eight thousand five hundred eighty.",
+   "quote": "from thirty years old and upward even until fifty years old, all who enter into the service to do the work in the Tent of Meeting.",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "dividers-named-before-the-dividing": [
+  {
+   "find": "dividers-named-before-the-dividing",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 34:13-29",
+   "account": "The land goes to nine tribes and a half, since Reuben, Gad and half of Manasseh have theirs. Eleazar and Joshua are to divide it with one prince of each tribe, and ten princes are named.",
+   "quote": "You shall take one prince of every tribe, to divide the land for inheritance.",
+   "source": "https://ebible.org/eng-web/NUM34.htm",
+   "checked": "opened"
+  }
+ ],
+ "sort-the-act-by-signs-anyone-can-see": [
+  {
+   "find": "tool-and-ill-will-decide-the-class",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:16-24",
+   "account": "Whoever strikes and kills with iron, or with a stone or wooden weapon that can kill, is a murderer; so is one who shoves in hatred or lies in wait. One who shoves suddenly without hostility, or casts a stone not seeing the man, is judged by the congregation according to these rules.",
+   "quote": "But if he shoved him suddenly without hostility, or hurled on him anything without lying in wait,",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-scout-from-each-group": [
+  {
+   "find": "one-scout-from-every-tribe",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:1-16",
+   "account": "Moses is told to send a man of every tribe to spy out Canaan, each a prince among them. All are heads of Israel, and they are listed by name.",
+   "quote": "Of every tribe of their fathers, you shall send a man, every one a prince among them.",
+   "source": "https://ebible.org/eng-web/NUM13.htm",
+   "scholar": "In Deuteronomy 1.22 the people ask for the scouts (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "head-of-each-group-stands-with-the-counters",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:2-19, 44",
+   "account": "Yahweh tells Moses and Aaron to count the men by their divisions. A man of every tribe, head of his fathers' house, is to stand with them, and each is named. The closing line lists Moses, Aaron and the twelve princes as those who counted.",
+   "quote": "With you there shall be a man of every tribe, each one head of his fathers’ house.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "head-of-each-group-stands-with-the-counters",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:34, 46",
+   "account": "The Levites who serve are counted by Moses and Aaron together with the princes of the congregation.",
+   "quote": "Moses and Aaron and the princes of the congregation counted the sons of the Kohathites by their families, and by their fathers’ houses,",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "word-and-man-apart": [
+  {
+   "find": "once-offered-never-common-again",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:37-38",
+   "account": "The censers of the burned men are taken out of the fire, for they are holy. They are holy because they were offered before Yahweh, though by men who sinned. They become a cover for the altar.",
+   "quote": "for they offered them before Yahweh. Therefore they are holy.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "line-for-each-who-had-a-hand": [
+  {
+   "find": "song-that-names-the-diggers",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:16-18",
+   "account": "At Beer, Yahweh tells Moses to gather the people for water. Israel sings to the well that the princes and nobles dug with the scepter and their poles.",
+   "quote": "the well, which the princes dug, which the nobles of the people dug, with the scepter, and with their poles.",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "checked": "opened"
+  }
+ ],
+ "strict-form-broken-only-where-it-differs": [
+  {
+   "find": "list-with-notes-at-the-odd-entries",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 26:5-51",
+   "account": "Each tribe's families are listed and its number given, then the grand total. Notes stop at Dathan and Abiram, who were swallowed; at Er and Onan, who died in Canaan; and at Zelophehad, who had daughters only.",
+   "quote": "Zelophehad the son of Hepher had no sons, but daughters: and the names of the daughters of Zelophehad were Mahlah, Noah, Hoglah, Milcah, and Tirzah.",
+   "source": "https://ebible.org/eng-web/NUM26.htm",
+   "checked": "opened"
+  }
+ ],
+ "closing-line-says-what-this-was": [
+  {
+   "find": "closing-line-says-what-this-was",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 30:16",
+   "account": "The law of vows closes by naming its scope: between a man and his wife, and between a father and his young daughter in his house.",
+   "quote": "These are the statutes which Yahweh commanded Moses, between a man and his wife, between a father and his daughter",
+   "source": "https://ebible.org/eng-web/NUM30.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-line-says-what-this-was",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 36:13",
+   "account": "The book closes by saying that these are the commandments Yahweh gave by Moses to Israel in the plains of Moab by the Jordan at Jericho.",
+   "quote": "These are the commandments and the ordinances which Yahweh commanded by Moses to the children of Israel in the plains of Moab by the Jordan at Jericho.",
+   "source": "https://ebible.org/eng-web/NUM36.htm",
+   "checked": "opened"
+  }
+ ],
+ "name-that-tells-what-happened": [
+  {
+   "find": "place-named-for-what-went-wrong",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:3",
+   "account": "The place is called Taberah because Yahweh's fire burned among them.",
+   "quote": "The name of that place was called Taberah, because Yahweh’s fire burned among them.",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "scholar": "The Hebrew name means burning (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "place-named-for-what-went-wrong",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:34",
+   "account": "The place where those who lusted are buried is called Kibroth Hattaavah.",
+   "quote": "The name of that place was called Kibroth Hattaavah, because there they buried the people who lusted.",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "scholar": "The Hebrew name means graves of craving (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "place-named-for-what-went-wrong",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:24",
+   "account": "Here the event is a good one: the valley is named Eshcol for the cluster of grapes cut there.",
+   "quote": "That place was called the valley of Eshcol, because of the cluster which the children of Israel cut down from there.",
+   "source": "https://ebible.org/eng-web/NUM13.htm",
+   "scholar": "Eshcol means cluster (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "one-step-in-then-one-law": [
+  {
+   "find": "one-law-for-native-and-foreigner",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:14",
+   "account": "A foreigner living among them who desires to keep the Passover does so by its statute and ordinance.",
+   "quote": "You shall have one statute, both for the foreigner and for him who is born in the land.",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-law-for-native-and-foreigner",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:14-16, 26, 29-30",
+   "account": "The foreigner brings offerings as Israel does. One law covers him when he errs unwittingly, and the one who acts with a high hand is cut off whether native-born or foreigner.",
+   "quote": "One law and one ordinance shall be for you and for the stranger who lives as a foreigner with you.",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "checked": "opened"
+  }
+ ],
+ "promise-in-two-lists": [
+  {
+   "find": "if-you-then-we",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:1-3",
+   "account": "The king of Arad takes some of Israel captive. Israel vows to destroy his cities utterly if Yahweh delivers the people into its hand. He does, and they destroy them and their cities; the place is named Hormah.",
+   "quote": "If you will indeed deliver this people into my hand, then I will utterly destroy their cities.",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "checked": "opened"
+  }
+ ],
+ "old-name-beside-the-new": [
+  {
+   "find": "roll-keeps-the-old-name-and-notes-the-new",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 13:8, 16",
+   "account": "The scout from Ephraim is listed as Hoshea the son of Nun. The list closes by saying that Moses called him Joshua.",
+   "quote": "Moses called Hoshea the son of Nun Joshua.",
+   "source": "https://ebible.org/eng-web/NUM13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "new-holder-renames",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 32:37-42",
+   "account": "The children of Reuben build cities and give them other names. Jair calls the villages he takes Havvoth Jair, and Nobah names Kenath after himself.",
+   "quote": "They gave other names to the cities which they built.",
+   "source": "https://ebible.org/eng-web/NUM32.htm",
+   "checked": "opened"
+  }
+ ],
+ "count-that-can-be-added-up": [
+  {
+   "find": "one-formula-per-entry-then-the-total",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:20-46",
+   "account": "Twelve tribes are listed in one formula: generations, families, fathers' houses, age, fitness for war, then the number. The sum is six hundred three thousand five hundred fifty.",
+   "quote": "all those who were counted were six hundred three thousand five hundred fifty.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-formula-per-entry-then-the-total",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 2:3-32",
+   "account": "The same tribe figures come again, now grouped in four camps of three. Each camp has its total, and the grand total is the same as before.",
+   "quote": "All who were counted of the camp of Judah were one hundred eighty-six thousand four hundred, according to their divisions.",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-formula-per-entry-then-the-total",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:12-88",
+   "account": "Twelve princes bring the same gift, and each gift is written out in full under its giver's name. Then the platters, bowls, ladles and animals are totalled by number and weight.",
+   "quote": "all the silver of the vessels two thousand four hundred shekels, according to the shekel of the sanctuary;",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "losses-tallied-by-cause",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:49",
+   "account": "Fourteen thousand seven hundred die by the plague. Those who died about the matter of Korah are named as additional.",
+   "quote": "fourteen thousand seven hundred, in addition to those who died about the matter of Korah.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "every-sum-written-out",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:32-47",
+   "account": "The totals of sheep, cattle, donkeys and persons are listed, then the fighters' half of each and the tribute from it. The people's half is listed too, and one in fifty is taken from it for the Levites.",
+   "quote": "and Yahweh’s tribute of the sheep was six hundred seventy-five.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "stop-with-its-grade-and-exception": [
+  {
+   "find": "two-grades-of-rest",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 29:1",
+   "account": "On the first day of the seventh month there is a holy convocation, and no regular work is done.",
+   "quote": "you shall have a holy convocation; you shall do no regular work.",
+   "source": "https://ebible.org/eng-web/NUM29.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-grades-of-rest",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 29:7",
+   "account": "On the tenth day there is a holy convocation, the people afflict their souls, and no kind of work is done.",
+   "quote": "You shall afflict your souls. You shall do no kind of work;",
+   "source": "https://ebible.org/eng-web/NUM29.htm",
+   "checked": "opened"
+  }
+ ],
+ "pay-the-substitute-or-lose-it": [
+  {
+   "find": "must-buy-back-may-not-buy-back",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:15-18",
+   "account": "Everything that opens the womb is the priests'. The firstborn of man and of unclean animals must be redeemed, from a month old, for five shekels by the sanctuary's weight. The firstborn of cow, sheep or goat may not be redeemed: the blood and fat go to the altar and the meat to the priest.",
+   "quote": "But you shall not redeem the firstborn of a cow, or the firstborn of a sheep, or the firstborn of a goat. They are holy.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  }
+ ],
+ "unit-defined-beside-the-figure": [
+  {
+   "find": "one-kept-standard-for-every-weight",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:47, 50",
+   "account": "The price is five shekels a head by the shekel of the sanctuary, which is twenty gerahs. The sum received is given in the same unit.",
+   "quote": "according to the shekel of the sanctuary you shall take them (the shekel is twenty gerahs);",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-kept-standard-for-every-weight",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:13, 85-86",
+   "account": "Each prince's silver, and then the total of silver and of gold, is given by the same shekel.",
+   "quote": "all the silver of the vessels two thousand four hundred shekels, according to the shekel of the sanctuary;",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "checked": "opened"
+  }
+ ],
+ "written-measures-and-a-model-shown": [
+  {
+   "find": "made-after-a-shown-pattern",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:4",
+   "account": "The lamp stand is beaten work of gold from base to flowers, made according to the pattern that Yahweh had shown Moses.",
+   "quote": "He made the lamp stand according to the pattern which Yahweh had shown Moses.",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-step-away-costs-less": [
+  {
+   "find": "taint-weakens-by-hop",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:14-16",
+   "account": "When a man dies in a tent, everyone in it or entering it is unclean seven days. Every open vessel with no cover bound on it is unclean. In the open field, touching a corpse, a bone or a grave has the same effect.",
+   "quote": "Every open vessel, which has no covering bound on it, is unclean.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "taint-weakens-by-hop",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:22",
+   "account": "Whatever the unclean person touches becomes unclean. The one who touches it is unclean until evening.",
+   "quote": "Whatever the unclean person touches shall be unclean; and the soul that touches it shall be unclean until evening.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  }
+ ],
+ "promise-held-stricter-than-a-gift": [
+  {
+   "find": "fixed-floor-plus-what-was-promised",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 6:21",
+   "account": "This is the Nazirite's offering, in addition to what he is able to afford. As he vowed, so he must do, after the law of his separation.",
+   "quote": "According to his vow which he vows, so he must do after the law of his separation.",
+   "source": "https://ebible.org/eng-web/NUM06.htm",
+   "checked": "opened"
+  }
+ ],
+ "grade-decides-who-and-where": [
+  {
+   "find": "share-by-kind-and-eater",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:8-13",
+   "account": "The most holy offerings are for Aaron and his sons, and every male shall eat of them. The wave offerings and first fruits are for sons and daughters too, and everyone clean in the house may eat.",
+   "quote": "I have given them to you, and to your sons and to your daughters with you, as a portion forever. Everyone who is clean in your house shall eat of it.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  }
+ ],
+ "put-out-with-the-way-back-set": [
+  {
+   "find": "put-outside-the-camp",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:1-4",
+   "account": "Lepers, those with a discharge and those unclean by a corpse, male and female, are put outside the camp so that they do not defile it, since Yahweh dwells there. The people do so.",
+   "quote": "You shall put both male and female outside of the camp so that they don’t defile their camp, in the midst of which I dwell.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "scholar": "The ways back are given in other laws, not in this passage (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "on-the-list-though-not-present": [
+  {
+   "find": "on-the-list-though-not-in-the-room",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 11:26",
+   "account": "Eldad and Medad stay in the camp. They are among those written but have not gone out to the tent. The Spirit rests on them and they prophesy in the camp.",
+   "quote": "They were of those who were written, but had not gone out to the Tent; and they prophesied in the camp.",
+   "source": "https://ebible.org/eng-web/NUM11.htm",
+   "scholar": "The text does not say why they stayed; that the list is the cause is a reader's inference from the wording.",
+   "checked": "opened"
+  }
+ ],
+ "wreck-built-into-the-barrier": [
+  {
+   "find": "failed-tool-fixed-where-the-next-would-try",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:36-40",
+   "account": "Eleazar takes up the bronze censers of the burned men, which are holy because they were offered. They are beaten into plates to cover the altar. They are a memorial, so that no one outside Aaron's line comes near to burn incense and becomes like Korah.",
+   "quote": "Let them be beaten into plates for a covering of the altar, for they offered them before Yahweh.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-says-where-he-belongs": [
+  {
+   "find": "each-declares-his-own-line-before-the-count",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:17-19",
+   "account": "On the first day of the second month all the congregation is gathered. They declare their ancestry by families and fathers' houses, and are counted one by one from twenty years old.",
+   "quote": "and they declared their ancestry by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, one by one.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  }
+ ],
+ "unusual-case-looks-unusual": [
+  {
+   "find": "plain-offering-marks-the-kind-of-case",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:15",
+   "account": "The husband brings barley meal for his wife. No oil or frankincense is put on it, for it is a meal offering of jealousy that brings iniquity to memory.",
+   "quote": "He shall pour no oil on it, nor put frankincense on it, for it is a meal offering of jealousy, a meal offering of memorial, bringing iniquity to memory.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "accepted-is-not-yet-used": [
+  {
+   "find": "gift-waits-for-word-before-it-is-used",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:3-6",
+   "account": "The princes present wagons and oxen before the tabernacle. Yahweh tells Moses to accept them, for the service of the tent, and to give them to the Levites. Then Moses takes them and gives them out.",
+   "quote": "Accept these from them, that they may be used in doing the service of the Tent of Meeting;",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "scholar": "That nobody had asked for the gift is inferred: no order for it is told.",
+   "checked": "opened"
+  }
+ ],
+ "reserved-means-not-used-at-all": [
+  {
+   "find": "unused-material-for-the-cure",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:2",
+   "account": "The people are to bring a red heifer without spot or defect, on which no yoke has ever been laid.",
+   "quote": "a red heifer without spot, in which is no defect, and which was never yoked",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  }
+ ],
+ "proof-kept-where-it-was-tested": [
+  {
+   "find": "proof-kept-to-close-the-question",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 17:10-11",
+   "account": "Yahweh tells Moses to put Aaron's rod back before the covenant. It is to be kept as a token against the rebellious, so that the complaining ends and they do not die. Moses does so.",
+   "quote": "Put back the rod of Aaron before the covenant, to be kept for a token against the children of rebellion",
+   "source": "https://ebible.org/eng-web/NUM17.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-dates-and-the-first-one-counts": [
+  {
+   "find": "third-day-and-seventh",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:11-12",
+   "account": "Whoever touches a dead body is unclean seven days. He purifies himself on the third day and is clean on the seventh. If he does not do so on the third day, he is not clean on the seventh.",
+   "quote": "if he doesn’t purify himself the third day, then the seventh day he shall not be clean.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "third-day-and-seventh",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:19",
+   "account": "A clean person sprinkles the unclean on the third day and on the seventh. On the seventh day the man washes and bathes, and is clean at evening.",
+   "quote": "The clean person shall sprinkle on the unclean on the third day, and on the seventh day.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "third-day-and-seventh",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:19",
+   "account": "After the war on Midian, whoever has killed or touched the slain stays outside the camp seven days. They and their captives purify themselves on the third day and on the seventh.",
+   "quote": "purify yourselves on the third day and on the seventh day, you and your captives.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "met-outside-on-the-way-back": [
+  {
+   "find": "met-and-held-outside-the-camp",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:12-20",
+   "account": "The army brings captives and plunder toward the camp. Moses, Eleazar and the princes go out to meet them. Moses is angry with the officers that the women were spared. He orders the boys and the women who have known a man killed, and the other girls kept alive for the men. Those who killed or touched the slain stay outside seven days.",
+   "quote": "Moses and Eleazar the priest, with all the princes of the congregation, went out to meet them outside of the camp.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "met-and-held-outside-the-camp",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:24",
+   "account": "On the seventh day they wash their clothes and are clean. Afterward they may come into the camp.",
+   "quote": "You shall wash your clothes on the seventh day, and you shall be clean. Afterward you shall come into the camp.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "hardest-test-it-can-stand": [
+  {
+   "find": "harshest-cleansing-it-can-bear",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:21-23",
+   "account": "Eleazar tells the men of war that metals, and all that can withstand fire, must go through fire and also be purified with the water. All that does not withstand fire goes through the water.",
+   "quote": "everything that may withstand the fire, you shall make to go through the fire, and it shall be clean; nevertheless it shall be purified with the water for impurity.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "order-that-says-what-it-answers": [
+  {
+   "find": "retaliation-names-its-ground",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 25:16-18",
+   "account": "Yahweh tells Moses to harass and strike the Midianites, because they harassed Israel with their wiles in the matter of Peor and of Cozbi.",
+   "quote": "for they harassed you with their wiles, wherein they have deceived you in the matter of Peor",
+   "source": "https://ebible.org/eng-web/NUM25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "retaliation-names-its-ground",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:2-3",
+   "account": "Yahweh orders Moses to avenge Israel on the Midianites. Moses tells the people to arm men from among them to carry it out.",
+   "quote": "Arm men from among you for war, that they may go against Midian, to execute Yahweh’s vengeance on Midian.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "wronged-one-pleads-for-the-wrongdoer": [
+  {
+   "find": "wronged-one-pleads-for-the-wrongdoer",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 12:10-15",
+   "account": "Miriam is leprous. Aaron calls Moses his lord, owns that they have acted foolishly and sinned, and asks for her. Moses, against whom they had spoken, cries to Yahweh to heal her. She is still shut out for seven days and then brought in.",
+   "quote": "Oh, my lord, please don’t count this sin against us, in which we have done foolishly, and in which we have sinned.",
+   "source": "https://ebible.org/eng-web/NUM12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-wronged-one-intercedes",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:7",
+   "account": "The people tell Moses that they sinned by speaking against Yahweh and against him, and ask him to pray. Moses prays for the people.",
+   "quote": "We have sinned, because we have spoken against Yahweh and against you. Pray to Yahweh, that he take away the serpents from us.",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "plea-built-on-the-judges-name-and-words",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:13-20",
+   "account": "Moses says that the nations will conclude Yahweh was not able to bring the people in. He quotes Yahweh's words that he is slow to anger and forgives, yet does not clear the guilty. He asks for pardon as they have been forgiven from Egypt until now, and it is granted.",
+   "quote": "Because Yahweh was not able to bring this people into the land which he swore to them, therefore he has slain them in the wilderness.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "scholar": "The quoted words are those of Exodus 34.6-7 (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "frame-goes-ahead-of-what-it-holds": [
+  {
+   "find": "frame-goes-ahead-of-what-it-holds",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:17, 21",
+   "account": "After Judah's camp the tabernacle is taken down and Gershon and Merari carry it forward. After Reuben's camp the Kohathites set out with the sanctuary. The others set up the tabernacle before they arrive.",
+   "quote": "The Kohathites set forward, bearing the sanctuary. The others set up the tabernacle before they arrived.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "checked": "opened"
+  }
+ ],
+ "guide-goes-ahead-to-find-the-camp": [
+  {
+   "find": "leader-of-the-way-goes-ahead",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:33-34",
+   "account": "They leave the mountain for three days' journey. The ark goes before them to seek out a resting place, and the cloud is over them by day.",
+   "quote": "The ark of Yahweh’s covenant went before them three days’ journey, to seek out a resting place for them.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "scholar": "This stands beside the order of march in which the holy things go in the middle (Numbers 2.17, 10.21); readers explain it in different ways (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "debt-outlives-the-creditor": [
+  {
+   "find": "debt-outlives-the-creditor",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:8",
+   "account": "If the man has no kinsman to receive the restitution, it is made to Yahweh and belongs to the priest, in addition to the ram.",
+   "quote": "But if the man has no kinsman to whom restitution may be made for the guilt, the restitution for guilt which is made to Yahweh shall be the priest’s,",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "scholar": "That the wronged man is dead is implied by the mention of a kinsman, not stated.",
+   "checked": "opened"
+  }
+ ],
+ "first-share-first": [
+  {
+   "find": "first-of-the-batch-goes-first",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:18-21",
+   "account": "When the people eat of the bread of the land, they offer up a cake from the first of their dough, as they do from the threshing floor, throughout their generations.",
+   "quote": "Of the first of your dough you shall offer up a cake for a wave offering.",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "checked": "opened"
+  }
+ ],
+ "confess-repay-add-a-fifth": [
+  {
+   "find": "confess-repay-add-a-fifth",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:5-8",
+   "account": "A man or woman who has done wrong, and so trespassed against Yahweh, confesses the sin, makes restitution in full, adds a fifth and gives it to the one wronged. A ram of atonement is named beside it.",
+   "quote": "and he shall make restitution for his guilt in full, add to it the fifth part of it, and give it to him in respect of whom he has been guilty.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "guilt-is-in-skipping-the-wash": [
+  {
+   "find": "refusing-the-cure-is-the-offence",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:13",
+   "account": "Whoever touches a dead man and does not purify himself defiles Yahweh's tabernacle and is cut off from Israel. The water was not sprinkled on him, so his uncleanness is still on him.",
+   "quote": "because the water for impurity was not sprinkled on him, he shall be unclean. His uncleanness is yet on him.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "refusing-the-cure-is-the-offence",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:20",
+   "account": "The man who is unclean and does not purify himself is cut off from the assembly, because he has defiled the sanctuary.",
+   "quote": "But the man who shall be unclean, and shall not purify himself, that soul shall be cut off from among the assembly",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  }
+ ],
+ "ready-before-the-case": [
+  {
+   "find": "rules-given-for-a-state-not-yet-reached",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:2, 18",
+   "account": "The laws on offerings and on dough begin with the time when the people have come into the land that is given to them.",
+   "quote": "When you have come into the land of your habitations, which I give to you,",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "scholar": "These laws stand right after the sentence of forty years. That this is a sign that the promise still holds is a reader's inference from the order.",
+   "checked": "opened"
+  }
+ ],
+ "packed-with-its-own-tools": [
+  {
+   "find": "packed-with-its-own-tools",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 4:5-14",
+   "account": "The table goes with its dishes and bread, the lamp stand with its snuffers and oil vessels, the altar with its pans, hooks and shovels. Sealskin is the outer cover for these. The ark has the veil, then sealskin, then a blue cloth over it.",
+   "quote": "put a covering of sealskin on it, spread a blue cloth over it, and put in its poles.",
+   "source": "https://ebible.org/eng-web/NUM04.htm",
+   "scholar": "That the blue outside marks out the ark on the march is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "two-outcomes-set-side-by-side": [
+  {
+   "find": "both-outcomes-spoken-before-the-test",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:19-24",
+   "account": "The priest says: if no man has lain with you, be free from this water; if you have gone astray, may the curse come. The woman says \"Amen, Amen\". He writes the curses in a book and wipes them into the water.",
+   "quote": "If no man has lain with you, and if you haven’t gone aside to uncleanness, being under your husband’s authority, be free from this water of bitterness that brings a curse.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "breach-voids-the-days-already-served": [
+  {
+   "find": "breach-voids-the-days-already-served",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 6:9-12",
+   "account": "If a man dies very suddenly beside the Nazirite, his head is defiled. He shaves it on the seventh day, brings two birds on the eighth, and his head is made holy that day. He dedicates his days again with a lamb, and the former days are void.",
+   "quote": "but the former days shall be void, because his separation was defiled.",
+   "source": "https://ebible.org/eng-web/NUM06.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-gift-a-day-each": [
+  {
+   "find": "same-gift-a-day-each",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:10-83",
+   "account": "The princes come with gifts for the dedication of the altar. Yahweh says that each shall offer on his own day. From Nahshon of Judah on the first day to Ahira of Naphtali on the twelfth, each gives the same vessels and animals.",
+   "quote": "They shall offer their offering, each prince on his day, for the dedication of the altar.",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "scholar": "The order of days is the marching order of chapter 2. That equal gifts prevent rivalry is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "second-date-for-the-hindered": [
+  {
+   "find": "second-date-for-the-hindered",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:10-13",
+   "account": "Whoever is unclean by a dead body or far away on a journey keeps the Passover on the fourteenth day of the second month, by all its statutes. One who is clean and not on a journey and fails to keep it is cut off from his people.",
+   "quote": "But the man who is clean, and is not on a journey, and fails to keep the Passover, that soul shall be cut off from his people.",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
+   "checked": "opened"
+  }
+ ],
+ "small-code-of-signals": [
+  {
+   "find": "small-code-of-signals",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:2-10",
+   "account": "Both trumpets call the whole congregation, one calls the princes. A first alarm moves the camps on the east, a second those on the south; for an assembly they blow but sound no alarm. The priests blow them, also in war and at the feasts.",
+   "quote": "But when the assembly is to be gathered together, you shall blow, but you shall not sound an alarm.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "scholar": "The text gives alarms for the east and south only; the ancient Greek version adds the west and north (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "stated-complaint-then-the-real-one": [
+  {
+   "find": "stated-complaint-then-the-real-one",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 12:1-8",
+   "account": "Miriam and Aaron speak against Moses because of his Cushite wife. Then they ask whether Yahweh has spoken only with Moses. Yahweh's answer deals with how he speaks with Moses and does not mention the wife.",
+   "quote": "Has Yahweh indeed spoken only with Moses? Hasn’t he spoken also with us?",
+   "source": "https://ebible.org/eng-web/NUM12.htm",
+   "scholar": "That the marriage is a pretext is a reader's inference; the text only sets the two side by side.",
+   "checked": "opened"
+  }
+ ],
+ "shut-out-for-a-fixed-time-while-all-wait": [
+  {
+   "find": "shut-out-for-a-fixed-time-while-all-wait",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 12:14-16",
+   "account": "Yahweh says that a daughter whose father spat in her face would be ashamed seven days. Miriam is to be shut out seven days and then brought in. The people do not travel until she is back, and then they set out.",
+   "quote": "Miriam was shut up outside of the camp seven days, and the people didn’t travel until Miriam was brought in again.",
+   "source": "https://ebible.org/eng-web/NUM12.htm",
+   "scholar": "Aaron, who spoke with her, is not punished in the text.",
+   "checked": "opened"
+  }
+ ],
+ "pardoned-but-still-barred": [
+  {
+   "find": "pardoned-but-still-barred",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:20-24",
+   "account": "Yahweh says that he has pardoned according to Moses' word. But the men who saw his signs and tested him ten times shall not see the land. Caleb, who followed fully, shall be brought in.",
+   "quote": "surely they shall not see the land which I swore to their fathers, neither shall any of those who despised me see it.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-order-that-expired": [
+  {
+   "find": "late-obedience-is-a-new-offence",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:25, 39-45",
+   "account": "After the refusal the people are told to turn back toward the Red Sea. Next morning they say that they have sinned and will go up to the promised place. Moses tells them that this now disobeys and will not prosper. They go up; the ark and Moses stay in the camp, and the Amalekites and Canaanites beat them down.",
+   "quote": "Why now do you disobey the commandment of Yahweh, since it shall not prosper?",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  }
+ ],
+ "summons-refused-in-the-leaders-own-words": [
+  {
+   "find": "summons-refused-in-the-leaders-own-words",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:12-14, 25",
+   "account": "Moses sends for Dathan and Abiram and they say that they won't come up. They call Egypt the land of milk and honey and say that he has not brought them into one or given them fields. Later Moses goes to them, with the elders following.",
+   "quote": "Is it a small thing that you have brought us up out of a land flowing with milk and honey, to kill us in the wilderness, but you must also make yourself a prince over us?",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "scholar": "\"Is it a small thing\" repeats Moses' words to Korah in 16.9. That they mock him with it is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "proof-does-not-settle-the-crowd": [
+  {
+   "find": "proof-does-not-settle-the-crowd",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:41-49",
+   "account": "On the day after the deaths all the congregation complains that Moses and Aaron have killed Yahweh's people. They gather against the two, and the glory appears at the tent. A plague then breaks out and kills fourteen thousand seven hundred.",
+   "quote": "You have killed Yahweh’s people!",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "stands-between-dead-and-living": [
+  {
+   "find": "stands-between-dead-and-living",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:46-50",
+   "account": "Moses tells Aaron to take fire from the altar in his censer and go quickly, for the plague has begun. Aaron runs into the middle of the assembly, puts on incense and makes atonement. He stands between the dead and the living and the plague is stayed, after fourteen thousand seven hundred have died. Then he returns to Moses.",
+   "quote": "He stood between the dead and the living; and the plague was stayed.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "scholar": "Incense in a censer was the act by which the two hundred fifty died (16.35). That the same tool saves in the right hands is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "signal-that-also-calls-on-the-one-above": [
+  {
+   "find": "signal-that-also-calls-on-the-one-above",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:9-10",
+   "account": "In war in their own land they sound an alarm with the trumpets and are remembered before Yahweh and saved. At feasts and new months they blow them over the offerings as a memorial.",
+   "quote": "Then you will be remembered before Yahweh your God, and you will be saved from your enemies.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "checked": "opened"
+  }
+ ],
+ "attacked-leader-goes-down-before-he-answers": [
+  {
+   "find": "attacked-leader-goes-down-before-he-answers",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 14:5",
+   "account": "The people talk of choosing another leader. Moses and Aaron fall on their faces before the whole assembly.",
+   "quote": "Then Moses and Aaron fell on their faces before all the assembly of the congregation of the children of Israel.",
+   "source": "https://ebible.org/eng-web/NUM14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "attacked-leader-goes-down-before-he-answers",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 16:4-5",
+   "account": "Korah's company says that Moses takes too much on himself. He falls on his face and then speaks to them.",
+   "quote": "When Moses heard it, he fell on his face.",
+   "source": "https://ebible.org/eng-web/NUM16.htm",
+   "checked": "opened"
+  }
+ ],
+ "tithe-of-the-tithe": [
+  {
+   "find": "tithe-of-the-tithe",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:25-32",
+   "account": "When the Levites take the tithe from the people, they offer a tithe of it, from all its best, and it goes to Aaron the priest. After that they may eat the rest anywhere with their households as reward for service. They bear no sin by it once the best has been lifted out.",
+   "quote": "then you shall offer up a wave offering of it for Yahweh, a tithe of the tithe.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "checked": "opened"
+  }
+ ],
+ "cleanser-made-ahead": [
+  {
+   "find": "cleanser-made-ahead",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:9",
+   "account": "A clean man gathers the ashes of the burnt heifer and lays them in a clean place outside the camp. They are kept for the congregation for use in the water of cleansing.",
+   "quote": "it shall be kept for the congregation of the children of Israel for use in water for cleansing impurity.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "cleanser-made-ahead",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:17",
+   "account": "For an unclean person, some of the ashes are put in a vessel and running water is poured on them.",
+   "quote": "they shall take of the ashes of the burning of the sin offering; and running water shall be poured on them in a vessel.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  }
+ ],
+ "cure-set-up-hazard-left": [
+  {
+   "find": "cure-set-up-hazard-left",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 21:6-9",
+   "account": "Venomous snakes bite the people and many die. They ask Moses to pray that the serpents be taken away. He is told to set a serpent on a pole; he makes one of bronze, and whoever is bitten and looks at it lives.",
+   "quote": "If a serpent had bitten any man, when he looked at the serpent of bronze, he lived.",
+   "source": "https://ebible.org/eng-web/NUM21.htm",
+   "scholar": "2 Kings 18:4 tells that Hezekiah later broke this serpent because people burned incense to it (from memory, not checked). That the snakes stayed is a reader's inference: the text does not say they left.",
+   "checked": "opened"
+  }
+ ],
+ "client-waits-by-the-altar": [
+  {
+   "find": "client-waits-by-the-altar",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 23:3-7",
+   "account": "Balaam tells Balak to stand by the burnt offering while he goes to see if Yahweh will meet him. God puts a word in his mouth. He returns, finds Balak and all the princes standing there, and speaks.",
+   "quote": "Stand by your burnt offering, and I will go. Perhaps Yahweh will come to meet me. Whatever he shows me I will tell you.",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "client-waits-by-the-altar",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 23:15-18",
+   "account": "The same happens at Pisgah: Balak stands by the offering, Balaam goes to the meeting and returns. Balak asks what Yahweh has spoken.",
+   "quote": "Stand here by your burnt offering, while I meet God over there.",
+   "source": "https://ebible.org/eng-web/NUM23.htm",
+   "checked": "opened"
+  }
+ ],
+ "added-to-the-daily-never-instead": [
+  {
+   "find": "added-to-the-daily-never-instead",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 28:3-10",
+   "account": "Two lambs are offered each day, one in the morning and one at evening. On the Sabbath two more are offered, in addition to the continual burnt offering.",
+   "quote": "this is the burnt offering of every Sabbath, in addition to the continual burnt offering and its drink offering.",
+   "source": "https://ebible.org/eng-web/NUM28.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "added-to-the-daily-never-instead",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 28:11-31",
+   "account": "The new moon, each day of the Passover week and the feast of weeks have their own offerings, each stated to be besides the continual one.",
+   "quote": "It shall be offered in addition to the continual burnt offering and its drink offering.",
+   "source": "https://ebible.org/eng-web/NUM28.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "added-to-the-daily-never-instead",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 29:1-6",
+   "account": "The first day of the seventh month has its own offering. It comes on top of the new moon offering and the daily one.",
+   "quote": "in addition to the burnt offering of the new moon with its meal offering, and the continual burnt offering with its meal offering",
+   "source": "https://ebible.org/eng-web/NUM29.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "set-duty-does-not-use-up-the-free-gift",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 29:39",
+   "account": "These offerings are made at the set feasts, in addition to the people's vows and free will offerings.",
+   "quote": "You shall offer these to Yahweh in your set feasts—in addition to your vows and your free will offerings",
+   "source": "https://ebible.org/eng-web/NUM29.htm",
+   "checked": "opened"
+  }
+ ],
+ "standing-correction-in-every-set": [
+  {
+   "find": "standing-correction-in-every-set",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 28:15",
+   "account": "At each new month one male goat is offered for a sin offering, in addition to the continual burnt offering.",
+   "quote": "Also, one male goat for a sin offering to Yahweh shall be offered in addition to the continual burnt offering and its drink offering.",
+   "source": "https://ebible.org/eng-web/NUM28.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "standing-correction-in-every-set",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 28:22",
+   "account": "In the Passover week one male goat is offered to make atonement. The same line returns with the feast of weeks and those of the seventh month.",
+   "quote": "and one male goat for a sin offering, to make atonement for you.",
+   "source": "https://ebible.org/eng-web/NUM28.htm",
+   "checked": "opened"
+  }
+ ],
+ "settled-first-fight-first": [
+  {
+   "find": "own-share-last-after-the-others-have-theirs",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 32:16-24",
+   "account": "Reuben and Gad say they will build folds and cities, then go armed before Israel, and not return until all have received their inheritance. Moses says that if they do so until the land is subdued, they are clear of obligation and the land is theirs. If not, their sin will find them out.",
+   "quote": "We will not return to our houses until the children of Israel have all received their inheritance.",
+   "source": "https://ebible.org/eng-web/NUM32.htm",
+   "scholar": "Joshua 22 tells of their release once the work is done (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "suspicion-from-an-old-case": [
+  {
+   "find": "suspicion-from-an-old-case",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 32:6-17",
+   "account": "Moses asks if their brothers shall go to war while they sit. He recalls how their fathers came back from Eshcol, discouraged the people and cost them forty years. The two tribes then come near and offer to go armed at the front.",
+   "quote": "Your fathers did so when I sent them from Kadesh Barnea to see the land.",
+   "source": "https://ebible.org/eng-web/NUM32.htm",
+   "checked": "opened"
+  }
+ ],
+ "answer-puts-the-list-in-another-order": [
+  {
+   "find": "answer-puts-the-list-in-another-order",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 32:16-26",
+   "account": "The two tribes say they will build sheepfolds for their livestock and cities for their little ones. Moses tells them to build cities for their little ones and folds for their sheep. They answer that their little ones, wives, flocks and livestock shall stay.",
+   "quote": "Build cities for your little ones, and folds for your sheep; and do that which has proceeded out of your mouth.",
+   "source": "https://ebible.org/eng-web/NUM32.htm",
+   "scholar": "Rashi on 32:16 reads the changed order as a rebuke (from memory, not checked); the text does not say so.",
+   "checked": "opened"
+  }
+ ],
+ "need-met-though-asked-badly": [
+  {
+   "find": "need-met-though-asked-badly",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:2-11",
+   "account": "There is no water. The people quarrel with Moses, ask why he brought them there to die, and call it an evil place. Yahweh tells Moses to bring them water out of the rock, and they and their livestock drink.",
+   "quote": "so you shall give the congregation and their livestock drink",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "checked": "opened"
+  }
+ ],
+ "ordered-harm-still-needs-cleansing": [
+  {
+   "find": "ordered-harm-still-needs-cleansing",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:7, 19-20",
+   "account": "The men fight Midian as Yahweh commanded Moses. When they return, Moses tells whoever has killed or touched the slain to stay outside the camp seven days and to purify himself, his captives and his goods.",
+   "quote": "Whoever has killed any person, and whoever has touched any slain, purify yourselves on the third day and on the seventh day",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "scholar": "The text does not remark on the contrast; it is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "border-walked-until-it-closes": [
+  {
+   "find": "border-walked-round-to-its-start",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 34:1-12",
+   "account": "The south border starts at the end of the Salt Sea and runs to the great sea, which is the west border. The north runs to Hazar Enan; the east runs from there down to the Jordan and ends at the Salt Sea.",
+   "quote": "The border shall go down to the Jordan, and end at the Salt Sea. This shall be your land according to its borders around it.",
+   "source": "https://ebible.org/eng-web/NUM34.htm",
+   "checked": "opened"
+  }
+ ],
+ "leaver-says-what-the-post-needs-another-chooses": [
+  {
+   "find": "leader-asks-for-his-successor",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:15-20",
+   "account": "Moses asks Yahweh to appoint a man to lead the people out and in, so that they are not like sheep without a shepherd. Yahweh names Joshua and tells Moses to lay his hand on him, set him before the priest and the congregation, and commission him in their sight.",
+   "quote": "Set him before Eleazar the priest, and before all the congregation; and commission him in their sight.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "leader-asks-for-his-successor",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:22-23",
+   "account": "Moses does so: he sets Joshua before Eleazar and all the congregation, lays his hands on him and commissions him.",
+   "quote": "He laid his hands on him and commissioned him, as Yahweh spoke by Moses.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened"
+  }
+ ],
+ "robe-moved-from-one-to-the-other": [
+  {
+   "find": "robes-moved-before-the-end",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:23-28",
+   "account": "Yahweh tells Moses to take Aaron and Eleazar up Mount Hor. They go up in the sight of all the congregation. Moses strips Aaron of his garments and puts them on Eleazar; Aaron dies there, and Moses and Eleazar come down.",
+   "quote": "Moses stripped Aaron of his garments, and put them on Eleazar his son. Aaron died there on the top of the mountain",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "checked": "opened"
+  }
+ ],
+ "shares-by-load-not-equal": [
+  {
+   "find": "tools-shared-by-load",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:2-9",
+   "account": "The princes give six wagons and twelve oxen. Moses, told to give them out by service, gives two wagons and four oxen to Gershon, four wagons and eight oxen to Merari, and none to Kohath, because they carry the holy things on their shoulders.",
+   "quote": "But to the sons of Kohath he gave none, because the service of the sanctuary belonged to them; they carried it on their shoulders.",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "scholar": "That Merari gets more because boards and sockets weigh more is a reader's inference; the text says only \"according to their service\".",
+   "checked": "opened"
+  }
+ ],
+ "each-gives-by-what-he-has": [
+  {
+   "find": "each-gives-by-what-it-holds",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:1-8",
+   "account": "The people give the Levites cities with pasture land around them out of their inheritance: forty-eight in all, six of them cities of refuge. From the many they take many and from the few they take few.",
+   "quote": "Everyone according to his inheritance which he inherits shall give some of his cities to the Levites.",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-small-sum-from-everyone": [
+  {
+   "find": "equal-draft-from-each-tribe",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:3-6",
+   "account": "Moses calls for a thousand men from every tribe to go against Midian. Twelve thousand are delivered and sent with Phinehas the priest.",
+   "quote": "So there were delivered, out of the thousands of Israel, a thousand from every tribe, twelve thousand armed for war.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "join-with-a-neighbour-until-it-fits": [
+  {
+   "find": "large-part-shared-small-part-each",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:2-3",
+   "account": "Twelve princes bring six covered wagons and twelve oxen: a wagon for every two princes, an ox for each.",
+   "quote": "a wagon for every two of the princes, and for each one an ox.",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-falls-due-after-he-is-gone": [
+  {
+   "find": "terms-left-with-those-who-will-judge",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 32:28-32",
+   "account": "Moses instructs Eleazar, Joshua and the heads of the tribes. If the two tribes cross over armed, they are to be given Gilead; if not, they get possessions among the others in Canaan. The two tribes answer that they will do it.",
+   "quote": "but if they will not pass over with you armed, they shall have possessions among you in the land of Canaan.",
+   "source": "https://ebible.org/eng-web/NUM32.htm",
+   "scholar": "That Moses does this because he will not cross is a reader's inference; his death is announced in 27:13.",
+   "checked": "opened"
+  }
+ ],
+ "mourning-with-a-last-day": [
+  {
+   "find": "mourning-with-a-term",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 20:29",
+   "account": "When the congregation sees that Aaron is dead, all the house of Israel weeps for him thirty days.",
+   "quote": "they wept for Aaron thirty days, even all the house of Israel.",
+   "source": "https://ebible.org/eng-web/NUM20.htm",
+   "checked": "opened"
+  }
+ ],
+ "those-he-stands-for-lay-on-hands": [
+  {
+   "find": "hands-laid-down-the-chain",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:9-12",
+   "account": "The whole congregation is assembled and the children of Israel lay their hands on the Levites. Aaron offers the Levites on Israel's behalf. The Levites then lay their hands on the heads of the two bulls, which are offered to make atonement for them.",
+   "quote": "You shall present the Levites before Yahweh. The children of Israel shall lay their hands on the Levites,",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "scholar": "That the gesture passes a role from one to the next is the usual reading (from memory, not checked); the text gives only the acts.",
+   "checked": "opened"
+  }
+ ],
+ "servers-share-fixed-in-the-rule": [
+  {
+   "find": "server-paid-from-what-is-brought",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 6:19-20",
+   "account": "At the end of the vow the priest waves the boiled shoulder, a cake and a wafer. They are his, together with the breast and the thigh.",
+   "quote": "They are holy for the priest, together with the breast that is waved and the thigh that is offered.",
+   "source": "https://ebible.org/eng-web/NUM06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "server-paid-from-what-is-brought",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:9",
+   "account": "Every heave offering presented to the priest is his.",
+   "quote": "Every heave offering of all the holy things of the children of Israel, which they present to the priest, shall be his.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "maker-keeps-no-hold": [
+  {
+   "find": "handed-over-is-owned",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 5:9-10",
+   "account": "Every heave offering of the holy things which Israel presents to the priest is his. Every man's holy things are his, and whatever any man gives the priest is the priest's.",
+   "quote": "Every man’s holy things shall be his; whatever any man gives the priest, it shall be his.",
+   "source": "https://ebible.org/eng-web/NUM05.htm",
+   "scholar": "Whom the first \"his\" means, giver or priest, is debated (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "half-to-the-few-who-went": [
+  {
+   "find": "half-to-those-who-went-half-to-those-who-stayed",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:25-30",
+   "account": "Moses, Eleazar and the heads of houses count the plunder and divide it in two, between the men who went to battle and all the congregation. One in five hundred of the fighters' half goes to Eleazar; one in fifty of the people's half goes to the Levites.",
+   "quote": "divide the plunder into two parts: between the men skilled in war, who went out to battle, and all the congregation.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "cleaner-is-soiled-by-cleaning": [
+  {
+   "find": "cleaner-made-unclean",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:7-10",
+   "account": "The priest who casts in the cedar, the man who burns the heifer, and the man who gathers the ashes must each wash his clothes. Each is unclean until evening.",
+   "quote": "He who gathers the ashes of the heifer shall wash his clothes, and be unclean until the evening.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "cleaner-made-unclean",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 19:21",
+   "account": "The one who sprinkles the water must wash his clothes. The one who touches it is unclean until evening.",
+   "quote": "He who sprinkles the water for impurity shall wash his clothes, and he who touches the water for impurity shall be unclean until evening.",
+   "source": "https://ebible.org/eng-web/NUM19.htm",
+   "checked": "opened"
+  }
+ ],
+ "extras-by-size-class": [
+  {
+   "find": "side-offering-scaled-to-the-main-one",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:3-12",
+   "account": "A lamb takes one tenth of flour and a fourth of a hin of oil and of wine. A ram takes two tenths and a third. A bull takes three tenths and a half. It is done for each animal according to the number.",
+   "quote": "According to the number that you shall prepare, so you shall do to everyone according to their number.",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "measure-fixed-by-kind",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 28:12-14",
+   "account": "Three tenths of flour go with a bull, two with the ram and one with each lamb. The wine is half a hin, a third and a fourth.",
+   "quote": "Their drink offerings shall be half a hin of wine for a bull, the third part of a hin for the ram, and the fourth part of a hin for a lamb.",
+   "source": "https://ebible.org/eng-web/NUM28.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "measure-fixed-by-kind",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 29:17-18",
+   "account": "From the second day of the feast the measures are no longer written out. They follow the number of animals, after the ordinance.",
+   "quote": "for the bulls, for the rams, and for the lambs, according to their number, after the ordinance;",
+   "source": "https://ebible.org/eng-web/NUM29.htm",
+   "checked": "opened"
+  }
+ ],
+ "servers-kept-off-the-common-roll": [
+  {
+   "find": "one-group-left-out-of-the-common-count",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:47-53",
+   "account": "The Levites are not counted among the other tribes. Yahweh forbids their census and appoints them over the tabernacle: to carry it, take it down, set it up and camp around it.",
+   "quote": "Only the tribe of Levi you shall not count, neither shall you take a census of them among the children of Israel;",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-group-left-out-of-the-common-count",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 2:33",
+   "account": "After the grand total of the camps, the text says again that the Levites were not counted.",
+   "quote": "But the Levites were not counted among the children of Israel, as Yahweh commanded Moses.",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "given-up-to-one-who-gives-them-on": [
+  {
+   "find": "given-up-then-given-on",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:9, 12",
+   "account": "The Levites are wholly given to Aaron and his sons on behalf of Israel. Yahweh says that they are his.",
+   "quote": "You shall give the Levites to Aaron and to his sons. They are wholly given to him on the behalf of the children of Israel.",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "given-up-then-given-on",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:14-19",
+   "account": "The Levites are separated from Israel and become Yahweh's. He then says that he has given them as a gift to Aaron and his sons to do Israel's service in the tent.",
+   "quote": "I have given the Levites as a gift to Aaron and to his sons from among the children of Israel,",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "checked": "opened"
+  }
+ ],
+ "several-in-the-office-at-once": [
+  {
+   "find": "office-passes-to-the-brothers-left",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 3:2-4",
+   "account": "Four sons of Aaron are anointed. Nadab and Abihu die when they offer strange fire, and they have no children. Eleazar and Ithamar serve as priests in Aaron's presence.",
+   "quote": "Eleazar and Ithamar ministered in the priest’s office in the presence of Aaron their father.",
+   "source": "https://ebible.org/eng-web/NUM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "stricter-for-a-time-and-everyone-sees-it": [
+  {
+   "find": "vow-with-a-term-and-visible-marks",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 6:1-8",
+   "account": "A man or woman who makes the Nazirite vow keeps from wine and all that comes of the vine, lets no razor touch the head and goes near no dead body. This holds even for father, mother, brother or sister, for all the days of the separation.",
+   "quote": "He shall not make himself unclean for his father, or for his mother, for his brother, or for his sister, when they die, because his separation to God is on his head.",
+   "source": "https://ebible.org/eng-web/NUM06.htm",
+   "checked": "opened"
+  }
+ ],
+ "sign-cut-off-and-burned-at-the-end": [
+  {
+   "find": "term-ends-by-a-rite-and-the-mark-is-burned",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 6:13-20",
+   "account": "When his days are fulfilled the Nazirite is brought to the door of the tent with a lamb, a ewe lamb, a ram and bread. He shaves his head there and puts the hair on the fire under the peace offering. The priest waves the portions, and after that he may drink wine.",
+   "quote": "take the hair of the head of his separation, and put it on the fire which is under the sacrifice of peace offerings.",
+   "source": "https://ebible.org/eng-web/NUM06.htm",
+   "checked": "opened"
+  }
+ ],
+ "retired-from-the-load-kept-as-help": [
+  {
+   "find": "retired-from-the-load-kept-as-help",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 8:23-26",
+   "account": "Levites enter the work at twenty-five. At fifty they retire from it and serve no more, but assist their brothers in the tent.",
+   "quote": "but shall assist their brothers in the Tent of Meeting, to perform the duty, and shall perform no service.",
+   "source": "https://ebible.org/eng-web/NUM08.htm",
+   "scholar": "Numbers 4.3 gives thirty as the age of entry. An old rabbinic answer is five years of learning first; others see two sources (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "you-know-the-ground-so-share-in-it": [
+  {
+   "find": "outside-guide-offered-a-share",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:29-32",
+   "account": "Moses asks Hobab the Midianite to come with them and promises to treat him well. He refuses and wants to go to his own land and relatives. Moses asks again: he knows how they are to camp in the wilderness and can be their eyes, and whatever good Yahweh does to them they will do to him.",
+   "quote": "Don’t leave us, please; because you know how we are to encamp in the wilderness, and you can be our eyes.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "scholar": "This passage does not give Hobab's final answer.",
+   "checked": "opened"
+  }
+ ],
+ "whole-body-carries-out-the-sentence": [
+  {
+   "find": "all-carry-out-the-sentence",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 15:35-36",
+   "account": "Yahweh says that all the congregation shall stone the man outside the camp. They bring him out and stone him to death.",
+   "quote": "All the congregation shall stone him with stones outside of the camp.",
+   "source": "https://ebible.org/eng-web/NUM15.htm",
+   "checked": "opened"
+  }
+ ],
+ "many-led-as-if-few": [
+  {
+   "find": "small-groups-bundled-under-a-lead-group",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 2:3-31",
+   "account": "Judah, Reuben, Ephraim and Dan each give their name to a camp. Two more tribes camp beside each, with their own princes. The totals and the turn to set out are given for each camp of three.",
+   "quote": "All who were counted of the camp of Reuben were one hundred fifty-one thousand four hundred fifty, according to their armies. They shall set out second.",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-name-in-every-list": [
+  {
+   "find": "same-named-head-in-every-task",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:5-15",
+   "account": "Each tribe's man for the count is named, such as Nahshon for Judah.",
+   "quote": "Of Judah: Nahshon the son of Amminadab.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-named-head-in-every-task",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 2:3",
+   "account": "The same man is named as prince of Judah in the camp. The other tribes keep their men too.",
+   "quote": "The prince of the children of Judah shall be Nahshon the son of Amminadab.",
+   "source": "https://ebible.org/eng-web/NUM02.htm",
+   "scholar": "Gad's man is \"son of Reuel\" here (2.14) and \"son of Deuel\" in 1.14, 7.42 and 10.20. The scouts in 13.4-15 are other men.",
+   "checked": "opened"
+  },
+  {
+   "find": "same-named-head-in-every-task",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:12",
+   "account": "He brings his tribe's gift, on the first day.",
+   "quote": "He who offered his offering the first day was Nahshon the son of Amminadab, of the tribe of Judah,",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-named-head-in-every-task",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 10:14",
+   "account": "He is over his army when the march begins.",
+   "quote": "Nahshon the son of Amminadab was over his army.",
+   "source": "https://ebible.org/eng-web/NUM10.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-split-in-two-to-keep-the-number": [
+  {
+   "find": "one-group-split-to-fill-the-gap",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 1:10, 32-35, 47",
+   "account": "Joseph is entered as Ephraim and as Manasseh, each with a man and a number of its own. Levi is not counted among them.",
+   "quote": "Of the children of Joseph: of Ephraim: Elishama the son of Ammihud; of Manasseh: Gamaliel the son of Pedahzur.",
+   "source": "https://ebible.org/eng-web/NUM01.htm",
+   "scholar": "That the split keeps the number at twelve on purpose is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "reason-falls-out-first": [
+  {
+   "find": "reason-lost-at-each-relay",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 22:12-17",
+   "account": "God tells Balaam not to go and not to curse, for the people are blessed. Balaam tells the princes that Yahweh refuses to let him go. The princes tell Balak that Balaam refuses to come. Balak sends grander men and more honour.",
+   "quote": "The princes of Moab rose up, and they went to Balak, and said, “Balaam refuses to come with us.”",
+   "source": "https://ebible.org/eng-web/NUM22.htm",
+   "scholar": "The text does not remark on the change; the link from lost reason to Balak's higher offer is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "list-of-who-comes-next": [
+  {
+   "find": "ordered-fallbacks-to-the-next-of-kin",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:8-11",
+   "account": "With no son, the inheritance goes to the daughter; with no daughter, to his brothers; with no brothers, to his father's brothers; and with none of those, to the nearest kinsman of his family.",
+   "quote": "If his father has no brothers, then you shall give his inheritance to his kinsman who is next to him of his family, and he shall possess it.",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened"
+  }
+ ],
+ "told-of-the-end-with-one-task-left": [
+  {
+   "find": "end-told-with-one-task-left",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 27:12-14",
+   "account": "Yahweh tells Moses to go up the mountain and see the land given to Israel. When he has seen it, he will be gathered to his people as Aaron was. The reason given is his rebellion at the waters of Meribah.",
+   "quote": "When you have seen it, you also shall be gathered to your people, as Aaron your brother was gathered;",
+   "source": "https://ebible.org/eng-web/NUM27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "end-told-with-one-task-left",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 31:2",
+   "account": "Moses is told to avenge Israel on the Midianites. Afterward he will be gathered to his people.",
+   "quote": "Avenge the children of Israel on the Midianites. Afterward you shall be gathered to your people.",
+   "source": "https://ebible.org/eng-web/NUM31.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-less-every-day": [
+  {
+   "find": "count-falls-by-one-a-day",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 29:12-38",
+   "account": "From the fifteenth day thirteen bulls are offered, then twelve, eleven, ten, nine, eight and seven, while rams, lambs and goat stay the same. On the eighth day there is a solemn assembly with one bull, one ram and seven lambs.",
+   "quote": "On the seventh day: seven bulls, two rams, fourteen male lambs a year old without defect;",
+   "source": "https://ebible.org/eng-web/NUM29.htm",
+   "scholar": "The bulls add up to seventy; the Talmud (Sukkah 55b) links them to the seventy nations (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "what-you-left-will-turn-on-you": [
+  {
+   "find": "left-over-part-turns-on-you",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 33:50-56",
+   "account": "Israel is told to drive out the inhabitants and destroy their images and high places. Those they let remain will be like pricks in their eyes and thorns in their sides. What was planned for the inhabitants will be done to Israel.",
+   "quote": "then those you let remain of them will be like pricks in your eyes and thorns in your sides.",
+   "source": "https://ebible.org/eng-web/NUM33.htm",
+   "checked": "opened"
+  }
+ ],
+ "after-the-scare-say-who-goes-near": [
+  {
+   "find": "keepers-so-others-need-not-fear",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 17:12-13",
+   "account": "After Aaron's rod is put back, the people tell Moses that they are undone. Everyone who comes near the tabernacle dies, they say, and they ask if they will all perish.",
+   "quote": "Everyone who keeps approaching Yahweh’s tabernacle, dies! Will we all perish?",
+   "source": "https://ebible.org/eng-web/NUM17.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "keepers-so-others-need-not-fear",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 18:5",
+   "account": "Yahweh tells Aaron and his sons to do the duty of the sanctuary and the altar, so that there is no more wrath on the people.",
+   "quote": "You shall perform the duty of the sanctuary and the duty of the altar, that there be no more wrath on the children of Israel.",
+   "source": "https://ebible.org/eng-web/NUM18.htm",
+   "scholar": "That chapter 18 answers the cry of 17:12-13 is a reader's inference from their order. The duty itself was given before, in 1:50-53 and 3:5-10.",
+   "checked": "opened"
+  }
+ ],
+ "failing-costs-the-exception-not-the-share": [
+  {
+   "find": "failure-costs-the-exception-not-the-share",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 32:29-30",
+   "account": "Moses says that if Gad and Reuben cross armed until the land is subdued, they are to be given Gilead. If they do not, they are to have possessions among the others in Canaan.",
+   "quote": "but if they will not pass over with you armed, they shall have possessions among you in the land of Canaan",
+   "source": "https://ebible.org/eng-web/NUM32.htm",
+   "scholar": "In 32:23 Moses also says that failing would be a sin that finds them out.",
+   "checked": "opened"
+  }
+ ],
+ "refuge-kept-by-those-with-no-stake": [
+  {
+   "find": "shelter-housed-with-the-landless",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 35:6-7",
+   "account": "Of the cities given to the Levites, six are the cities of refuge for the man slayer. Forty-two more are given besides, forty-eight in all.",
+   "quote": "The cities which you shall give to the Levites, they shall be the six cities of refuge, which you shall give for the man slayer to flee to.",
+   "source": "https://ebible.org/eng-web/NUM35.htm",
+   "scholar": "That the Levites are chosen because they hold no land is a reader's inference; 18:20-24 says they have none.",
+   "checked": "opened"
+  }
+ ],
+ "who-opened-it-is-given-it": [
+  {
+   "find": "grant-follows-the-taking",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 32:39-40",
+   "account": "The children of Machir go to Gilead, take it and dispossess the Amorites there. Moses gives Gilead to Machir, and he lives in it.",
+   "quote": "Moses gave Gilead to Machir the son of Manasseh; and he lived therein.",
+   "source": "https://ebible.org/eng-web/NUM32.htm",
+   "checked": "opened"
+  }
+ ]
+}

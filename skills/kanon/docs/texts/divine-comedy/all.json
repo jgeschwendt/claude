@@ -1,0 +1,31 @@
+{
+ "rhyme-that-overlaps-the-next-block": [
+  {
+   "find": "chained-triples",
+   "work": "Divine Comedy",
+   "author": "Dante Alighieri",
+   "date": "about 1308 to 1321",
+   "place": "The whole poem in Italian; seen at Inferno 1.1-9, and at the single closing line of each canto",
+   "account": "Lines go in threes. The middle line of each three sets the rhyme for the outer lines of the next three, and a canto closes with one lone line that answers the last middle. Drop a group or add a careless one and a rhyme is left with no partner on each side of the cut. The form carries a check on itself in every line, at no extra length.",
+   "take": "Make each record carry something drawn from the one before it, and close the run with a special last record. A missing, added or moved record then shows from the text alone.",
+   "source": "https://www.gutenberg.org/cache/epub/1000/pg1000.txt",
+   "scholar": "That the rhyme was meant to protect the text is a common inference, not something Dante says. The counter-case is K. P. Clarke, 2025, https://eprints.whiterose.ac.uk/id/eprint/234833/1/Clarke_2025.pdf",
+   "checked": "opened"
+  },
+  {
+   "find": "rhyme-that-overlaps-the-next-block",
+   "work": "Divine Comedy",
+   "author": "Dante Alighieri",
+   "date": "about 1308 to 1321",
+   "place": "terza rima, All 100 cantos; seen from Inferno 1.1-9 onward; each canto ends on one single line",
+   "account": "Lines go in threes. The middle line's rhyme becomes the outer rhyme of the next three, so rhymes span two blocks. Each comes three times, except the first and last of a canto, which come twice. Take out a block anywhere inside and a rhyme is left with the wrong count. A lone last line closes the final open rhyme.",
+   "source": "https://www.cambridge.org/core/journals/pmla/article/dantes-terza-rima/19F0D31EDF579D8A2724EA9D820FE66B",
+   "scholar": "J. S. P. Tatlock, 'Dante's Terza Rima', PMLA 51 (1936), opening page read at Cambridge: he says a loss can go unseen at the ends of a canto but nowhere else, and that such losses are rare. K. P. Clarke (2025) studies the additions that did get in. That Dante meant it as a guard is not shown.",
+   "checked": "opened",
+   "also": [
+    "Robert Frost, Stopping by Woods on a Snowy Evening: the odd third line sets the main rhyme of the next verse (recalled)",
+    "Tamil antati verse, where each stanza opens on the last word of the one before (recalled)"
+   ]
+  }
+ ]
+}

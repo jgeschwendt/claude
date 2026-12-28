@@ -1,0 +1,2949 @@
+{
+ "fixed-terrace-form": [
+  {
+   "find": "same-frame-changing-parts",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 12",
+   "account": "The Sunday Morning Office is given as one ordered run: psalms, a lesson by heart, responsory, hymn, verse, canticle, litany, end.",
+   "quote": "the responsory, the Ambrosian hymn, the verse, the canticle from the Gospel book, the litany and so the end.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "same-frame-changing-parts",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 13",
+   "account": "The weekday Morning Office opens and closes like Sunday's. From Monday to Friday two psalms are named for each day, and for Saturday one psalm and the canticle from Deuteronomy. On the other days the canticle is the one the Roman Church chants that day.",
+   "quote": "on Monday Psalms 5 and 35, on Tuesday Psalms 42 and 56",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "same-frame-changing-parts",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 17",
+   "account": "Terce, Sext and None share one order with Prime: opening verse, hymn, three psalms, lesson, verse and close. The hymn is the one proper to each Hour.",
+   "quote": "The Offices of Terce, Sext and None are to be celebrated in the same order",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "fixed-core-elastic-rest",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 14",
+   "account": "On feasts the psalms, antiphons and lessons are those of the day. Their number stays as set for Sundays.",
+   "quote": "Their number, however, shall remain as we have specified above.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "weak-in-the-middle": [
+  {
+   "find": "young-placed-among-old",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 22",
+   "account": "The younger brethren do not have beds next to one another but among those of the older ones.",
+   "quote": "The younger brethren shall not have beds next to one another, but among those of the older ones.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That this gives watch and example is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "master-copy-and-seventh-year-reading": [
+  {
+   "find": "rule-reread-by-calendar",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict prologue, date line (Doyle's edition)",
+   "account": "Over each portion stands a line of three dates. The first portion has 1 January, 2 May and 1 September.",
+   "quote": "Jan. 1—May 2—Sept. 1",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "The dates are the edition's apparatus, not the wording of the Rule. That they mark three readings a year is a reader's inference from the dates.",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-reread-by-calendar",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 18, date line (Doyle's edition)",
+   "account": "One portion has its own day only in leap year. Otherwise it is added to the portion before.",
+   "quote": "(Feb. 24 in leap year; otherwise added to the preceding)—June 25—Oct. 25",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "Edition's apparatus.",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-reread-by-calendar",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 66",
+   "account": "At the end of the chapter on porters the text asks that the Rule be read often in the community. The reason given is that no brother may then excuse himself by ignorance.",
+   "quote": "We desire that this Rule be read often in the community, so that none of the brethren may excuse himself on the ground of ignorance.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-reread-by-calendar",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 73, date line (Doyle's edition)",
+   "account": "The last portion carries 1 May, 31 August and 31 December, each the day before a first date of the first portion.",
+   "quote": "May 1—Aug. 31—Dec. 31",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "Edition's apparatus.",
+   "checked": "opened"
+  }
+ ],
+ "month-on-two-off": [
+  {
+   "find": "everyone-serves-by-the-week",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 35",
+   "account": "The brethren serve one another in the kitchen, and no one is excused except by sickness or important work. The weak get helpers.",
+   "quote": "let no one be excused from the kitchen service except by reason of sickness or occupation in some important work.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "weighed-out-weighed-in": [
+  {
+   "find": "tools-counted-out-and-in",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Chapters 32 and 35",
+   "account": "The one who ends his week cleans, washes the towels and returns the tools whole to the cellarer, who gives them to the next. The abbot keeps a list so he knows what he gives and what he gets back. Old and new server do one task together, and both are blessed before all, one giving thanks and the other asking for help.",
+   "take": "Pass state through a keeper with a list, never straight from hand to hand. The one leaving restores the starting condition, the two overlap in one shared task, and the change is said aloud in front of everyone.",
+   "quote": "in order that he may know what he gives out and what he receives back",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-out-counted-back",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 32",
+   "account": "The Abbot consigns tools and clothing to reliable brethren to be looked after and collected again. He keeps a list, so that as brethren succeed one another he knows what he gives and what he receives.",
+   "quote": "The Abbot shall keep a list of these articles, so that as the brethren succeed one another in their assignments he may know what he gives and what he receives back.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-out-counted-back",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 35",
+   "account": "The outgoing kitchen server returns the utensils clean and in good condition to the cellarer. The cellarer consigns them to the incoming server, so that he knows what he gives out and receives back.",
+   "quote": "He shall return the utensils of his office to the cellarer clean and in good condition, and the cellarer in turn shall consign them to the incoming server",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "trumpet-beside-the-leader": [
+  {
+   "find": "drop-it-at-the-signal",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 5",
+   "account": "Those who obey without delay leave their own affairs, drop the work they were engaged in and follow the voice of command. Command and completed work come as if at the same moment.",
+   "quote": "dropping the work they were engaged in and leaving it unfinished",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "drop-it-at-the-signal",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "At the signal for the Divine Office all abandon what they have in hand and hasten, but gravely. Nothing is to be put before the Work of God.",
+   "quote": "as soon as the signal is heard, let them abandon whatever they may have in hand and hasten with the greatest speed",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "one-owner-of-the-signal",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 47",
+   "account": "Marking the hour of the Work of God by day and night falls to the Abbot. He gives the signal himself or assigns it to a brother so careful that everything happens at the proper hours.",
+   "quote": "either to give the signal himself or to assign this duty to such a careful brother that everything will take place at the proper hours.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "empty-swept-house": [
+  {
+   "find": "supply-all-then-inspect",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 55",
+   "account": "The Abbot often examines the beds for private property, and one found with something not received from him gets the most severe discipline. So that the vice may be cut out by the roots he provides every necessary article, that all pretext of need be taken away.",
+   "quote": "the Abbot should provide all the necessary articles: cowl, tunic, stockings, shoes, girdle, knife, pen, needle, handkerchief, tablets; that all pretext of need may be taken away.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "the-robot-that-circles": [
+  {
+   "find": "orders-in-order-of-source",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 71",
+   "account": "The brethren obey one another. Priority goes to commands of the Abbot and the Superiors he appoints, to which no private orders are preferred. For the rest juniors obey their seniors.",
+   "quote": "Giving priority, therefore, to the commands of the Abbot and of the Superiors appointed by him (to which we allow no private orders to be preferred)",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "swapped-jobs-in-the-name-of-fairness": [
+  {
+   "find": "by-skill-not-by-turn",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 38",
+   "account": "The brethren do not read or chant in order, but only those who edify their hearers.",
+   "quote": "The brethren are not to read or chant in order, but only those who edify their hearers.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "by-skill-not-by-turn",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 47",
+   "account": "Psalms are intoned by those appointed, in their order after the Abbot. No one presumes to sing or read unless he can do it so as to edify.",
+   "quote": "no one shall presume to sing or read unless he can fulfil that office in such a way as to edify the hearers.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "what-to-cut-first": [
+  {
+   "find": "lack-of-means-is-no-plea",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot must not put earthly things before the souls committed to him. If he is tempted to plead a lack of earthly means, he is to remember that the kingdom is sought first and the rest is given besides.",
+   "quote": "if he be tempted to allege a lack of earthly means, let him remember what is written",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "fixed-core-elastic-rest",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 10",
+   "account": "In summer the nights are short, so the three lessons from the book become one said by heart. The number of psalms stays: never fewer than twelve, not counting two others.",
+   "quote": "never fewer than twelve Psalms should be said at the Night Office, not counting Psalm 3 and Psalm 94.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "fixed-core-elastic-rest",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 11",
+   "account": "The Sunday order holds all year. If the brethren rise late, lessons or responsories are shortened. The one whose neglect caused it makes satisfaction in the oratory.",
+   "quote": "in which case the lessons or the responsories will have to be shortened somewhat.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "correction-has-a-limit": [
+  {
+   "find": "stop-before-the-vessel-breaks",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 64",
+   "account": "In correcting the Abbot should not go to excess, lest in scraping off the rust too eagerly he break the vessel. This does not mean letting vices grow; he removes them prudently and with charity.",
+   "quote": "lest in seeking too eagerly to scrape off the rust he break the vessel.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "memory-places": [
+  {
+   "find": "round-returns-to-its-start",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 18",
+   "account": "Three psalms at Prime each weekday run up to Psalm 19, so Sunday's Night Office always begins with Psalm 20. Psalm 118 is spread over Sunday and Monday, so Prime on Sunday always begins with it.",
+   "quote": "Thus it comes about that the Night Office on Sunday always begins with Psalm 20.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That a slip would show at the start is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "fasts-that-climb-and-stop": [
+  {
+   "find": "counted-steps-of-correction",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 23",
+   "account": "Seniors warn the brother secretly a first and second time. If he does not amend he is rebuked before the community. If that fails he is excommunicated, or beaten if he is perverse.",
+   "quote": "the latter shall admonish him secretly a first and a second time, as Our Lord commands. If he fails to amend, let him be given a public rebuke in front of the whole community.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-steps-of-correction",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 28",
+   "account": "For one often corrected and even excommunicated, the rod comes next. If he still resists, the Abbot tries what is called a greater remedy, his own prayers and those of all. Only then does he use the knife of amputation, lest one sheep infect the flock.",
+   "quote": "But if he is not healed even in this way, then let the Abbot use the knife of amputation",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-steps-of-correction",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 33",
+   "account": "Private ownership is warned against once and a second time, then punished.",
+   "quote": "let him be admonished once and a second time. If he fails to amend, let him undergo punishment.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-steps-of-correction",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "Lateness at table is corrected up to the second time. After that the brother eats alone without his wine until he has made satisfaction and amended.",
+   "quote": "shall be corrected for this up to the second time.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-steps-of-correction",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "A brother idle at reading time is corrected once and a second time, then punished so that the rest take warning.",
+   "quote": "let him be corrected once and a second time; if he does not amend, let him undergo the punishment of the Rule in such a way that the rest may take warning.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-steps-of-correction",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 62",
+   "account": "A priest who rebels is judged as a rebel, not as a priest. After repeated warnings the Bishop is brought in as a witness. If he still does not amend and his offenses are notorious he is put out, but only if he refuses to submit or obey the Rule.",
+   "quote": "let even the Bishop be brought in as a witness.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "rule-with-its-history": [
+  {
+   "find": "rule-with-its-reason",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 3",
+   "account": "All are to be called for counsel. The writer then says why he ordered it so.",
+   "quote": "The reason we have said that all should be called for counsel is that the Lord often reveals to the younger what is best.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-with-its-reason",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "Latecomers stand in the last place or apart. The writer gives his reason: seen by all, they may amend for shame. He adds what would happen if they stayed outside.",
+   "quote": "The reason why we have judged it fitting for them to stand in the last place or in a place apart is that, being seen by all, they may amend for very shame.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-with-its-reason",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 55",
+   "account": "The Abbot is to provide every necessary article. The purpose is stated: to cut out private ownership by the roots.",
+   "quote": "in order that this vice of private ownership may be cut out by the roots, the Abbot should provide all the necessary articles",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "read-the-rule-three-times-then-sign": [
+  {
+   "find": "read-the-rule-three-times-then-sign",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Chapter 58",
+   "account": "The newcomer is kept at the door some days. The whole rule is then read to him after two months, after six more and after four more, and each time he may go. Only then does he write his own promise and put it on the altar. From then on he may not leave. His old clothes are kept in case he does; the paper is never given back.",
+   "quote": "If you can observe it, enter; if you cannot, you are free to depart.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "terms-read-three-times-before-binding",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 58",
+   "account": "After two months, if he promises to persevere, the Rule is read through and he is told to enter if he can observe it, or depart freely. He is tested again, and it is read after six months more and after another four. Having deliberated he promises to keep it all. From that day he may not leave the monastery or the yoke of the Rule, which he was free to refuse during that long deliberation.",
+   "quote": "“Here is the law under which you wish to fight. If you can observe it, enter; if you cannot, you are free to depart.”",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That the terms add up to about a year is a reader's sum: two, six and four months.",
+   "checked": "opened"
+  }
+ ],
+ "all-advise-one-decides": [
+  {
+   "find": "youngest-is-heard-one-decides",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Chapter 3",
+   "account": "For a weighty matter the whole community is called and the abbot states it. All give their view without fighting for it, the newest included, since the better answer is often shown to the younger. Then the abbot alone decides and all obey; for small matters he asks the elders only.",
+   "take": "Split advice from decision, and make the size of the matter decide how many are asked. Take the newcomer's or the smallest model's answer before the senior speaks, since it cannot be had afterwards.",
+   "quote": "the Lord often reveals to the younger what is best",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040.txt",
+   "checked": "opened",
+   "also": [
+    "Machiavelli, The Prince, ch. 23 (only a few chosen men may speak freely, only when asked, and he decides alone)"
+   ]
+  },
+  {
+   "find": "all-advise-one-decides",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 3",
+   "account": "For important business the Abbot calls the whole community, states the matter, hears advice, turns it over in his mind and does what he judges best. All are called because the Lord often reveals the best course to the younger. For lesser business he asks the seniors only.",
+   "quote": "The reason we have said that all should be called for counsel is that the Lord often reveals to the younger what is best.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "deputy-named-by-his-chief": [
+  {
+   "find": "deputy-named-by-his-chief",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Chapter 65",
+   "account": "Where the same bishop or abbots install both abbot and prior, the prior tells himself that the abbot has no authority over him. The two fall out and people take sides. The remedy: no deputy if several deans can share the work. If there must be one, the abbot himself picks him, with advice, and can remove him after up to four warnings and then punishment.",
+   "quote": "you were constituted by the same persons who constituted the Abbot",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "deputy-made-by-his-chief",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 65",
+   "account": "Where the same Bishop or Abbots appoint both, the Prior tells himself he was made by those who made the Abbot. Quarrels and factions follow, and the guilt rests on those who set it up so. If a Prior is needed, the Abbot appoints him with the counsel of God-fearing brethren.",
+   "quote": "“you were constituted by the same persons who constituted the Abbot.”",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "kin-give-up-the-claim-first": [
+  {
+   "find": "bar-the-side-door-first",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 59",
+   "account": "Noble parents promise under oath, in the same petition, never to give the boy anything, themselves or through another, nor the chance of owning anything. If they are unwilling to do this and want to give alms, they give the property to the monastery and may keep the income. The rule comes from experience of boys deceived by hopes.",
+   "quote": "And in this way let everything be barred, so that the boy may have no expectations whereby (which God forbid) he might be deceived and ruined, as we have learned by experience.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "nothing-held-back-at-entry",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 58",
+   "account": "One who is received gives his property to the poor beforehand or to the monastery by solemn donation. He reserves nothing for himself, since from that day he has no power even over his own body.",
+   "quote": "let him either give it beforehand to the poor or by solemn donation bestow it on the monastery, reserving nothing at all for himself",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "no-taking-without-the-other-head",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 61",
+   "account": "The Abbot never receives a monk from another known monastery without the consent of his Abbot or a letter of recommendation. The reason cited is not to do to another what you would not want done to yourself.",
+   "quote": "never to receive a monk from another known monastery as a member of his community without the consent of his Abbot or a letter of recommendation",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "no-name-until-the-deed": [
+  {
+   "find": "be-it-before-the-name",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.61",
+   "account": "One tool is not to wish to be called holy before one is, but first to be holy so that the word is true.",
+   "quote": "Not to wish to be called holy before one is holy; but first to be holy, that one may be truly so called.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "rank-does-not-carry-over": [
+  {
+   "find": "two-ranks-for-two-matters",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 60",
+   "account": "A priest who enters may stand next after the Abbot, bless and celebrate Mass, by the Abbot's order. In an appointment or other business he takes the rank of his date of entrance.",
+   "quote": "let him expect the rank due him according to the date of his entrance into the monastery, and not the place granted him out of reverence for the priesthood.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "two-ranks-for-two-matters",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 62",
+   "account": "A monk ordained priest keeps the place he had on entering, except in his duties at the altar or if he is promoted for the worth of his life.",
+   "quote": "Let him always keep the place which he received on entering the monastery, except in his duties at the altar",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "one-medium-graded-dose": [
+  {
+   "find": "exclusion-by-degrees",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 24",
+   "account": "The measure of the penalty follows the fault, as the Abbot judges it. For lighter faults the brother eats alone, hours after the rest, and does not intone or read until he has made satisfaction.",
+   "quote": "The measure of excommunication or of chastisement should correspond to the degree of fault, which degree is estimated by the Abbot’s judgment.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "exclusion-by-degrees",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 25",
+   "account": "For a weightier fault he is shut out from table and oratory. No one keeps him company or speaks to him, he works alone, and neither he nor his food is blessed.",
+   "quote": "Let the brother who is guilty of a weightier fault be excluded both from the table and from the oratory.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "patrol-that-enforces-the-level": [
+  {
+   "find": "seniors-walk-the-reading-hour",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "One or two seniors go about the monastery while the brethren read, to see that no brother is idle or gossiping. Such a one is unprofitable to himself and distracts others, and is corrected once and again before punishment.",
+   "quote": "one or two of the seniors should be deputed to go about the monastery at the hours when the brethren are occupied in reading",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "not-given-back-what-was-thrown-away": [
+  {
+   "find": "refused-offer-closes",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "If the Superior offers someone something and he refuses it, then when he later desires that or something else he receives nothing whatever until he has made proper satisfaction.",
+   "quote": "let him receive nothing whatever until he has made proper satisfaction.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "stamp-it-out-while-single": [
+  {
+   "find": "cut-while-small",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict prologue",
+   "account": "The one who will dwell in the tent has laid hold of his thoughts while they were still young and dashed them against Christ.",
+   "quote": "who has laid hold of his thoughts while they were still young and dashed them against Christ.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "cut-while-small",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot must not shut his eyes to faults. Since he has the authority, he is to cut them out by the roots as soon as they begin to appear, remembering what befell Heli, priest of Silo.",
+   "quote": "since he has the authority, let him cut out those faults by the roots as soon as they begin to appear",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "cut-while-small",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.50-51",
+   "account": "Two tools stand next to each other: dash evil thoughts against Christ immediately, and show them to one's spiritual father.",
+   "quote": "When evil thoughts come into one’s heart, to dash them against Christ immediately.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "no-office-unappointed": [
+  {
+   "find": "only-the-appointed-speak-to-guests",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "No one not so ordered may associate or converse with guests. If he meets one he greets him humbly, asks his blessing and passes on, saying that he is not allowed to converse with a guest.",
+   "quote": "ask their blessing and pass on, saying that he is not allowed to converse with a guest.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "cite-and-state-the-difference": [
+  {
+   "find": "base-once-then-differences",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 14",
+   "account": "On feasts the Office is performed as prescribed for Sundays, except that the psalms, antiphons and lessons are those of the day.",
+   "quote": "let the Office be performed as we have prescribed for Sundays, except that the Psalms, the antiphons and the lessons belonging to that particular day are to be said.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "base-once-then-differences",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 17",
+   "account": "Terce, Sext and None follow the order just set out for Prime.",
+   "quote": "The Offices of Terce, Sext and None are to be celebrated in the same order",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "base-once-then-differences",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 21",
+   "account": "The steps for a proud dean are given in full. One line then applies them to the Prior.",
+   "quote": "And we order the same to be done in the case of the Prior.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "Chapter 65 later gives the Prior four warnings, where this chapter gives three; the text does not reconcile them.",
+   "checked": "opened"
+  }
+ ],
+ "own-admission-joined-to-the-charge": [
+  {
+   "find": "own-up-before-found",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 45",
+   "account": "One who errs in reciting humbles himself there before all. If he does not, he gets a greater punishment, because he would not correct by humility what he did wrong through carelessness.",
+   "quote": "let him undergo a greater punishment because he would not correct by humility what he did wrong through carelessness.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "own-up-before-found",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 46",
+   "account": "In kitchen, cellar, garden or anywhere, one who commits a fault, breaks or loses something comes at once of his own accord before the Abbot and community. If it becomes known through another he gets a more severe correction.",
+   "quote": "then when it becomes known through another, let him be subjected to a more severe correction.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "rule-book-and-guide-are-enough": [
+  {
+   "find": "only-by-rule-or-elders-example",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7, eighth degree",
+   "account": "The eighth degree is that a monk does nothing except what the common Rule and the example of the elders commend.",
+   "quote": "do nothing except what is commended by the common Rule of the monastery and the example of the elders.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "different-roles-need-different-natures": [
+  {
+   "find": "another-task-for-who-cannot",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "On Sundays all read. One who will not or cannot study is given some work so that he will not be idle. The weak get a task that keeps them from idleness without driving them away by too much toil.",
+   "quote": "let him be given some work to do so that he will not be idle.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "seated-by-anothers-merit": [
+  {
+   "find": "bound-by-the-parents",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 59",
+   "account": "If a noble offers a very young son, the parents draw up the petition. They wrap it with the boy's hand in the altar cloth and so offer him. The less well-to-do do the like. Those who have nothing draw up the petition and offer their son before witnesses.",
+   "quote": "let them wrap the petition and the boy’s hand in the altar cloth and so offer him.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "too-strong-now-a-delight-later": [
+  {
+   "find": "fear-first-then-habit",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict prologue",
+   "account": "The founder hopes to lay down nothing harsh. Where some strictness is needed to amend vices or keep charity, the newcomer should not flee at once, because the entrance must be narrow. As we advance, the heart expands and we run the way.",
+   "quote": "do not be at once dismayed and fly from the way of salvation, whose entrance cannot but be narrow.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "fear-first-then-habit",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7, after the twelfth degree",
+   "account": "When all the steps are climbed the monk comes to the love that casts out fear. What he once kept out of fear he now keeps without effort, as by nature and habit.",
+   "quote": "And all those precepts which formerly he had not observed without fear, he will now begin to keep by reason of that love, without any effort, as though naturally and by habit.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "name-the-ground-you-do-not-measure": [
+  {
+   "find": "name-the-kinds-then-serve-one",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 1",
+   "account": "Four kinds of monks are described: those under a rule and an Abbot, hermits, small untested groups without a shepherd, and wanderers who move every few days. The writer passes the others over and lays down a rule for the first kind.",
+   "quote": "Passing these over, therefore, let us proceed, with God’s help, to lay down a rule for the strongest kind of monks, the Cenobites.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "object-once-then-do-it": [
+  {
+   "find": "say-once-that-it-is-too-heavy",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Chapter 68",
+   "account": "The brother first accepts the task. If he sees it is beyond him he gives his reasons to the one in charge, at a good moment and without defiance. If the order stands, he does it. The objection has a time, a form and an addressee, and it happens once.",
+   "quote": "let him submit the reasons for his inability to the one who is over him in a quiet way and at an opportune time",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "accept-object-once-then-obey",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 68",
+   "account": "The brother receives the order with meekness. If the burden altogether exceeds his strength he submits his reasons to the one over him, quietly and at an opportune time, without pride or resistance. If the Superior persists, he obeys out of love, trusting in God's help.",
+   "quote": "let him submit the reasons for his inability to the one who is over him in a quiet way and at an opportune time, without pride, resistance, or contradiction.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "sky-sign-starts-the-task": [
+  {
+   "find": "one-cue-moves-all",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 9",
+   "account": "After the third lesson the chanter begins the Glory be to the Father. As soon as he begins, all rise from their seats out of reverence.",
+   "quote": "as soon as he begins it let all rise from their seats out of honor and reverence to the Holy Trinity.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "one-cue-moves-all",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 11",
+   "account": "On Sunday the Glory comes only in the fourth responsory, and again all rise as he begins it.",
+   "quote": "all rising reverently as soon as he begins it.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "one-cue-moves-all",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 20",
+   "account": "Prayer in community is kept very short. When the Superior gives the signal all rise together.",
+   "quote": "when the Superior gives the signal let all rise together.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "host-shares-in-the-deed": [
+  {
+   "find": "contact-shares-the-penalty",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 26",
+   "account": "A brother who without the Abbot's order associates with an excommunicated brother, speaks with him or sends him a message incurs a similar excommunication.",
+   "quote": "let him incur a similar punishment of excommunication.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "each-added-to-the-one-before": [
+  {
+   "find": "ladder-of-twelve-degrees",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7",
+   "account": "Jacob's ladder is read as our life, with body and soul as its sides and steps of humility and discipline between. Twelve degrees follow in number. The last is that the humility in the heart shows in the bearing everywhere. The end is love that casts out fear.",
+   "quote": "we descend by self-exaltation and ascend by humility.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "Chapter 5 calls obedience without delay the first degree of humility; chapter 7 gives the fear of God. The text does not reconcile them. That the steps run from inward to outward is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "delegate-who-carries-the-name": [
+  {
+   "find": "the-sent-voice-is-the-senders",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot is believed to hold the place of Christ and is called by a name of his. Therefore he may teach or command nothing against the Lord's precepts.",
+   "quote": "he is believed to hold the place of Christ in the monastery",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "the-sent-voice-is-the-senders",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 5",
+   "account": "What a Superior orders is received as a divine command. Obedience given to Superiors is given to God, since he said that who hears you hears me.",
+   "quote": "For the obedience given to Superiors is given to God, since He Himself has said, “He who hears you, hears Me.”",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "higher-is-more-bound": [
+  {
+   "find": "higher-is-more-bound",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot should know that more is required of the one to whom more is committed.",
+   "quote": "to whom more is committed, from him more is required.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "higher-is-more-bound",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 60",
+   "account": "A priest who enters is told that nothing will be relaxed in his favor.",
+   "quote": "nothing will be relaxed in his favor",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "higher-is-more-bound",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 62",
+   "account": "The ordained monk is so much the more subject to the discipline of the Rule. If he offends he is judged not as a priest but as a rebel.",
+   "quote": "knowing that he is so much the more subject to the discipline of the Rule.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "higher-is-more-bound",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 65",
+   "account": "The more the Prior is raised above the rest, the more carefully he should observe the Rule.",
+   "quote": "for the more he is raised above the rest, the more carefully should he observe the precepts of the Rule.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "fault-rises-to-the-top": [
+  {
+   "find": "leader-answers-for-the-led",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot is examined on his teaching and on his disciples' obedience. Lack of profit in the sheep is laid to the shepherd. If he spent all his care on an unruly flock and tried every remedy he is acquitted, and death punishes the disobedient sheep. Anxiety over the account for others makes him careful of his own record.",
+   "quote": "if the shepherd has bestowed all his pastoral diligence on a restless, unruly flock and tried every remedy for their unhealthy behavior, then he will be acquitted at the Lord’s Judgment",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "leader-answers-for-the-led",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 31",
+   "account": "The cellarer is to take the greatest care of the sick, children, guests and the poor. He knows he will give account for all of them on the Day of Judgment.",
+   "quote": "knowing without doubt that he will have to render an account for all these on the Day of Judgment.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "leader-answers-for-the-led",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 36",
+   "account": "The Abbot must see that cellarers and attendants do not neglect the sick. The reason given is that he too is responsible for wrongs his disciples do.",
+   "quote": "for he also is responsible for what is done wrongly by his disciples.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "last-penalty-out-of-private-hands": [
+  {
+   "find": "only-the-warranted-may-punish",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 70",
+   "account": "No one may excommunicate or strike a brother unless the Abbot has given him authority. Offenders are rebuked before all so that the rest fear. Boys up to fifteen are watched by all, and one who loses his temper with them is disciplined too.",
+   "quote": "no one be allowed to excommunicate or to strike any of his brethren unless the Abbot has given him the authority.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "only-the-warranted-may-punish",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 63",
+   "account": "Boys are to be kept under discipline in all matters and by everyone.",
+   "quote": "Boys, however, are to be kept under discipline in all matters and by everyone.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "obey-the-word-not-the-example": [
+  {
+   "find": "obey-the-word-not-the-example",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.60",
+   "account": "One tool is to obey the Abbot's commands in all things even if he himself should act otherwise. The Lord's saying is cited: do what they say, not what they do.",
+   "quote": "“Do what they say, but not what they do.”",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "one-decider-bound-above": [
+  {
+   "find": "one-decider-bound-above",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 3",
+   "account": "All follow the Rule and no one may contend insolently with the Abbot. He in turn acts in observance of the Rule, knowing he will account for all his decisions to God.",
+   "quote": "the Abbot himself should do all things in the fear of God and in observance of the Rule, knowing that beyond a doubt he will have to render an account of all his decisions to God",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "one-decider-bound-above",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 63",
+   "account": "The Abbot may set the order of the brethren but may not use his power arbitrarily or ordain anything unjustly. He is to think always of the account to God.",
+   "quote": "nor by an arbitrary use of his power ordain anything unjustly",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "one-decider-bound-above",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 64",
+   "account": "The new Abbot is told to bear in mind to whom he will give an account of his stewardship. His duty is to profit his brethren rather than preside, and he must keep this Rule in all its details. After a good ministry he may hear the good servant's praise.",
+   "quote": "And especially let him keep this Rule in all its details",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "one-decider-bound-above",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 65",
+   "account": "The Abbot who corrects or deposes a Prior is reminded that he will account for all his judgments, lest envy or jealousy be kindled in him.",
+   "quote": "will have to render an account to God for all his judgments, lest the flame of envy or jealousy be kindled in his soul.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "silence-by-default": [
+  {
+   "find": "silence-by-default",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 6",
+   "account": "Leave to speak is rarely given even to perfect disciples and even for good talk. Teaching belongs to the master and listening to the disciple. Idle talk is banned everywhere.",
+   "quote": "permission to speak should rarely be granted even to perfect disciples, even though it be for good, holy, edifying conversation",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-by-default",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7, ninth degree",
+   "account": "The ninth degree is to keep silence and not speak until questioned.",
+   "quote": "restrain his tongue and keep silence, not speaking until he is questioned.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-by-default",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 42",
+   "account": "After Compline no one may say anything, and one who evades this is severely punished. Two exceptions stand: the need of guests, or an order from the Abbot, and even these are met with restraint.",
+   "quote": "An exception shall be made if the need of speaking to guests should arise or if the Abbot should give someone an order.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "bear-the-unfair-order": [
+  {
+   "find": "bear-the-unfair-order",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7, fourth degree",
+   "account": "The fourth degree is patience with a silent mind under difficulties, contradictions and any injustice, without running away. The faithful offer the other cheek, give up the cloak too, and go two miles for one.",
+   "quote": "enduring all without growing weary or running away.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "fix-the-whole-free-the-plan": [
+  {
+   "find": "fix-the-whole-free-the-plan",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 18",
+   "account": "After allotting every psalm the writer says that if this is displeasing, the person should arrange them otherwise as he thinks better. In any case all 150 are chanted each week and begun again on Sunday at the Night Office.",
+   "quote": "taking care in any case that the Psalter with its full number of 150 Psalms be chanted every week and begun again every Sunday at the Night Office.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "take-the-office-keep-the-man": [
+  {
+   "find": "take-the-office-keep-the-man",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 21",
+   "account": "A dean puffed up with pride is corrected three times. If he will not amend he is deposed and a worthy man put in his place. The same is ordered for the Prior.",
+   "quote": "If he will not amend, then let him be deposed and another be put in his place who is worthy of it.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "take-the-office-keep-the-man",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 57",
+   "account": "A craftsman proud of his skill because he seems to benefit the monastery is taken from his craft. He returns to it only after humbling himself and when the Abbot allows it again.",
+   "quote": "let him be taken from his craft and no longer exercise it unless, after he has humbled himself, the Abbot again gives him permission.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "take-the-office-keep-the-man",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 65",
+   "account": "The Prior is warned up to four times, then given regular discipline, then deposed and replaced. If he is not quiet afterwards he is expelled.",
+   "quote": "And if afterwards he is not quiet and obedient in the community, let him even be expelled from the monastery.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "race-to-give-way": [
+  {
+   "find": "race-to-give-way",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 22",
+   "account": "On the signal the monks hasten to be before one another at the Work of God, yet with gravity.",
+   "quote": "hasten to be before one another at the Work of God, yet with all gravity and decorum.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "race-to-give-way",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 72",
+   "account": "Good zeal is to anticipate one another in honor, bear one another's infirmities and vie in obeying each other. None follows what he thinks useful for himself but what benefits another.",
+   "quote": "vie in paying obedience one to another",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "refuse-with-a-reason": [
+  {
+   "find": "refuse-with-a-reason",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 31",
+   "account": "If a brother makes an unreasonable demand, the cellarer does not vex him with a contemptuous refusal but humbly gives the reason. If he has nothing else to give, he gives a good word in answer.",
+   "quote": "instead of vexing the brother with a contemptuous refusal he should humbly give the reason for denying the improper request.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "wide-charge-narrow-warrant": [
+  {
+   "find": "wide-charge-narrow-warrant",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 31",
+   "account": "The cellarer has charge of everything and does nothing without the Abbot's orders. He cares for what is assigned to him and does not presume to deal with what is forbidden.",
+   "quote": "Let him have under his care all that the Abbot has assigned to him, but not presume to deal with what he has forbidden him.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "all-goods-through-one-hand": [
+  {
+   "find": "all-goods-through-one-hand",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 33",
+   "account": "No one gives, receives or has anything as his own without the Abbot's leave, not even a book or pen. All look to him for what they need, and all things are common.",
+   "quote": "Let no one presume to give or receive anything without the Abbot’s leave, or to have anything as his own",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "all-goods-through-one-hand",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 54",
+   "account": "Letters, tokens and gifts, even from parents, are first shown to the Abbot. If he allows them he decides who gets them, and the one they were sent to should not be grieved.",
+   "quote": "And it shall be in the Abbot’s power to decide to whom it shall be given, if he allows it to be received",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "ban-grumbling-remove-its-cause": [
+  {
+   "find": "ban-grumbling-remove-its-cause",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 34",
+   "account": "Above all murmuring must not appear in the least word or sign. One caught at it is placed under very severe discipline.",
+   "quote": "Above all, let not the evil of murmuring appear for any reason whatsoever in the least word or sign.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "ban-grumbling-remove-its-cause",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 40",
+   "account": "Where not even the set measure of wine can be had, those who live there bless God and do not murmur. This warning is given above all.",
+   "quote": "Above all things do we give this admonition, that they abstain from murmuring.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "ban-grumbling-remove-its-cause",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 41",
+   "account": "The Abbot sets the meal hours by work and heat. He should arrange everything so that the brethren may work without just cause for murmuring.",
+   "quote": "that the brethren may do their work without just cause for murmuring.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "ban-grumbling-remove-its-cause",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "Those who run the guest kitchen are given such help as they need, that they may serve without murmuring.",
+   "quote": "Let them be given such help as they need, that they may serve without murmuring.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "duties-on-both-sides": [
+  {
+   "find": "duties-on-both-sides",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 36",
+   "account": "The sick are served as if they were Christ. They in turn should not annoy those who serve with needless demands. Yet if they do they are to be patiently borne with.",
+   "quote": "let them not annoy their brethren who are serving them by their unnecessary demands. Yet they should be patiently borne with",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "duties-on-both-sides",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 63",
+   "account": "Juniors honor their seniors and seniors love their juniors. Forms of address and rising to give a seat follow from this.",
+   "quote": "The juniors, therefore, should honor their seniors, and the seniors love their juniors.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "rule-that-admits-its-doubt": [
+  {
+   "find": "rule-that-admits-its-doubt",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 40",
+   "account": "Each has his own gift from God, so the writer regulates others' sustenance with some misgiving. Keeping weaker brethren in view he still holds that a hemina of wine a day is enough.",
+   "quote": "It is therefore with some misgiving that we regulate the measure of other men’s sustenance.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "set-measure-with-discretion",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 39",
+   "account": "Two dishes and a pound of bread are enough for a day. If the work was heavier the Abbot may add something, but over-indulgence is avoided above all.",
+   "quote": "if it happens that the work was heavier, it shall lie within the Abbot’s discretion and power, should it be expedient, to add something to the fare.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "set-measure-with-discretion",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 55",
+   "account": "Clothing depends on place and climate and the Abbot considers this. For ordinary places a list is given that is sufficient. More than two tunics and two cowls is superfluity and is taken away.",
+   "quote": "Let clothing be given to the brethren according to the nature of the place in which they dwell and its climate",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "extra-needs-leave": [
+  {
+   "find": "extra-needs-leave",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 49",
+   "account": "In Lent each may offer something above the measure of his own will. He proposes it to his Abbot and does it with his blessing. What is done without permission is put down to presumption and has no reward.",
+   "quote": "For anything done without the permission of the spiritual father will be imputed to presumption and vainglory and will merit no reward.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "care-where-fear-gives-none": [
+  {
+   "find": "care-where-fear-gives-none",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "Greatest care is shown in receiving the poor and pilgrims, because in them Christ is received most. As for the rich, the very fear they inspire wins respect for them.",
+   "quote": "for as far as the rich are concerned, the very fear which they inspire wins respect for them.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "sell-a-little-below": [
+  {
+   "find": "sell-a-little-below",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 57",
+   "account": "Those through whose hands sales pass must not practice fraud, remembering Ananias and Saphira. Avarice must not creep into the prices, so goods are always sold a little cheaper than people in the world can sell them.",
+   "quote": "let the goods always be sold a little cheaper than they can be sold by people in the world",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "hear-the-passing-stranger": [
+  {
+   "find": "hear-the-passing-stranger",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 61",
+   "account": "A pilgrim monk may stay as long as he likes if he is content with the customs and makes no superfluous demands. If he censures anything reasonably and with the humility of charity, the Abbot considers whether the Lord sent him for that very purpose.",
+   "quote": "let the Abbot consider prudently whether perhaps it was for that very purpose that the Lord sent him.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "outsiders-stop-a-corrupt-vote": [
+  {
+   "find": "outsiders-stop-a-corrupt-vote",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 64",
+   "account": "If the community conspires to choose one who will go along with its vices and this becomes known to the Bishop, or to Abbots or faithful nearby, they are to prevent it and set a worthy steward. They are rewarded if they do it with pure intention and sin if they fail to.",
+   "quote": "let them prevent the success of this conspiracy of the wicked, and set a worthy steward over the house of God.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "leader-puts-himself-last": [
+  {
+   "find": "head-does-the-low-service",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "The Abbot gives the guests water for their hands. Abbot and community both wash the feet of all guests.",
+   "quote": "Let the Abbot give the guests water for their hands; and let both Abbot and community wash the feet of all guests.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That this is the lowest service is a reader's inference; the chapter speaks of showing guests all humility.",
+   "checked": "opened"
+  }
+ ],
+ "post-made-only-on-need": [
+  {
+   "find": "post-made-only-on-need",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 65",
+   "account": "The monastery is to be run by deans if possible. A Prior is appointed only if circumstances require it, or the community asks with reason and humility, and the Abbot judges it expedient.",
+   "quote": "if the circumstances of the place require it, or if the community asks for it with reason and with humility, and the Abbot judges it to be expedient",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "name-your-own-worst-risk-first": [
+  {
+   "find": "blessed-before-the-office",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 38",
+   "account": "The incoming reader asks all to pray that God keep him from the spirit of pride. His verse is said three times by all. Having received a blessing he begins.",
+   "quote": "ask all to pray for him that God may keep him from the spirit of pride.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "act-as-if-it-is-already-known": [
+  {
+   "find": "act-as-watched",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.48-49",
+   "account": "Two tools stand together: constant guard over the actions of one's life, and certain knowledge that God sees one everywhere.",
+   "quote": "To know for certain that God sees one everywhere.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "act-as-watched",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7, first degree",
+   "account": "A man is to consider that God always looks at him. His actions are visible everywhere and are constantly reported by Angels assigned to us.",
+   "quote": "his actions are everywhere visible to the divine eyes and are constantly being reported to God by the Angels.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "act-as-watched",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 19",
+   "account": "God is present everywhere, but this is to be believed most of all at the Work of God. So the brethren consider how to behave in sight of God and the Angels, and keep mind and voice in harmony.",
+   "quote": "take part in the psalmody in such a way that our mind may be in harmony with our voice.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "punished-so-that-others-hear": [
+  {
+   "find": "punished-so-that-others-see",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "One who is idle in reading time and does not amend after two corrections is punished in such a way that the rest take warning.",
+   "quote": "let him undergo the punishment of the Rule in such a way that the rest may take warning.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "punished-so-that-others-see",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 70",
+   "account": "Those who strike or excommunicate without authority are rebuked in the presence of all, that the rest may have fear.",
+   "quote": "shall be rebuked in the presence of all, that the rest may have fear.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "silence-is-a-truce": [
+  {
+   "find": "silence-is-a-truce",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict prologue",
+   "account": "The days of this life are lengthened and a truce is granted so that we may amend. The Apostle is quoted: God's patience invites repentance.",
+   "quote": "And the days of this life are lengthened and a truce granted us for this very reason, that we may amend our evil ways.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-is-a-truce",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7, first degree",
+   "account": "God spares us for the present because he awaits our reformation. The danger is that he will say later that these things were done and he held his peace.",
+   "quote": "“These things you did, and I held My peace.”",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "own-wish-as-law": [
+  {
+   "find": "own-wish-as-law",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 1",
+   "account": "The Sarabaites live in twos or threes or singly, without a shepherd, in their own sheepfolds. Whatever appeals to them they call holy; what they dislike they regard as unlawful.",
+   "quote": "whatever enters their mind or appeals to them, that they call holy; what they dislike, they regard as unlawful.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "correction-fitted-to-the-person": [
+  {
+   "find": "correction-fitted-to-the-person",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot reproves the restless, entreats the obedient and rebukes the negligent. The well-disposed are warned in words a first and second time, but the hard and proud are curbed by bodily punishment at the very start.",
+   "quote": "One he must coax, another scold, another persuade, according to each one’s character and understanding.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "correction-fitted-to-the-person",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 23",
+   "account": "Excommunication is used only if the brother understands how serious it is. If he is perverse he gets corporal punishment instead.",
+   "quote": "let him be placed under excommunication, provided that he understands the seriousness of that penalty",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "correction-fitted-to-the-person",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 30",
+   "account": "Each age and degree of understanding has its own measure of discipline. Boys and others who cannot grasp excommunication get severe fasts or beatings, that they may be cured.",
+   "quote": "Every age and degree of understanding should have its proper measure of discipline.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "correction-fitted-to-the-person",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 45",
+   "account": "Someone who errs in reciting and does not humble himself is punished more. For boys the penalty for such faults is whipping.",
+   "quote": "But boys for such faults shall be whipped.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "no-oath-no-perjury": [
+  {
+   "find": "no-oath-no-perjury",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.27-28",
+   "account": "One tool is not to swear, for fear of perjuring oneself. The next is to speak truth from heart and mouth.",
+   "quote": "Not to swear, for fear of perjuring oneself.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "Chapter 59 of the same Rule asks noble parents for a promise under oath.",
+   "checked": "opened"
+  }
+ ],
+ "grudging-work-does-not-count": [
+  {
+   "find": "grudging-work-does-not-count",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 5",
+   "account": "Obedience is acceptable only without delay, grumbling or objection. If a disciple murmurs even only in his heart, the work is not accepted though the command is fulfilled. He gains the murmurer's punishment unless he amends.",
+   "quote": "even though he fulfil the command yet his work will not be acceptable to God, who sees that his heart is murmuring.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "tools-as-altar-vessels": [
+  {
+   "find": "tools-as-altar-vessels",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 31",
+   "account": "The cellarer regards all utensils and property as if they were the sacred vessels of the altar, and thinks nothing may be neglected. He is neither miser nor squanderer.",
+   "quote": "as if they were the sacred vessels of the altar.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "tools-as-altar-vessels",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 32",
+   "account": "One who treats the monastery's property in a slovenly or careless way is corrected, and if he does not amend he undergoes the discipline of the Rule.",
+   "quote": "If anyone treats the monastery’s property in a slovenly or careless way, let him be corrected.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "by-need-and-both-told": [
+  {
+   "find": "by-need-and-both-told",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 34",
+   "account": "Goods go to each as he has need, which is regard for infirmity and not for persons. He who needs less thanks God; he who needs more is humbled by his infirmity. Thus all will be at peace.",
+   "quote": "He who needs less should thank God and not be discontented; but he who needs more should be humbled by the thought of his infirmity rather than feeling important on account of the kindness shown him.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "by-need-and-both-told",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 55",
+   "account": "In giving clothing the Abbot keeps the same sentence in mind. He considers the weaknesses of the needy and not the ill-will of the envious.",
+   "quote": "let the Abbot consider the weaknesses of the needy and not the ill-will of the envious.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "load-that-suits-strong-and-weak": [
+  {
+   "find": "load-that-suits-strong-and-weak",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "When the brethren must bring in the harvest themselves they are not to be discontented. Yet all is done with moderation for the sake of the faint-hearted.",
+   "quote": "Let all things be done with moderation, however, for the sake of the faint-hearted.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "load-that-suits-strong-and-weak",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 64",
+   "account": "The Abbot is moderate in his commands, bearing in mind Jacob, who said that flocks overdriven would all die in one day. He tempers things so that the strong may have something to strive after and the weak may not fall back in dismay.",
+   "quote": "so temper all things that the strong may have something to strive after, and the weak may not fall back in dismay.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "named-examiner-with-named-questions": [
+  {
+   "find": "named-examiner-with-named-questions",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 58",
+   "account": "A senior skilled in winning souls watches over the novices with the utmost care. He examines whether the novice truly seeks God, and whether he is zealous for the Work of God, for obedience and for humiliations.",
+   "quote": "Let him examine whether the novice is truly seeking God, and whether he is zealous for the Work of God, for obedience and for humiliations.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "who-likes-him-and-who-does-not": [
+  {
+   "find": "the-sounder-part-may-choose",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 64",
+   "account": "The Abbot is the one chosen by the whole community unanimously in the fear of God, or by a part of it, however small, if its counsel is more wholesome. Merit of life and wisdom decide, even if he is last in order.",
+   "quote": "or else by a part of the community, however small, if its counsel is more wholesome.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "opened-once-for-all-who-came": [
+  {
+   "find": "eat-only-at-the-common-hour",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "No one may take any food or drink before or after the appointed time.",
+   "quote": "let no one presume to take any food or drink before or after the appointed time.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "Chapters 35, 37 and 38 give exceptions for servers, the old, children and the reader.",
+   "checked": "opened"
+  },
+  {
+   "find": "set-times-for-asking",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 31",
+   "account": "The proper times are kept for giving what has to be given and asking for what has to be asked for, so that no one is troubled or vexed.",
+   "quote": "The proper times should be observed in giving the things that have to be given and asking for the things that have to be asked for",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "written-measures-and-a-model-shown": [
+  {
+   "find": "words-for-some-deeds-for-others",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot governs with a twofold teaching, by deeds more than by words. He explains in words to the intelligent and demonstrates by actions to the harder and ruder. What he forbids he must show by example is not to be done.",
+   "quote": "expounding the Lord’s commandments in words to the intelligent among his disciples, but demonstrating the divine precepts by his actions for those of harder hearts and ruder minds.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "met-outside-on-the-way-back": [
+  {
+   "find": "cleared-on-return",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 67",
+   "account": "On the day of return the brethren lie prostrate at the end of each Hour and beg the prayers of all for faults that may have surprised them on the road. No one may tell another what he saw or heard outside, because this does very great harm.",
+   "quote": "let no one presume to tell another whatever he may have seen or heard outside of the monastery, because this causes very great harm.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "who-passed-it-printed-on-it": [
+  {
+   "find": "three-approvals-to-print",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict front matter (Doyle's edition)",
+   "account": "The front matter gives a nihil obstat by the censor of books, an imprimi potest by the Abbot of St. John's, dated 5 January 1947, and an imprimatur by the Bishop of St. Cloud, dated 8 January 1947.",
+   "quote": "_Nihil obstat:_ Basil Stegmann, O.S.B., _Censor librorum._ _Imprimi potest:_ ✠ Alcuin Deutsch, O.S.B., D.D., Abbot, St. John’s Abbey, January 5, 1947. _Imprimatur:_ ✠ Joseph F. Busch, D.D., Bishop of St. Cloud, January 8, 1947.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "This belongs to the 1948 edition, not to Benedict. That the three acted in the printed order is a reader's inference from two dates.",
+   "checked": "opened"
+  }
+ ],
+ "success-from-outside-fault-from-me": [
+  {
+   "find": "credit-up-blame-in",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict prologue",
+   "account": "Those who fear the Lord do not pride themselves on good observance, since the good in them is not from themselves. Paul too claimed nothing for the success of his preaching.",
+   "quote": "convinced that the good which is in them cannot come from themselves and must be from the Lord",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "credit-up-blame-in",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.42-43",
+   "account": "Two tools of the list make the pair: give the good one sees in oneself to God, and own the evil as one's own doing.",
+   "quote": "But to recognize always that the evil is one’s own doing, and to impute it to oneself.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "practice-before-others-pay": [
+  {
+   "find": "alone-only-after-company",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 1",
+   "account": "Hermits are no longer in the first fervor. After long probation in a monastery, taught by many brethren how to fight, they go out well armed to single combat. The Sarabaites are the contrast: untested by any rule, they call holy whatever pleases them.",
+   "quote": "having learned by the help of many brethren how to fight against the devil, go out well armed from the ranks of the community to the solitary combat of the desert.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "where-to-own-up": [
+  {
+   "find": "open-fault-open-hidden-fault-private",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.50-51",
+   "account": "Evil thoughts are to be shown to one's spiritual father.",
+   "quote": "And to manifest them to one’s spiritual father.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "open-fault-open-hidden-fault-private",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 7, fifth degree",
+   "account": "The fifth degree is to hide from the Abbot no evil thought nor any sin committed in secret, but to confess it humbly.",
+   "quote": "hide from his Abbot none of the evil thoughts that enter his heart or the sins committed in secret",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "open-fault-open-hidden-fault-private",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 46",
+   "account": "Breakage, loss and other faults at work are confessed before the Abbot and the community. A hidden sickness of the soul is revealed only to the Abbot or a spiritual father, who can cure wounds without making them public.",
+   "quote": "let him reveal it only to the Abbot or to a spiritual father, who knows how to cure his own and others’ wounds without exposing them and making them public.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "good-source-at-the-wrong-hour": [
+  {
+   "find": "approved-sources-and-hours",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 9",
+   "account": "At the Night Office only books of divine authorship are read, with explanations made by well known and orthodox Fathers.",
+   "quote": "explanations of them which have been made by well known and orthodox Catholic Fathers.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "approved-sources-and-hours",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 42",
+   "account": "Before Compline the Conferences or Lives are read, but not the Heptateuch or Kings, because weak minds should not hear those at that hour. They are read at other times.",
+   "quote": "it will not be expedient for weak minds to hear those parts of Scripture at that hour; but they shall be read at other times.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "minimum-that-says-it-is-one": [
+  {
+   "find": "minimum-that-says-so",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 18",
+   "account": "The Fathers are said to have chanted the whole Psalter in a single day. The writer asks that we, lukewarm as we are, do it at least in a week.",
+   "quote": "May we, lukewarm that we are, perform it at least in a whole week!",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "minimum-that-says-so",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 40",
+   "account": "Wine is said to be no drink for monks. Since the monks of the day cannot be persuaded of this, the Rule asks at least that they drink sparingly. Those who can abstain will have a special reward.",
+   "quote": "since the monks of our day cannot be persuaded of this, let us at least agree to drink sparingly and not to satiety",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "minimum-that-says-so",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 73",
+   "account": "The Rule is written to show some degree of virtue and the rudiments of the life. One who hastens to perfection is sent to Scripture, the Fathers and Basil's Rule. First fulfil this minimum, then the heights.",
+   "quote": "fulfil with the help of Christ this minimum Rule which we have written for beginners",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "allowance-written-down-anyway": [
+  {
+   "find": "write-the-kindness-down",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 37",
+   "account": "Human nature is drawn to kindness toward old men and children. Still the Rule's authority should provide for them: they are not held to its rigor in food and may eat before the regular hours.",
+   "quote": "still the authority of the Rule should also provide for them.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "late-ones-come-in-and-stand-apart": [
+  {
+   "find": "late-but-inside",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "One who comes after the set point at the Night Office stands last or in a place apart, seen by the Abbot and all, and does public penance at the end. If kept outside he might go back to bed or gossip. Inside he does not lose the whole Office and may amend.",
+   "quote": "But let them go inside, that they may not lose the whole Office, and may amend for the future.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "welcome-first-trust-one-step-later": [
+  {
+   "find": "test-then-embrace",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "When a guest is announced the Superior or brethren meet him with charity. They pray together first and only then exchange the kiss of peace, on account of the devil's deceptions.",
+   "quote": "For the kiss of peace should not be offered until after the prayers have been said, on account of the devil’s deceptions.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That the prayer acts as a test the false could not pass is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "small-cost-at-the-door": [
+  {
+   "find": "persistence-opens-the-door",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 58",
+   "account": "A newcomer is not granted an easy entrance. If after four or five days he bears harsh treatment and still persists in his petition, he is let in and stays a few days in the guest house.",
+   "quote": "if it is seen after four or five days that he bears patiently the harsh treatment offered him and the difficulty of admission, and that he persists in his petition, then let entrance be granted him",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "persistence-opens-the-door",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 60",
+   "account": "A priest who asks to be received is not given leave too readily. If he is quite persistent he is told that he must keep the whole Rule with nothing relaxed.",
+   "quote": "But if he is quite persistent in his request, let him know that he will have to observe the whole discipline of the Rule",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "watched-as-a-guest-then-asked-to-stay": [
+  {
+   "find": "the-visit-is-the-trial",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 61",
+   "account": "If the guest wishes to stay he is not refused, since his character could be discovered during his stay. If he was exacting or prone to vice he is politely asked to leave. If not, he is even persuaded to stay, for his example.",
+   "quote": "especially since there has been opportunity during his stay as a guest to discover his character.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "absent-named-every-day": [
+  {
+   "find": "the-absent-are-named-daily",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 67",
+   "account": "Brethren sent on a journey commend themselves to the prayers of all and of the Abbot. At the last prayer of the Work of God there is always a commemoration of all absent brethren.",
+   "quote": "let a commemoration be made of all absent brethren.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "terms-given-as-what-a-member-does": [
+  {
+   "find": "ask-the-terms-then-meet-them",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict prologue, second question",
+   "account": "The brethren ask the Lord who shall dwell in his tent. He answers with what such a man does and does not do. The writer then says the question is asked and the commands are heard, and the duties remain to be fulfilled.",
+   "quote": "we have heard His commands to anyone who would dwell there; it remains for us to fulfil those duties.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "go-on-first-then-who-delayed-us": [
+  {
+   "find": "who-delayed-all-makes-amends",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 11",
+   "account": "If the brethren rise late on Sunday the lessons or responsories are shortened. The one through whose neglect it came about makes satisfaction to God in the oratory.",
+   "quote": "the one through whose neglect it has come about should make due satisfaction to God in the oratory.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "whatever-is-cheap-nearby": [
+  {
+   "find": "what-the-place-has-cheap",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 55",
+   "account": "The monks do not complain of the color or coarseness of their clothes. They are content with what can be found where they live and bought cheaply.",
+   "quote": "be content with what can be found in the district where they live and can be purchased cheaply.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "blame-whoever-arranged-it": [
+  {
+   "find": "blame-who-set-it-up",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 65",
+   "account": "Where the same Bishop or Abbots appoint both Abbot and Prior, the two fall out and those under them take sides. The guilt rests on those whose action brought about such disorder.",
+   "quote": "The guilt for this dangerous state of affairs rests on the heads of those whose action brought about such disorder.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "The Prior himself is still corrected and can be deposed, later in the chapter.",
+   "checked": "opened"
+  }
+ ],
+ "name-shows-who-is-speaking-to-whom": [
+  {
+   "find": "address-carries-the-order",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 63",
+   "account": "No one calls another by the mere name. Seniors call juniors Brothers, juniors call seniors Fathers, and the Abbot is called Lord and Abbot because he is believed to represent Christ.",
+   "quote": "let no one call another by the mere name; but let the seniors call their juniors Brothers, and the juniors call their seniors Fathers",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "eat-dressed-to-leave": [
+  {
+   "find": "sleep-ready-for-the-call",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 22",
+   "account": "Monks sleep clothed and girded but without their knives, so as not to be cut in sleep. A candle burns until morning. When the signal comes they rise without delay and gently encourage one another.",
+   "quote": "and thus be always ready to rise without delay when the signal is given",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "The text gives no reason for the candle; that it serves readiness is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "terms-offered-and-answered": [
+  {
+   "find": "volunteer-then-terms",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict prologue",
+   "account": "The Lord seeks his laborer in the multitude and asks who wants life and good days. If a man answers that he is the one, God tells him the conditions: keep the tongue from evil, do good, seek peace. When these are done God will hear him before he calls.",
+   "quote": "And if, hearing Him, you answer, “I am he,” God says to you,",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "first-share-first": [
+  {
+   "find": "hold-back-a-third",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 39",
+   "account": "A pound of bread does for the day whether there is one meal or two. If there is supper the cellarer keeps back a third of the pound for it.",
+   "quote": "the cellarer shall reserve a third of that pound, to be given them at supper.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "calendar-of-set-days": [
+  {
+   "find": "set-hours-from-the-text",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 16",
+   "account": "The Prophet says he gave praise seven times a day. The Rule names the seven Offices that meet the number, and derives the Night Office from another verse.",
+   "quote": "Now that sacred number of seven will be fulfilled by us if we perform the Offices of our service at the time of the Morning Office, of Prime, of Terce, of Sext, of None, of Vespers and of Compline",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "timetable-moves-with-the-season": [
+  {
+   "find": "timetable-moves-with-the-season",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 8",
+   "account": "From November to Easter the brethren rise at the eighth hour of the night, so that they sleep somewhat over half the night. In the other half of the year rising is set so that the Morning Office comes at daybreak soon after the Night Office. Time left over in winter goes to study for those who need it.",
+   "quote": "so that they may sleep somewhat longer than half the night and rise with their rest completed.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "timetable-moves-with-the-season",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 41",
+   "account": "Meal hours differ from Easter to Pentecost, through summer, from mid-September to Lent, and in Lent. In summer the fast gives way if there is field work or great heat, as the Abbot decides. At all seasons meals end by daylight.",
+   "quote": "This dinner at the sixth hour shall be the daily schedule if they have work in the fields or the heat of summer is extreme; the Abbot’s foresight shall decide on this.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "timetable-moves-with-the-season",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "Work and reading have one table from Easter to October, another to the beginning of Lent, and a third in Lent.",
+   "quote": "From the Calends of October until the beginning of Lent, let them apply themselves to reading up to the end of the second hour.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "rank-by-entry-named-exceptions": [
+  {
+   "find": "rank-by-entry-named-exceptions",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot is not to put the noble-born ahead of a former slave without other reasonable ground. For just reason he may advance a man of any rank. Otherwise all keep their due places.",
+   "quote": "Let him not advance one of noble birth ahead of one who was formerly a slave, unless there be some other reasonable ground for it.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "rank-by-entry-named-exceptions",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 61",
+   "account": "A worthy pilgrim monk may be placed somewhat higher. So may priests and clerics: the Abbot may set them above their date of entrance if he sees their life deserves it.",
+   "quote": "the Abbot may establish them in a higher rank than would be theirs by date of entrance if he perceives that their life is deserving.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "rank-by-entry-named-exceptions",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 63",
+   "account": "Places follow time of entrance, merit of life and the Abbot's decision, and he may not disturb the flock by arbitrary use of power. Age never decides. Except for those he promotes by special decision or demotes for definite reasons, one who came at the second hour is junior to one who came at the first. The order governs the kiss of peace, communion, singing and standing in choir.",
+   "quote": "he who came to the monastery at the second hour of the day, whatever be his age or his dignity, must know that he is junior to one who came at the first hour of the day.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "return-in-steps": [
+  {
+   "find": "back-by-stages-until-enough",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 44",
+   "account": "He lies silent before the oratory door as all come out, until the Abbot judges that he has made satisfaction. Called in, he falls at the Abbot's feet and then at the feet of all. If the Abbot orders, he is received into choir where the Abbot appoints, but may not intone or read without a further order. After every Hour he casts himself on the ground where he stands, until the Abbot orders him to cease. For slight faults the penance ends when the Abbot blesses them and says it is enough.",
+   "quote": "And let him continue to satisfy in this way until the Abbot again orders him finally to cease from this satisfaction.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "peace-before-sunset": [
+  {
+   "find": "peace-before-sunset",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4.71",
+   "account": "The next to last tool is to make peace with one's adversary before the sun sets. Earlier the list forbids giving a false peace.",
+   "quote": "To make peace with one’s adversary before the sun sets.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "forgive-aloud-twice-a-day",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 13",
+   "account": "The Morning and Evening Offices never pass without the Superior saying the Lord's Prayer at the end for all to hear, because of the thorns of scandal that spring up. Hearing the words on forgiving, they are warned by the covenant and cleanse themselves. At other Offices only the last part is said aloud.",
+   "quote": "being warned by the covenant which they make in that prayer when they say, “Forgive us as we forgive,” may cleanse themselves of faults against that covenant.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "mend-at-the-first-sign",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 71",
+   "account": "If a brother is corrected for however small a cause, or faintly perceives that a Superior is angered, he prostrates himself at once and lies there until that emotion is quieted with a blessing. One who disdains this gets corporal punishment or is expelled.",
+   "quote": "lie there making satisfaction until that emotion is quieted with a blessing.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "slow-opening-as-grace": [
+  {
+   "find": "slow-opening-as-grace",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 13",
+   "account": "Psalm 66 is said somewhat slowly without an antiphon, so that all may be in time for Psalm 50.",
+   "quote": "somewhat slowly, as on Sunday, in order that all may be in time for Psalm 50",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "slow-opening-as-grace",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 42",
+   "account": "On fast days four or five pages are read before Compline. During the delay given by this reading all come together, even those who were busy with assigned work.",
+   "quote": "so that during the delay provided by this reading all may come together, including those who may have been occupied in some work assigned them.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "slow-opening-as-grace",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "At the Night Office one is late only after the Glory of Psalm 94. For this reason that psalm is to be said very slowly and drawn out.",
+   "quote": "which Psalm for this reason we wish to be said very slowly and protractedly",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "short-in-company-long-alone": [
+  {
+   "find": "short-in-company-long-alone",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 20",
+   "account": "Prayer should be short and pure unless grace prolongs it. In community it is to be very short, and all rise at the Superior's signal.",
+   "quote": "In community, however, let prayer be very short",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "short-in-company-long-alone",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 52",
+   "account": "After the Work of God all leave in silence so that one who wishes to pray alone is not hindered. He prays quietly, and whoever does not pray so may not stay.",
+   "quote": "any brother who may wish to pray privately will not be hindered by another’s misconduct.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "quiet-helper-to-the-punished": [
+  {
+   "find": "quiet-helper-to-the-punished",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 27",
+   "account": "The Abbot must use every means a wise physician would. He sends senpectae, brethren of mature years and wisdom, who as it were secretly console the wavering brother and lead him to make satisfaction, so that he is not overwhelmed by grief. All pray for him.",
+   "quote": "who may as it were secretly console the wavering brother and induce him to make humble satisfaction",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "leave-the-many-for-the-one": [
+  {
+   "find": "leave-the-many-for-the-one",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 27",
+   "account": "The Abbot has the care of weak souls, not a tyranny over strong ones. He is to imitate the Good Shepherd, who left ninety-nine sheep to seek one that had strayed and carried it back on his shoulders.",
+   "quote": "who left the ninety-nine sheep in the mountains and went to look for the one sheep that had gone astray",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "three-returns-from-the-bottom": [
+  {
+   "find": "three-returns-from-the-bottom",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 29",
+   "account": "A brother who left and wants to return promises full reparation and is received in the lowest place to test his humility. He may be taken back a second and third time. He should understand that after this all return is denied.",
+   "quote": "let him be received in the lowest place, as a test of his humility.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "The text names the lowest place for the first return; that the later ones start there too is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "feed-the-servers-first": [
+  {
+   "find": "feed-the-servers-first",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 35",
+   "account": "An hour before the meal the weekly servers each get a drink and some bread above the allowance, to serve without murmuring or great fatigue. On solemn days they wait until after Mass.",
+   "quote": "over and above the appointed allowance, in order that at the meal time they may serve their brethren without murmuring and without excessive fatigue.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "feed-the-servers-first",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 38",
+   "account": "The reader takes a little refreshment before he reads, on account of the Holy Communion and lest the fast be hard to bear. He eats afterwards with the kitchen and table servers.",
+   "quote": "shall take a little refreshment before he begins to read",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "one-voice-others-by-sign": [
+  {
+   "find": "one-voice-others-by-sign",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 38",
+   "account": "At table only the reader's voice is heard. The brethren pass what is needed so that no one need ask, or ask by an audible sign. No one asks about the reading, though the Superior may say something brief.",
+   "quote": "let it be asked for by means of some audible sign rather than by speech.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "start-and-end-together": [
+  {
+   "find": "start-and-end-together",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "All say the verse together and sit down to table at the same time. One who is late by carelessness is corrected. The like penalty falls on one not present at the verse after the meal.",
+   "quote": "And let him suffer a like penalty who is not present at the verse said after the meal.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "stop-signal-then-start-signal": [
+  {
+   "find": "stop-signal-then-start-signal",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "In the winter table, at the first signal for None everyone breaks off his work. Each then holds himself ready for the second signal.",
+   "quote": "let everyone break off from his work, and hold himself ready for the sounding of the second signal.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "work-and-reading-by-turns": [
+  {
+   "find": "work-and-reading-by-turns",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "Idleness is the enemy of the soul, so the brethren have certain times for manual labor and fixed hours for sacred reading. In summer they work until about the fourth hour, read until the sixth, rest after the meal and work again until Vespers.",
+   "quote": "Therefore the brethren should be occupied at certain times in manual labor, and again at fixed hours in sacred reading.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "spare-time-to-the-gap": [
+  {
+   "find": "spare-time-to-the-gap",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 8",
+   "account": "In winter there is time left after the Night Office. It is spent in study by those brethren who need to know the Psalter or the lessons better.",
+   "quote": "the time that remains after the Night Office should be spent in study by those brethren who need a better knowledge of the Psalter or the lessons.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "one-book-straight-through": [
+  {
+   "find": "one-book-straight-through",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 48",
+   "account": "In Lent each brother receives a book from the library and reads it straight through from the beginning. The books are given out at the beginning of Lent.",
+   "quote": "they shall each receive a book from the library, which they shall read straight through from the beginning.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "one-season-at-full-measure": [
+  {
+   "find": "one-season-at-full-measure",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 49",
+   "account": "A monk's life ought always to be like Lent, but few have the virtue for that. So in Lent the brethren keep their lives most pure and wash away the negligences of other times.",
+   "quote": "keep their lives most pure and at the same time wash away during these holy days all the negligences of other times.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "the-rule-goes-with-you": [
+  {
+   "find": "the-rule-goes-with-you",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 50",
+   "account": "Brethren working too far away, as the Abbot judges, do the Work of God where they are, kneeling. Those on a journey do not let the Hours pass but say them by themselves as well as they can.",
+   "quote": "shall perform the Work of God in the place where they are working",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "the-rule-goes-with-you",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 51",
+   "account": "A brother due back the same day does not eat while out, however much he is pressed, unless the Abbot has given leave. Otherwise he is excommunicated.",
+   "quote": "shall not presume to eat while he is out, even if he is urgently requested to do so by any person whomsoever, unless he has permission from his Abbot.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "keep-his-old-clothes": [
+  {
+   "find": "keep-his-old-clothes",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 58",
+   "account": "In the oratory he is stripped of his own clothes and dressed in the monastery's. His own are kept in the wardrobe. If he should ever decide to leave, he is divested of the monastic clothes and cast out.",
+   "quote": "let the clothes of which he was divested be put aside in the wardrobe and kept there.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That he leaves in the stored clothes is a reader's inference; the text says why they are kept but not that they are handed over.",
+   "checked": "opened"
+  }
+ ],
+ "no-private-protectors": [
+  {
+   "find": "no-private-protectors",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 69",
+   "account": "No monk may on any ground defend another or take him under his protection, even if they are related by blood, because it may give rise to most serious scandals. One who breaks this is severely punished.",
+   "quote": "no monk presume on any ground to defend another monk in the monastery, or as it were to take him under his protection",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "until-they-get-there-not-until-a-date": [
+  {
+   "find": "exception-ends-with-its-cause",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 36",
+   "account": "Meat is granted to the sick who are very weak, to restore their strength. When they are convalescent all abstain again as usual.",
+   "quote": "when they are convalescent, let all abstain from meat as usual.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "who-hears-disputes-while-he-is-gone": [
+  {
+   "find": "someone-stays-with-the-rest",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 56",
+   "account": "The Abbot may invite whom he will of the brethren when there are no guests. Yet one or two seniors are always left with the brethren for the sake of discipline.",
+   "quote": "Yet one or two seniors must always be left with the brethren for the sake of discipline.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "room-with-one-use": [
+  {
+   "find": "one-room-one-use",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 52",
+   "account": "The oratory is to be what it is called, a place of prayer. Nothing else is done or kept there. At other times anyone may simply go in and pray quietly.",
+   "quote": "Let the oratory be what it is called, a place of prayer; and let nothing else be done there or kept there.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "time-limit-by-the-kind-of-thing": [
+  {
+   "find": "term-by-the-kind-of-post",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 35",
+   "account": "Kitchen servers hold the task for a week and hand over on Saturday and Sunday.",
+   "quote": "The one who is ending his week of service shall do the cleaning on Saturday.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "term-by-the-kind-of-post",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 38",
+   "account": "One reader serves for the whole week from Sunday.",
+   "quote": "there should be a reader for the whole week, entering that office on Sunday.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "term-by-the-kind-of-post",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "Two brethren able to fill the office well have charge of the guest kitchen for a year.",
+   "quote": "Let two brethren capable of filling the office well be appointed for a year to have charge of this kitchen.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "The text gives no reason for the longer term.",
+   "checked": "opened"
+  }
+ ],
+ "small-change-shows-the-mode": [
+  {
+   "find": "one-word-marks-the-season",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 15",
+   "account": "Alleluia is said without interruption from Easter to Pentecost. From Pentecost to Lent it is said nightly with the last six psalms only, and on Sundays outside Lent at most Hours. With responsories it is used only from Easter to Pentecost.",
+   "quote": "The responsories are never to be said with “Alleluia” except from Easter to Pentecost.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That it tells people the season is a reader's inference. So is its absence in Lent: the text says until the beginning of Lent and outside of Lent, and gives no ban in words.",
+   "checked": "opened"
+  }
+ ],
+ "title-is-the-case-that-sends-you-there": [
+  {
+   "find": "titles-first-as-map",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict front matter (Doyle's edition)",
+   "account": "The table lists the prologue and seventy-three chapters. Many titles name a case: whether brethren who leave should be received again, or if a brother is commanded to do impossible things.",
+   "quote": "29. Whether Brethren Who Leave the Monastery Should Be Received Again",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "The placing of the list is the edition's.",
+   "checked": "opened"
+  }
+ ],
+ "tools-used-daily-and-given-back": [
+  {
+   "find": "numbered-tools-returned",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 4",
+   "account": "Seventy-two items run from loving God to never despairing of his mercy. They are called tools of the spiritual craft, to be used day and night and returned on the Day of Judgment for the promised wage. The workshop is the enclosure and stability in the community.",
+   "quote": "If we employ them unceasingly day and night, and return them on the Day of Judgment, our compensation from the Lord will be that wage He has promised",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That the last item covers failure in the rest is a reader's inference. The numbers stand in this edition; whether Benedict wrote them is not shown here (from memory, not checked: many editors add them).",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "role-appears-at-a-set-size": [
+  {
+   "find": "form-changes-with-size",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 17",
+   "account": "In a large community the psalms are sung with antiphons, in a small one straight through.",
+   "quote": "If the community is a large one, let the Psalms be sung with antiphons; but if small, let them be sung straight through.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "form-changes-with-size",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 21",
+   "account": "If the community is large, deans are chosen from it to take charge of their deaneries.",
+   "quote": "If the community is a large one, let there be chosen out of it brethren of good repute and holy life, and let them be appointed deans.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "form-changes-with-size",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 22",
+   "account": "All sleep in one place if possible. If the number does not allow it they sleep by tens or twenties with seniors in charge.",
+   "quote": "let them take their rest by tens or twenties with the seniors who have charge of them.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "form-changes-with-size",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 31",
+   "account": "If the community is large the cellarer gets helpers, so that he may do his office with a quiet mind.",
+   "quote": "If the community is a large one, let helpers be given him",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "form-changes-with-size",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 35",
+   "account": "In a large community the cellarer is excused from kitchen service.",
+   "quote": "If the community is a large one, the cellarer shall be excused from the kitchen service",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "long-ones-cut-short-ones-joined": [
+  {
+   "find": "split-long-join-short",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 18",
+   "account": "Vespers has four psalms a day but three too few in its range, so three longer ones are divided and Psalm 116 is joined to 115. Compline repeats the same three daily. The rest are shared among seven nights, twelve to each, by dividing the longer.",
+   "quote": "And since there are three Psalms too few, let the longer ones of the above number be divided, namely Psalms 138, 143 and 144. But let Psalm 116 because of its brevity be joined to Psalm 115.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "several-small-deputies": [
+  {
+   "find": "many-small-deputies",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 21",
+   "account": "Deans are chosen so that the Abbot may share his burdens with confidence. They are chosen by worth of life and wisdom, not rank, and act under God's commandments and the Abbot's instructions.",
+   "quote": "Let them be chosen not by rank but according to their worthiness of life and the wisdom of their doctrine.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "many-small-deputies",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 65",
+   "account": "To keep peace, the monastery's affairs should if possible be run by deans under the Abbot's directions. With duties shared by several, no one person will become proud.",
+   "quote": "Thus, with the duties being shared by several, no one person will become proud.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "last-task-done-together": [
+  {
+   "find": "handover-with-both-present",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 35",
+   "account": "On Saturday the outgoing server cleans and washes the towels, and with the incoming one washes the feet of all. On Sunday both ask the prayers of all. The outgoing says his verse, three times in all, and is blessed; then the incoming says his and enters his service.",
+   "quote": "this server who is ending his week, aided by the one who is about to begin, shall wash the feet of all the brethren.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "two-dishes-for-every-table": [
+  {
+   "find": "two-dishes-for-unknown-weakness",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 39",
+   "account": "Every table has two cooked dishes on account of individual infirmities. One who cannot eat of the one may make his meal of the other.",
+   "quote": "so that he who for some reason cannot eat of the one may make his meal of the other.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "scholar": "That he need not ask or explain is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "own-kitchen-for-guests-at-odd-hours": [
+  {
+   "find": "separate-lane-for-irregular-arrivals",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "Abbot and guests have a separate kitchen, so that the brethren are not disturbed when guests, never lacking, come at irregular hours. Two capable brethren run it for a year. The Superior breaks his fast for a guest, unless it is a principal fast day, while the brethren keep theirs.",
+   "quote": "that the brethren may not be disturbed when guests, who are never lacking in a monastery, arrive at irregular hours.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "separate-lane-for-irregular-arrivals",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 56",
+   "account": "The Abbot's table is always with the guests and pilgrims. If there are none he may invite brethren.",
+   "quote": "Let the Abbot’s table always be with the guests and the pilgrims.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "helpers-lent-both-ways": [
+  {
+   "find": "help-moves-with-the-load",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "The guest kitchen gets the help it needs, and its brethren go out to other work when they have less to do. The same is ordered for all the offices of the monastery.",
+   "quote": "when help is needed it be supplied, and again when the workers are unoccupied they do whatever they are bidden.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "help-moves-with-the-load",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 66",
+   "account": "If the porter needs help he is given one of the younger brethren.",
+   "quote": "Should the porter need help, let him have one of the younger brethren.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "new-one-only-for-the-old-one": [
+  {
+   "find": "old-back-for-new",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 55",
+   "account": "Two tunics and two cowls are enough, to allow for night wear and washing, and more is taken away. Those who get new clothes give back the old ones at once for the poor. Those on a journey get drawers and somewhat better clothes from the wardrobe, and return them.",
+   "quote": "Let those who receive new clothes always give back the old ones at once, to be put away in the wardrobe for the poor.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "porter-who-is-always-there": [
+  {
+   "find": "a-porter-who-stays-put",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 66",
+   "account": "A wise old man who can take and give a message, and will not stray about, is placed at the gate with a room near it. As soon as anyone knocks or a poor man calls, he answers Thanks be to God or A blessing, then attends to them promptly.",
+   "quote": "so that those who come may always find someone at hand to attend to their business.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "all-they-need-within-the-wall": [
+  {
+   "find": "all-needs-inside-the-wall",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 66",
+   "account": "If possible the monastery is built so that all necessary things are within the enclosure. Then the monks have no need to go about outside, which does not profit their souls.",
+   "quote": "so that there is no necessity for the monks to go about outside of it",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "what-the-post-needs-before-the-names": [
+  {
+   "find": "traits-listed-before-the-choice",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 31",
+   "account": "The cellarer is chosen from the community. He must be wise, mature, sober and God-fearing, and must not be a great eater, haughty, excitable, offensive, slow or wasteful.",
+   "quote": "wise, of mature character, sober, not a great eater, not haughty, not excitable, not offensive, not slow, not wasteful",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "traits-listed-before-the-choice",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 36",
+   "account": "The attendant for the sick must be God-fearing, diligent and solicitous.",
+   "quote": "an attendant who is God-fearing, diligent and solicitous.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "traits-listed-before-the-choice",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 64",
+   "account": "Merit of life and wisdom of doctrine decide the choice of Abbot, even if he is last in order. The longer list, learned, chaste, sober, merciful, not excitable or jealous, tells him what he must be once he is in office.",
+   "quote": "Merit of life and wisdom of doctrine should determine the choice of the one to be constituted, even if he be the last in the order of the community.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "traits-listed-before-the-choice",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 66",
+   "account": "The porter is a wise old man who can receive and give a message, and is too mature to stray about.",
+   "quote": "a wise old man, who knows how to receive and to give a message, and whose maturity will prevent him from straying about.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "least-served-as-the-highest": [
+  {
+   "find": "weakest-served-as-the-highest",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 36",
+   "account": "The sick are to be served as if they were Christ in person. His saying is cited: what is done for one of the least is done for him.",
+   "quote": "they will be served as if they were Christ in person; for He Himself said, “I was sick, and you visited Me,”",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "weakest-served-as-the-highest",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 53",
+   "account": "All guests are received like Christ, who will say that he came as a guest. Greatest care goes to the poor and to pilgrims, since in them most of all Christ is received.",
+   "quote": "Let all guests who arrive be received like Christ",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "room-and-keeper-for-the-sick": [
+  {
+   "find": "own-room-and-keeper-for-the-sick",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 36",
+   "account": "A special room and a careful attendant are assigned to the sick. The Abbot takes the greatest care that cellarers and attendants do not neglect them.",
+   "quote": "let there be assigned a special room and an attendant who is God-fearing, diligent and solicitous.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "title-is-the-measure-he-is-held-to": [
+  {
+   "find": "be-it-before-the-name",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 2",
+   "account": "The Abbot should always remember what he is called and live up to the name of Superior. He is held to stand in the place of Christ.",
+   "quote": "should always remember what he is called, and live up to the name of Superior.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "be-it-before-the-name",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 63",
+   "account": "The Abbot is called Lord and Abbot out of honor for Christ and not for his own claims. He is to reflect on this and show himself worthy of it.",
+   "quote": "Let the Abbot himself reflect on this, and show himself worthy of such an honor.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ],
+ "nothing-taken-outside-the-common-hour": [
+  {
+   "find": "set-times-for-asking",
+   "work": "Rule of Benedict",
+   "author": "Benedict of Nursia",
+   "date": "about 540",
+   "place": "Rule of Benedict 43",
+   "account": "No one may take food or drink before or after the appointed time.",
+   "quote": "And let no one presume to take any food or drink before or after the appointed time.",
+   "source": "https://www.gutenberg.org/cache/epub/50040/pg50040-images.html",
+   "checked": "opened"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 import { run } from './passage';
 
 process.exitCode = await run(Bun.argv.slice(2), {
-  corpus: `${import.meta.dir}/docs/sources.json`,
+  corpus: `${import.meta.dir}/docs/texts`,
   env: Bun.env,
   stderr: (text) => {
     process.stderr.write(text);

@@ -1,0 +1,376 @@
+{
+ "the-drop-that-carries-over": [
+  {
+   "find": "broken-sentence-picked-up",
+   "work": "Ephesians",
+   "place": "Ephesians 3:1-14",
+   "account": "Paul begins \"For this cause I, Paul\", and turns aside to tell of the grace and the mystery given to him. He asks them not to lose heart at his troubles. Then \"For this cause\" comes again, and the prayer follows: he bows his knees to the Father.",
+   "quote": "For this cause, I bow my knees to the Father of our Lord Jesus Christ,",
+   "source": "https://ebible.org/eng-web/EPH03.htm",
+   "checked": "opened"
+  }
+ ],
+ "fixed-trunk-free-branches": [
+  {
+   "find": "building-that-grows",
+   "work": "Ephesians",
+   "place": "Ephesians 2:19-22",
+   "account": "Paul tells the readers they are no longer strangers but of God's household. They are built on the apostles and prophets, with Christ as chief cornerstone. The whole building is fitted together and grows into a temple, and they too are being built into it.",
+   "quote": "in whom the whole building, fitted together, grows into a holy temple in the Lord;",
+   "source": "https://ebible.org/eng-web/EPH02.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "exit-rite": [
+  {
+   "find": "amen-in-the-middle",
+   "work": "Ephesians",
+   "place": "Ephesians 3:20-21",
+   "account": "After the prayer for the readers Paul gives glory to him who can do more than we ask or think, to all generations, Amen. The next line begins the appeal to walk worthily, and half the letter is still to come.",
+   "quote": "to him be the glory in the assembly and in Christ Jesus to all generations, forever and ever. Amen.",
+   "source": "https://ebible.org/eng-web/EPH03.htm",
+   "checked": "opened"
+  }
+ ],
+ "say-it-in-figures-then-name-it": [
+  {
+   "find": "says-which-side-he-means",
+   "work": "Ephesians",
+   "place": "Ephesians 5:25-33",
+   "account": "Husbands are to love their wives as Christ loved the assembly, and as their own bodies. Paul quotes that the two will become one flesh. He calls it a great mystery and says he speaks of Christ and the assembly; nevertheless each is to love his wife as himself, and the wife is to respect her husband.",
+   "quote": "This mystery is great, but I speak concerning Christ and the assembly.",
+   "source": "https://ebible.org/eng-web/EPH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-verdict-after-each-proof": [
+  {
+   "find": "refrain-closes-each-part",
+   "work": "Ephesians",
+   "place": "Ephesians 1:3-14",
+   "account": "Paul blesses God for one gift after another: being chosen, freed, told the secret, given an inheritance, sealed. The words \"to the praise of\" his glory come three times: after the adoption, after the inheritance of those who hoped before, and after the sealing of \"you also\". The third time closes the blessing.",
+   "quote": "to the end that we should be to the praise of his glory, we who had before hoped in Christ.",
+   "source": "https://ebible.org/eng-web/EPH01.htm",
+   "checked": "opened"
+  }
+ ],
+ "duties-on-both-sides": [
+  {
+   "find": "duties-in-pairs",
+   "work": "Ephesians",
+   "place": "Ephesians 5:21-6:9",
+   "account": "Under the line that they be subject to one another, Paul takes wives and husbands, children and fathers, servants and masters. Wives are to be subject; husbands are to love and give themselves up. Fathers must not provoke, and masters must give up threatening, for the Master of both is in heaven.",
+   "quote": "You masters, do the same things to them, and give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him.",
+   "source": "https://ebible.org/eng-web/EPH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "act-as-if-it-is-already-known": [
+  {
+   "find": "work-the-same-unwatched",
+   "work": "Ephesians",
+   "place": "Ephesians 6:5-8",
+   "account": "Servants are to obey their masters as they would Christ. It is not to be only when eyes are on them, as men pleasers. Whatever good each does he will receive back from the Lord, bound or free.",
+   "quote": "not in the way of service only when eyes are on you, as men pleasers, but as servants of Christ, doing the will of God from the heart,",
+   "source": "https://ebible.org/eng-web/EPH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "you-were-once-in-their-place": [
+  {
+   "find": "treat-others-as-you-were-treated",
+   "work": "Ephesians",
+   "place": "Ephesians 4:32-5:2",
+   "account": "The readers are to be kind and to forgive each other, just as God in Christ forgave them. They are to imitate God as beloved children, and to walk in love as Christ loved them and gave himself up.",
+   "quote": "forgiving each other, just as God also in Christ forgave you.",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "peace-before-sunset": [
+  {
+   "find": "anger-by-sundown",
+   "work": "Ephesians",
+   "place": "Ephesians 4:26-27",
+   "account": "Paul gives the words \"Be angry, and don't sin\". The sun is not to go down on their wrath. They are not to give place to the devil.",
+   "quote": "“Be angry, and don’t sin.” Don’t let the sun go down on your wrath,",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "scholar": "That anger kept past the day is what gives the devil a place is a reader's inference; the text sets the commands side by side.",
+   "checked": "opened"
+  }
+ ],
+ "each-owes-the-other-something": [
+  {
+   "find": "writer-asks-the-readers-for-help",
+   "work": "Ephesians",
+   "place": "Ephesians 6:19-20",
+   "account": "Paul asks them to pray for him, that he may be given words and speak boldly. He is an ambassador in chains for the Good News. He does not ask here for release.",
+   "quote": "for which I am an ambassador in chains; that in it I may speak boldly, as I ought to speak.",
+   "source": "https://ebible.org/eng-web/EPH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "real-first-part-and-named-balance": [
+  {
+   "find": "pledge-now-rest-later",
+   "work": "Ephesians",
+   "place": "Ephesians 1:13-14",
+   "account": "The readers heard the word and believed, and were then sealed with the promised Holy Spirit. The Spirit is called a pledge of the inheritance, to the redemption of God's own possession.",
+   "quote": "who is a pledge of our inheritance, to the redemption of God’s own possession, to the praise of his glory.",
+   "source": "https://ebible.org/eng-web/EPH01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "pledge-now-rest-later",
+   "work": "Ephesians",
+   "place": "Ephesians 4:30",
+   "account": "In a list of commands about speech Paul tells the readers not to grieve the Spirit. He reminds them that they were sealed in that Spirit for a named day, the day of redemption.",
+   "quote": "Don’t grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-order-or-request-with-its-because": [
+  {
+   "find": "rule-with-its-promise",
+   "work": "Ephesians",
+   "place": "Ephesians 6:1-3",
+   "account": "Children are to obey their parents, for this is right. The command to honor father and mother is quoted, and is called the first commandment with a promise. The promise is quoted too: that it may be well with them and they may live long on the earth.",
+   "quote": "“Honor your father and mother,” which is the first commandment with a promise:",
+   "source": "https://ebible.org/eng-web/EPH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-first-and-last-field-open-middle": [
+  {
+   "find": "letter-frame",
+   "work": "Ephesians",
+   "place": "Ephesians 6:23-24",
+   "account": "The letter ends on the words it began with, peace and grace, now in turned order. Peace is wished to the brothers, and grace to all who love the Lord with incorruptible love. An Amen closes it.",
+   "quote": "Grace be with all those who love our Lord Jesus Christ with incorruptible love. Amen.",
+   "source": "https://ebible.org/eng-web/EPH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "old-and-new-named-in-pairs": [
+  {
+   "find": "put-off-and-put-on",
+   "work": "Ephesians",
+   "place": "Ephesians 4:22-32",
+   "account": "The readers are to put away the old man, be renewed, and put on the new. Then come the pairs: truth for falsehood, speech that builds for corrupt speech, kindness for bitterness. The thief is to stop, to work with his hands, and to have something to give to one in need.",
+   "quote": "Let him who stole steal no more; but rather let him labor, producing with his hands something that is good, that he may have something to give to him who has need.",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-must-have-come-before-this-word": [
+  {
+   "find": "quoted-line-opened-by-its-own-word",
+   "work": "Ephesians",
+   "place": "Ephesians 4:8-11",
+   "account": "Paul quotes: he ascended on high and gave gifts to people. He asks what \"He ascended\" means but that he also first descended. He who went down is the one who went up, and it is he who gave the apostles, prophets, evangelists, shepherds and teachers.",
+   "quote": "Now this, “He ascended”, what is it but that he also first descended into the lower parts of the earth?",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "not-joining-in-is-only-half": [
+  {
+   "find": "expose-do-not-join",
+   "work": "Ephesians",
+   "place": "Ephesians 5:11-14",
+   "account": "The readers are to have no fellowship with the deeds of darkness, but rather reprove them, though it is a shame even to speak of what is done in secret. All things when reproved are revealed by the light. A saying closes it: Awake, you who sleep.",
+   "quote": "Have no fellowship with the unfruitful deeds of darkness, but rather even reprove them.",
+   "source": "https://ebible.org/eng-web/EPH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "so-that-down-to-the-last-end": [
+  {
+   "find": "requests-in-a-chain",
+   "work": "Ephesians",
+   "place": "Ephesians 3:14-19",
+   "account": "Paul bows his knees and asks that the readers be strengthened through the Spirit, that Christ may dwell in their hearts. Rooted in love they may then comprehend with all the saints the width and length and height and depth, and know the love that surpasses knowledge. The last end is that they be filled with all the fullness of God.",
+   "quote": "and to know Christ’s love which surpasses knowledge, that you may be filled with all the fullness of God.",
+   "source": "https://ebible.org/eng-web/EPH03.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-is-one-then-what-differs": [
+  {
+   "find": "what-is-one-before-what-differs",
+   "work": "Ephesians",
+   "place": "Ephesians 4:3-7",
+   "account": "Paul asks the readers to be eager to keep the unity of the Spirit. He counts seven ones: body, Spirit, hope, Lord, faith, baptism, God and Father of all. Then he turns: but to each one grace was given according to the measure of Christ's gift.",
+   "quote": "But to each one of us, the grace was given according to the measure of the gift of Christ.",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "fed-through-the-joints": [
+  {
+   "find": "growth-through-the-joints",
+   "work": "Ephesians",
+   "place": "Ephesians 4:15-16",
+   "account": "Speaking truth in love, they are to grow up into Christ the head. From him the whole body is fitted and knit through what every joint supplies, each part working in its measure. So the body builds itself up in love.",
+   "quote": "through that which every joint supplies, according to the working in measure of each individual part, makes the body increase to the building up of itself in love.",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "opponent-named-then-one-piece-per-threat": [
+  {
+   "find": "armor-piece-by-piece",
+   "work": "Ephesians",
+   "place": "Ephesians 6:10-18",
+   "account": "The wrestling is not against flesh and blood but against powers and spiritual forces, Paul says. He tells them to put on the whole armor: belt of truth, breastplate, shoes, shield of faith, helmet and sword of the Spirit, with prayer at all times. The end is to have done all and to stand.",
+   "quote": "that you may be able to withstand in the evil day, and having done all, to stand.",
+   "source": "https://ebible.org/eng-web/EPH06.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "authority-held-from-above": [
+  {
+   "find": "head-over-all-for-the-body",
+   "work": "Ephesians",
+   "place": "Ephesians 1:20-23",
+   "account": "God raised Christ and seated him far above all rule and every name, in this age and the one to come. He put all things under his feet and gave him to be head over all things for the assembly. The assembly is called his body.",
+   "quote": "He put all things in subjection under his feet, and gave him to be head over all things for the assembly,",
+   "source": "https://ebible.org/eng-web/EPH01.htm",
+   "checked": "opened"
+  }
+ ],
+ "said-only-if-it-builds-and-fits-the-need": [
+  {
+   "find": "speech-cut-to-the-need",
+   "work": "Ephesians",
+   "place": "Ephesians 4:29",
+   "account": "No corrupt speech is to come out of the readers' mouths. They are to say only what is good for building others up as the need may be, so that it gives grace to those who hear.",
+   "quote": "only what is good for building others up as the need may be, that it may give grace to those who hear.",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "not-even-talked-about": [
+  {
+   "find": "not-even-named",
+   "work": "Ephesians",
+   "place": "Ephesians 5:3-4",
+   "account": "Sexual immorality, uncleanness and covetousness are not even to be mentioned among the readers, as becomes saints. Filthiness, foolish talking and jesting are not appropriate; giving of thanks is.",
+   "quote": "let it not even be mentioned among you, as becomes saints;",
+   "source": "https://ebible.org/eng-web/EPH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "full-standing-first-duties-from-it": [
+  {
+   "find": "gift-first-work-after",
+   "work": "Ephesians",
+   "place": "Ephesians 2:8-10",
+   "account": "Paul says they are saved by grace through faith, as God's gift and not by works, so that no one would boast. In the next line they are made for good works, which God prepared before for them to walk in.",
+   "quote": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
+   "source": "https://ebible.org/eng-web/EPH02.htm",
+   "checked": "opened"
+  }
+ ],
+ "thanks-for-the-very-thing-he-will-build-on": [
+  {
+   "find": "thanks-lays-the-ground",
+   "work": "Ephesians",
+   "place": "Ephesians 1:15-19",
+   "account": "Paul has heard of the readers' faith and love and does not cease giving thanks. He goes straight on to ask that the eyes of their hearts be enlightened, so that they may know the hope, the inheritance and the power.",
+   "quote": "don’t cease to give thanks for you, making mention of you in my prayers,",
+   "source": "https://ebible.org/eng-web/EPH01.htm",
+   "checked": "opened"
+  }
+ ],
+ "decided-early-shown-late-by-a-named-teller": [
+  {
+   "find": "plan-older-than-the-work",
+   "work": "Ephesians",
+   "place": "Ephesians 3:2-11",
+   "account": "Paul says the mystery was made known to him by revelation and had not been told to other generations. Its content is that the Gentiles are fellow heirs and members of the same body. He is given the task of making all see it, and through the assembly it is to be made known to the powers in the heavenly places.",
+   "quote": "which in other generations was not made known to the children of men, as it has now been revealed to his holy apostles and prophets in the Spirit,",
+   "source": "https://ebible.org/eng-web/EPH03.htm",
+   "checked": "opened"
+  }
+ ],
+ "office-measured-by-what-others-can-now-do": [
+  {
+   "find": "offices-that-ready-the-others",
+   "work": "Ephesians",
+   "place": "Ephesians 4:11-14",
+   "account": "Christ gave some to be apostles, prophets, evangelists, shepherds and teachers. They are for the perfecting of the saints, to the work of serving and the building up of the body. This runs until all attain to unity and full growth, no longer children carried about by every wind of doctrine.",
+   "quote": "for the perfecting of the saints, to the work of serving, to the building up of the body of Christ,",
+   "source": "https://ebible.org/eng-web/EPH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "short-daily-word-between-equals": [
+  {
+   "find": "each-builds-the-other-up",
+   "work": "Ephesians",
+   "place": "Ephesians 5:18-21",
+   "account": "Instead of being drunk with wine they are to be filled with the Spirit. This is done by speaking to one another in psalms and hymns, giving thanks, and being subject to one another.",
+   "quote": "speaking to one another in psalms, hymns, and spiritual songs; singing and making melody in your heart to the Lord;",
+   "source": "https://ebible.org/eng-web/EPH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "letter-for-what-is-fixed-person-for-the-news": [
+  {
+   "find": "carrier-tells-the-rest",
+   "work": "Ephesians",
+   "place": "Ephesians 6:21-22",
+   "account": "Tychicus, a beloved brother and faithful servant, will make all of Paul's affairs known to the readers. Paul has sent him for this very purpose, and to comfort their hearts.",
+   "quote": "I have sent him to you for this very purpose, that you may know our state and that he may comfort your hearts.",
+   "source": "https://ebible.org/eng-web/EPH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "once-and-now-side-by-side": [
+  {
+   "find": "once-but-now",
+   "work": "Ephesians",
+   "place": "Ephesians 2:1-7",
+   "account": "The readers were dead in transgressions and walked after the course of this world, and Paul says \"we also\" lived so. Then comes \"But God\": he made them alive, raised them and seated them with Christ. The end given is that he might show his kindness in the ages to come.",
+   "quote": "But God, being rich in mercy, for his great love with which he loved us,",
+   "source": "https://ebible.org/eng-web/EPH02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "once-but-now",
+   "work": "Ephesians",
+   "place": "Ephesians 5:8-10",
+   "account": "Paul says they were once darkness and are now light in the Lord. From this he draws the command to walk as children of light. They are to prove what is well pleasing to the Lord.",
+   "quote": "For you were once darkness, but are now light in the Lord. Walk as children of light,",
+   "source": "https://ebible.org/eng-web/EPH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "third-thing-made-from-two-sides": [
+  {
+   "find": "one-new-out-of-two",
+   "work": "Ephesians",
+   "place": "Ephesians 2:11-18",
+   "account": "Paul reminds the Gentiles that they were strangers to the covenants, without hope. Christ broke down the middle wall and abolished the law of commandments in ordinances, to create one new man of the two. He preached peace to the far and to the near, and both have access in one Spirit to the Father.",
+   "quote": "that he might create in himself one new man of the two, making peace,",
+   "source": "https://ebible.org/eng-web/EPH02.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-head-for-all-announced-early": [
+  {
+   "find": "all-gathered-under-one-at-the-end",
+   "work": "Ephesians",
+   "place": "Ephesians 1:9-10",
+   "account": "God made known the mystery of his will, which he had purposed in Christ. It is for an administration of the fullness of the times: to sum up all things in Christ, the things in the heavens and the things on the earth.",
+   "quote": "to sum up all things in Christ, the things in the heavens and the things on the earth, in him.",
+   "source": "https://ebible.org/eng-web/EPH01.htm",
+   "checked": "opened"
+  }
+ ]
+}

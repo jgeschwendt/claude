@@ -1,0 +1,2052 @@
+{
+ "table-of-counts": [
+  {
+   "find": "index-names-more-than-the-body",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 2:1-2",
+   "account": "The twelve sons of Israel are named in one row. Lists of sons follow for ten of them in chapters 2 to 8, with Joseph’s under Ephraim and Manasseh. Dan and Zebulun get no such list, and the text does not remark on it.",
+   "quote": "Dan, Joseph, Benjamin, Naphtali, Gad, and Asher.",
+   "source": "https://ebible.org/eng-web/1CH02.htm",
+   "scholar": "The gap is the reader's count.",
+   "checked": "opened"
+  }
+ ],
+ "side-branch-first": [
+  {
+   "find": "side-branches-first",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:5-27",
+   "account": "The sons of Japheth come first, then Ham, then Shem. Only after all three does the text go back to Shem and run straight down to Abram.",
+   "quote": "Shem, Arpachshad, Shelah,",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "side-branches-first",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:28-34",
+   "account": "Isaac is named first of Abraham’s two sons. Yet Ishmael’s sons and Keturah’s sons are listed and closed before Isaac’s line is opened.",
+   "quote": "All these were the sons of Keturah.",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "side-branches-first",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:35-2:2",
+   "account": "Esau is named before Israel. His sons, the people of Seir, the kings and the chiefs of Edom are all told and closed; then the sons of Israel begin.",
+   "quote": "These are the chiefs of Edom.",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "scholar": "That the order is a plan is a reader's inference; the text does not explain it.",
+   "checked": "opened"
+  }
+ ],
+ "charge-the-successor-in-public": [
+  {
+   "find": "heir-seated-while-the-old-one-lives",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:1",
+   "account": "David, old and full of days, makes Solomon king over Israel.",
+   "quote": "he made Solomon his son king over Israel.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "heir-seated-while-the-old-one-lives",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:22-25",
+   "account": "The assembly makes Solomon king the second time and anoints him, with Zadok as priest. He sits on the throne instead of David. All the princes, the mighty men and David’s other sons submit to him.",
+   "quote": "They made Solomon the son of David king the second time, and anointed him before Yahweh to be prince, and Zadok to be priest.",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "checked": "opened"
+  }
+ ],
+ "month-on-two-off": [
+  {
+   "find": "draw-made-before-all-parties",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 24:6",
+   "account": "Shemaiah the scribe, a Levite, writes the names before the king, the princes, Zadok, Ahimelech and the heads of houses. One house is taken for Eleazar and one for Ithamar.",
+   "quote": "one fathers’ house being taken for Eleazar, and one taken for Ithamar.",
+   "source": "https://ebible.org/eng-web/1CH24.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-month-in-twelve",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 27:1-15",
+   "account": "The divisions come in and go out month by month through the year, twenty-four thousand in each. The twelve captains are named, month by month.",
+   "quote": "which came in and went out month by month throughout all the months of the year",
+   "source": "https://ebible.org/eng-web/1CH27.htm",
+   "checked": "opened"
+  }
+ ],
+ "weighed-out-weighed-in": [
+  {
+   "find": "counted-in-counted-out",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:28",
+   "account": "Some of the Levites have charge of the vessels of service, which are brought in and taken out by count.",
+   "quote": "for these were brought in by count, and these were taken out by count.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  }
+ ],
+ "five-books-into-one": [
+  {
+   "find": "record-names-its-source",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 4:22",
+   "account": "After a row of names, some of them men who had dominion in Moab, the text says only that these records are ancient.",
+   "quote": "These records are ancient.",
+   "source": "https://ebible.org/eng-web/1CH04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "record-names-its-source",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 5:17",
+   "account": "The families just listed are said to have been entered in the days of two named kings, one of Judah and one of Israel.",
+   "quote": "All these were listed by genealogies in the days of Jotham king of Judah, and in the days of Jeroboam king of Israel.",
+   "source": "https://ebible.org/eng-web/1CH05.htm",
+   "scholar": "'All these' may mean Gad alone or Reuben as well; the text does not say.",
+   "checked": "opened"
+  },
+  {
+   "find": "record-names-its-source",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:1",
+   "account": "At the end of the tribal lists the text says that all Israel was listed and names the book where they are written.",
+   "quote": "behold, they are written in the book of the kings of Israel.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "record-names-its-source",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:29-30",
+   "account": "David’s acts are closed with three histories, named for Samuel the seer, Nathan the prophet and Gad the seer. They cover his reign, his might and the events that touched him, Israel and other lands.",
+   "quote": "in the history of Samuel the seer, and in the history of Nathan the prophet, and in the history of Gad the seer",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-qualify-then-lot": [
+  {
+   "find": "lot-blind-to-rank",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 24:31",
+   "account": "The other Levites draw as the priests did, before the same witnesses, the chief houses like those of the younger brother.",
+   "quote": "the fathers’ households of the chief even as those of his younger brother.",
+   "source": "https://ebible.org/eng-web/1CH24.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "lot-blind-to-rank",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 25:7-8",
+   "account": "The two hundred eighty-eight singers, all skilled, draw for their offices without regard to rank.",
+   "quote": "They cast lots for their offices, all alike, the small as well as the great, the teacher as well as the student.",
+   "source": "https://ebible.org/eng-web/1CH25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "lot-blind-to-rank",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 26:13-16",
+   "account": "The doorkeepers draw for each gate by their houses, small and great. East, north, south and west each fall to a family.",
+   "quote": "They cast lots, the small as well as the great, according to their fathers’ houses, for every gate.",
+   "source": "https://ebible.org/eng-web/1CH26.htm",
+   "checked": "opened"
+  }
+ ],
+ "sealed-thunders": [
+  {
+   "find": "unfinished-count-kept-out",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 27:23-24",
+   "account": "David did not count those of twenty and under, because of the promise that Israel would be like the stars. Joab began a census and did not finish; wrath came for it, and the number was not put into the chronicles of King David.",
+   "quote": "The number wasn’t put into the account in the chronicles of King David.",
+   "source": "https://ebible.org/eng-web/1CH27.htm",
+   "scholar": "1 Chronicles 21:5 itself gives a sum for the census; this chapter calls the count unfinished.",
+   "checked": "opened"
+  }
+ ],
+ "all-the-facts-are-now-in": [
+  {
+   "find": "verdict-after-the-story",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 10:1-14",
+   "account": "Archers, the fear of abuse and Saul’s own sword make up the battle. Then the text says that Saul died for his trespass: he did not keep Yahweh’s word, and he asked one with a familiar spirit and not Yahweh. The kingdom is turned over to David.",
+   "quote": "So Saul died for his trespass which he committed against Yahweh",
+   "source": "https://ebible.org/eng-web/1CH10.htm",
+   "checked": "opened"
+  }
+ ],
+ "canon-tables": [
+  {
+   "find": "two-versions-both-kept",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 7:6",
+   "account": "Benjamin has three sons here: Bela, Becher and Jediael.",
+   "quote": "The sons of Benjamin: Bela, Becher, and Jediael, three.",
+   "source": "https://ebible.org/eng-web/1CH07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-versions-both-kept",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 8:1-2",
+   "account": "In the next chapter Benjamin has five, and only Bela is in both lists.",
+   "quote": "Benjamin became the father of Bela his firstborn, Ashbel the second, Aharah the third,",
+   "source": "https://ebible.org/eng-web/1CH08.htm",
+   "scholar": "The text does not remark on the difference; the comparison is the reader's.",
+   "checked": "opened"
+  }
+ ],
+ "minority-opinion-kept-for-overturning": [
+  {
+   "find": "dissent-kept-in-the-record",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 15:28-29",
+   "account": "All Israel brings the ark up with shouting. Michal, Saul’s daughter, looks out of a window, sees David dancing and despises him in her heart. The text goes on with the ark.",
+   "quote": "and she despised him in her heart.",
+   "source": "https://ebible.org/eng-web/1CH15.htm",
+   "checked": "opened"
+  }
+ ],
+ "map-first-then-sight-is-enough": [
+  {
+   "find": "register-before-story",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:1-10:1",
+   "account": "All Israel is said to be listed, and Judah to have been carried to Babylon. Those living in Jerusalem are named by group. Then, with no bridge but Saul’s family list, the Philistines fight Israel on Gilboa.",
+   "quote": "So all Israel were listed by genealogies",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "scholar": "Whether the people named in 9:3-34 lived there before or after the captivity is not said outright.",
+   "checked": "opened"
+  }
+ ],
+ "no-office-unappointed": [
+  {
+   "find": "good-intent-does-not-lift-the-ban",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 13:9-10",
+   "account": "The oxen stumble and Uzza puts out his hand to hold the ark. Yahweh’s anger burns against him because he put his hand on the ark, and he dies there.",
+   "quote": "he struck him because he put his hand on the ark; and he died there before God.",
+   "source": "https://ebible.org/eng-web/1CH13.htm",
+   "scholar": "This text gives the reason for the death but does not quote a ban on touching; 15:2 says only who may carry. That Uzza meant well is a reader's inference from the stumbling oxen.",
+   "checked": "opened"
+  }
+ ],
+ "entry-rule-by-era": [
+  {
+   "find": "age-of-entry-lowered-by-last-word",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:3",
+   "account": "The Levites are counted from thirty years old and upward.",
+   "quote": "The Levites were counted from thirty years old and upward",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "age-of-entry-lowered-by-last-word",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:24-27",
+   "account": "Those who do the service are counted from twenty and upward, by the last words of David. The words between say that the carrying is over.",
+   "quote": "For by the last words of David the sons of Levi were counted, from twenty years old and upward.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "scholar": "That the end of the carrying is the reason for the lower age is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "ask-for-the-day-after": [
+  {
+   "find": "ask-that-the-will-last",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:17-19",
+   "account": "David has seen the people give with joy. He asks God to keep this desire forever in their hearts, and to give Solomon a perfect heart to keep the law and build.",
+   "quote": "keep this desire forever in the thoughts of the heart of your people",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "checked": "opened"
+  }
+ ],
+ "failure-says-what-comes-next": [
+  {
+   "find": "second-try-names-the-first-fault",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 15:2-15",
+   "account": "David gathers the Levites by house and says that God broke out against them because they did not carry the ark at first and did not seek him by the ordinance. They sanctify themselves and carry it on their shoulders with poles, as Moses commanded.",
+   "quote": "For because you didn’t carry it at first, Yahweh our God broke out in anger against us, because we didn’t seek him according to the ordinance.",
+   "source": "https://ebible.org/eng-web/1CH15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "second-try-names-the-first-fault",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 15:26-28",
+   "account": "God helps the Levites who carry it, sacrifices are made, and all Israel brings the ark up with shouting and music.",
+   "quote": "Thus all Israel brought the ark of Yahweh’s covenant up with shouting",
+   "source": "https://ebible.org/eng-web/1CH15.htm",
+   "checked": "opened"
+  }
+ ],
+ "ask-what-it-is-for-before-you-march": [
+  {
+   "find": "kindness-read-as-spying",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 19:1-7",
+   "account": "David sends men to comfort Hanun, whose father was kind to him. The princes say they have come to search and spy out the land. Hanun shaves the men, cuts their garments and sends them off. Then he sees that he is odious to David and hires an army.",
+   "quote": "Haven’t his servants come to you to search, to overthrow, and to spy out the land?",
+   "source": "https://ebible.org/eng-web/1CH19.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-verdict-after-each-proof": [
+  {
+   "find": "same-line-after-each-stage",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 18:6-13",
+   "account": "After Damascus and again after Edom the text says that Yahweh gave victory to David wherever he went.",
+   "quote": "Yahweh gave victory to David wherever he went.",
+   "source": "https://ebible.org/eng-web/1CH18.htm",
+   "checked": "opened"
+  }
+ ],
+ "open-to-anyone-winner-rules": [
+  {
+   "find": "post-to-whoever-goes-first",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:5-6",
+   "account": "The people of Jebus say that David will not come in. David has said that whoever strikes first shall be chief and captain. Joab goes up first and is made chief.",
+   "quote": "Whoever strikes the Jebusites first shall be chief and captain.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  }
+ ],
+ "younger-over-elder": [
+  {
+   "find": "chief-by-choice-not-birth",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 26:10",
+   "account": "Hosah of Merari has four sons. Shimri is chief because his father made him so, though he was not the firstborn.",
+   "quote": "(for though he was not the firstborn, yet his father made him chief)",
+   "source": "https://ebible.org/eng-web/1CH26.htm",
+   "checked": "opened"
+  }
+ ],
+ "kings-who-do-not-inherit": [
+  {
+   "find": "seat-passes-without-son",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:43-51",
+   "account": "Eight kings of Edom reign before any king reigned over Israel. Each dies and another reigns in his place. Most are entered with a father, a home or a city of their own, and no one is called the son of the king before. After the last the text lists chiefs.",
+   "quote": "Bela died, and Jobab the son of Zerah of Bozrah reigned in his place.",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "scholar": "That the throne was not inherited is a reader's inference from the names.",
+   "checked": "opened"
+  }
+ ],
+ "all-measures-then-let-go": [
+  {
+   "find": "duty-done-outcome-left",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 19:12-14",
+   "account": "Joab first settles who helps whom. Then he tells Abishai to be courageous for their people and cities, and that Yahweh may do what seems good to him. They go to battle and the Syrians flee.",
+   "quote": "May Yahweh do that which seems good to him.",
+   "source": "https://ebible.org/eng-web/1CH19.htm",
+   "checked": "opened"
+  }
+ ],
+ "rings-of-access": [
+  {
+   "find": "one-act-kept-back",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:48-49",
+   "account": "The Levites are appointed for all the service of the tabernacle. But Aaron and his sons make the offerings on the altars and atone for Israel.",
+   "quote": "But Aaron and his sons offered on the altar of burnt offering, and on the altar of incense",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-act-kept-back",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:13",
+   "account": "Aaron and his sons are set apart for ever to make the most holy things holy, to burn incense, to minister and to bless. The sons of Moses are named among the tribe of Levi.",
+   "quote": "Aaron was separated that he should sanctify the most holy things, he and his sons forever",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-act-kept-back",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:28-32",
+   "account": "The Levites’ duty is to wait on the sons of Aaron: courts, rooms, cleaning, flour, measures, thanks morning and evening, and the burnt offerings by number.",
+   "quote": "For their duty was to wait on the sons of Aaron for the service of Yahweh’s house",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "scholar": "Here the burnt offerings stand in the list of the Levites’ duty, while 6:49 keeps the altar for Aaron’s sons. The text does not say how the two agree.",
+   "checked": "opened"
+  }
+ ],
+ "delegate-who-carries-the-name": [
+  {
+   "find": "order-through-two-mouths",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:18-19",
+   "account": "The angel commands Gad to tell David to raise an altar at Ornan’s floor. David goes up at Gad’s word, spoken in Yahweh’s name.",
+   "quote": "David went up at the saying of Gad, which he spoke in Yahweh’s name.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "head-over-the-heads": [
+  {
+   "find": "under-the-hand-of",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 25:1-6",
+   "account": "The sons of Asaph are under Asaph, those of Jeduthun and of Heman under their fathers. The three themselves are under the order of the king.",
+   "quote": "Asaph, Jeduthun, and Heman being under the order of the king.",
+   "source": "https://ebible.org/eng-web/1CH25.htm",
+   "checked": "opened"
+  }
+ ],
+ "clear-the-old-fittings": [
+  {
+   "find": "left-gods-burned",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 14:12",
+   "account": "The Philistines leave their gods at Baal Perazim. David gives a command and they are burned.",
+   "quote": "They left their gods there; and David gave a command, and they were burned with fire.",
+   "source": "https://ebible.org/eng-web/1CH14.htm",
+   "checked": "opened"
+  }
+ ],
+ "leader-puts-himself-last": [
+  {
+   "find": "leader-dressed-as-the-crew",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 15:27",
+   "account": "David wears a robe of fine linen, as do the Levites who bear the ark, the singers and Chenaniah. David also has an ephod of linen.",
+   "quote": "as were all the Levites who bore the ark, the singers, and Chenaniah the choir master",
+   "source": "https://ebible.org/eng-web/1CH15.htm",
+   "checked": "opened"
+  }
+ ],
+ "rule-bent-in-the-quoting": [
+  {
+   "find": "promise-gains-a-condition",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 17:11-14",
+   "account": "Nathan’s message says that the son will be set up, that the kindness will not be taken from him as it was from the one before, and that his throne will stand forever. No condition is stated.",
+   "quote": "I will not take my loving kindness away from him, as I took it from him who was before you;",
+   "source": "https://ebible.org/eng-web/1CH17.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "promise-gains-a-condition",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:12-13",
+   "account": "David first gives God’s word about Solomon’s throne without an if (22:10). Then he adds in his own words that Solomon will prosper if he keeps the statutes given to Moses.",
+   "quote": "Then you will prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning Israel.",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "promise-gains-a-condition",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 28:7-9",
+   "account": "Before the assembly David gives God’s words with an if, and warns Solomon that he will be cast off if he forsakes God.",
+   "quote": "I will establish his kingdom forever if he continues to do my commandments and my ordinances, as it is today.",
+   "source": "https://ebible.org/eng-web/1CH28.htm",
+   "scholar": "The text does not remark on the change; comparing the versions is the reader's.",
+   "checked": "opened"
+  }
+ ],
+ "size-by-count-place-by-lot": [
+  {
+   "find": "turns-by-size-order-by-lot",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 24:3-19",
+   "account": "Eleazar’s sons have sixteen heads of houses, Ithamar’s eight. They are divided by lot, for there were princes of the sanctuary in both. Twenty-four lots are drawn and fix the order of coming into the house.",
+   "quote": "Thus they were divided impartially by drawing lots; for there were princes of the sanctuary and princes of God",
+   "source": "https://ebible.org/eng-web/1CH24.htm",
+   "checked": "opened"
+  }
+ ],
+ "who-is-counted-depends-on-the-use": [
+  {
+   "find": "muster-of-the-able",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 7:2-11",
+   "account": "Issachar’s and Benjamin’s houses are given with their mighty men in thousands. The last number is of those able to go out in the army.",
+   "quote": "seventeen thousand two hundred, who were able to go out in the army for war.",
+   "source": "https://ebible.org/eng-web/1CH07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "muster-of-the-able",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 7:40",
+   "account": "Asher’s families are closed the same way: heads of houses, choice men, twenty-six thousand for service in war.",
+   "quote": "The number of them listed by genealogy for service in war was twenty-six thousand men.",
+   "source": "https://ebible.org/eng-web/1CH07.htm",
+   "checked": "opened"
+  }
+ ],
+ "title-with-its-ground": [
+  {
+   "find": "rank-told-with-its-deed",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:11",
+   "account": "Jashobeam is chief of the thirty; he lifted up his spear against three hundred and killed them at one time.",
+   "quote": "he lifted up his spear against three hundred and killed them at one time.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rank-told-with-its-deed",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:20",
+   "account": "Abishai is chief of the three, for he lifted up his spear against three hundred and killed them.",
+   "quote": "for he lifted up his spear against three hundred and killed them, and had a name among the three.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  }
+ ],
+ "line-for-each-who-had-a-hand": [
+  {
+   "find": "captain-wins-king-is-crowned",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 20:1-3",
+   "account": "Joab leads out the army, wastes the land, besieges Rabbah and overthrows it, while David stays at Jerusalem. Then David takes the crown from their king’s head and it is set on his own. He has the people cut with saws, iron picks and axes, does so to all the cities of Ammon, and returns to Jerusalem.",
+   "quote": "But David stayed at Jerusalem. Joab struck Rabbah, and overthrew it.",
+   "source": "https://ebible.org/eng-web/1CH20.htm",
+   "scholar": "The text does not say when David came to Rabbah.",
+   "checked": "opened"
+  },
+  {
+   "find": "builder-credited-in-the-list",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 7:24",
+   "account": "Ephraim’s daughter Sheerah is entered as the builder of Lower and Upper Beth Horon and of Uzzen Sheerah.",
+   "quote": "His daughter was Sheerah, who built Beth Horon the lower and the upper, and Uzzen Sheerah.",
+   "source": "https://ebible.org/eng-web/1CH07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "builder-credited-in-the-list",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 8:12",
+   "account": "Shemed son of Elpaal is entered as the builder of Ono and Lod.",
+   "quote": "and Shemed, who built Ono and Lod, with its towns;",
+   "source": "https://ebible.org/eng-web/1CH08.htm",
+   "checked": "opened"
+  }
+ ],
+ "strict-form-broken-only-where-it-differs": [
+  {
+   "find": "reign-closed-in-a-fixed-form",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:26-30",
+   "account": "David reigned forty years, seven in Hebron and thirty-three in Jerusalem. He dies at a good old age, and Solomon reigns in his place. Then come the books.",
+   "quote": "He died at a good old age, full of days, riches, and honor; and Solomon his son reigned in his place.",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-on-the-line",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:10",
+   "account": "Among the sons of Cush only Nimrod gets a remark: he began to be a mighty one.",
+   "quote": "He began to be a mighty one on the earth.",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-on-the-line",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 2:3",
+   "account": "Er is listed as Judah’s firstborn and, on the same line, as wicked in Yahweh’s sight and killed by him.",
+   "quote": "Er, Judah’s firstborn, was wicked in Yahweh’s sight; and he killed him.",
+   "source": "https://ebible.org/eng-web/1CH02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-on-the-line",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 2:7",
+   "account": "Achar is entered as the troubler of Israel, with his offence in one clause. The tale itself is not told here.",
+   "quote": "Achar, the troubler of Israel, who committed a trespass in the devoted thing.",
+   "source": "https://ebible.org/eng-web/1CH02.htm",
+   "checked": "opened"
+  }
+ ],
+ "closing-line-says-what-this-was": [
+  {
+   "find": "three-short-tales-one-tally",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 20:4-8",
+   "account": "Sibbecai kills Sippai, Elhanan kills Lahmi, and Jonathan kills the man with twenty-four fingers and toes. The end says that they fell by the hand of David and of his servants.",
+   "quote": "and they fell by the hand of David and by the hand of his servants.",
+   "source": "https://ebible.org/eng-web/1CH20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "settlers-listed-by-function",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 8:28",
+   "account": "A long list of heads of houses in Benjamin is closed by where they live.",
+   "quote": "These lived in Jerusalem.",
+   "source": "https://ebible.org/eng-web/1CH08.htm",
+   "checked": "opened"
+  }
+ ],
+ "name-that-tells-what-happened": [
+  {
+   "find": "event-kept-in-name",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:19",
+   "account": "One of Eber’s two sons is called Peleg, for in his days the earth was divided.",
+   "quote": "the name of the one was Peleg, for in his days the earth was divided",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "event-kept-in-name",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 7:23",
+   "account": "After men of Gath killed sons of Ephraim, he has another son and names him Beriah, because there was trouble with his house.",
+   "quote": "he named him Beriah, because there was trouble with his house.",
+   "source": "https://ebible.org/eng-web/1CH07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "event-kept-in-name",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:7",
+   "account": "David lives in the stronghold he took, and for that reason they call it David’s city.",
+   "quote": "David lived in the stronghold; therefore they called it David’s city.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "event-kept-in-name",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 13:11",
+   "account": "Uzza is struck dead at the ark. David is displeased and names the place after the outbreak; the name holds to the writer’s day.",
+   "quote": "He called that place Perez Uzza, to this day.",
+   "source": "https://ebible.org/eng-web/1CH13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "event-kept-in-name",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 14:11",
+   "account": "David beats the Philistines and says God has broken his enemies like waters breaking out. The place is named for it.",
+   "quote": "Therefore they called the name of that place Baal Perazim.",
+   "source": "https://ebible.org/eng-web/1CH14.htm",
+   "checked": "opened"
+  }
+ ],
+ "stop-counting-past-the-point-of-use": [
+  {
+   "find": "stock-rough-parts-exact",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:3-14",
+   "account": "David prepares iron in abundance, bronze without weight and cedar without number. Gold and silver are given in talents, and bronze and iron are again without weight because there is so much.",
+   "quote": "bronze and iron without weight; for it is in abundance.",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "scholar": "22:16 then says that of gold and silver too there is no number.",
+   "checked": "opened"
+  },
+  {
+   "find": "stock-rough-parts-exact",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 28:14-18",
+   "account": "In the plans, gold and silver are set by weight for each lamp stand, lamp, table and bowl.",
+   "quote": "by weight for every lamp stand and for its lamps",
+   "source": "https://ebible.org/eng-web/1CH28.htm",
+   "checked": "opened"
+  }
+ ],
+ "count-that-can-be-added-up": [
+  {
+   "find": "total-that-does-not-match",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 3:22",
+   "account": "The sons of Shemaiah are given as six. Five names stand in the list.",
+   "quote": "Hattush, Igal, Bariah, Neariah, and Shaphat, six.",
+   "source": "https://ebible.org/eng-web/1CH03.htm",
+   "scholar": "The text does not remark on the gap; the count is the reader's.",
+   "checked": "opened"
+  },
+  {
+   "find": "total-that-does-not-match",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:57-60",
+   "account": "The priests’ cities are named one by one and then summed as thirteen. Eleven are named.",
+   "quote": "All their cities throughout their families were thirteen cities.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "scholar": "The text does not remark on the gap; the count is the reader's.",
+   "checked": "opened"
+  },
+  {
+   "find": "total-that-does-not-match",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:61-81",
+   "account": "The totals come first: ten cities for the rest of Kohath, thirteen for Gershom, twelve for Merari. The names follow: eight, thirteen and ten.",
+   "quote": "according to their families, out of the tribe of Reuben, and out of the tribe of Gad, and out of the tribe of Zebulun, twelve cities.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "scholar": "The text does not remark on the gap; the count is the reader's.",
+   "checked": "opened"
+  },
+  {
+   "find": "total-that-does-not-match",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:3-5",
+   "account": "Here it agrees. Thirty-eight thousand Levites are counted and then split into twenty-four, six, four and four thousand.",
+   "quote": "their number by their polls, man by man, was thirty-eight thousand.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  }
+ ],
+ "written-measures-and-a-model-shown": [
+  {
+   "find": "plans-handed-over-in-writing",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 28:11-19",
+   "account": "David gives Solomon the plans for porch, rooms, treasuries and courts, for the divisions of priests and Levites, and the gold and silver by weight for each lamp stand, table and bowl. He says he had it in writing from Yahweh’s hand.",
+   "quote": "I have been made to understand in writing from Yahweh’s hand, even all the works of this pattern.",
+   "source": "https://ebible.org/eng-web/1CH28.htm",
+   "checked": "opened"
+  }
+ ],
+ "roster-by-strength-and-by-lean": [
+  {
+   "find": "each-unit-by-its-strength",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 12:24-37",
+   "account": "Judah bears shield and spear. Issachar has two hundred heads who understand the times, with all their brothers at their command. Zebulun is not of double heart; Dan and Asher can set the battle in order.",
+   "quote": "men who had understanding of the times, to know what Israel ought to do, their heads were two hundred; and all their brothers were at their command.",
+   "source": "https://ebible.org/eng-web/1CH12.htm",
+   "checked": "opened"
+  }
+ ],
+ "another-in-the-place-of-the-lost": [
+  {
+   "find": "line-restarts-after-loss",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 7:20-27",
+   "account": "Ezer and Elead go down to take livestock, and men of Gath kill them. Ephraim mourns and his brothers comfort him. Beriah is born and named for the trouble; the list then runs on down to Joshua.",
+   "quote": "Ephraim their father mourned many days, and his brothers came to comfort him.",
+   "source": "https://ebible.org/eng-web/1CH07.htm",
+   "checked": "opened"
+  }
+ ],
+ "appeal-closed-with-a-remainder": [
+  {
+   "find": "no-with-a-larger-gift",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 17:4-14",
+   "account": "David shall not build God a house; God will build David a house. One of his sons will build the house for God, and that son’s throne will be set up forever. The son is not named here.",
+   "quote": "Moreover I tell you that Yahweh will build you a house.",
+   "source": "https://ebible.org/eng-web/1CH17.htm",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "promise-read-back",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 17:23-27",
+   "account": "David asks that the word about him and his house be established. He says that he found courage to pray because God has revealed that he will build him a house.",
+   "quote": "let the word that you have spoken concerning your servant, and concerning his house, be established forever, and do as you have spoken.",
+   "source": "https://ebible.org/eng-web/1CH17.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-with-a-larger-gift",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 17:16-27",
+   "account": "David does not argue. He sits before God, gives thanks and asks that it be so.",
+   "quote": "Who am I, Yahweh God, and what is my house, that you have brought me this far?",
+   "source": "https://ebible.org/eng-web/1CH17.htm",
+   "checked": "opened"
+  }
+ ],
+ "calendar-of-set-days": [
+  {
+   "find": "duties-hung-on-the-calendar",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:30-31",
+   "account": "The Levites stand every morning and evening to thank and praise. Burnt offerings are made on Sabbaths, new moons and set feasts, in number by the ordinance.",
+   "quote": "on the Sabbaths, on the new moons, and on the set feasts, in number according to the ordinance concerning them",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "duties-hung-on-the-calendar",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 16:40",
+   "account": "At Gibeon the priests make the burnt offering morning and evening, by what is written in the law.",
+   "quote": "continually morning and evening, even according to all that is written in Yahweh’s law",
+   "source": "https://ebible.org/eng-web/1CH16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "duties-hung-on-the-calendar",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:32",
+   "account": "The show bread is prepared every Sabbath by some of the Kohathites.",
+   "quote": "were over the show bread, to prepare it every Sabbath.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-outcomes-set-side-by-side": [
+  {
+   "find": "welcome-with-a-stated-test",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 12:16-18",
+   "account": "Men of Benjamin and Judah come to the stronghold. David goes out and states the two cases. The Spirit comes on Amasai, who says they are his. David receives them and makes them captains.",
+   "quote": "but if you have come to betray me to my adversaries, since there is no wrong in my hands, may the God of our fathers see this and rebuke it.",
+   "source": "https://ebible.org/eng-web/1CH12.htm",
+   "checked": "opened"
+  }
+ ],
+ "history-before-rules": [
+  {
+   "find": "past-help-told-before-the-promise",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 17:7-10",
+   "account": "God says that he took David from the sheep to be prince, was with him everywhere and cut off his enemies. Then come the promises: a name, a place for Israel, a house.",
+   "quote": "I took you from the sheep pen, from following the sheep, to be prince over my people Israel.",
+   "source": "https://ebible.org/eng-web/1CH17.htm",
+   "checked": "opened"
+  }
+ ],
+ "go-where-there-is-no-guard": [
+  {
+   "find": "quiet-land-is-taken",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 4:38-43",
+   "account": "Princes of Simeon seek pasture and find it rich, wide, quiet and peaceful. In Hezekiah’s days they destroy those who live there and take their place, because there was pasture. Five hundred men of Simeon also go to Mount Seir, strike the remnant of the Amalekites and live there.",
+   "quote": "and the land was wide, and quiet, and peaceful, for those who lived there before were descended from Ham.",
+   "source": "https://ebible.org/eng-web/1CH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "join-with-a-neighbour-until-it-fits": [
+  {
+   "find": "two-small-houses-count-as-one",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:10-11",
+   "account": "Shimei has four sons. Jahath is the chief and Zizah the second. Jeush and Beriah did not have many sons, so they became one fathers’ house in one reckoning.",
+   "quote": "therefore they became a fathers’ house in one reckoning.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  }
+ ],
+ "list-that-narrows-to-the-one-meant": [
+  {
+   "find": "choice-narrowed-step-by-step",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 28:4-6",
+   "account": "David says that God chose Judah, in Judah his father’s house, among his father’s sons himself, and of his many sons Solomon.",
+   "quote": "Of all my sons (for Yahweh has given me many sons), he has chosen Solomon my son",
+   "source": "https://ebible.org/eng-web/1CH28.htm",
+   "checked": "opened"
+  }
+ ],
+ "servers-kept-off-the-common-roll": [
+  {
+   "find": "freed-from-other-duty",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:33",
+   "account": "The singers live in the rooms and are free from other service, for they work day and night.",
+   "quote": "were free from other service, for they were employed in their work day and night.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  }
+ ],
+ "several-in-the-office-at-once": [
+  {
+   "find": "remaining-lines-take-up-the-office",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 24:1-2",
+   "account": "Of Aaron’s four sons, Nadab and Abihu die before their father and have no children. Eleazar and Ithamar serve as priests.",
+   "quote": "therefore Eleazar and Ithamar served as priests.",
+   "source": "https://ebible.org/eng-web/1CH24.htm",
+   "checked": "opened"
+  }
+ ],
+ "list-of-who-comes-next": [
+  {
+   "find": "line-through-the-daughter",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 2:34-41",
+   "account": "Sheshan has daughters but no sons. He gives his daughter to Jarha, his Egyptian servant. She bears Attai, and the list runs on from Attai twelve more names to Elishama.",
+   "quote": "Sheshan gave his daughter to Jarha his servant as wife; and she bore him Attai.",
+   "source": "https://ebible.org/eng-web/1CH02.htm",
+   "scholar": "Verse 31 says “The son of Sheshan: Ahlai”, which sits badly with verse 34; the text does not settle it.",
+   "checked": "opened"
+  },
+  {
+   "find": "daughters-married-within-the-kin",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:21-22",
+   "account": "Eleazar and Kish are sons of Mahli. Eleazar dies with daughters only, and the sons of Kish take them as wives.",
+   "quote": "Eleazar died, and had no sons, but daughters only; and their relatives, the sons of Kish, took them as wives.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  }
+ ],
+ "title-is-the-measure-he-is-held-to": [
+  {
+   "find": "name-given-ahead",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:9",
+   "account": "The word to David says that a son shall be born, a man of peace. His name shall be Solomon, for there will be peace and quiet in his days.",
+   "quote": "for his name shall be Solomon, and I will give peace and quietness to Israel in his days.",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "scholar": "The text sets name and peace side by side; that the Hebrew name sounds like the word for peace is from memory, not checked.",
+   "checked": "opened"
+  }
+ ],
+ "command-passed-to-who-fits": [
+  {
+   "find": "told-why-he-is-ruled-out",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:7-10",
+   "account": "David tells Solomon that it was in his heart to build. But the word came that he had shed much blood and must not; a son, a man of peace, will build it.",
+   "quote": "You shall not build a house to my name, because you have shed much blood on the earth in my sight.",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "told-why-he-is-ruled-out",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 28:2-3",
+   "account": "Before all the princes David stands up and says the same of himself.",
+   "quote": "You shall not build a house for my name, because you are a man of war and have shed blood.",
+   "source": "https://ebible.org/eng-web/1CH28.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-named-few-told": [
+  {
+   "find": "roster-by-name-and-home",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:10-47",
+   "account": "The chiefs come first with their deeds. A long row follows, name and home, and in it are an Ammonite, a Hittite and a Moabite.",
+   "quote": "Zelek the Ammonite, Naharai the Berothite (the armor bearer of Joab the son of Zeruiah),",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "told-in-order-of-weight",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 2:1-3",
+   "account": "Reuben, Simeon and Levi stand before Judah in the roll. The lists then open with the sons of Judah.",
+   "quote": "The sons of Judah: Er, Onan, and Shelah",
+   "source": "https://ebible.org/eng-web/1CH02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "told-in-order-of-weight",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 5:1-2",
+   "account": "Only when Reuben’s turn comes does the text give a ground: he lost the birthright, the listing does not follow it, and Judah prevailed and gave the prince.",
+   "quote": "For Judah prevailed above his brothers, and from him came the prince",
+   "source": "https://ebible.org/eng-web/1CH05.htm",
+   "scholar": "That this is why Judah is told first is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "thing-with-its-list-of-holders": [
+  {
+   "find": "descent-read-upward",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:31-47",
+   "account": "Three men are set over the song: Heman, with Asaph on his right and Ethan on his left. Each one’s fathers are named upward, son of, son of, until Levi, and for Heman to Israel.",
+   "quote": "the son of Izhar, the son of Kohath, the son of Levi, the son of Israel.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "scholar": "That the lists serve as proof of right is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "post-with-its-past-holders",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:19-23",
+   "account": "Shallum and his brothers keep the thresholds. Their fathers kept the entry of the camp, Phinehas ruled over them in time past, and David and Samuel ordained the office of trust.",
+   "quote": "whom David and Samuel the seer ordained in their office of trust.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "line-runs-past-the-fall",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:4-15",
+   "account": "The priests are listed father to son from Eleazar to Jehozadak. The list notes who served in Solomon’s house, and here it stops, at the captivity.",
+   "quote": "Jehozadak went into captivity when Yahweh carried Judah and Jerusalem away by the hand of Nebuchadnezzar.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "thing-itself-with-one-line": [
+  {
+   "find": "proof-of-victory-sent-round",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 10:8-10",
+   "account": "The Philistines find Saul when they come to strip the slain. They take his head and armor, send the news around, and put the armor in the house of their gods and the head in the house of Dagon.",
+   "quote": "then sent into the land of the Philistines all around to carry the news to their idols and to the people.",
+   "source": "https://ebible.org/eng-web/1CH10.htm",
+   "checked": "opened"
+  }
+ ],
+ "large-cause-and-first-to-give-way": [
+  {
+   "find": "outside-power-as-the-penalty",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 5:25-26",
+   "account": "The eastern tribes go after the gods of the peoples whom God had destroyed before them. God stirs up the spirit of the kings of Assyria, who carry them away; they are there to the writer’s day.",
+   "quote": "So the God of Israel stirred up the spirit of Pul king of Assyria",
+   "source": "https://ebible.org/eng-web/1CH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "refusal-that-stops-nothing": [
+  {
+   "find": "order-refused-at-the-last",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 10:4-5",
+   "account": "Saul, overtaken by archers, tells his armor bearer to thrust him through. The man is terrified and will not. Saul falls on his own sword, and the armor bearer then falls on his.",
+   "quote": "But his armor bearer would not, for he was terrified.",
+   "source": "https://ebible.org/eng-web/1CH10.htm",
+   "checked": "opened"
+  }
+ ],
+ "hold-until-this-sign-then-go-until-that": [
+  {
+   "find": "wait-for-the-named-sound",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 14:14-16",
+   "account": "David is to come opposite the mulberry trees and go out when he hears marching in their tops, for God has then gone out before him. He does as commanded, and they strike the army from Gibeon to Gezer.",
+   "quote": "When you hear the sound of marching in the tops of the mulberry trees, then go out to battle",
+   "source": "https://ebible.org/eng-web/1CH14.htm",
+   "checked": "opened"
+  }
+ ],
+ "equal-groups-so-the-size-can-be-read": [
+  {
+   "find": "equal-teams-of-twelve",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 25:9-31",
+   "account": "The lots go out one by one, and at nearly every one the text says again: his sons and his brothers, twelve. Twenty-four times twelve is the two hundred eighty-eight.",
+   "quote": "the third to Zaccur, his sons and his brothers, twelve;",
+   "source": "https://ebible.org/eng-web/1CH25.htm",
+   "checked": "opened"
+  }
+ ],
+ "leader-lodged-and-the-many-fed-by-the-town": [
+  {
+   "find": "neighbors-feed-the-assembly",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 12:39-40",
+   "account": "The men eat and drink with David three days. Their brothers have supplied them, and those near bring flour, figs, raisins, wine, oil and cattle on donkeys, camels, mules and oxen.",
+   "quote": "for their brothers had supplied provisions for them.",
+   "source": "https://ebible.org/eng-web/1CH12.htm",
+   "checked": "opened"
+  }
+ ],
+ "captured-strength-made-useless": [
+  {
+   "find": "disable-most-keep-a-few",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 18:3-4",
+   "account": "David takes a thousand chariots from Hadadezer. He hamstrings the chariot horses but keeps enough for one hundred chariots.",
+   "quote": "David hamstrung all the chariot horses, but reserved of them enough for one hundred chariots.",
+   "source": "https://ebible.org/eng-web/1CH18.htm",
+   "checked": "opened"
+  }
+ ],
+ "outposts-given-up-when-the-centre-falls": [
+  {
+   "find": "fall-of-the-head-empties-towns",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 10:7",
+   "account": "The men of Israel in the valley see that Saul and his sons are dead. They abandon their cities and flee; the Philistines come and live there.",
+   "quote": "they abandoned their cities, and fled; and the Philistines came and lived in them.",
+   "source": "https://ebible.org/eng-web/1CH10.htm",
+   "checked": "opened"
+  }
+ ],
+ "grounds-then-terms-then-title": [
+  {
+   "find": "title-follows-the-work",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:1-3",
+   "account": "All Israel comes to David at Hebron. They say that even when Saul was king it was David who led out and brought in Israel. David makes a covenant with the elders, and they anoint him.",
+   "quote": "In times past, even when Saul was king, it was you who led out and brought in Israel.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  }
+ ],
+ "outsiders-deal-with-him-as-the-holder": [
+  {
+   "find": "standing-shown-by-outside-gifts",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 14:1-2",
+   "account": "Hiram of Tyre sends cedar, masons and carpenters to build David a house. The next line says that David perceived that Yahweh had established him.",
+   "quote": "David perceived that Yahweh had established him king over Israel",
+   "source": "https://ebible.org/eng-web/1CH14.htm",
+   "scholar": "The text sets the gift and what David perceived side by side; that the one shows the other is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "league-goes-with-its-strongest-helper": [
+  {
+   "find": "hired-helper-changes-sides",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 19:16-19",
+   "account": "The beaten Syrians call out those beyond the River and are beaten by David. The servants of Hadadezer make peace with David and serve him, and will not help Ammon any more.",
+   "quote": "The Syrians would not help the children of Ammon any more.",
+   "source": "https://ebible.org/eng-web/1CH19.htm",
+   "checked": "opened"
+  }
+ ],
+ "beaten-left-in-place-under-watch": [
+  {
+   "find": "win-then-garrison-and-tribute",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 18:2-13",
+   "account": "Moab becomes servant and brings tribute. Damascus gets garrisons and brings tribute. Edom gets garrisons and becomes servant.",
+   "quote": "Then David put garrisons in Syria of Damascus; and the Syrians became servants to David and brought tribute.",
+   "source": "https://ebible.org/eng-web/1CH18.htm",
+   "checked": "opened"
+  }
+ ],
+ "asks-that-his-label-not-come-true": [
+  {
+   "find": "ask-against-your-own-label",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 4:9-10",
+   "account": "His mother names him Jabez because she bore him with sorrow. He asks God for blessing, more land, a hand with him, and to be kept from evil so that he does not cause pain. God grants it.",
+   "quote": "may you keep me from evil, that I may not cause pain!",
+   "source": "https://ebible.org/eng-web/1CH04.htm",
+   "scholar": "The link between the name and the request is a reader's inference, though the words are close.",
+   "checked": "opened"
+  }
+ ],
+ "first-in-the-list-not-first-in-right": [
+  {
+   "find": "birthright-rank-and-rule-split",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 5:1-3",
+   "account": "Reuben is the firstborn, but because he defiled his father’s couch his birthright went to the sons of Joseph. The prince came from Judah, who prevailed over his brothers. Reuben’s sons are then listed under the title of firstborn.",
+   "quote": "the genealogy is not to be listed according to the birthright.",
+   "source": "https://ebible.org/eng-web/1CH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "above-the-group-and-not-in-it": [
+  {
+   "find": "honored-above-but-not-in",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:20-21",
+   "account": "Abishai is chief of the three and is made their captain. He is more honorable than the two, yet he is not included in the three.",
+   "quote": "was made their captain; however he wasn’t included in the three.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "honored-above-but-not-in",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:22-25",
+   "account": "Benaiah has done great deeds and is more honorable than the thirty, but does not reach the three. David sets him over his guard.",
+   "quote": "he was more honorable than the thirty, but he didn’t attain to the three; and David set him over his guard.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  }
+ ],
+ "wish-taken-for-an-order": [
+  {
+   "find": "wish-taken-as-order",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:15-19",
+   "account": "David longs aloud for water from the well at Bethlehem, where a Philistine garrison is. Three men break through and bring it. He pours it out to Yahweh and will not drink what he calls the blood of these men.",
+   "quote": "Shall I drink the blood of these men who have put their lives in jeopardy?",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  }
+ ],
+ "both-places-staffed-during-the-move": [
+  {
+   "find": "two-sites-kept-running",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 16:37-42",
+   "account": "Asaph and his brothers stay before the ark in Jerusalem, as each day’s work requires. Zadok and the priests stay at the tabernacle in Gibeon and make the burnt offerings morning and evening, with Heman and Jeduthun for the thanks.",
+   "quote": "to minister before the ark continually, as every day’s work required;",
+   "source": "https://ebible.org/eng-web/1CH16.htm",
+   "checked": "opened"
+  }
+ ],
+ "carried-out-with-a-gap-he-chose": [
+  {
+   "find": "objects-obeys-and-leaves-a-gap",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:2-6",
+   "account": "David orders the count. Joab asks why he should bring guilt on Israel, but the king’s word prevails. Joab goes through Israel and gives the sum. He did not count Levi and Benjamin, for the king’s word was abominable to him.",
+   "quote": "But he didn’t count Levi and Benjamin among them, for the king’s word was abominable to Joab.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "scholar": "The text does not say whether Joab told David of the gap.",
+   "checked": "opened"
+  }
+ ],
+ "where-the-stopgap-worked-the-lasting-one-is-built": [
+  {
+   "find": "place-of-the-rescue-becomes-the-site",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:28-22:2",
+   "account": "David sees that he was answered at the floor of Ornan and sacrifices there. He then says that this is the house and the altar, and sets masons to cut stones.",
+   "quote": "This is the house of Yahweh God, and this is the altar of burnt offering for Israel.",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-sites-kept-running",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:29-30",
+   "account": "Later the tabernacle and altar are still at Gibeon. David cannot go there to inquire, for he fears the sword of the angel.",
+   "quote": "For Yahweh’s tabernacle, which Moses made in the wilderness, and the altar of burnt offering, were at that time in the high place at Gibeon.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "end-of-the-duty-and-the-next-one-in-one-breath": [
+  {
+   "find": "old-duty-ends-people-reassigned",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:25-32",
+   "account": "David says that God has given rest and dwells in Jerusalem, so the Levites no longer need to carry the tabernacle and its vessels. Their duty is now to help Aaron’s sons: courts, rooms, bread, measures, thanks and feasts.",
+   "quote": "Also the Levites will no longer need to carry the tabernacle and all its vessels for its service.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  }
+ ],
+ "founders-sons-among-the-rest": [
+  {
+   "find": "founders-sons-rank-with-the-rest",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:13-17",
+   "account": "Aaron and his sons are set apart forever. As for Moses, the man of God, his sons are named among the tribe of Levi.",
+   "quote": "But as for Moses the man of God, his sons were named among the tribe of Levi.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-office-for-all-matters-of-a-region": [
+  {
+   "find": "one-overseer-for-two-masters",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 26:29-32",
+   "account": "Chenaniah’s house has the outward business as officers and judges. Hashabiah’s has the land west of the Jordan and Jerijah’s kin the east, for the matters of God and of the king.",
+   "quote": "for every matter pertaining to God and for the affairs of the king.",
+   "source": "https://ebible.org/eng-web/1CH26.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-part-named-in-figures-before-asking": [
+  {
+   "find": "leader-gives-first-in-numbers",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:1-9",
+   "account": "Beyond what he has prepared David gives three thousand talents of gold and seven thousand of silver of his own. He asks who offers willingly. The princes and captains give more than that, those with stones give stones, and the people rejoice.",
+   "quote": "Who then offers willingly to consecrate himself today to Yahweh?",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "checked": "opened"
+  }
+ ],
+ "gift-made-from-what-he-had-given-them": [
+  {
+   "find": "giving-back-what-was-given",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:14-17",
+   "account": "David asks who he and his people are that they could offer like this. All things come from God, and they have given him of his own; God tries the heart.",
+   "quote": "For all things come from you, and we have given you of your own.",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "checked": "opened"
+  }
+ ],
+ "clean-record-and-what-would-he-gain": [
+  {
+   "find": "ally-sent-home-before-battle",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 12:19",
+   "account": "David comes with the Philistines against Saul, and some of Manasseh join him. The lords consult and send him away, fearing that he will go over to his master at the cost of their heads. So they gave no help.",
+   "quote": "He will desert to his master Saul to the jeopardy of our heads.",
+   "source": "https://ebible.org/eng-web/1CH12.htm",
+   "checked": "opened"
+  }
+ ],
+ "when-did-he-ever-ask-for-it": [
+  {
+   "find": "did-i-ever-ask",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 17:5-6",
+   "account": "God says that he has gone from tent to tent since he brought up Israel, and asks whether he ever spoke to any judge about a house of cedar.",
+   "quote": "Why have you not built me a house of cedar?",
+   "source": "https://ebible.org/eng-web/1CH17.htm",
+   "checked": "opened"
+  }
+ ],
+ "choose-the-cost-by-whose-hand-it-comes-from": [
+  {
+   "find": "choose-your-own-penalty",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:9-14",
+   "account": "Gad offers three years of famine, three months before foes or three days of pestilence. David wants to fall into Yahweh’s hand, whose mercies are great, and not into man’s. Pestilence comes and seventy thousand men fall.",
+   "quote": "Let me fall, I pray, into Yahweh’s hand, for his mercies are very great. Don’t let me fall into man’s hand.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-one-who-ordered-it-steps-in-front": [
+  {
+   "find": "owner-steps-before-the-harm",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:17-18",
+   "account": "Under the drawn sword David says that he commanded the count and asks what these sheep have done. He is told to raise an altar on Ornan’s threshing floor.",
+   "quote": "It is even I who have sinned and done very wickedly; but these sheep, what have they done?",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "ask-afresh-for-each-move": [
+  {
+   "find": "same-case-asked-again",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 14:8-16",
+   "account": "The Philistines raid the valley of Rephaim. David asks and is told to go up, and wins. They raid again; he asks again and is told not to go up after them but to turn away and come on them opposite the mulberry trees. He does so and wins.",
+   "quote": "You shall not go up after them. Turn away from them, and come on them opposite the mulberry trees.",
+   "source": "https://ebible.org/eng-web/1CH14.htm",
+   "checked": "opened"
+  }
+ ],
+ "quick-yes-taken-back-overnight": [
+  {
+   "find": "adviser-takes-back-his-yes",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 17:1-15",
+   "account": "David tells Nathan that he lives in cedar while the ark is in a tent. Nathan says do all that is in your heart. That same night God’s word comes that David shall not build the house, and Nathan tells David all of it.",
+   "quote": "Do all that is in your heart; for God is with you.",
+   "source": "https://ebible.org/eng-web/1CH17.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-list-of-offices-at-each-close": [
+  {
+   "find": "reign-closed-by-list-of-offices",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 18:14-17",
+   "account": "David rules with justice. Then come army, recorder, priests, scribe and guard, each with a name, and the king’s sons as chief officials.",
+   "quote": "Joab the son of Zeruiah was over the army; Jehoshaphat the son of Ahilud was recorder;",
+   "source": "https://ebible.org/eng-web/1CH18.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-post-with-its-holder": [
+  {
+   "find": "settlers-listed-by-function",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:2-34",
+   "account": "The first inhabitants are given as Israel, the priests, the Levites and the temple servants. Numbers follow, then the tasks of gatekeepers, store keepers, bakers and singers.",
+   "quote": "Now the first inhabitants who lived in their possessions in their cities were Israel, the priests, the Levites, and the temple servants.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "reign-closed-by-list-of-offices",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 27:32-34",
+   "account": "The lists of the kingdom end with the men close to the king: counselor, scribe, one with the king’s sons, the king’s friend, those after Ahithophel, the captain.",
+   "quote": "Ahithophel was the king’s counselor. Hushai the Archite was the king’s friend.",
+   "source": "https://ebible.org/eng-web/1CH27.htm",
+   "checked": "opened"
+  }
+ ],
+ "bare-name-chain": [
+  {
+   "find": "bare-name-chain",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:1-4",
+   "account": "Ten names run from Adam to Noah with no verb. The same row goes on with Shem, Ham and Japheth, and nothing here says that they stand side by side and not one after another; the sons of each are then listed in turn.",
+   "quote": "Noah, Shem, Ham, and Japheth.",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "bare-name-chain",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 1:24-27",
+   "account": "Ten more names, Shem to Abram, are set in the same bare way. The names down to Peleg were given just before with full wording.",
+   "quote": "Abram (also called Abraham).",
+   "source": "https://ebible.org/eng-web/1CH01.htm",
+   "checked": "opened"
+  }
+ ],
+ "dead-ends-marked": [
+  {
+   "find": "dead-ends-marked",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 2:30-32",
+   "account": "Seled and Jether are each entered with the note that they died without children. Their brothers’ lines go on.",
+   "quote": "but Seled died without children.",
+   "source": "https://ebible.org/eng-web/1CH02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "dead-ends-marked",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 24:28",
+   "account": "In the list of Levites, Eleazar son of Mahli is entered with the note that he had no sons.",
+   "quote": "Of Mahli: Eleazar, who had no sons.",
+   "source": "https://ebible.org/eng-web/1CH24.htm",
+   "scholar": "1 Chronicles 23:22 adds that he had daughters, who married the sons of Kish.",
+   "checked": "opened"
+  }
+ ],
+ "line-runs-past-the-fall": [
+  {
+   "find": "line-runs-past-the-fall",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 3:10-24",
+   "account": "The kings from Solomon to Josiah are listed only as “his son”. Jeconiah is called the captive, and the list goes on through his children to seven sons of Elioenai, with no king named after.",
+   "quote": "The sons of Jeconiah, the captive: Shealtiel his son,",
+   "source": "https://ebible.org/eng-web/1CH03.htm",
+   "scholar": "This list does not call the men from Solomon to Josiah kings; that is known from elsewhere.",
+   "checked": "opened"
+  }
+ ],
+ "small-group-keeps-its-register": [
+  {
+   "find": "small-group-keeps-its-register",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 4:24-33",
+   "account": "Simeon’s families do not multiply like Judah. Their towns are listed as theirs until David’s reign, then their villages, and it is said that they kept their genealogy.",
+   "quote": "These were their settlements, and they kept their genealogy.",
+   "source": "https://ebible.org/eng-web/1CH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "fallen-house-stays-listed": [
+  {
+   "find": "fallen-house-stays-listed",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 8:33-40",
+   "account": "Saul’s line is listed through Jonathan’s son Merib-baal down to Azel’s six sons, and on to his brother Eshek’s grandsons, archers with many sons.",
+   "quote": "The son of Jonathan was Merib-baal. Merib-baal became the father of Micah.",
+   "source": "https://ebible.org/eng-web/1CH08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "fallen-house-stays-listed",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 10:6",
+   "account": "The battle account says that Saul and three sons died and that his whole house died together. Eshbaal, listed as a fourth son, is not named among the dead.",
+   "quote": "So Saul died with his three sons; and all his house died together.",
+   "source": "https://ebible.org/eng-web/1CH10.htm",
+   "scholar": "The text does not remark on the clash; setting the two side by side is the reader's.",
+   "checked": "opened"
+  }
+ ],
+ "fact-repeated-where-it-is-needed": [
+  {
+   "find": "list-repeated-as-hinge",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 8:29-38",
+   "account": "The families of Gibeon and Saul’s line close the list of Benjamin. Here the names read Zecher, Shimeah, Tarea and Jehoaddah.",
+   "quote": "Ahaz became the father of Jehoaddah.",
+   "source": "https://ebible.org/eng-web/1CH08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "list-repeated-as-hinge",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:35-44",
+   "account": "The same list comes again right before the battle in which Saul dies. Here the names read Zechariah, Shimeam, Tahrea and Jarah, and Ner is added among the sons at Gibeon.",
+   "quote": "Ahaz became the father of Jarah.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "scholar": "That the repeat serves to lead into chapter 10 is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "list-given-again-cut-short",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:50-53",
+   "account": "The priests are listed from Eleazar once more, right after their duty and before their cities. The list stops at Zadok and Ahimaaz, where the first one ran on to the captivity (6:4-15).",
+   "quote": "Zadok his son, and Ahimaaz his son.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "scholar": "Why it stops there is not said.",
+   "checked": "opened"
+  }
+ ],
+ "joiners-listed-by-when": [
+  {
+   "find": "joiners-listed-by-when",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 12:1-22",
+   "account": "First come Saul’s own kin at Ziklag, then Gadites at the stronghold, then men of Benjamin and Judah, then captains of Manasseh on the way to Ziklag. Day by day it grows to a great army.",
+   "quote": "Now these are those who came to David to Ziklag while he was a fugitive from Saul the son of Kish.",
+   "source": "https://ebible.org/eng-web/1CH12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "joiners-listed-by-when",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 12:23-38",
+   "account": "Then come the numbers by tribe at Hebron. Of Benjamin only three thousand come, since most had kept to Saul’s house until then.",
+   "quote": "for until then, the greatest part of them had kept their allegiance to Saul’s house.",
+   "source": "https://ebible.org/eng-web/1CH12.htm",
+   "checked": "opened"
+  }
+ ],
+ "everyone-agreed-nobody-checked": [
+  {
+   "find": "everyone-agreed-nobody-checked",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 13:1-10",
+   "account": "David consults every leader and asks the assembly, if it seems good to them and is of God. All agree. They carry the ark on a new cart with music; the oxen stumble, Uzza puts out his hand and is struck dead. No one is said to ask how the ark must be carried.",
+   "quote": "All the assembly said that they would do so, for the thing was right in the eyes of all the people.",
+   "source": "https://ebible.org/eng-web/1CH13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "everyone-agreed-nobody-checked",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 15:2",
+   "account": "Only afterwards is the rule said aloud: no one but the Levites ought to carry the ark.",
+   "quote": "No one ought to carry God’s ark but the Levites.",
+   "source": "https://ebible.org/eng-web/1CH15.htm",
+   "checked": "opened"
+  }
+ ],
+ "records-searched-for-able-men": [
+  {
+   "find": "records-searched-for-able-men",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 26:31-32",
+   "account": "In David’s fortieth year the Hebronites are sought for, and men of valor are found at Jazer of Gilead. David makes the relatives of their chief, two thousand seven hundred men, overseers over the eastern tribes.",
+   "quote": "They were sought for in the fortieth year of the reign of David, and mighty men of valor were found among them at Jazer of Gilead.",
+   "source": "https://ebible.org/eng-web/1CH26.htm",
+   "scholar": "That written family records were searched is a reader's inference from “according to their generations”.",
+   "checked": "opened"
+  }
+ ],
+ "exact-once-rounded-later": [
+  {
+   "find": "exact-once-rounded-later",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 3:4",
+   "account": "David reigns seven years and six months in Hebron and thirty-three years in Jerusalem.",
+   "quote": "he reigned there seven years and six months.",
+   "source": "https://ebible.org/eng-web/1CH03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "exact-once-rounded-later",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:27",
+   "account": "At the close it is seven years and thirty-three, forty in all.",
+   "quote": "The time that he reigned over Israel was forty years; he reigned seven years in Hebron",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "scholar": "That the months were rounded off is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "moved-by-another-yet-answers": [
+  {
+   "find": "moved-by-another-yet-answers",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:1-8",
+   "account": "Satan moves David to take a census. Joab objects and is overruled. God is displeased and strikes Israel. David says that he has sinned and done very foolishly; he names no one else.",
+   "quote": "Satan stood up against Israel, and moved David to take a census of Israel.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "scholar": "The text does not say that David knew who moved him.",
+   "checked": "opened"
+  },
+  {
+   "find": "moved-by-another-yet-answers",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:17",
+   "account": "Under the drawn sword he says again that it was he who gave the order.",
+   "quote": "Isn’t it I who commanded the people to be counted?",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "owner-steps-before-the-harm",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:7-8",
+   "account": "God strikes Israel. David says that he has sinned greatly and asks that it be put away. The three penalties follow.",
+   "quote": "I have sinned greatly, in that I have done this thing.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-claims-one-place-split-by-use": [
+  {
+   "find": "one-place-two-holders",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:55-56",
+   "account": "The sons of Aaron get Hebron and the pasture around it. The fields of the city and its villages go to Caleb.",
+   "quote": "but the fields of the city and its villages, they gave to Caleb the son of Jephunneh.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "parked-with-a-keeper-and-moved-another-way": [
+  {
+   "find": "set-aside-in-a-third-place",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 13:12-14",
+   "account": "David is afraid and asks how he can bring the ark home. He carries it aside to the house of Obed-Edom. It stays three months, and Yahweh blesses that house.",
+   "quote": "So David didn’t move the ark with him into David’s city, but carried it aside into Obed-Edom the Gittite’s house.",
+   "source": "https://ebible.org/eng-web/1CH13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "set-aside-in-a-third-place",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 15:25",
+   "account": "Later David, the elders and the captains bring the ark up from that same house with joy.",
+   "quote": "went to bring the ark of Yahweh’s covenant up out of the house of Obed-Edom with joy.",
+   "source": "https://ebible.org/eng-web/1CH15.htm",
+   "scholar": "Chronicles does not say that the blessing led David to try again; it gives his finding about the Levites.",
+   "checked": "opened"
+  }
+ ],
+ "out-of-sight-until-the-mark-is-gone": [
+  {
+   "find": "shamed-men-wait-out-of-sight",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 19:5",
+   "account": "Some people tell David how his men were treated. He sends to meet them and lets them stay at Jericho until their beards have grown.",
+   "quote": "Stay at Jericho until your beards have grown, and then return.",
+   "source": "https://ebible.org/eng-web/1CH19.htm",
+   "checked": "opened"
+  }
+ ],
+ "amends-must-cost-the-one-who-owes": [
+  {
+   "find": "pay-full-price-for-your-offering",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:22-25",
+   "account": "David asks to buy the threshing floor at full price so that the plague may stop. Ornan offers floor, oxen, wood and wheat as a gift. David pays six hundred shekels of gold.",
+   "quote": "For I will not take that which is yours for Yahweh, nor offer a burnt offering that costs me nothing.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "call-for-help-while-the-work-runs": [
+  {
+   "find": "help-asked-in-the-fight",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 5:18-22",
+   "account": "Reuben, Gad and half Manasseh fight the Hagrites with 44,760 men. They cry to God in the battle and are answered. They take the livestock and live there until the captivity.",
+   "quote": "for they cried to God in the battle, and he answered them because they put their trust in him.",
+   "source": "https://ebible.org/eng-web/1CH05.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-small-plot-held-while-the-rest-run": [
+  {
+   "find": "few-hold-when-most-run",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:12-14",
+   "account": "At Pasdammim the people flee from the Philistines. Eleazar and David are at a plot full of barley; they stand in it, defend it and kill the Philistines.",
+   "quote": "They stood in the middle of the plot, defended it, and killed the Philistines",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-core-duty-runs-before-the-building-stands": [
+  {
+   "find": "service-in-the-tent-until-the-house",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:31-32",
+   "account": "David sets men over the song once the ark has come to rest. They serve before the Tent of Meeting, in their order, until Solomon has built the house.",
+   "quote": "They ministered with song before the tabernacle of the Tent of Meeting until Solomon had built Yahweh’s house in Jerusalem.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "checked": "opened"
+  }
+ ],
+ "long-build-starts-at-a-named-calm": [
+  {
+   "find": "rest-first-then-the-great-work",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:9-10",
+   "account": "The one who will build is a son who is to have rest from all his enemies.",
+   "quote": "I will give him rest from all his enemies all around",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "scholar": "The ground given for keeping David from building is the blood he shed (22:8), not the lack of rest. That the work waits for the rest is read from 22:18-19.",
+   "checked": "opened"
+  },
+  {
+   "find": "rest-first-then-the-great-work",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:18-19",
+   "account": "David tells the princes that God has given rest on every side and that the land is subdued. Therefore they are to rise and build.",
+   "quote": "Hasn’t he given you rest on every side?",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "checked": "opened"
+  }
+ ],
+ "servers-housed-among-those-they-serve": [
+  {
+   "find": "service-group-spread-by-lot",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 6:54-81",
+   "account": "The families of Levi are given cities with pasture out of the other tribes. Aaron’s sons have the first lot. The cities are named tribe by tribe, on both sides of the Jordan.",
+   "quote": "The children of Israel gave to the Levites the cities with their pasture lands.",
+   "source": "https://ebible.org/eng-web/1CH06.htm",
+   "scholar": "That the spread is meant to serve the tribes is a reader's inference; the text here gives only the cities. Dan is not named among the givers.",
+   "checked": "opened"
+  }
+ ],
+ "first-helped-come-last": [
+  {
+   "find": "own-dead-brought-home",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 10:11-12",
+   "account": "All Jabesh Gilead hears what was done to Saul. The valiant men take away the bodies, bury the bones under the oak in Jabesh and fast seven days.",
+   "quote": "and buried their bones under the oak in Jabesh, and fasted seven days.",
+   "source": "https://ebible.org/eng-web/1CH10.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-portion-and-then-home": [
+  {
+   "find": "same-share-to-everyone",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 16:1-3",
+   "account": "The ark is set in the tent and offerings are made. David blesses the people and gives everyone, man and woman, a loaf, a portion of meat and a cake of raisins. The song and the posts follow, and then all go home.",
+   "quote": "He gave to everyone of Israel, both man and woman, to everyone a loaf of bread",
+   "source": "https://ebible.org/eng-web/1CH16.htm",
+   "checked": "opened"
+  }
+ ],
+ "looks-for-someone-still-owed": [
+  {
+   "find": "debt-to-the-father-paid-to-the-son",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 19:2",
+   "account": "David means to show kindness to Hanun, because Hanun’s father showed kindness to him. He sends men to comfort him for his father’s death; the visit is taken for spying.",
+   "quote": "because his father showed kindness to me",
+   "source": "https://ebible.org/eng-web/1CH19.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-half-is-the-others-reserve": [
+  {
+   "find": "two-fronts-each-the-others-reserve",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 19:10-15",
+   "account": "Joab sees battle before and behind. He takes picked men against the Syrians and gives the rest to Abishai against Ammon, with the promise both ways. The Syrians flee, then Ammon flees; the help was not needed.",
+   "quote": "If the Syrians are too strong for me, then you are to help me; but if the children of Ammon are too strong for you, then I will help you.",
+   "source": "https://ebible.org/eng-web/1CH19.htm",
+   "checked": "opened"
+  }
+ ],
+ "must-bring-back-an-answer": [
+  {
+   "find": "messenger-carries-the-answer-back",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:9-13",
+   "account": "Gad brings David three choices from Yahweh and tells him to consider what answer he shall return. David gives one.",
+   "quote": "Now therefore consider what answer I shall return to him who sent me.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "store-that-outlasts-its-founder": [
+  {
+   "find": "stock-set-aside-across-reigns",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 18:7-11",
+   "account": "David brings the gold shields of Hadadezer’s men to Jerusalem and takes much bronze from his cities; Solomon later makes the bronze sea, the pillars and the vessels of it. Tou’s gifts and the silver and gold of the nations are dedicated to Yahweh.",
+   "quote": "David took very much bronze, with which Solomon made the bronze sea, the pillars, and the vessels of bronze.",
+   "source": "https://ebible.org/eng-web/1CH18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "stock-set-aside-across-reigns",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 26:26-28",
+   "account": "Shelomoth and his brothers have charge of all dedicated things. In it lie the gifts of Samuel, Saul, Abner and Joab, and plunder set aside to repair the house.",
+   "quote": "whoever had dedicated anything, it was under the hand of Shelomoth and of his brothers.",
+   "source": "https://ebible.org/eng-web/1CH26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "standing-shown-by-outside-gifts",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 18:9-11",
+   "account": "Tou of Hamath, who had wars with Hadadezer, hears that David has beaten him. He sends his son with greetings and with gold, silver and bronze, which David dedicates.",
+   "quote": "to greet him and to bless him, because he had fought against Hadadezer and struck him (for Hadadezer had wars with Tou)",
+   "source": "https://ebible.org/eng-web/1CH18.htm",
+   "checked": "opened"
+  }
+ ],
+ "hard-work-laid-on-outsiders": [
+  {
+   "find": "outsiders-given-the-stone-work",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:2",
+   "account": "David orders the foreigners in Israel to be gathered, and masons are set to cut dressed stones for God’s house.",
+   "quote": "David gave orders to gather together the foreigners who were in the land of Israel",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "scholar": "That the masons are taken from the foreigners is the plain sense but is not said outright.",
+   "checked": "opened"
+  }
+ ],
+ "places-and-crafts-in-the-same-tree": [
+  {
+   "find": "places-and-trades-as-kin",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 2:50-55",
+   "account": "Shobal is called father of Kiriath Jearim and Salma father of Bethlehem. Bethlehem is then listed among Salma’s sons. Families of scribes at Jabez close the list.",
+   "quote": "The families of scribes who lived at Jabez: the Tirathites, the Shimeathites, and the Sucathites.",
+   "source": "https://ebible.org/eng-web/1CH02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "places-and-trades-as-kin",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 4:14-23",
+   "account": "Joab is father of Ge Harashim, for they were craftsmen. The house of Ashbea works fine linen, and others are potters who live with the king for his work.",
+   "quote": "These were the potters, and the inhabitants of Netaim and Gederah; they lived there with the king for his work.",
+   "source": "https://ebible.org/eng-web/1CH04.htm",
+   "checked": "opened"
+  }
+ ],
+ "few-who-stay-many-who-change": [
+  {
+   "find": "standing-few-rotating-many",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:24-27",
+   "account": "Gatekeepers stand on four sides. Four chief ones are in an office of trust over rooms and treasuries, stay around the house and open it each morning. Their brothers come in from the villages every seven days.",
+   "quote": "Their brothers, in their villages, were to come in every seven days from time to time to be with them,",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-keeper-for-each-store": [
+  {
+   "find": "one-name-per-store",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 9:29-32",
+   "account": "Some Levites are over the furniture, the vessels, the flour, wine, oil, frankincense and spices; they are not named. Sons of the priests mix the spices. Mattithiah has the things baked in pans. Some of the Kohathites have the show bread, to prepare it every Sabbath.",
+   "quote": "had the office of trust over the things that were baked in pans.",
+   "source": "https://ebible.org/eng-web/1CH09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-name-per-store",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 27:25-31",
+   "account": "The king’s property is shared among named men: treasures, tillage, herds, camels, donkeys, flocks. Shimei has the vineyards and Zabdi the wine cellars; Baal Hanan has the olive trees and Joash the oil.",
+   "quote": "Over the vineyards was Shimei the Ramathite. Over the increase of the vineyards for the wine cellars was Zabdi the Shiphmite.",
+   "source": "https://ebible.org/eng-web/1CH27.htm",
+   "scholar": "That the split serves as a check is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "founders-sons-rank-with-the-rest",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 26:24",
+   "account": "Shebuel, of the line of Moses, is ruler over the treasuries.",
+   "quote": "Shebuel the son of Gershom, the son of Moses, was ruler over the treasuries.",
+   "source": "https://ebible.org/eng-web/1CH26.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-builds-new-one-repairs": [
+  {
+   "find": "two-shares-of-one-wall",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 11:8",
+   "account": "David builds the city all around from Millo, and Joab repairs the rest.",
+   "quote": "and Joab repaired the rest of the city.",
+   "source": "https://ebible.org/eng-web/1CH11.htm",
+   "checked": "opened"
+  }
+ ],
+ "chiefs-pick-their-own-people": [
+  {
+   "find": "chiefs-pick-their-own",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 15:16-24",
+   "account": "David speaks to the chief of the Levites. They appoint Heman, Asaph and Ethan, then others of the second rank. Cymbals, strings, harps, trumpets and doors are each given to named men; Chenaniah teaches the singers.",
+   "quote": "He taught the singers, because he was skillful.",
+   "source": "https://ebible.org/eng-web/1CH15.htm",
+   "checked": "opened"
+  }
+ ],
+ "call-that-widens-ring-by-ring": [
+  {
+   "find": "song-widens-its-callers",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 16:8-36",
+   "account": "Israel’s offspring are told to remember the covenant made when they were few. The families of the peoples are told to ascribe glory. Heavens, sea, field and trees are to rejoice. Then come thanks and a prayer to be gathered from the nations.",
+   "quote": "Ascribe to Yahweh, you families of the peoples, ascribe to Yahweh glory and strength!",
+   "source": "https://ebible.org/eng-web/1CH16.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-say-the-last-word": [
+  {
+   "find": "crowd-says-the-closing-word",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 16:36",
+   "account": "The song ends by blessing Yahweh. All the people say Amen and praise him.",
+   "quote": "All the people said, “Amen,” and praised Yahweh.",
+   "source": "https://ebible.org/eng-web/1CH16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "crowd-says-the-closing-word",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 29:20",
+   "account": "After his prayer David tells the assembly to bless God. All do so and bow down before Yahweh and the king.",
+   "quote": "All the assembly blessed Yahweh, the God of their fathers",
+   "source": "https://ebible.org/eng-web/1CH29.htm",
+   "checked": "opened"
+  }
+ ],
+ "halted-with-the-sword-still-drawn": [
+  {
+   "find": "halt-first-stand-down-later",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:15-16",
+   "account": "The angel is about to destroy Jerusalem. Yahweh relents and tells him to withdraw his hand. David then sees him between earth and sky with his sword drawn over the city.",
+   "quote": "It is enough. Now withdraw your hand.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "halt-first-stand-down-later",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 21:26-27",
+   "account": "David builds the altar and offers, and is answered by fire from the sky. Then Yahweh commands the angel, and he sheathes the sword.",
+   "quote": "Then Yahweh commanded the angel, and he put his sword back into its sheath.",
+   "source": "https://ebible.org/eng-web/1CH21.htm",
+   "checked": "opened"
+  }
+ ],
+ "prepares-what-he-may-not-do": [
+  {
+   "find": "prepare-what-you-may-not-do",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:2-5",
+   "account": "David says that Solomon is young and the house must be very great, so he will prepare. He gathers masons, iron, bronze and cedar before his death.",
+   "quote": "I will therefore make preparation for it.” So David prepared abundantly before his death.",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "prepare-what-you-may-not-do",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:14-19",
+   "account": "He tells Solomon the amounts and the workmen on hand and says that he may add to them. He also commands the princes to help.",
+   "quote": "I have also prepared timber and stone; and you may add to them.",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "prepare-what-you-may-not-do",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 28:20-21",
+   "account": "He ends by pointing to the divisions of priests and Levites, the willing and skilled men, and the captains and people at Solomon’s command.",
+   "quote": "Every willing man who has skill for any kind of service shall be with you in all kinds of work.",
+   "source": "https://ebible.org/eng-web/1CH28.htm",
+   "checked": "opened"
+  }
+ ],
+ "told-in-three-rings": [
+  {
+   "find": "told-in-private-then-in-public",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 22:6-19",
+   "account": "David calls Solomon and charges him to build. He then commands the princes to help his son.",
+   "quote": "David also commanded all the princes of Israel to help Solomon his son",
+   "source": "https://ebible.org/eng-web/1CH22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "told-in-private-then-in-public",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 28:1-10",
+   "account": "He assembles all officers, tells them that Solomon is chosen, charges them to keep the commandments, and turns to Solomon before them.",
+   "quote": "in the sight of all Israel, Yahweh’s assembly, and in the audience of our God",
+   "source": "https://ebible.org/eng-web/1CH28.htm",
+   "checked": "opened"
+  }
+ ],
+ "guards-by-the-need-of-each-gate": [
+  {
+   "find": "guards-set-by-the-post",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 26:16-18",
+   "account": "East has six Levites, north four a day, south four a day, the storehouse two and two. Westward are four at the causeway and two at Parbar, watchman opposite watchman.",
+   "quote": "Eastward were six Levites, northward four a day, southward four a day, and for the storehouse two and two.",
+   "source": "https://ebible.org/eng-web/1CH26.htm",
+   "checked": "opened"
+  }
+ ],
+ "second-named-beside-the-first": [
+  {
+   "find": "next-man-named-in-the-roster",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 27:5-7",
+   "account": "Benaiah has the third month, with his son Ammizabad in his division. Asahel has the fourth, and Zebadiah his son after him.",
+   "quote": "was Asahel the brother of Joab, and Zebadiah his son after him.",
+   "source": "https://ebible.org/eng-web/1CH27.htm",
+   "checked": "opened"
+  }
+ ],
+ "duty-list-and-home-list": [
+  {
+   "find": "two-rosters-one-people",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 27:1-22",
+   "account": "Twelve captains have the twelve months, twenty-four thousand men to each. Then, “furthermore”, a ruler is named for tribe after tribe, Levi and Aaron with one each.",
+   "quote": "Furthermore over the tribes of Israel: of the Reubenites, Eliezer the son of Zichri was the ruler;",
+   "source": "https://ebible.org/eng-web/1CH27.htm",
+   "scholar": "The text does not say how the two kinds of head shared their power. Gad and Asher are not in the second list.",
+   "checked": "opened"
+  }
+ ],
+ "count-that-leaves-nobody-over": [
+  {
+   "find": "workforce-split-by-task",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 23:2-6",
+   "account": "Of thirty-eight thousand Levites, twenty-four thousand oversee the work of the house, six thousand are officers and judges, four thousand keep doors and four thousand praise. Then David divides them by the sons of Levi.",
+   "quote": "David divided them into divisions according to the sons of Levi: Gershon, Kohath, and Merari.",
+   "source": "https://ebible.org/eng-web/1CH23.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-entered-with-what-tells-him-from-the-next": [
+  {
+   "find": "sons-keyed-by-mother-and-place",
+   "work": "1 Chronicles",
+   "place": "1 Chronicles 3:1-9",
+   "account": "Six sons born in Hebron are numbered, each with his mother. Those of Jerusalem follow: four by Bathshua, then nine more with no mother given. The sons of the concubines are mentioned but neither named nor counted.",
+   "quote": "All these were the sons of David, in addition to the sons of the concubines; and Tamar was their sister.",
+   "source": "https://ebible.org/eng-web/1CH03.htm",
+   "checked": "opened"
+  }
+ ]
+}

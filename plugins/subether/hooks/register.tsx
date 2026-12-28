@@ -1,14 +1,14 @@
 // subether: the first prompt's recall seed (the session's start mark too) and the recall pane, guards and the tool log,
-// the agent brief, the hold on open errors and settle, the gauge and window clock and the session-end take; the shift
-// band is to come.
+// the agent brief, the hold on open errors and the notice of those left, the gauge and window clock and the session-end
+// take; the shift band is to come.
 import type { Register } from 'claude-code';
 import { brief } from './brief';
 import { context, pull } from './context';
 import { hint, measure, start, step } from './gauge';
 import { bash, bashFailed, yml, ymlFailed } from './guard';
 import { hold, leave } from './hold';
+import { notice } from './notice';
 import { command, opening, pane } from './pane';
-import { ended, started } from './settle';
 import { take } from './take';
 import { log, prompt } from './toollog';
 
@@ -34,9 +34,6 @@ export const register: Register = (on) => {
   on('prompt.submit', { origin: { kind: 'composer' } }, prompt).catch(async ($, e, next) =>
     next(e),
   );
-  // settle, started on every reason and left running: errors open in an ended session are fixed by it, resumed, or raised;
-  // a matcher of its own, since a second unmatched `session.end` fails the load
-  on('session.end', { reason: /^/u }, ended).catch(async ($, e, next) => next(e));
   // `sandman take` on every reason, under the end bound
   on('session.end', take).catch(async ($, e, next) => next(e));
   // the gauge reading; the five-hour window → window.json
@@ -46,8 +43,8 @@ export const register: Register = (on) => {
   // the recall pane, opened unasked, and `/subether`: a matcher of its own, since a second
   // unmatched `session.start` fails the load and `$` crosses an import only into a function declaration
   on('session.start', { isInteractive: true }, opening);
-  // settle again, for a session killed before its end; matched on every folder, for the same reason
-  on('session.start', { cwd: /^/u }, started).catch(async ($, e, next) => next(e));
+  // the notice, to the person at a terminal, which a headless run has none of; a matcher of its own, for the same reason
+  on('session.start', { surface: 'terminal' }, notice);
   // chunk 8 · /shift /trail and the shift row's timer join `start`; perpetual, which registered those names,
   // is uninstalled (2026-11-06), so subether may take them
   // every tool call → the day's tool log. First of the `tool.call` hooks, so outermost (hooks within one module run

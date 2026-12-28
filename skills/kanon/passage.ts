@@ -1,13 +1,13 @@
-// run(argv, io): the way from a source in docs/sources.json down to its text. It fetches the text once, keeps it as
+// run(argv, io): the way from a source in docs/texts down to its text. It fetches the text once, keeps it as
 // plain text in the cache, whole or not at all, and prints the lines around the quote. The cache holds one file for each
-// address in sources.json at most. Resolves 0, or 1 with one line on stderr that says what failed.
+// address in docs/texts at most. Resolves 0, or 1 with one line on stderr that says what failed.
 import { type Infer, list, optional, parse, record, string } from 'verax';
 import { loose } from '#loose';
 import { plainOf } from './plain';
 import { type Marked, mark } from './quote';
 
 /**
-what a run reads of its process: `corpus` the path of sources.json, the environment (XDG_CACHE_HOME or HOME the cache),
+what a run reads of its process: `corpus` the directory of the texts' files, the environment (XDG_CACHE_HOME or HOME the cache),
 where its two streams go, and what one text may take in bytes and milliseconds
 */
 type Io = {
@@ -179,8 +179,12 @@ const passage = async (source: Source, around: number, io: Io): Promise<string> 
 the source asked for, and the address of its text, or the first of them
 */
 const sourceOf = async (find: string, place: string, io: Io): Promise<[Source, string]> => {
-  const corpus = parse(await Bun.file(io.corpus).json(), corpusShape);
-  const source = pick(Object.values(corpus).flat(), find, place);
+  const glob = new Bun.Glob('**/*.json');
+  const paths = glob.scan({ absolute: true, cwd: io.corpus });
+  const sources = await Array.fromAsync(paths, async (path) =>
+    Object.values(parse(await Bun.file(path).json(), corpusShape)).flat(),
+  );
+  const source = pick(sources.flat(), find, place);
   const [first] = source.checked === 'recalled' ? [] : textsOf(source);
   if (first === undefined) {
     throw new Error(`${find} was only read about, not read: it has no text to open`);

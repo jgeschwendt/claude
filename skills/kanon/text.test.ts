@@ -89,9 +89,9 @@ const source = (find: string, address: string, quote?: string): Record<string, u
   source: address,
   work: 'A Work',
 });
-const corpus = `${root}/sources.json`;
+const corpus = `${root}/texts`;
 await Bun.write(
-  corpus,
+  `${corpus}/long-work/one.json`,
   JSON.stringify({
     one: [
       {
@@ -108,6 +108,11 @@ await Bun.write(
       source('long', 'https://far.test/long', 'more a word'),
       source('pair', 'https://far.test/one ; https://far.test/two (the second)', 'The words'),
     ],
+  }),
+);
+await Bun.write(
+  `${corpus}/searched.json`,
+  JSON.stringify({
     two: [
       source('big', 'https://far.test/big', 'x'),
       source('greek', 'https://far.test/greek', 'x'),

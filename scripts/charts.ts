@@ -4,7 +4,7 @@
 // in register.tsx (event, matcher, function, file, catch shape), every atom in types/index.d.ts, every read and write a
 // listed atom, every function exported by its file; call.json a well-formed state machine, its owners a fixed set and
 // each write one of its hook's effects; line-walk's page's ladder tables, cell for cell, SKILL.md's; kanōn's
-// kanon.json and sources.json, their ids and sources unique, every id they or its page point at there, each question with a core and its families, the two files' counts and works alike. Regexes over the source text; each mismatch is one line, exit 1.
+// kanon.json and texts/, each source in its own text's file, their ids and sources unique, every id they or its page point at there, each question with a core and its families, the counts and works of both alike. Regexes over the source text; each mismatch is one line, exit 1.
 import {
   boolean,
   enums,
@@ -257,7 +257,9 @@ const siteErrors =
 /**
 kanōn's corpus: every id, old ones too, is an address on its page (`#id`), so they are one set with the ids the page itself
 has; a core's `not` ends on the id of the structure to use instead; a structure's `works` are its sources' titles, each
-spelt one way in the whole file, and `sources` their count; text.ts asks for a source by its find and place, one in the whole file.
+spelt one way in every file, and `sources` their count; text.ts asks for a source by its find and place, one in all the files.
+`texts` lists each file of texts/ but searched.json with its work, and where a work has several the `part` its places begin
+with; a source stands in its work's file, or in searched.json where its work has none.
 A family too big to read is split: its parts name it in `under`, one level deep, and hold what it held
 */
 const coreShape = loose('core', { not: string(), problem: string() });
@@ -278,10 +280,16 @@ const familyShape = loose('family', {
   under: optional(string()),
 });
 const questionShape = loose('question', { covers: string(), id: string(), question: string() });
+const textShape = loose('text', {
+  file: string(),
+  part: optional(string()),
+  work: string(),
+});
 const kanonShape = loose('kanon.json', {
   families: list(familyShape),
   questions: list(questionShape),
   structures: list(structureShape),
+  texts: list(textShape),
 });
 const sourceShape = loose('source', {
   account: string(),
@@ -297,7 +305,33 @@ const FEWEST_FAMILIES = 4;
 const MOST_FAMILIES = 10;
 const MOST_IN_FAMILY = 16;
 const kanon = parse(await Bun.file(`${KANON}/kanon.json`).json(), kanonShape);
-const sourcesOf = parse(await Bun.file(`${KANON}/sources.json`).json(), record(list(sourceShape)));
+const textGlob = new Bun.Glob('**/*.json');
+const textPaths = await Array.fromAsync(textGlob.scan(`${KANON}/texts`));
+const heldIn = await Promise.all(
+  textPaths
+    .toSorted((one, other) => one.localeCompare(other))
+    .map(async (path) => {
+      const held = parse(
+        await Bun.file(`${KANON}/texts/${path}`).json(),
+        record(list(sourceShape)),
+      );
+      const file = path.replace(/\.json$/u, '');
+      return Object.entries(held).flatMap(([id, own]) =>
+        own.map((source) => ({ file, id, source })),
+      );
+    }),
+);
+const placed = heldIn.flat();
+const sourcesOf = Map.groupBy(placed, ({ id }) => id);
+/**
+the file a source stands in: its part's, else its work's, else the one for works that have none
+*/
+const fileOf = ({ place, work }: { place: string; work: string }): string => {
+  const own = kanon.texts.filter((text) => text.work === work);
+  const inPart = own.find(({ part }) => part !== undefined && place.startsWith(part));
+  return (inPart ?? own.find(({ part }) => part === undefined))?.file ?? 'searched';
+};
+const textFiles = new Set(['searched', ...kanon.texts.map(({ file }) => file)]);
 const kanonPage = await Bun.file(`${KANON}/index.html`).text();
 /**
 each text that is in `texts` more than once
@@ -327,7 +361,7 @@ const addresses = [
   ...kanon.structures.flatMap(({ id, was = [] }) => [id, ...was]),
   ...inPage('id="'),
 ];
-const allSources = Object.values(sourcesOf).flat();
+const allSources = placed.map(({ source }) => source);
 const titles = [...new Set(allSources.map(({ work }) => work))];
 /**
 a title without case, accents, signs or a leading `the`, by which two spellings of it meet
@@ -376,8 +410,8 @@ const kanonErrors = [
   }),
   ...kanon.structures.flatMap(({ alsoIn = [], core, family, id, sources: count, works }) => {
     const instead = /[a-z0-9-]+(?=\.?$)/u.exec(core?.not ?? '')?.[0] ?? '';
-    const own = sourcesOf[id] ?? [];
-    const ownWorks = new Set(own.map(({ work }) => work));
+    const own = sourcesOf.get(id) ?? [];
+    const ownWorks = new Set(own.map(({ source }) => source.work));
     return [
       ...[family, ...alsoIn]
         .filter((each) => !familyIds.has(each))
@@ -390,15 +424,25 @@ const kanonErrors = [
         : [`${id}: core.not ends on no structure's id: ${instead}`]),
       ...(own.length === count && count > 0
         ? []
-        : [`${id}: ${count} sources counted, ${own.length} in sources.json`]),
+        : [`${id}: ${count} sources counted, ${own.length} in texts/`]),
       ...(ownWorks.symmetricDifference(new Set(works)).size === 0
         ? []
         : [`${id}: its works are not its sources' works`]),
     ];
   }),
-  ...Object.keys(sourcesOf)
+  ...sourcesOf
+    .keys()
     .filter((id) => kanon.structures.every((structure) => structure.id !== id))
-    .map((id) => `sources.json has ${id}, kanon.json does not`),
+    .map((id) => `texts/ has ${id}, kanon.json does not`),
+  ...repeated(kanon.texts.map(({ file }) => file)).map((file) => `text ${file} is listed twice`),
+  ...[
+    ...textFiles.symmetricDifference(
+      new Set(textPaths.map((path) => path.replace(/\.json$/u, ''))),
+    ),
+  ].map((file) => `texts/${file}.json is only there or only listed`),
+  ...placed
+    .filter(({ file, source }) => file !== fileOf(source))
+    .map(({ file, source }) => `source ${source.find} is in ${file}, not ${fileOf(source)}`),
   ...repeated(allSources.map(({ find, place }) => `${find} at ${place}`)).map(
     (each) => `source ${each} repeats`,
   ),

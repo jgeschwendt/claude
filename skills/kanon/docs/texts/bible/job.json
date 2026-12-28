@@ -1,0 +1,2860 @@
+{
+ "own-fault-first": [
+  {
+   "find": "own-words-come-true-on-him",
+   "work": "Job",
+   "place": "Job 11:5-6",
+   "account": "Zophar wishes that God would speak and open his lips against Job, and show him the secrets of wisdom.",
+   "quote": "But oh that God would speak, and open his lips against you",
+   "source": "https://ebible.org/eng-web/JOB11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "own-words-come-true-on-him",
+   "work": "Job",
+   "place": "Job 22:29-30",
+   "account": "Eliphaz promises Job that, if he returns, even one who is not innocent will be delivered through the cleanness of his hands.",
+   "quote": "He will even deliver him who is not innocent. Yes, he will be delivered through the cleanness of your hands.",
+   "source": "https://ebible.org/eng-web/JOB22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "own-words-come-true-on-him",
+   "work": "Job",
+   "place": "Job 42:7-9",
+   "account": "God has spoken, and his wrath is against Eliphaz and the two others. They are spared when Job prays for them.",
+   "quote": "for I will accept him, that I not deal with you according to your folly",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "That this answers 11:5 and 22:30 is a reader's inference; the text does not point back.",
+   "checked": "opened"
+  }
+ ],
+ "tester-on-a-leash": [
+  {
+   "find": "tester-on-a-leash",
+   "work": "Job",
+   "place": "Job 1:12; 2:4-7",
+   "account": "A challenger claims that good conduct is only bought. He is let loose on what the man owns but not on the man. When that fails he says the test was too mild, and the line is moved once: his body, not his life. The challenger never sets his own limit, and the owner of the matter does.",
+   "quote": "Behold, he is in your hand. Only spare his life.",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "three-rounds-run-dry": [
+  {
+   "find": "three-rounds-run-dry",
+   "work": "Job",
+   "place": "Job 3-31; third round at 22-27; then 32:1-10 and 42:7-9",
+   "account": "Three friends speak in fixed turn and Job answers each. Two rounds run full. In the third, Bildad has six verses and Zophar does not speak. A younger man then speaks; he had waited because they were older, and is angry that they condemned Job without an answer. At last God speaks, and finds against the three friends, who had agreed with each other, and for Job.",
+   "quote": "So these three men ceased to answer Job, because he was righteous in his own eyes.",
+   "source": "https://ebible.org/eng-web/JOB32.htm",
+   "scholar": "Many hold that the third round was damaged in copying and move lines to give Zophar a speech; others read the collapse as meant, a sign that the friends have nothing new to say. Elihu's part is often thought a later addition.",
+   "checked": "opened"
+  }
+ ],
+ "drowned-in-true-facts": [
+  {
+   "find": "whom-did-that-help",
+   "work": "Job",
+   "place": "Job 26:2-4",
+   "account": "Bildad has said that God is great and man a worm. Job asks how that has helped one without power, whom he was speaking to, and whose spirit came out of him. Then he praises God's power himself.",
+   "quote": "To whom have you uttered words? Whose spirit came out of you?",
+   "source": "https://ebible.org/eng-web/JOB26.htm",
+   "checked": "opened"
+  }
+ ],
+ "guard-heavier-than-the-harm": [
+  {
+   "find": "siege-against-a-tent",
+   "work": "Job",
+   "place": "Job 13:25",
+   "account": "Job asks God whether he will harass a driven leaf and pursue dry stubble.",
+   "quote": "Will you harass a driven leaf? Will you pursue the dry stubble?",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "siege-against-a-tent",
+   "work": "Job",
+   "place": "Job 19:11-12",
+   "account": "Job says that God's troops come on together, build a siege ramp against him and camp round his tent.",
+   "quote": "His troops come on together, build a siege ramp against me, and encamp around my tent.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "scholar": "That an army against a tent is meant as out of measure is a reader's inference; Job does not say it.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "the-phrase-that-fits-every-line": [
+  {
+   "find": "proof-that-convicts-everyone",
+   "work": "Job",
+   "place": "Job 4:17-21",
+   "account": "The voice Eliphaz heard asks whether a man can be purer than his Maker. God charges even his angels with error; how much more those who live in houses of clay.",
+   "quote": "Behold, he puts no trust in his servants. He charges his angels with error.",
+   "source": "https://ebible.org/eng-web/JOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "proof-that-convicts-everyone",
+   "work": "Job",
+   "place": "Job 15:14-16",
+   "account": "Eliphaz says it again as his own: God puts no trust in his holy ones and the heavens are not clean in his sight, so how much less a man who drinks iniquity like water.",
+   "quote": "Behold, he puts no trust in his holy ones. Yes, the heavens are not clean in his sight",
+   "source": "https://ebible.org/eng-web/JOB15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "proof-that-convicts-everyone",
+   "work": "Job",
+   "place": "Job 25:4-6",
+   "account": "Bildad's last speech is only this: the moon has no brightness and the stars are not pure before God, how much less man, who is a worm.",
+   "quote": "How then can man be just with God? Or how can he who is born of a woman be clean?",
+   "source": "https://ebible.org/eng-web/JOB25.htm",
+   "checked": "opened"
+  }
+ ],
+ "find-the-point-at-issue": [
+  {
+   "find": "judge-gains-nothing",
+   "work": "Job",
+   "place": "Job 22:2-5",
+   "account": "Eliphaz asks what God gains if Job is righteous, and whether it is for his piety that God reproves him. Then he asks: is not your wickedness great?",
+   "quote": "Is it any pleasure to the Almighty that you are righteous?",
+   "source": "https://ebible.org/eng-web/JOB22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-gains-nothing",
+   "work": "Job",
+   "place": "Job 35:5-8",
+   "account": "Elihu says that Job's sins do nothing to God and his righteousness gives him nothing. They hurt or help only other people.",
+   "quote": "Your wickedness may hurt a man as you are, and your righteousness may profit a son of man.",
+   "source": "https://ebible.org/eng-web/JOB35.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-gains-nothing",
+   "work": "Job",
+   "place": "Job 7:20",
+   "account": "Job asks: if I have sinned, what do I do to you? Why am I set up as your mark?",
+   "quote": "If I have sinned, what do I do to you, you watcher of men?",
+   "source": "https://ebible.org/eng-web/JOB07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-gains-nothing",
+   "work": "Job",
+   "place": "Job 41:11",
+   "account": "Yahweh asks who has first given to him, that he should repay, since everything is his.",
+   "quote": "Who has first given to me, that I should repay him?",
+   "source": "https://ebible.org/eng-web/JOB41.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-in-both-mouths",
+   "work": "Job",
+   "place": "Job 5:8-9",
+   "account": "Eliphaz says that God does marvelous things without number, as a reason to commit one's cause to him.",
+   "quote": "who does great things that can’t be fathomed, marvelous things without number",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-in-both-mouths",
+   "work": "Job",
+   "place": "Job 9:10-11",
+   "account": "Job says the same of God, and goes on: he goes by me and I do not see him.",
+   "quote": "He does great things past finding out; yes, marvelous things without number.",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-in-both-mouths",
+   "work": "Job",
+   "place": "Job 21:16",
+   "account": "Job says that the counsel of the wicked is far from him, while telling how well they live.",
+   "quote": "The counsel of the wicked is far from me.",
+   "source": "https://ebible.org/eng-web/JOB21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-in-both-mouths",
+   "work": "Job",
+   "place": "Job 22:18",
+   "account": "Eliphaz says the same words when he tells how the wicked were snatched away.",
+   "quote": "but the counsel of the wicked is far from me.",
+   "source": "https://ebible.org/eng-web/JOB22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-in-both-mouths",
+   "work": "Job",
+   "place": "Job 20:20-29",
+   "account": "Zophar tells how the wicked man is struck while he eats, and closes: this is his portion from God.",
+   "quote": "This is the portion of a wicked man from God, the heritage appointed to him by God.",
+   "source": "https://ebible.org/eng-web/JOB20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-in-both-mouths",
+   "work": "Job",
+   "place": "Job 27:13-23",
+   "account": "Job opens his own account of the wicked man's end with almost the same line: sword for his children, a storm that carries him off by night.",
+   "quote": "This is the portion of a wicked man with God, the heritage of oppressors, which they receive from the Almighty.",
+   "source": "https://ebible.org/eng-web/JOB27.htm",
+   "scholar": "Some scholars give these verses to Zophar, whose third turn is missing (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "objections-first-each-answered": [
+  {
+   "find": "condemned-without-an-answer",
+   "work": "Job",
+   "place": "Job 32:3-5",
+   "account": "Elihu is angry with the three friends because they had found no answer and yet had condemned Job.",
+   "quote": "because they had found no answer, and yet had condemned Job.",
+   "source": "https://ebible.org/eng-web/JOB32.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "condemned-without-an-answer",
+   "work": "Job",
+   "place": "Job 32:12-16",
+   "account": "Elihu says that none of them convinced Job. They should beware of saying that God may refute him, not man. They stand amazed and have no word.",
+   "quote": "Beware lest you say, ‘We have found wisdom. God may refute him, not man;’",
+   "source": "https://ebible.org/eng-web/JOB32.htm",
+   "checked": "opened"
+  }
+ ],
+ "votive-tablets": [
+  {
+   "find": "how-often-is-it",
+   "work": "Job",
+   "place": "Job 21:7-18",
+   "account": "Job asks why the wicked live, grow old and mighty, with safe houses, breeding cattle and dancing children, though they tell God to depart. He asks how often their lamp is put out.",
+   "quote": "How often is it that the lamp of the wicked is put out, that their calamity comes on them",
+   "source": "https://ebible.org/eng-web/JOB21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "how-often-is-it",
+   "work": "Job",
+   "place": "Job 21:27-34",
+   "account": "Job knows what they are thinking: where is the prince's house now? He asks whether they have not asked travellers. No one repays such a man to his face, and he is buried with honour and a guard on the tomb. Their comfort is falsehood.",
+   "quote": "Haven’t you asked wayfaring men? Don’t you know their evidences",
+   "source": "https://ebible.org/eng-web/JOB21.htm",
+   "scholar": "Verse 30 in this translation can sound as if the travellers agree with the friends; verses 31-33 tell the opposite.",
+   "checked": "opened"
+  }
+ ],
+ "say-what-would-break-it": [
+  {
+   "find": "stands-until-disproved",
+   "work": "Job",
+   "place": "Job 24:25",
+   "account": "Job ends: if it is not so now, who will prove him a liar and make his speech worth nothing?",
+   "quote": "If it isn’t so now, who will prove me a liar, and make my speech worth nothing?",
+   "source": "https://ebible.org/eng-web/JOB24.htm",
+   "checked": "opened"
+  }
+ ],
+ "juniors-speak-first": [
+  {
+   "find": "youngest-speaks-last",
+   "work": "Job",
+   "place": "Job 32:4-12",
+   "account": "Elihu waited because they were older, and thought that days should speak. Seeing that they have no answer, he says it is not the aged who understand justice but the spirit in man, and tells them to listen.",
+   "quote": "I said, ‘Days should speak, and multitude of years should teach wisdom.’",
+   "source": "https://ebible.org/eng-web/JOB32.htm",
+   "checked": "opened"
+  }
+ ],
+ "fasts-that-climb-and-stop": [
+  {
+   "find": "warned-by-louder-steps",
+   "work": "Job",
+   "place": "Job 33:14-30",
+   "account": "Elihu says God speaks in dreams to turn a man from his purpose, though man pays no attention. He is chastened with pain until he is near the pit. If an angel, an interpreter, shows him what is right, he is ransomed and restored, and sings before men that he sinned and was redeemed.",
+   "quote": "that he may withdraw man from his purpose, and hide pride from man.",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "scholar": "That each step comes because the one before failed is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "sword-told-to-strike-its-bringer": [
+  {
+   "find": "caught-by-his-own-means",
+   "work": "Job",
+   "place": "Job 18:7-10",
+   "account": "Bildad says that the wicked man's own counsel throws him down and his own feet cast him into a net.",
+   "quote": "For he is cast into a net by his own feet, and he wanders into its mesh.",
+   "source": "https://ebible.org/eng-web/JOB18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "caught-by-his-own-means",
+   "work": "Job",
+   "place": "Job 20:12-19",
+   "account": "Zophar says wickedness is sweet in the mouth, but the food turns to venom inside. He has swallowed riches and will vomit them up, because he oppressed the poor and took a house by force.",
+   "quote": "He has swallowed down riches, and he will vomit them up again. God will cast them out of his belly.",
+   "source": "https://ebible.org/eng-web/JOB20.htm",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "caught-by-his-own-means",
+   "work": "Job",
+   "place": "Job 5:12-14",
+   "account": "Eliphaz says that God takes the wise in their own craftiness, so that their plans come to nothing.",
+   "quote": "He takes the wise in their own craftiness; the counsel of the cunning is carried headlong.",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "excuse-is-built-in": [
+  {
+   "find": "unanswered-because-badly-asked",
+   "work": "Job",
+   "place": "Job 35:9-14",
+   "account": "Elihu says the oppressed cry out, but none asks where God his Maker is, so no one answers, because of the pride of evil men. God will not hear an empty cry. How much less Job, whose cause is before him and who must wait.",
+   "quote": "Surely God will not hear an empty cry, neither will the Almighty regard it.",
+   "source": "https://ebible.org/eng-web/JOB35.htm",
+   "checked": "opened"
+  }
+ ],
+ "rank-does-not-carry-over": [
+  {
+   "find": "all-ranks-level-at-the-end",
+   "work": "Job",
+   "place": "Job 3:13-19",
+   "account": "Job says that in death he would rest with kings and princes. There prisoners do not hear the taskmaster, small and great are together, and the servant is free from his master.",
+   "quote": "The small and the great are there. The servant is free from his master.",
+   "source": "https://ebible.org/eng-web/JOB03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "all-ranks-level-at-the-end",
+   "work": "Job",
+   "place": "Job 21:23-26",
+   "account": "Job sets one man who dies at ease beside another who dies in bitterness and never tasted good. They lie down alike in the dust.",
+   "quote": "They lie down alike in the dust. The worm covers them.",
+   "source": "https://ebible.org/eng-web/JOB21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-maker-so-no-rank",
+   "work": "Job",
+   "place": "Job 31:15",
+   "account": "In his oath Job names despising the cause of his servants when they contended with him. He gives two reasons against it: God will call him to answer, and the one who made him in the womb made them.",
+   "quote": "Didn’t he who made me in the womb make him?",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-maker-so-no-rank",
+   "work": "Job",
+   "place": "Job 34:19-20",
+   "account": "Elihu says that God does not respect princes or favour the rich over the poor, since all are the work of his hands. They die in a moment, the mighty too.",
+   "quote": "nor respect the rich more than the poor, for they all are the work of his hands.",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "checked": "opened"
+  }
+ ],
+ "test-the-scheme-with-what-it-left-out": [
+  {
+   "find": "same-blow-for-both",
+   "work": "Job",
+   "place": "Job 12:4-6",
+   "account": "Job says that the just and blameless man is a joke, while the tents of robbers prosper and those who provoke God are secure.",
+   "quote": "The tents of robbers prosper. Those who provoke God are secure",
+   "source": "https://ebible.org/eng-web/JOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "power-ends-at-the-post": [
+  {
+   "find": "this-far-and-no-further",
+   "work": "Job",
+   "place": "Job 38:8-11",
+   "account": "Yahweh asks who shut up the sea with doors when it broke out of the womb. He set its bound with bars and doors and told it that it may come so far, and its proud waves stop there.",
+   "quote": "You may come here, but no further. Your proud waves shall be stopped here",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "this-far-and-no-further",
+   "work": "Job",
+   "place": "Job 26:10",
+   "account": "Job says God has drawn a boundary on the waters, to the edge of light and darkness.",
+   "quote": "He has described a boundary on the surface of the waters, and to the confines of light and darkness.",
+   "source": "https://ebible.org/eng-web/JOB26.htm",
+   "checked": "opened"
+  }
+ ],
+ "speaker-released-in-words": [
+  {
+   "find": "said-to-be-ended",
+   "work": "Job",
+   "place": "Job 31:40",
+   "account": "After the last oath the text says the words of Job are ended.",
+   "quote": "The words of Job are ended.",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "said-to-be-ended",
+   "work": "Job",
+   "place": "Job 40:3-5",
+   "account": "When Yahweh demands an answer Job speaks again, only to say he will not go on.",
+   "quote": "I lay my hand on my mouth.",
+   "source": "https://ebible.org/eng-web/JOB40.htm",
+   "checked": "opened"
+  }
+ ],
+ "gap-in-the-record-admitted": [
+  {
+   "find": "only-the-outskirts",
+   "work": "Job",
+   "place": "Job 26:5-14",
+   "account": "Job tells how God hangs the earth on nothing, binds water in clouds, stirs up the sea and strikes through Rahab. Then he says that these are only the outskirts of his ways, and we hear but a whisper.",
+   "quote": "Behold, these are but the outskirts of his ways. How small a whisper do we hear of him!",
+   "source": "https://ebible.org/eng-web/JOB26.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-phrase-ends-the-debate": [
+  {
+   "find": "closed-with-a-seal-line",
+   "work": "Job",
+   "place": "Job 5:27",
+   "account": "Eliphaz closes: they have researched it, it is so.",
+   "quote": "Behold, we have researched it. It is so.",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closed-with-a-seal-line",
+   "work": "Job",
+   "place": "Job 18:21",
+   "account": "Bildad closes: such are the dwellings of the unrighteous.",
+   "quote": "This is the place of him who doesn’t know God.",
+   "source": "https://ebible.org/eng-web/JOB18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closed-with-a-seal-line",
+   "work": "Job",
+   "place": "Job 20:29",
+   "account": "Zophar closes: this is the portion of a wicked man from God.",
+   "quote": "This is the portion of a wicked man from God, the heritage appointed to him by God.",
+   "source": "https://ebible.org/eng-web/JOB20.htm",
+   "checked": "opened"
+  }
+ ],
+ "pardon-as-you-pardon": [
+  {
+   "find": "answer-downward-as-you-want-from-above",
+   "work": "Job",
+   "place": "Job 31:13-15",
+   "account": "Job swears that he did not despise the cause of his male or female servant when they contended with him. If he had, what would he answer when God rises up? He who made Job in the womb made them too.",
+   "quote": "what then will I do when God rises up? When he visits, what will I answer him?",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-admission-joined-to-the-charge": [
+  {
+   "find": "no-hearing-needed",
+   "work": "Job",
+   "place": "Job 34:21-28",
+   "account": "Elihu says God's eyes are on all a man's goings and no darkness hides him. He need not consider a man further, that he should come before him in judgment. He overturns the mighty in the night, for he heard the cry of the poor.",
+   "quote": "For he doesn’t need to consider a man further, that he should go before God in judgment.",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "checked": "opened"
+  }
+ ],
+ "different-roles-need-different-natures": [
+  {
+   "find": "one-gift-withheld-another-given",
+   "work": "Job",
+   "place": "Job 39:19-25",
+   "account": "The horse next to her has might and no fear. He laughs at the sword and goes out to meet the armed men.",
+   "quote": "He mocks at fear, and is not dismayed, neither does he turn back from the sword.",
+   "source": "https://ebible.org/eng-web/JOB39.htm",
+   "checked": "opened"
+  }
+ ],
+ "judge-out-of-range": [
+  {
+   "find": "answered-with-questions",
+   "work": "Job",
+   "place": "Job 38:2-39:30",
+   "account": "Yahweh asks who darkens counsel without knowledge and says he will question Job. He goes from the earth's foundations to sea, dawn, deep, light, snow, rain and stars, and then to lion, raven, goats, donkey, ox, ostrich, horse, hawk and eagle. He names no sin of Job's and gives no reason for what befell him.",
+   "quote": "Where were you when I laid the foundations of the earth? Declare, if you have understanding.",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "answered-with-questions",
+   "work": "Job",
+   "place": "Job 15:7-8",
+   "account": "Eliphaz had used the same kind of question: was Job the first man born, had he heard God's secret counsel?",
+   "quote": "Are you the first man who was born? Or were you brought out before the hills?",
+   "source": "https://ebible.org/eng-web/JOB15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "answered-with-questions",
+   "work": "Job",
+   "place": "Job 37:14-20",
+   "account": "Elihu, just before Yahweh speaks, tells Job to stand still. He asks whether he knows how God controls the clouds, and whether he can spread out the sky with him. He tells him to teach them what to say to God.",
+   "quote": "Do you know how God controls them, and causes the lightning of his cloud to shine?",
+   "source": "https://ebible.org/eng-web/JOB37.htm",
+   "checked": "opened"
+  }
+ ],
+ "delay-is-not-change": [
+  {
+   "find": "delay-taken-for-leave",
+   "work": "Job",
+   "place": "Job 35:14-16",
+   "account": "Elihu says that the cause is before God and Job must wait. Because God has not visited in his anger, Job opens his mouth with empty talk.",
+   "quote": "because he has not visited in his anger, neither does he greatly regard arrogance",
+   "source": "https://ebible.org/eng-web/JOB35.htm",
+   "checked": "opened"
+  }
+ ],
+ "sponsor-takes-the-boast": [
+  {
+   "find": "vouches-for-himself-first",
+   "work": "Job",
+   "place": "Job 33:1-4",
+   "account": "Elihu asks Job to listen and says that his words come from an upright heart and will be sincere, and that God's Spirit made him.",
+   "quote": "My words will utter the uprightness of my heart. That which my lips know they will speak sincerely.",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "vouches-for-himself-first",
+   "work": "Job",
+   "place": "Job 36:2-4",
+   "account": "Elihu says that he still has something to say on God's behalf, that his words are not false, and that one perfect in knowledge is with Job.",
+   "quote": "For truly my words are not false. One who is perfect in knowledge is with you.",
+   "source": "https://ebible.org/eng-web/JOB36.htm",
+   "scholar": "That he means himself is the common reading (from memory, not checked); the text does not name him, and at 37:16 Elihu calls God \"perfect in knowledge\".",
+   "checked": "opened"
+  }
+ ],
+ "number-that-is-not-a-count": [
+  {
+   "find": "six-yes-seven",
+   "work": "Job",
+   "place": "Job 5:19-22",
+   "account": "Eliphaz promises that God will deliver Job in six troubles, and in seven no evil will touch him. He then lists some: famine, war, the tongue, destruction, wild animals.",
+   "quote": "He will deliver you in six troubles; yes, in seven no evil will touch you.",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "six-yes-seven",
+   "work": "Job",
+   "place": "Job 33:14",
+   "account": "Elihu says God speaks once, yes twice, though man pays no attention.",
+   "quote": "For God speaks once, yes twice, though man pays no attention.",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "six-yes-seven",
+   "work": "Job",
+   "place": "Job 33:29-30",
+   "account": "Elihu closes: God does all this twice, yes three times, with a man, to bring him back from the pit.",
+   "quote": "Behold, God does all these things, twice, yes three times, with a man",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-denial-per-fault": [
+  {
+   "find": "oath-item-by-item",
+   "work": "Job",
+   "place": "Job 31:5-40",
+   "account": "Job goes through falsehood, adultery, wronging servants, neglect of the poor, trust in gold, worship of sun and moon, joy at an enemy's fall, hidden sin and stolen land. For some he names a penalty: another eats his crop, his arm breaks, briers grow for wheat.",
+   "quote": "then let my shoulder fall from the shoulder blade, and my arm be broken from the bone.",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  }
+ ],
+ "ends-in-sight-of-the-next": [
+  {
+   "find": "talk-of-storm-then-the-storm",
+   "work": "Job",
+   "place": "Job 37:2-23",
+   "account": "Elihu bids them hear the noise of God's voice in the thunder, tells Job to stand still and consider, and says we cannot reach the Almighty.",
+   "quote": "Hear, oh, hear the noise of his voice, the sound that goes out of his mouth.",
+   "source": "https://ebible.org/eng-web/JOB37.htm",
+   "scholar": "That Elihu's storm is the one Yahweh speaks from is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "talk-of-storm-then-the-storm",
+   "work": "Job",
+   "place": "Job 38:1",
+   "account": "Then Yahweh answers Job out of the whirlwind. Elihu is not mentioned.",
+   "quote": "Then Yahweh answered Job out of the whirlwind",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-thing-harms-one-and-helps-the-other": [
+  {
+   "find": "one-fence-two-readings",
+   "work": "Job",
+   "place": "Job 1:10",
+   "account": "Satan asks Yahweh whether Job fears him for nothing, and whether he has not made a hedge round Job, his house and all he has. Yahweh then puts all that Job has in Satan's power.",
+   "quote": "Haven’t you made a hedge around him, and around his house, and around all that he has, on every side?",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "one-fence-two-readings",
+   "work": "Job",
+   "place": "Job 3:23",
+   "account": "Job, after his losses, asks why light is given to a man whom God has hedged in.",
+   "quote": "Why is light given to a man whose way is hidden, whom God has hedged in?",
+   "source": "https://ebible.org/eng-web/JOB03.htm",
+   "scholar": "That the two verses answer each other is a reader's inference; Job has not heard Satan's words.",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "one-fence-two-readings",
+   "work": "Job",
+   "place": "Job 19:8",
+   "account": "Job says that God has walled up his way so that he cannot pass.",
+   "quote": "He has walled up my way so that I can’t pass, and has set darkness in my paths.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "test-that-names-no-end": [
+  {
+   "find": "failed-claim-asks-harder-test",
+   "work": "Job",
+   "place": "Job 2:3-6",
+   "account": "Yahweh says Job still holds to his integrity although he was ruined without cause. Satan answers \"skin for skin\": a man gives all he has for his life, so the body must be touched. Yahweh gives leave, with his life spared.",
+   "quote": "He still maintains his integrity, although you incited me against him, to ruin him without cause.",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "margin-before-the-line": [
+  {
+   "find": "rule-set-at-the-eye",
+   "work": "Job",
+   "place": "Job 31:1-4",
+   "account": "Job says that he made a covenant with his eyes, so how should he look lustfully at a young woman? God sees his ways and counts his steps.",
+   "quote": "I made a covenant with my eyes; how then should I look lustfully at a young woman?",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-set-at-the-eye",
+   "work": "Job",
+   "place": "Job 31:7-8",
+   "account": "Job swears about the same line: that his heart has not walked after his eyes and nothing has stuck to his hands. If it has, let another eat what he sows.",
+   "quote": "if my heart walked after my eyes, if any defilement has stuck to my hands",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-line-in-new-company": [
+  {
+   "find": "question-as-refrain",
+   "work": "Job",
+   "place": "Job 28:12-23",
+   "account": "\"Where will wisdom be found?\" follows the account of mining. After the price list the question comes again, \"Where then does wisdom come from?\" Then the text says that God understands its way.",
+   "quote": "Where then does wisdom come from? Where is the place of understanding?",
+   "source": "https://ebible.org/eng-web/JOB28.htm",
+   "checked": "opened"
+  }
+ ],
+ "original-that-no-one-can-show": [
+  {
+   "find": "message-from-a-source-unseen",
+   "work": "Job",
+   "place": "Job 4:12-5:1",
+   "account": "Eliphaz says a word was brought to him secretly, in night visions. A spirit stood still, but he could not discern its appearance. A voice asked whether a mortal can be more just than God. He then asks Job who will answer if he calls.",
+   "quote": "It stood still, but I couldn’t discern its appearance. A form was before my eyes.",
+   "source": "https://ebible.org/eng-web/JOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "guest-protected-by-public-order": [
+  {
+   "find": "silent-for-fear-of-the-crowd",
+   "work": "Job",
+   "place": "Job 31:33-37",
+   "account": "Among the things he swears he has not done, Job names covering his transgressions because he feared the great multitude and the contempt of families, so that he kept silence and stayed indoors. He breaks off, without naming a penalty, to wish for one who would hear him, and asks for the charge in writing.",
+   "quote": "because I feared the great multitude, and the contempt of families terrified me, so that I kept silence",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  }
+ ],
+ "soft-wears-down-hard": [
+  {
+   "find": "worn-down-little-by-little",
+   "work": "Job",
+   "place": "Job 14:18-22",
+   "account": "Job says that waters wear the stones and torrents wash away the soil, and so God destroys the hope of man. Man is sent away and does not know how his sons fare.",
+   "quote": "The waters wear the stones. The torrents of it wash away the dust of the earth. So you destroy the hope of man.",
+   "source": "https://ebible.org/eng-web/JOB14.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "rule-bent-in-the-quoting": [
+  {
+   "find": "quote-then-answer",
+   "work": "Job",
+   "place": "Job 22:13-14",
+   "account": "Eliphaz says that Job asks what God can know through thick darkness. In the speech before, Job had asked whether anyone can teach God knowledge.",
+   "quote": "You say, ‘What does God know? Can he judge through the thick darkness?",
+   "source": "https://ebible.org/eng-web/JOB22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "quote-then-answer",
+   "work": "Job",
+   "place": "Job 33:8-12",
+   "account": "Elihu says he heard Job claim to be clean while God counts him an enemy and puts his feet in the stocks. Then he says: in this you are not just.",
+   "quote": "Surely you have spoken in my hearing, I have heard the voice of your words, saying",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "scholar": "Compare 13:24 and 13:27, where Job says nearly this of the enemy and the stocks.",
+   "checked": "opened"
+  },
+  {
+   "find": "quote-then-answer",
+   "work": "Job",
+   "place": "Job 34:5-9",
+   "account": "Elihu says Job has said that it profits a man nothing to delight in God.",
+   "quote": "For he has said, ‘It profits a man nothing that he should delight himself with God.’",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "scholar": "At 21:15 Job gives a like saying as the words of the wicked.",
+   "checked": "opened"
+  },
+  {
+   "find": "quote-then-answer",
+   "work": "Job",
+   "place": "Job 42:3-4",
+   "account": "Job repeats two of Yahweh's own lines to him and answers each.",
+   "quote": "You asked, ‘Who is this who hides counsel without knowledge?’",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "quote-then-answer",
+   "work": "Job",
+   "place": "Job 35:2-8",
+   "account": "Elihu asks whether Job says that his righteousness is more than God's, and quotes him asking what profit he has more than if he had sinned. He answers him and his companions: neither sin nor righteousness reaches God; they hurt or profit only men.",
+   "quote": "that you ask, ‘What advantage will it be to you? What profit will I have, more than if I had sinned?’",
+   "source": "https://ebible.org/eng-web/JOB35.htm",
+   "scholar": "Job has no such line in his speeches; 9:22-31 and 21:15 come nearest.",
+   "checked": "opened"
+  }
+ ],
+ "accuser-must-lay-it-out": [
+  {
+   "find": "name-the-charge",
+   "work": "Job",
+   "place": "Job 6:24-30",
+   "account": "Job tells his friends to teach him and he will hold his peace. He asks what their reproof reproves, and bids them look at him and turn back.",
+   "quote": "Teach me, and I will hold my peace. Cause me to understand my error.",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "name-the-charge",
+   "work": "Job",
+   "place": "Job 10:2",
+   "account": "Job will say to God: do not condemn me, show me why you contend with me.",
+   "quote": "Do not condemn me. Show me why you contend with me.",
+   "source": "https://ebible.org/eng-web/JOB10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "name-the-charge",
+   "work": "Job",
+   "place": "Job 13:23-24",
+   "account": "Job asks God how many his sins are, and to make him know them, and why he hides his face.",
+   "quote": "How many are my iniquities and sins? Make me know my disobedience and my sin.",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "signed-and-bring-the-indictment",
+   "work": "Job",
+   "place": "Job 31:35-37",
+   "account": "Job wishes for one to hear him. He gives his signature and asks that the Almighty answer and the accuser write his indictment. He would carry it on his shoulder and bind it on as a crown, and declare every step he took.",
+   "quote": "Behold, here is my signature! Let the Almighty answer me! Let the accuser write my indictment!",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-not-the-easy-one-then-not-the-hard": [
+  {
+   "find": "if-not-the-lesser-then-not-the-greater",
+   "work": "Job",
+   "place": "Job 41:8-11",
+   "account": "Yahweh says that the mere sight of Leviathan throws a man down and none dares stir him up. Who then can stand before Yahweh?",
+   "quote": "None is so fierce that he dare stir him up. Who then is he who can stand before me?",
+   "source": "https://ebible.org/eng-web/JOB41.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "if-not-the-lesser-then-not-the-greater",
+   "work": "Job",
+   "place": "Job 9:13-14",
+   "account": "Job says that the helpers of Rahab stoop under God. How much less will he himself find words to argue with him?",
+   "quote": "How much less will I answer him, and choose my words to argue with him?",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "if-not-the-lesser-then-not-the-greater",
+   "work": "Job",
+   "place": "Job 40:15-24",
+   "account": "Yahweh shows Job behemoth, made as well as he was. His maker gives him his sword, and the river does not make him tremble. Yahweh asks whether any will take him when he is on the watch.",
+   "quote": "See now behemoth, which I made as well as you.",
+   "source": "https://ebible.org/eng-web/JOB40.htm",
+   "scholar": "No conclusion is drawn here; 41:10 draws it, from Leviathan.",
+   "checked": "opened"
+  }
+ ],
+ "self-as-the-measure": [
+  {
+   "find": "change-seats",
+   "work": "Job",
+   "place": "Job 16:4-5",
+   "account": "Job says that if they were in his place he too could join words against them and shake his head. But he would strengthen them and give them relief.",
+   "quote": "If your soul were in my soul’s place, I could join words together against you, and shake my head at you",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  }
+ ],
+ "witnesses-that-outlast-the-parties": [
+  {
+   "find": "record-that-outlasts-the-claimant",
+   "work": "Job",
+   "place": "Job 16:18",
+   "account": "Job tells the earth not to cover his blood and wants his cry to have no resting place.",
+   "quote": "Earth, don’t cover my blood. Let my cry have no place to rest.",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "record-that-outlasts-the-claimant",
+   "work": "Job",
+   "place": "Job 19:23-24",
+   "account": "Job wishes his words were written in a book, or engraved with an iron pen and lead in the rock forever.",
+   "quote": "That with an iron pen and lead they were engraved in the rock forever!",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "checked": "opened"
+  }
+ ],
+ "false-accuser-gets-what-he-sought": [
+  {
+   "find": "accusers-told-the-rule-covers-them",
+   "work": "Job",
+   "place": "Job 19:28-29",
+   "account": "Job warns those who say \"how we will persecute him\": they should fear the sword themselves, so that they may know there is a judgment.",
+   "quote": "be afraid of the sword, for wrath brings the punishments of the sword, that you may know there is a judgment.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "accusers-told-the-rule-covers-them",
+   "work": "Job",
+   "place": "Job 27:7-12",
+   "account": "Job says: let my enemy be as the wicked. What hope has the godless when God takes his life? He will teach them about God's hand, and asks why they have become vain.",
+   "quote": "Let my enemy be as the wicked. Let him who rises up against me be as the unrighteous.",
+   "source": "https://ebible.org/eng-web/JOB27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "accusers-told-the-rule-covers-them",
+   "work": "Job",
+   "place": "Job 17:5",
+   "account": "Job says that one who denounces his friends for plunder will see his children's eyes fail.",
+   "quote": "He who denounces his friends for plunder, even the eyes of his children will fail.",
+   "source": "https://ebible.org/eng-web/JOB17.htm",
+   "checked": "opened"
+  }
+ ],
+ "only-the-hard-season-shows": [
+  {
+   "find": "stream-dry-in-the-heat",
+   "work": "Job",
+   "place": "Job 6:15-21",
+   "account": "Job says his brothers are like a brook that is dark with ice and snow and vanishes when it is hot. Caravans turn aside, go up into the waste and perish. Those of Tema and Sheba looked for it, were confident, and were confounded. So the friends see a terror and are afraid.",
+   "quote": "They were distressed because they were confident. They came there, and were confounded.",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "beyond-favour-and-injury": [
+  {
+   "find": "no-titles-for-anyone",
+   "work": "Job",
+   "place": "Job 32:21-22",
+   "account": "Elihu asks that he not respect any man's person. He does not know how to give flattering titles, or his Maker would soon take him away.",
+   "quote": "Please don’t let me respect any man’s person, neither will I give flattering titles to any man.",
+   "source": "https://ebible.org/eng-web/JOB32.htm",
+   "checked": "opened"
+  }
+ ],
+ "whole-checked-after-the-parts": [
+  {
+   "find": "saw-said-set-searched",
+   "work": "Job",
+   "place": "Job 28:25-27",
+   "account": "When God measured the waters and made a decree for the rain, then he saw wisdom and declared it, established it and searched it out.",
+   "quote": "then he saw it, and declared it. He established it, yes, and searched it out.",
+   "source": "https://ebible.org/eng-web/JOB28.htm",
+   "checked": "opened"
+  }
+ ],
+ "heading-with-who-when-and-where": [
+  {
+   "find": "every-turn-carries-its-speaker",
+   "work": "Job",
+   "place": "Job 4:1",
+   "account": "The first friend's speech is headed with his name and the name of his people or place, the Temanite.",
+   "quote": "Then Eliphaz the Temanite answered,",
+   "source": "https://ebible.org/eng-web/JOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "every-turn-carries-its-speaker",
+   "work": "Job",
+   "place": "Job 27:1",
+   "account": "Job has just been speaking, and no friend has answered. A new heading says that he goes on.",
+   "quote": "Job again took up his parable, and said,",
+   "source": "https://ebible.org/eng-web/JOB27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "every-turn-carries-its-speaker",
+   "work": "Job",
+   "place": "Job 29:1",
+   "account": "The same heading comes once more before Job's last long speech.",
+   "quote": "Job again took up his parable, and said,",
+   "source": "https://ebible.org/eng-web/JOB29.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "every-turn-carries-its-speaker",
+   "work": "Job",
+   "place": "Job 36:1",
+   "account": "Elihu's fourth speech is headed as a continuation.",
+   "quote": "Elihu also continued, and said,",
+   "source": "https://ebible.org/eng-web/JOB36.htm",
+   "checked": "opened"
+  }
+ ],
+ "wronged-one-pleads-for-the-wrongdoer": [
+  {
+   "find": "pardon-by-way-of-the-wronged",
+   "work": "Job",
+   "place": "Job 42:7-10",
+   "account": "Yahweh tells Eliphaz to take seven bulls and seven rams, go to Job and offer them, and Job will pray for them; him he will accept. The three do so, and Yahweh accepts Job. Yahweh restores Job's prosperity when he has prayed for his friends.",
+   "quote": "Yahweh restored Job’s prosperity when he prayed for his friends.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  }
+ ],
+ "send-him-off-until-anger-cools": [
+  {
+   "find": "put-by-with-a-recall-date",
+   "work": "Job",
+   "place": "Job 14:13-15",
+   "account": "Job wishes that God would hide him in Sheol until his wrath is past, appoint him a set time and remember him. He would wait out his service until his release came, and answer when called.",
+   "quote": "that you would keep me secret until your wrath is past, that you would appoint me a set time and remember me!",
+   "source": "https://ebible.org/eng-web/JOB14.htm",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "maker-and-his-own-work",
+   "work": "Job",
+   "place": "Job 10:3-13",
+   "account": "Job asks whether it is good to God to despise the work of his hands. He tells how he was shaped like clay, poured like milk, knit with bones and given life; yet God hid this in his heart.",
+   "quote": "Your hands have framed me and fashioned me altogether, yet you destroy me.",
+   "source": "https://ebible.org/eng-web/JOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "standing-correction-in-every-set": [
+  {
+   "find": "cover-the-fault-you-cannot-see",
+   "work": "Job",
+   "place": "Job 1:4-5",
+   "account": "Job's children hold feasts in turn. When the days of feasting have run their course Job sends and sanctifies them, rises early and offers a burnt offering for each, saying they may have sinned in their hearts. He does so continually.",
+   "quote": "It may be that my sons have sinned, and renounced God in their hearts.",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "need-met-though-asked-badly": [
+  {
+   "find": "weigh-the-words-with-the-pain",
+   "work": "Job",
+   "place": "Job 6:2-7",
+   "account": "Job asks that his anguish be weighed: it is heavier than sand, and therefore his words have been rash. A donkey does not bray when he has grass, nor an ox low over fodder.",
+   "quote": "Does the wild donkey bray when he has grass? Or does the ox low over his fodder?",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "weigh-the-words-with-the-pain",
+   "work": "Job",
+   "place": "Job 6:26",
+   "account": "Job asks whether they mean to reprove words, since the speeches of a desperate man are as wind.",
+   "quote": "Do you intend to reprove words, since the speeches of one who is desperate are as wind?",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "cases-heard-at-the-gate": [
+  {
+   "find": "no-court-no-date",
+   "work": "Job",
+   "place": "Job 23:3-9",
+   "account": "Job wishes he knew where to find God and come to his seat. He would set out his cause and be heard. He goes east, west, north and south and does not find him.",
+   "quote": "Oh that I knew where I might find him! That I might come even to his seat!",
+   "source": "https://ebible.org/eng-web/JOB23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-court-no-date",
+   "work": "Job",
+   "place": "Job 23:10-17",
+   "account": "God knows the way he takes, says Job, and when he is tried he will come out like gold. But God does what he wills, and Job is terrified.",
+   "quote": "But he knows the way that I take. When he has tried me, I will come out like gold.",
+   "source": "https://ebible.org/eng-web/JOB23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-court-no-date",
+   "work": "Job",
+   "place": "Job 24:1",
+   "account": "Job asks why the Almighty does not lay up times, and why those who know him do not see his days.",
+   "quote": "Why aren’t times laid up by the Almighty? Why don’t those who know him see his days?",
+   "source": "https://ebible.org/eng-web/JOB24.htm",
+   "checked": "opened"
+  }
+ ],
+ "sort-by-what-can-be-got-back": [
+  {
+   "find": "cut-back-or-gone",
+   "work": "Job",
+   "place": "Job 14:7-12",
+   "account": "Job says there is hope for a tree: cut down, its root old, it still buds at the scent of water. But man dies and lies down and does not rise until the heavens are no more.",
+   "quote": "yet through the scent of water it will bud, and sprout boughs like a plant.",
+   "source": "https://ebible.org/eng-web/JOB14.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "believed-for-the-rank-of-the-source": [
+  {
+   "find": "holds-the-office-so-must-be-just",
+   "work": "Job",
+   "place": "Job 34:12-19",
+   "account": "Elihu says that God will not pervert justice. He asks whether one who hates justice should govern, and whether Job will condemn him who is righteous and mighty.",
+   "quote": "Should even one who hates justice govern? Will you condemn him who is righteous and mighty",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "checked": "opened"
+  }
+ ],
+ "test-that-can-change-nothing": [
+  {
+   "find": "verdict-fixed-before-the-washing",
+   "work": "Job",
+   "place": "Job 9:20-31",
+   "account": "Job says that though he is blameless his own mouth would prove him perverse. He will be condemned, so why labour in vain? If he washed with snow and lye, God would plunge him in the ditch.",
+   "quote": "I will be condemned. Why then do I labor in vain?",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-fixed-before-the-washing",
+   "work": "Job",
+   "place": "Job 10:14-15",
+   "account": "Job says that if he is wicked, woe to him, and if he is righteous he still cannot lift up his head.",
+   "quote": "If I am righteous, I still will not lift up my head",
+   "source": "https://ebible.org/eng-web/JOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "silence-pressed-into-yes-or-no": [
+  {
+   "find": "silence-is-not-yet-an-answer",
+   "work": "Job",
+   "place": "Job 40:1-7",
+   "account": "Yahweh tells the one who argues with God to answer. Job says he is of small account, lays his hand on his mouth and will not go on. Yahweh answers again out of the whirlwind: brace yourself, I will question you.",
+   "quote": "Behold, I am of small account. What will I answer you? I lay my hand on my mouth.",
+   "source": "https://ebible.org/eng-web/JOB40.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-is-not-yet-an-answer",
+   "work": "Job",
+   "place": "Job 42:1-6",
+   "account": "After the second speech Job says what he knows now, what he spoke of without understanding, and that he repents in dust and ashes.",
+   "quote": "therefore I have uttered that which I didn’t understand, things too wonderful for me, which I didn’t know.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  }
+ ],
+ "lock-holds-and-hinge-breaks": [
+  {
+   "find": "no-gap-between-the-scales",
+   "work": "Job",
+   "place": "Job 41:15-29",
+   "account": "Leviathan's scales are shut with a close seal, joined so that they cannot be pulled apart. Sword, spear, dart, shaft, arrow, sling stone, club and javelin all do nothing.",
+   "quote": "One is so near to another, that no air can come between them.",
+   "source": "https://ebible.org/eng-web/JOB41.htm",
+   "checked": "opened"
+  }
+ ],
+ "yield-one-point-draw-the-line": [
+  {
+   "find": "withdraws-the-reach-keeps-the-case",
+   "work": "Job",
+   "place": "Job 42:2-6",
+   "account": "Job says he knows that no purpose of God's can be restrained. He quotes \"who hides counsel without knowledge\" and says that he uttered what he did not understand. He had heard of God, now he sees him, and he repents in dust and ashes.",
+   "quote": "I had heard of you by the hearing of the ear, but now my eye sees you.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "The Hebrew of 42:6 is debated: what he rejects or repents of is not named (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "withdraws-the-reach-keeps-the-case",
+   "work": "Job",
+   "place": "Job 42:7",
+   "account": "Yahweh, who had asked who darkens counsel without knowledge, says that Job has spoken of him what is right and the friends have not.",
+   "quote": "for you have not spoken of me the thing that is right, as my servant Job has.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "How this fits the rebuke at 38:2 the text does not explain.",
+   "checked": "opened"
+  }
+ ],
+ "quota-set-aside-for-the-rite": [
+  {
+   "find": "reserve-kept-for-a-named-day",
+   "work": "Job",
+   "place": "Job 38:22-23",
+   "account": "Yahweh asks Job whether he has seen the storehouses of snow and hail, which he has reserved for the time of trouble, for the day of battle and war.",
+   "quote": "which I have reserved against the time of trouble, against the day of battle and war?",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-nearest-hears-last": [
+  {
+   "find": "cleared-to-his-accusers",
+   "work": "Job",
+   "place": "Job 42:7-9",
+   "account": "Yahweh says to Eliphaz that he and his two friends have not spoken of him what is right, as Job has. He says it twice. He sends them to Job with seven bulls and seven rams to offer for themselves, and Job is to pray for them. They do as they were told, and Yahweh accepts Job.",
+   "quote": "For you have not spoken of me the thing that is right, as my servant Job has.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "That Job is not told directly is read from the text's silence.",
+   "checked": "opened"
+  }
+ ],
+ "same-probe-at-intervals": [
+  {
+   "find": "report-in-and-say-where-from",
+   "work": "Job",
+   "place": "Job 1:6-7",
+   "account": "God's sons come to present themselves and Satan comes among them. Yahweh asks where he has come from, and he says from going back and forth on the earth.",
+   "quote": "Now on the day when God’s sons came to present themselves before Yahweh, Satan also came among them.",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "report-in-and-say-where-from",
+   "work": "Job",
+   "place": "Job 2:1-3",
+   "account": "They come again and the same question gets the same answer, word for word. Then Yahweh asks about Job again, and now adds what has happened since.",
+   "quote": "Again, on the day when God’s sons came to present themselves before Yahweh, Satan came also among them",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "opposite-responses-same-end": [
+  {
+   "find": "no-gain-from-speech-or-silence",
+   "work": "Job",
+   "place": "Job 16:6-7",
+   "account": "Job says that if he speaks his grief is not less, and if he holds back he is not eased. Then he says that God has worn him out.",
+   "quote": "Though I speak, my grief is not subsided. Though I forbear, what am I eased?",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-gain-from-speech-or-silence",
+   "work": "Job",
+   "place": "Job 9:27-28",
+   "account": "Job says that if he decided to forget his complaint and cheer up, he would still fear his sorrows, for he will not be held innocent.",
+   "quote": "If I say, ‘I will forget my complaint, I will put off my sad face, and cheer up,’",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-gift-one-lack": [
+  {
+   "find": "one-gift-withheld-another-given",
+   "work": "Job",
+   "place": "Job 39:13-18",
+   "account": "The ostrich leaves her eggs in the dust and forgets that they may be crushed, because God has deprived her of wisdom. But when she lifts herself up she scorns the horse and his rider.",
+   "quote": "When she lifts up herself on high, she scorns the horse and his rider.",
+   "source": "https://ebible.org/eng-web/JOB39.htm",
+   "checked": "opened"
+  }
+ ],
+ "comes-with-her-own-hard-questions": [
+  {
+   "find": "heard-of-it-then-saw-it",
+   "work": "Job",
+   "place": "Job 42:3-6",
+   "account": "Job says that he had heard of God by the hearing of the ear, but now his eye sees him; therefore he repents. He had spoken of what he did not understand.",
+   "quote": "I had heard of you by the hearing of the ear, but now my eye sees you.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  }
+ ],
+ "forecast-closed-by-name": [
+  {
+   "find": "result-written-after-each-round",
+   "work": "Job",
+   "place": "Job 1:11-22",
+   "account": "Satan forecasts that Job will renounce God to his face. After the losses Job blesses Yahweh's name, and the narration says that he did not sin.",
+   "quote": "In all this, Job didn’t sin, nor charge God with wrongdoing.",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "result-written-after-each-round",
+   "work": "Job",
+   "place": "Job 2:5-10",
+   "account": "The same forecast is made for his body. After the sores and his wife's words the narration says that he did not sin with his lips.",
+   "quote": "In all this Job didn’t sin with his lips.",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "scholar": "Some readers hear a narrower finding in \"with his lips\" (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "moved-by-another-yet-answers": [
+  {
+   "find": "who-gives-leave-owns-the-harm",
+   "work": "Job",
+   "place": "Job 2:3-7",
+   "account": "Yahweh tells Satan that he incited him against Job, to ruin him without cause. Yet it was Satan who went out from the first meeting. Then he gives leave again, and Satan strikes Job.",
+   "quote": "although you incited me against him, to ruin him without cause",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "who-gives-leave-owns-the-harm",
+   "work": "Job",
+   "place": "Job 42:11",
+   "account": "At the end the narration says that Job's kin consoled him for all the evil that Yahweh had brought on him. It does not name Satan.",
+   "quote": "They comforted him, and consoled him concerning all the evil that Yahweh had brought on him.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  }
+ ],
+ "distress-turns-or-hardens": [
+  {
+   "find": "pain-read-as-correction",
+   "work": "Job",
+   "place": "Job 5:17-18",
+   "account": "Eliphaz calls the man happy whom God corrects, and tells Job not to despise it: God wounds and binds up.",
+   "quote": "For he wounds and binds up. He injures and his hands make whole.",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "pain-read-as-correction",
+   "work": "Job",
+   "place": "Job 36:8-15",
+   "account": "Elihu says that when men are bound in affliction God shows them their work and commands them to return. If they listen they prosper, and if not they perish. He delivers the afflicted by their affliction.",
+   "quote": "He delivers the afflicted by their affliction, and opens their ear in oppression.",
+   "source": "https://ebible.org/eng-web/JOB36.htm",
+   "checked": "opened"
+  }
+ ],
+ "valid-claim-with-no-one-to-take-it-to": [
+  {
+   "find": "granted-then-the-harder-question",
+   "work": "Job",
+   "place": "Job 9:1-12",
+   "account": "Bildad has asked whether God perverts justice, and said that God will not cast away a blameless man. Job says that he knows it is so, but how can a man be just with God? He could not answer him one time in a thousand. He then lists what God's strength does to mountains, sun and stars, and asks who can hinder him.",
+   "quote": "Truly I know that it is so, but how can man be just with God?",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "scholar": "That \"it is so\" takes up Bildad's words is read from the order of the speeches.",
+   "checked": "opened"
+  },
+  {
+   "find": "no-umpire-between",
+   "work": "Job",
+   "place": "Job 9:32-33",
+   "account": "Job says God is not a man, that they could come together in judgment. There is no umpire between them who might lay his hand on both.",
+   "quote": "There is no umpire between us, that might lay his hand on us both.",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-umpire-between",
+   "work": "Job",
+   "place": "Job 9:14-20",
+   "account": "Job says that though he were righteous he could only beg his judge. If it is strength, God is mighty; if it is justice, who will summon him?",
+   "quote": "If it is a matter of strength, behold, he is mighty! If of justice, ‘Who,’ says he, ‘will summon me?’",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  }
+ ],
+ "closed-by-a-count-against-the-loss-list": [
+  {
+   "find": "counted-again-at-the-end",
+   "work": "Job",
+   "place": "Job 1:2-3",
+   "account": "Job has seven sons and three daughters, seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred donkeys and a very great household.",
+   "quote": "There were born to him seven sons and three daughters.",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-again-at-the-end",
+   "work": "Job",
+   "place": "Job 42:12-13",
+   "account": "At the end he has fourteen thousand sheep, six thousand camels, a thousand yoke of oxen and a thousand donkeys, and seven sons and three daughters.",
+   "quote": "He had also seven sons and three daughters.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "That the children are not doubled because the dead are not replaced is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "relief-given-and-the-fault-kept-on-the-books": [
+  {
+   "find": "kindness-before-the-finding",
+   "work": "Job",
+   "place": "Job 6:14",
+   "account": "Job says kindness should be shown by a friend to one who is ready to faint, even to one who forsakes the fear of the Almighty.",
+   "quote": "To him who is ready to faint, kindness should be shown from his friend; even to him who forsakes the fear of the Almighty.",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "kindness-before-the-finding",
+   "work": "Job",
+   "place": "Job 19:21-22",
+   "account": "Job begs his friends for pity, because God's hand has touched him, and asks why they pursue him as God does.",
+   "quote": "Have pity on me. Have pity on me, you my friends, for the hand of God has touched me.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "checked": "opened"
+  }
+ ],
+ "first-stage-marked-in-the-old-form": [
+  {
+   "find": "measured-lined-founded-then-sung",
+   "work": "Job",
+   "place": "Job 38:4-7",
+   "account": "Yahweh asks where Job was when he laid the earth's foundations: who set its measures, who stretched the line, what its foundations were fastened on, who laid the cornerstone, when the morning stars sang.",
+   "quote": "Who determined its measures, if you know? Or who stretched the line on it?",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  }
+ ],
+ "pairs-turned-over": [
+  {
+   "find": "each-office-stripped-in-turn",
+   "work": "Job",
+   "place": "Job 5:11-16",
+   "account": "Eliphaz has a like list, but sorted: the low are set up, the crafty are caught, the needy saved from the mighty, so the poor has hope.",
+   "quote": "He takes the wise in their own craftiness; the counsel of the cunning is carried headlong.",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "asks-until-the-top-hears": [
+  {
+   "find": "appeal-cut-off-before-it-is-made",
+   "work": "Job",
+   "place": "Job 38:1",
+   "account": "After Job has asked many times for an answer, Yahweh answers him out of the whirlwind. The answer is a run of questions.",
+   "quote": "Then Yahweh answered Job out of the whirlwind",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "scholar": "It does not give the lie to 5:1, which speaks of the holy ones; at 5:8 Eliphaz himself would go to God.",
+   "checked": "opened"
+  }
+ ],
+ "same-people-on-the-way-back": [
+  {
+   "find": "standing-follows-fortune",
+   "work": "Job",
+   "place": "Job 19:13-19",
+   "account": "Job goes through them: brothers, acquaintances, relatives, friends, maids, servant, wife, his mother's children, small children. All are estranged from him or despise him.",
+   "quote": "I call to my servant, and he gives me no answer. I beg him with my mouth.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "standing-follows-fortune",
+   "work": "Job",
+   "place": "Job 30:1-14",
+   "account": "Younger men whose fathers he held in no regard now make songs about him. Job says that \"he\" has untied his cord and afflicted him, and so they throw off restraint.",
+   "quote": "For he has untied his cord, and afflicted me; and they have thrown off restraint before me.",
+   "source": "https://ebible.org/eng-web/JOB30.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "standing-follows-fortune",
+   "work": "Job",
+   "place": "Job 42:11",
+   "account": "After Yahweh restores him, all his brothers, sisters and former acquaintances come to eat with him and comfort him. Each gives him a piece of money and a gold ring.",
+   "quote": "Then all his brothers, all his sisters, and all those who had been of his acquaintance before, came to him",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  }
+ ],
+ "good-conduct-without-its-reward": [
+  {
+   "find": "take-away-the-pay",
+   "work": "Job",
+   "place": "Job 1:8-22",
+   "account": "Yahweh points to Job as blameless. Satan asks whether Job fears God for nothing, since he is hedged round and blessed, and says that without his goods he will renounce God. Yahweh puts all Job has in Satan's power. Job loses it all, worships, and does not charge God with wrongdoing.",
+   "quote": "Does Job fear God for nothing?",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "take-away-the-pay",
+   "work": "Job",
+   "place": "Job 2:4-10",
+   "account": "Satan says a man will give all he has for his life, and that Job will renounce God if his own body is touched. Yahweh allows it and Job is struck with sores. His wife tells him to renounce God and die; he refuses, and the text says he did not sin with his lips.",
+   "quote": "But stretch out your hand now, and touch his bone and his flesh, and he will renounce you to your face.",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "charges-made-to-fit-the-penalty": [
+  {
+   "find": "charges-made-to-fit",
+   "work": "Job",
+   "place": "Job 22:4-11",
+   "account": "Eliphaz says Job's wickedness is great. He says Job took pledges for nothing, stripped the naked, refused water and bread and sent widows away empty, and that therefore snares are round him.",
+   "quote": "For you have taken pledges from your brother for nothing, and stripped the naked of their clothing.",
+   "source": "https://ebible.org/eng-web/JOB22.htm",
+   "scholar": "The opening narration (1:1) and Yahweh (1:8) call Job blameless; no witness to these acts is named.",
+   "checked": "opened"
+  },
+  {
+   "find": "charges-made-to-fit",
+   "work": "Job",
+   "place": "Job 31:16-23",
+   "account": "Job swears that he has not withheld from the poor, failed the widow, eaten alone while the fatherless went without, or left anyone unclothed. If he has, let his arm be broken from the bone.",
+   "quote": "If I have withheld the poor from their desire, or have caused the eyes of the widow to fail",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  }
+ ],
+ "old-and-shared-so-it-must-be-true": [
+  {
+   "find": "age-and-number-as-proof",
+   "work": "Job",
+   "place": "Job 5:27",
+   "account": "Eliphaz ends his first speech by telling Job that they have researched it, it is so, and he should hear it for his good.",
+   "quote": "Behold, we have researched it. It is so. Hear it, and know it for your good.",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "age-and-number-as-proof",
+   "work": "Job",
+   "place": "Job 8:8-10",
+   "account": "Bildad tells Job to ask past generations, because we are of yesterday and know nothing.",
+   "quote": "For we are but of yesterday, and know nothing, because our days on earth are a shadow.",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "age-and-number-as-proof",
+   "work": "Job",
+   "place": "Job 12:2-13",
+   "account": "Job says that wisdom will no doubt die with them, but he understands as well as they. He sends them to the animals and the earth, which know it too, and says the ear tries words. He adds that wisdom is with aged men, and then that it is with God.",
+   "quote": "But I have understanding as well as you; I am not inferior to you. Yes, who doesn’t know such things as these?",
+   "source": "https://ebible.org/eng-web/JOB12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "age-and-number-as-proof",
+   "work": "Job",
+   "place": "Job 15:9-19",
+   "account": "Eliphaz answers that they have men older than Job's father on their side, and that what he will tell comes from wise men who had it from their fathers.",
+   "quote": "With us are both the gray-headed and the very aged men, much older than your father.",
+   "source": "https://ebible.org/eng-web/JOB15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "age-and-number-as-proof",
+   "work": "Job",
+   "place": "Job 20:4-5",
+   "account": "Zophar asks whether Job does not know this from old time, since man was placed on earth: that the triumph of the wicked is short.",
+   "quote": "Don’t you know this from old time, since man was placed on earth",
+   "source": "https://ebible.org/eng-web/JOB20.htm",
+   "checked": "opened"
+  }
+ ],
+ "cannot-be-known-yet-i-know": [
+  {
+   "find": "cannot-be-known-yet-i-know",
+   "work": "Job",
+   "place": "Job 11:6-9",
+   "account": "Zophar tells Job that God exacts less than he deserves. In the next breath he asks whether Job can fathom God, whose measure is longer than the earth and broader than the sea.",
+   "quote": "Can you fathom the mystery of God? Or can you probe the limits of the Almighty?",
+   "source": "https://ebible.org/eng-web/JOB11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "cannot-be-known-yet-i-know",
+   "work": "Job",
+   "place": "Job 36:4-26",
+   "account": "Elihu says one perfect in knowledge is with Job, and tells him he has chosen iniquity rather than affliction. Then he says that God is great and we do not know him.",
+   "quote": "Behold, God is great, and we don’t know him. The number of his years is unsearchable.",
+   "source": "https://ebible.org/eng-web/JOB36.htm",
+   "scholar": "That \"one perfect in knowledge\" means Elihu himself is the common reading; the text does not name him.",
+   "checked": "opened"
+  }
+ ],
+ "words-tasted-before-they-are-swallowed": [
+  {
+   "find": "ear-tries-words",
+   "work": "Job",
+   "place": "Job 12:11",
+   "account": "Job asks whether the ear does not try words as the palate tastes its food.",
+   "quote": "Doesn’t the ear try words, even as the palate tastes its food?",
+   "source": "https://ebible.org/eng-web/JOB12.htm",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "ear-tries-words",
+   "work": "Job",
+   "place": "Job 34:3-9",
+   "account": "Elihu tells the wise men that the ear tries words as the palate tastes food and asks them to choose what is right. At once he says that Job drinks scorn like water and walks with the wicked.",
+   "quote": "For the ear tries words, as the palate tastes food.",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "opens-his-own-record-to-the-judge": [
+  {
+   "find": "coming-forward-as-evidence",
+   "work": "Job",
+   "place": "Job 13:13-19",
+   "account": "Job tells his friends to be silent and let come on him what will. God will kill him, he says, and he has no hope, but he will maintain his ways before him. This will be his salvation, that a godless man will not come before God. He has set his cause in order.",
+   "quote": "This also will be my salvation, that a godless man will not come before him.",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  }
+ ],
+ "rule-saved-by-soon-or-by-his-heirs": [
+  {
+   "find": "rule-saved-by-later",
+   "work": "Job",
+   "place": "Job 20:4-11",
+   "account": "Zophar says that the triumph of the wicked is short. However high he rises he perishes, and his children have to seek the favour of the poor.",
+   "quote": "that the triumphing of the wicked is short, the joy of the godless but for a moment?",
+   "source": "https://ebible.org/eng-web/JOB20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-saved-by-later",
+   "work": "Job",
+   "place": "Job 21:19-21",
+   "account": "Job quotes them: God lays up the man's iniquity for his children. Let him pay it himself, says Job, so that he knows it. What does he care for his house after him?",
+   "quote": "Let him recompense it to himself, that he may know it.",
+   "source": "https://ebible.org/eng-web/JOB21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-saved-by-later",
+   "work": "Job",
+   "place": "Job 24:22-24",
+   "account": "The speech says that God gives the mighty security; they are exalted, yet a little while and they are gone.",
+   "quote": "They are exalted; yet a little while, and they are gone.",
+   "source": "https://ebible.org/eng-web/JOB24.htm",
+   "scholar": "The text gives these words to Job; some scholars think verses 18-24 belong to a friend or quote one (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "who-avoids-the-light": [
+  {
+   "find": "works-by-dark",
+   "work": "Job",
+   "place": "Job 24:13-17",
+   "account": "Job tells of the murderer, who rises with the light to kill and in the night is like a thief, of the adulterer who says no eye will see him, and of those who dig through houses in the dark and shut themselves in by day.",
+   "quote": "The eye also of the adulterer waits for the twilight, saying, ‘No eye will see me.’",
+   "source": "https://ebible.org/eng-web/JOB24.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "works-by-dark",
+   "work": "Job",
+   "place": "Job 38:12-15",
+   "account": "Yahweh asks whether Job has ever commanded the dawn to take hold of the ends of the earth and shake the wicked out of it.",
+   "quote": "that it might take hold of the ends of the earth, and shake the wicked out of it?",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  }
+ ],
+ "process-harm-counted-as-evidence": [
+  {
+   "find": "sentence-counted-as-new-evidence",
+   "work": "Job",
+   "place": "Job 16:7-8",
+   "account": "Job says that God has worn him out and shriveled him, and that this wasting is itself a witness against him.",
+   "quote": "You have shriveled me up. This is a witness against me.",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-case-with-the-roles-swapped": [
+  {
+   "find": "kindness-before-the-finding",
+   "work": "Job",
+   "place": "Job 30:24-26",
+   "account": "Job says that he himself wept for those in trouble and grieved for the needy; but when he looked for good, evil came.",
+   "quote": "Didn’t I weep for him who was in trouble? Wasn’t my soul grieved for the needy?",
+   "source": "https://ebible.org/eng-web/JOB30.htm",
+   "checked": "opened"
+  }
+ ],
+ "how-long-and-how-widely-he-looked": [
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 5:3-7",
+   "account": "Eliphaz tells of a fool whom he saw take root and whose house he cursed; his children are crushed in the gate. He gives the reason: affliction does not come out of the dust, but man is born to trouble.",
+   "quote": "For affliction doesn’t come out of the dust, neither does trouble spring out of the ground;",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "scholar": "That Job's dead children are meant is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "each-pressure-and-the-rule-kept": [
+  {
+   "find": "will-not-buy-peace",
+   "work": "Job",
+   "place": "Job 6:10",
+   "account": "Job's consolation in pain that does not spare is that he has not denied the words of the Holy One.",
+   "quote": "that I have not denied the words of the Holy One.",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "question-that-answers-itself": [
+  {
+   "find": "holds-the-office-so-must-be-just",
+   "work": "Job",
+   "place": "Job 8:3",
+   "account": "Bildad asks whether God perverts justice. He takes the answer as given.",
+   "quote": "Does God pervert justice? Or does the Almighty pervert righteousness?",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened"
+  }
+ ],
+ "result-is-no-grade": [
+  {
+   "find": "same-blow-for-both",
+   "work": "Job",
+   "place": "Job 9:22-24",
+   "account": "Job says it is all the same: God destroys the blameless and the wicked. The earth is given to the wicked and its judges' faces are covered. If not he, then who is it?",
+   "quote": "It is all the same. Therefore I say he destroys the blameless and the wicked.",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  }
+ ],
+ "wound-treated-on-the-surface-and-called-healed": [
+  {
+   "find": "night-renamed-day",
+   "work": "Job",
+   "place": "Job 17:11-16",
+   "account": "Job says his plans are broken off. They change the night into day, saying the light is near in the presence of darkness. He asks where his hope is, if his house is Sheol.",
+   "quote": "They change the night into day, saying ‘The light is near’ in the presence of darkness.",
+   "source": "https://ebible.org/eng-web/JOB17.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "night-renamed-day",
+   "work": "Job",
+   "place": "Job 11:17",
+   "account": "Zophar had promised that, if Job put away his iniquity, life would be clearer than noonday, and darkness as the morning.",
+   "quote": "Life will be clearer than the noonday. Though there is darkness, it will be as the morning.",
+   "source": "https://ebible.org/eng-web/JOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-lying-for-the-judge": [
+  {
+   "find": "no-lying-for-the-judge",
+   "work": "Job",
+   "place": "Job 13:7-12",
+   "account": "Job asks his friends whether they will speak unrighteously for God and show him partiality. He says God will surely reprove them if they do so secretly, and that their sayings are ashes.",
+   "quote": "Will you speak unrighteously for God, and talk deceitfully for him?",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-lying-for-the-judge",
+   "work": "Job",
+   "place": "Job 42:7",
+   "account": "Yahweh's wrath is kindled against the three friends, who have not spoken of him what is right.",
+   "quote": "My wrath is kindled against you, and against your two friends",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "The ruling does not name partiality. That it answers 13:10 is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "defence-counted-as-guilt": [
+  {
+   "find": "defence-counted-as-guilt",
+   "work": "Job",
+   "place": "Job 15:4-6",
+   "account": "Eliphaz tells Job that he hinders devotion before God, and that his own mouth condemns him, so that Eliphaz need not.",
+   "quote": "Your own mouth condemns you, and not I. Yes, your own lips testify against you.",
+   "source": "https://ebible.org/eng-web/JOB15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "defence-counted-as-guilt",
+   "work": "Job",
+   "place": "Job 11:2-4",
+   "account": "Zophar asks whether a man full of talk should be justified. He calls Job's words boasting and mockery, and quotes his claim to be clean.",
+   "quote": "Shouldn’t the multitude of words be answered? Should a man full of talk be justified?",
+   "source": "https://ebible.org/eng-web/JOB11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "defence-counted-as-guilt",
+   "work": "Job",
+   "place": "Job 34:35-37",
+   "account": "Elihu says that wise men will find Job speaks without knowledge. He wishes him tried to the end because of how he answers: he adds rebellion to his sin.",
+   "quote": "For he adds rebellion to his sin. He claps his hands among us, and multiplies his words against God.",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "sentence-counted-as-new-evidence",
+   "work": "Job",
+   "place": "Job 10:15-17",
+   "account": "Job says that even if he is righteous he will not lift up his head. If it is held high, God hunts him like a lion, renews his witnesses against him and increases his anger.",
+   "quote": "You renew your witnesses against me, and increase your indignation on me.",
+   "source": "https://ebible.org/eng-web/JOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "will-not-buy-peace-with-a-false-yes": [
+  {
+   "find": "will-not-buy-peace",
+   "work": "Job",
+   "place": "Job 2:9-10",
+   "account": "His wife asks whether he still maintains his integrity, and tells him to renounce God and die. He tells her that she speaks like a foolish woman.",
+   "quote": "Do you still maintain your integrity? Renounce God, and die.",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "will-not-buy-peace",
+   "work": "Job",
+   "place": "Job 27:2-6",
+   "account": "Job swears by God, who has taken away his right, that he will not speak falsely. He will never say that they are right, and his heart will not reproach him as long as he lives.",
+   "quote": "As God lives, who has taken away my right, the Almighty, who has made my soul bitter",
+   "source": "https://ebible.org/eng-web/JOB27.htm",
+   "checked": "opened"
+  }
+ ],
+ "must-one-be-guilty": [
+  {
+   "find": "must-one-be-guilty",
+   "work": "Job",
+   "place": "Job 40:8",
+   "account": "Yahweh asks Job whether he will annul his judgment and condemn him so that he himself may be justified.",
+   "quote": "Will you even annul my judgment? Will you condemn me, that you may be justified?",
+   "source": "https://ebible.org/eng-web/JOB40.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "must-one-be-guilty",
+   "work": "Job",
+   "place": "Job 8:3-6",
+   "account": "Bildad starts from the other end: God does not pervert justice, so Job's children were given over to their disobedience, and Job should plead.",
+   "quote": "Does God pervert justice? Or does the Almighty pervert righteousness?",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "must-one-be-guilty",
+   "work": "Job",
+   "place": "Job 32:2",
+   "account": "Elihu is angry with Job because he justified himself rather than God.",
+   "quote": "His wrath was kindled because he justified himself rather than God.",
+   "source": "https://ebible.org/eng-web/JOB32.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "must-one-be-guilty",
+   "work": "Job",
+   "place": "Job 42:7",
+   "account": "Yahweh says that Job has spoken of him what is right. He charges Job with no crime and does not say that he himself did wrong.",
+   "quote": "for you have not spoken of me the thing that is right, as my servant Job has.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  }
+ ],
+ "events-apart-from-speeches": [
+  {
+   "find": "prose-frame-round-verse",
+   "work": "Job",
+   "place": "Job 1:1-2:13",
+   "account": "Plain narration gives Job's name, goods, children and losses, and says in its own voice that he was blameless. It ends with friends on the ground and no one speaking.",
+   "quote": "That man was blameless and upright, and one who feared God, and turned away from evil.",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "prose-frame-round-verse",
+   "work": "Job",
+   "place": "Job 3:1-2",
+   "account": "The change comes in one line: Job opens his mouth and the speeches begin.",
+   "quote": "After this Job opened his mouth, and cursed the day of his birth.",
+   "source": "https://ebible.org/eng-web/JOB03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "prose-frame-round-verse",
+   "work": "Job",
+   "place": "Job 42:7-17",
+   "account": "Narration takes over again. It gives Yahweh's ruling on the speakers, the offering, the goods counted once more, and Job's death.",
+   "quote": "It was so, that after Yahweh had spoken these words to Job, Yahweh said to Eliphaz the Temanite",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "checked": "opened"
+  }
+ ],
+ "asked-where-told-what-to-do": [
+  {
+   "find": "asked-where-told-what-to-do",
+   "work": "Job",
+   "place": "Job 28:1-28",
+   "account": "Men find silver, iron and sapphires where no bird has seen. But the deep and the sea say wisdom is not with them, gold cannot buy it, and Death has only heard a rumour of it. God knows its place, and says to man that the fear of the Lord is wisdom, and to depart from evil is understanding.",
+   "quote": "The deep says, ‘It isn’t in me.’ The sea says, ‘It isn’t with me.’",
+   "source": "https://ebible.org/eng-web/JOB28.htm",
+   "scholar": "Whether Job is still speaking or this is a poem on its own is debated (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "then-now-and-what-i-did-between": [
+  {
+   "find": "then-now-and-i-swear",
+   "work": "Job",
+   "place": "Job 29:2-6",
+   "account": "Job wishes for the months of old, when God watched over him and his children were round him.",
+   "quote": "Oh that I were as in the months of old, as in the days when God watched over me",
+   "source": "https://ebible.org/eng-web/JOB29.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "then-now-and-i-swear",
+   "work": "Job",
+   "place": "Job 30:1-31",
+   "account": "\"Now\" comes three times (30:1, 9, 16): the young mock him, he is their song, his soul is poured out. His harp has turned to mourning.",
+   "quote": "Now I have become their song. Yes, I am a byword to them.",
+   "source": "https://ebible.org/eng-web/JOB30.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "then-now-and-i-swear",
+   "work": "Job",
+   "place": "Job 31:1-40",
+   "account": "Job swears through a list of wrongs that he has not done them, signs, and the text says that his words are ended.",
+   "quote": "The words of Job are ended.",
+   "source": "https://ebible.org/eng-web/JOB31.htm",
+   "checked": "opened"
+  }
+ ],
+ "reply-that-opens-on-the-other-mans-manner": [
+  {
+   "find": "each-turn-opens-on-the-last-speech",
+   "work": "Job",
+   "place": "Job 8:2",
+   "account": "Bildad asks how long Job will speak such things, and calls his words a mighty wind.",
+   "quote": "Shall the words of your mouth be a mighty wind?",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-turn-opens-on-the-last-speech",
+   "work": "Job",
+   "place": "Job 12:2",
+   "account": "Job says that wisdom will no doubt die with them.",
+   "quote": "No doubt, but you are the people, and wisdom will die with you.",
+   "source": "https://ebible.org/eng-web/JOB12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-turn-opens-on-the-last-speech",
+   "work": "Job",
+   "place": "Job 15:2-3",
+   "account": "Eliphaz asks whether a wise man should fill himself with the east wind and talk to no profit.",
+   "quote": "Should a wise man answer with vain knowledge, and fill himself with the east wind?",
+   "source": "https://ebible.org/eng-web/JOB15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-turn-opens-on-the-last-speech",
+   "work": "Job",
+   "place": "Job 18:2-4",
+   "account": "Bildad asks how long Job will hunt for words, and why he counts them as animals.",
+   "quote": "How long will you hunt for words? Consider, and afterwards we will speak.",
+   "source": "https://ebible.org/eng-web/JOB18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-turn-opens-on-the-last-speech",
+   "work": "Job",
+   "place": "Job 19:2-3",
+   "account": "Job asks how long they will crush him with words. They have reproached him ten times.",
+   "quote": "How long will you torment me, and crush me with words?",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "sit-silent-till-he-speaks",
+   "work": "Job",
+   "place": "Job 16:2-3",
+   "account": "When the friends have been talking for a round and more, Job says he has heard many such things, calls them all miserable comforters, and asks whether vain words have an end.",
+   "quote": "I have heard many such things. You are all miserable comforters!",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  }
+ ],
+ "opening-act-returns-changed-at-the-close": [
+  {
+   "find": "offers-for-his-own-then-for-his-accusers",
+   "work": "Job",
+   "place": "Job 1:5",
+   "account": "After each round of feasts Job sends for his children, rises early and offers burnt offerings for them all, in case they have sinned and renounced God in their hearts. He does so continually.",
+   "quote": "offered burnt offerings according to the number of them all",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "offers-for-his-own-then-for-his-accusers",
+   "work": "Job",
+   "place": "Job 42:8-10",
+   "account": "The three friends bring a burnt offering for themselves, and Job prays for them. Yahweh accepts him, and restores him when he has prayed.",
+   "quote": "and my servant Job shall pray for you, for I will accept him",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "That the end answers the opening is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "gone-over-in-one-direction-and-rated-last": [
+  {
+   "find": "gone-over-part-by-part",
+   "work": "Job",
+   "place": "Job 41:12-34",
+   "account": "Yahweh says that he will not keep silence about Leviathan's limbs. He goes through coat, jaws, teeth, scales, breath, neck, heart, underside and the wake behind him, and ends: he has no equal on earth and is king over the proud.",
+   "quote": "I will not keep silence concerning his limbs, nor his mighty strength, nor his goodly frame.",
+   "source": "https://ebible.org/eng-web/JOB41.htm",
+   "checked": "opened"
+  }
+ ],
+ "ask-that-the-watch-be-lifted": [
+  {
+   "find": "ask-that-the-watch-be-lifted",
+   "work": "Job",
+   "place": "Job 7:12-20",
+   "account": "Job asks whether he is a sea or a monster, that a guard is set over him. He asks what man is, that God should test him every moment, and calls God a watcher of men.",
+   "quote": "that you should visit him every morning, and test him every moment?",
+   "source": "https://ebible.org/eng-web/JOB07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-that-the-watch-be-lifted",
+   "work": "Job",
+   "place": "Job 10:4-7",
+   "account": "Job asks whether God's days are as few as a man's, that he must search for his sin, though he knows Job is not wicked.",
+   "quote": "that you inquire after my iniquity, and search after my sin?",
+   "source": "https://ebible.org/eng-web/JOB10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-that-the-watch-be-lifted",
+   "work": "Job",
+   "place": "Job 13:26-28",
+   "account": "Job says God writes bitter things against him, makes him inherit the sins of his youth, puts his feet in stocks and marks all his paths, though he is wasting away.",
+   "quote": "You also put my feet in the stocks, and mark all my paths.",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-that-the-watch-be-lifted",
+   "work": "Job",
+   "place": "Job 14:3-6",
+   "account": "Man's days are few and his bounds are set, Job says, and asks God to look away from him so that he may rest until his day is done.",
+   "quote": "Look away from him, that he may rest, until he accomplishes, as a hireling, his day.",
+   "source": "https://ebible.org/eng-web/JOB14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-that-the-watch-be-lifted",
+   "work": "Job",
+   "place": "Job 14:16-17",
+   "account": "Now God counts his steps, Job says. His sin is sealed up in a bag.",
+   "quote": "My disobedience is sealed up in a bag. You fasten up my iniquity.",
+   "source": "https://ebible.org/eng-web/JOB14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "why-moved-forward-step-by-step",
+   "work": "Job",
+   "place": "Job 10:18-22",
+   "account": "Job asks God again why he was brought out of the womb, and says he should have been carried from womb to grave. Then he turns to what is left: his days are few, so let him alone for a little comfort.",
+   "quote": "Why, then, have you brought me out of the womb?",
+   "source": "https://ebible.org/eng-web/JOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-office-stripped-in-turn": [
+  {
+   "find": "each-office-stripped-in-turn",
+   "work": "Job",
+   "place": "Job 12:13-25",
+   "account": "Job says that God leads counselors away stripped, makes judges fools, loosens the bond of kings, takes speech from the trusted and understanding from the elders, and makes nations great and destroys them.",
+   "quote": "He removes the speech of those who are trusted, and takes away the understanding of the elders.",
+   "source": "https://ebible.org/eng-web/JOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "heard-because-he-helped-the-weak": [
+  {
+   "find": "heard-because-he-helped-the-weak",
+   "work": "Job",
+   "place": "Job 29:7-25",
+   "account": "Job tells how elders stood and princes fell silent when he took his seat at the gate, because he delivered the poor and the fatherless, looked into the cause of one he did not know, and broke the jaws of the unrighteous. After his words no one spoke again.",
+   "quote": "I was a father to the needy. I researched the cause of him whom I didn’t know.",
+   "source": "https://ebible.org/eng-web/JOB29.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-one-above-to-ask": [
+  {
+   "find": "no-one-above-to-ask",
+   "work": "Job",
+   "place": "Job 34:10-19",
+   "account": "Elihu says that God will not do wickedness. Who put him in charge of the earth? If he gathered back his breath all flesh would perish. Shall one condemn him who is righteous and mighty?",
+   "quote": "Who put him in charge of the earth? Or who has appointed him over the whole world?",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-one-above-to-ask",
+   "work": "Job",
+   "place": "Job 36:22-23",
+   "account": "Elihu asks who has prescribed God's way for him, or who can say to him that he did unrighteousness.",
+   "quote": "Who has prescribed his way for him? Or who can say, ‘You have committed unrighteousness’?",
+   "source": "https://ebible.org/eng-web/JOB36.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-one-above-to-ask",
+   "work": "Job",
+   "place": "Job 9:12",
+   "account": "Job says that God snatches away, and who will ask him what he is doing?",
+   "quote": "Who can hinder him? Who will ask him, ‘What are you doing?’",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  }
+ ],
+ "critic-offered-the-seat": [
+  {
+   "find": "critic-offered-the-seat",
+   "work": "Job",
+   "place": "Job 40:9-14",
+   "account": "Yahweh asks if Job has an arm like God's. He should array himself with majesty, look at everyone who is proud and humble him, and crush the wicked. Then Yahweh will admit that Job's own right hand can save him.",
+   "quote": "Then I will also admit to you that your own right hand can save you.",
+   "source": "https://ebible.org/eng-web/JOB40.htm",
+   "checked": "opened"
+  }
+ ],
+ "daughters-named-and-given-a-share": [
+  {
+   "find": "daughters-named-and-given-a-share",
+   "work": "Job",
+   "place": "Job 42:14-15",
+   "account": "Job names his three daughters Jemimah, Keziah and Keren Happuch. He gives them an inheritance among their brothers.",
+   "quote": "Their father gave them an inheritance among their brothers.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "The sons stay unnamed (42:13).",
+   "checked": "opened"
+  }
+ ],
+ "appeal-to-the-one-he-accuses": [
+  {
+   "find": "appeal-to-the-one-he-accuses",
+   "work": "Job",
+   "place": "Job 16:9-21",
+   "account": "Job says that God has torn him, set him up as a target and broken him, though there is no violence in his hands. Then his eyes pour out tears to God, that he would maintain the right of a man with God.",
+   "quote": "that he would maintain the right of a man with God, of a son of man with his neighbor!",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "appeal-to-the-one-he-accuses",
+   "work": "Job",
+   "place": "Job 19:6-27",
+   "account": "Job says that God has subverted him and counts him an adversary, and that he cries out and gets no justice. He asks his friends for pity. Then he says that his Redeemer lives, and that he will see God on his side.",
+   "quote": "know now that God has subverted me, and has surrounded me with his net.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "scholar": "Whether the Redeemer of 19:25 is God is debated (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "whose-error-is-it": [
+  {
+   "find": "whose-error-is-it",
+   "work": "Job",
+   "place": "Job 19:4-5",
+   "account": "Job says that if he has erred, the error remains with himself. If the friends will magnify themselves against him, they should know that God has subverted him.",
+   "quote": "If it is true that I have erred, my error remains with myself.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "scholar": "That the error has harmed no one else is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "reports-arrive-over-each-other": [
+  {
+   "find": "sole-survivor-reports",
+   "work": "Job",
+   "place": "Job 1:13-20",
+   "account": "Four messengers tell of oxen and donkeys, sheep, camels, and then the sons and daughters. Each says he alone has escaped to tell it, and three times the next comes while the last still speaks. Only after the fourth does Job rise and tear his robe.",
+   "quote": "While he was still speaking, another also came and said",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "cause-never-told-to-the-one-it-hit": [
+  {
+   "find": "tested-man-never-told",
+   "work": "Job",
+   "place": "Job 1:6-2:7",
+   "account": "The reader hears both talks between Yahweh and Satan and knows that Job is ruined \"without cause\". Job hears only the messengers. Neither he nor his friends are shown to know of the talks.",
+   "quote": "although you incited me against him, to ruin him without cause",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "scholar": "That they never learn of it is read from the text's silence.",
+   "checked": "opened"
+  },
+  {
+   "find": "tested-man-never-told",
+   "work": "Job",
+   "place": "Job 42:7-17",
+   "account": "Yahweh rules on the friends, accepts Job and gives him twice what he had. The ruling is spoken to Eliphaz and mentions neither Satan nor the test. No one is said to tell Job. His kin comfort him for the evil that Yahweh had brought on him.",
+   "quote": "Yahweh gave Job twice as much as he had before.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "That he is never told is read from the text's silence. Satan does not appear after chapter 2.",
+   "checked": "opened"
+  }
+ ],
+ "help-that-costs-a-confession": [
+  {
+   "find": "relief-for-owning-up",
+   "work": "Job",
+   "place": "Job 8:5-7",
+   "account": "Bildad says that if Job seeks God, and if he were pure and upright, God would surely wake for him and prosper his house.",
+   "quote": "If you were pure and upright, surely now he would awaken for you, and make the habitation of your righteousness prosperous.",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "relief-for-owning-up",
+   "work": "Job",
+   "place": "Job 11:13-19",
+   "account": "Zophar says that if Job sets his heart right and puts the iniquity in his hand far away, he will lift up his face and forget his misery.",
+   "quote": "If iniquity is in your hand, put it far away. Don’t let unrighteousness dwell in your tents.",
+   "source": "https://ebible.org/eng-web/JOB11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "relief-for-owning-up",
+   "work": "Job",
+   "place": "Job 22:21-30",
+   "account": "Eliphaz, who has just listed Job's crimes, tells him to be at peace with God. If he returns and puts unrighteousness away, he will be built up and his prayers will be heard.",
+   "quote": "If you return to the Almighty, you will be built up, if you put away unrighteousness far from your tents.",
+   "source": "https://ebible.org/eng-web/JOB22.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "relief-for-owning-up",
+   "work": "Job",
+   "place": "Job 27:5-6",
+   "account": "Job says he will never say that they are right. He will not put away his integrity until he dies.",
+   "quote": "Far be it from me that I should justify you. Until I die I will not put away my integrity from me.",
+   "source": "https://ebible.org/eng-web/JOB27.htm",
+   "checked": "opened"
+  }
+ ],
+ "weaker-side-sets-the-hearing-terms": [
+  {
+   "find": "terms-for-a-hearing",
+   "work": "Job",
+   "place": "Job 9:34-35",
+   "account": "Job asks that God take his rod away and not let his terror make him afraid; then he would speak.",
+   "quote": "Let him take his rod away from me. Let his terror not make me afraid",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "terms-for-a-hearing",
+   "work": "Job",
+   "place": "Job 13:20-22",
+   "account": "Job names the two things to God: withdraw your hand, and do not let your terror frighten me. Then either may call and the other answer.",
+   "quote": "Then call, and I will answer, or let me speak, and you answer me.",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "terms-for-a-hearing",
+   "work": "Job",
+   "place": "Job 33:5-7",
+   "account": "Elihu says he too is formed out of clay, so his terror will not make Job afraid. He tells Job to answer him if he can.",
+   "quote": "Behold, my terror will not make you afraid, neither will my pressure be heavy on you.",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "terms-for-a-hearing",
+   "work": "Job",
+   "place": "Job 38:1-3",
+   "account": "Yahweh speaks out of the whirlwind and settles the order: he will question, and Job will answer.",
+   "quote": "Brace yourself like a man, for I will question you, then you answer me!",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "scholar": "Here the stronger side sets the order. It takes the first of the two that Job offered at 13:22; the text does not point back.",
+   "checked": "opened"
+  }
+ ],
+ "one-contribution-nobody-answered": [
+  {
+   "find": "speaker-no-one-answers",
+   "work": "Job",
+   "place": "Job 33:5-33",
+   "account": "Elihu tells Job to answer him if he can, and again to speak if he has anything to say. He goes on for four more chapters and no answer is recorded.",
+   "quote": "If you can, answer me. Set your words in order before me, and stand up.",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "speaker-no-one-answers",
+   "work": "Job",
+   "place": "Job 42:7-9",
+   "account": "Yahweh's ruling names Eliphaz and his two friends, Bildad and Zophar. Elihu is not mentioned.",
+   "quote": "So Eliphaz the Temanite and Bildad the Shuhite and Zophar the Naamathite went and did what Yahweh commanded them",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "Many scholars take Elihu's speeches for a later addition (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "sits-with-him-until-he-speaks": [
+  {
+   "find": "sit-silent-till-he-speaks",
+   "work": "Job",
+   "place": "Job 2:11-3:1",
+   "account": "Three friends make an appointment to come and comfort Job. They weep, tear their robes, and sit with him on the ground seven days and seven nights without a word, because they see how great his grief is. After this Job speaks first.",
+   "quote": "So they sat down with him on the ground seven days and seven nights, and no one spoke a word to him, for they saw that his grief was very great.",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "speak-to-the-one-who-decides": [
+  {
+   "find": "turn-from-helpers-to-the-judge",
+   "work": "Job",
+   "place": "Job 7:7-21",
+   "account": "Job begins by talking of hard labour, then says \"remember that my life is a breath\", and from there speaks to God in the second person to the end of the speech.",
+   "quote": "How long will you not look away from me, nor leave me alone until I swallow down my spittle?",
+   "source": "https://ebible.org/eng-web/JOB07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "turn-from-helpers-to-the-judge",
+   "work": "Job",
+   "place": "Job 13:20-28",
+   "account": "Having told the friends to be silent, Job asks God for two things and then questions him.",
+   "quote": "Only don’t do two things to me, then I will not hide myself from your face",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "turn-from-helpers-to-the-judge",
+   "work": "Job",
+   "place": "Job 30:20-23",
+   "account": "In his last long speech Job says to God that he cries and gets no answer, and that God only gazes at him.",
+   "quote": "I cry to you, and you do not answer me. I stand up, and you gaze at me.",
+   "source": "https://ebible.org/eng-web/JOB30.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "turn-from-helpers-to-the-judge",
+   "work": "Job",
+   "place": "Job 42:8",
+   "account": "Yahweh tells the friends that Job shall pray for them, and that he will accept him.",
+   "quote": "my servant Job shall pray for you, for I will accept him",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "In this text no speech of the three friends or of Elihu addresses God.",
+   "checked": "opened"
+  },
+  {
+   "find": "turn-from-helpers-to-the-judge",
+   "work": "Job",
+   "place": "Job 13:1-4",
+   "account": "Job says that he knows what the friends know, but he wants to speak to the Almighty. He calls them forgers of lies and physicians of no value. He is still speaking to them; he turns to God at 13:20.",
+   "quote": "Surely I would speak to the Almighty. I desire to reason with God.",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "appeal-cut-off-before-it-is-made",
+   "work": "Job",
+   "place": "Job 5:1",
+   "account": "Eliphaz tells Job to call, and asks whether any will answer him, and to which of the holy ones he will turn. A few lines on he says that he himself would seek God and commit his cause to him (5:8).",
+   "quote": "Call now; is there any who will answer you? To which of the holy ones will you turn?",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "scholar": "That the questions expect the answer \"none\" is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "role-that-everyone-describes": [
+  {
+   "find": "a-helper-looked-for-in-the-gap",
+   "work": "Job",
+   "place": "Job 9:33-35",
+   "account": "Job says there is no umpire. If God's rod were taken away he would speak without fear.",
+   "quote": "There is no umpire between us",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "a-helper-looked-for-in-the-gap",
+   "work": "Job",
+   "place": "Job 16:19-21",
+   "account": "Job says that even now his witness is in heaven, one who vouches for him on high, and he wants him to maintain a man's right with God.",
+   "quote": "Even now, behold, my witness is in heaven. He who vouches for me is on high.",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "scholar": "Who the witness is (God himself or another) the text does not say.",
+   "checked": "opened"
+  },
+  {
+   "find": "a-helper-looked-for-in-the-gap",
+   "work": "Job",
+   "place": "Job 19:25-27",
+   "account": "Job says he knows that his Redeemer lives and will stand upon the earth in the end, and that he himself will see God on his side.",
+   "quote": "But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.",
+   "source": "https://ebible.org/eng-web/JOB19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "a-helper-looked-for-in-the-gap",
+   "work": "Job",
+   "place": "Job 33:23-26",
+   "account": "Elihu speaks of an angel, an interpreter, one among a thousand, who shows a man what is right for him. Then God is gracious, says he has found a ransom, and the man is restored.",
+   "quote": "If there is beside him an angel, an interpreter, one among a thousand, to show to man what is right for him",
+   "source": "https://ebible.org/eng-web/JOB33.htm",
+   "checked": "opened"
+  }
+ ],
+ "accuser-asked-to-stand-surety": [
+  {
+   "find": "creditor-stands-surety",
+   "work": "Job",
+   "place": "Job 17:3-4",
+   "account": "Job asks God to give a pledge and be collateral for him with himself, for who else will strike hands with him? God has hidden the friends' hearts from understanding.",
+   "quote": "Now give a pledge. Be collateral for me with yourself. Who is there who will strike hands with me?",
+   "source": "https://ebible.org/eng-web/JOB17.htm",
+   "checked": "opened"
+  }
+ ],
+ "says-which-help-he-wants": [
+  {
+   "find": "listening-is-the-comfort",
+   "work": "Job",
+   "place": "Job 21:2-5",
+   "account": "Job asks them to listen well and let this be their consolation. After he has spoken they may mock on. He bids them look at him and lay a hand on their mouths.",
+   "quote": "Listen diligently to my speech. Let this be your consolation.",
+   "source": "https://ebible.org/eng-web/JOB21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "listening-is-the-comfort",
+   "work": "Job",
+   "place": "Job 13:5-6",
+   "account": "Job says their silence would be their wisdom, and asks them to hear his reasoning.",
+   "quote": "Oh that you would be completely silent! Then you would be wise.",
+   "source": "https://ebible.org/eng-web/JOB13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "asked-for-nothing-but-the-truth",
+   "work": "Job",
+   "place": "Job 6:21-24",
+   "account": "Job says his friends see a terror and are afraid. He never said \"give to me\" or \"redeem me\". He asks them to teach him and make him understand his error.",
+   "quote": "Did I ever say, ‘Give to me’? or, ‘Offer a present for me from your substance’?",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "those-who-make-it-go-without": [
+  {
+   "find": "those-who-make-it-go-without",
+   "work": "Job",
+   "place": "Job 24:2-12",
+   "account": "Job tells of people who move landmarks, take the orphan's donkey and the widow's ox. The poor glean the vineyard of the wicked, lie naked, carry sheaves hungry and tread wine presses thirsty. The wounded cry out, yet God does not regard it.",
+   "quote": "They make oil within the walls of these men. They tread wine presses, and suffer thirst.",
+   "source": "https://ebible.org/eng-web/JOB24.htm",
+   "checked": "opened"
+  }
+ ],
+ "full-stop-so-that-all-look": [
+  {
+   "find": "work-stopped-so-they-look",
+   "work": "Job",
+   "place": "Job 37:6-8",
+   "account": "Elihu says that God tells the snow to fall and seals up the hand of every man, so that all may know it. Then the animals take cover in their dens.",
+   "quote": "He seals up the hand of every man, that all men whom he has made may know it.",
+   "source": "https://ebible.org/eng-web/JOB37.htm",
+   "checked": "opened"
+  }
+ ],
+ "strong-enough-but-will-he-do-it": [
+  {
+   "find": "strong-is-not-the-same-as-trusted",
+   "work": "Job",
+   "place": "Job 39:9-12",
+   "account": "Yahweh asks whether the wild ox will serve Job, stay by his trough and keep the furrow. Will Job trust him because his strength is great, leave his labour to him, and rely on him to bring home the grain?",
+   "quote": "Will you trust him, because his strength is great? Or will you leave to him your labor?",
+   "source": "https://ebible.org/eng-web/JOB39.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "strong-is-not-the-same-as-trusted",
+   "work": "Job",
+   "place": "Job 41:1-8",
+   "account": "Of Leviathan he asks whether he will make petitions, speak soft words, or make a covenant to be Job's servant for ever. Lay a hand on him, he says, and you will not do it again.",
+   "quote": "Will he make a covenant with you, that you should take him for a servant forever?",
+   "source": "https://ebible.org/eng-web/JOB41.htm",
+   "checked": "opened"
+  }
+ ],
+ "later-rounds-drop-the-way-back": [
+  {
+   "find": "second-round-without-a-way-back",
+   "work": "Job",
+   "place": "Job 5:17-26",
+   "account": "First round: Eliphaz tells Job not to despise correction and promises rescue, a tent in peace, many offspring and a full age.",
+   "quote": "You will know that your tent is in peace.",
+   "source": "https://ebible.org/eng-web/JOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "second-round-without-a-way-back",
+   "work": "Job",
+   "place": "Job 8:20-22",
+   "account": "First round: Bildad has told Job to seek God (8:5-7). Near the end he says that God will yet fill Job's mouth with laughter. His last line is that the tent of the wicked will be no more.",
+   "quote": "He will still fill your mouth with laughter, your lips with shouting.",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "second-round-without-a-way-back",
+   "work": "Job",
+   "place": "Job 11:13-20",
+   "account": "First round: Zophar promises that Job will forget his misery if he puts iniquity away. His last verse is about the wicked, who have no way to flee.",
+   "quote": "for you will forget your misery. You will remember it like waters that have passed away.",
+   "source": "https://ebible.org/eng-web/JOB11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "second-round-without-a-way-back",
+   "work": "Job",
+   "place": "Job 18:5-21",
+   "account": "Second round: Bildad describes only the end of the wicked. He says nothing of what Job could do. Eliphaz (15:20-35) and Zophar (20:4-29) do the same.",
+   "quote": "Surely such are the dwellings of the unrighteous.",
+   "source": "https://ebible.org/eng-web/JOB18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "second-round-without-a-way-back",
+   "work": "Job",
+   "place": "Job 22:21-30",
+   "account": "Third round: Eliphaz, after naming crimes (22:5-9), offers peace again if Job returns to the Almighty. He alone does so: Bildad's last speech (25) offers nothing, and Zophar does not speak again.",
+   "quote": "Acquaint yourself with him now, and be at peace. By it, good will come to you.",
+   "source": "https://ebible.org/eng-web/JOB22.htm",
+   "checked": "opened"
+  }
+ ],
+ "waiting-uses-up-strength": [
+  {
+   "find": "waiting-needs-strength-and-an-end",
+   "work": "Job",
+   "place": "Job 6:8-13",
+   "account": "Job wishes that God would cut him off. He asks what his strength is that he should wait, and what his end is that he should be patient. He is not stone or bronze.",
+   "quote": "What is my strength, that I should wait? What is my end, that I should be patient?",
+   "source": "https://ebible.org/eng-web/JOB06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "waiting-needs-strength-and-an-end",
+   "work": "Job",
+   "place": "Job 7:1-6",
+   "account": "Job sets himself beside a servant who longs for the shadow and a hireling who looks for his wages. He is given months of misery and nights without rest, and his days are spent without hope.",
+   "quote": "As a servant who earnestly desires the shadow, as a hireling who looks for his wages",
+   "source": "https://ebible.org/eng-web/JOB07.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "planned-as-if-the-good-days-would-last": [
+  {
+   "find": "planned-on-the-good-days",
+   "work": "Job",
+   "place": "Job 29:18-20",
+   "account": "Job tells what he used to say to himself: he would die in his own house, his days as many as the sand, his root by the water, his glory fresh.",
+   "quote": "Then I said, ‘I will die in my own house, I will count my days as the sand.",
+   "source": "https://ebible.org/eng-web/JOB29.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "planned-on-the-good-days",
+   "work": "Job",
+   "place": "Job 30:26",
+   "account": "Now he says that when he looked for good, evil came.",
+   "quote": "When I looked for good, then evil came. When I waited for light, darkness came.",
+   "source": "https://ebible.org/eng-web/JOB30.htm",
+   "checked": "opened"
+  }
+ ],
+ "why-not-stopped-here-either": [
+  {
+   "find": "why-moved-forward-step-by-step",
+   "work": "Job",
+   "place": "Job 3:11-26",
+   "account": "Job asks why he did not die at birth, why knees and breasts received him, and then why light is given to those in misery who long for death. It ends without an answer: he has no rest, but trouble comes.",
+   "quote": "Why is light given to him who is in misery, life to the bitter in soul",
+   "source": "https://ebible.org/eng-web/JOB03.htm",
+   "checked": "opened"
+  }
+ ],
+ "rule-read-backwards": [
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 4:7-9",
+   "account": "Eliphaz asks Job to name anyone innocent who ever perished. From what he has seen, he says, those who plow iniquity reap it.",
+   "quote": "Remember, now, who ever perished, being innocent? Or where were the upright cut off?",
+   "source": "https://ebible.org/eng-web/JOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 8:3-7",
+   "account": "Bildad says God does not pervert justice. If Job's children sinned, God has given them over to it, and if Job were pure God would now act for him.",
+   "quote": "If your children have sinned against him, he has delivered them into the hand of their disobedience.",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 11:4-6",
+   "account": "Zophar takes up Job's claim to be clean. He wishes God would speak against him, and says that God exacts less from Job than his iniquity deserves.",
+   "quote": "Know therefore that God exacts of you less than your iniquity deserves.",
+   "source": "https://ebible.org/eng-web/JOB11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 18:5-21",
+   "account": "Bildad lists what befalls the wicked, from the lamp put out to no son left, and closes: such are the dwellings of the unrighteous.",
+   "quote": "Surely such are the dwellings of the unrighteous. This is the place of him who doesn’t know God.",
+   "source": "https://ebible.org/eng-web/JOB18.htm",
+   "scholar": "That the portrait is aimed at Job is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 16:8",
+   "account": "Job says his own wasted body stands up as a witness against him.",
+   "quote": "This is a witness against me. My leanness rises up against me. It testifies to my face.",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 42:7-8",
+   "account": "Yahweh tells Eliphaz that he and his two friends have not spoken of him what is right, as Job has.",
+   "quote": "for you have not spoken of me the thing that is right, as my servant Job has.",
+   "source": "https://ebible.org/eng-web/JOB42.htm",
+   "scholar": "Which of their words were wrong the text does not say.",
+   "checked": "opened"
+  }
+ ],
+ "look-at-what-feeds-it": [
+  {
+   "find": "fed-roots-cut-off",
+   "work": "Job",
+   "place": "Job 8:11-19",
+   "account": "Bildad says papyrus cannot grow without mire: while still green and uncut it withers before any other reed. So it goes with those who forget God; such a man leans on his house, a spider's web, and it does not stand. When he is torn out, his place denies having seen him.",
+   "quote": "While it is yet in its greenness, not cut down, it withers before any other reed.",
+   "source": "https://ebible.org/eng-web/JOB08.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "say-what-drives-the-answer": [
+  {
+   "find": "answering-because-stung",
+   "work": "Job",
+   "place": "Job 20:2-3",
+   "account": "Zophar says his thoughts answer because of the haste in him: he has heard a reproof that puts him to shame.",
+   "quote": "I have heard the reproof which puts me to shame. The spirit of my understanding answers me.",
+   "source": "https://ebible.org/eng-web/JOB20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "answering-because-stung",
+   "work": "Job",
+   "place": "Job 32:18-20",
+   "account": "Elihu says he is full of words and like new wineskins ready to burst. He will speak so that he may be refreshed.",
+   "quote": "I will speak, that I may be refreshed. I will open my lips and answer.",
+   "source": "https://ebible.org/eng-web/JOB32.htm",
+   "checked": "opened"
+  }
+ ],
+ "say-which-of-three-it-is": [
+  {
+   "find": "one-act-three-possible-reasons",
+   "work": "Job",
+   "place": "Job 37:11-13",
+   "account": "Elihu says that God turns the clouds about to do what he commands, whether for correction, for his land, or for loving kindness.",
+   "quote": "whether it is for correction, or for his land, or for loving kindness, that he causes it to come.",
+   "source": "https://ebible.org/eng-web/JOB37.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-act-three-possible-reasons",
+   "work": "Job",
+   "place": "Job 36:31-33",
+   "account": "Elihu says that by these same clouds God judges the people and gives food in abundance.",
+   "quote": "For by these he judges the people. He gives food in abundance.",
+   "source": "https://ebible.org/eng-web/JOB36.htm",
+   "checked": "opened"
+  }
+ ],
+ "serves-those-the-asker-never-sees": [
+  {
+   "find": "runs-with-no-one-watching",
+   "work": "Job",
+   "place": "Job 38:25-27",
+   "account": "Yahweh asks who cuts a channel for rain on a land where there is no man, to satisfy the waste ground and make grass grow.",
+   "quote": "to cause it to rain on a land where there is no man, on the wilderness, in which there is no man",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "runs-with-no-one-watching",
+   "work": "Job",
+   "place": "Job 38:39-41",
+   "account": "Yahweh asks whether Job hunts for the lioness, and who feeds the raven when its young cry to God.",
+   "quote": "Who provides for the raven his prey, when his young ones cry to God, and wander for lack of food?",
+   "source": "https://ebible.org/eng-web/JOB38.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "runs-with-no-one-watching",
+   "work": "Job",
+   "place": "Job 39:1-8",
+   "account": "Goats and does give birth at a time Job does not know, and their young go off and do not return. The wild donkey has the salt land for a home and scorns the city and the driver.",
+   "quote": "He scorns the tumult of the city, neither does he hear the shouting of the driver.",
+   "source": "https://ebible.org/eng-web/JOB39.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "runs-with-no-one-watching",
+   "work": "Job",
+   "place": "Job 39:26-30",
+   "account": "Yahweh asks whether the hawk soars by Job's wisdom, or the eagle nests on the cliff at his command.",
+   "quote": "Is it at your command that the eagle mounts up, and makes his nest on high?",
+   "source": "https://ebible.org/eng-web/JOB39.htm",
+   "checked": "opened"
+  }
+ ],
+ "goes-out-as-it-came-in": [
+  {
+   "find": "caught-by-his-own-means",
+   "work": "Job",
+   "place": "Job 27:16-19",
+   "account": "Job says that the wicked may heap up silver and clothing, but the just will wear it and the innocent divide it.",
+   "quote": "he may prepare it, but the just will put it on, and the innocent will divide the silver.",
+   "source": "https://ebible.org/eng-web/JOB27.htm",
+   "checked": "opened"
+  }
+ ],
+ "deed-brings-its-own-result": [
+  {
+   "find": "rule-read-backwards",
+   "work": "Job",
+   "place": "Job 15:20-35",
+   "account": "Eliphaz describes the wicked man's pain, terror and burnt branches, and gives the cause: he stretched out his hand against God.",
+   "quote": "the wicked man writhes in pain all his days, even the number of years that are laid up for the oppressor.",
+   "source": "https://ebible.org/eng-web/JOB15.htm",
+   "scholar": "That the portrait is aimed at Job is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "words-given-to-the-one-who-returns": [
+  {
+   "find": "own-up-to-what-you-cannot-see",
+   "work": "Job",
+   "place": "Job 34:31-33",
+   "account": "Elihu asks whether anyone has said to God: I am guilty, I will not offend any more, teach me what I do not see. Job must choose, not he.",
+   "quote": "Teach me that which I don’t see. If I have done iniquity, I will do it no more",
+   "source": "https://ebible.org/eng-web/JOB34.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-better-than-where-it-came-from": [
+  {
+   "find": "output-no-cleaner-than-its-source",
+   "work": "Job",
+   "place": "Job 14:4",
+   "account": "Job asks who can bring a clean thing out of an unclean one, and answers: no one. He uses it to ask God to look away.",
+   "quote": "Who can bring a clean thing out of an unclean? Not one.",
+   "source": "https://ebible.org/eng-web/JOB14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "output-no-cleaner-than-its-source",
+   "work": "Job",
+   "place": "Job 15:14",
+   "account": "Eliphaz asks how one born of a woman could be righteous. He uses it against Job.",
+   "quote": "What is he who is born of a woman, that he should be righteous?",
+   "source": "https://ebible.org/eng-web/JOB15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "output-no-cleaner-than-its-source",
+   "work": "Job",
+   "place": "Job 25:4",
+   "account": "Bildad asks the same.",
+   "quote": "Or how can he who is born of a woman be clean?",
+   "source": "https://ebible.org/eng-web/JOB25.htm",
+   "checked": "opened"
+  }
+ ],
+ "loss-counted-from-what-you-began-with": [
+  {
+   "find": "count-loss-from-zero",
+   "work": "Job",
+   "place": "Job 1:20-22",
+   "account": "Job tears his robe, shaves his head and worships. He says he came naked and will return naked, and that Yahweh gave and Yahweh has taken away. The text says he did not charge God with wrongdoing.",
+   "quote": "Naked I came out of my mother’s womb, and naked will I return there.",
+   "source": "https://ebible.org/eng-web/JOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "count-loss-from-zero",
+   "work": "Job",
+   "place": "Job 2:10",
+   "account": "Job answers his wife that they receive good at God's hand and so should receive evil too. The text says he did not sin with his lips.",
+   "quote": "Shall we receive good at the hand of God, and shall we not receive evil?",
+   "source": "https://ebible.org/eng-web/JOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "curses-the-day-and-not-the-one-behind-it": [
+  {
+   "find": "strike-the-day-from-the-calendar",
+   "work": "Job",
+   "place": "Job 3:1-10",
+   "account": "Job curses the day of his birth and the night of his conception. He asks that darkness claim them, that the night not come into the number of the months, and gives the reason: it did not keep him from being born.",
+   "quote": "Let it not rejoice among the days of the year. Let it not come into the number of the months.",
+   "source": "https://ebible.org/eng-web/JOB03.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-advice-held-against-him": [
+  {
+   "find": "helper-told-to-take-his-own-advice",
+   "work": "Job",
+   "place": "Job 4:2-6",
+   "account": "Eliphaz asks whether Job will be grieved if someone speaks. He says Job has taught many and held up the falling, but now it touches him and he is troubled. He asks whether his piety is not his confidence.",
+   "quote": "But now it has come to you, and you faint. It touches you, and you are troubled.",
+   "source": "https://ebible.org/eng-web/JOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "claims-sorted-by-when-the-answer-is-too-late": [
+  {
+   "find": "remedy-after-he-is-gone",
+   "work": "Job",
+   "place": "Job 7:21",
+   "account": "Job asks why God does not pardon him now. He will lie down in the dust, and God will seek him and he will not be.",
+   "quote": "For now will I lie down in the dust. You will seek me diligently, but I will not be.",
+   "source": "https://ebible.org/eng-web/JOB07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "remedy-after-he-is-gone",
+   "work": "Job",
+   "place": "Job 16:22",
+   "account": "Having called on a witness in heaven, Job gives the reason for haste: in a few years he goes the way of no return.",
+   "quote": "For when a few years have come, I will go the way of no return.",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  }
+ ],
+ "taken-down-layer-by-layer-to-the-name": [
+  {
+   "find": "undone-layer-by-layer",
+   "work": "Job",
+   "place": "Job 18:5-19",
+   "account": "Bildad says the lamp of the wicked goes out, his steps shorten, the firstborn of death devours his members, he is rooted out of his tent, sulfur is scattered on it, root and branch are cut off, his memory perishes and he has no son or grandson left.",
+   "quote": "His memory will perish from the earth. He will have no name in the street.",
+   "source": "https://ebible.org/eng-web/JOB18.htm",
+   "checked": "opened"
+  }
+ ]
+}

@@ -14,13 +14,14 @@ how many words of argv a log line names it by: the binary and its verb
 const NAME_WORDS = 3;
 
 /**
-`$HOME/.local/bin/<argv[0]>` run on the rest; resolves its stdout, or undefined after one dim log line when it cannot
-start, times out or exits non-zero. Never rejects: no binary may break a session
+`$HOME/.local/bin/<argv[0]>` run on the rest; resolves its stdout, or undefined when it cannot start, times out or exits
+past `most`, one dim log line for each of these and for any other non-zero exit. Never rejects: no binary may break a
+session
 */
 async function run(
   $: EngineInterface,
   argv: readonly string[],
-  init?: ProcessRunInit,
+  { most = 0, ...init }: ProcessRunInit & { most?: number } = {},
 ): Promise<string | undefined> {
   const [bin = '', ...rest] = argv;
   const name = argv.slice(0, NAME_WORDS).join(' ');
@@ -34,7 +35,7 @@ async function run(
     return ran?.stdout;
   }
   $.ui.log(`${name} exited ${ran.exitCode}: ${ran.stderr.trim().split('\n', 1)[0] ?? ''}`);
-  return undefined;
+  return ran.exitCode > most ? undefined : ran.stdout;
 }
 
 /**

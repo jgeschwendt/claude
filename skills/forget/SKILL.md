@@ -1,6 +1,6 @@
 ---
 name: forget
-description: Erase the current conversation so that nothing of it is kept, then close the session: no archive copy, no memory extraction, not recoverable. Every other ending, /end included, is archived into sandman. Use on "/forget", "forget this session", "delete this session", "erase this session".
+description: Erase the current conversation, then close the session: no transcript, no archive copy, no memory extraction, no undo; it says first what survives elsewhere. Every other ending, /end included, is archived into sandman. Use on "/forget", "forget this session", "delete this session", "erase this session".
 ---
 
 # /forget
@@ -13,10 +13,25 @@ Kill only processes this session launched, by their own PIDs. Other sessions run
 
 ## 2. Say what happens
 
+The erasure deletes the plan files that carry this session's id. This lists the others that it or its subagents created in `~/.claude/plans`, one per line, in JSON where a name needs it:
+
+```sh
+bun ~/.claude/skills/end/session.ts --plans
+```
+
+No line: ask nothing. Any: show him the list and ask which to delete: all, none, or those he names. Say with the question that a plan he keeps can quote what he is erasing, and that another session may use one he deletes. Delete only what he picks; without an answer, erase nothing.
+
 Before the erasure, since the close can cut off anything written after it, tell the owner:
 
-- The conversation is about to be erased for good. Most of it goes now and the rest once the session has exited; a macOS notification appears only if that does not finish.
-- What survives is outside this session's files: a memory a consolidate already merged keeps that text in its body, this session's id stays in subether's state folder, every error it had in nociceptor stays there under that id, resolved ones too, one left open is raised to him, one raised before keeps its reason, which can quote up to 500 characters of this session's last words, and this reply may still be on his screen or in his terminal's scrollback.
+- The conversation is about to be erased for good. Most of it goes now and the rest once the session has exited; a macOS notification appears if that does not finish, and says what is left to do. Silence is no proof: a process killed midway says nothing.
+- **What survives can quote what he is erasing, a secret included:**
+  - a large paste that another session pasted too, in `~/.claude/paste-cache`; and a plan he chose to keep, or that this session wrote other than by creating it with Write, in `~/.claude/plans`;
+  - every error in nociceptor that it logged, raised or resolved, whoever owns it, a damaged copy too: its `source`, `input` and `why`, up to 4,096 bytes each, and what the session wrote to raise or resolve it. A resolved one stays for a year at least;
+  - the git history of `~/.sandman`, pushed to its private GitHub repository about every 15 minutes: a memory, knowledge page or ledger line of this session that was synced before now can be read there still;
+  - agent-tap's `~/.local/state/agent-tap/events.jsonl`: the first 200 characters of each prompt, message, report and error;
+  - a memory a consolidate already merged, which keeps that text in its body, and a deferred intention, which stays without its link to the session;
+  - whatever this session wrote or sent outside its own record, and another session's lines that mention it;
+  - this reply, on his screen or in his terminal's scrollback.
 
 ## 3. Erase and close
 

@@ -1,0 +1,911 @@
+{
+ "penalty-is-the-fault": [
+  {
+   "find": "penalty-in-the-shape-of-the-act",
+   "work": "Hosea",
+   "place": "Hosea 4:6",
+   "account": "Yahweh says his people are destroyed for lack of knowledge. Because you have rejected knowledge I will reject you as priest; because you forgot your God's law I will forget your children.",
+   "quote": "Because you have rejected knowledge, I will also reject you, that you may be no priest to me. Because you have forgotten your God’s law, I will also forget your children.",
+   "source": "https://ebible.org/eng-web/HOS04.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-word-that-points-to-a-shared-list": [
+  {
+   "find": "place-name-that-recalls-the-case",
+   "work": "Hosea",
+   "place": "Hosea 9:9-10",
+   "account": "They have corrupted themselves as in the days of Gibeah. Yahweh found Israel like grapes in the wilderness, but they came to Baal Peor and became abominable like what they loved.",
+   "quote": "They have deeply corrupted themselves, as in the days of Gibeah. He will remember their iniquity.",
+   "source": "https://ebible.org/eng-web/HOS09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "place-name-that-recalls-the-case",
+   "work": "Hosea",
+   "place": "Hosea 10:9",
+   "account": "Israel is told that it has sinned from the days of Gibeah, and \"there they remained\".",
+   "quote": "Israel, you have sinned from the days of Gibeah. There they remained.",
+   "source": "https://ebible.org/eng-web/HOS10.htm",
+   "checked": "opened"
+  }
+ ],
+ "survey-along-the-course": [
+  {
+   "find": "answer-passed-down-the-line",
+   "work": "Hosea",
+   "place": "Hosea 2:21-22",
+   "account": "Yahweh says he will respond to the heavens, and they will respond to the earth. The earth will respond to the grain, wine and oil, and they will respond to Jezreel.",
+   "quote": "I will respond to the heavens, and they will respond to the earth; and the earth will respond to the grain, and the new wine, and the oil; and they will respond to Jezreel.",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "checked": "opened"
+  }
+ ],
+ "motion-known-by-side-signs": [
+  {
+   "find": "decline-the-owner-has-not-noticed",
+   "work": "Hosea",
+   "place": "Hosea 7:8-9",
+   "account": "Ephraim mixes himself among the nations and is a pancake not turned over. Strangers have devoured his strength and he does not realize it. Gray hairs are here and there on him and he does not realize it.",
+   "quote": "Strangers have devoured his strength, and he doesn’t realize it. Indeed, gray hairs are here and there on him, and he doesn’t realize it.",
+   "source": "https://ebible.org/eng-web/HOS07.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "rule-as-waste-paper": [
+  {
+   "find": "own-written-rules-read-as-foreign",
+   "work": "Hosea",
+   "place": "Hosea 8:12",
+   "account": "Yahweh says he wrote for Ephraim the many things of his law, but they were regarded as a strange thing.",
+   "quote": "I wrote for him the many things of my law, but they were regarded as a strange thing.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "checked": "opened"
+  }
+ ],
+ "ask-for-the-day-after": [
+  {
+   "find": "full-then-proud-then-forgetful",
+   "work": "Hosea",
+   "place": "Hosea 13:4-8",
+   "account": "Yahweh says he knew them in the wilderness, in the land of great drought. According to their pasture they were filled; they were filled and their heart was exalted; therefore they have forgotten him. Therefore he is like a lion to them.",
+   "quote": "they were filled, and their heart was exalted. Therefore they have forgotten me.",
+   "source": "https://ebible.org/eng-web/HOS13.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-carriers-that-fail-apart": [
+  {
+   "find": "same-message-by-many-carriers",
+   "work": "Hosea",
+   "place": "Hosea 12:10-13",
+   "account": "Yahweh says he has spoken to the prophets, multiplied visions and used parables by their ministry. By a prophet he brought Israel out of Egypt, and by a prophet he was preserved.",
+   "quote": "I have also spoken to the prophets, and I have multiplied visions; and by the ministry of the prophets I have used parables.",
+   "source": "https://ebible.org/eng-web/HOS12.htm",
+   "checked": "opened"
+  }
+ ],
+ "name-turned-over-when-the-state-turns": [
+  {
+   "find": "not-my-people-becomes-my-people",
+   "work": "Hosea",
+   "place": "Hosea 1:4-10; 2:1; 2:23",
+   "account": "The prophet has to call his daughter Not Loved and his son Not My People, as a sentence on Israel. Then it is said that where they were told 'You are not my people' they will be called sons of the living God. The names are turned round and the people are told to use the new ones to each other.",
+   "take": "Change the label in the same place where the old one was given, and have the members use it.",
+   "quote": "in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’",
+   "source": "https://ebible.org/eng-web/HOS01.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-thing-harms-one-and-helps-the-other": [
+  {
+   "find": "same-road-walked-or-stumbled-on",
+   "work": "Hosea",
+   "place": "Hosea 14:9",
+   "account": "The book ends with a question: who is wise, that he may understand these things? The ways of Yahweh are right; the righteous walk in them, but the rebellious stumble in them.",
+   "quote": "For the ways of Yahweh are right, and the righteous walk in them, but the rebellious stumble in them.",
+   "source": "https://ebible.org/eng-web/HOS14.htm",
+   "checked": "opened"
+  }
+ ],
+ "new-name-with-new-charge": [
+  {
+   "find": "retire-the-old-title",
+   "work": "Hosea",
+   "place": "Hosea 2:16-17",
+   "account": "Yahweh says that in that day she will call him \"my husband\" and no longer \"my master\". He will take the names of the Baals out of her mouth, and they will no longer be mentioned.",
+   "quote": "you will call me ‘my husband,’ and no longer call me ‘my master.’",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "scholar": "The word for \"my master\" is close to the name Baal (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "refusal-sets-hard": [
+  {
+   "find": "deeds-that-bar-the-way-back",
+   "work": "Hosea",
+   "place": "Hosea 5:4-7",
+   "account": "Their deeds will not allow them to turn to their God, for a spirit of prostitution is within them. They will go with flocks and herds to seek Yahweh but will not find him, for he has withdrawn from them.",
+   "quote": "Their deeds won’t allow them to turn to their God, for the spirit of prostitution is within them, and they don’t know Yahweh.",
+   "source": "https://ebible.org/eng-web/HOS05.htm",
+   "checked": "opened"
+  }
+ ],
+ "fault-rises-to-the-top": [
+  {
+   "find": "nobody-else-may-bring-the-charge",
+   "work": "Hosea",
+   "place": "Hosea 4:4-6",
+   "account": "After his charge against the land Yahweh says that no man is to bring a charge or accuse. The one he speaks to will stumble, and the prophet with him. His people are destroyed for lack of knowledge. Because this one has rejected knowledge, he will be rejected as priest.",
+   "quote": "Yet let no man bring a charge, neither let any man accuse; for your people are like those who bring charges against a priest.",
+   "source": "https://ebible.org/eng-web/HOS04.htm",
+   "scholar": "Why nobody is to accuse is not clear from the text; the turn to the priest is a reader's inference from 4:6.",
+   "checked": "opened"
+  }
+ ],
+ "good-words-doubted-heart": [
+  {
+   "find": "fine-return-gone-by-morning",
+   "work": "Hosea",
+   "place": "Hosea 6:1-6",
+   "account": "The people say: let us return, for he has torn us and will heal us; after two days he will revive us and on the third day raise us up. The answer is: what shall I do to you? Your love is like a morning cloud and like the dew that disappears early.",
+   "quote": "For your love is like a morning cloud, and like the dew that disappears early.",
+   "source": "https://ebible.org/eng-web/HOS06.htm",
+   "scholar": "Verses 1-3 have no speaker named; that they are the people's words, and that they are meant as too quick, is a reader's inference from the answer.",
+   "checked": "opened"
+  }
+ ],
+ "no-gain-for-the-punisher": [
+  {
+   "find": "paid-by-the-fault-they-should-stop",
+   "work": "Hosea",
+   "place": "Hosea 4:7-9",
+   "account": "Yahweh says that as they were multiplied, so they sinned against him. They feed on the sin of his people and set their heart on their iniquity. It will be like people, like priest, and he will punish them for their ways.",
+   "quote": "They feed on the sin of my people, and set their heart on their iniquity.",
+   "source": "https://ebible.org/eng-web/HOS04.htm",
+   "scholar": "That \"they\" are the priests is taken from 4:6 and 4:9. Many take the line of priests eating from the sin offerings (from memory, not checked); the text here says only that they feed on the sin.",
+   "checked": "opened"
+  }
+ ],
+ "silence-is-a-truce": [
+  {
+   "find": "offence-kept-on-file",
+   "work": "Hosea",
+   "place": "Hosea 13:12",
+   "account": "The guilt of Ephraim is stored up; his sin is stored up.",
+   "quote": "The guilt of Ephraim is stored up. His sin is stored up.",
+   "source": "https://ebible.org/eng-web/HOS13.htm",
+   "checked": "opened"
+  }
+ ],
+ "more-rules-more-breaches": [
+  {
+   "find": "more-of-the-remedy-more-of-the-fault",
+   "work": "Hosea",
+   "place": "Hosea 8:11",
+   "account": "Because Ephraim multiplied altars for sinning, they became for him altars for sinning.",
+   "quote": "Because Ephraim has multiplied altars for sinning, they became for him altars for sinning.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "scholar": "Other translations read that the altars were built for dealing with sin and became places to sin (from memory, not checked). On this one's words the first half already calls them altars for sinning.",
+   "checked": "opened"
+  },
+  {
+   "find": "more-of-the-remedy-more-of-the-fault",
+   "work": "Hosea",
+   "place": "Hosea 10:1-2",
+   "account": "Israel is a luxuriant vine. According to the abundance of his fruit he multiplied altars, and as the land prospered they adorned their sacred stones. Their heart is divided, and the altars will be demolished.",
+   "quote": "According to the abundance of his fruit he has multiplied his altars.",
+   "source": "https://ebible.org/eng-web/HOS10.htm",
+   "checked": "opened"
+  }
+ ],
+ "heading-with-who-when-and-where": [
+  {
+   "find": "heading-places-the-word",
+   "work": "Hosea",
+   "place": "Hosea 1:1",
+   "account": "The book opens as Yahweh's word that came to Hosea son of Beeri, in the days of four kings of Judah and of Jeroboam king of Israel.",
+   "quote": "Yahweh’s word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah",
+   "source": "https://ebible.org/eng-web/HOS01.htm",
+   "checked": "opened"
+  }
+ ],
+ "first-result-told-from-the-start": [
+  {
+   "find": "promise-made-of-what-they-lost-sight-of",
+   "work": "Hosea",
+   "place": "Hosea 14:8",
+   "account": "Yahweh asks what he has to do any more with idols. He answers and will take care of Ephraim; he is like a green cypress tree, and from him their fruit is found.",
+   "quote": "I answer, and will take care of him. I am like a green cypress tree; from me your fruit is found.",
+   "source": "https://ebible.org/eng-web/HOS14.htm",
+   "scholar": "The link back to chapter 2, where the crops are credited to others, is a reader's inference.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "penalty-back-to-before-the-start": [
+  {
+   "find": "rescue-run-backwards",
+   "work": "Hosea",
+   "place": "Hosea 8:13",
+   "account": "Yahweh will remember their iniquity and punish their sins, and they will return to Egypt.",
+   "quote": "Now he will remember their iniquity, and punish their sins. They will return to Egypt.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "scholar": "That this undoes the exodus is a reader's inference. In 11:5 it is said that they will not return into the land of Egypt.",
+   "checked": "opened"
+  },
+  {
+   "find": "rescue-run-backwards",
+   "work": "Hosea",
+   "place": "Hosea 9:3",
+   "account": "They will not dwell in Yahweh's land. Ephraim will return to Egypt and eat unclean food in Assyria.",
+   "quote": "They won’t dwell in Yahweh’s land; but Ephraim will return to Egypt, and they will eat unclean food in Assyria.",
+   "source": "https://ebible.org/eng-web/HOS09.htm",
+   "scholar": "That this undoes the exodus is a reader's inference; the bringing out of Egypt is told in 11:1 and 12:13, not here.",
+   "checked": "opened"
+  },
+  {
+   "find": "back-to-the-start-to-begin-again",
+   "work": "Hosea",
+   "place": "Hosea 12:9",
+   "account": "To Ephraim, who boasts of being rich, Yahweh says that he is their God from the land of Egypt and will make them dwell in tents again.",
+   "quote": "I will yet again make you dwell in tents, as in the days of the solemn feast.",
+   "source": "https://ebible.org/eng-web/HOS12.htm",
+   "scholar": "Whether this is a threat or a promise is not said.",
+   "checked": "opened"
+  }
+ ],
+ "charge-in-order-from-gifts-to-mercy": [
+  {
+   "find": "charge-told-as-care-given",
+   "work": "Hosea",
+   "place": "Hosea 11:1-5",
+   "account": "Yahweh says he loved Israel as a child, called his son out of Egypt, taught Ephraim to walk, took them by the arms and bent down to feed him. They sacrificed to the Baals and did not know that he healed them. The Assyrian will be their king, because they refused to repent.",
+   "quote": "Yet I taught Ephraim to walk. I took them by their arms, but they didn’t know that I healed them.",
+   "source": "https://ebible.org/eng-web/HOS11.htm",
+   "scholar": "Yahweh speaks of the people in the image of a father and child; the exodus is told as fact.",
+   "checked": "opened"
+  }
+ ],
+ "old-boundary-stone-stays": [
+  {
+   "find": "leaders-move-the-boundary-stone",
+   "work": "Hosea",
+   "place": "Hosea 5:10",
+   "account": "Yahweh says that the princes of Judah are like those who remove a landmark. He will pour out his wrath on them like water.",
+   "quote": "The princes of Judah are like those who remove a landmark.",
+   "source": "https://ebible.org/eng-web/HOS05.htm",
+   "scholar": "That the wrong is quiet, and in their own favour, is a reader's inference.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "each-option-with-its-end": [
+  {
+   "find": "every-way-out-closed-in-turn",
+   "work": "Hosea",
+   "place": "Hosea 8:7",
+   "account": "They sow the wind and will reap the whirlwind. He has no standing grain; the stalk will yield no head; if it does yield, strangers will swallow it up.",
+   "quote": "The stalk will yield no head. If it does yield, strangers will swallow it up.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "every-way-out-closed-in-turn",
+   "work": "Hosea",
+   "place": "Hosea 9:11-16",
+   "account": "Ephraim's glory will fly away: no birth, no one with child, no conception. Though they bring up children, he will bereave them. Even though they give birth, he will kill the beloved ones of their womb.",
+   "quote": "Though they bring up their children, yet I will bereave them, so that not a man shall be left.",
+   "source": "https://ebible.org/eng-web/HOS09.htm",
+   "checked": "opened"
+  }
+ ],
+ "ready-is-not-gone": [
+  {
+   "find": "time-comes-and-he-does-not-move",
+   "work": "Hosea",
+   "place": "Hosea 13:13",
+   "account": "The sorrows of a travailing woman will come on Ephraim. He is an unwise son, for when it is time he does not come to the opening of the womb.",
+   "quote": "He is an unwise son, for when it is time, he doesn’t come to the opening of the womb.",
+   "source": "https://ebible.org/eng-web/HOS13.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "refusal-with-an-end-point": [
+  {
+   "find": "step-back-until-they-own-it",
+   "work": "Hosea",
+   "place": "Hosea 5:15",
+   "account": "Yahweh says he will go and return to his place until they acknowledge their offense and seek his face. In their affliction they will seek him earnestly.",
+   "quote": "I will go and return to my place, until they acknowledge their offense, and seek my face.",
+   "source": "https://ebible.org/eng-web/HOS05.htm",
+   "checked": "opened"
+  }
+ ],
+ "cut-loose-and-save-the-one-ship": [
+  {
+   "find": "keep-the-second-from-following-the-first",
+   "work": "Hosea",
+   "place": "Hosea 4:15-17",
+   "account": "Though Israel plays the prostitute, Judah is not to offend: not to come to Gilgal, not to go up to Beth Aven, not to swear \"As Yahweh lives\". Ephraim is joined to idols; leave him alone.",
+   "quote": "Ephraim is joined to idols. Leave him alone!",
+   "source": "https://ebible.org/eng-web/HOS04.htm",
+   "checked": "opened"
+  }
+ ],
+ "strong-helper-becomes-the-master": [
+  {
+   "find": "help-sought-from-one-who-cannot-heal",
+   "work": "Hosea",
+   "place": "Hosea 8:8-10",
+   "account": "Israel is swallowed up among the nations. They have gone up to Assyria like a wild donkey alone, and Ephraim has hired lovers. Yahweh says he will now gather them, and they begin to waste away because of the oppression of the king of mighty ones.",
+   "quote": "For they have gone up to Assyria, like a wild donkey wandering alone. Ephraim has hired lovers for himself.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "checked": "opened"
+  }
+ ],
+ "safe-because-ours": [
+  {
+   "find": "guards-of-the-road-rob-on-it",
+   "work": "Hosea",
+   "place": "Hosea 6:8-9",
+   "account": "Gilead is stained with blood. As gangs of robbers wait for a man, so the company of priests murder on the path toward Shechem.",
+   "quote": "As gangs of robbers wait to ambush a man, so the company of priests murder on the path toward Shechem, committing shameful crimes.",
+   "source": "https://ebible.org/eng-web/HOS06.htm",
+   "checked": "opened"
+  }
+ ],
+ "paid-on-the-same-ground": [
+  {
+   "find": "penalty-where-the-wrong-was-done",
+   "work": "Hosea",
+   "place": "Hosea 1:4-5",
+   "account": "Yahweh tells Hosea to name his first son Jezreel, for he will avenge the blood of Jezreel on the house of Jehu and end the kingdom of Israel. He will break the bow of Israel in the valley of Jezreel.",
+   "quote": "I will break the bow of Israel in the valley of Jezreel.",
+   "source": "https://ebible.org/eng-web/HOS01.htm",
+   "scholar": "The text does not tell what happened at Jezreel; 2 Kings 9-10 tells how Jehu killed the royal house there (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "everyone-agreed-nobody-checked": [
+  {
+   "find": "asked-for-and-given-in-anger",
+   "work": "Hosea",
+   "place": "Hosea 8:4",
+   "account": "Yahweh says they have set up kings, but not by him; they have made princes and he did not approve. Of their silver and gold they have made idols.",
+   "quote": "They have set up kings, but not by me. They have made princes, and I didn’t approve.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "checked": "opened"
+  }
+ ],
+ "offenders-listed-by-office": [
+  {
+   "find": "name-the-offices-first",
+   "work": "Hosea",
+   "place": "Hosea 5:1",
+   "account": "The priests are told to listen, the house of Israel, and the house of the king. The judgment is against you, for you have been a snare at Mizpah and a net on Tabor.",
+   "quote": "For the judgment is against you; for you have been a snare at Mizpah, and a net spread on Tabor.",
+   "source": "https://ebible.org/eng-web/HOS05.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-support-named-and-struck-down": [
+  {
+   "find": "struck-in-what-they-trusted",
+   "work": "Hosea",
+   "place": "Hosea 8:14",
+   "account": "Israel has forgotten his Maker and built palaces, and Judah has multiplied fortified cities. Yahweh will send a fire on his cities, and it will devour its fortresses.",
+   "quote": "Judah has multiplied fortified cities; but I will send a fire on his cities, and it will devour its fortresses.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "scholar": "That they relied on the palaces and cities is a reader's inference; 10:13 says it of their mighty men.",
+   "checked": "opened"
+  },
+  {
+   "find": "struck-in-what-they-trusted",
+   "work": "Hosea",
+   "place": "Hosea 10:13-14",
+   "account": "Israel is told that it trusted in its own way and in the multitude of its mighty men. Therefore a battle roar will arise and all its fortresses will be destroyed, as Shalman destroyed Beth Arbel.",
+   "quote": "Therefore a battle roar will arise among your people, and all your fortresses will be destroyed",
+   "source": "https://ebible.org/eng-web/HOS10.htm",
+   "scholar": "They trust in mighty men; what is named as destroyed is the fortresses.",
+   "checked": "opened"
+  }
+ ],
+ "short-stop-between-question-and-answer": [
+  {
+   "find": "prayer-that-stops-to-think",
+   "work": "Hosea",
+   "place": "Hosea 9:14",
+   "account": "After hearing that Ephraim will bring out his children to the murderer, the speaker says: give them, Yahweh, what will you give? Give them a miscarrying womb and dry breasts.",
+   "quote": "Give them—Yahweh what will you give? Give them a miscarrying womb and dry breasts.",
+   "source": "https://ebible.org/eng-web/HOS09.htm",
+   "scholar": "Whether this pleads for the lesser harm or joins the sentence is open.",
+   "checked": "opened"
+  }
+ ],
+ "more-of-what-is-not-missing": [
+  {
+   "find": "more-taken-in-never-enough",
+   "work": "Hosea",
+   "place": "Hosea 4:10-12",
+   "account": "They will eat and not have enough; they will play the prostitute and not increase, because they have abandoned listening to Yahweh. Wine takes away understanding, and they consult a wooden idol.",
+   "quote": "They will eat, and not have enough. They will play the prostitute, and will not increase; because they have abandoned listening to Yahweh.",
+   "source": "https://ebible.org/eng-web/HOS04.htm",
+   "checked": "opened"
+  }
+ ],
+ "result-is-no-grade": [
+  {
+   "find": "wealth-offered-as-proof-of-innocence",
+   "work": "Hosea",
+   "place": "Hosea 12:7-9",
+   "account": "A merchant has dishonest scales in his hand and loves to defraud. Ephraim says he has become rich, and in all his wealth they will not find any iniquity that is sin. Yahweh answers that he will again make them dwell in tents.",
+   "quote": "In all my wealth they won’t find in me any iniquity that is sin.",
+   "source": "https://ebible.org/eng-web/HOS12.htm",
+   "checked": "opened"
+  }
+ ],
+ "supply-withdrawn-to-show-whose-it-was": [
+  {
+   "find": "withdraw-what-is-credited-to-another",
+   "work": "Hosea",
+   "place": "Hosea 2:5-13",
+   "account": "She says her lovers give her bread, water, wool, flax, oil and drink. She did not know that Yahweh gave her the grain, wine and oil, and silver and gold that were used for Baal. Therefore he will take back his grain in its time and his wool and flax, and lay waste the vines she called her wages.",
+   "quote": "For she didn’t know that I gave her the grain, the new wine, and the oil, and multiplied to her silver and gold, which they used for Baal.",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "scholar": "The woman is a figure for the land; the crops are meant as real crops. That they are withdrawn in order to show who gave them is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "loud-but-not-addressed": [
+  {
+   "find": "loud-but-not-addressed",
+   "work": "Hosea",
+   "place": "Hosea 7:13-16",
+   "account": "Yahweh says they have not cried to him with their heart, but howl on their beds and assemble for grain and wine. They return, but not to the Most High; they are like a faulty bow.",
+   "quote": "They haven’t cried to me with their heart, but they howl on their beds.",
+   "source": "https://ebible.org/eng-web/HOS07.htm",
+   "checked": "opened"
+  }
+ ],
+ "founders-story-with-its-fault-and-its-turn": [
+  {
+   "find": "ancestor-as-precedent-for-both-sides",
+   "work": "Hosea",
+   "place": "Hosea 12:2-6",
+   "account": "Yahweh has a controversy with Judah and will punish Jacob according to his ways. In the womb he took his brother by the heel; as a man he struggled with the angel, prevailed, wept and made supplication. Therefore turn to your God, keep kindness and justice, and wait for him.",
+   "quote": "In the womb he took his brother by the heel, and in his manhood he contended with God.",
+   "source": "https://ebible.org/eng-web/HOS12.htm",
+   "scholar": "Whether the Jacob lines are meant as blame, as model or both is debated; the reading as both is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "what-will-you-do-on-the-next-fixed-day": [
+  {
+   "find": "what-will-you-do-on-the-feast-day",
+   "work": "Hosea",
+   "place": "Hosea 9:1-6",
+   "account": "Israel is told not to rejoice. They will not dwell in Yahweh's land, and will eat unclean food in Assyria, and their offerings will not come into his house. What will you do in the day of solemn assembly? Egypt will gather them and Memphis bury them.",
+   "quote": "What will you do in the day of solemn assembly, and in the day of the feast of Yahweh?",
+   "source": "https://ebible.org/eng-web/HOS09.htm",
+   "checked": "opened"
+  }
+ ],
+ "words-noted-deed-rated": [
+  {
+   "find": "fine-return-gone-by-morning",
+   "work": "Hosea",
+   "place": "Hosea 8:1-3",
+   "account": "The trumpet is blown because they have broken the covenant. They cry to Yahweh that they acknowledge him. The answer is that Israel has cast off what is good, and the enemy will pursue him.",
+   "quote": "They cry to me, ‘My God, we, Israel, acknowledge you!’",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "checked": "opened"
+  }
+ ],
+ "charge-of-what-is-missing-first": [
+  {
+   "find": "charge-of-what-is-missing-first",
+   "work": "Hosea",
+   "place": "Hosea 4:1-3",
+   "account": "Yahweh has a charge against the inhabitants of the land: no truth, no goodness, no knowledge of God. There is cursing, lying, murder, stealing and adultery. Therefore the land will mourn, and the animals, birds and even the fish of the sea die.",
+   "quote": "Indeed there is no truth, nor goodness, nor knowledge of God in the land.",
+   "source": "https://ebible.org/eng-web/HOS04.htm",
+   "checked": "opened"
+  }
+ ],
+ "do-not-punish-the-followers-of-the-example": [
+  {
+   "find": "do-not-punish-the-followers-of-the-example",
+   "work": "Hosea",
+   "place": "Hosea 4:13-14",
+   "account": "The men sacrifice on the hills, and so their daughters play the prostitute. Yahweh says he will not punish the daughters and the brides, because the men themselves go with prostitutes and sacrifice with shrine prostitutes. The people without understanding will come to ruin.",
+   "quote": "I will not punish your daughters when they play the prostitute, nor your brides when they commit adultery; because the men consort with prostitutes",
+   "source": "https://ebible.org/eng-web/HOS04.htm",
+   "checked": "opened"
+  }
+ ],
+ "judge-stops-at-his-own-question": [
+  {
+   "find": "judge-stops-at-his-own-question",
+   "work": "Hosea",
+   "place": "Hosea 11:5-9",
+   "account": "Yahweh says the sword will fall on their cities, for his people are determined to turn from him. Then he asks: how can I give you up, Ephraim? How can I make you like Admah? His heart is turned within him. He will not execute the fierceness of his anger, for he is God and not man.",
+   "quote": "How can I give you up, Ephraim? How can I hand you over, Israel?",
+   "source": "https://ebible.org/eng-web/HOS11.htm",
+   "scholar": "Later chapters again speak of judgment on Ephraim (13:7-16), so the stop is not the end of the book's sentence.",
+   "checked": "opened"
+  }
+ ],
+ "ban-quoted-back-into-the-verdict": [
+  {
+   "find": "silence-the-one-who-reproves",
+   "work": "Hosea",
+   "place": "Hosea 9:7-8",
+   "account": "The days of reckoning have come. Israel will consider the prophet a fool and the inspired man insane, because of the abundance of their sins. A snare is on all his paths, and hostility in the house of his God.",
+   "quote": "Israel will consider the prophet to be a fool, and the man who is inspired to be insane, because of the abundance of your sins, and because your hostility is great.",
+   "source": "https://ebible.org/eng-web/HOS09.htm",
+   "checked": "opened"
+  }
+ ],
+ "ruling-says-who-else-it-covers": [
+  {
+   "find": "one-party-taken-out-of-the-sentence",
+   "work": "Hosea",
+   "place": "Hosea 1:6-7",
+   "account": "Yahweh says he will no longer have mercy on the house of Israel. But he will have mercy on the house of Judah, and will save them by Yahweh their God, not by bow, sword, battle, horses or horsemen.",
+   "quote": "But I will have mercy on the house of Judah, and will save them by Yahweh their God, and will not save them by bow, sword, battle, horses, or horsemen.",
+   "source": "https://ebible.org/eng-web/HOS01.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-way-out-leads-into-the-next-trap": [
+  {
+   "find": "help-sought-from-one-who-cannot-heal",
+   "work": "Hosea",
+   "place": "Hosea 7:11-12",
+   "account": "Ephraim is like an easily deceived dove, without understanding. They call to Egypt, they go to Assyria. When they go, Yahweh will spread his net on them.",
+   "quote": "They call to Egypt. They go to Assyria.",
+   "source": "https://ebible.org/eng-web/HOS07.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-contrary-words-left-unjoined": [
+  {
+   "find": "rescue-and-no-pity-side-by-side",
+   "work": "Hosea",
+   "place": "Hosea 13:14-16",
+   "account": "Yahweh says he will ransom them from Sheol and redeem them from death, and asks where death's plagues are. Then: compassion will be hidden from his eyes. An east wind will come, and Samaria will bear her guilt.",
+   "quote": "I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues?",
+   "source": "https://ebible.org/eng-web/HOS13.htm",
+   "scholar": "Many read the first lines as questions, or as calling death to come; then there is no contradiction (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "every-one-named-instead-of-all": [
+  {
+   "find": "trumpet-warns-the-city",
+   "work": "Hosea",
+   "place": "Hosea 5:8-9",
+   "account": "The horn is to be blown in Gibeah and Ramah and a battle cry raised at Beth Aven. Ephraim will become a desolation in the day of rebuke.",
+   "quote": "Blow the cornet in Gibeah, and the trumpet in Ramah! Sound a battle cry at Beth Aven, behind you, Benjamin!",
+   "source": "https://ebible.org/eng-web/HOS05.htm",
+   "checked": "opened"
+  }
+ ],
+ "asked-for-and-given-in-anger": [
+  {
+   "find": "asked-for-and-given-in-anger",
+   "work": "Hosea",
+   "place": "Hosea 13:9-11",
+   "account": "Yahweh asks where their king is now, that he may save them, and the judges of whom they said \"Give me a king and princes\". He gave a king in his anger and has taken him away in his wrath.",
+   "quote": "I have given you a king in my anger, and have taken him away in my wrath.",
+   "source": "https://ebible.org/eng-web/HOS13.htm",
+   "checked": "opened"
+  }
+ ],
+ "right-form-refused-while-the-wrong-goes-on": [
+  {
+   "find": "rite-refused-where-the-duty-fails",
+   "work": "Hosea",
+   "place": "Hosea 6:6-7",
+   "account": "Yahweh says he desires mercy and not sacrifice, and the knowledge of God more than burnt offerings. But they have broken the covenant.",
+   "quote": "For I desire mercy, and not sacrifice; and the knowledge of God more than burnt offerings.",
+   "source": "https://ebible.org/eng-web/HOS06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rite-refused-where-the-duty-fails",
+   "work": "Hosea",
+   "place": "Hosea 8:13",
+   "account": "They sacrifice meat and eat it, but Yahweh does not accept them. Now he will remember their iniquity, and they will return to Egypt.",
+   "quote": "As for the sacrifices of my offerings, they sacrifice meat and eat it, but Yahweh doesn’t accept them.",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "checked": "opened"
+  }
+ ],
+ "messenger-lives-the-message": [
+  {
+   "find": "sign-lived-before-explained",
+   "work": "Hosea",
+   "place": "Hosea 1:2-3",
+   "account": "Yahweh tells Hosea to take a wife of prostitution and children of unfaithfulness, for the land commits adultery by forsaking Yahweh. He goes and takes Gomer, and she bears him a son.",
+   "quote": "Go, take for yourself a wife of prostitution and children of unfaithfulness; for the land commits great adultery, forsaking Yahweh.",
+   "source": "https://ebible.org/eng-web/HOS01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "sign-lived-before-explained",
+   "work": "Hosea",
+   "place": "Hosea 3:1-5",
+   "account": "Yahweh tells Hosea to love an adulteress as Yahweh loves Israel, though they turn to other gods. He buys her and tells her how they will live for many days. Then the meaning is given: Israel will live many days without king or sacrifice, and afterward return.",
+   "quote": "Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel",
+   "source": "https://ebible.org/eng-web/HOS03.htm",
+   "scholar": "Whether this is Gomer again or another woman is disputed (from memory, not checked); the text does not name her.",
+   "checked": "opened"
+  }
+ ],
+ "easy-work-first-and-the-yoke-later": [
+  {
+   "find": "light-work-then-the-yoke",
+   "work": "Hosea",
+   "place": "Hosea 10:11",
+   "account": "Ephraim is a trained heifer that loves to thresh, so Yahweh will put a yoke on her beautiful neck. Judah will plow, and Jacob will break his clods.",
+   "quote": "Ephraim is a trained heifer that loves to thresh, so I will put a yoke on her beautiful neck.",
+   "source": "https://ebible.org/eng-web/HOS10.htm",
+   "scholar": "That threshing is the light task is a reader's inference; that a threshing animal may eat as it works is from memory, not checked.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "surroundings-made-safe-before-the-bond": [
+  {
+   "find": "make-the-surroundings-safe-then-bind",
+   "work": "Hosea",
+   "place": "Hosea 2:18-20",
+   "account": "Yahweh will make a covenant for them with the animals, birds and creeping things, and break bow, sword and battle out of the land, so that they lie down safely. He will betroth her to him forever, in righteousness, justice, loving kindness, compassion and faithfulness.",
+   "quote": "I will break the bow, the sword, and the battle out of the land, and will make them lie down safely.",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "checked": "opened"
+  }
+ ],
+ "makers-become-like-what-they-made": [
+  {
+   "find": "become-like-what-they-love",
+   "work": "Hosea",
+   "place": "Hosea 9:10",
+   "account": "Yahweh found Israel like grapes in the wilderness, and saw their fathers as the first ripe figs. But the fathers came to Baal Peor, consecrated themselves to the shameful thing, and became abominable like that which they loved.",
+   "quote": "consecrated themselves to the shameful thing, and became abominable like that which they loved.",
+   "source": "https://ebible.org/eng-web/HOS09.htm",
+   "checked": "opened"
+  }
+ ],
+ "sentence-turned-round-in-its-own-words": [
+  {
+   "find": "same-names-turned-back",
+   "work": "Hosea",
+   "place": "Hosea 1:10-2:1",
+   "account": "Right after the third name it is said that in the place where they were told \"You are not my people\" they will be called sons of the living God. The day of Jezreel will be great. The hearers are to say \"My people!\" to their brothers and \"My loved one!\" to their sisters.",
+   "quote": "in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God.’",
+   "source": "https://ebible.org/eng-web/HOS01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-names-turned-back",
+   "work": "Hosea",
+   "place": "Hosea 2:22-23",
+   "account": "At the end of the speech about the wife, all three names come back. The earth will respond to Jezreel, there will be mercy on her who had not obtained mercy, and those who were not his people will be told \"You are my people\".",
+   "quote": "I will have mercy on her who had not obtained mercy; and I will tell those who were not my people, ‘You are my people;’",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "checked": "opened"
+  }
+ ],
+ "slow-bulge-sudden-fall": [
+  {
+   "find": "slow-rot-then-the-lion",
+   "work": "Hosea",
+   "place": "Hosea 5:12-14",
+   "account": "Yahweh says he is like a moth to Ephraim and like rottenness to Judah. When they see their sickness, Ephraim sends to King Jareb, who cannot heal them. Then he will be like a lion, tear in pieces and go away.",
+   "quote": "Therefore I am to Ephraim like a moth, and to the house of Judah like rottenness.",
+   "source": "https://ebible.org/eng-web/HOS05.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "words-given-to-the-one-who-returns": [
+  {
+   "find": "words-written-for-the-one-who-returns",
+   "work": "Hosea",
+   "place": "Hosea 14:1-7",
+   "account": "Israel is told to take words with them and return. They are to ask forgiveness and say that Assyria can't save them, that they will not ride on horses, and that they will no more call the work of their hands gods. Then Yahweh says he will heal their waywardness and love them freely.",
+   "quote": "Take words with you, and return to Yahweh. Tell him, “Forgive all our sins, and accept that which is good",
+   "source": "https://ebible.org/eng-web/HOS14.htm",
+   "scholar": "The text does not say that Israel said the words.",
+   "checked": "opened"
+  }
+ ],
+ "wrong-way-hedged-until-he-compares": [
+  {
+   "find": "block-the-way-until-home-looks-better",
+   "work": "Hosea",
+   "place": "Hosea 2:6-7",
+   "account": "Yahweh says he will hedge up her way with thorns and build a wall. She will follow her lovers and not overtake them. Then she will say she will return to her first husband, for it was better with her then.",
+   "quote": "She will follow after her lovers, but she won’t overtake them; and she will seek them, but won’t find them.",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "scholar": "The marriage is a figure for the land and Yahweh.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "waiting-time-that-binds-both": [
+  {
+   "find": "waiting-term-that-binds-both",
+   "work": "Hosea",
+   "place": "Hosea 3:2-5",
+   "account": "Hosea buys the woman for silver and barley. He tells her to stay with him many days and be with no other man, and says he will be so toward her too. So Israel will live many days without king, prince, sacrifice, sacred stone, ephod or idols, and afterward return and seek Yahweh.",
+   "quote": "You shall not play the prostitute, and you shall not be with any other man. I will also be so toward you.",
+   "source": "https://ebible.org/eng-web/HOS03.htm",
+   "checked": "opened"
+  }
+ ],
+ "helper-who-cannot-reach-the-wound": [
+  {
+   "find": "help-sought-from-one-who-cannot-heal",
+   "work": "Hosea",
+   "place": "Hosea 5:13",
+   "account": "When Ephraim sees his sickness and Judah his wound, Ephraim goes to Assyria and sends to King Jareb. But he is not able to heal them or cure the wound.",
+   "quote": "but he is not able to heal you, neither will he cure you of your wound.",
+   "source": "https://ebible.org/eng-web/HOS05.htm",
+   "checked": "opened"
+  }
+ ],
+ "healing-uncovers-more": [
+  {
+   "find": "healing-uncovers-more",
+   "work": "Hosea",
+   "place": "Hosea 7:1-2",
+   "account": "Yahweh says that when he would heal Israel, the iniquity of Ephraim is uncovered and the wickedness of Samaria. They do not consider that he remembers all their wickedness; now their own deeds have engulfed them.",
+   "quote": "When I would heal Israel, then the iniquity of Ephraim is uncovered, also the wickedness of Samaria",
+   "source": "https://ebible.org/eng-web/HOS07.htm",
+   "checked": "opened"
+  }
+ ],
+ "anger-kept-warm-overnight": [
+  {
+   "find": "banked-anger-flames-at-dawn",
+   "work": "Hosea",
+   "place": "Hosea 7:3-7",
+   "account": "They make the king glad with their wickedness. They are like an oven the baker stops stirring until the dough is leavened. They lie in wait; their anger smolders all night and in the morning burns as a flaming fire. They devour their judges, and all their kings have fallen.",
+   "quote": "Their anger smolders all night. In the morning it burns as a flaming fire.",
+   "source": "https://ebible.org/eng-web/HOS07.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "no-better-than-where-it-came-from": [
+  {
+   "find": "maker-bows-to-what-he-made",
+   "work": "Hosea",
+   "place": "Hosea 8:5-6",
+   "account": "Samaria is to throw out his calf idol. It is from Israel; the workman made it and it is no God, and it shall be broken in pieces.",
+   "quote": "For this is even from Israel! The workman made it, and it is no God",
+   "source": "https://ebible.org/eng-web/HOS08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "maker-bows-to-what-he-made",
+   "work": "Hosea",
+   "place": "Hosea 13:2",
+   "account": "They make themselves molten images of their silver, idols according to their own understanding, all the work of craftsmen. It is said of them that they offer human sacrifice and kiss the calves.",
+   "quote": "idols according to their own understanding, all of them the work of the craftsmen.",
+   "source": "https://ebible.org/eng-web/HOS13.htm",
+   "checked": "opened"
+  }
+ ],
+ "false-promises-grow-lawsuits": [
+  {
+   "find": "cheap-oaths-breed-lawsuits",
+   "work": "Hosea",
+   "place": "Hosea 10:3-4",
+   "account": "They will say they have no king because they do not fear Yahweh, and what can a king do for them? They make promises and swear falsely in making covenants. Therefore judgment springs up like poisonous weeds in the furrows of the field.",
+   "quote": "They make promises, swearing falsely in making covenants. Therefore judgment springs up like poisonous weeds in the furrows of the field.",
+   "source": "https://ebible.org/eng-web/HOS10.htm",
+   "scholar": "That \"judgment\" here means lawsuits is one reading (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "break-the-ground-before-the-good-seed": [
+  {
+   "find": "you-reap-the-kind-you-sow",
+   "work": "Hosea",
+   "place": "Hosea 10:12-13",
+   "account": "The people are told to sow in righteousness, reap according to kindness and break up their fallow ground, for it is time to seek Yahweh. They have plowed wickedness, reaped iniquity and eaten the fruit of lies, because they trusted in their own way and their many mighty men.",
+   "quote": "Break up your fallow ground, for it is time to seek Yahweh, until he comes and rains righteousness on you. You have plowed wickedness. You have reaped iniquity.",
+   "source": "https://ebible.org/eng-web/HOS10.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "back-to-the-first-place-to-begin-again": [
+  {
+   "find": "back-to-the-start-to-begin-again",
+   "work": "Hosea",
+   "place": "Hosea 2:14-15",
+   "account": "Yahweh speaks of Israel as an unfaithful wife. He has said that he will take back her grain and wine and lay waste her vines. Now he will bring her into the wilderness and speak tenderly to her. From there he will give her vineyards, and she will respond as in the days of her youth, when she came up out of Egypt.",
+   "quote": "she will respond there as in the days of her youth, and as in the day when she came up out of the land of Egypt.",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "gift-used-against-the-giver": [
+  {
+   "find": "gift-used-against-the-giver",
+   "work": "Hosea",
+   "place": "Hosea 2:8",
+   "account": "Yahweh says that she, Israel as his wife, did not know that he gave her the grain, wine and oil, and multiplied her silver and gold. They used these for Baal. Therefore he will take back his grain and his wine.",
+   "quote": "multiplied to her silver and gold, which they used for Baal.",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "gift-used-against-the-giver",
+   "work": "Hosea",
+   "place": "Hosea 7:15",
+   "account": "Yahweh says that he taught them and strengthened their arms, yet they plot evil against him.",
+   "quote": "Though I have taught and strengthened their arms, yet they plot evil against me.",
+   "source": "https://ebible.org/eng-web/HOS07.htm",
+   "scholar": "The text does not say that they use the strength he gave them for the plot.",
+   "checked": "opened"
+  }
+ ],
+ "penalty-did-nothing-so-another-means": [
+  {
+   "find": "third-therefore-turns",
+   "work": "Hosea",
+   "place": "Hosea 2:6-15",
+   "account": "Therefore he will hedge up her way; therefore he will take back his grain. Then, after \"went after her lovers and forgot me\", comes: therefore he will allure her, bring her into the wilderness and speak tenderly to her. She will respond as in the days of her youth.",
+   "quote": "Therefore behold, I will allure her, and bring her into the wilderness, and speak tenderly to her.",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "checked": "opened"
+  }
+ ],
+ "demand-carried-by-one-who-belongs-to-both": [
+  {
+   "find": "case-put-through-the-children",
+   "work": "Hosea",
+   "place": "Hosea 2:2-4",
+   "account": "Yahweh tells the children to contend with their mother, for she is not his wife and he is not her husband. She is to put away her adulteries, lest he strip her and make her like a wilderness. On the children he will have no mercy either.",
+   "quote": "Contend with your mother! Contend, for she is not my wife, neither am I her husband; and let her put away her prostitution from her face",
+   "source": "https://ebible.org/eng-web/HOS02.htm",
+   "scholar": "Mother and children stand for the land and its people.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "safeguard-that-can-be-carried-off": [
+  {
+   "find": "trusted-object-sent-off-as-tribute",
+   "work": "Hosea",
+   "place": "Hosea 10:5-6",
+   "account": "The inhabitants of Samaria will be in terror for the calves of Beth Aven. The people and the priests will mourn over it. It will be carried to Assyria as a present to a great king, and Israel will be ashamed of his own counsel.",
+   "quote": "It also will be carried to Assyria for a present to a great king.",
+   "source": "https://ebible.org/eng-web/HOS10.htm",
+   "checked": "opened"
+  }
+ ],
+ "good-and-bad-supports-paused-together": [
+  {
+   "find": "true-and-false-props-taken-together",
+   "work": "Hosea",
+   "place": "Hosea 3:4-5",
+   "account": "Hosea buys an unfaithful woman and tells her to stay with him many days without any man. This is explained: Israel will live many days without king, prince, sacrifice, sacred stone, ephod or idols. Afterward they will return and seek Yahweh their God and David their king.",
+   "quote": "shall live many days without king, without prince, without sacrifice, without sacred stone, and without ephod or idols.",
+   "source": "https://ebible.org/eng-web/HOS03.htm",
+   "scholar": "That the list mixes proper and forbidden things, and that this is its point, is a reader's inference; the text does not sort it.",
+   "checked": "opened"
+  }
+ ]
+}

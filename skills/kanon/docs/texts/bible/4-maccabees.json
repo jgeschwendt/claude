@@ -1,0 +1,1409 @@
+{
+ "soak-your-own-altar": [
+  {
+   "find": "proof-by-the-hardest-case",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:7-9",
+   "account": "The author says he might prove from many other considerations that reasoning is master. He will prove it with the greatest force from the fortitude of Eleazar, the seven and their mother, who treated pains with contempt even to death.",
+   "quote": "but I will prove it with the greatest force from the fortitude of Eleazar, and seven kindred, and their mother",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  }
+ ],
+ "situation-is-a-list-of-seats": [
+  {
+   "find": "trial-laid-out-as-a-contest-with-roles",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:11-16",
+   "account": "The author calls it a divine contest: virtue presides, and the prize for endurance is immortality. Eleazar contends first, and the mother and the brothers contend. The tyrant is the antagonist, the world and living men the spectators. Reverence for God conquers and crowns her athletes.",
+   "quote": "The tyrant was the antagonist; and the world and living men were the spectators.",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "objections-first-each-answered": [
+  {
+   "find": "answer-takes-up-each-charge",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:6-33",
+   "account": "Antiochus says that the religion is no philosophy, that nature gave the meat, that Eleazar should pity his years, and that compulsion excuses. Eleazar answers that no compulsion is stronger than the law, that this philosophy teaches self-control, courage, justice and piety, that the Creator's law fits our nature, and that he will not so pity his old age as to break it.",
+   "quote": "I will not so pity my old age, as on my account to break the law of my country.",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  }
+ ],
+ "say-what-would-break-it": [
+  {
+   "find": "says-what-would-have-proved-him-wrong",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:32-34",
+   "account": "Eleazar has died without yielding. Had the emotions been superior to reasoning, says the author, he would have given them the witness of this mastery. Since reasoning conquered, he awards it the first place.",
+   "quote": "For had the emotions been superior to reasoning, I would have given them the witness of this mastery.",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "says-what-would-have-proved-him-wrong",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:1-4",
+   "account": "The seven are dead. If they had eaten of the unholy as slaves to the emotions, says the author, we would have said that they were conquered by them. It is not so, and therefore reflection gained the victory.",
+   "quote": "if they had eaten of the unholy as slaves to the emotions, we would have said that they had been conquered by them",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  }
+ ],
+ "kind-offer-not-passed-on": [
+  {
+   "find": "the-go-between-urges-the-opposite",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 12:6-9",
+   "account": "Antiochus sends for the mother, to show compassion for the loss of her sons and so incline her, through the hope of safety, to make the last one obedient. His mother urges him on in the Hebrew tongue. He then asks to be released so that he may speak to the king.",
+   "quote": "he might incline her, through the hope of safety, to make the survivor obedient",
+   "source": "https://ebible.org/eng-web/4MA12.htm",
+   "scholar": "That the king does not understand her is a reader's inference; the text says only that she speaks Hebrew.",
+   "checked": "opened"
+  }
+ ],
+ "praise-passed-to-better": [
+  {
+   "find": "even-the-opponents-admire",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:11",
+   "account": "At the start the author says that those who died won admiration for their courage and endurance. It came not only from people in general but even from their persecutors.",
+   "quote": "winning admiration not only from men in general, but even from the persecutors, for their courage and endurance",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "even-the-opponents-admire",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:11-13",
+   "account": "Eleazar, sweating and panting under the blows, is admired even by the torturers for his courage. Partly out of this admiration some attendants of the king then try to save him by a pretence, which he refuses.",
+   "quote": "he was admired even by the torturers for his courage",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "even-the-opponents-admire",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:16-17",
+   "account": "Near the end the author asks who did not admire these champions. The tyrant himself and all their council, he says, admired their endurance.",
+   "quote": "The tyrant himself, and all their council, admired their endurance",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "checked": "opened"
+  }
+ ],
+ "reader-asked-to-stand-in-his-place": [
+  {
+   "find": "the-hearers-shudder-as-the-measure",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 14:9",
+   "account": "The author says that we shudder now at the recital of what those young men suffered. They not only saw it and heard the threat carried out at once; they underwent it and persevered, through the pains of fire.",
+   "quote": "We now shudder at the recital of the affliction of those young men",
+   "source": "https://ebible.org/eng-web/4MA14.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-verdict-after-each-proof": [
+  {
+   "find": "claim-repeated-after-each-case",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:31-35",
+   "account": "Eleazar dies resisting in his reasoning for the sake of the law. At once the author says that therefore religious reasoning is confessedly master of the emotions, and gives his grounds.",
+   "quote": "Confessedly, therefore, religious reasoning is master of the emotions.",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-repeated-after-each-case",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:1",
+   "account": "The youngest of the seven dies. The next words draw the conclusion: since they despised troubles even to death, it is admitted on all sides that reasoning is absolute master.",
+   "quote": "it is admitted on all sides that righteous reasoning is absolute master over the emotions",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-repeated-after-each-case",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:1-2",
+   "account": "After describing what the mother endured, the author says that it must be admitted that reasoning is master of the emotions. He has now proved it, he says, of a woman as well as of men.",
+   "quote": "it must be admitted that religious reasoning is master even of the emotions",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-repeated-after-each-case",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 18:1-2",
+   "account": "At the close the author turns to his hearers and tells them to obey the law. They are to do so knowing that religious reasoning is lord of the emotions, inward and outward.",
+   "quote": "knowing that religious reasoning is lord of the emotions, and those not only inward but outward",
+   "source": "https://ebible.org/eng-web/4MA18.htm",
+   "checked": "opened"
+  }
+ ],
+ "told-that-it-has-happened": [
+  {
+   "find": "false-report-shows-who-is-glad",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:22-23",
+   "account": "Antiochus is at war with Ptolemy in Egypt when he hears that, on a report of his death, the people of Jerusalem had rejoiced exceedingly. He marches quickly against them, subdues them and decrees death for anyone who lives by the ancestral laws.",
+   "quote": "on a report of his death being spread abroad, the inhabitants of Jerusalem had exceedingly rejoiced",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "force-shown-once-to-prevent": [
+  {
+   "find": "tools-shown-before-the-question",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 8:11-14",
+   "account": "Antiochus orders the instruments of torture to be brought forward, that fear may prevail upon the seven to eat. Wheels, racks, hooks, caldrons and more are set out, and he tells them to fear. They are not afraid and answer his arguments.",
+   "quote": "he ordered the instruments of torture to be brought forward, that fear might prevail upon them to eat unclean meat",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  }
+ ],
+ "take-the-yield-spare-the-source": [
+  {
+   "find": "limits-on-harm-to-an-enemy",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:13-14",
+   "account": "The author says that reasoning can, on behalf of the law, conquer even enmity. It does not allow the fruit trees of an enemy to be cut down, but saves them from the destroyers and collects their fallen ruins.",
+   "quote": "It doesn’t allow cutting down the fruit trees of an enemy, but preserves them from the destroyers",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-decider-bound-above": [
+  {
+   "find": "ruler-who-is-himself-under-a-law",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:21-23",
+   "account": "When God created man, says the author, he implanted emotions and moral nature in him. He then enthroned the mind above all as leader. He gave a law to this mind; by living according to it the mind will keep a temperate, just, good and courageous reign.",
+   "quote": "He gave a law to this mind, by living according to which it will maintain a temperate, just, good, and courageous reign.",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  }
+ ],
+ "a-threat-they-do-not-fear": [
+  {
+   "find": "the-threat-has-no-hold-where-the-end-is-seen-otherwise",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:17-22",
+   "account": "The author meets an objection: some might say that not all conquer their emotions. He answers that those alone can who have meditated on religion with their whole heart, and who believe that to God they do not die but live to him, as Abraham, Isaac and Jacob do. That some with weak reasoning are governed by their emotions is no objection, he says; one who believes in God and knows it is blessed to endure hardship for virtue would master his.",
+   "quote": "they who believe that to God they don’t die",
+   "source": "https://ebible.org/eng-web/4MA07.htm",
+   "scholar": "This is the author’s claim about who can hold out, drawn from Eleazar’s death; nobody is threatened in these verses.",
+   "checked": "opened"
+  },
+  {
+   "find": "the-threat-has-no-hold-where-the-end-is-seen-otherwise",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:7-9",
+   "account": "The seven tell the tyrant to make the attempt. If he puts them to death he is not to think that he harms them, for through this ill-treatment and endurance they will gain the rewards of virtue. He himself, they say, will endure eternal torture by fire from the Divine vengeance.",
+   "quote": "If you put us to death for our religion, don’t think that you harm us by torturing us.",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-threat-has-no-hold-where-the-end-is-seen-otherwise",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:24-25",
+   "account": "The mother persuades each of her sons not to transgress. They saw this too, the author adds: those who die for God live to God, like the patriarchs.",
+   "quote": "those who die for God, live to God, like Abraham, Isaac, Jacob, and all the patriarchs",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "checked": "opened"
+  }
+ ],
+ "beyond-favour-and-injury": [
+  {
+   "find": "law-above-each-near-bond",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:10-12",
+   "account": "The law conquers affection toward parents and does not surrender virtue for them. It prevails over love for a wife, rebuking her when she breaks the law, over love of children, who are punished for vice, and over friends, who are reproved when wicked.",
+   "quote": "It prevails over love for one’s wife, rebuking her when she breaks the law.",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  }
+ ],
+ "tried-on-those-least-fit-for-it": [
+  {
+   "find": "each-next-case-is-a-weaker-person",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:13-16",
+   "account": "Eleazar was old, his muscles relaxed and his sinews worn out. If, then, an old man despised tortures even to death, says the author, religious reasoning is certainly ruler of the emotions.",
+   "quote": "If, then, an old man, through religion, despised tortures even to death, then certainly religious reasoning is ruler of the emotions.",
+   "source": "https://ebible.org/eng-web/4MA07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-next-case-is-a-weaker-person",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:24-8:2",
+   "account": "Even boys trained in this philosophy, says the author, have conquered still more bitter tortures. The tyrant, beaten in his first attempt, has seven brothers and their mother brought in, and their trial begins.",
+   "quote": "even boys, trained with the philosophy of religious reasoning, have conquered still more bitter tortures",
+   "source": "https://ebible.org/eng-web/4MA07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-next-case-is-a-weaker-person",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 14:11-12",
+   "account": "After the brothers he says that it is no wonder that reasoning ruled over these men, when even a woman's mind despised more manifold pains. The mother endured the rackings of each of her children.",
+   "quote": "when even a woman’s mind despised more manifold pains",
+   "source": "https://ebible.org/eng-web/4MA14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-next-case-is-a-weaker-person",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:1-2",
+   "account": "The author sums up: even a woman, an aged one and the mother of seven, endured to see her children tortured to death. So the mastery of reasoning must be admitted, and he has proved it of women as well as of men.",
+   "quote": "If, then, even a woman, and that an aged one, and the mother of seven children, endured to see her children’s torments even to death",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "checked": "opened"
+  }
+ ],
+ "wronged-one-pleads-for-the-wrongdoer": [
+  {
+   "find": "attacker-begs-the-attacked-to-plead",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:10-14",
+   "account": "Apollonius goes up with armed men to seize the treasure. Angels on horseback appear in armour, and he falls half dead in the court. With tears he asks the Hebrews to pray for him, says that he has sinned, and promises to proclaim the blessedness of the holy place. Onias prays, he is saved and leaves to report to the king.",
+   "quote": "implored the Hebrews, with tears, to pray for him, and take away the wrath of the heavenly army",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "kind-word-that-grants-nothing": [
+  {
+   "find": "let-go-because-they-expect-a-yes",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 12:8-20",
+   "account": "The youngest says: release me that I may speak to the king and all his friends. They rejoice exceedingly at his promise and let him go. He runs to the pans, denounces the tyrant, prays for his people and hurls himself in.",
+   "quote": "They, rejoicing exceedingly at the promise of the youth, quickly let him go.",
+   "source": "https://ebible.org/eng-web/4MA12.htm",
+   "scholar": "That they expect him to yield is a reader's inference from their joy.",
+   "checked": "opened"
+  }
+ ],
+ "each-line-marked-seen-told-or-guessed": [
+  {
+   "find": "source-named-for-one-doubtful-detail",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:1",
+   "account": "The death of the mother is given as a report by some of the spearbearers. They said that, when she was about to be seized, she threw herself on the pile rather than let them touch her.",
+   "quote": "Some of the spearbearers said that when she herself was about to be seized for the purpose of being put to death",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "scholar": "Why the source is named only here the text does not say.",
+   "checked": "opened"
+  }
+ ],
+ "predecessor-held-up-as-the-mark": [
+  {
+   "find": "the-elder-sets-the-mark-for-the-young",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:18-21",
+   "account": "Eleazar says that it would be irrational, after a life in truth, to turn back and become a pattern of impiety to the young, an example of eating pollution. He dies rather than pretend.",
+   "quote": "ourselves become a pattern of impiety to the young, as being an example of eating pollution",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-elder-sets-the-mark-for-the-young",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:5-6",
+   "account": "The seven tell the tyrant that he has learned nothing from the death of Eleazar. If aged men have died for religion after torture, younger men should do so with more right, scorning what their aged instructor overcame.",
+   "quote": "more rightly should we younger men die, scorning your cruel tortures, which our aged instructor overcame",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-elder-sets-the-mark-for-the-young",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:15-17",
+   "account": "The mother has watched Eleazar tortured. She tells her sons that it would be disgraceful if this old man endured pains for righteousness and they who are younger were afraid. They hold.",
+   "quote": "it would be disgraceful if this old man endured pains for the sake of righteousness, and that you who are younger would be afraid of the tortures",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "checked": "opened"
+  }
+ ],
+ "thing-itself-with-one-line": [
+  {
+   "find": "words-proposed-for-the-tomb",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:7-10",
+   "account": "It would have been worthwhile, says the author, to inscribe on the tomb: here an aged priest, an aged woman and seven sons are buried through the violence of a tyrant who wished to destroy the society of the Hebrews. These also avenged their nation, looking to God and enduring torments to death.",
+   "quote": "Here an aged priest, an aged woman, and seven sons, are buried through the violence of a tyrant, who wished to destroy the society of the Hebrews.",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "scholar": "The text says it would have been worthwhile, not that it was done.",
+   "checked": "opened"
+  }
+ ],
+ "grief-given-its-own-hour": [
+  {
+   "find": "one-embrace-then-no-more",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 15:24",
+   "account": "The mother sees the destruction of seven children. After one embrace she strips off her feelings through faith in God.",
+   "quote": "the noble mother, after one embrace, stripped off her feelings through faith in God",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened"
+  }
+ ],
+ "strike-the-leader-first": [
+  {
+   "find": "known-man-tried-first-in-full-view",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:1-6:30",
+   "account": "Antiochus sits in public state on a high place with his assessors, his armed troops in a circle around him. He has the Hebrews seized and compelled to taste swine’s flesh. Of many seized, Eleazar, a priest and lawyer advanced in years and known to many of the king’s followers, is brought near. He refuses and is tortured. Some attendants, partly from acquaintance, offer to bring him other meat so that he can pretend. He refuses that too, as a bad pattern for the young, and dies.",
+   "quote": "sitting in public state with his assessors upon a certain lofty place, with his armed troops standing in a circle around him",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "scholar": "That he was picked because he was known is a reader’s inference. That he was the first is said later: 7:25 speaks of the tyrant’s first attempt, and 17:13 calls Eleazar the first to contend.",
+   "checked": "opened"
+  }
+ ],
+ "answer-for-each-case": [
+  {
+   "find": "argue-it-even-on-their-premise",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:16-18",
+   "account": "Eleazar says that they are persuaded that they live under a divine law. Even if the law were not truly divine, as the king supposes, and they wrongly thought it so, they would have no right to destroy their sense of religion.",
+   "quote": "we would have no right even in that case to destroy our sense of religion",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-person-spoken-to-in-another-way": [
+  {
+   "find": "author-turns-to-speak-to-the-dead",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:6-15",
+   "account": "After comparing Eleazar to a pilot and a cliff the author calls to him: O priest, O harmonizer with the law, O aged man. He tells him what he did not pollute and what he established, then draws the conclusion for his claim.",
+   "quote": "O priest worthy of the priesthood! You didn’t pollute your sacred teeth",
+   "source": "https://ebible.org/eng-web/4MA07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "author-turns-to-speak-to-the-dead",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 15:16-20",
+   "account": "While describing what the mother saw, the author speaks to her as \"you\". She was tried with bitterer pangs than those of birth; the death of the first, second and third son did not turn her, and she did not weep.",
+   "quote": "Your firstborn, expiring, didn’t turn you, nor the second, looking miserable in his torments",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "author-turns-to-speak-to-the-dead",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:2-6",
+   "account": "After her death the author tells the mother to cheer up and hold her hope with God. She is honoured before God with her sons, he says, and he compares her to a house built on the pillar of her children.",
+   "quote": "Cheer up, therefore, O holy-minded mother! Hold the firm hope of your steadfastness with God.",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "checked": "opened"
+  }
+ ],
+ "too-dear-to-be-enjoyed": [
+  {
+   "find": "refuses-what-was-got-at-others-risk",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 3:15-16",
+   "account": "Two soldiers have brought David water from the enemy's camp. Parched as he is, he reasons that a drink regarded as equal in value to blood would be terribly dangerous to his soul. He sets reasoning against desire and pours the drink out to God.",
+   "quote": "reasoned that a drink regarded of equal value to blood would be terribly dangerous to his soul",
+   "source": "https://ebible.org/eng-web/4MA03.htm",
+   "scholar": "Whose blood is meant the text does not say; that it is the soldiers' is a reader's inference. What they felt, or whether such raids ended, is not told.",
+   "checked": "opened"
+  }
+ ],
+ "strong-helper-becomes-the-master": [
+  {
+   "find": "the-patron-becomes-the-punisher",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:16-23",
+   "account": "Antiochus makes Jason high priest for a yearly sum. The people's way of life is changed and the guardianship of the temple neglected. Divine vengeance, says the author, then instigates Antiochus himself against them. He hears that Jerusalem rejoiced at a report of his death, marches, subdues them and forbids the ancestral laws.",
+   "quote": "Because of that, Divine vengeance was grieved and instigated Antiochus himself against them.",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "wish-taken-for-an-order": [
+  {
+   "find": "a-leaders-wish-becomes-a-raid",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 3:10-14",
+   "account": "David, very thirsty, has springs at hand but longs irrationally for the water in the enemy's camp. His bodyguards are troubled at this. Two valiant young soldiers, respecting the king's desire, arm themselves, climb the enemy's ramparts, find the fountain unseen and fill a pitcher for him.",
+   "quote": "two valiant young soldiers, respecting the desire of the king, fully armed themselves, and taking a pitcher, got over the ramparts of the enemies",
+   "source": "https://ebible.org/eng-web/4MA03.htm",
+   "scholar": "That he gave no order is read from the text's silence; it says only that they respected his desire.",
+   "checked": "opened"
+  }
+ ],
+ "takes-over-what-did-not-help-its-owner": [
+  {
+   "find": "victims-held-up-as-model-to-the-soldiers",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:23-24",
+   "account": "Antiochus, looking at their courage and endurance in torture, proclaims it as an example to his soldiers. They prove noble and brave for land battles and sieges, and he conquers and storms the towns of all his enemies.",
+   "quote": "proclaimed that endurance as an example to his soldiers",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "checked": "opened"
+  }
+ ],
+ "emblem-carried-into-battle": [
+  {
+   "find": "beaten-once-he-raises-both-stakes",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:25-8:2",
+   "account": "Unable to force the old man to eat, the tyrant is vehemently moved and orders other adult Hebrews brought. If they eat they are to be let go; if they object, to be tormented more grievously. Seven brothers and their mother are led in.",
+   "quote": "if they would eat of the unclean thing, to let them go when they had eaten; but if they objected, to torment them more grievously",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  }
+ ],
+ "owned-here-lying-there": [
+  {
+   "find": "deposits-are-not-the-keepers-to-give",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:3-7",
+   "account": "Simon says that the private wealth in the treasuries does not belong to the temple but to King Seleucus. When Apollonius comes for it, the nation replies that it is extremely unfair that those who made deposits in the sacred treasury should be deprived of them, and resists as well as it can.",
+   "quote": "it was extremely unfair that those who had committed deposits to the sacred treasury should be deprived of them",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "closed-entry-with-a-story-after-it": [
+  {
+   "find": "one-more-speech-after-the-conclusion",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 18:4-24",
+   "account": "The nation has gained peace and the tyrant's end is told. Then the author gives what the mother also said to her children: her own life, and what their father taught them. Then he tells once more of the tyrant's cruelty and punishment, and of the children gathered to their father, and ends with glory to God and Amen.",
+   "quote": "The righteous mother of the seven children spoke also as follows to her offspring",
+   "source": "https://ebible.org/eng-web/4MA18.htm",
+   "scholar": "Some take this speech for a later addition (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "more-knowing-more-grief": [
+  {
+   "find": "watcher-bears-every-case",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 14:11-12",
+   "account": "The author says that a woman's mind despised even more manifold pains than the brothers'. His ground is that the mother endured the rackings of each of her children.",
+   "quote": "For the mother of those seven youths endured the rackings of each of her children.",
+   "source": "https://ebible.org/eng-web/4MA14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "watcher-bears-every-case",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 15:14-22",
+   "account": "She sees each son racked and roasted, flesh heaped on flesh, one after the other from the firstborn on. The author asks with what torments she herself was tortured while her sons underwent the wheel and the fires. She does not weep and does not change.",
+   "quote": "With what and what manner of torments was the mother herself tortured, as her sons were undergoing the wheel and the fires!",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-bears-it-for-many": [
+  {
+   "find": "one-dies-in-place-of-the-people",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:26-29",
+   "account": "Burned to the bones, Eleazar prays. He says that he could have been saved and dies for the law. He asks God to be merciful to his people and satisfied with his punishment on their account, and to take his life in exchange for theirs.",
+   "quote": "Let my blood be a purification for them, and take my life in exchange for theirs.",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-dies-in-place-of-the-people",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:20-22",
+   "account": "The author says that because of these dead the enemy did not overcome the nation, the tyrant was punished and the country purified. They became the ransom to the sin of the nation, and Providence saved Israel by their blood.",
+   "quote": "For they became the ransom to the sin of the nation.",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-rule-written-against-every-situation": [
+  {
+   "find": "claim-split-by-what-it-must-beat",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:3-6",
+   "account": "The author argues: if reasoning appears to master the emotions that stand in the way of temperance, such as gluttony and lust, it surely also rules those contrary to justice, such as malice, and those that hinder courage, such as wrath, pain and fear. To those who ask why it does not master forgetfulness and ignorance he answers that it does not rule its own emotions. The others it withstands, without destroying them.",
+   "quote": "it surely also and manifestly rules over the affections which are contrary to justice, such as malice, and of those which are hindrances to courage",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "scholar": "Here he only names the classes; the proofs come in the chapters that follow.",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-split-by-what-it-must-beat",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:30-2:17",
+   "account": "The author begins with what stands in the way of temperance: forbidden food, then Joseph, who subdued his desire by reasoning. He goes on to love of money and greed, which the law curbs through lending without interest and leaving the gleanings. Then come love of parents, wife, children and friends, and enmity. Love of empire, boasting and slander he only says are repelled. For wrath he gives Moses, who did nothing in anger against Dathan and Abiram.",
+   "quote": "Observe then first, through the very things which stand in the way of temperance, that reasoning is absolute ruler of the emotions.",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-split-by-what-it-must-beat",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:31-35",
+   "account": "After telling how Eleazar dies under torture without giving way, the author draws his conclusion: reasoning is master of the emotions, since it masters external miseries. He says that he proves two things: it has mastered pains, and it is also superior to pleasures and withstands them.",
+   "quote": "I prove that reasoning has not only mastered pains, but that it is also superior to the pleasures, and withstands them",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "scholar": "The death just told is a case of pain; for pleasures he brings no case at this point.",
+   "checked": "opened"
+  }
+ ],
+ "in-step-because-one-intent-is-in-both": [
+  {
+   "find": "limbs-move-as-one-by-a-shared-soul",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 14:4-6",
+   "account": "None of the seven shrinks back; all hasten on. The author says that as hands and feet are moved in sympathy with the directions of the soul, so the youths agreed to death for religion's sake through the immortal soul of religion.",
+   "quote": "For just as hands and feet are moved sympathetically with the directions of the soul",
+   "source": "https://ebible.org/eng-web/4MA14.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "weaker-side-sets-the-hearing-terms": [
+  {
+   "find": "accused-asks-leave-and-is-heard-out",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:14-6:1",
+   "account": "When Antiochus has urged him to eat, Eleazar begs permission to speak and receives it. He addresses the people and answers the king at length, ending with a refusal. When he has done so, the spearbearers drag him to the instruments of torture.",
+   "quote": "Eleazar begged permission to speak. Having received permission to speak, he began to address the people",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  }
+ ],
+ "messenger-lives-the-message": [
+  {
+   "find": "deeds-make-the-words-credible",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:9",
+   "account": "The author speaks to the dead Eleazar. By his endurance, he says, Eleazar has established their right government, and by his deeds he has made the words of philosophy credible.",
+   "quote": "by your deeds, have made credible the words of philosophy",
+   "source": "https://ebible.org/eng-web/4MA07.htm",
+   "checked": "opened"
+  }
+ ],
+ "trial-held-inside-the-person": [
+  {
+   "find": "inner-council-with-two-votes",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 15:25-28",
+   "account": "The author says that, as in a council room, the mother sees in her own soul vehement counsellors: nature, parentage, love of her children, and their racking. She holds two votes, one for their death and one for their preservation. She does not lean to what would save them for a brief time, but remembers Abraham's holy fortitude.",
+   "quote": "she holding two votes, one for the death, the other for the preservation of her children",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "claim-in-one-line-then-its-cases": [
+  {
+   "find": "claim-first-then-the-cases",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:1-12",
+   "account": "The author says that he will demonstrate that religious reasoning is absolute master of the emotions. He will prove it by Eleazar, the seven and their mother. As is his custom he begins with the doctrine and then goes on to the account of these people.",
+   "quote": "having commenced, as is our custom, with laying down the doctrine, and so proceed to the account of these people",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-first-then-the-cases",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 3:19-21",
+   "account": "After the general proof the author says that the occasion now invites an illustration of temperate reasoning from history. He begins with a time of peace under Seleucus, and with the people whose new things disturbed it.",
+   "quote": "But the occasion now invites us to give an illustration of temperate reasoning from history.",
+   "source": "https://ebible.org/eng-web/4MA03.htm",
+   "checked": "opened"
+  }
+ ],
+ "few-shared-habits-after-a-large-intake": [
+  {
+   "find": "shared-rule-and-bond-strengthen-each-other",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:23-26",
+   "account": "The author says that the brothers, educated in the same law and practising the same virtues, increased their harmony with each other. The same ardour for what is right increased their goodwill, and religion made their brotherly feeling more desirable to them.",
+   "quote": "the same ardor for what is right and honorable increased their goodwill and harmony toward each other",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-rule-and-bond-strengthen-each-other",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 15:9-10",
+   "account": "The mother's affection toward her sons is increased by their excellent disposition to the law. They are fond of her, so much that even to death they obey her by observing the law.",
+   "quote": "on account of the excellent disposition to the law, her maternal affection toward them was increased",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened"
+  }
+ ],
+ "those-who-came-through-shown-first": [
+  {
+   "find": "past-cases-called-up-at-the-hour",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:9-12",
+   "account": "The brothers tell each other to imitate the three young men in Assyria who despised the furnace, and to remember their stock and Isaac, who endured to be slain for piety. Then they offer their souls.",
+   "quote": "Let us imitate the three young men in Assyria who despised the equally afflicting furnace.",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "past-cases-called-up-at-the-hour",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:20-24",
+   "account": "The mother names Abraham, who did not shudder at sacrificing Isaac, Daniel cast to the lions, and the three hurled into the furnace, who endured through God. She tells her sons not to be troubled, and persuades them not to transgress.",
+   "quote": "The righteous Daniel was cast to the lions; and Ananias, Azarias, and Misael were hurled into a fiery furnace, yet they endured through God.",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "checked": "opened"
+  }
+ ],
+ "given-not-taken": [
+  {
+   "find": "takes-the-last-act-out-of-their-hands",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 12:20",
+   "account": "The youngest has accused the tyrant and prayed for his people. He then hurls himself into the pans, and so dies.",
+   "quote": "Thus having prayed, he hurled himself into the pans; and so expired.",
+   "source": "https://ebible.org/eng-web/4MA12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "takes-the-last-act-out-of-their-hands",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 17:1",
+   "account": "The mother is about to be seized and put to death. Some of the spearbearers said that she threw herself on the pile rather than let them touch her body.",
+   "quote": "she threw herself on the pile, rather than let them touch her body",
+   "source": "https://ebible.org/eng-web/4MA17.htm",
+   "checked": "opened"
+  }
+ ],
+ "penalty-on-either-side": [
+  {
+   "find": "greater-fear-set-against-the-nearer",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:13-17",
+   "account": "As the author tells it, the brothers say to each other that they should not fear him who thinks he kills. Great is the trial of soul and danger of eternal torment for those who transgress God’s commandment. So they are to arm themselves with self-control. If they suffer like this, Abraham, Isaac and Jacob will receive them. None of the seven shrinks back from death (14:4).",
+   "quote": "Let’s not fear him who thinks he kills; for great is the trial of soul and danger of eternal torment laid up for those who transgress the commandment of God.",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  }
+ ],
+ "take-one-clause-owe-the-whole": [
+  {
+   "find": "small-breach-weighs-like-a-great-one",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:19-21",
+   "account": "Eleazar tells Antiochus not to think that eating unclean meat is a trifling offense. Transgression of the law in small or great matters is of equal importance, for in either case the law is equally slighted.",
+   "quote": "For transgression of the law, whether in small or great matters, is of equal importance; for in either case the law is equally slighted.",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-principle-a-different-rule-for-each-role": [
+  {
+   "find": "rule-that-works-against-ones-own-bent",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:8-9",
+   "account": "A man who regulates his course by the law, even if he loves money, puts pressure on his own disposition: he lends to the needy without interest and cancels the debt in the seventh year. A greedy man is ruled by the law through reasoning and does not glean his harvest or vintage.",
+   "quote": "even if he is a lover of money, immediately puts pressure on his own disposition by lending to the needy without interest",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  }
+ ],
+ "short-daily-word-between-equals": [
+  {
+   "find": "each-strengthens-the-next-with-a-short-word",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:8-17",
+   "account": "The brothers form a holy choir and encourage each other. One says courage, brother; another, nobly endure; another, remember of what stock you are. Looking at each other serene and confident, all say: let us sacrifice our souls to God with all our heart.",
+   "quote": "One said, “Courage, brother!” and another, “Nobly endure!”",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  }
+ ],
+ "quick-to-hear-slow-to-answer-slower-to-blame": [
+  {
+   "find": "angry-but-does-not-act-from-anger",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:17-20",
+   "account": "Moses is angered against Dathan and Abiram, but does nothing to them in wrath and regulates his anger by reasoning. Jacob, by contrast, blames Simeon and Levi for having irrationally slain the whole race of the Shechemites, and curses their anger.",
+   "quote": "Moses, when angered against Dathan and Abiram, did nothing to them in wrath, but regulated his anger by reasoning",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  }
+ ],
+ "told-what-it-cost-to-get": [
+  {
+   "find": "what-was-given-is-owed-back",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:18-19",
+   "account": "The mother tells her sons to remember that through God they obtained existence and have enjoyed it. Therefore they ought to bear every affliction because of God. They do not transgress.",
+   "quote": "Remember that through God, you obtained existence and have enjoyed it. Therefore, you ought to bear every affliction because of God.",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "what-was-given-is-owed-back",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:13",
+   "account": "The brothers look at one another, serene and confident. They say that they will sacrifice their souls with all their heart to God who gave them, and use their bodies for the keeping of the law.",
+   "quote": "Let’s sacrifice with all our heart our souls to God who gave them, and employ our bodies for the keeping of the law.",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  }
+ ],
+ "ends-on-what-to-do-now": [
+  {
+   "find": "proof-ends-in-an-order-to-the-hearers",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 18:1-2",
+   "account": "The author calls to the children of Israel, descendants of Abraham, to obey this law and be religious in every way. The reason he gives is what he has proved: religious reasoning is lord of the emotions.",
+   "quote": "O Israelite children, descendants of the seed of Abraham, obey this law and in every way be religious",
+   "source": "https://ebible.org/eng-web/4MA18.htm",
+   "checked": "opened"
+  }
+ ],
+ "representative-made-like-those-he-serves": [
+  {
+   "find": "maker-of-the-rule-knows-the-ruled",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:25-26",
+   "account": "Antiochus has said that nature gave this meat. Eleazar answers that the Creator of the world, in giving his laws, sympathizes with our nature. He has directed them to eat what suits their souls and forbidden what does not.",
+   "quote": "we are convinced that the Creator of the world, in giving his laws, sympathizes with our nature",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  }
+ ],
+ "clean-because-he-never-could": [
+  {
+   "find": "refusal-of-the-wanted-shows-control",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:33-35",
+   "account": "The author asks how it is that people who crave forbidden meats reject the pleasure. When they crave seafood, birds and other food the law forbids, they hold back through the mastery of reasoning, as the impulses of the body are reined in.",
+   "quote": "when craving seafood, birds, four-footed animals, and all kinds of food which are forbidden to us by the law, we withhold ourselves",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "refusal-of-the-wanted-shows-control",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:1-4",
+   "account": "Joseph is praised because by reasoning he subdued his desire. The author notes that he was young and ripe for intercourse, so that the stimulus was there, and says that reasoning masters every desire, not this one alone.",
+   "quote": "For, although young, and ripe for sexual intercourse, he nullified by reasoning the stimulus of his emotions.",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  }
+ ],
+ "teacher-first-tells-his-own-road": [
+  {
+   "find": "speaker-first-gives-her-own-record",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 18:7-10",
+   "account": "The mother says that she was a pure virgin and did not go beyond her father's house, that nobody corrupted her, and that she stayed with her husband through her mature years. When the children were grown their father died. He used to teach them the law and the prophets, she says.",
+   "quote": "I was a pure virgin, and didn’t go beyond my father’s house",
+   "source": "https://ebible.org/eng-web/4MA18.htm",
+   "checked": "opened"
+  }
+ ],
+ "refuses-even-to-seem-to-comply": [
+  {
+   "find": "fake-compliance-offered-by-friends",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:12-22",
+   "account": "Attendants of the king, partly from pity and acquaintance, partly from admiration, offer to bring Eleazar meat cooked by himself, so that he can pretend to have eaten swine's flesh. He cries out against it: he would become a pattern of impiety to the young, and live on a short time scorned. He asks the spearbearers why they linger, and they lead him to the fire.",
+   "quote": "you can save yourself by pretending that you have eaten swine’s flesh",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-it-is-demanded-it-must-be-possible": [
+  {
+   "find": "the-rule-implies-the-power-to-keep-it",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:5-6",
+   "account": "The law says that you shall not covet your neighbour's wife nor anything of his. Since the law has forbidden us to desire, says the author, he can the more easily persuade his hearers that reasoning is able to govern lusts.",
+   "quote": "since it is the law which has forbidden us to desire, I shall much the more easily persuade you, that reasoning is able to govern our lusts",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-rule-implies-the-power-to-keep-it",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:19-20",
+   "account": "Jacob blamed Simeon and Levi for having irrationally slain the Shechemites and cursed their anger. If reasoning could not subdue anger, says the author, he would not have said this.",
+   "quote": "For if reasoning didn’t possess the power of subduing angry affections, he would not have said this.",
+   "source": "https://ebible.org/eng-web/4MA02.htm",
+   "checked": "opened"
+  }
+ ],
+ "strongest-case-for-what-they-did-not-do": [
+  {
+   "find": "the-speech-that-was-not-given",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 8:15-28",
+   "account": "Had any of the seven been cowardly, what reasoning would they have used? The author gives it: the king is kind, pity our age and our mother, necessity will be pardoned, the law itself would not put us to death for fearing torture. But the young men did not say or think anything of this kind; with one voice they refuse.",
+   "quote": "But the young men didn’t say or think anything of this kind when about to be tortured.",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-speech-that-was-not-given",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:5-12",
+   "account": "Had the woman been faint hearted, she might have lamented: seven useless childbirths, no grandchildren, no son to bury me. The author gives the lament, then says that she wept so for none of them and turned none of them from death.",
+   "quote": "had the woman been faint hearted, as being their mother, she would have lamented over them, and perhaps might have spoken thus",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "full-strength-of-the-pull-shown-first",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:19-14:1",
+   "account": "The author sets out what makes brothers love each other: the same womb and blood, milk from the same source, growing up and daily company, schooling in the same law. And yet, he says, those who were left endured to see their brothers tortured to death, and even urged them on.",
+   "quote": "although nature, companionship, and virtuous morals increased their brotherly love, those who were left endured to see their kindred",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "full-strength-of-the-pull-shown-first",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 14:13-15:12",
+   "account": "He shows how love of offspring draws everyone, how birds and bees defend their young, and that this mother was of all mothers the fondest, having borne seven with many pains. Yet none of the tortures could change her principle, and she inclined each one to death for religion.",
+   "quote": "Of all mothers, the mother of the seven was the fondest of children",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened"
+  }
+ ],
+ "loser-at-home-goes-outside": [
+  {
+   "find": "loser-at-home-turns-to-the-power-abroad",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:1-6",
+   "account": "Simon slanders the high priest Onias in every way but cannot injure him with the people. He goes into exile to betray his country, and tells Apollonius that tens of thousands in private wealth lie in the treasuries of Jerusalem and belong to the king. Apollonius praises him, informs Seleucus and marches in to take the money.",
+   "quote": "After slandering Onias in every way, Simon couldn’t injure him with the people, so he went away as an exile, with the intention of betraying his country.",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "objection-voiced-and-met-by-a-limit": [
+  {
+   "find": "objection-voiced-and-met-by-a-limit",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:5-6",
+   "account": "Some may ask why reasoning, if it rules the emotions, is not master of forgetfulness and ignorance. The author calls it a ridiculous argument: reasoning does not rule over its own emotions, but over those contrary to justice, courage, temperance and self-control.",
+   "quote": "Perhaps some may ask, “How is it, then, that reasoning, if it rules the emotions, isn’t also master of forgetfulness and ignorance?”",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "objection-voiced-and-met-by-a-limit",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 2:24-3:5",
+   "account": "The same objection returns. The author answers that reasoning rules over the affections of the body, not over its own. He adds that even there it does not root desire out, but keeps a person from being its slave.",
+   "quote": "for reasoning doesn’t appear to rule over its own affections, but over those of the body",
+   "source": "https://ebible.org/eng-web/4MA03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "objection-voiced-and-met-by-a-limit",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:17-23",
+   "account": "Some might say that not all conquer their emotions, as not all possess wise reasoning. The author grants it: only those who have meditated on religion with their whole heart can. That some with weak reasoning are governed by emotions is therefore no objection.",
+   "quote": "It is not all who conquer emotions, as not all possess wise reasoning.",
+   "source": "https://ebible.org/eng-web/4MA07.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-judged-pass-sentence-on-the-judge": [
+  {
+   "find": "the-judged-pass-sentence-on-the-judge",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:7-9",
+   "account": "The seven tell the tyrant that torturing them does no harm, for they will gain the rewards of virtue. He, for their slaughter, will endure eternal torture by fire from the divine vengeance.",
+   "quote": "But you, for the wicked and despotic slaughter of us, will, from the Divine vengeance, endure eternal torture by fire.",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-judged-pass-sentence-on-the-judge",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 10:9-11",
+   "account": "The third brother, about to die, says that they suffer for divine education and virtue. The tyrant, for his impiety and bloodshed, will endure unceasing torments.",
+   "quote": "But you, for your impiety and blood shedding, will endure unceasing torments.",
+   "source": "https://ebible.org/eng-web/4MA10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-judged-pass-sentence-on-the-judge",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 12:11-18",
+   "account": "The youngest charges the tyrant before his friends: he received a kingdom from God and killed God's servants, and cut out the tongues of men of like feeling. Divine vengeance is keeping him for eternal fire. Living and dead, God will punish him.",
+   "quote": "Therefore the divine vengeance is reserving you for eternal fire and torments",
+   "source": "https://ebible.org/eng-web/4MA12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "the-judged-pass-sentence-on-the-judge",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 18:5",
+   "account": "At the end the author says that Antiochus was both punished on earth and is punished now that he is dead. He could not compel the Israelites, left Jerusalem and made war against the Persians.",
+   "quote": "The tyrant Antiochus was both punished on earth, and is punished now that he is dead",
+   "source": "https://ebible.org/eng-web/4MA18.htm",
+   "checked": "opened"
+  }
+ ],
+ "comes-unasked-to-add-to-the-debt": [
+  {
+   "find": "comes-unasked-to-add-to-the-debt",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 11:1-12",
+   "account": "When the fourth is dead, the fifth leaps forward. He says that he has come of his own accord, so that by his death the tyrant may owe heavenly vengeance for more crimes. He is bound on the rack, and calls it a favour that they can show their adherence to the law by nobler sufferings.",
+   "quote": "I have come of my own accord, that by my death you may owe heavenly vengeance and punishment for more crimes",
+   "source": "https://ebible.org/eng-web/4MA11.htm",
+   "checked": "opened"
+  }
+ ],
+ "short-gain-against-lasting-gain": [
+  {
+   "find": "short-gain-against-lasting-gain",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 15:2-8",
+   "account": "Two things are set before the mother: religion, and the safety of her seven sons for a time on the conditional promise of a tyrant. She chooses the religion that according to God preserves to eternal life, and through fear of God neglects the temporary safety of her children.",
+   "quote": "religion and the safety of her seven sons for a time, on the conditional promise of a tyrant",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened"
+  }
+ ],
+ "pity-from-the-one-who-does-the-harm-is-refused": [
+  {
+   "find": "pity-from-the-one-who-does-the-harm-is-refused",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 8:9-10",
+   "account": "Antiochus tells the seven to have mercy on their own selves. He, though an enemy, is compassionate for their age and looks. If they disobey, he says, nothing is left for them but to die in torture. They refuse.",
+   "quote": "Have mercy, then, upon your own selves, whom I, although an enemy, am compassionate for your age and attractive appearance.",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "pity-from-the-one-who-does-the-harm-is-refused",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:3-11",
+   "account": "The seven answer with one voice. He is a counselor of law-breaking who hates them, and he is not to pity them more than they pity themselves. The escape he offers they consider worse than death. The tyrant is enraged at them as disobedient and also as ungrateful, and has the oldest brought to the torture.",
+   "quote": "do not, hating us as you do, pity us more than we pity ourselves",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  }
+ ],
+ "terms-settled-before-any-proof": [
+  {
+   "find": "terms-fixed-before-the-argument",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:13-30",
+   "account": "The author asks whether reasoning is absolute master of the emotions. He says: let us determine what reasoning is, what emotion is, how many forms there are and whether reasoning rules over all of them. He defines reasoning and wisdom with its four forms, then sorts the emotions under pleasure and pain, and only then begins to show that reasoning rules them.",
+   "quote": "Let’s determine, then, what reasoning is and what emotion is, and how many forms of emotion there are",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "scholar": "He builds righteousness and wisdom into the definition of reasoning (1:15); that this helps his case is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "states-sorted-by-before-and-after": [
+  {
+   "find": "states-before-during-after",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:20-28",
+   "account": "Pleasure and pain are the two most comprehensive emotions. Before pleasure is lust and after it joy; before pain is fear and after it sorrow. Wrath is common to both. A malicious disposition shows in the soul as arrogance, love of money and others, in the body as greed and gluttony.",
+   "quote": "Before pleasure is lust; and after pleasure, joy. Before pain is fear; and after pain is sorrow.",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-hard-front-and-still-water-behind": [
+  {
+   "find": "steady-against-many-blows",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 7:1-5",
+   "account": "The author compares Eleazar's reasoning to a first-rate pilot who never shifts the rudder of piety until he reaches harbour. He compares him also to a city under siege that holds out, and to a jutting cliff that breaks the waves of the emotions.",
+   "quote": "in no way shifted the rudder of piety until it sailed into the harbor of victory over death",
+   "source": "https://ebible.org/eng-web/4MA07.htm",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "steady-against-many-blows",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:6-7",
+   "account": "The author compares the reasoning of the seven to towers built in front of a harbour. These break the threatening waves and give a still course to ships entering port.",
+   "quote": "by means of towers projecting in front of harbors men break the threatening waves, and thus assure a still course to vessels entering port",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened",
+   "simile": true
+  },
+  {
+   "find": "steady-against-many-blows",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 15:31-32",
+   "account": "He compares the mother to Noah's ship, which carried the world through the flood and bore up against the waves. So she bore up in the flood of emotions and the storms of her children's torments.",
+   "quote": "like Noah’s ship, bearing the world in the world-filling flood, bore up against the waves",
+   "source": "https://ebible.org/eng-web/4MA15.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "common-answer-tested-one-by-one": [
+  {
+   "find": "one-voice-first-then-each-alone",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 8:28-9:9",
+   "account": "As soon as the tyrant stops speaking, all seven say with one voice that they are more ready to die than to transgress the injunctions of their fathers. They tell him to make the attempt.",
+   "quote": "they all with one voice, as from the same heart said",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-voice-first-then-each-alone",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:11-12:20",
+   "account": "The oldest is brought first, then the second oldest, and so on to the youngest. Most are asked or urged to eat, some before the torture and some in it. Each refuses in words of his own, and each dies.",
+   "quote": "the spearmen brought forward him who was second oldest",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "scholar": "For the fifth no question is told; he comes forward by himself (11:1-2).",
+   "checked": "opened"
+  }
+ ],
+ "exception-now-makes-the-earlier-ones-false": [
+  {
+   "find": "yielding-now-would-falsify-the-dead",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 13:18",
+   "account": "As each of the seven is hauled away, the rest exclaim that he should not disgrace them nor falsify those who died before him. The text has already told that none gave in.",
+   "quote": "Don’t disgrace us, O brother, nor falsify those who died before you!",
+   "source": "https://ebible.org/eng-web/4MA13.htm",
+   "checked": "opened"
+  }
+ ],
+ "postponed-then-paid-and-said-so": [
+  {
+   "find": "told-later-as-promised",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 12:7",
+   "account": "The mother urges her youngest on in the Hebrew tongue. The author adds in brackets that he will soon relate it, and goes on with what the boy says: release me, that I may speak to the king.",
+   "quote": "after his mother had urged him on in the Hebrew tongue, (as we will soon relate)",
+   "source": "https://ebible.org/eng-web/4MA12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "told-later-as-promised",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 16:15-24",
+   "account": "The author now gives what she said to her sons in the Hebrew tongue, when they were seized together and she stood looking at Eleazar in torture. The contest is noble; it would be disgraceful to fear what this old man bore; bear every affliction because of God, as Abraham, Daniel and the three did. With these arguments she persuaded each of them.",
+   "quote": "you stood looking at Eleazar in torture, and said to your sons in the Hebrew tongue",
+   "source": "https://ebible.org/eng-web/4MA16.htm",
+   "scholar": "Set at Eleazar's torture, not at the youngest's trial. That it pays the promise of 12:7 is a reader's inference from the Hebrew tongue named in both.",
+   "checked": "opened"
+  }
+ ],
+ "hard-cases-taught-at-home-long-before": [
+  {
+   "find": "examples-taught-years-before-the-need",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 18:9-19",
+   "account": "The mother tells her children what their dead father used to teach them: Abel slain by Cain, Isaac offered up, Joseph in prison, Phinehas, the three in the fire, Daniel among the lions. He added words from Esaias, David, Solomon, Ezekiel and Moses. This, she says, is our life and the length of our days.",
+   "quote": "He used to teach you, when yet with you, the law and the prophets.",
+   "source": "https://ebible.org/eng-web/4MA18.htm",
+   "checked": "opened"
+  }
+ ],
+ "bought-post-goes-to-the-next-bidder": [
+  {
+   "find": "office-given-for-a-yearly-payment",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:15-21",
+   "account": "Antiochus Epiphanes deposes Onias and makes his brother Jason high priest, who had made a covenant to pay three thousand six hundred and sixty talents a year. Jason changes the people's way of living, builds a gymnasium on the citadel and neglects the guardianship of the temple. The text says that divine vengeance then set Antiochus himself against them.",
+   "quote": "who had made a covenant, if he would give him this authority, to pay yearly three thousand six hundred and sixty talents",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "counterforce-that-holds-and-does-not-remove": [
+  {
+   "find": "withstand-not-root-out",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 3:1-5",
+   "account": "The author says that nobody can root out desire, anger or malice from the soul. Reasoning helps him not to be enslaved to desire, to withstand anger and not to yield to malice. It is not an eradicator but an antagonist.",
+   "quote": "For reasoning is not an eradicator, but an antagonist of the emotions.",
+   "source": "https://ebible.org/eng-web/4MA03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "withstand-not-root-out",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:6",
+   "account": "At the start the author says that reasoning rules over the emotions that are contrary to the virtues. It rules so as to withstand them, without destroying them.",
+   "quote": "over these, so as to withstand, without destroying them",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "scholar": "At 2:18 he says that the temperate mind can correct some emotions and destroy others, which does not quite agree.",
+   "checked": "opened"
+  }
+ ],
+ "leads-these-commands-those": [
+  {
+   "find": "leader-of-peers-ruler-of-others",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:30",
+   "account": "The author says that reasoning is the leader of the virtues but the sole ruler of the emotions. He then turns to temperance as the first proof.",
+   "quote": "For reasoning is the leader of the virtues, but it is the sole ruler of the emotions.",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-ban-failed-so-each-must-do-one-small-act": [
+  {
+   "find": "decree-fails-so-each-must-do-a-token-act",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:23-5:3",
+   "account": "Antiochus decrees death for living by the ancestral laws. Even women who circumcise their children, knowing the punishment, are thrown from a precipice with them. Seeing his decrees disregarded, he compels each one by torture to taste forbidden meat and so renounce the religion; those who will not are to die on the wheel.",
+   "quote": "he himself compelled by means of tortures every one of this race, by tasting forbidden meats, to renounce the Jewish religion",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "praise-gain-threat-and-excuse-in-one-speech": [
+  {
+   "find": "offer-threat-and-excuse-in-one-speech",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:5-13",
+   "account": "Antiochus tells Eleazar that he respects his age and hoary head. He says that swine's flesh is a gift of nature, that holding to the law is senseless and not expedient, that he despises the king to his own punishment, and that any power watching over his religion will pardon what is done through compulsion. Eleazar refuses.",
+   "quote": "for I feel respect for your age and hoary head",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "offer-threat-and-excuse-in-one-speech",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 8:3-14",
+   "account": "To the seven he says that he admires their beauty and number. He offers friendship and posts in his government if they take up the Greek way of life, and destruction if not. He has the instruments brought, and adds that transgression under compulsion will be forgiven. They are not afraid and answer his arguments.",
+   "quote": "I possess the power, not only of punishing those who disobey my commands, but of doing good to those who obey them",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "offer-threat-and-excuse-in-one-speech",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 12:3-5",
+   "account": "He pities the youngest, already in chains, and has him brought nearer. He points to how the brothers ended, warns of a like death, and offers friendship and charge over affairs of the kingdom. The boy asks to be released to speak, then denounces him.",
+   "quote": "But if you obey, you will be my friend, and have a charge over the affairs of the kingdom.",
+   "source": "https://ebible.org/eng-web/4MA12.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-one-who-forces-hands-you-the-excuse": [
+  {
+   "find": "compulsion-offered-as-the-excuse",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:13-17",
+   "account": "Antiochus tells Eleazar that if some power watches over his religion, it will pardon all transgressions committed through compulsion. Eleazar answers that they consider no compulsion so forcible as obedience to the law, and that they ought not to transgress it in any way.",
+   "quote": "it will pardon you for all transgressions of the law which you commit through compulsion",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "compulsion-offered-as-the-excuse",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 8:13-14",
+   "account": "With the instruments in view, Antiochus tells the seven to fear. The righteousness they worship, he says, will be merciful if they transgress because of compulsion. They are not afraid and answer his arguments.",
+   "quote": "the righteousness which you worship will be merciful to you if you transgress because of compulsion",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-will-the-act-show-to-those-who-watch": [
+  {
+   "find": "the-forced-act-is-meant-to-shame",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:27-28",
+   "account": "Eleazar tells the king that he not only forces them to break the law but also to eat, so that he may ridicule them as they profanely eat. He says that the king will not have this cause of laughter against him.",
+   "quote": "that you may ridicule us as we thus profanely eat",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  }
+ ],
+ "gift-tied-to-a-demand": [
+  {
+   "find": "refused-favour-becomes-an-offence",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:10-11",
+   "account": "When the seven have refused, the tyrant is not only exasperated at their disobedience but enraged at them for being ungrateful. He has the oldest brought to be tortured.",
+   "quote": "the tyrant was not only exasperated against them for being disobedient, but enraged with them for being ungrateful",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-you-need-his-yes-his-no-beats-you": [
+  {
+   "find": "who-needs-consent-loses-by-refusal",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 11:20-27",
+   "account": "Dying on the wheel, the sixth brother says that the brothers have been called to a contest and are not conquered. Six youths have destroyed the tyranny, for the king's inability to overrule their reasoning and make them eat is his destruction.",
+   "quote": "For isn’t your inability to overrule our reasoning, and to compel us to eat the unclean, your destruction?",
+   "source": "https://ebible.org/eng-web/4MA11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "who-needs-consent-loses-by-refusal",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:29-32",
+   "account": "The second brother asks the tyrant whether he is not now tortured more than he, finding his arrogant idea of tyranny conquered by their perseverance. He himself lightens his suffering by the pleasures of virtue.",
+   "quote": "you are now tortured more than I, finding your arrogant conception of tyranny conquered by our perseverance",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "who-needs-consent-loses-by-refusal",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 8:14",
+   "account": "The seven hear the persuasion and see the instruments. They are not afraid, and by answering the arguments of the tyrant through good reasoning they destroy his power, as the author says.",
+   "quote": "through their good reasoning destroyed his power",
+   "source": "https://ebible.org/eng-web/4MA08.htm",
+   "checked": "opened"
+  }
+ ],
+ "those-a-yes-would-betray-named-one-by-one": [
+  {
+   "find": "names-each-thing-he-would-betray",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:34-37",
+   "account": "Eleazar says to the law that he will not play it false, to self-control that he will not forsake it, to reason that he will not shame it, to the priesthood that he will not deny it, and to his mouth that it shall not pollute his old age. His ancestors, he says, will receive him as pure.",
+   "quote": "I will not play false to you, O law, my instructor, or forsake you, O beloved self-control!",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  }
+ ],
+ "guard-with-a-last-thing-to-do": [
+  {
+   "find": "guards-by-place-then-force-then-cry",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 14:14-19",
+   "account": "Tame birds defend their fledglings on the roofs. Others nest on mountain tops, in precipices and in trees and keep intruders away. If they are not able to do this, they fly round in agony, call out, and save their young in whatever way they can. Bees attack all who approach the hive.",
+   "quote": "If not able to do this, they fly circling round them in agony of affection, calling out in their own note",
+   "source": "https://ebible.org/eng-web/4MA14.htm",
+   "scholar": "The author tells this of animals to set off the mother's restraint (14:20).",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "helps-the-raider-so-as-not-to-be-blamed": [
+  {
+   "find": "saves-the-enemy-to-keep-off-suspicion",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 4:13-14",
+   "account": "Onias is moved by the words of Apollonius. For other reasons too he is anxious that King Seleucus should not suppose that Apollonius was slain by human device and not by divine punishment. He prays for him. Apollonius, saved, goes to tell the king what happened to him.",
+   "quote": "anxious that King Seleucus wouldn’t suppose that Apollonius was slain by human device and not by Divine punishment",
+   "source": "https://ebible.org/eng-web/4MA04.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-first-to-fall-tells-the-rest-to-stay": [
+  {
+   "find": "each-hands-the-post-to-the-next",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:23-25",
+   "account": "On the wheel the oldest tells his brothers to imitate him, never to desert their station nor renounce his brotherhood in courage. He says that Providence will punish the tyrant by this, and dies.",
+   "quote": "Imitate me, O kindred. Never desert your station, nor renounce my brotherhood in courage.",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-hands-the-post-to-the-next",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 10:12-16",
+   "account": "The fourth is told not to share his brothers' madness. By their blessed death, he says, he will not repudiate the brotherhood; the tyrant shall learn that he is the brother of those tormented before. His tongue is cut out.",
+   "quote": "that I am the brother of those tormented before",
+   "source": "https://ebible.org/eng-web/4MA10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-hands-the-post-to-the-next",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 12:16-20",
+   "account": "The youngest ends his speech by saying that he, being about to die, will not forsake his kindred. He prays for his people and throws himself into the pans.",
+   "quote": "I myself, being about to die, will not forsake my kindred.",
+   "source": "https://ebible.org/eng-web/4MA12.htm",
+   "checked": "opened"
+  }
+ ],
+ "asked-again-at-every-stage-of-the-pressure": [
+  {
+   "find": "one-word-would-end-it-at-any-time",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 6:4-5",
+   "account": "While Eleazar is flogged, a herald stands opposite and cries that he should obey the commands of the king. Eleazar ignores it, as one tortured in a dream.",
+   "quote": "A herald opposite cried out, “Obey the commands of the king!”",
+   "source": "https://ebible.org/eng-web/4MA06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-word-would-end-it-at-any-time",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 9:16-18",
+   "account": "The oldest brother is already out of joint on the wheel when the spearmen tell him to consent to eat and be released. He answers that the wheel is not so powerful as to stifle his reasoning, and they heap up fuel.",
+   "quote": "Consent to eat, that you may be released from your tortures",
+   "source": "https://ebible.org/eng-web/4MA09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-word-would-end-it-at-any-time",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 11:13-17",
+   "account": "The sixth, quite young, is asked by the tyrant whether he would eat and be delivered. He says that he is younger than his brothers but as old in understanding, and bids them torment him. They bring him to the wheel.",
+   "quote": "On the tyrant asking him whether he would eat and be delivered, he said",
+   "source": "https://ebible.org/eng-web/4MA11.htm",
+   "checked": "opened"
+  }
+ ],
+ "force-stops-at-the-judgment": [
+  {
+   "find": "force-reaches-the-body-not-the-judgment",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 5:38",
+   "account": "Eleazar ends his answer by telling the king that he will rule as a tyrant over the ungodly. He will not lord it over Eleazar's thoughts about religion, by arguments or by deeds.",
+   "quote": "you will not lord it over my thoughts about religion, either by your arguments, or through deeds",
+   "source": "https://ebible.org/eng-web/4MA05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "force-reaches-the-body-not-the-judgment",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 10:4",
+   "account": "The third brother tells the tyrant to apply whatever instrument of vengeance he has to his body, for he is not able to touch his soul even if he wants to. He dies on the wheel.",
+   "quote": "for you aren’t able to touch my soul, even if you want to",
+   "source": "https://ebible.org/eng-web/4MA10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "force-reaches-the-body-not-the-judgment",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 10:17-19",
+   "account": "Antiochus orders the fourth brother's tongue to be cut out. He says that God hears the silent, holds the tongue out, and tells them that cutting it off will not silence their reasoning.",
+   "quote": "in spite of that you won’t silence our reasoning",
+   "source": "https://ebible.org/eng-web/4MA10.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-growth-tended-in-its-own-way": [
+  {
+   "find": "gardener-tends-each-growth-its-own-way",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 1:28-29",
+   "account": "The author calls pleasure and pain two growths from body and soul with many offshoots. Reasoning is the universal farmer who purges, prunes, ties up, waters and transplants each, and so improves the morals and affections.",
+   "quote": "Reasoning, the universal farmer, purging and pruning each of these, tying up, watering, and transplanting",
+   "source": "https://ebible.org/eng-web/4MA01.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ]
+}

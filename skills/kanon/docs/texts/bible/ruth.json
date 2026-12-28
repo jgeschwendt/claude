@@ -1,0 +1,319 @@
+{
+ "leave-the-corners": [
+  {
+   "find": "leavings-open-to-the-poor",
+   "work": "Ruth",
+   "place": "Ruth 2:2-7",
+   "account": "Ruth asks to glean after whoever will show her favour. She comes to the field of Boaz and asks to gather after the reapers among the sheaves. The servant in charge says she has gone on from morning until now with little rest.",
+   "quote": "‘Please let me glean and gather after the reapers among the sheaves.’",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "scholar": "That she keeps what she gathers is told at 2:17-18. The right of the poor to glean is a law in Leviticus and Deuteronomy (from memory, not checked). Here it is asked for as a favour.",
+   "checked": "opened"
+  }
+ ],
+ "first-refusal-at-the-gate": [
+  {
+   "find": "first-refusal-at-the-gate",
+   "work": "Ruth",
+   "place": "Ruth 4:1-10",
+   "account": "Boaz wants to act but another man stands nearer in line. He asks him before ten elders, first naming only the field, and the man says he will redeem it. Then Boaz names the duty that comes with it, to take Ruth and raise up the dead man's name. The man withdraws, and gives his sandal as the sign. Only then does Boaz act, and he calls on the elders and all the people as witnesses.",
+   "quote": "If you will redeem it, redeem it; but if you will not redeem it, then tell me, that I may know.",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "nearer-right-asked-first",
+   "work": "Ruth",
+   "place": "Ruth 3:11-13",
+   "account": "Boaz says he will do what Ruth asks, but that there is a kinsman nearer than he. In the morning, if that man will do the kinsman's part, good. If not, he swears by Yahweh that he will do it himself.",
+   "quote": "However, there is a kinsman nearer than I.",
+   "source": "https://ebible.org/eng-web/RUT03.htm",
+   "checked": "opened"
+  }
+ ],
+ "string-comes-back-with-the-answer": [
+  {
+   "find": "relayed-rule-corrected-by-the-listener",
+   "work": "Ruth",
+   "place": "Ruth 2:8",
+   "account": "Boaz tells Ruth not to glean in another field but to stay close to his maidens.",
+   "quote": "but stay here close to my maidens.",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "relayed-rule-corrected-by-the-listener",
+   "work": "Ruth",
+   "place": "Ruth 2:21-23",
+   "account": "Ruth tells Naomi that he said to stay close to his young men until the harvest is done. Naomi says it is good that she go out with his maidens. Ruth stays close to the maidens to the end of both harvests.",
+   "quote": "“Yes, he said to me, ‘You shall stay close to my young men until they have finished all my harvest.’”",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "scholar": "That Ruth slips and Naomi corrects her is a reader's inference; the text only sets the words side by side.",
+   "checked": "opened"
+  }
+ ],
+ "good-name-moves-the-case": [
+  {
+   "find": "known-by-conduct-before-the-meeting",
+   "work": "Ruth",
+   "place": "Ruth 2:10-12",
+   "account": "Ruth asks why Boaz takes notice of her, since she is a foreigner. He says he has been told all she did for her mother-in-law since her husband's death, and how she left her parents and land.",
+   "quote": "“I have been told all about what you have done for your mother-in-law since the death of your husband",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "known-by-conduct-before-the-meeting",
+   "work": "Ruth",
+   "place": "Ruth 3:11",
+   "account": "At the threshing floor Boaz tells Ruth not to be afraid and that he will do all she says, because the whole city knows that she is a worthy woman.",
+   "quote": "for all the city of my people knows that you are a worthy woman.",
+   "source": "https://ebible.org/eng-web/RUT03.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-name-comes-from-the-bystander": [
+  {
+   "find": "ask-the-one-on-the-spot",
+   "work": "Ruth",
+   "place": "Ruth 2:4-12",
+   "account": "Boaz greets the reapers and asks whose young lady this is. The servant says she is the Moabite who came with Naomi, that she asked to glean, and that she has worked since morning. Boaz speaks to her and later says he has been told all she did for her mother-in-law.",
+   "quote": "“Whose young lady is this?”",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "checked": "opened"
+  }
+ ],
+ "ends-in-sight-of-the-next": [
+  {
+   "find": "chapter-closes-on-what-is-pending",
+   "work": "Ruth",
+   "place": "Ruth 1:22",
+   "account": "The first chapter ends with the two arriving in Bethlehem at the beginning of barley harvest. The next is about gleaning in that harvest.",
+   "quote": "They came to Bethlehem in the beginning of barley harvest.",
+   "source": "https://ebible.org/eng-web/RUT01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "chapter-closes-on-what-is-pending",
+   "work": "Ruth",
+   "place": "Ruth 2:23",
+   "account": "The second ends with Ruth gleaning to the end of the barley and wheat harvests. The third takes place at the threshing floor.",
+   "quote": "to glean to the end of barley harvest and of wheat harvest; and she lived with her mother-in-law.",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "chapter-closes-on-what-is-pending",
+   "work": "Ruth",
+   "place": "Ruth 3:18",
+   "account": "The third ends with Naomi telling Ruth to wait, because the man will settle it that day. The fourth opens with Boaz at the gate.",
+   "quote": "“Wait, my daughter, until you know what will happen; for the man will not rest until he has settled this today.”",
+   "source": "https://ebible.org/eng-web/RUT03.htm",
+   "scholar": "The chapter divisions are later than the text (from memory, not checked), though the closing sentences are its own.",
+   "checked": "opened"
+  }
+ ],
+ "help-that-looks-like-luck": [
+  {
+   "find": "handfuls-dropped-on-purpose",
+   "work": "Ruth",
+   "place": "Ruth 2:15-16",
+   "account": "Ruth picks up what the reapers leave. The owner tells his men to let her glean even among the sheaves, to pull some out of the bundles for her and leave it lying, and not to rebuke her.",
+   "quote": "Also pull out some for her from the bundles, and leave it. Let her glean, and don’t rebuke her.",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "scholar": "That she does not know of it is an inference; the text only says that he orders it of his men.",
+   "checked": "opened"
+  }
+ ],
+ "guest-protected-by-public-order": [
+  {
+   "find": "protection-by-orders-to-the-strong",
+   "work": "Ruth",
+   "place": "Ruth 2:8-9",
+   "account": "Boaz tells Ruth not to glean elsewhere but to stay close to his maidens. He has commanded the young men not to touch her, and she may drink from what they have drawn.",
+   "quote": "Haven’t I commanded the young men not to touch you?",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "protection-by-orders-to-the-strong",
+   "work": "Ruth",
+   "place": "Ruth 2:21-23",
+   "account": "Ruth tells Naomi that Boaz said to stay close to his young men until the harvest is done. Naomi says it is good to go out with his maidens, so that no one harms her in another field. She stays with the maidens through both harvests.",
+   "quote": "“It is good, my daughter, that you go out with his maidens, and that they not harm you in any other field.”",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "scholar": "The order to the young men is only in 2:9. Boaz had said maidens (2:8); Ruth says young men, and Naomi says maidens again.",
+   "checked": "opened"
+  }
+ ],
+ "last-word-on-the-name": [
+  {
+   "find": "asks-to-be-called-by-her-state",
+   "work": "Ruth",
+   "place": "Ruth 1:19-22",
+   "account": "The city asks if this is Naomi. She says to call her Mara, because the Almighty has dealt bitterly with her; she went out full and came home empty. The next sentence calls her Naomi and says Ruth is with her. It is the beginning of barley harvest.",
+   "quote": "“Don’t call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me.",
+   "source": "https://ebible.org/eng-web/RUT01.htm",
+   "scholar": "At the end the women say a son is born to Naomi (4:17), which answers empty. That link is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "act-kept-for-binding": [
+  {
+   "find": "sandal-handed-over",
+   "work": "Ruth",
+   "place": "Ruth 4:7-8",
+   "account": "The text says that in former time in Israel, to confirm redeeming and exchanging, a man took off his sandal and gave it to his neighbour. The near kinsman tells Boaz to buy it for himself and takes off his sandal.",
+   "quote": "a man took off his sandal, and gave it to his neighbor; and this was the way of formalizing transactions in Israel.",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "scholar": "Deuteronomy 25 has a sandal rite with a refused brother's widow that works differently (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "user-gives-the-name": [
+  {
+   "find": "neighbours-give-the-name",
+   "work": "Ruth",
+   "place": "Ruth 4:14-17",
+   "account": "The women bless Yahweh for Naomi's sake. She takes the child and nurses him. The women who are her neighbours say that a son is born to Naomi, and they name him Obed.",
+   "quote": "The women, her neighbors, gave him a name, saying, “A son is born to Naomi”. They named him Obed.",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "scholar": "No word of Ruth or Boaz on the name is told.",
+   "checked": "opened"
+  }
+ ],
+ "counted-as-anothers": [
+  {
+   "find": "held-in-another-name",
+   "work": "Ruth",
+   "place": "Ruth 4:10",
+   "account": "Boaz says he takes Ruth to raise up the name of the dead on his inheritance, so that it is not cut off from among his brothers and the gate of his place.",
+   "quote": "that the name of the dead may not be cut off from among his brothers and from the gate of his place.",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "held-in-another-name",
+   "work": "Ruth",
+   "place": "Ruth 4:14-17",
+   "account": "The women bless Yahweh, who has not left Naomi without a near kinsman. Naomi takes the child and nurses him. The neighbours say a son is born to Naomi and name him Obed.",
+   "quote": "“A son is born to Naomi”.",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "scholar": "The closing list counts Obed to Boaz, not to Mahlon (4:21), so the record does not follow the purpose stated at the gate.",
+   "checked": "opened"
+  }
+ ],
+ "released-and-stays-by-his-own-choice": [
+  {
+   "find": "release-offered-until-the-choice-is-clear",
+   "work": "Ruth",
+   "place": "Ruth 1:8-18",
+   "account": "Naomi tells her two daughters-in-law to return to their mothers' houses. They refuse. She says she has no more sons for them, and that Yahweh's hand is against her. Orpah kisses her and goes. Ruth is told to follow and swears to go, stay, die and be buried where Naomi is. Naomi stops urging her.",
+   "quote": "When Naomi saw that she was determined to go with her, she stopped urging her.",
+   "source": "https://ebible.org/eng-web/RUT01.htm",
+   "checked": "opened"
+  }
+ ],
+ "day-told-to-one-who-knows-the-background": [
+  {
+   "find": "daily-report-finds-the-link",
+   "work": "Ruth",
+   "place": "Ruth 2:18-20",
+   "account": "Naomi sees what Ruth has gleaned and asks where she worked. Ruth says the man's name is Boaz. Naomi blesses him and says he is a close relative, one of their near kinsmen.",
+   "quote": "“The man is a close relative to us, one of our near kinsmen.”",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "scholar": "The reader has known this since 2:1.",
+   "checked": "opened"
+  }
+ ],
+ "witnesses-seated-first-and-told-what-to-attest": [
+  {
+   "find": "witnesses-told-exactly-what-they-saw",
+   "work": "Ruth",
+   "place": "Ruth 4:1-2",
+   "account": "Boaz goes up to the gate and sits. He calls the passing kinsman over as friend, then takes ten elders of the city and has them sit down. Only then does he state the matter.",
+   "quote": "Boaz took ten men of the elders of the city, and said, “Sit down here,” and they sat down.",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "scholar": "The kinsman's name is never given.",
+   "checked": "opened"
+  },
+  {
+   "find": "witnesses-told-exactly-what-they-saw",
+   "work": "Ruth",
+   "place": "Ruth 4:9-12",
+   "account": "Boaz tells the elders and all the people that they are witnesses that he has bought all that was Elimelech's, Chilion's and Mahlon's, and has taken Ruth as wife to raise up the name of the dead. They answer that they are witnesses and bless him and her.",
+   "quote": "“You are witnesses today, that I have bought all that was Elimelech’s, and all that was Chilion’s and Mahlon’s, from the hand of Naomi.",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "checked": "opened"
+  }
+ ],
+ "scripted-up-to-the-other-ones-answer": [
+  {
+   "find": "plan-whose-last-step-is-his",
+   "work": "Ruth",
+   "place": "Ruth 3:1-9",
+   "account": "Naomi tells Ruth to wash, dress, go to the threshing floor, stay unknown until Boaz has eaten and drunk, then uncover his feet and lie down; he will tell her what to do. She does it. At midnight he asks who she is. She gives her name and asks him to spread his garment over her, because he is a near kinsman.",
+   "quote": "Then he will tell you what to do.”",
+   "source": "https://ebible.org/eng-web/RUT03.htm",
+   "scholar": "To spread the garment is commonly read as a request for marriage (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "first-talk-private-decision-public": [
+  {
+   "find": "meeting-kept-quiet-until-settled",
+   "work": "Ruth",
+   "place": "Ruth 3:13-14",
+   "account": "Boaz has said that a nearer kinsman must be asked first. Ruth lies at his feet until morning and gets up before one person could know another. He says it should not be known that the woman came to the threshing floor. He settles the matter at the gate (4:1-10).",
+   "quote": "“Let it not be known that the woman came to the threshing floor.”",
+   "source": "https://ebible.org/eng-web/RUT03.htm",
+   "scholar": "The text gives no reason for the secrecy. In chapter 4 Boaz is not said to mention the visit.",
+   "checked": "opened"
+  }
+ ],
+ "something-in-hand-while-they-wait": [
+  {
+   "find": "earnest-in-kind-sent-to-the-sender",
+   "work": "Ruth",
+   "place": "Ruth 3:15-18",
+   "account": "Boaz measures six measures of barley into Ruth's mantle before she goes. She tells Naomi all he did, and that he said not to go empty to her mother-in-law. Naomi says to wait, for he will not rest until he has settled it today.",
+   "quote": "‘Don’t go empty to your mother-in-law.’”",
+   "source": "https://ebible.org/eng-web/RUT03.htm",
+   "checked": "opened"
+  }
+ ],
+ "small-story-ends-in-its-long-line": [
+  {
+   "find": "closing-list-shows-what-it-was-for",
+   "work": "Ruth",
+   "place": "Ruth 4:17-22",
+   "account": "The neighbours name the child Obed, and the text says he is the father of Jesse, the father of David. Then it lists the generations from Perez through Hezron, Ram, Amminadab, Nahshon, Salmon and Boaz to Obed, Jesse and David.",
+   "quote": "Now this is the history of the generations of Perez: Perez became the father of Hezron,",
+   "source": "https://ebible.org/eng-web/RUT04.htm",
+   "scholar": "The elders had wished Boaz a house like that of Perez (4:12). The list counts Obed to Boaz, not to Mahlon.",
+   "checked": "opened"
+  }
+ ],
+ "brings-part-of-it-home": [
+  {
+   "find": "part-of-the-meal-brought-home",
+   "work": "Ruth",
+   "place": "Ruth 2:14-18",
+   "account": "Ruth eats with the reapers, has enough and leaves some. In the evening she carries home about an ephah of barley. She brings out what she had left over and gives it to her mother-in-law.",
+   "quote": "she brought out and gave to her that which she had left after she had enough.",
+   "source": "https://ebible.org/eng-web/RUT02.htm",
+   "checked": "opened"
+  }
+ ],
+ "promise-that-goes-through-the-cases": [
+  {
+   "find": "pledge-that-names-each-case",
+   "work": "Ruth",
+   "place": "Ruth 1:16-18",
+   "account": "Ruth tells Naomi not to urge her to leave. Where Naomi goes, stays, dies and is buried, she will too, and Naomi's people and God will be hers. She asks Yahweh to punish her if anything but death parts them. Naomi stops urging her.",
+   "quote": "May Yahweh do so to me, and more also, if anything but death parts you and me.”",
+   "source": "https://ebible.org/eng-web/RUT01.htm",
+   "checked": "opened"
+  }
+ ]
+}

@@ -214,7 +214,7 @@ const type = async (
   });
 const RAN = { text: 'ran' };
 const refusal = (listed: string, command: string): { text: string } => ({
-  text: `${listed.trim()}\n\nNot yet: this session has errors open, listed above. Ask it to fix them or raise them to you, or type /${command} again: its own are then fixed in the background or raised to you, and the repo's may stay open.`,
+  text: `${listed.trim()}\n\nNot yet: this session has errors open, listed above. Ask it to fix them or raise them to you, or type /${command} again: they then stay open, and this brings the session back to fix them:\nclaude --resume s1`,
 });
 
 test('/clear or /exit over open errors: refused once, then run', async ($, on) => {

@@ -144,7 +144,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
   <p class="eyebrow">the harness's Claude Code mod</p>
   <p class="lead docs-lead"><code class="code">subether</code> is built on mod events: the gauge row
     under the prompt, the recall seed and its pane, the Bash and <code class="code">.yml</code> guards, the
-    agent brief, the hold on open errors and settle, which sees to those an ended session leaves, the daily tool log and
+    agent brief, the hold on open errors and the notice of those an ended session leaves, the daily tool log and
     the session-end take. The shift band is planned. Its
     contract is
     <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/README.md">plugins/subether/README.md</a>;
@@ -158,7 +158,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
     <a class="pill" href="#pane">pane</a>
     <a class="pill" href="#guards">guards</a>
     <a class="pill" href="#hold">hold</a>
-    <a class="pill" href="#settle">settle</a>
+    <a class="pill" href="#notice">notice</a>
     <a class="pill" href="#log">log</a>
     <a class="pill" href="#state">state</a>
     <a class="pill" href="#plan">plan</a>
@@ -207,8 +207,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
       then, and that the <a class="link" href="#hold">hold</a> still holds a session.</li>
   </ul>
   <pre class="snippet">claude plugin validate plugins/subether --strict
-claude plugin test plugins/subether
-bun test --coverage --cwd plugins/subether/settle</pre>
+claude plugin test plugins/subether</pre>
 </section>
 
 <section class="docs-section" id="events" data-component="events">
@@ -221,13 +220,13 @@ bun test --coverage --cwd plugins/subether/settle</pre>
   </header>
   <figure class="figure fig">
     <ol class="fig-rail">
-      <li class="fig-box"><span class="fig-when">① at start</span><code>session.start</code><span class="fig-does">the gauge's first reading and 15 s poll; the pane opens; settle starts</span></li>
+      <li class="fig-box"><span class="fig-when">① at start</span><code>session.start</code><span class="fig-does">the gauge's first reading and 15 s poll; the pane opens; a line tells of errors left open</span></li>
       <li class="fig-box"><span class="fig-when">② first prompt</span><code>prompt.submit</code><span class="fig-does"><code>sandman recall</code> → one context block</span></li>
       <li class="fig-box"><span class="fig-when">③ each typed prompt</span><code>prompt.submit</code><span class="fig-does">a <code>prompt</code> line in the tool log</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">④ each tool call</span><code>tool.call</code><span class="fig-does">log → guard → tool</span></li>
       <li class="fig-box"><span class="fig-when">⑤ each reading</span><code>session.measure</code><span class="fig-does">the gauge; the window → <code>window.json</code></span></li>
       <li class="fig-box"><span class="fig-when">⑥ each stop</span><code>classic.Stop</code><span class="fig-does"><code>nociceptor open</code> → held while an error is open</span></li>
-      <li class="fig-box"><span class="fig-when">⑦ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason; settle starts, and outlives it</span></li>
+      <li class="fig-box"><span class="fig-when">⑦ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason</span></li>
     </ol>
     <figcaption>One session, event by event: the events subether acts on and what it does at each. A
       failure inside one is a dim log line, never a stalled session, but for damage the
@@ -284,7 +283,7 @@ bun test --coverage --cwd plugins/subether/settle</pre>
               <li class="se-site is-redraw"><code>ToolGroup</code><span class="fig-does">a run of calls folded into one count</span></li>
               <li class="se-site is-redraw"><code>CommandOutput</code><span class="fig-does">what a slash command printed</span></li>
               <li class="se-site"><code>Placed</code><span class="fig-does">a row of the mod's own, put there by <code>$.ui.place</code></span></li>
-              <li class="se-site fig-accent"><code>$.ui.log</code><span class="fig-does">a dim line; subether's failures</span></li>
+              <li class="se-site fig-accent"><code>$.ui.log</code><span class="fig-does">a dim line; subether's notice and failures</span></li>
               <li class="se-site is-redraw"><code>TurnDuration</code><span class="fig-does">the line that closes a turn</span></li>
             </ul>
           </div>
@@ -509,72 +508,55 @@ bun test --coverage --cwd plugins/subether/settle</pre>
       2026-12-26 · Claude Code 2.1.358⁆.</li>
     <li><strong><code class="code">/clear</code> and <code class="code">/exit</code></strong> — typed by
       the person, at the terminal or through Remote Control, over errors still open, exit 5: refused once, with
-      the listing. Typed again they run, unless the listing has changed or a stop since did not find errors open. Any other exit, or no answer,
+      the listing and the command that resumes the session to fix them. Typed again they run, unless the listing has changed or a stop since did not find errors open. Any other exit, or no answer,
       refuses nothing, nor is a script's <code class="code">/clear</code> refused, nor an
       <code class="code">/exit</code> that only detaches from a <code class="code">--bg</code> session.
       Ctrl+C or Ctrl+D twice, a closed terminal and a kill cannot be. The errors of its own that a session
-      leaves open, however it ends, are <a class="link" href="#settle">settle</a>'s.</li>
+      leaves open, however it ends, stay open, and the <a class="link" href="#notice">notice</a> tells of them.</li>
   </ul>
 </section>
 
-<section class="docs-section" id="settle" data-component="settle">
+<section class="docs-section" id="notice" data-component="notice">
   <header>
-    <h2 class="h2">Settle</h2>
-    <p class="docs-note">A session that has ended with errors open in nociceptor is resumed in the background to fix
-      them; what is open after is raised to the person:
-      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/settle/run.ts">plugins/subether/settle/run.ts</a>.</p>
+    <h2 class="h2">Notice</h2>
+    <p class="docs-note">As a session starts at a terminal, the person is told of the errors that ended sessions left
+      open and of those that are theirs:
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/notice.ts">plugins/subether/hooks/notice.ts</a>.</p>
   </header>
-  <p>Every session's start and end start settle, and neither waits for it: it runs under bun, apart from the
-    session, and outlives it. It is not told which session ended. It reads the open errors from nociceptor and the
-    sessions from <code class="code">claude agents --json --all</code>, so a session killed before its end is seen at the
-    next start or end of any other, and settle may itself be killed and run again. With no session's error open, or no
-    nociceptor installed, it ends at once.</p>
+  <pre class="snippet">errors · 2 left by an ended session in ~/code/app · 1 for you: nociceptor
+claude --resume &lt;id&gt;</pre>
+  <p>An ended session's errors stay open under its id. Only the person resumes it, and the
+    <a class="link" href="#hold">hold</a> then has it fix or raise them. With nothing open in either part, nothing is
+    said.</p>
   <ul class="stack claims" role="list">
-    <li><strong>still live</strong> — a session listed with a process may be ending, so that process is waited for, 10 s
-      at most, and the list read again; one that goes on is left alone, its own end to come. So is one not listed whose
-      process <code class="code">~/.claude/sessions</code> names and still runs, or whose number another has taken since. Where the list cannot be read, or has a
-      process without its session id, nothing is resumed or raised.</li>
-    <li><strong>in the background</strong> — a <code class="code">--bg</code> session is never resumed. Done, failed or
-      stopped, with no process left, or off the list, as after <code class="code">claude rm</code>, when its transcript
-      tells its kind, its errors are raised; in any other state it is left alone.</li>
-    <li><strong>resumed</strong> — <code class="code">claude -p --resume &lt;id&gt; --model opus --permission-mode auto
-      --max-budget-usd 5</code> in the folder it was last in, for about $5, which one response can pass, and 30 min at
-      most: then it is told to stop, and 10 s later ended by an alarm of its own, which goes off with settle killed too
-      and can leave processes it started. Its prompt says that it was resumed with nobody watching, to fix or raise each
-      error and start nothing else; one that ended with a <code class="code">/goal</code> active
-      <a class="link" href="https://code.claude.com/docs/en/goal#resume-with-an-active-goal">takes that up again</a>,
-      within the same limits. It gets no <code class="code">CLAUDE…</code> or <code class="code">GIT_…</code> variable
-      of the session that started settle, nor its <code class="code">NOCICEPTOR_OWNER</code>,
-      <code class="code">SANDMAN_CUE</code> or <code class="code">SANDMAN_NO_TAKE</code>. The
-      <a class="link" href="#hold">hold</a> holds it as it does any session, for its repo's unowned errors too.</li>
-    <li><strong>once in 90 days</strong> — <code class="code">settled/&lt;id&gt;</code> in the state folder is written
-      before a session is resumed, and kept 90 days at least; one with that record, or that cannot be given one, is not
-      resumed, and an error open under it is raised at once. <a class="link" href="/skills/forget/">/forget</a> writes
-      one for a session that has none, and the reason then says that the session was erased.</li>
-    <li><strong>5 a day</strong> — the sessions resumed in any 24 h, at most, counted from those records. Past it, errors
-      are raised with no resume, and the reason says so.</li>
-    <li><strong>raised</strong> — <code class="code">nociceptor raise</code>, with a reason that says the session ended and
-      why its error is still open: the resume's exit and last words, or what kept it from being resumed, as no
-      transcript in <code class="code">~/.claude/projects</code> after
-      <code class="code">--no-session-persistence</code>, or a folder that is gone.</li>
-    <li><strong>one at a time</strong> — by a kernel lock, freed however its holder ends. None waits: a settle started
-      while another looks leaves word and ends, and the other looks once more, so a session that ends meanwhile is seen
-      after. A resumed session's own start and end start settle too.</li>
-    <li><strong>settle killed</strong> — the session it resumed goes on, and that session's end starts settle, which raises
-      what is left.</li>
-    <li><strong>resumed by hand meanwhile</strong> — not prevented: <code class="code">claude --resume</code> on a session
-      that settle is running, typed or by an app that reopens its sessions, makes two processes write one transcript, and messages of one can be missing from it later
-      (<a class="link" href="https://code.claude.com/docs/en/sessions#branch-a-session">the sessions docs</a>);
-      <code class="code">--fork-session</code> keeps both. <code class="code">claude agents --json</code> lists it while
-      it runs.</li>
-    <li><strong>its own failures</strong> — a line in <code class="code">settle.log</code> under
-      <code class="code">$XDG_STATE_HOME/subether</code>, else <code class="code">~/.local/state/subether</code>, moved
-      to <code class="code">settle.log.1</code> past 64 KiB. The errors stay open for the next settle, and one session
-      that fails keeps no other waiting. At nociceptor's exit 1, a ledger damaged or not readable, settle writes that
-      line too and goes on with what was listed. A settle that does not start, with no bun found, or a state folder or
-      log it cannot write, is a dim log line in the session.</li>
-    <li><strong>macOS only</strong> — it waits by <code class="code">caffeinate</code> and locks by
-      <code class="code">lockf</code>.</li>
+    <li><strong>in the transcript</strong> — each line a <code class="code">$.ui.log</code>, dim and never sent to the model. It
+      stays, and the command has a line of its own: after the <code class="code">∷ subether: </code> the terminal puts
+      before each, it ends at column 64, so 80 do not wrap it.</li>
+    <li><strong>ended</strong> — neither the session that is starting nor live in
+      <code class="code">claude agents --json --all</code>, which lists every session that runs, and each background one
+      until <code class="code">claude rm</code>: one with no process that is <code class="code">done</code>,
+      <code class="code">failed</code> or <code class="code">stopped</code> has ended.</li>
+    <li><strong>its folder</strong> — <code class="code">claude --resume</code> opens a session in the folder it is typed
+      in ⁅verified 2026-12-28 · Claude Code 2.1.358⁆, so the first line names the one to type it in: the folder the transcript is kept under, which
+      <code class="code">/cd</code> changes and a shell's <code class="code">cd</code> does not, read from the first and
+      the last MiB of the transcript. One that is not read, or is gone, is left out.</li>
+    <li><strong>several ended</strong> — nociceptor's listing gives no times, so the command is for the first in it that
+      has a transcript: <code class="code">5 left by 3 ended sessions, 2 resumable, one below from ~/code/app</code>.</li>
+    <li><strong>very many</strong> — of a listing past the 4 MiB a mod reads, the lines that came whole are counted:
+      <code class="code">at least 9,000 left by …: nociceptor</code>, or <code class="code">open: nociceptor</code> where
+      none of them is told of.</li>
+    <li><strong>no transcript</strong> — erased, never saved, empty, or past <code class="code">cleanupPeriodDays</code>, in
+      <code class="code">~/.claude/projects</code>: with none
+      to resume there is no command: <code class="code">1 left by an ended session that cannot be resumed: nociceptor</code>.</li>
+    <li><strong>for you</strong> — raised to the person, or theirs from the start.</li>
+    <li><strong>no wait</strong> — the start goes on beside it. Each command has 5 s, and <code class="code">claude</code>
+      and the transcripts are asked only where a session's error is open.</li>
+    <li><strong>again on a reload</strong> — a change to the mod's files loads it anew in every open session, which is told
+      once more ⁅verified 2026-12-28 · Claude Code 2.1.358⁆.</li>
+    <li><strong>a failure</strong> — is a dim log line, but for the folder's, which is left out. Where it leaves unknown which sessions have ended, only the
+      person's own are counted; where the look for transcripts fails, none is said to be past resuming; a damaged
+      ledger's readable errors are counted.</li>
+    <li><strong>not in</strong> — a headless run or a <code class="code">--bg</code> session.</li>
   </ul>
 </section>
 

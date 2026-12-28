@@ -1,0 +1,634 @@
+{
+ "you-are-the-man": [
+  {
+   "find": "ask-the-rule-before-the-name",
+   "work": "Esther",
+   "place": "Esther 6:6-11",
+   "account": "The king asks Haman what should be done for the man he delights to honour. Haman thinks it must be himself and names royal clothing, the king's horse and a noble to proclaim him. The king tells him to do all this for Mordecai, leaving nothing out, and he does.",
+   "quote": "Who would the king delight to honor more than myself?",
+   "source": "https://ebible.org/eng-web/EST06.htm",
+   "scholar": "The text does not say that the king hides the name on purpose.",
+   "checked": "opened"
+  }
+ ],
+ "know-the-advisers-interest": [
+  {
+   "find": "adviser-is-whoever-is-at-hand",
+   "work": "Esther",
+   "place": "Esther 6:4-6",
+   "account": "The king asks who is in the court. Haman has just come to speak about hanging Mordecai. The king has him brought in and at once asks what should be done for the man he delights to honour.",
+   "quote": "The king said, “Who is in the court?”",
+   "source": "https://ebible.org/eng-web/EST06.htm",
+   "checked": "opened"
+  }
+ ],
+ "five-books-into-one": [
+  {
+   "find": "closing-pointer-to-the-full-record",
+   "work": "Esther",
+   "place": "Esther 10:1-3",
+   "account": "Ahasuerus lays a tribute on the land and the islands. His acts and the greatness of Mordecai are said to be written in the chronicles of the kings of Media and Persia. Mordecai is next to the king, seeking the good of his people.",
+   "quote": "written in the book of the chronicles of the kings of Media and Persia",
+   "source": "https://ebible.org/eng-web/EST10.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-corrected-newspaper": [
+  {
+   "find": "decree-answered-by-decree",
+   "work": "Esther",
+   "place": "Esther 8:8-14, against 1:19 and 3:12-15",
+   "account": "A royal order written in the king's name and sealed with his ring cannot be reversed. So a second order goes out under the same seal, by mounted couriers, to the same provinces, in each people's language, for the same day. It does not cancel the first; it lets the threatened gather and defend their lives.",
+   "take": "Where history may only be added to, plan the counter-entry: same reach, same authority, same date as the wrong one. Send it to everyone who got the first. And beware of making orders nobody can recall just to look firm.",
+   "quote": "the writing which is written in the king’s name, and sealed with the king’s ring, may not be reversed by any man",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "scholar": "The Greek Esther has more: there the king's letter (8:13) also tells the provinces that they do well not to obey the first order.",
+   "checked": "opened",
+   "also": [
+    "Daniel 6:8-17, the king is trapped by his own fixed law and has no counter-order to give"
+   ]
+  }
+ ],
+ "name-the-men": [
+  {
+   "find": "report-passed-up-with-its-source",
+   "work": "Esther",
+   "place": "Esther 2:21-23",
+   "account": "Two doorkeepers, Bigthan and Teresh, plan to lay hands on the king. Mordecai learns of it at the king's gate and tells Esther, who tells the king in Mordecai's name. It is investigated and found so; both are hanged, and it is written in the book of the chronicles.",
+   "quote": "Esther informed the king in Mordecai’s name",
+   "source": "https://ebible.org/eng-web/EST02.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-advise-one-decides": [
+  {
+   "find": "custom-to-ask-those-who-know-the-law",
+   "work": "Esther",
+   "place": "Esther 1:13-15",
+   "account": "The king, very angry, speaks to the wise men, for it is his custom to consult those who know law and judgment. Seven named princes sit next to him. He asks what is to be done to Vashti according to law.",
+   "quote": "for it was the king’s custom to consult those who knew law and judgment",
+   "source": "https://ebible.org/eng-web/EST01.htm",
+   "checked": "opened"
+  }
+ ],
+ "sword-told-to-strike-its-bringer": [
+  {
+   "find": "gallows-used-on-its-maker",
+   "work": "Esther",
+   "place": "Esther 5:14",
+   "account": "Haman's wife and friends advise a gallows for Mordecai, and to speak to the king in the morning. It pleases him, and he has it made.",
+   "quote": "Let a gallows be made fifty cubits high, and in the morning speak to the king about hanging Mordecai on it.",
+   "source": "https://ebible.org/eng-web/EST05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "gallows-used-on-its-maker",
+   "work": "Esther",
+   "place": "Esther 7:9-10",
+   "account": "Harbonah, a eunuch, says that the gallows Haman made for Mordecai stands at Haman's house. The king says to hang him on it. They do, and the king's wrath is pacified.",
+   "quote": "So they hanged Haman on the gallows that he had prepared for Mordecai.",
+   "source": "https://ebible.org/eng-web/EST07.htm",
+   "checked": "opened"
+  }
+ ],
+ "guilt-stops-at-the-doer": [
+  {
+   "find": "one-offence-widened-to-a-people",
+   "work": "Esther",
+   "place": "Esther 3:5-6",
+   "account": "Haman scorns the thought of laying hands on Mordecai alone, as he has been told of Mordecai's people. He seeks to destroy all the Jews in the whole kingdom.",
+   "quote": "But he scorned the thought of laying hands on Mordecai alone",
+   "source": "https://ebible.org/eng-web/EST03.htm",
+   "checked": "opened"
+  }
+ ],
+ "ask-those-who-belong-there": [
+  {
+   "find": "ask-only-what-the-keeper-advises",
+   "work": "Esther",
+   "place": "Esther 2:8-17",
+   "account": "Esther pleases Hegai, who quickly gives her cosmetics, maidens and the best place in the house. Other women take whatever they desire to the king. When her turn comes she requires nothing but what Hegai advises, finds favour with all who see her, and is made queen.",
+   "quote": "she required nothing but what Hegai the king’s eunuch, the keeper of the women, advised",
+   "source": "https://ebible.org/eng-web/EST02.htm",
+   "scholar": "That his advice won her the crown is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "place-is-not-proof": [
+  {
+   "find": "posture-read-as-a-second-crime",
+   "work": "Esther",
+   "place": "Esther 7:7-9",
+   "account": "The king goes out to the garden in wrath. Haman stands to beg Esther for his life and has fallen on her couch when the king returns. The king asks if he will even assault the queen before him, and they cover Haman's face.",
+   "quote": "Will he even assault the queen in front of me in the house?",
+   "source": "https://ebible.org/eng-web/EST07.htm",
+   "scholar": "Haman already saw 'that there was evil determined against him by the king' (7:7), so the misread posture may only hasten the sentence.",
+   "checked": "opened"
+  }
+ ],
+ "cannot-undo-only-soften": [
+  {
+   "find": "counter-order-beside-an-order-that-cannot-be-recalled",
+   "work": "Esther",
+   "place": "Esther 8:5-14",
+   "account": "Esther asks that Haman's letters be reversed. The king says that writing in his name, sealed with his ring, may not be reversed, but that she and Mordecai may write as they please. Mordecai's letters let the Jews gather, defend their lives and destroy any who assault them, on the same thirteenth of Adar.",
+   "quote": "the writing which is written in the king’s name, and sealed with the king’s ring, may not be reversed by any man",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "scholar": "The first decree stays in force; the text never says it is withdrawn.",
+   "checked": "opened"
+  },
+  {
+   "find": "counter-order-beside-an-order-that-cannot-be-recalled",
+   "work": "Esther",
+   "place": "Esther 9:1-16",
+   "account": "On the day when both orders fall due, the opposite of the enemies' hope happens. The Jews gather, no one can withstand them, and the king's officers help them out of fear of Mordecai. They kill five hundred in the citadel that day, three hundred in Susa the next, and seventy-five thousand in the provinces.",
+   "quote": "it turned out that the opposite happened, that the Jews conquered those who hated them",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "checked": "opened"
+  }
+ ],
+ "name-that-tells-what-happened": [
+  {
+   "find": "feast-named-after-the-enemys-tool",
+   "work": "Esther",
+   "place": "Esther 9:24-26",
+   "account": "Haman had cast Pur, the lot, to destroy the Jews, but his plan came back on his own head. Therefore they called these days Purim, from the word Pur.",
+   "quote": "Therefore they called these days “Purim”, from the word “Pur.”",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "scholar": "Told here in brief, the king is said to have turned the plan back by letters; Esther's part is not mentioned.",
+   "checked": "opened"
+  }
+ ],
+ "anger-passes-and-the-ruin-stays": [
+  {
+   "find": "remorse-after-an-unalterable-act",
+   "work": "Esther",
+   "place": "Esther 1:19-2:4",
+   "account": "The decree against Vashti is written among the laws so that it cannot be altered. When his wrath is pacified the king remembers her, what she did and what was decreed. His servants suggest a search for young women, and that the one who pleases him be queen instead. He agrees.",
+   "quote": "he remembered Vashti, and what she had done, and what was decreed against her",
+   "source": "https://ebible.org/eng-web/EST02.htm",
+   "scholar": "That he regrets it is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "ask-the-one-who-must-go": [
+  {
+   "find": "the-ward-gives-the-orders",
+   "work": "Esther",
+   "place": "Esther 2:20",
+   "account": "Esther, now queen, still keeps her people secret, as Mordecai had commanded, obeying him as when she was brought up by him.",
+   "quote": "Esther obeyed Mordecai, like she did when she was brought up by him",
+   "source": "https://ebible.org/eng-web/EST02.htm",
+   "scholar": "This place shows only the obedience; the turn comes in 4:15-17.",
+   "checked": "opened"
+  },
+  {
+   "find": "the-ward-gives-the-orders",
+   "work": "Esther",
+   "place": "Esther 4:15-17",
+   "account": "Esther tells Mordecai to gather the Jews of Susa and fast three days, while she and her maidens do the same. Mordecai goes and does all she commanded.",
+   "quote": "So Mordecai went his way, and did according to all that Esther had commanded him.",
+   "source": "https://ebible.org/eng-web/EST04.htm",
+   "checked": "opened"
+  }
+ ],
+ "feast-with-a-fixed-guest-list": [
+  {
+   "find": "feast-that-must-send-food-out",
+   "work": "Esther",
+   "place": "Esther 9:19-22",
+   "account": "The Jews of the villages send presents of food to one another. Mordecai's letter asks for that and for gifts to the needy.",
+   "quote": "of sending presents of food to one another, and gifts to the needy",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "scholar": "The gifts to the needy come in only with the letter.",
+   "checked": "opened"
+  }
+ ],
+ "power-stored-in-a-thing-can-be-lent": [
+  {
+   "find": "seal-ring-passes-the-whole-power",
+   "work": "Esther",
+   "place": "Esther 3:10-12",
+   "account": "The king takes the ring from his hand and gives it to Haman. The scribes write all that Haman commands, in the king's name and sealed with the king's ring.",
+   "quote": "It was written in the name of King Ahasuerus, and it was sealed with the king’s ring.",
+   "source": "https://ebible.org/eng-web/EST03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "seal-ring-passes-the-whole-power",
+   "work": "Esther",
+   "place": "Esther 8:2-10",
+   "account": "The king takes back the ring from Haman and gives it to Mordecai, telling him and Esther to write as they please. Mordecai's orders go out in the king's name under the same seal.",
+   "quote": "The king took off his ring, which he had taken from Haman, and gave it to Mordecai.",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "checked": "opened"
+  }
+ ],
+ "like-runs-in-the-same-steps": [
+  {
+   "find": "second-half-mirrors-the-first",
+   "work": "Esther",
+   "place": "Esther 3:10-15",
+   "account": "Haman gets the ring; scribes are called on the thirteenth of the first month; letters to destroy, kill and cause to perish go out by couriers. The decree is given in Susa, the king and Haman drink, and the city is perplexed.",
+   "quote": "The king and Haman sat down to drink; but the city of Susa was perplexed.",
+   "source": "https://ebible.org/eng-web/EST03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "second-half-mirrors-the-first",
+   "work": "Esther",
+   "place": "Esther 8:9-17",
+   "account": "Scribes are called on the twenty-third of the third month; letters with the same three verbs go out by couriers on royal horses. The decree is given in Susa, Mordecai goes out in royal clothing, and the city shouts and is glad.",
+   "quote": "the city of Susa shouted and was glad",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "scholar": "The ring is given in 8:2, just before this place.",
+   "checked": "opened"
+  }
+ ],
+ "nobody-is-to-be-pressed": [
+  {
+   "find": "no-one-is-made-to-drink",
+   "work": "Esther",
+   "place": "Esther 1:7-8",
+   "account": "Royal wine is served in abundance in golden vessels. By law the drinking is not compulsory, for the king had told all the officials of his house to do according to every man's pleasure.",
+   "quote": "In accordance with the law, the drinking was not compulsory",
+   "source": "https://ebible.org/eng-web/EST01.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-refusal-turned-into-a-law-for-all": [
+  {
+   "find": "one-refusal-made-a-law-for-all",
+   "work": "Esther",
+   "place": "Esther 1:12-22",
+   "account": "Vashti refuses to come at the king's command. He asks the wise men what to do by law. Memucan says she has wronged all princes and peoples and that all wives will despise their husbands. He proposes a written law that cannot be altered, removing her. Letters go to every province that each man should rule his own house.",
+   "quote": "Vashti the queen has not done wrong to just the king, but also to all the princes",
+   "source": "https://ebible.org/eng-web/EST01.htm",
+   "scholar": "The text does not report that any wives copied her. Why she refused is not said.",
+   "checked": "opened"
+  }
+ ],
+ "one-more-day-in-one-place": [
+  {
+   "find": "count-brought-then-one-more-day",
+   "work": "Esther",
+   "place": "Esther 9:11-15",
+   "account": "The number killed in the citadel is brought to the king: five hundred men, Haman's ten sons included. He asks Esther what more she wishes. She asks that the Jews in Susa may do tomorrow as today and that the ten sons be hanged. It is commanded, and three hundred more are killed.",
+   "quote": "let it be granted to the Jews who are in Susa to do tomorrow also according to today’s decree",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-dates-kept-with-their-reason": [
+  {
+   "find": "two-dates-kept-because-two-endings",
+   "work": "Esther",
+   "place": "Esther 9:17-22",
+   "account": "In the provinces they fight on the thirteenth and rest on the fourteenth; in Susa they fight on both and rest on the fifteenth. Therefore the Jews of unwalled towns keep the fourteenth. Mordecai writes to all to keep the fourteenth and fifteenth yearly, as the days they had rest, with food for one another and gifts to the needy.",
+   "quote": "as the days in which the Jews had rest from their enemies",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "scholar": "Mordecai's letter names both days for all (9:21, 9:27); that each place keeps only its own day is read from 9:19.",
+   "checked": "opened"
+  }
+ ],
+ "custom-first-and-then-the-rule": [
+  {
+   "find": "custom-first-then-letter-then-confirmation",
+   "work": "Esther",
+   "place": "Esther 9:23-32",
+   "account": "The Jews accept what they had begun and what Mordecai had written. They impose it on themselves, their descendants and all who join them, so that it should not fail in any generation, family, province or city. Esther and Mordecai write with all authority to confirm this second letter, and it is written in the book.",
+   "quote": "The Jews accepted the custom that they had begun, as Mordecai had written to them",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "checked": "opened"
+  }
+ ],
+ "staff-go-over-to-the-rising-one": [
+  {
+   "find": "sides-change-with-the-rising-man",
+   "work": "Esther",
+   "place": "Esther 8:17",
+   "account": "After Mordecai's decree arrives, many from among the peoples of the land become Jews, for the fear of the Jews has fallen on them.",
+   "quote": "Many from among the peoples of the land became Jews, for the fear of the Jews had fallen on them.",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "sides-change-with-the-rising-man",
+   "work": "Esther",
+   "place": "Esther 9:3-4",
+   "account": "Princes, governors and those who do the king's business help the Jews, because the fear of Mordecai has fallen on them. He is great in the king's house and grows greater.",
+   "quote": "helped the Jews, because the fear of Mordecai had fallen on them",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "checked": "opened"
+  }
+ ],
+ "who-she-is-kept-for-the-moment-it-counts": [
+  {
+   "find": "identity-held-back-then-told",
+   "work": "Esther",
+   "place": "Esther 2:10-20",
+   "account": "Mordecai instructs Esther not to make known her people or relatives, and she does not. After she is queen she still has not told, for she obeys him as when he brought her up.",
+   "quote": "Esther had not made known her people nor her relatives, because Mordecai had instructed her that she should not make it known.",
+   "source": "https://ebible.org/eng-web/EST02.htm",
+   "scholar": "Why he tells her to hide it is not said.",
+   "checked": "opened"
+  },
+  {
+   "find": "identity-held-back-then-told",
+   "work": "Esther",
+   "place": "Esther 7:3-8:1",
+   "account": "At the second banquet Esther asks for her own life and that of her people, sold to be destroyed. After Haman's death Mordecai comes before the king, for Esther had told what he was to her.",
+   "quote": "let my life be given me at my petition, and my people at my request",
+   "source": "https://ebible.org/eng-web/EST07.htm",
+   "scholar": "She says 'my people' and does not name them; the king speaks of the Jews in 8:7.",
+   "checked": "opened"
+  }
+ ],
+ "asks-every-day-at-the-door": [
+  {
+   "find": "daily-round-past-the-door",
+   "work": "Esther",
+   "place": "Esther 2:11",
+   "account": "Mordecai walks every day in front of the court of the women's house to find out how Esther is and what will become of her.",
+   "quote": "Mordecai walked every day in front of the court of the women’s house, to find out how Esther was doing",
+   "source": "https://ebible.org/eng-web/EST02.htm",
+   "checked": "opened"
+  }
+ ],
+ "asks-to-act-against-people-he-does-not-name": [
+  {
+   "find": "pitch-that-withholds-the-name",
+   "work": "Esther",
+   "place": "Esther 3:8-11",
+   "account": "Haman tells the king of a certain people scattered through the provinces, whose laws differ and who do not keep the king's laws. He asks that their destruction be written and offers ten thousand talents. The king gives him his ring, and says the silver and the people are his to do with as he likes.",
+   "quote": "There is a certain people scattered abroad and dispersed among the peoples in all the provinces of your kingdom",
+   "source": "https://ebible.org/eng-web/EST03.htm",
+   "scholar": "That Haman hides the name on purpose is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "pitch-that-withholds-the-name",
+   "work": "Esther",
+   "place": "Esther 7:3-6",
+   "account": "When Esther says she and her people are sold to be destroyed, the king asks who dared to do so. She answers that it is Haman, who then is afraid before them.",
+   "quote": "Who is he, and where is he who dared presume in his heart to do so?",
+   "source": "https://ebible.org/eng-web/EST07.htm",
+   "scholar": "The king does not mention his own part.",
+   "checked": "opened"
+  }
+ ],
+ "says-what-she-would-have-borne-in-silence": [
+  {
+   "find": "say-what-you-would-have-borne",
+   "work": "Esther",
+   "place": "Esther 7:3-4",
+   "account": "Esther says she and her people are sold to be destroyed. Had they been sold as slaves, she says, she would have held her peace, although the adversary could not have made good the king's loss.",
+   "quote": "But if we had been sold for male and female slaves, I would have held my peace, although the adversary could not have compensated for the king’s loss.",
+   "source": "https://ebible.org/eng-web/EST07.htm",
+   "checked": "opened"
+  }
+ ],
+ "choice-by-staged-intake": [
+  {
+   "find": "choice-by-staged-intake",
+   "work": "Esther",
+   "place": "Esther 2:2-17",
+   "account": "Officers in all provinces are to bring young women to Hegai's custody in Susa. Each has twelve months of purification, then goes in to the king in the evening and returns next day to a second house. She comes again only if the king delights in her and calls her by name. Esther is chosen in the seventh year and crowned.",
+   "quote": "She came in to the king no more, unless the king delighted in her, and she was called by name.",
+   "source": "https://ebible.org/eng-web/EST02.htm",
+   "checked": "opened"
+  }
+ ],
+ "death-unless-the-sceptre-is-held-out": [
+  {
+   "find": "death-unless-the-sceptre-is-held-out",
+   "work": "Esther",
+   "place": "Esther 4:11",
+   "account": "Esther sends word that all know the law: whoever comes uncalled into the inner court is put to death, except those to whom the king holds out the golden sceptre. She has not been called for thirty days.",
+   "quote": "there is one law for him, that he be put to death, except those to whom the king might hold out the golden scepter",
+   "source": "https://ebible.org/eng-web/EST04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "death-unless-the-sceptre-is-held-out",
+   "work": "Esther",
+   "place": "Esther 5:1-2",
+   "account": "On the third day Esther stands in the inner court in royal clothing. The king sees her with favour and holds out the sceptre. She comes near and touches its top.",
+   "quote": "the king held out to Esther the golden scepter that was in his hand",
+   "source": "https://ebible.org/eng-web/EST05.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-lack-spoils-the-sum": [
+  {
+   "find": "one-lack-spoils-the-sum",
+   "work": "Esther",
+   "place": "Esther 5:9-14",
+   "account": "Haman leaves the banquet glad, sees Mordecai not rising, and is filled with wrath. At home he recounts his riches, children, promotions and the queen's invitation, and says it avails him nothing so long as he sees Mordecai at the gate. His wife and friends propose a gallows fifty cubits high.",
+   "quote": "Yet all this avails me nothing, so long as I see Mordecai the Jew sitting at the king’s gate.",
+   "source": "https://ebible.org/eng-web/EST05.htm",
+   "checked": "opened"
+  }
+ ],
+ "unpaid-debt-found-in-the-log": [
+  {
+   "find": "unpaid-debt-found-in-the-log",
+   "work": "Esther",
+   "place": "Esther 6:1-11",
+   "account": "The king cannot sleep and has the chronicles read. They tell how Mordecai reported Bigthana and Teresh. He asks what honour was given him, and his servants say nothing was done. He has Haman, who has just come to ask for Mordecai's death, lead Mordecai through the city in royal clothing.",
+   "quote": "What honor and dignity has been given to Mordecai for this?",
+   "source": "https://ebible.org/eng-web/EST06.htm",
+   "scholar": "The deed is told in 2:21-23, after Esther is crowned in the king's seventh year; the plot of Haman begins in the twelfth. The text does not say that God caused the sleeplessness.",
+   "checked": "opened"
+  }
+ ],
+ "allowed-but-not-taken": [
+  {
+   "find": "allowed-but-not-taken",
+   "work": "Esther",
+   "place": "Esther 8:11",
+   "account": "The king's letters let the Jews destroy those who assault them and plunder their possessions.",
+   "quote": "to plunder their possessions",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "scholar": "Only the grant is here; that it is not used is in 9:10-16. Haman's letters gave the same right against the Jews (3:13).",
+   "checked": "opened"
+  },
+  {
+   "find": "allowed-but-not-taken",
+   "work": "Esther",
+   "place": "Esther 9:10-16",
+   "account": "After the deaths in the citadel, in Susa the next day, and in the provinces, the text says each time that they did not lay their hand on the plunder.",
+   "quote": "but they didn’t lay their hand on the plunder",
+   "source": "https://ebible.org/eng-web/EST09.htm",
+   "scholar": "Why they leave it is not said.",
+   "checked": "opened"
+  }
+ ],
+ "gate-that-keeps-grief-out": [
+  {
+   "find": "gate-that-keeps-grief-out",
+   "work": "Esther",
+   "place": "Esther 4:1-8",
+   "account": "Mordecai in sackcloth comes as far as the king’s gate, for no one may enter so clothed. The queen hears of it from her attendants and sends a man out to ask what it is and why. Mordecai tells the man everything and gives him a copy of the decree to show her.",
+   "quote": "for no one is allowed inside the king’s gate clothed with sackcloth",
+   "source": "https://ebible.org/eng-web/EST04.htm",
+   "scholar": "Why the rule exists is not said; that it keeps news out is its effect here.",
+   "checked": "opened"
+  }
+ ],
+ "remove-the-sign-before-asking-why": [
+  {
+   "find": "remove-the-sign-before-asking-why",
+   "work": "Esther",
+   "place": "Esther 4:4-5",
+   "account": "Esther is grieved and sends Mordecai clothing to replace his sackcloth, but he does not receive it. Then she calls Hathach and sends him to find out what this was and why it was.",
+   "quote": "She sent clothing to Mordecai, to replace his sackcloth, but he didn’t receive it.",
+   "source": "https://ebible.org/eng-web/EST04.htm",
+   "scholar": "She may have wanted him fit to enter the gate; the text does not say.",
+   "checked": "opened"
+  }
+ ],
+ "exemption-claimed-is-put-to-the-one-who-rules": [
+  {
+   "find": "refusal-reported-to-see-if-it-stands",
+   "work": "Esther",
+   "place": "Esther 3:1-5",
+   "account": "The king orders all his servants at the gate to bow to Haman. Mordecai does not. The servants ask him daily, then tell Haman, to see whether Mordecai's reason would stand, for he had told them he was a Jew. Haman is full of wrath.",
+   "quote": "that they told Haman, to see whether Mordecai’s reason would stand",
+   "source": "https://ebible.org/eng-web/EST03.htm",
+   "scholar": "The text does not say why being a Jew bars him from bowing.",
+   "checked": "opened"
+  }
+ ],
+ "time-between-the-order-and-its-date": [
+  {
+   "find": "lot-fixes-a-distant-day",
+   "work": "Esther",
+   "place": "Esther 3:7",
+   "account": "In the first month of the king's twelfth year they cast Pur, the lot, before Haman from day to day and month to month. It chooses the twelfth month, Adar.",
+   "quote": "they cast Pur, that is, the lot, before Haman from day to day, and from month to month",
+   "source": "https://ebible.org/eng-web/EST03.htm",
+   "scholar": "The orders go out in the first month and the counter-letters in the third (3:12; 8:9). That the lot was turned by providence is a reader's inference; the text does not say it.",
+   "checked": "opened"
+  }
+ ],
+ "your-post-will-not-save-you-nor-do-we-need-you": [
+  {
+   "find": "no-exemption-and-no-indispensability",
+   "work": "Esther",
+   "place": "Esther 4:13-16",
+   "account": "Mordecai answers Esther that she will not escape in the king's house more than other Jews. If she is silent, relief will come from another place, but she and her father's house will perish; and who knows if she came to the kingdom for such a time. She calls a three-day fast and says she will go, against the law.",
+   "quote": "Who knows if you haven’t come to the kingdom for such a time as this?",
+   "source": "https://ebible.org/eng-web/EST04.htm",
+   "checked": "opened"
+  }
+ ],
+ "small-yes-twice-before-the-real-request": [
+  {
+   "find": "ask-first-for-a-small-yes",
+   "work": "Esther",
+   "place": "Esther 5:3-8",
+   "account": "The king offers Esther up to half the kingdom. She asks that he and Haman come to a banquet that day. There he asks again, and she asks them to come again tomorrow, when she will do as he has said.",
+   "quote": "let the king and Haman come to the banquet that I will prepare for them, and I will do tomorrow as the king has said",
+   "source": "https://ebible.org/eng-web/EST05.htm",
+   "scholar": "Why she delays is not said.",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-first-for-a-small-yes",
+   "work": "Esther",
+   "place": "Esther 7:1-6",
+   "account": "At the second banquet the king asks a third time. Esther asks for her life and her people's, tells the wrong, and names Haman only when the king asks who it is.",
+   "quote": "An adversary and an enemy, even this wicked Haman!",
+   "source": "https://ebible.org/eng-web/EST07.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-people-on-the-way-back": [
+  {
+   "find": "advisers-turn-with-the-wind",
+   "work": "Esther",
+   "place": "Esther 6:12-14",
+   "account": "Haman tells his wife and friends all that happened. The wise men and Zeresh say that if Mordecai, before whom he has begun to fall, is of Jewish descent, he will surely fall. While they talk the eunuchs come to hurry him to the banquet.",
+   "quote": "you will not prevail against him, but you will surely fall before him",
+   "source": "https://ebible.org/eng-web/EST06.htm",
+   "scholar": "In 5:13-14 Haman calls him 'Mordecai the Jew' and they propose the gallows. There the advisers are Zeresh and 'all his friends'; here the speakers are Zeresh and 'his wise men', who may not be the same.",
+   "checked": "opened"
+  }
+ ],
+ "order-in-each-ones-language": [
+  {
+   "find": "order-sent-in-every-tongue",
+   "work": "Esther",
+   "place": "Esther 1:22",
+   "account": "The king sends letters to every province in its writing and every people in its language, that every man should rule his own house.",
+   "quote": "into every province according to its writing, and to every people in their language",
+   "source": "https://ebible.org/eng-web/EST01.htm",
+   "scholar": "Seal, couriers and posting in the capital are not mentioned here; they are in 3:12-15 and 8:9-14.",
+   "checked": "opened"
+  },
+  {
+   "find": "order-sent-in-every-tongue",
+   "work": "Esther",
+   "place": "Esther 3:12-15",
+   "account": "Haman's order to destroy the Jews on the thirteenth of Adar goes by courier to governors and princes, each in its own writing and language. A copy is published to all, and Susa is perplexed.",
+   "quote": "Letters were sent by couriers into all the king’s provinces",
+   "source": "https://ebible.org/eng-web/EST03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "order-sent-in-every-tongue",
+   "work": "Esther",
+   "place": "Esther 8:9-14",
+   "account": "Mordecai's order is sent in the same way to 127 provinces, and also to the Jews in their own writing and language. Couriers ride royal horses, pressed on by the king's command.",
+   "quote": "to every province according to its writing, and to every people in their language, and to the Jews in their writing, and in their language",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "scholar": "The Jews are named as readers of their own only in this second letter.",
+   "checked": "opened"
+  }
+ ],
+ "document-sent-with-the-alarm": [
+  {
+   "find": "go-between-with-the-document",
+   "work": "Esther",
+   "place": "Esther 4:4-17",
+   "account": "Mordecai in sackcloth may not enter the gate, and refuses the clothes Esther sends. She sends Hathach to ask what this is. Mordecai tells him all, the exact sum Haman promised, and gives a copy of the decree with the plea that she go to the king. She sends back the danger, he answers, and she agrees to go and tells him to call a fast.",
+   "quote": "the exact sum of the money that Haman had promised to pay to the king’s treasuries for the destruction of the Jews",
+   "source": "https://ebible.org/eng-web/EST04.htm",
+   "checked": "opened"
+  }
+ ],
+ "his-orders-outlast-him": [
+  {
+   "find": "office-and-estate-of-the-fallen-pass-over",
+   "work": "Esther",
+   "place": "Esther 8:1-6",
+   "account": "The king gives Haman's house to Esther and his ring to Mordecai, whom she sets over the house. She then falls at the king's feet in tears and asks for writing to reverse Haman's letters, for the destruction still stands.",
+   "quote": "let it be written to reverse the letters devised by Haman",
+   "source": "https://ebible.org/eng-web/EST08.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-fast-with-the-one-who-goes": [
+  {
+   "find": "all-share-the-preparation-of-one",
+   "work": "Esther",
+   "place": "Esther 4:16",
+   "account": "Esther asks that all the Jews in Susa fast for her three days, night and day. She and her maidens will fast in the same way, and then she will go in to the king.",
+   "quote": "I and my maidens will also fast the same way.",
+   "source": "https://ebible.org/eng-web/EST04.htm",
+   "checked": "opened"
+  }
+ ],
+ "long-for-the-great-short-for-everyone": [
+  {
+   "find": "show-of-wealth-from-the-top-down",
+   "work": "Esther",
+   "place": "Esther 1:1-9",
+   "account": "In his third year Ahasuerus shows his riches to princes, nobles and the army for 180 days. Then he holds a seven day feast for all the people in Susa, great and small. Vashti the queen makes a feast for the women.",
+   "quote": "He displayed the riches of his glorious kingdom and the honor of his excellent majesty many days, even one hundred eighty days.",
+   "source": "https://ebible.org/eng-web/EST01.htm",
+   "checked": "opened"
+  }
+ ]
+}

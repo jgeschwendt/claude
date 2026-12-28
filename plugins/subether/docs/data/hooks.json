@@ -64,12 +64,6 @@
       "reads": ["opened"], "status": "live", "writes": ["opened"]
     },
     {
-      "catch": "pass", "chunk": 11, "does": "start settle on every reason and leave it running past the session: errors open in an ended session are fixed by it, resumed once in 90 days and 5 sessions a day at most, or raised",
-      "effects": [{ "kind": "process", "target": "settle" }, { "kind": "ui", "target": "log line" }],
-      "event": "session.end", "file": "settle.ts", "fn": "ended", "id": "settle.ended", "matcher": { "reason": "/^/u" },
-      "reads": [], "status": "live", "writes": []
-    },
-    {
       "catch": "pass", "chunk": 5, "does": "sandman take on every reason under the end bound",
       "effects": [{ "kind": "process", "target": "sandman take" }, { "kind": "ui", "target": "log line" }],
       "event": "session.end", "file": "take.ts", "fn": "take", "id": "take.take", "matcher": null,
@@ -94,9 +88,15 @@
       "reads": [], "status": "live", "writes": []
     },
     {
-      "catch": "pass", "chunk": 11, "does": "start settle in every session, for one that was killed before its end",
-      "effects": [{ "kind": "process", "target": "settle" }, { "kind": "ui", "target": "log line" }],
-      "event": "session.start", "file": "settle.ts", "fn": "started", "id": "settle.started", "matcher": { "cwd": "/^/u" },
+      "catch": "none", "chunk": 11, "does": "tell the person at a terminal of the errors that ended sessions left open, with the command that resumes one, and of those that are theirs",
+      "effects": [
+        { "kind": "process", "target": "claude agents" },
+        { "kind": "process", "target": "find" },
+        { "kind": "process", "target": "nociceptor" },
+        { "kind": "process", "target": "sh" },
+        { "kind": "ui", "target": "log line" }
+      ],
+      "event": "session.start", "file": "notice.ts", "fn": "notice", "id": "notice.notice", "matcher": { "surface": "terminal" },
       "reads": [], "status": "live", "writes": []
     },
     {
@@ -145,7 +145,7 @@
   "kinds": [
     { "doc": "a $.state atom written", "name": "state" },
     { "doc": "a file on disk written", "name": "file" },
-    { "doc": "a ~/.local/bin binary run, or the mod's own settle", "name": "process" },
+    { "doc": "a ~/.local/bin binary run, or the system's find or sh", "name": "process" },
     { "doc": "what the hook hands back to the engine", "name": "reply" },
     { "doc": "the interface: the pane, the hint line, a log line, a command", "name": "ui" }
   ]

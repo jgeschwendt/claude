@@ -1,0 +1,2435 @@
+{
+ "penalty-is-the-fault": [
+  {
+   "find": "answered-in-the-same-stance",
+   "work": "Leviticus",
+   "place": "Leviticus 26:23-24",
+   "account": "If they will not be turned back but walk contrary to him, he walks contrary to them and strikes them.",
+   "quote": "then I will also walk contrary to you; and I will strike you",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "answered-in-the-same-stance",
+   "work": "Leviticus",
+   "place": "Leviticus 26:40-41",
+   "account": "In the confession that opens the way back they say that they walked contrary to him and he to them.",
+   "quote": "I also walked contrary to them, and brought them into the land of their enemies",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  }
+ ],
+ "turn-in-the-middle": [
+  {
+   "find": "rules-in-a-ring",
+   "work": "Leviticus",
+   "place": "Leviticus 24:16-22",
+   "account": "The order is: foreigner and native, killing a man, killing an animal, injury for injury, killing an animal, killing a man, foreigner and native.",
+   "quote": "He who kills an animal shall make it good; and he who kills a man shall be put to death.",
+   "source": "https://ebible.org/eng-web/LEV24.htm",
+   "scholar": "The order is in the text; that it was built on purpose is a reader's inference, and a common one (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "spec-repeated-as-commanded": [
+  {
+   "find": "as-commanded-refrain",
+   "work": "Leviticus",
+   "place": "Leviticus 8:4-36",
+   "account": "The report of the installing says again and again that it was done as Yahweh commanded Moses. It ends by saying Aaron and his sons did all that was commanded.",
+   "quote": "Aaron and his sons did all the things which Yahweh commanded by Moses.",
+   "source": "https://ebible.org/eng-web/LEV08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "as-commanded-refrain",
+   "work": "Leviticus",
+   "place": "Leviticus 10:1-2",
+   "account": "Nadab and Abihu offer strange fire. The text marks it as something Yahweh had not commanded them. Fire comes out and they die.",
+   "quote": "offered strange fire before Yahweh, which he had not commanded them",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "scholar": "That the wording answers the refrain of the chapters before is a reader's inference, and a common one (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "watch-seven-days": [
+  {
+   "find": "watch-seven-days",
+   "work": "Leviticus",
+   "place": "Leviticus 13:4-8",
+   "account": "A spot with clear signs is judged at once; a doubtful one is not. The person is set apart for seven days and looked at again, and if it has not spread, for seven more. If it has then faded and not spread, he is clean. If it spreads later, he comes back and is judged unclean. The doubtful case is decided by change, not by the first look.",
+   "quote": "The priest shall examine him again on the seventh day.",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "wait-seven-look-again",
+   "work": "Leviticus",
+   "place": "Leviticus 13:21-28",
+   "account": "For a mark in an old boil or a burn there is one wait of seven days. If it spreads he is unclean; if it stays in its place it is a scar and he is clean.",
+   "quote": "But if the bright spot stays in its place, and hasn’t spread, it is the scar from the boil; and the priest shall pronounce him clean.",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "wait-seven-look-again",
+   "work": "Leviticus",
+   "place": "Leviticus 13:31-34",
+   "account": "For an itch on the head he waits seven days, has the man shaved around the itch but not on it, and waits seven more. If it has not spread and is not deep, the man is clean.",
+   "quote": "then he shall be shaved, but he shall not shave the itch",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "wait-seven-look-again",
+   "work": "Leviticus",
+   "place": "Leviticus 14:37-39",
+   "account": "For a house with deep greenish or reddish streaks the priest goes out, shuts it up seven days and comes back to look.",
+   "quote": "then the priest shall go out of the house to the door of the house, and shut up the house seven days",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  }
+ ],
+ "replace-stones-then-tear-down": [
+  {
+   "find": "replace-stones-then-tear-down",
+   "work": "Leviticus",
+   "place": "Leviticus 14:36-45",
+   "account": "A house with spreading mould is emptied, shut for seven days and looked at again. If it has spread, the bad stones are carried out of the city, the walls scraped and replastered. If it then breaks out again and spreads, no second repair is tried: the whole house comes down and is carried away. If it does not spread after the repair, the house is declared clean.",
+   "quote": "He shall break down the house, its stones, and its timber, and all the house’s mortar.",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "cut-out-then-condemn",
+   "work": "Leviticus",
+   "place": "Leviticus 13:56-58",
+   "account": "If the mark has faded after washing, the priest tears it out of the garment. If it appears again it is spreading and is burned. If the mark is gone after washing, it is washed a second time and is clean.",
+   "quote": "if it appears again in the garment, either in the warp, or in the woof, or in anything of skin, it is spreading. You shall burn what the plague is in with fire.",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-fault-first": [
+  {
+   "find": "own-fault-first",
+   "work": "Leviticus",
+   "place": "the day of atonement, Leviticus 16:2, 6, 11, 15-20",
+   "account": "Once a year one person may enter the innermost room. He first makes good for himself and his house, then for the people, then for the room and the tent, and then goes out and cleans the altar. Nobody else may be in the tent while he works.",
+   "quote": "Aaron shall present the bull of the sin offering, which is for himself, and shall make atonement for himself and for his house",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened",
+   "also": [
+    "Matthew 7:3-5, take the beam out of your own eye, then you see clearly to help with the speck",
+    "Sirach 18:20, examine yourself before judgment"
+   ]
+  },
+  {
+   "find": "clean-yourself-first",
+   "work": "Leviticus",
+   "place": "Leviticus 9:7-15",
+   "account": "Moses tells Aaron to make his own sin offering and burnt offering first, then the people's. Aaron kills his own calf first and then the people's goat, offered like the first.",
+   "quote": "offer your sin offering, and your burnt offering, and make atonement for yourself, and for the people; and offer the offering of the people",
+   "source": "https://ebible.org/eng-web/LEV09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "clean-yourself-first",
+   "work": "Leviticus",
+   "place": "Leviticus 16:6-17",
+   "account": "Aaron kills the bull for himself and his house and brings its blood within the veil. Then he kills the people's goat and does the same with its blood.",
+   "quote": "Then he shall kill the goat of the sin offering that is for the people, and bring his blood within the veil, and do with his blood as he did with the blood of the bull",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "name-it-and-carry-it-out": [
+  {
+   "find": "name-it-and-carry-it-out",
+   "work": "Leviticus",
+   "place": "the day of atonement, Leviticus 16:20-22",
+   "account": "After the cleaning is done, all the faults are named aloud over one live goat. A man set ready for it leads the goat to a place where nobody lives, and it is let go. The faults are named, moved and gone; they are not left lying in the camp.",
+   "quote": "confess over him all the iniquities of the children of Israel",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "leave-the-corners": [
+  {
+   "find": "leave-the-corners",
+   "work": "Leviticus",
+   "place": "Leviticus 19:9-10; Deuteronomy 24:19-21 (with Deuteronomy)",
+   "account": "The reaper leaves the corners of the field uncut and does not go back for what fell or for a forgotten sheaf. One pass over the olive tree is allowed, not two. What is left is not waste: it has named owners, the poor and the stranger in Leviticus, the stranger, the orphan and the widow in Deuteronomy.",
+   "quote": "When you beat your olive tree, you shall not go over the boughs again.",
+   "source": "https://ebible.org/eng-web/DEU24.htm",
+   "checked": "opened",
+   "also": [
+    "Ruth 2, a widow lives by this rule in practice (recalled)"
+   ]
+  },
+  {
+   "find": "leave-the-corners",
+   "work": "Leviticus",
+   "place": "Leviticus 23:22",
+   "account": "The same rule is set again in the middle of the calendar of feasts, right after the first-fruits feast.",
+   "quote": "When you reap the harvest of your land, you must not wholly reap into the corners of your field.",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "checked": "opened"
+  }
+ ],
+ "jubilee-reset": [
+  {
+   "find": "jubilee-reset",
+   "work": "Leviticus",
+   "place": "Leviticus 25:10-16; Deuteronomy 15:1-2, 9-10",
+   "account": "Every fiftieth year land goes back to the families that sold it. So land is never truly sold, only the harvests left until that year, and the price falls as the year comes near. The end is known from the first day and is built into every deal. Houses in walled towns are left out: after one year their sale is final.",
+   "quote": "for he is selling the number of the crops to you",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "scholar": "Whether the jubilee was ever practised is disputed.",
+   "checked": "opened",
+   "also": [
+    "Exodus 21:2, a bonded servant goes free in the seventh year"
+   ]
+  },
+  {
+   "find": "price-is-years-left",
+   "work": "Leviticus",
+   "place": "Leviticus 25:50-52",
+   "account": "A man who sold himself to a stranger reckons with his buyer from the year of sale to the Jubilee. His release price is by the years that remain, at the rate of a hired man.",
+   "quote": "The price of his sale shall be according to the number of years; he shall be with him according to the time of a hired servant.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "price-is-years-left",
+   "work": "Leviticus",
+   "place": "Leviticus 27:17-18",
+   "account": "A field dedicated at the Jubilee stands at full value. If it is dedicated later, the priest reckons the money by the years that remain and takes off the rest.",
+   "quote": "then the priest shall reckon to him the money according to the years that remain to the Year of Jubilee; and an abatement shall be made from your valuation",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "fear-where-none-can-see",
+   "work": "Leviticus",
+   "place": "Leviticus 25:17",
+   "account": "Buyer and seller do not wrong one another over the years left to the Jubilee, but fear God.",
+   "quote": "You shall not wrong one another, but you shall fear your God",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-qualify-then-lot": [
+  {
+   "find": "lot-between-equals",
+   "work": "Leviticus",
+   "place": "Leviticus 16:7-10",
+   "account": "Aaron sets two male goats before Yahweh at the door and casts lots. The goat of one lot is offered as a sin offering. The other is presented alive and sent into the wilderness.",
+   "quote": "Aaron shall cast lots for the two goats: one lot for Yahweh, and the other lot for the scapegoat.",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "sign-in-every-letter": [
+  {
+   "find": "signature-after-each-rule",
+   "work": "Leviticus",
+   "place": "Leviticus 19:3-37",
+   "account": "Laws on parents, idols, harvest, wages, judging, hair and weights follow each other. Group after group ends with I am Yahweh, or I am Yahweh your God.",
+   "quote": "You shall leave them for the poor and for the foreigner. I am Yahweh your God.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "judge-who-pays-his-own-way": [
+  {
+   "find": "assessor-word-stands",
+   "work": "Leviticus",
+   "place": "Leviticus 27:11-14",
+   "account": "An unclean animal is set before the priest, and he values it, good or bad. A dedicated house is valued the same way.",
+   "quote": "As the priest evaluates it, so it shall stand.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "name-it-before-the-box-opens": [
+  {
+   "find": "sign-closes-the-first-run",
+   "work": "Leviticus",
+   "place": "Leviticus 9:4-6",
+   "account": "Moses has Aaron tell the people what to bring, for today Yahweh appears to them. They bring it, come near and stand. Moses says that this is what they are commanded to do, and the glory will appear to them.",
+   "quote": "This is the thing which Yahweh commanded that you should do; and Yahweh’s glory shall appear to you.",
+   "source": "https://ebible.org/eng-web/LEV09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "sign-closes-the-first-run",
+   "work": "Leviticus",
+   "place": "Leviticus 9:22-24",
+   "account": "Aaron blesses the people and comes down from offering. Moses and Aaron go into the Tent, come out and bless the people again. The glory appears to all, and fire comes out and consumes what is on the altar. The people shout and fall on their faces.",
+   "quote": "Fire came out from before Yahweh, and consumed the burnt offering and the fat upon the altar. When all the people saw it, they shouted, and fell on their faces.",
+   "source": "https://ebible.org/eng-web/LEV09.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-to-cut-first": [
+  {
+   "find": "scale-the-duty",
+   "work": "Leviticus",
+   "place": "Leviticus 5:7-11",
+   "account": "The offering owed is a lamb. Who cannot afford a lamb brings two birds; who cannot afford birds brings a measure of flour. The result is the same at every size, and nobody is let off with nothing.",
+   "take": "When a required step is too heavy for small cases, do not waive it. Set two lighter forms that count in full, with a plain test for who may use them. A waiver becomes a habit; a small form keeps the step alive.",
+   "quote": "But if he can’t afford two turtledoves or two young pigeons",
+   "source": "https://ebible.org/eng-web/LEV05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-result-scaled-cost",
+   "work": "Leviticus",
+   "place": "Leviticus 12:8",
+   "account": "A mother who cannot afford a lamb brings two birds, one for a burnt offering and one for a sin offering. The priest makes atonement and she is clean.",
+   "quote": "If she cannot afford a lamb, then she shall take two turtledoves or two young pigeons",
+   "source": "https://ebible.org/eng-web/LEV12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-result-scaled-cost",
+   "work": "Leviticus",
+   "place": "Leviticus 14:21-32",
+   "account": "A poor man being cleansed of leprosy brings one male lamb in place of two, less flour, and birds for the other offerings. The lamb of the trespass offering and the log of oil are not reduced, and the marking with blood and oil is the same.",
+   "quote": "If he is poor, and can’t afford so much, then he shall take one male lamb for a trespass offering to be waved, to make atonement for him",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  }
+ ],
+ "fasts-that-climb-and-stop": [
+  {
+   "find": "each-round-harder-with-a-way-out",
+   "work": "Leviticus",
+   "place": "Leviticus 26:14-39",
+   "account": "If they do not listen there is terror, sickness and defeat. If in spite of this they will not listen, seven times more: failed harvests, then wild animals, then sword, plague and hunger, then ruined cities and exile. Four times a new round opens with if you still will not.",
+   "quote": "If by these things you won’t be turned back to me, but will walk contrary to me,",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  }
+ ],
+ "rule-with-its-history": [
+  {
+   "find": "rule-set-after-the-deaths",
+   "work": "Leviticus",
+   "place": "Leviticus 16:1-3",
+   "account": "After Aaron's two sons died when they came near, Yahweh tells Moses that Aaron may not come within the veil at just any time, or he will die. Then he says what Aaron must bring to come in.",
+   "quote": "Yahweh spoke to Moses after the death of the two sons of Aaron, when they came near before Yahweh, and died;",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-set-after-the-deaths",
+   "work": "Leviticus",
+   "place": "Leviticus 10:8-9",
+   "account": "Right after the deaths and the orders about mourning, Aaron is told that he and his sons may not drink when they go into the Tent.",
+   "quote": "You and your sons are not to drink wine or strong drink whenever you go into the Tent of Meeting, or you will die.",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "scholar": "That the two had been drinking is an old guess from this order (from memory, not checked); the text does not say it.",
+   "checked": "opened"
+  }
+ ],
+ "power-ends-at-the-post": [
+  {
+   "find": "clothes-by-place",
+   "work": "Leviticus",
+   "place": "Leviticus 6:10-11",
+   "account": "The priest wears linen to take the ashes off the altar and sets them beside it. He then changes into other garments to carry the ashes outside the camp.",
+   "quote": "He shall take off his garments, and put on other garments, and carry the ashes outside the camp to a clean place.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "clothes-by-place",
+   "work": "Leviticus",
+   "place": "Leviticus 16:4",
+   "account": "Aaron bathes and puts on the holy linen garments before he goes in.",
+   "quote": "They are the holy garments. He shall bathe his body in water, and put them on.",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "clothes-by-place",
+   "work": "Leviticus",
+   "place": "Leviticus 16:23-24",
+   "account": "Afterwards he takes off the linen garments in the Tent and leaves them there. He bathes, puts on his garments and comes out to offer the burnt offerings.",
+   "quote": "shall take off the linen garments which he put on when he went into the Holy Place, and shall leave them there",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "joint-deed-joint-cell": [
+  {
+   "find": "both-who-took-part-answer",
+   "work": "Leviticus",
+   "place": "Leviticus 20:10-14",
+   "account": "In adultery the man and the woman are both put to death. The cases after it say both of them, and where a man takes a wife and her mother, all three are burned.",
+   "quote": "the adulterer and the adulteress shall surely be put to death",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "both-who-took-part-answer",
+   "work": "Leviticus",
+   "place": "Leviticus 20:18",
+   "account": "A man and a woman who lie together in her period are both cut off.",
+   "quote": "Both of them shall be cut off from among their people.",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  }
+ ],
+ "exit-rite": [
+  {
+   "find": "one-killed-one-freed",
+   "work": "Leviticus",
+   "place": "Leviticus 14:4-7",
+   "account": "One bird is killed over running water. The live bird is dipped in its blood with cedar, scarlet and hyssop. The priest sprinkles the man seven times, pronounces him clean and lets the live bird go into the open field.",
+   "quote": "shall pronounce him clean, and shall let the living bird go into the open field",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-killed-one-freed",
+   "work": "Leviticus",
+   "place": "Leviticus 14:49-53",
+   "account": "The same is done for a house that has been pronounced clean. The live bird is let go out of the city into the open field.",
+   "quote": "but he shall let the living bird go out of the city into the open field. So shall he make atonement for the house; and it shall be clean.",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  }
+ ],
+ "cite-and-state-the-difference": [
+  {
+   "find": "as-with-the-first",
+   "work": "Leviticus",
+   "place": "Leviticus 4:20-21",
+   "account": "The bull for the congregation is treated as the bull of the priest's sin offering was, and burned outside the camp like the first.",
+   "quote": "as he did with the bull of the sin offering, so he shall do with this",
+   "source": "https://ebible.org/eng-web/LEV04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "as-with-the-first",
+   "work": "Leviticus",
+   "place": "Leviticus 7:7",
+   "account": "The trespass offering follows the sin offering: there is one law for both.",
+   "quote": "As is the sin offering, so is the trespass offering; there is one law for them.",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "as-with-the-first",
+   "work": "Leviticus",
+   "place": "Leviticus 15:25-26",
+   "account": "A long discharge of blood is ruled by pointing back to the rules for the monthly period.",
+   "quote": "Every bed she lies on all the days of her discharge shall be to her as the bed of her period.",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-thing-held-back": [
+  {
+   "find": "reserved-part",
+   "work": "Leviticus",
+   "place": "Leviticus 3:16-17",
+   "account": "All the fat is Yahweh's. Neither fat nor blood may be eaten, in all dwellings and all generations.",
+   "quote": "you shall eat neither fat nor blood",
+   "source": "https://ebible.org/eng-web/LEV03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "reserved-part",
+   "work": "Leviticus",
+   "place": "Leviticus 7:22-27",
+   "account": "The fat of bull, sheep or goat is not eaten. Fat of an animal that died of itself or was torn may be put to any other use. Whoever eats the fat of an offering, or any blood, is cut off.",
+   "quote": "may be used for any other service, but you shall in no way eat of it",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "reserved-part",
+   "work": "Leviticus",
+   "place": "Leviticus 17:10-14",
+   "account": "No one, native or foreigner, may eat blood, since the life is in it and it is given for the altar. One who takes an animal or bird in hunting pours its blood out and covers it with dust.",
+   "quote": "he shall pour out its blood, and cover it with dust",
+   "source": "https://ebible.org/eng-web/LEV17.htm",
+   "checked": "opened"
+  }
+ ],
+ "case-the-law-missed": [
+  {
+   "find": "hold-until-the-ruling",
+   "work": "Leviticus",
+   "place": "Leviticus 24:10-23",
+   "account": "A man with an Israelite mother and an Egyptian father curses the Name in a fight. They bring him to Moses and hold him until Yahweh's will is declared. The sentence is given, then the general law for foreigner and native. Moses tells the people, and they carry it out.",
+   "quote": "They put him in custody until Yahweh’s will should be declared to them.",
+   "source": "https://ebible.org/eng-web/LEV24.htm",
+   "checked": "opened"
+  }
+ ],
+ "ten-short-rules-then-the-cases": [
+  {
+   "find": "general-ban-then-each-case",
+   "work": "Leviticus",
+   "place": "Leviticus 18:6-18",
+   "account": "No one shall approach a close relative. Then come mother, father's wife, sister, granddaughter, aunt, daughter-in-law, brother's wife and others, most with the tie stated.",
+   "quote": "You shall not uncover the nakedness of your father’s sister. She is your father’s near kinswoman.",
+   "source": "https://ebible.org/eng-web/LEV18.htm",
+   "scholar": "The list does not name a man's own daughter; readers have long taken her as covered by the general line (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "one-thing-harms-one-and-helps-the-other": [
+  {
+   "find": "same-fire-both-ways",
+   "work": "Leviticus",
+   "place": "Leviticus 9:24",
+   "account": "After the commanded offerings fire comes out from before Yahweh and consumes what is on the altar.",
+   "quote": "Fire came out from before Yahweh, and consumed the burnt offering and the fat upon the altar.",
+   "source": "https://ebible.org/eng-web/LEV09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-fire-both-ways",
+   "work": "Leviticus",
+   "place": "Leviticus 10:2",
+   "account": "After the offering of strange fire, fire comes out from before Yahweh and devours the two men.",
+   "quote": "Fire came out from before Yahweh, and devoured them, and they died before Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "scholar": "The two sentences open with the same words; what the likeness means is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "leads-as-example-under-a-higher-keeper": [
+  {
+   "find": "standard-is-the-one-who-asks",
+   "work": "Leviticus",
+   "place": "Leviticus 11:44-45",
+   "account": "At the end of the food rules the people are told to sanctify themselves and be holy, for Yahweh is holy.",
+   "quote": "Sanctify yourselves therefore, and be holy; for I am holy.",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "standard-is-the-one-who-asks",
+   "work": "Leviticus",
+   "place": "Leviticus 19:2",
+   "account": "The same line opens the long set of rules for the whole congregation.",
+   "quote": "You shall be holy; for I, Yahweh your God, am holy.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "standard-is-the-one-who-asks",
+   "work": "Leviticus",
+   "place": "Leviticus 20:26",
+   "account": "It comes again after the rule on clean and unclean animals. A second reason is added: he has set them apart from the peoples to be his.",
+   "quote": "You shall be holy to me, for I, Yahweh, am holy",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  }
+ ],
+ "remedy-graded-by-office": [
+  {
+   "find": "remedy-graded-by-office",
+   "work": "Leviticus",
+   "place": "Leviticus 4:3-35",
+   "account": "The anointed priest who sins so as to bring guilt on the people brings a bull, and its blood is sprinkled before the veil and put on the incense altar. The whole congregation does the same. A ruler brings a male goat and a commoner a female goat or lamb, with the blood put on the altar of burnt offering outside.",
+   "quote": "if the anointed priest sins so as to bring guilt on the people, then let him offer for his sin which he has sinned a young bull without defect",
+   "source": "https://ebible.org/eng-web/LEV04.htm",
+   "scholar": "Jacob Milgrom reads the depth the blood reaches as the depth the fault's pollution has reached (from memory, not checked); the text gives only the steps.",
+   "checked": "opened"
+  },
+  {
+   "find": "keeper-slip-lands-on-givers",
+   "work": "Leviticus",
+   "place": "Leviticus 4:3",
+   "account": "The anointed priest may sin so as to bring guilt on the people. He then brings a bull.",
+   "quote": "if the anointed priest sins so as to bring guilt on the people",
+   "source": "https://ebible.org/eng-web/LEV04.htm",
+   "checked": "opened"
+  }
+ ],
+ "nearer-means-stricter": [
+  {
+   "find": "nearer-means-stricter",
+   "work": "Leviticus",
+   "place": "Leviticus 10:1-3",
+   "account": "Aaron's sons Nadab and Abihu each take a censer and offer fire not commanded. Fire devours them. Moses quotes a saying that Yahweh will show himself holy to those who come near him. Aaron is silent.",
+   "quote": "I will show myself holy to those who come near me, and before all the people I will be glorified.",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "checked": "opened"
+  }
+ ],
+ "inner-room-once-a-year": [
+  {
+   "find": "inner-room-once-a-year",
+   "work": "Leviticus",
+   "place": "Leviticus 16:2-17",
+   "account": "Aaron is not to come at just any time within the veil, or he will die. He washes, puts on linen and brings incense so that the cloud covers the mercy seat. No one is in the Tent from when he goes in until he comes out.",
+   "quote": "No one shall be in the Tent of Meeting when he enters to make atonement in the Holy Place, until he comes out",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "inner-room-once-a-year",
+   "work": "Leviticus",
+   "place": "Leviticus 16:29-34",
+   "account": "The day is the tenth of the seventh month. The people rest and afflict their souls. The atonement is made once in the year, by the priest who stands in his father's place.",
+   "quote": "to make atonement for the children of Israel once in the year because of all their sins",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-rule-put-out-the-last-tenants": [
+  {
+   "find": "same-rule-put-out-the-last-tenants",
+   "work": "Leviticus",
+   "place": "Leviticus 18:24-28",
+   "account": "The nations being cast out did these things, the land was defiled, and it vomited them out. The people and the foreigners with them must not do them, so that the land does not vomit them out also.",
+   "quote": "that the land not vomit you out also, when you defile it, as it vomited out the nation that was before you",
+   "source": "https://ebible.org/eng-web/LEV18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-rule-put-out-the-last-tenants",
+   "work": "Leviticus",
+   "place": "Leviticus 20:22-24",
+   "account": "They are to keep the statutes so that the land does not vomit them out, and not walk in the customs of the nation cast out before them.",
+   "quote": "You shall not walk in the customs of the nation which I am casting out before you; for they did all these things, and therefore I abhorred them.",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  }
+ ],
+ "rebuke-not-grudge": [
+  {
+   "find": "rebuke-not-grudge",
+   "work": "Leviticus",
+   "place": "Leviticus 19:17-18",
+   "account": "You shall not hate your brother in your heart. You shall rebuke your neighbour and not bear sin because of him. You shall not take vengeance or bear a grudge, but love your neighbour as yourself.",
+   "quote": "You shall surely rebuke your neighbor, and not bear sin because of him.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "scholar": "The words on bearing sin can mean that silence makes you share his sin, or that you must not sin in how you rebuke; both readings are old (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "backstop-when-all-look-away": [
+  {
+   "find": "backstop-when-all-look-away",
+   "work": "Leviticus",
+   "place": "Leviticus 20:2-5",
+   "account": "The people of the land are to stone one who gives his child to Molech. If they hide their eyes and do not put him to death, Yahweh sets his face against that man and his family and cuts him off with all who follow him in it.",
+   "quote": "If the people of the land all hide their eyes from that person when he gives of his offspring to Molech, and don’t put him to death",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-hands-of-penalty",
+   "work": "Leviticus",
+   "place": "Leviticus 17:10",
+   "account": "Of one who eats blood, Israelite or foreigner, Yahweh says that he will set his face against him and cut him off. No one else is told to do it.",
+   "quote": "I will set my face against that soul who eats blood, and will cut him off from among his people",
+   "source": "https://ebible.org/eng-web/LEV17.htm",
+   "checked": "opened"
+  }
+ ],
+ "higher-is-more-bound": [
+  {
+   "find": "tighter-rules-higher-up",
+   "work": "Leviticus",
+   "place": "Leviticus 21:1-8",
+   "account": "A priest does not defile himself for the dead, except for mother, father, son, daughter, brother and unmarried sister. He does not marry a prostitute or a divorced woman.",
+   "quote": "except for his relatives that are near to him: for his mother, for his father, for his son, for his daughter, for his brother,",
+   "source": "https://ebible.org/eng-web/LEV21.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "tighter-rules-higher-up",
+   "work": "Leviticus",
+   "place": "Leviticus 21:10-15",
+   "account": "The high priest does not go near any dead body, not even for father or mother. He may not marry a widow either; he takes a virgin of his own people.",
+   "quote": "He shall not marry a widow, or one divorced, or a woman who has been defiled, or a prostitute.",
+   "source": "https://ebible.org/eng-web/LEV21.htm",
+   "checked": "opened"
+  }
+ ],
+ "barred-from-the-task-not-the-table": [
+  {
+   "find": "barred-from-the-task-not-the-table",
+   "work": "Leviticus",
+   "place": "Leviticus 21:17-23",
+   "account": "None of Aaron's line with a defect may come near to offer. The defects are listed. He eats the bread of his God, both most holy and holy, but does not come near the veil or the altar.",
+   "quote": "He shall eat the bread of his God, both of the most holy, and of the holy.",
+   "source": "https://ebible.org/eng-web/LEV21.htm",
+   "checked": "opened"
+  }
+ ],
+ "share-follows-the-household": [
+  {
+   "find": "share-follows-the-household",
+   "work": "Leviticus",
+   "place": "Leviticus 22:10-13",
+   "account": "A foreigner living with the priest or a hired servant may not eat the holy thing. A slave he bought and those born in his house may. His daughter married to an outsider may not; if she is widowed or divorced, has no child and has come back to her father's house, she may.",
+   "quote": "But if a priest’s daughter is a widow, or divorced, and has no child, and has returned to her father’s house as in her youth, she may eat of her father’s bread",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "sold-but-as-a-hired-man": [
+  {
+   "find": "sold-but-as-a-hired-man",
+   "work": "Leviticus",
+   "place": "Leviticus 25:39-46",
+   "account": "A brother who sells himself is not to serve as a slave but as a hired servant until the Jubilee. Then he and his children go back to their family. Slaves may be bought from other nations and left to one's children.",
+   "quote": "As a hired servant, and as a temporary resident, he shall be with you; he shall serve with you until the Year of Jubilee.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "sold-but-as-a-hired-man",
+   "work": "Leviticus",
+   "place": "Leviticus 25:53",
+   "account": "If a stranger is the master, he too must treat the man as one hired by the year. He may not rule over him harshly in your sight.",
+   "quote": "He shall not rule with harshness over him in your sight.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-gain-from-his-need",
+   "work": "Leviticus",
+   "place": "Leviticus 25:35-37",
+   "account": "If your brother has become poor and cannot support himself, you uphold him and he lives with you. You take no interest from him, and do not give him food for profit.",
+   "quote": "You shall not lend him your money at interest, nor give him your food for profit.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "holder-cannot-sell-what-is-not-his": [
+  {
+   "find": "holder-cannot-sell-what-is-not-his",
+   "work": "Leviticus",
+   "place": "Leviticus 25:23-24",
+   "account": "The land may not be sold in perpetuity, since it is Yahweh's and the people are strangers living with him. So a right to redeem must be granted in all of it.",
+   "quote": "The land shall not be sold in perpetuity, for the land is mine; for you are strangers and live as foreigners with me.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "holder-cannot-sell-what-is-not-his",
+   "work": "Leviticus",
+   "place": "Leviticus 25:42",
+   "account": "The people are Yahweh's servants, whom he brought out of Egypt. So they may not be sold as slaves.",
+   "quote": "For they are my servants, whom I brought out of the land of Egypt. They shall not be sold as slaves.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "holder-cannot-sell-what-is-not-his",
+   "work": "Leviticus",
+   "place": "Leviticus 27:26",
+   "account": "No one may dedicate the firstborn of the animals, for as firstborn it is Yahweh's already.",
+   "quote": "no man may dedicate, whether an ox or a sheep. It is Yahweh’s",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "give-only-what-you-hold",
+   "work": "Leviticus",
+   "place": "Leviticus 27:22-24",
+   "account": "If he dedicates a field he bought, not one of his own possession, the priest reckons its worth up to the Jubilee and he pays that day. In the Jubilee the field returns to the one from whom it was bought.",
+   "quote": "In the Year of Jubilee the field shall return to him from whom it was bought, even to him to whom the possession of the land belongs.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "change-your-mind-for-a-fifth": [
+  {
+   "find": "change-your-mind-for-a-fifth",
+   "work": "Leviticus",
+   "place": "Leviticus 27:13-15",
+   "account": "One who would redeem an unclean animal or a house he dedicated adds a fifth to the priest's valuation. The house is then his.",
+   "quote": "If he who dedicates it will redeem his house, then he shall add the fifth part of the money of your valuation to it, and it shall be his.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "change-your-mind-for-a-fifth",
+   "work": "Leviticus",
+   "place": "Leviticus 27:19-21",
+   "account": "A dedicated field may be redeemed the same way. If he will not redeem it, or has sold it to another, it can no longer be redeemed, and at the Jubilee it becomes holy and the priests own it.",
+   "quote": "If he will not redeem the field, or if he has sold the field to another man, it shall not be redeemed any more;",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "change-your-mind-for-a-fifth",
+   "work": "Leviticus",
+   "place": "Leviticus 27:31",
+   "account": "One who redeems anything of his tithe of seed or fruit adds a fifth to it.",
+   "quote": "If a man redeems anything of his tithe, he shall add a fifth part to it.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "staff-rules-told-to-all": [
+  {
+   "find": "staff-rules-told-to-all",
+   "work": "Leviticus",
+   "place": "Leviticus 21:24",
+   "account": "The chapter's rules are for priests, but Moses speaks them to Aaron, his sons and all the children of Israel.",
+   "quote": "So Moses spoke to Aaron, and to his sons, and to all the children of Israel.",
+   "source": "https://ebible.org/eng-web/LEV21.htm",
+   "scholar": "That this let the people hold the priests to it is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "staff-rules-told-to-all",
+   "work": "Leviticus",
+   "place": "Leviticus 21:8",
+   "account": "In the middle of the priests' marriage rules the text turns to you and says you shall sanctify him, for he offers the bread of your God.",
+   "quote": "Therefore you shall sanctify him, for he offers the bread of your God.",
+   "source": "https://ebible.org/eng-web/LEV21.htm",
+   "scholar": "Who you is here is not stated; it is often taken as the people (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "fear-where-none-can-see": [
+  {
+   "find": "fear-where-none-can-see",
+   "work": "Leviticus",
+   "place": "Leviticus 19:14",
+   "account": "You do not curse the deaf or put a stumbling block before the blind, but you fear your God.",
+   "quote": "You shall not curse the deaf, nor put a stumbling block before the blind; but you shall fear your God.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "scholar": "That the words are added where only the doer knows is an old Jewish reading (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "fear-where-none-can-see",
+   "work": "Leviticus",
+   "place": "Leviticus 25:36",
+   "account": "No interest or profit is taken from a brother who has become poor; the lender fears his God.",
+   "quote": "Take no interest from him or profit; but fear your God",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "fear-where-none-can-see",
+   "work": "Leviticus",
+   "place": "Leviticus 25:43",
+   "account": "A brother who has sold himself is not ruled with harshness; the master fears his God.",
+   "quote": "You shall not rule over him with harshness, but shall fear your God.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "keeper-slip-lands-on-givers": [
+  {
+   "find": "keeper-slip-lands-on-givers",
+   "work": "Leviticus",
+   "place": "Leviticus 22:15-16",
+   "account": "The priests may not profane the holy things the people offer, and so cause them to bear guilt when they eat their holy things.",
+   "quote": "and so cause them to bear the iniquity that brings guilt when they eat their holy things",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "scholar": "Who they are in this sentence is disputed: the people, or the priests themselves (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "neither-the-old-nor-the-new-ways": [
+  {
+   "find": "neither-the-old-nor-the-new-ways",
+   "work": "Leviticus",
+   "place": "Leviticus 18:3-4",
+   "account": "They are not to do as is done in Egypt, where they lived, nor as in Canaan, where they are being brought. They keep Yahweh's ordinances.",
+   "quote": "You shall not do as they do in the land of Egypt, where you lived. You shall not do as they do in the land of Canaan, where I am bringing you.",
+   "source": "https://ebible.org/eng-web/LEV18.htm",
+   "checked": "opened"
+  }
+ ],
+ "kin-act-touches-the-post": [
+  {
+   "find": "kin-act-touches-the-post",
+   "work": "Leviticus",
+   "place": "Leviticus 21:9",
+   "account": "A priest's daughter who plays the prostitute profanes her father. She is burned with fire.",
+   "quote": "she profanes her father. She shall be burned with fire",
+   "source": "https://ebible.org/eng-web/LEV21.htm",
+   "scholar": "That the penalty is heavier than for others is a reader's inference; Leviticus 19:29 sets none.",
+   "checked": "opened"
+  }
+ ],
+ "one-rule-for-native-and-stranger": [
+  {
+   "find": "one-law-for-stranger-and-native",
+   "work": "Leviticus",
+   "place": "Leviticus 24:16-22",
+   "account": "The foreigner as well as the native is put to death for blaspheming the Name. After the laws on killing and injury the rule is stated in general.",
+   "quote": "You shall have one kind of law for the foreigner as well as the native-born; for I am Yahweh your God.",
+   "source": "https://ebible.org/eng-web/LEV24.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-law-for-stranger-and-native",
+   "work": "Leviticus",
+   "place": "Leviticus 19:33-34",
+   "account": "The stranger living with you shall be to you as the native-born, and you shall love him as yourself, for you lived as foreigners in Egypt.",
+   "quote": "The stranger who lives as a foreigner with you shall be to you as the native-born among you, and you shall love him as yourself; for you lived as foreigners in the land of Egypt.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "good-faith-clears-but-must-undo": [
+  {
+   "find": "duty-starts-when-known",
+   "work": "Leviticus",
+   "place": "Leviticus 4:13-28",
+   "account": "For the congregation the offering is due when the sin is known. For a ruler and for a commoner it is due if the sin is made known to him.",
+   "quote": "when the sin in which they have sinned is known, then the assembly shall offer a young bull",
+   "source": "https://ebible.org/eng-web/LEV04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "duty-starts-when-known",
+   "work": "Leviticus",
+   "place": "Leviticus 5:2-6",
+   "account": "A man touches something unclean or swears rashly and it is hidden from him. When he knows of it he is guilty, confesses and brings an offering. For the unclean carcass the text calls him guilty without the words about knowing.",
+   "quote": "and it is hidden from him; when he knows of it, then he shall be guilty",
+   "source": "https://ebible.org/eng-web/LEV05.htm",
+   "checked": "opened"
+  }
+ ],
+ "answer-equal-to-the-harm": [
+  {
+   "find": "answer-equal-to-the-harm",
+   "work": "Leviticus",
+   "place": "Leviticus 24:17-21",
+   "account": "He who kills a man is put to death. He who kills an animal makes it good. An injury is done to him as he did it: fracture, eye, tooth.",
+   "quote": "He who kills an animal shall make it good; and he who kills a man shall be put to death.",
+   "source": "https://ebible.org/eng-web/LEV24.htm",
+   "scholar": "Rabbinic law reads the eye for an eye as payment of its worth (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "same-harm-priced-by-standing": [
+  {
+   "find": "less-penalty-for-the-unfree",
+   "work": "Leviticus",
+   "place": "Leviticus 19:20-22",
+   "account": "A man lies with a slave girl pledged to another man and not yet freed. They are punished but not put to death, because she was not free. He brings a ram, the priest makes atonement and he is forgiven.",
+   "quote": "They shall not be put to death, because she was not free.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "justice-tilts-to-neither-side": [
+  {
+   "find": "no-tilt-either-way",
+   "work": "Leviticus",
+   "place": "Leviticus 19:15",
+   "account": "You shall do no injustice in judgment. You shall not be partial to the poor nor show favour to the great, but judge your neighbour in righteousness.",
+   "quote": "You shall not be partial to the poor, nor show favoritism to the great; but you shall judge your neighbor in righteousness.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "silent-witness-bears-it": [
+  {
+   "find": "silent-witness-bears-it",
+   "work": "Leviticus",
+   "place": "Leviticus 5:1",
+   "account": "A person hears a public adjuration to testify and is a witness, having seen or known. If he does not report it, he bears his iniquity.",
+   "quote": "he being a witness, whether he has seen or known, if he doesn’t report it, then he shall bear his iniquity",
+   "source": "https://ebible.org/eng-web/LEV05.htm",
+   "checked": "opened"
+  }
+ ],
+ "sober-to-tell-apart": [
+  {
+   "find": "sober-to-tell-apart",
+   "work": "Leviticus",
+   "place": "Leviticus 10:8-11",
+   "account": "Yahweh tells Aaron that he and his sons may not drink wine or strong drink when they go into the Tent. They are to mark off holy from common and unclean from clean, and to teach the people the statutes.",
+   "quote": "You are to make a distinction between the holy and the common, and between the unclean and the clean.",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-wait-when-sure": [
+  {
+   "find": "no-wait-when-sure",
+   "work": "Leviticus",
+   "place": "Leviticus 13:9-11",
+   "account": "A white swelling with white hair and raw flesh is chronic leprosy. The priest pronounces him unclean and does not isolate him, for he is already unclean.",
+   "quote": "He shall not isolate him, for he is already unclean.",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-wait-when-sure",
+   "work": "Leviticus",
+   "place": "Leviticus 13:35-36",
+   "account": "If the itch spreads after the man was cleared, the priest does not look for yellow hair. He is unclean.",
+   "quote": "the priest shall not look for the yellow hair; he is unclean",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-over-is-clean": [
+  {
+   "find": "all-over-is-clean",
+   "work": "Leviticus",
+   "place": "Leviticus 13:12-17",
+   "account": "If the leprosy covers the man from head to foot and has all turned white, the priest pronounces him clean. Whenever raw flesh appears he is unclean. If the raw flesh turns white again he comes back and is clean.",
+   "quote": "if the leprosy has covered all his flesh, he shall pronounce him clean of the plague. It has all turned white: he is clean.",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "scholar": "That it is the live, changing state that counts is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "no-change-after-treatment-fails": [
+  {
+   "find": "no-change-after-wash-fails",
+   "work": "Leviticus",
+   "place": "Leviticus 13:53-55",
+   "account": "A marked garment is isolated seven days. If the mark has not spread, it is washed and isolated seven more. If the mark has not changed colour, then even though it has not spread it is unclean and is burned.",
+   "quote": "if the plague hasn’t changed its color, and the plague hasn’t spread, it is unclean; you shall burn it in the fire",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  }
+ ],
+ "owner-says-it-seems": [
+  {
+   "find": "owner-says-it-seems",
+   "work": "Leviticus",
+   "place": "Leviticus 14:35-36",
+   "account": "The man who owns the house comes and tells the priest that there seems to him to be some sort of plague in the house. The priest then has it emptied and goes in to look.",
+   "quote": "There seems to me to be some sort of plague in the house.",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "scholar": "The Mishnah (Negaim 12:5) makes this a rule: even a learned man says it only seems so (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "accuser-strikes-first": [
+  {
+   "find": "hearers-put-hands-on-him",
+   "work": "Leviticus",
+   "place": "Leviticus 24:14",
+   "account": "The one who cursed is brought out of the camp. All who heard him lay their hands on his head, and then the whole congregation stones him.",
+   "quote": "let all who heard him lay their hands on his head, and let all the congregation stone him",
+   "source": "https://ebible.org/eng-web/LEV24.htm",
+   "scholar": "The text does not say what the hands mean. Some read it as witness, some as giving back the guilt they heard (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "fixed-table-of-values": [
+  {
+   "find": "fixed-table-of-values",
+   "work": "Leviticus",
+   "place": "Leviticus 27:2-8",
+   "account": "When a man consecrates a person by a vow, the value is set in shekels: fifty for a man of twenty to sixty, thirty for a woman, and less for the young and the old. A poorer man is assessed by the priest.",
+   "quote": "your valuation of a male from twenty years old to sixty years old shall be fifty shekels of silver",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "scholar": "The sums are often compared with slave prices of the time (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "same-result-scaled-cost",
+   "work": "Leviticus",
+   "place": "Leviticus 27:8",
+   "account": "The value set on a vowed person comes from a table. If the one who vows is poorer than that value, the priest sets a value by his ability to pay.",
+   "quote": "The priest shall assign a value according to his ability to pay.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "every-tenth-as-it-passes": [
+  {
+   "find": "every-tenth-under-the-rod",
+   "work": "Leviticus",
+   "place": "Leviticus 27:32-33",
+   "account": "Of herds and flocks, whatever passes under the rod, the tenth is holy. He is not to examine whether it is good or bad, nor exchange it.",
+   "quote": "He shall not examine whether it is good or bad, neither shall he exchange it.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "blame-for-the-penalty-lies-with-the-breach": [
+  {
+   "find": "blood-on-his-own-head",
+   "work": "Leviticus",
+   "place": "Leviticus 20:9",
+   "account": "One who curses his father or mother is put to death, and his blood is upon himself.",
+   "quote": "He has cursed his father or his mother. His blood shall be upon himself.",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "scholar": "That the line clears those who carry it out is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "blood-on-his-own-head",
+   "work": "Leviticus",
+   "place": "Leviticus 20:27",
+   "account": "A medium or wizard is stoned, and their blood is upon themselves.",
+   "quote": "They shall be stoned with stones. Their blood shall be upon themselves.",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  }
+ ],
+ "self-as-the-measure": [
+  {
+   "find": "self-as-the-measure",
+   "work": "Leviticus",
+   "place": "Leviticus 19:18",
+   "account": "Instead of revenge or a grudge, you love your neighbour as yourself.",
+   "quote": "you shall love your neighbor as yourself",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "self-as-the-measure",
+   "work": "Leviticus",
+   "place": "Leviticus 19:34",
+   "account": "The stranger is to be loved as yourself, for you lived as foreigners in Egypt.",
+   "quote": "you shall love him as yourself; for you lived as foreigners in the land of Egypt",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "valued-by-what-it-takes": [
+  {
+   "find": "valued-by-what-it-takes",
+   "work": "Leviticus",
+   "place": "Leviticus 27:16",
+   "account": "When a man dedicates part of his field, a homer of barley seed counts as fifty shekels of silver. If he does it after the Jubilee, the sum is cut to the years that are left (27:18).",
+   "quote": "your valuation shall be according to the seed for it. The sowing of a homer of barley shall be valued at fifty shekels of silver",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "scholar": "Whether the seed is what is sown or what is reaped is disputed (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "error-has-a-way-back-defiance-has-none": [
+  {
+   "find": "duty-starts-when-known",
+   "work": "Leviticus",
+   "place": "Leviticus 5:17-19",
+   "account": "One who breaks a command without knowing it is still guilty. He brings a ram, the priest makes atonement, and he is forgiven.",
+   "quote": "though he didn’t know it, he is still guilty, and shall bear his iniquity",
+   "source": "https://ebible.org/eng-web/LEV05.htm",
+   "checked": "opened"
+  }
+ ],
+ "ask-whoever-holds-the-office-then": [
+  {
+   "find": "rule-binds-the-post",
+   "work": "Leviticus",
+   "place": "Leviticus 6:20-22",
+   "account": "The daily meal offering is Aaron's and his sons'. After him the anointed priest who is in his place from among his sons offers it, for ever.",
+   "quote": "The anointed priest that will be in his place from among his sons shall offer it.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-binds-the-post",
+   "work": "Leviticus",
+   "place": "Leviticus 16:32",
+   "account": "After rules given to Aaron by name, the yearly atonement is laid on the priest who is anointed in his father's place.",
+   "quote": "The priest, who is anointed and who is consecrated to be priest in his father’s place, shall make the atonement",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-set-of-weights": [
+  {
+   "find": "one-true-measure",
+   "work": "Leviticus",
+   "place": "Leviticus 19:35-36",
+   "account": "No wrong is to be done in measures of length, weight or quantity. Balances, weights, ephah and hin must be just.",
+   "quote": "You shall have just balances, just weights, a just ephah, and a just hin.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "closing-line-says-what-this-was": [
+  {
+   "find": "closing-label",
+   "work": "Leviticus",
+   "place": "Leviticus 7:37-38",
+   "account": "The offerings covered are listed in one sentence, with the note that Yahweh commanded them to Moses at Sinai.",
+   "quote": "This is the law of the burnt offering, the meal offering, the sin offering, the trespass offering, the consecration, and the sacrifice of peace offerings",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-label",
+   "work": "Leviticus",
+   "place": "Leviticus 11:46-47",
+   "account": "The food rules close by naming the kinds of creatures covered and the aim: to tell the unclean from the clean.",
+   "quote": "to make a distinction between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-label",
+   "work": "Leviticus",
+   "place": "Leviticus 14:54-57",
+   "account": "The rules on leprosy, itch, garment, house and spots are listed together, to teach when it is unclean and when it is clean.",
+   "quote": "to teach when it is unclean, and when it is clean. This is the law of leprosy.",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-label",
+   "work": "Leviticus",
+   "place": "Leviticus 15:32-33",
+   "account": "The rules on discharges close with a list of the persons they are for.",
+   "quote": "This is the law of him who has a discharge, and of him who has an emission of semen, so that he is unclean by it;",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-label",
+   "work": "Leviticus",
+   "place": "Leviticus 26:46",
+   "account": "After the blessings and curses a line says these are the statutes made at Sinai by Moses.",
+   "quote": "These are the statutes, ordinances, and laws, which Yahweh made between him and the children of Israel in Mount Sinai by Moses.",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-label",
+   "work": "Leviticus",
+   "place": "Leviticus 27:34",
+   "account": "The chapter on vows that follows ends with a closing line of its own.",
+   "quote": "These are the commandments which Yahweh commanded Moses for the children of Israel on Mount Sinai.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "scholar": "Many scholars take chapter 27 as added after the close at 26:46 (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "done-again-to-be-remembered": [
+  {
+   "find": "live-it-again-to-know-it",
+   "work": "Leviticus",
+   "place": "Leviticus 23:39-43",
+   "account": "After the harvest is in, all native-born live in temporary shelters for seven days, every year. It is so that their generations know that Israel was made to live in shelters when brought out of Egypt.",
+   "quote": "that your generations may know that I made the children of Israel to dwell in temporary shelters when I brought them out of the land of Egypt",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "checked": "opened"
+  }
+ ],
+ "unit-defined-beside-the-figure": [
+  {
+   "find": "one-true-measure",
+   "work": "Leviticus",
+   "place": "Leviticus 27:25",
+   "account": "All valuations are made by the shekel of the sanctuary, and its size is given as twenty gerahs.",
+   "quote": "All your valuations shall be according to the shekel of the sanctuary: twenty gerahs to the shekel.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "rejected-here-and-used-there": [
+  {
+   "find": "barred-here-welcome-there",
+   "work": "Leviticus",
+   "place": "Leviticus 2:11-12",
+   "account": "No yeast or honey is burned. As an offering of first fruits they may be offered, but they do not go up on the altar.",
+   "quote": "As an offering of first fruits you shall offer them to Yahweh, but they shall not rise up as a pleasant aroma on the altar.",
+   "source": "https://ebible.org/eng-web/LEV02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "barred-here-welcome-there",
+   "work": "Leviticus",
+   "place": "Leviticus 7:13",
+   "account": "With the thanksgiving offering come cakes of leavened bread.",
+   "quote": "with cakes of leavened bread",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "barred-here-welcome-there",
+   "work": "Leviticus",
+   "place": "Leviticus 23:17",
+   "account": "The two loaves of the first-fruits feast are to be baked with yeast.",
+   "quote": "They shall be baked with yeast, for first fruits to Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "checked": "opened"
+  }
+ ],
+ "grounds-for-refusal-listed": [
+  {
+   "find": "defects-listed-at-the-gate",
+   "work": "Leviticus",
+   "place": "Leviticus 22:19-25",
+   "account": "To be accepted the animal is without defect. Blind, injured, maimed, warty, festering and others are named. The same animals are not to be taken from the hand of a foreigner either.",
+   "quote": "You must not offer any of these as the bread of your God from the hand of a foreigner",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "thing-and-user-checked-apart": [
+  {
+   "find": "check-the-food-and-the-eater",
+   "work": "Leviticus",
+   "place": "Leviticus 7:19-21",
+   "account": "Meat that touches an unclean thing is burned. Everyone who is clean may eat the meat; one who eats it while unclean is cut off.",
+   "quote": "The meat that touches any unclean thing shall not be eaten. It shall be burned with fire. As for the meat, everyone who is clean may eat it;",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "check-the-food-and-the-eater",
+   "work": "Leviticus",
+   "place": "Leviticus 22:3-7",
+   "account": "One of the priests' line who comes near the holy things while unclean is cut off. A leper or one with a discharge may not eat of them until he is clean. One unclean by touch may not until he has bathed and the sun is down. Then he may, because it is his bread.",
+   "quote": "When the sun is down, he shall be clean; and afterward he shall eat of the holy things, because it is his bread.",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "always-one-never-two": [
+  {
+   "find": "always-and-never-ingredients",
+   "work": "Leviticus",
+   "place": "Leviticus 2:4-13",
+   "account": "The meal offering may be baked in an oven, made on a griddle or cooked in a pan. None may be made with yeast, and neither yeast nor honey is burned. As first fruits they may be offered but not go up on the altar. Salt goes with every offering.",
+   "quote": "With all your offerings you shall offer salt.",
+   "source": "https://ebible.org/eng-web/LEV02.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-signs-and-the-near-misses": [
+  {
+   "find": "two-marks-near-misses-named",
+   "work": "Leviticus",
+   "place": "Leviticus 11:3-8",
+   "account": "An animal with a split hoof that chews the cud may be eaten. The camel, hyrax and hare chew the cud but have no parted hoof. The pig has a split hoof but does not chew the cud. All four are unclean.",
+   "quote": "The pig, because it has a split hoof, and is cloven-footed, but doesn’t chew the cud, is unclean to you.",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  }
+ ],
+ "mark-where-one-holds-list-where-not": [
+  {
+   "find": "rule-or-list",
+   "work": "Leviticus",
+   "place": "Leviticus 11:13-19",
+   "account": "The birds not to be eaten are named one after another, from the eagle to the bat, several with their kinds. No common mark is given.",
+   "quote": "You shall detest these among the birds; they shall not be eaten because they are an abomination",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-or-list",
+   "work": "Leviticus",
+   "place": "Leviticus 11:20-23",
+   "account": "All flying insects that go on all fours are barred. Those with jointed legs for hopping are allowed, and locust, katydid, cricket and grasshopper are named.",
+   "quote": "Yet you may eat these: of all winged creeping things that go on all fours, which have long, jointed legs for hopping on the earth.",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-marks-near-misses-named",
+   "work": "Leviticus",
+   "place": "Leviticus 11:9-12",
+   "account": "Of water creatures, those with fins and scales may be eaten. All without them may not.",
+   "quote": "whatever has fins and scales in the waters, in the seas, and in the rivers, that you may eat",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  }
+ ],
+ "harmless-signs-that-look-bad": [
+  {
+   "find": "harmless-lookalikes-named",
+   "work": "Leviticus",
+   "place": "Leviticus 13:38-39",
+   "account": "The priest examines white bright spots on a man or woman. If they are dull white it is a harmless rash, and the person is clean.",
+   "quote": "if the bright spots on the skin of their body are a dull white, it is a harmless rash",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "harmless-lookalikes-named",
+   "work": "Leviticus",
+   "place": "Leviticus 13:40-44",
+   "account": "A man whose hair has fallen out is bald and clean. If a reddish-white plague is in the bald place, the priest examines it and pronounces him unclean.",
+   "quote": "If a man’s hair has fallen from his head, he is bald. He is clean.",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  }
+ ],
+ "source-that-contact-does-not-spoil": [
+  {
+   "find": "source-stays-clean",
+   "work": "Leviticus",
+   "place": "Leviticus 11:36-38",
+   "account": "A spring or cistern stays clean when a carcass falls in, but what touches the carcass is unclean. Seed for sowing stays clean. If water has been put on the seed, it is unclean.",
+   "quote": "Nevertheless a spring or a cistern in which water is gathered shall be clean, but that which touches their carcass shall be unclean.",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  }
+ ],
+ "faulty-one-gives-the-warning": [
+  {
+   "find": "marked-one-warns-others",
+   "work": "Leviticus",
+   "place": "Leviticus 13:45-46",
+   "account": "The leper wears torn clothes and loose hair, covers his upper lip and cries out that he is unclean. He lives alone outside the camp for all the days the plague is in him.",
+   "quote": "shall cry, ‘Unclean! Unclean!’",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "scholar": "That the cry is there to warn others is a reader's inference; the text gives no purpose.",
+   "checked": "opened"
+  }
+ ],
+ "each-step-away-costs-less": [
+  {
+   "find": "taint-passes-by-the-bed",
+   "work": "Leviticus",
+   "place": "Leviticus 15:4-11",
+   "account": "The bed, seat and saddle of a man with a discharge are unclean. One who touches his bed, sits where he sat, or is touched by him with unrinsed hands washes, bathes and is unclean until evening.",
+   "quote": "Whoever touches his bed shall wash his clothes, and bathe himself in water, and be unclean until the evening.",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "taint-passes-by-the-bed",
+   "work": "Leviticus",
+   "place": "Leviticus 15:19-27",
+   "account": "In a woman's seven days, what she lies or sits on is unclean, and those who touch it are so until evening. A man who lies with her takes on seven days himself, and his bed is unclean too. A longer discharge follows the same rules for as long as it lasts.",
+   "quote": "he shall be unclean seven days; and every bed he lies on shall be unclean",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "stay-sets-the-cost",
+   "work": "Leviticus",
+   "place": "Leviticus 14:46-47",
+   "account": "He who goes into the shut house is unclean until evening. He who lies down or eats in it washes his clothes.",
+   "quote": "Moreover he who goes into the house while it is shut up shall be unclean until the evening.",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-through-one-door-to-end-the-side-way": [
+  {
+   "find": "one-door-for-all",
+   "work": "Leviticus",
+   "place": "Leviticus 17:3-7",
+   "account": "Whoever kills a bull, lamb or goat and does not bring it to the door of the Tent is held guilty of blood and cut off. This is so that the people bring to the priest what they now sacrifice in the open field, and no longer sacrifice to goat idols.",
+   "quote": "This is to the end that the children of Israel may bring their sacrifices, which they sacrifice in the open field, that they may bring them to Yahweh, to the door of the Tent of Meeting",
+   "source": "https://ebible.org/eng-web/LEV17.htm",
+   "scholar": "Deuteronomy 12:15 later lets people kill for meat in their own towns (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "one-door-for-all",
+   "work": "Leviticus",
+   "place": "Leviticus 17:8-9",
+   "account": "The same holds for any Israelite or foreigner living among them who offers a burnt offering or sacrifice elsewhere.",
+   "quote": "doesn’t bring it to the door of the Tent of Meeting to sacrifice it to Yahweh, that man shall be cut off from his people",
+   "source": "https://ebible.org/eng-web/LEV17.htm",
+   "checked": "opened"
+  }
+ ],
+ "promise-held-stricter-than-a-gift": [
+  {
+   "find": "owed-is-held-to-more-than-gift",
+   "work": "Leviticus",
+   "place": "Leviticus 22:21-23",
+   "account": "An offering for a vow or free will must be without defect, and blind, injured or sick animals are refused. But a bull or lamb with a deformed or lacking part may be offered as a free will offering, not for a vow.",
+   "quote": "that you may offer for a free will offering; but for a vow it shall not be accepted",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "first-piece-opens-the-rest": [
+  {
+   "find": "first-given-before-any-eaten",
+   "work": "Leviticus",
+   "place": "Leviticus 23:10-14",
+   "account": "The first sheaf is brought to the priest and waved, to be accepted for the people. Until that same day they eat no bread, roasted grain or fresh grain.",
+   "quote": "You must not eat bread, or roasted grain, or fresh grain, until this same day, until you have brought the offering of your God.",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "scholar": "That only the new crop is meant is the usual reading (from memory, not checked); the text says bread and grain without limit.",
+   "checked": "opened"
+  }
+ ],
+ "skipped-rest-is-taken-all-at-once": [
+  {
+   "find": "missed-rest-is-taken-later",
+   "work": "Leviticus",
+   "place": "Leviticus 26:34-35",
+   "account": "While the people are in their enemies' land the land lies desolate and enjoys its Sabbaths. It has the rest it did not have when they lived on it.",
+   "quote": "As long as it lies desolate it shall have rest, even the rest which it didn’t have in your Sabbaths when you lived on it.",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "scholar": "2 Chronicles 36:21 later counts the seventy years of exile this way (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "missed-rest-is-taken-later",
+   "work": "Leviticus",
+   "place": "Leviticus 26:43",
+   "account": "The land will be left by them and enjoy its Sabbaths without them, while they accept the punishment of their iniquity.",
+   "quote": "The land also will be left by them, and will enjoy its Sabbaths while it lies desolate without them",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  }
+ ],
+ "swap-and-owe-both": [
+  {
+   "find": "swap-and-lose-both",
+   "work": "Leviticus",
+   "place": "Leviticus 27:9-10",
+   "account": "An animal given to Yahweh is holy. He may not alter or exchange it, good for bad or bad for good. If he does exchange it, both it and its replacement are holy.",
+   "quote": "If he shall at all exchange animal for animal, then both it and that for which it is exchanged shall be holy.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "swap-and-lose-both",
+   "work": "Leviticus",
+   "place": "Leviticus 27:33",
+   "account": "The same holds for the tenth animal of the tithe. If he exchanges it, both are holy, and it may not be redeemed.",
+   "quote": "If he exchanges it at all, then both it and that for which it is exchanged shall be holy.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "grade-decides-who-and-where": [
+  {
+   "find": "grade-sets-who-and-where",
+   "work": "Leviticus",
+   "place": "Leviticus 6:25-29",
+   "account": "The sin offering is most holy. It is eaten in a holy place, by the males among the priests.",
+   "quote": "Every male among the priests shall eat of it. It is most holy.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "grade-sets-who-and-where",
+   "work": "Leviticus",
+   "place": "Leviticus 10:12-14",
+   "account": "The meal offering is most holy and is eaten beside the altar. The breast and thigh of the peace offerings are eaten in a clean place, by sons and daughters.",
+   "quote": "The waved breast and the heaved thigh you shall eat in a clean place, you, and your sons, and your daughters with you",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-share-in-own-case",
+   "work": "Leviticus",
+   "place": "Leviticus 6:26-30",
+   "account": "The priest who offers a sin offering eats it, and the males among the priests may share it. But a sin offering whose blood is brought into the Tent to make atonement is not eaten; it is burned.",
+   "quote": "No sin offering, of which any of the blood is brought into the Tent of Meeting to make atonement in the Holy Place, shall be eaten.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "scholar": "A reader's inference: in Leviticus 4 those are the offerings for the priest and for the whole congregation, which includes him.",
+   "checked": "opened"
+  }
+ ],
+ "rule-quotes-the-coming-excuse": [
+  {
+   "find": "law-asks-the-readers-question",
+   "work": "Leviticus",
+   "place": "Leviticus 25:20-22",
+   "account": "If you say what shall we eat in the seventh year, the answer is that the sixth year will bear for three years and the old store lasts until the ninth.",
+   "quote": "If you said, “What shall we eat the seventh year? Behold, we shall not sow, nor gather in our increase;”",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "frame-goes-ahead-of-what-it-holds": [
+  {
+   "find": "place-readied-before-the-man",
+   "work": "Leviticus",
+   "place": "Leviticus 8:10-12",
+   "account": "Aaron is already washed and dressed. Moses anoints the tabernacle and all in it, then sprinkles the altar seven times and anoints it with its vessels and the basin. Then he pours oil on Aaron's head.",
+   "quote": "Moses took the anointing oil, and anointed the tabernacle and all that was in it, and sanctified them.",
+   "source": "https://ebible.org/eng-web/LEV08.htm",
+   "checked": "opened"
+  }
+ ],
+ "seventh-year-fallow": [
+  {
+   "find": "seventh-year-fallow",
+   "work": "Leviticus",
+   "place": "Leviticus 25:2-7",
+   "account": "The field is sown and the vineyard pruned for six years. In the seventh the land has a Sabbath, with no sowing and no reaping of what grows of itself. The Sabbath of the land is food for the owner, servants, hired men, strangers, livestock and wild animals.",
+   "quote": "but in the seventh year there shall be a Sabbath of solemn rest for the land",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "seventh-year-fallow",
+   "work": "Leviticus",
+   "place": "Leviticus 25:20-22",
+   "account": "If you ask what you will eat, the sixth year is blessed to bear fruit for three years. You sow in the eighth and eat the old store until the ninth year's fruits come in.",
+   "quote": "If you said, “What shall we eat the seventh year? Behold, we shall not sow, nor gather in our increase;”",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "calendar-of-set-days": [
+  {
+   "find": "calendar-of-set-days",
+   "work": "Leviticus",
+   "place": "Leviticus 23:2-8",
+   "account": "The Sabbath comes first: no kind of work. Then Passover on the fourteenth of the first month and seven days of unleavened bread, with no regular work on the first and seventh days.",
+   "quote": "These are the set feasts of Yahweh, even holy convocations, which you shall proclaim in their appointed season.",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "calendar-of-set-days",
+   "work": "Leviticus",
+   "place": "Leviticus 23:23-38",
+   "account": "In the seventh month come trumpets on the first day, atonement on the tenth with no work at all from evening to evening, and booths from the fifteenth. These are in addition to Sabbaths, gifts, vows and free will offerings.",
+   "quote": "from evening to evening, you shall keep your Sabbath",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "checked": "opened"
+  }
+ ],
+ "count-from-the-first-sheaf": [
+  {
+   "find": "count-from-the-first-sheaf",
+   "work": "Leviticus",
+   "place": "Leviticus 23:10-21",
+   "account": "When they reap, they bring the first sheaf and the priest waves it the day after the Sabbath. From that day they count seven Sabbaths, and the day after is the fiftieth. Then they bring a new meal offering and keep a day of no regular work.",
+   "quote": "The next day after the seventh Sabbath you shall count fifty days; and you shall offer a new meal offering to Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "scholar": "Jewish groups long disputed which Sabbath starts the count (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "kept-going-always": [
+  {
+   "find": "fire-never-out",
+   "work": "Leviticus",
+   "place": "Leviticus 6:9-13",
+   "account": "The burnt offering stays on the hearth all night and the fire is kept burning. Each morning the priest clears the ashes, adds wood and lays out the offering. The fire shall not go out.",
+   "quote": "Fire shall be kept burning on the altar continually; it shall not go out.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "fire-never-out",
+   "work": "Leviticus",
+   "place": "Leviticus 24:2-4",
+   "account": "The people bring pure beaten olive oil for the lamp. Aaron keeps it in order from evening to morning, continually.",
+   "quote": "Aaron shall keep it in order from evening to morning before Yahweh continually",
+   "source": "https://ebible.org/eng-web/LEV24.htm",
+   "checked": "opened"
+  }
+ ],
+ "confess-repay-add-a-fifth": [
+  {
+   "find": "confess-the-named-thing",
+   "work": "Leviticus",
+   "place": "Leviticus 5:5-6",
+   "account": "When a person is guilty of one of the listed things, he confesses what he sinned in. Then he brings his offering and the priest makes atonement.",
+   "quote": "he shall confess that in which he has sinned",
+   "source": "https://ebible.org/eng-web/LEV05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "full-return-plus-fifth",
+   "work": "Leviticus",
+   "place": "Leviticus 6:2-7",
+   "account": "A man has lied over a deposit, robbery or lost thing. He restores it in full, adds a fifth and gives it to its owner on the day he is found guilty. He brings a ram to the priest, who makes atonement, and he is forgiven.",
+   "quote": "he shall restore it in full, and shall add a fifth part more to it. He shall return it to him to whom it belongs in the day of his being found guilty.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "full-return-plus-fifth",
+   "work": "Leviticus",
+   "place": "Leviticus 5:15-16",
+   "account": "One who unwittingly wrongs the holy things brings a ram, makes restitution, adds a fifth and gives it to the priest. The priest makes atonement and he is forgiven.",
+   "quote": "He shall make restitution for that which he has done wrong regarding the holy thing, and shall add a fifth part to it",
+   "source": "https://ebible.org/eng-web/LEV05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "full-return-plus-fifth",
+   "work": "Leviticus",
+   "place": "Leviticus 22:14",
+   "account": "One who eats something holy unwittingly gives it back to the priest with a fifth of its value added.",
+   "quote": "then he shall add the fifth part of its value to it, and shall give the holy thing to the priest",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "break-clay-wash-the-rest": [
+  {
+   "find": "break-clay-wash-the-rest",
+   "work": "Leviticus",
+   "place": "Leviticus 6:28",
+   "account": "The clay vessel in which the sin offering is boiled is broken. A bronze vessel is scoured and rinsed. Here the flesh is most holy, not unclean.",
+   "quote": "But the earthen vessel in which it is boiled shall be broken; and if it is boiled in a bronze vessel, it shall be scoured, and rinsed in water.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "scholar": "That clay is broken because it soaks things up is a common explanation (from memory, not checked); the text gives no reason.",
+   "checked": "opened"
+  },
+  {
+   "find": "break-clay-wash-the-rest",
+   "work": "Leviticus",
+   "place": "Leviticus 11:32-35",
+   "account": "A dead creeping thing falls on a vessel of wood, cloth, skin or sack: it goes into water and is clean after evening. A clay vessel is broken, and what is in it is unclean. An oven or range is broken in pieces.",
+   "quote": "Every earthen vessel into which any of them falls and all that is in it shall be unclean. You shall break it.",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "break-clay-wash-the-rest",
+   "work": "Leviticus",
+   "place": "Leviticus 15:12",
+   "account": "A clay vessel touched by a man with a discharge is broken. A wooden one is rinsed.",
+   "quote": "The earthen vessel, which he who has the discharge touches, shall be broken; and every vessel of wood shall be rinsed in water.",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  }
+ ],
+ "auditor-yields-to-good-reason": [
+  {
+   "find": "auditor-yields-to-good-reason",
+   "work": "Leviticus",
+   "place": "Leviticus 10:16-20",
+   "account": "Moses asks about the goat of the sin offering and finds it burned, not eaten. He is angry with Eleazar and Ithamar and says they should have eaten it as he commanded. Aaron answers: such things have happened to me today, would eating it have been pleasing? When Moses hears that, it is pleasing in his sight.",
+   "quote": "If I had eaten the sin offering today, would it have been pleasing in Yahweh’s sight?",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-stage-lying-in": [
+  {
+   "find": "two-stage-lying-in",
+   "work": "Leviticus",
+   "place": "Leviticus 12:2-7",
+   "account": "After a son the mother is unclean seven days, then stays thirty-three days without touching holy things or entering the sanctuary. After a daughter both spells are twice as long. When they are complete she brings an offering and is clean.",
+   "quote": "She shall not touch any holy thing, nor come into the sanctuary, until the days of her purifying are completed.",
+   "source": "https://ebible.org/eng-web/LEV12.htm",
+   "checked": "opened"
+  }
+ ],
+ "empty-before-you-inspect": [
+  {
+   "find": "empty-before-you-inspect",
+   "work": "Leviticus",
+   "place": "Leviticus 14:36",
+   "account": "The priest commands that the house be emptied before he goes in to examine it, so that all in it is not made unclean. Afterwards he goes in to inspect.",
+   "quote": "The priest shall command that they empty the house, before the priest goes in to examine the plague, that all that is in the house not be made unclean.",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "scholar": "That the priest's verdict, not his visit, makes the goods unclean is the usual reading (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "return-in-steps": [
+  {
+   "find": "return-in-steps",
+   "work": "Leviticus",
+   "place": "Leviticus 14:2-20",
+   "account": "The priest goes out of the camp, examines the leper and, if he is healed, sprinkles him and pronounces him clean. He washes, shaves and comes into the camp but lives outside his tent seven days. On the seventh he shaves and washes again. On the eighth he stands at the door with his offerings, and is clean.",
+   "quote": "After that he shall come into the camp, but shall dwell outside his tent seven days.",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  }
+ ],
+ "clean-the-place-itself": [
+  {
+   "find": "clean-the-place-itself",
+   "work": "Leviticus",
+   "place": "Leviticus 16:16-20",
+   "account": "Aaron makes atonement for the Holy Place because of the uncleanness of the people, and for the Tent, and then goes out and cleanses the altar with blood seven times. When he has finished these he presents the live goat.",
+   "quote": "He shall make atonement for the Holy Place, because of the uncleanness of the children of Israel, and because of their transgressions",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "scholar": "Milgrom's reading: sin settles on the sanctuary from afar and the yearly rite purges it (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "clean-the-place-itself",
+   "work": "Leviticus",
+   "place": "Leviticus 16:33",
+   "account": "The closing rule lists what is atoned for: the sanctuary, the Tent, the altar, the priests and all the people.",
+   "quote": "Then he shall make atonement for the Holy Sanctuary; and he shall make atonement for the Tent of Meeting and for the altar",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "guilt-is-in-skipping-the-wash": [
+  {
+   "find": "guilt-is-in-skipping-the-wash",
+   "work": "Leviticus",
+   "place": "Leviticus 17:15-16",
+   "account": "Anyone, native or foreigner, who eats an animal that died of itself or was torn washes his clothes, bathes, and is clean after evening. If he does not wash, he bears his iniquity.",
+   "quote": "But if he doesn’t wash them, or bathe his flesh, then he shall bear his iniquity.",
+   "source": "https://ebible.org/eng-web/LEV17.htm",
+   "checked": "opened"
+  }
+ ],
+ "three-years-hands-off": [
+  {
+   "find": "three-years-hands-off",
+   "work": "Leviticus",
+   "place": "Leviticus 19:23-25",
+   "account": "When you plant trees for food in the land, their fruit is forbidden for three years. In the fourth year all of it is holy, for praise. In the fifth you eat it, so that it may yield its increase to you.",
+   "quote": "But in the fourth year all its fruit shall be holy, for giving praise to Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "not-too-young-not-both-at-once": [
+  {
+   "find": "not-too-young-not-both-at-once",
+   "work": "Leviticus",
+   "place": "Leviticus 22:27-28",
+   "account": "A newborn bull, sheep or goat stays seven days with its mother and from the eighth may be offered. A cow or ewe and its young are not killed on one day.",
+   "quote": "Whether it is a cow or ewe, you shall not kill it and its young both in one day.",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "swap-the-set-weekly": [
+  {
+   "find": "swap-the-set-weekly",
+   "work": "Leviticus",
+   "place": "Leviticus 24:5-9",
+   "account": "Twelve cakes are set in two rows of six on the gold table with frankincense on each row. Every Sabbath Aaron sets it in order. The bread is for him and his sons to eat in a holy place.",
+   "quote": "Every Sabbath day he shall set it in order before Yahweh continually.",
+   "source": "https://ebible.org/eng-web/LEV24.htm",
+   "scholar": "That the priests eat the old loaves when new ones are laid is the usual reading; 1 Samuel 21:6 speaks of the bread being taken away and replaced (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "kin-may-buy-back": [
+  {
+   "find": "kin-may-buy-back",
+   "work": "Leviticus",
+   "place": "Leviticus 25:25-28",
+   "account": "If a man sells some of his land from need, his next kinsman comes and redeems it. If he has none and grows able, he reckons the years and pays back the rest. If not, it stays with the buyer until the Jubilee and is then released.",
+   "quote": "then his kinsman who is next to him shall come, and redeem that which his brother has sold",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "kin-may-buy-back",
+   "work": "Leviticus",
+   "place": "Leviticus 25:47-54",
+   "account": "A man who sold himself to a stranger may be redeemed by a brother, uncle, cousin or other close relative, or by himself if he has the means. If by none, he and his children go free in the Jubilee.",
+   "quote": "If he isn’t redeemed by these means, then he shall be released in the Year of Jubilee: he and his children with him.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "way-back-written-beside-the-penalty": [
+  {
+   "find": "way-back-kept-open",
+   "work": "Leviticus",
+   "place": "Leviticus 26:40-45",
+   "account": "If they confess their own and their fathers' iniquity, are humbled and accept the punishment, Yahweh remembers the covenant with Jacob, Isaac and Abraham, and the land. Even while they are in their enemies' land he will not reject them, destroy them utterly or break the covenant.",
+   "quote": "I will not reject them, neither will I abhor them, to destroy them utterly and to break my covenant with them",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  }
+ ],
+ "ready-before-the-case": [
+  {
+   "find": "ready-before-the-case",
+   "work": "Leviticus",
+   "place": "Leviticus 14:34",
+   "account": "The rule on mildew in houses is for when they are in Canaan and own houses there.",
+   "quote": "When you have come into the land of Canaan, which I give to you for a possession",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ready-before-the-case",
+   "work": "Leviticus",
+   "place": "Leviticus 19:23",
+   "account": "The wait for the fruit of new trees starts when they come into the land and plant.",
+   "quote": "When you come into the land, and have planted all kinds of trees for food",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ready-before-the-case",
+   "work": "Leviticus",
+   "place": "Leviticus 23:10",
+   "account": "The first sheaf is due when they have come in and reap the harvest.",
+   "quote": "When you have come into the land which I give to you, and shall reap its harvest",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ready-before-the-case",
+   "work": "Leviticus",
+   "place": "Leviticus 25:2",
+   "account": "The rest of the land starts when they come into it.",
+   "quote": "When you come into the land which I give you, then the land shall keep a Sabbath to Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "seven-whole-then-the-eighth": [
+  {
+   "find": "seven-whole-then-the-eighth",
+   "work": "Leviticus",
+   "place": "Leviticus 8:33",
+   "account": "Aaron and his sons stay at the door of the Tent for seven days, until their consecration is fulfilled.",
+   "quote": "until the days of your consecration are fulfilled: for he shall consecrate you seven days",
+   "source": "https://ebible.org/eng-web/LEV08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "seven-whole-then-the-eighth",
+   "work": "Leviticus",
+   "place": "Leviticus 9:1-2",
+   "account": "On the eighth day Moses calls them and they begin their work.",
+   "quote": "On the eighth day, Moses called Aaron and his sons, and the elders of Israel;",
+   "source": "https://ebible.org/eng-web/LEV09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "seven-whole-then-the-eighth",
+   "work": "Leviticus",
+   "place": "Leviticus 14:9-11",
+   "account": "The healed leper washes and shaves on the seventh day and stands before Yahweh with his offerings on the eighth.",
+   "quote": "On the eighth day he shall take two male lambs without defect",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "seven-whole-then-the-eighth",
+   "work": "Leviticus",
+   "place": "Leviticus 22:27",
+   "account": "A newborn animal stays seven days with its mother and may be offered from the eighth.",
+   "quote": "it shall remain seven days with its mother. From the eighth day on it shall be accepted",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "remaining-work-restated": [
+  {
+   "find": "remaining-work-restated",
+   "work": "Leviticus",
+   "place": "Leviticus 10:12-15",
+   "account": "Moses tells Aaron and his two sons who are left to eat the rest of the meal offering beside the altar, and to eat the breast and thigh in a clean place. These remain their portion.",
+   "quote": "Moses spoke to Aaron, and to Eleazar and to Ithamar, his sons who were left, “Take the meal offering that remains",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-outcomes-set-side-by-side": [
+  {
+   "find": "both-branches-told-first",
+   "work": "Leviticus",
+   "place": "Leviticus 26:3-17",
+   "account": "If they walk in the statutes there is rain, harvest and peace, and Yahweh lives among them. But if they do not listen there is terror, sickness and defeat.",
+   "quote": "But if you will not listen to me, and will not do all these commandments,",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-round-harder-with-a-way-out",
+   "work": "Leviticus",
+   "place": "Leviticus 26:3-13",
+   "account": "First come the good results if they keep the statutes: rain, harvest, peace, and Yahweh's presence among them.",
+   "quote": "If you walk in my statutes and keep my commandments, and do them,",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  }
+ ],
+ "history-before-rules": [
+  {
+   "find": "claim-from-past-rescue",
+   "work": "Leviticus",
+   "place": "Leviticus 25:35-38",
+   "account": "A poor brother is held up without interest. Then comes the reminder that Yahweh brought them out of Egypt to give them the land.",
+   "quote": "I am Yahweh your God, who brought you out of the land of Egypt, to give you the land of Canaan, and to be your God.",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "scholar": "That the reminder is the ground of the rule is a reader's inference; the text sets the two side by side.",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-from-past-rescue",
+   "work": "Leviticus",
+   "place": "Leviticus 19:36",
+   "account": "The rule on just weights ends with the same reminder.",
+   "quote": "I am Yahweh your God, who brought you out of the land of Egypt.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "branch-by-how-it-first-showed": [
+  {
+   "find": "check-branches-by-where-it-starts",
+   "work": "Leviticus",
+   "place": "Leviticus 13:2-44",
+   "account": "The rules open anew for a swelling or spot, for a healed boil, for a burn, for a plague on head or beard, for white spots and for baldness. In the head branch the hair to look for is yellow and thin, not white. Each time the priest pronounces clean or unclean.",
+   "quote": "When a man or woman has a plague on the head or on the beard,",
+   "source": "https://ebible.org/eng-web/LEV13.htm",
+   "checked": "opened"
+  }
+ ],
+ "does-it-before-them-then-names-the-day": [
+  {
+   "find": "installer-does-the-work-first",
+   "work": "Leviticus",
+   "place": "Leviticus 8:1-36",
+   "account": "Moses gathers the congregation, washes and clothes Aaron and his sons and anoints them. Moses offers the bull and the two rams, and takes the breast as his portion. He puts parts of the ram in their hands, waves them and burns them. They must stay at the door for seven days.",
+   "quote": "You shall not go out from the door of the Tent of Meeting for seven days, until the days of your consecration are fulfilled",
+   "source": "https://ebible.org/eng-web/LEV08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "installer-does-the-work-first",
+   "work": "Leviticus",
+   "place": "Leviticus 9:1-22",
+   "account": "On the eighth day Moses calls Aaron, his sons and the elders. He tells Aaron to draw near and offer. Aaron kills and offers for himself and the people while his sons hand him the blood and the pieces.",
+   "quote": "So Aaron came near to the altar, and killed the calf of the sin offering, which was for himself.",
+   "source": "https://ebible.org/eng-web/LEV09.htm",
+   "checked": "opened"
+  }
+ ],
+ "few-sign-for-a-fault-of-all": [
+  {
+   "find": "elders-act-for-all",
+   "work": "Leviticus",
+   "place": "Leviticus 4:13-21",
+   "account": "The whole congregation has sinned and the thing was hidden from it. When it is known, the assembly offers a bull. The elders lay their hands on its head, the anointed priest does the blood rite, and they are forgiven.",
+   "quote": "The elders of the congregation shall lay their hands on the head of the bull before Yahweh; and the bull shall be killed before Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV04.htm",
+   "checked": "opened"
+  }
+ ],
+ "servers-share-fixed-in-the-rule": [
+  {
+   "find": "handful-stands-for-all",
+   "work": "Leviticus",
+   "place": "Leviticus 2:2-3",
+   "account": "A handful of the flour and oil and all the frankincense is taken, and the priest burns it. What is left is for Aaron and his sons and is called most holy.",
+   "quote": "That which is left of the meal offering shall be Aaron’s and his sons’. It is a most holy part of the offerings of Yahweh made by fire.",
+   "source": "https://ebible.org/eng-web/LEV02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "handful-stands-for-all",
+   "work": "Leviticus",
+   "place": "Leviticus 6:14-18",
+   "account": "The priest lifts a handful with all the frankincense and burns it as the memorial portion. Aaron and his sons eat the rest without yeast, in the court of the Tent. Every male of the line may eat it.",
+   "quote": "That which is left of it Aaron and his sons shall eat. It shall be eaten without yeast in a holy place.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  }
+ ],
+ "most-guarded-thing-leaves-its-mark": [
+  {
+   "find": "holy-spreads-by-touch-too",
+   "work": "Leviticus",
+   "place": "Leviticus 6:18",
+   "account": "Of the meal offering, as a part of the offerings made by fire, it is said that whoever touches them shall be holy.",
+   "quote": "Whoever touches them shall be holy.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "scholar": "Some read it as: whoever touches them must already be holy (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "holy-spreads-by-touch-too",
+   "work": "Leviticus",
+   "place": "Leviticus 6:27",
+   "account": "What touches the flesh of the sin offering is holy. A garment sprinkled with its blood is washed in a holy place.",
+   "quote": "When there is any of its blood sprinkled on a garment, you shall wash that on which it was sprinkled in a holy place.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  }
+ ],
+ "bringer-does-all-but-the-last-step": [
+  {
+   "find": "bringer-and-priest-split",
+   "work": "Leviticus",
+   "place": "Leviticus 1:4-9",
+   "account": "The one who offers lays his hand on the bull's head, kills it, skins it, cuts it up and washes its innards and legs. Aaron's sons present and sprinkle the blood, set the fire and lay the pieces on it. The priest burns it all.",
+   "quote": "He shall kill the bull before Yahweh. Aaron’s sons, the priests, shall present the blood and sprinkle the blood around on the altar",
+   "source": "https://ebible.org/eng-web/LEV01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "bringer-and-priest-split",
+   "work": "Leviticus",
+   "place": "Leviticus 3:2",
+   "account": "In the peace offering the bringer lays his hand on the animal and kills it at the door. The priests sprinkle the blood on the altar.",
+   "quote": "He shall lay his hand on the head of his offering, and kill it at the door of the Tent of Meeting.",
+   "source": "https://ebible.org/eng-web/LEV03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "bringer-and-priest-split",
+   "work": "Leviticus",
+   "place": "Leviticus 7:29-31",
+   "account": "The one who offers a peace offering must bring the fat and the breast himself. The priest burns the fat; the breast goes to Aaron and his sons.",
+   "quote": "With his own hands he shall bring the offerings of Yahweh made by fire.",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  }
+ ],
+ "earns-nothing-on-his-own-case": [
+  {
+   "find": "no-share-in-own-case",
+   "work": "Leviticus",
+   "place": "Leviticus 6:19-23",
+   "account": "The meal offering of Aaron and his sons, half in the morning and half in the evening, is wholly burned. The rule is then made general: no priest's meal offering is eaten.",
+   "quote": "Every meal offering of a priest shall be wholly burned. It shall not be eaten.",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  }
+ ],
+ "pay-to-the-hand-or-to-the-pool": [
+  {
+   "find": "pay-doer-or-pool",
+   "work": "Leviticus",
+   "place": "Leviticus 7:7-10",
+   "account": "The priest who makes atonement with the sin or trespass offering has it. The one who offers a burnt offering has its skin, and a baked, pan or griddle meal offering is his too. Other meal offerings, mixed with oil or dry, belong to all the sons of Aaron.",
+   "quote": "Every meal offering, mixed with oil or dry, belongs to all the sons of Aaron, one as well as another.",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "pay-doer-or-pool",
+   "work": "Leviticus",
+   "place": "Leviticus 7:31-34",
+   "account": "In the peace offering the breast is for Aaron and his sons. The right thigh is for the one among them who offers the blood and the fat.",
+   "quote": "He among the sons of Aaron who offers the blood of the peace offerings, and the fat, shall have the right thigh for a portion.",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  }
+ ],
+ "late-use-cancels-the-grant": [
+  {
+   "find": "late-use-voids-the-gift",
+   "work": "Leviticus",
+   "place": "Leviticus 7:15-18",
+   "account": "Thanksgiving meat is eaten the same day. Meat of a vow or free will offering may be eaten the next day too, and what is left on the third day is burned. If any is eaten on the third day the offering is not accepted or credited to him who offers it, and the eater bears his iniquity.",
+   "quote": "If any of the meat of the sacrifice of his peace offerings is eaten on the third day, it will not be accepted, and it shall not be credited to him who offers it.",
+   "source": "https://ebible.org/eng-web/LEV07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "late-use-voids-the-gift",
+   "work": "Leviticus",
+   "place": "Leviticus 19:5-8",
+   "account": "The peace offering is eaten on the day it is offered and the next. If any is eaten on the third day it is not accepted, and the eater is cut off from his people.",
+   "quote": "If it is eaten at all on the third day, it is an abomination. It will not be accepted;",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "late-use-voids-the-gift",
+   "work": "Leviticus",
+   "place": "Leviticus 22:29-30",
+   "account": "A thanksgiving sacrifice is to be offered so that it is accepted. It is eaten the same day and none is left until morning.",
+   "quote": "It shall be eaten on the same day; you shall leave none of it until the morning.",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "taken-back-with-the-rites-of-honour": [
+  {
+   "find": "ear-thumb-toe",
+   "work": "Leviticus",
+   "place": "Leviticus 8:23-24",
+   "account": "Moses puts blood of the ram of consecration on the tip of Aaron's right ear, his right thumb and his right great toe. He does the same to Aaron's sons.",
+   "quote": "put it on the tip of Aaron’s right ear, and on the thumb of his right hand, and on the great toe of his right foot",
+   "source": "https://ebible.org/eng-web/LEV08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ear-thumb-toe",
+   "work": "Leviticus",
+   "place": "Leviticus 14:14-18",
+   "account": "The priest puts blood of the trespass offering on the right ear, thumb and big toe of the man being cleansed of leprosy. He puts oil on top of the blood, and the rest of the oil on the man's head.",
+   "quote": "on the big toe of his right foot, upon the blood of the trespass offering",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "scholar": "The likeness of the two rites is widely noted (from memory, not checked); that one is meant to echo the other is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "others-mourn-for-those-on-duty": [
+  {
+   "find": "others-mourn-for-those-on-duty",
+   "work": "Leviticus",
+   "place": "Leviticus 10:4-7",
+   "account": "Moses calls two sons of Aaron's uncle to carry the bodies out of the camp. Aaron and his other sons may not loose their hair, tear their clothes or leave the door. The whole house of Israel is to bewail the burning.",
+   "quote": "but let your brothers, the whole house of Israel, bewail the burning which Yahweh has kindled",
+   "source": "https://ebible.org/eng-web/LEV10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "others-mourn-for-those-on-duty",
+   "work": "Leviticus",
+   "place": "Leviticus 21:10-12",
+   "account": "The high priest never loosens his hair or tears his clothes. He does not go in to any dead body, even his father's or mother's, and does not leave the sanctuary.",
+   "quote": "He must not go in to any dead body, or defile himself for his father or for his mother.",
+   "source": "https://ebible.org/eng-web/LEV21.htm",
+   "checked": "opened"
+  }
+ ],
+ "small-taint-ends-at-evening": [
+  {
+   "find": "clears-by-evening",
+   "work": "Leviticus",
+   "place": "Leviticus 11:24-28",
+   "account": "One who touches a carcass is unclean until evening. One who carries it washes his clothes as well and is unclean until evening.",
+   "quote": "Whoever carries any part of their carcass shall wash his clothes, and be unclean until the evening.",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "clears-by-evening",
+   "work": "Leviticus",
+   "place": "Leviticus 11:39-40",
+   "account": "The same holds for an animal that may be eaten but has died. Touching it lasts until evening; eating or carrying it adds washing clothes.",
+   "quote": "he who touches its carcass shall be unclean until the evening",
+   "source": "https://ebible.org/eng-web/LEV11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "clears-by-evening",
+   "work": "Leviticus",
+   "place": "Leviticus 15:16-18",
+   "account": "After an emission of semen a man bathes and is unclean until evening. So is a woman who lay with him, and cloth or skin is washed.",
+   "quote": "then he shall bathe all his flesh in water, and be unclean until the evening",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  }
+ ],
+ "count-seven-after-it-stops": [
+  {
+   "find": "count-seven-after-it-stops",
+   "work": "Leviticus",
+   "place": "Leviticus 15:13-15",
+   "account": "When a man's discharge is cleansed he counts to himself seven days, washes his clothes and bathes in running water. On the eighth day he brings two birds and the priest makes atonement.",
+   "quote": "then he shall count to himself seven days for his cleansing, and wash his clothes",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "count-seven-after-it-stops",
+   "work": "Leviticus",
+   "place": "Leviticus 15:28-30",
+   "account": "A woman whose long discharge has ended counts seven days and after that is clean. On the eighth day she brings two birds to the priest.",
+   "quote": "But if she is cleansed of her discharge, then she shall count to herself seven days, and after that she shall be clean.",
+   "source": "https://ebible.org/eng-web/LEV15.htm",
+   "checked": "opened"
+  }
+ ],
+ "cleaner-is-soiled-by-cleaning": [
+  {
+   "find": "handlers-wash-before-return",
+   "work": "Leviticus",
+   "place": "Leviticus 16:26-28",
+   "account": "The man who lets the goat go washes his clothes and bathes before he comes into the camp. So does the man who burns the remains of the sin offerings outside.",
+   "quote": "He who burns them shall wash his clothes, and bathe his flesh in water, and afterward he shall come into the camp.",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "checked": "opened"
+  }
+ ],
+ "rule-for-the-doer-penalty-for-the-judge": [
+  {
+   "find": "rule-in-one-list-penalty-in-another",
+   "work": "Leviticus",
+   "place": "Leviticus 18:6-29",
+   "account": "The acts are given as you shall not. No separate penalty is set for each; one line at the end says those who do them are cut off.",
+   "quote": "You shall not uncover the nakedness of your father’s wife. It is your father’s nakedness.",
+   "source": "https://ebible.org/eng-web/LEV18.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-in-one-list-penalty-in-another",
+   "work": "Leviticus",
+   "place": "Leviticus 20:9-21",
+   "account": "Many of the same acts come again as if a man does this, each with its result: death, burning, being cut off, or dying childless.",
+   "quote": "The man who lies with his father’s wife has uncovered his father’s nakedness. Both of them shall surely be put to death.",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-law-to-its-doers",
+   "work": "Leviticus",
+   "place": "Leviticus 1:2",
+   "account": "The first offering rules are for the children of Israel, who bring the offerings.",
+   "quote": "Speak to the children of Israel, and tell them",
+   "source": "https://ebible.org/eng-web/LEV01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-law-to-its-doers",
+   "work": "Leviticus",
+   "place": "Leviticus 6:9",
+   "account": "The rules for the altar fire and for handling the offerings are for Aaron and his sons.",
+   "quote": "Command Aaron and his sons, saying, ‘This is the law of the burnt offering",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-law-to-its-doers",
+   "work": "Leviticus",
+   "place": "Leviticus 22:18",
+   "account": "The rules on sound animals are for the priests and all the people together.",
+   "quote": "Speak to Aaron, and to his sons, and to all the children of Israel",
+   "source": "https://ebible.org/eng-web/LEV22.htm",
+   "checked": "opened"
+  }
+ ],
+ "paid-before-the-sun-goes-down": [
+  {
+   "find": "wages-the-same-day",
+   "work": "Leviticus",
+   "place": "Leviticus 19:13",
+   "account": "It stands beside the ban on oppressing or robbing a neighbour. The wages of a hired servant shall not stay with you all night.",
+   "quote": "The wages of a hired servant shall not remain with you all night until the morning.",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-kinds-not-in-one-yoke": [
+  {
+   "find": "keep-kinds-apart",
+   "work": "Leviticus",
+   "place": "Leviticus 19:19",
+   "account": "You shall not cross-breed different animals, sow a field with two kinds of seed, or wear a garment of two materials.",
+   "quote": "You shall not sow your field with two kinds of seed",
+   "source": "https://ebible.org/eng-web/LEV19.htm",
+   "checked": "opened"
+  }
+ ],
+ "time-limit-by-the-kind-of-thing": [
+  {
+   "find": "window-by-kind-of-thing",
+   "work": "Leviticus",
+   "place": "Leviticus 25:29-34",
+   "account": "A house in a walled city may be redeemed within a full year; after that it is the buyer's for ever and is not released in the Jubilee. Houses in villages without walls count with the fields. The Levites may redeem theirs at any time, and their pasture land may not be sold.",
+   "quote": "If it isn’t redeemed within the space of a full year, then the house that is in the walled city shall be made sure in perpetuity to him who bought it",
+   "source": "https://ebible.org/eng-web/LEV25.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-kinds-of-promise": [
+  {
+   "find": "a-promise-with-no-way-back",
+   "work": "Leviticus",
+   "place": "Leviticus 27:28-29",
+   "account": "A thing devoted to Yahweh, man, animal or field, may not be sold or redeemed. No person devoted to destruction may be ransomed; he is put to death.",
+   "quote": "Everything that is permanently devoted is most holy to Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "clean-heap-and-unclean-heap": [
+  {
+   "find": "two-dumps-by-kind",
+   "work": "Leviticus",
+   "place": "Leviticus 4:11-12",
+   "account": "The rest of the sin offering bull is carried outside the camp to a clean place where the ashes are poured out, and burned there.",
+   "quote": "outside of the camp to a clean place where the ashes are poured out, and burn it on wood with fire",
+   "source": "https://ebible.org/eng-web/LEV04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-dumps-by-kind",
+   "work": "Leviticus",
+   "place": "Leviticus 6:11",
+   "account": "The priest carries the ashes of the burnt offering outside the camp to a clean place.",
+   "quote": "carry the ashes outside the camp to a clean place",
+   "source": "https://ebible.org/eng-web/LEV06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "two-dumps-by-kind",
+   "work": "Leviticus",
+   "place": "Leviticus 14:40-45",
+   "account": "The marked stones of a house and the scraped mortar go to an unclean place outside the city. If the house is broken down, all of it goes there.",
+   "quote": "cast them into an unclean place outside of the city",
+   "source": "https://ebible.org/eng-web/LEV14.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-stop-while-one-clears": [
+  {
+   "find": "all-rest-while-one-acts",
+   "work": "Leviticus",
+   "place": "Leviticus 16:29-33",
+   "account": "On the tenth of the seventh month the people afflict their souls and do no work, native or stranger. On that day the anointed priest makes atonement for them.",
+   "quote": "you shall afflict your souls, and shall do no kind of work, whether native-born or a stranger who lives as a foreigner among you",
+   "source": "https://ebible.org/eng-web/LEV16.htm",
+   "scholar": "To afflict one's soul is usually taken as fasting (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "all-rest-while-one-acts",
+   "work": "Leviticus",
+   "place": "Leviticus 23:27-32",
+   "account": "The calendar repeats it. Whoever does not deny himself on that day is cut off, and whoever works is destroyed from among the people.",
+   "quote": "Whoever does any kind of work in that same day, I will destroy that person from among his people.",
+   "source": "https://ebible.org/eng-web/LEV23.htm",
+   "checked": "opened"
+  }
+ ],
+ "daily-act-with-the-shape-of-the-whole": [
+  {
+   "find": "sorted-so-they-sort",
+   "work": "Leviticus",
+   "place": "Leviticus 20:24-26",
+   "account": "Yahweh has separated the people from the peoples. Therefore they make a distinction between clean and unclean animals and birds, which he has separated for them.",
+   "quote": "You shall therefore make a distinction between the clean animal and the unclean, and between the unclean fowl and the clean.",
+   "source": "https://ebible.org/eng-web/LEV20.htm",
+   "checked": "opened"
+  }
+ ],
+ "small-gift-gets-the-same-words": [
+  {
+   "find": "small-gift-same-words",
+   "work": "Leviticus",
+   "place": "Leviticus 1:3-17",
+   "account": "The burnt offering is from the herd, the flock or the birds. Each has its own steps; the bird is handled by the priest alone. Each closes by calling it an offering of a pleasant aroma to Yahweh.",
+   "quote": "It is a burnt offering, an offering made by fire, of a pleasant aroma to Yahweh.",
+   "source": "https://ebible.org/eng-web/LEV01.htm",
+   "scholar": "That the shared words mean equal worth is a reader's inference. The close for the bull (1:9) is worded a little differently.",
+   "checked": "opened"
+  }
+ ],
+ "unlike-faults-one-remedy": [
+  {
+   "find": "many-faults-one-path",
+   "work": "Leviticus",
+   "place": "Leviticus 5:1-6",
+   "account": "A silent witness, one who touched an unclean carcass, one who touched a man's uncleanness and one who swore rashly are listed. Whoever is guilty of one of these confesses and brings a lamb or goat.",
+   "quote": "It shall be, when he is guilty of one of these, he shall confess that in which he has sinned;",
+   "source": "https://ebible.org/eng-web/LEV05.htm",
+   "checked": "opened"
+  }
+ ],
+ "unclaimed-goes-by-default": [
+  {
+   "find": "unclaimed-is-sold",
+   "work": "Leviticus",
+   "place": "Leviticus 27:27",
+   "account": "The firstborn of an unclean animal is bought back at its valuation and a fifth. If it is not redeemed, it is sold at the valuation.",
+   "quote": "if it isn’t redeemed, then it shall be sold according to your valuation",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
+ "told-what-they-were-freed-for": [
+  {
+   "find": "claim-from-past-rescue",
+   "work": "Leviticus",
+   "place": "Leviticus 26:13",
+   "account": "The promises close by saying that he brought them out so that they should not be slaves, and broke the bars of their yoke.",
+   "quote": "that you should not be their slaves. I have broken the bars of your yoke, and made you walk upright.",
+   "source": "https://ebible.org/eng-web/LEV26.htm",
+   "checked": "opened"
+  }
+ ]
+}

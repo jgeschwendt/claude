@@ -113,13 +113,14 @@ const leave: Hook<'command.run'> = async ($, e, next) => {
   if (e.command === 'exit' && (await $.env.get('CLAUDE_CODE_SESSION_KIND')) === 'bg') {
     return next(e);
   }
-  const ran = await answer($, `loop:${await $.session.id()}`);
+  const id = await $.session.id();
+  const ran = await answer($, `loop:${id}`);
   if (ran?.exitCode !== OPEN || ran.stdout === (await read($, refused))) {
     return next(e);
   }
   await update($, refused, () => ran.stdout);
   return {
-    text: `${ran.stdout.trim()}\n\nNot yet: this session has errors open, listed above. Ask it to fix them or raise them to you, or type /${e.command} again: its own are then fixed in the background or raised to you, and the repo's may stay open.`,
+    text: `${ran.stdout.trim()}\n\nNot yet: this session has errors open, listed above. Ask it to fix them or raise them to you, or type /${e.command} again: they then stay open, and this brings the session back to fix them:\nclaude --resume ${id}`,
   };
 };
 

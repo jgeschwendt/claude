@@ -1,0 +1,552 @@
+{
+ "full-leaves-end-it": [
+  {
+   "find": "a-fixed-count-holds-the-grief",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:1-22",
+   "account": "The lament for the city runs to twenty-two verses. It goes from the lonely city to her own cry and stops at a faint heart.",
+   "quote": "How the city sits solitary, that was full of people!",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "scholar": "In Hebrew the first four poems are alphabetic acrostics, one letter after another (from memory, not checked); this English does not show it, only the count of verses.",
+   "checked": "opened"
+  },
+  {
+   "find": "a-fixed-count-holds-the-grief",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:1-66",
+   "account": "The middle poem has sixty-six verses, three times twenty-two. It speaks as one man and has the only long passage of hope.",
+   "quote": "I am the man who has seen affliction by the rod of his wrath.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "scholar": "In Hebrew each letter opens three verses (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "a-fixed-count-holds-the-grief",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:1-22",
+   "account": "The last poem has twenty-two verses again, most of them one short statement. It is spoken by 'we' and ends without an answer.",
+   "quote": "Remember, Yahweh, what has come on us.",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
+   "scholar": "In Hebrew the last poem keeps the count of the alphabet but not its order (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "penalty-is-the-fault": [
+  {
+   "find": "done-to-you-as-you-did",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:64-66",
+   "account": "The speaker says that Yahweh will pay back those who plotted against him. The measure is the work of their hands. They will be pursued and destroyed.",
+   "quote": "You will pay them back, Yahweh, according to the work of their hands.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "half-the-council-for-the-accused": [
+  {
+   "find": "an-advocate-takes-the-case",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:58-59",
+   "account": "The speaker, who was in the dungeon, says that the Lord has pleaded the causes of his soul and redeemed his life. He then asks him to judge his cause now.",
+   "quote": "Lord, you have pleaded the causes of my soul.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "alphabet-as-item-count": [
+  {
+   "find": "key-dropped-length-kept",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1-5",
+   "account": "Chapters 1, 2 and 4 have 22 verses, one per letter. Chapter 3 has 66, three per letter. Chapter 5 has 22 verses and no letters at all: the key is gone, the size stays. Chapters 2, 3 and 4 also run two letters, pe and ayin, in the other order from chapter 1.",
+   "take": "Layer your checks so that one can fail while another stands: a key per item, and separately a total. And before calling a sequence corrupt, ask whether the producer used another valid order; three chapters agreeing with each other is a dialect, not three mistakes.",
+   "source": "https://bible.helloao.org/api/heb_wlc/LAM/2.json",
+   "scholar": "Letter order counted directly in the Leningrad Codex text. The pe-ayin order is widely explained as an older or local alphabet order; that is a scholar's view, recalled",
+   "checked": "opened"
+  }
+ ],
+ "same-fault-same-penalty": [
+  {
+   "find": "done-to-you-as-you-did",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:21-22",
+   "account": "Jerusalem says her enemies are glad at her trouble. She asks that their wickedness come before Yahweh too. He should do to them as he did to her for her transgressions.",
+   "quote": "Do to them as you have done to me for all my transgressions.",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-hand-and-those-who-hired-it": [
+  {
+   "find": "the-loss-put-to-the-one-behind-it",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 2:1-9",
+   "account": "The Lord is said to have swallowed up the dwellings, thrown down strongholds, bent his bow, despised king and priest, and cast off his altar. He has become as an enemy. The human enemy appears only where the Lord draws back his hand before him and gives him the walls.",
+   "quote": "The Lord has become as an enemy. He has swallowed up Israel.",
+   "source": "https://ebible.org/eng-web/LAM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "guilt-stops-at-the-doer": [
+  {
+   "find": "plead-for-those-who-cannot",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 2:18-22",
+   "account": "The wall of Zion is told to let tears run and to lift up hands for the life of the young children who faint for hunger. The plea asks if women should eat their offspring. It ends with the enemy having consumed all, and no answer is given.",
+   "quote": "Look, Yahweh, and see to whom you have done thus!",
+   "source": "https://ebible.org/eng-web/LAM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-verdict-after-each-proof": [
+  {
+   "find": "the-missing-one-repeated",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:2-21",
+   "account": "The city has no one among her lovers to comfort her. The same is said in verses 9, 16, 17 and 21, by the observer and by herself. Nobody comes in the poem.",
+   "quote": "Among all her lovers she has no one to comfort her.",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  }
+ ],
+ "payment-goes-down-the-ladder": [
+  {
+   "find": "treasure-traded-for-bread",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:11",
+   "account": "All the people sigh and seek bread. They have given their pleasant things for food to refresh their soul.",
+   "quote": "They have given their pleasant things for food to refresh their soul.",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "treasure-traded-for-bread",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:3-10",
+   "account": "The nursing child thirsts and nobody breaks bread for the young. Even jackals nurse their young, but the people have become cruel. Women who had pity have boiled their own children.",
+   "quote": "The young children ask for bread, and no one breaks it for them.",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "fear-where-none-can-see": [
+  {
+   "find": "bear-it-because-it-has-an-end",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:34-36",
+   "account": "Three wrongs are named: crushing prisoners, turning away a man's right, subverting him in his cause. The Lord does not approve of them. So the advice to bear is no leave to oppress.",
+   "quote": "to subvert a man in his cause, the Lord doesn’t approve",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "disowned-aloud": [
+  {
+   "find": "reviewers-who-did-not-uncover",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:13-15",
+   "account": "The poem says it is because of the sins of the prophets and the iniquities of the priests, who shed the blood of the just. They now wander like blind men. People cry 'Unclean' to them and will not have them near.",
+   "quote": "It is because of the sins of her prophets and the iniquities of her priests",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "nothing-like-it-before": [
+  {
+   "find": "comparison-fails-so-comfort-fails",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 2:13",
+   "account": "The speaker asks what he can testify to Jerusalem and what he can compare to her, so that he may comfort her. Her breach is as big as the sea. He asks who can heal her.",
+   "quote": "What shall I compare to you, that I may comfort you, virgin daughter of Zion?",
+   "source": "https://ebible.org/eng-web/LAM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "earlier-rescue-as-ground",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:52-66",
+   "account": "Enemies cast the man into a dungeon and threw a stone on him. He called on Yahweh's name, and Yahweh came near and said not to be afraid. He now asks him to judge his cause and says that he will pay the enemies back.",
+   "quote": "You came near in the day that I called on you. You said, “Don’t be afraid.”",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "his-own-word-held-up-to-him",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:10",
+   "account": "The nations have entered Jerusalem's sanctuary. The voice says to Yahweh that these are the ones he commanded should not enter his assembly.",
+   "quote": "concerning whom you commanded that they should not enter into your assembly",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  }
+ ],
+ "seventy-went-down": [
+  {
+   "find": "then-and-now-side-by-side",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:1",
+   "account": "The city that was full of people sits solitary. She who was great among the nations is as a widow. The princess has become a slave.",
+   "quote": "She who was a princess among the provinces has become a slave!",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "then-and-now-side-by-side",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:1-8",
+   "account": "The sons of Zion, worth fine gold, are treated as clay jars. Those raised in purple embrace dunghills. The nobles, once whiter than milk, are blacker than coal and not known in the streets.",
+   "quote": "Those who were brought up in purple embrace dunghills.",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "then-and-now-side-by-side",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:2-15",
+   "account": "House and inheritance belong to strangers. Servants rule, water has to be paid for, elders have left the gate and young men their music. Dance has turned into mourning.",
+   "quote": "We must pay for water to drink. Our wood is sold to us.",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "title-is-the-measure-he-is-held-to": [
+  {
+   "find": "call-the-passers-by-to-look",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 2:15",
+   "account": "All who pass by clap their hands, hiss and wag their heads. They ask if this is the city that was called the perfection of beauty. It is the opposite of what she asked for.",
+   "quote": "Is this the city that men called ‘The perfection of beauty, the joy of the whole earth’?",
+   "source": "https://ebible.org/eng-web/LAM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "save-us-or-end-it": [
+  {
+   "find": "slow-ruin-worse-than-quick",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:6-9",
+   "account": "The iniquity of the people is called greater than the sin of Sodom, which was overthrown in a moment. Those killed with the sword are better than those killed with hunger, who pine away for lack of food.",
+   "quote": "Those who are killed with the sword are better than those who are killed with hunger",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-he-falls-all-go-home": [
+  {
+   "find": "all-under-one-man",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:20",
+   "account": "The people call the anointed of Yahweh the breath of their nostrils. They had said that they would live under his shadow among the nations. He was taken in the enemy's pits.",
+   "quote": "of whom we said, under his shadow we will live among the nations",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-can-he-really-give-you": [
+  {
+   "find": "watching-for-help-that-cannot-come",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:17-18",
+   "account": "The people say that their eyes failed looking in vain for help. They watched for a nation that could not save. Their steps are hunted and their end has come.",
+   "quote": "In our watching we have watched for a nation that could not save.",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "take-it-down-and-put-the-ground-back": [
+  {
+   "find": "pulled-down-by-the-measuring-line",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 2:8",
+   "account": "Yahweh has purposed to destroy the wall of the daughter of Zion. He has stretched out the line. He has not withdrawn his hand from destroying.",
+   "quote": "He has stretched out the line.",
+   "source": "https://ebible.org/eng-web/LAM02.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "trouble-traced-to-an-old-wrong": [
+  {
+   "find": "cost-carried-to-the-next-generation",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:7",
+   "account": "The people say that their fathers sinned and are no more. They themselves have borne the iniquities. Later in the poem they add that they have sinned too.",
+   "quote": "Our fathers sinned, and are no more. We have borne their iniquities.",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-supports-within-one-reach": [
+  {
+   "find": "every-source-of-guidance-gone",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 2:9-10",
+   "account": "The king and princes are among the nations, where the law is not. The prophets find no vision from Yahweh. The elders sit on the ground and keep silence.",
+   "quote": "Yes, her prophets find no vision from Yahweh.",
+   "source": "https://ebible.org/eng-web/LAM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "finding-put-before-those-not-involved": [
+  {
+   "find": "call-the-passers-by-to-look",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:12",
+   "account": "Jerusalem calls to all who pass by and asks if it is nothing to them. They are to see if there is any sorrow like hers. She says that Yahweh brought it on her in his anger.",
+   "quote": "Is it nothing to you, all you who pass by?",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  }
+ ],
+ "never-to-me-is-the-list": [
+  {
+   "find": "nobody-believed-it-could-fall",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:11-13",
+   "account": "Yahweh has kindled a fire in Zion that has devoured its foundations. The poem says that the kings of the earth and all the inhabitants of the world did not believe that an enemy would enter the gates of Jerusalem. It then gives the sins of prophets and priests as the cause.",
+   "quote": "The kings of the earth didn’t believe, neither did all the inhabitants of the world",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "reviewers-who-did-not-uncover": [
+  {
+   "find": "reviewers-who-did-not-uncover",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 2:14",
+   "account": "Jerusalem's prophets saw false and foolish visions for her. They did not uncover her iniquity, to reverse her captivity. They saw false revelations and causes of banishment.",
+   "quote": "They have not uncovered your iniquity, to reverse your captivity",
+   "source": "https://ebible.org/eng-web/LAM02.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-one-spoken-of-takes-the-word": [
+  {
+   "find": "the-one-spoken-of-begins-to-speak",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:1-22",
+   "account": "A voice tells of the city as a widow without comforters. At verses 9 and 11 she interrupts and asks Yahweh to look. From verse 12 she speaks herself, with one verse of the other voice at 17.",
+   "quote": "Look, Yahweh, and see, for I have become despised.",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  }
+ ],
+ "report-not-rounded-off-with-hope": [
+  {
+   "find": "hope-in-the-middle-not-the-end",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:21-66",
+   "account": "From verse 21 the man speaks of hope, waiting and mercy. By verse 42 the voice says that Yahweh has not pardoned. Tears run, enemies hunt, and he says that he is cut off. From verse 55 he tells that he called and was heard, and the poem ends asking that the enemies be paid back.",
+   "quote": "My eye runs down with streams of water, for the destruction of the daughter of my people.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "scholar": "That the middle place is meant as the centre of the book is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "hope-in-the-middle-not-the-end",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:21-22",
+   "account": "The people ask to be turned back and their days renewed. The next and last verse of the book says that they are utterly rejected.",
+   "quote": "Renew our days as of old.",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "appeal-to-the-one-he-accuses": [
+  {
+   "find": "appeal-to-the-one-who-shut-the-door",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:42-57",
+   "account": "The people say to Yahweh that he has covered himself with a cloud so that no prayer can pass through. The man says that his eye will not stop until Yahweh looks down and sees. Later he says that he called from the lowest dungeon, and that Yahweh heard and told him not to be afraid.",
+   "quote": "You have covered yourself with a cloud, so that no prayer can pass through.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "appeal-to-the-one-who-shut-the-door",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:8-19",
+   "account": "The man says that when he cries for help his prayer is shut out. Some verses later he asks to have his misery remembered.",
+   "quote": "Yes, when I cry, and call for help, he shuts out my prayer.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "scholar": "Whom verses 17 and 19 address is not named; that it is Yahweh is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "one-source-for-good-and-bad": [
+  {
+   "find": "one-source-for-good-and-ill",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:37-39",
+   "account": "The man asks who can say a thing and have it happen when the Lord does not command it. He asks whether evil and good do not both come from the mouth of the Most High. Then he asks why a man should complain about the punishment of his sins.",
+   "quote": "Doesn’t evil and good come out of the mouth of the Most High?",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "complaint-kept-with-no-comfort-added": [
+  {
+   "find": "ends-without-an-answer",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:19-22",
+   "account": "The people say that Yahweh's throne remains, ask why he forgets them, and beg to be turned back. The last verse says that he has utterly rejected them and is very angry. The book stops there.",
+   "quote": "But you have utterly rejected us. You are very angry against us.",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
+   "scholar": "The Hebrew of the last verse is debated; some render it 'unless you have utterly rejected us' (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "ends-without-an-answer",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:20-22",
+   "account": "Jerusalem asks Yahweh to look at her distress and to deal with her enemies as with her. The poem ends on her many sighs and her faint heart. He does not reply.",
+   "quote": "For my sighs are many, and my heart is faint.",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-part-conceded-before-the-request": [
+  {
+   "find": "search-yourself-before-complaining",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:39-43",
+   "account": "The man asks why a living man should complain about the punishment of his sins. He says: let us search and try our ways and turn again to Yahweh. The confession follows, and right after it the charge that Yahweh has not pardoned.",
+   "quote": "Let us search and try our ways, and turn again to Yahweh.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "words-kept-for-the-low-point": [
+  {
+   "find": "hope-recalled-on-purpose",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:17-26",
+   "account": "The man says that he forgot prosperity and that his expectation from Yahweh has perished. His soul remembers the wormwood and is bowed down. Then he says that he recalls this to his mind and therefore has hope: Yahweh's mercies do not fail and are new every morning.",
+   "quote": "This I recall to my mind; therefore I have hope.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "asks-another-to-turn-him": [
+  {
+   "find": "ask-to-be-turned",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:21-22",
+   "account": "The people ask Yahweh to turn them to himself, and they will be turned, and to renew their days. No answer is given. The next and last line says he has rejected them.",
+   "quote": "Turn us to yourself, Yahweh, and we will be turned.",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "end-of-a-penalty-is-spoken": [
+  {
+   "find": "the-penalty-is-declared-served",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 4:21-22",
+   "account": "Edom is told to rejoice, for the cup will pass to her too. The punishment of Zion's iniquity is accomplished and she will not be carried away again. Edom's sins will be uncovered.",
+   "quote": "The punishment of your iniquity is accomplished, daughter of Zion.",
+   "source": "https://ebible.org/eng-web/LAM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "it-was-my-fault-and-it-is-still-too-much": [
+  {
+   "find": "own-the-fault-and-still-complain",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 1:18-22",
+   "account": "Jerusalem says that Yahweh is righteous, for she has rebelled. In the same verse she asks all peoples to see her sorrow. She goes on to her dead, her lovers who deceived her and her glad enemies.",
+   "quote": "Yahweh is righteous, for I have rebelled against his commandment.",
+   "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "own-the-fault-and-still-complain",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:42-45",
+   "account": "The people say that they have transgressed and rebelled. At once they add that Yahweh has not pardoned. He has pursued and killed, and covered himself with a cloud against prayer.",
+   "quote": "We have transgressed and have rebelled. You have not pardoned.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "own-the-fault-and-still-complain",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:16-20",
+   "account": "The people say woe to them, for they have sinned. They still ask why Yahweh forgets them forever and forsakes them so long.",
+   "quote": "Why do you forget us forever, and forsake us for so long a time?",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
+   "checked": "opened"
+  }
+ ],
+ "asked-to-bear-it-and-told-why": [
+  {
+   "find": "bear-it-because-it-has-an-end",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:26-33",
+   "account": "The man says it is good to wait quietly and to bear the yoke in youth. He should sit alone and give his cheek to him who strikes. The reason is that the Lord will not cast off forever and does not afflict willingly.",
+   "quote": "For he does not afflict willingly, nor grieve the children of men.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ],
+ "alarm-that-only-a-look-switches-off": [
+  {
+   "find": "cry-until-seen",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:49-50",
+   "account": "The man's eye pours down without any intermission. It does so until Yahweh looks down and sees from heaven.",
+   "quote": "until Yahweh looks down, and sees from heaven",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "checked": "opened"
+  }
+ ]
+}

@@ -41,12 +41,12 @@
   </header>
   <figure class="figure fig">
     <ol class="fig-rail" style="--stations: 6">
-      <li class="fig-box"><span class="fig-when">① stop</span><code>/forget</code><span class="fig-does">ends the processes this session started, by their own pids, then says what will survive</span><span class="fig-leaves">the last words</span></li>
-      <li class="fig-box"><span class="fig-when">② forget</span><code>sandman forget</code><span class="fig-does">runs while the session is still open, once it is marked as not to be resumed; a failure stops here</span><span class="fig-leaves">▸ erasing &lt;id&gt;</span></li>
+      <li class="fig-box"><span class="fig-when">① stop</span><code>/forget</code><span class="fig-does">ends the processes this session started, by their own pids, asks about the plans under other names, then says what will survive</span><span class="fig-leaves">the last words</span></li>
+      <li class="fig-box"><span class="fig-when">② forget</span><code>sandman forget</code><span class="fig-does">runs while the session is still open; a failure stops here</span><span class="fig-leaves">▸ erasing &lt;id&gt;</span></li>
       <li class="fig-box"><span class="fig-when">③ close</span><code>--child</code><span class="fig-does">a detached child removes the background job, or interrupts the CLI</span><span class="fig-leaves">the CLI exits</span></li>
       <li class="fig-box"><span class="fig-when">④ wait</span><code>60 s</code><span class="fig-does">checks every 300 ms that the CLI is gone</span><span class="fig-leaves">still up: a notification</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">⑤ forget again</span><code>sandman forget</code><span class="fig-does">the exit wrote the transcript back, so it is erased once nothing can write it</span><span class="fig-leaves">no transcript</span></li>
-      <li class="fig-box"><span class="fig-when">⑥ the rest</span><code>~/.claude · logs</code><span class="fig-does">removes the files and log lines that are not sandman's</span><span class="fig-leaves">the id, and its errors</span></li>
+      <li class="fig-box"><span class="fig-when">⑥ the rest</span><code>~/.claude · logs</code><span class="fig-does">removes the files, pastes, plans and log lines that are not sandman's; one that will not go stops no other</span><span class="fig-leaves">what survives, below</span></li>
     </ol>
     <figcaption>One erasure. ② is in the session's own call; ③ to ⑥ belong to a child that outlives it.</figcaption>
   </figure>
@@ -55,7 +55,8 @@
 <section class="docs-section" id="erase" data-component="erase">
   <header>
     <h2 class="h2">Erase</h2>
-    <p class="docs-note">In the order it happens. Everything is found by the session id, never by what the text says.</p>
+    <p class="docs-note">In the order it happens. Files and lines are found by the session id, and a paste by the hash
+      that those lines give it; never by what the text says.</p>
   </header>
   <div class="table-wrap">
   <table data-table>
@@ -70,25 +71,40 @@
         <code>&lt;id&gt;</code> directory in <code>dev-mods</code>, <code>file-history</code>, <code>session-env</code>,
         <code>tasks</code> and <code>uploads</code>; its directories under the CLI's temporary
         <code>claude-&lt;uid&gt;</code></td><td>removed whole</td></tr>
+      <tr><td>beside those</td><td>everything in <code>~/.claude/plans</code>, at any depth, whose name holds the id, as
+        Claude Code names a plan ⁅since 2.1.335⁆; and the transcripts of the session that Claude Code set aside,
+        <code>&lt;id&gt;.orphaned-*</code> and <code>&lt;id&gt;.jsonl.superseded-*</code> in a project's folder</td>
+        <td>removed whole, never through a link</td></tr>
       <tr><td>last, one erasure at a time</td><td>its lines in <code>~/.claude/history.jsonl</code> and in every day of
-        the <a href="/plugins/subether/#log">tool log</a></td><td>under a lock on <code>~/.claude</code>, waited for
-        60 s at most, the file is written beside itself without them, then renamed over</td></tr>
+        the <a href="/plugins/subether/#log">tool log</a>; before the history's, the large pastes, in
+        <code>~/.claude/paste-cache</code>, that no other session's line there names</td><td>under a lock on
+        <code>~/.claude</code>, waited for 60 s at most, the file is written beside itself without them, then renamed
+        over; a paste that will not go, or whose hash has an unknown form, keeps the history lines, which alone name
+        it</td></tr>
     </tbody>
   </table>
   </div>
   <ul class="stack claims" role="list">
     <li><strong>the ledger goes first</strong> — the archiving that every exit triggers finds no start mark for the
       session, so it archives nothing.</li>
+    <li><strong>a plan under another name is the owner's to judge</strong> — before ②, <code>session.ts --plans</code>
+      lists the files that the session and its subagents created in <code>~/.claude/plans</code> under names without its
+      id, and the agent deletes those he picks. A path in a transcript is only compared with what the folder holds, so
+      nothing outside it is ever offered.</li>
+    <li><strong>what survives in <code>~/.claude</code>, and can quote what was erased, a secret included</strong> — a
+      large paste that another session pasted too, and a plan that the owner chose to keep, or that the session wrote
+      other than by creating it with Write.</li>
+    <li><strong>what survives in nociceptor, and can quote it too</strong> — every error the session logged, raised or
+      resolved, whoever owns it, a damaged copy too: its <code>source</code>, <code>input</code> and <code>why</code>,
+      up to 4,096 bytes each, and what the session wrote of it: its cause once resolved, its reason once raised. A
+      resolved one stays for a year at least. One left open under its id stays so, and the
+      <a href="/plugins/subether/#notice">notice</a> counts it, with no resume to offer.</li>
     <li><strong>what survives in sandman</strong> — text already merged into another memory, which cannot be unpicked,
-      and a deferred intention, which stays without its link to the session.</li>
-    <li><strong>its id</strong> — in <code>settled/</code> under subether's state folder, error open or not, where it
-      keeps <a href="/plugins/subether/#settle">settle</a> from resuming the session. It is written first, with the word
-      <code>erased</code>, unless settle resumed the session before and so has it; it goes 90 days after it was written,
-      or later.</li>
-    <li><strong>what survives of its errors</strong> — each error in nociceptor, with the id as its owner. Settle raises
-      one still open to the person, with the reason that the session was erased, or was resumed before. One raised
-      already keeps the reason it was given, which can hold up to 500 characters of the session's last words, from when
-      settle resumed it.</li>
+      and a deferred intention, which stays without its link to the session. The git history of <code>~/.sandman</code>
+      stays too, pushed to its private GitHub repository about every 15 minutes: what the session left there before the
+      erasure, a memory, a knowledge page or a ledger line, can be read in it still.</li>
+    <li><strong>what survives in agent-tap</strong> — in <code>~/.local/state/agent-tap/events.jsonl</code>, the first
+      200 characters of each prompt, message, report and error.</li>
     <li><strong>what survives elsewhere</strong> — another session's history or tool-log line that mentions this one, the text on screen or in
       the terminal's scrollback, and whatever the session wrote or sent outside its own record.</li>
   </ul>
@@ -98,13 +114,15 @@
   <header>
     <h2 class="h2">Limits</h2>
     <p class="docs-note">The refusals and their exit codes are <a href="/skills/end/#refusals">/end's</a>: an unsafe
-      identity, or a mark or a first forget that fails, closes nothing.</p>
+      identity or a failed first forget closes nothing.</p>
   </header>
   <ul class="stack claims" role="list">
     <li><strong>only a failure is heard</strong> — no session is left to report ③ to ⑥, so one that does not finish is a
-      macOS notification naming <code>sandman forget &lt;id&gt;</code> to run; a finished one says nothing.</li>
+      macOS notification naming what is left to do: <code>sandman forget &lt;id&gt;</code> to run, the files and lines to
+      delete. A finished one says nothing, and neither does a child that is itself killed.</li>
     <li><strong>a CLI that will not exit</strong> — past 60 s the child stops without ⑤ and ⑥, since the live session would
-      only write its record again. <code>sandman forget &lt;id&gt;</code> by hand, once it is gone, covers ⑤ alone.</li>
+      only write its record again. <code>sandman forget &lt;id&gt;</code> by hand, once it is gone, covers ⑤ alone;
+      the notification names the rest.</li>
     <li><strong>the temporary directory</strong> — where the CLI puts it when <code>CLAUDE_CODE_TMPDIR</code> is set was
       read from its strings, not seen ⁅unverified 2026-11-19⁆.</li>
   </ul>

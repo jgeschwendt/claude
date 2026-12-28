@@ -94,7 +94,7 @@
   </ul>
   <h3 class="h3">Mods</h3>
   <ul class="stack" role="list">
-    <li><a class="link" href="plugins/subether/"><strong>subether</strong></a> — recall, guards, agent brief, hold on open errors, settle, gauge and tool log</li>
+    <li><a class="link" href="plugins/subether/"><strong>subether</strong></a> — recall, guards, agent brief, hold on open errors, notice of those left, gauge and tool log</li>
   </ul>
 </section>
 
@@ -157,7 +157,7 @@
   <p><code class="code">subether</code> seeds a session's first prompt with <code class="code">sandman recall</code>,
     which also marks its start, and shows that and the agent's later pulls in a pane; guards Bash and
     <code class="code">*.yml</code> writes by the house rules and appends them to each new agent's brief; logs
-    every tool call and typed prompt; keeps the gauge row and five-hour window clock; holds a session that has an error open in nociceptor; resumes one that ended with errors open to fix them; and hands each ending
+    every tool call and typed prompt; keeps the gauge row and five-hour window clock; holds a session that has an error open in nociceptor; tells the person of those that ended sessions left open; and hands each ending
     session to <code class="code">sandman take</code>. The shift band is planned. The repo is the local marketplace <code class="code">jgeschwendt</code>
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.claude-plugin/marketplace.json">.claude-plugin/marketplace.json</a>),
     listing <code class="code">subether</code>.</p>
@@ -172,8 +172,8 @@
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/test.ts">scripts/test.ts</a>):
     every step at once — the chart data against the source, kanōn's ids and links, every page listed
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/charts.ts">scripts/charts.ts</a>),
-    fmt check, oxlint, tsc at the root, in the mod and in show, the unit tests, those of ab, gigawalk, line-walk,
-    settle and show under 100 % coverage, subether's <code class="code">claude plugin validate</code> and
+    fmt check, oxlint, tsc at the root, in the mod and in show, the unit tests, those of ab, gigawalk, kanōn,
+    line-walk and show under 100 % coverage, subether's <code class="code">claude plugin validate</code> and
     <code class="code">claude plugin test</code> — printing a step's output only when it fails. The mod's tsc
     needs the types the engine writes when a session loads the mod, so a checkout no session has loaded
     skips it and says so.</p>

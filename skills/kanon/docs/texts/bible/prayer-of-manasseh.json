@@ -1,0 +1,80 @@
+{
+ "three-kinds-of-acquittal": [
+  {
+   "find": "no-penalty-stored-up",
+   "work": "Prayer of Manasseh",
+   "place": "Prayer of Manasseh 1:13-14",
+   "account": "The speaker asks to be forgiven and not destroyed with his iniquities. He asks God not to be angry with him forever by reserving evil for him, and not to condemn him to the lower parts of the earth. He says that God will save him, though he is unworthy. The prayer does not tell what follows.",
+   "quote": "Don’t be angry with me forever, by reserving evil for me.",
+   "source": "https://ebible.org/eng-web/MAN01.htm",
+   "checked": "opened"
+  }
+ ],
+ "shape-of-a-petition": [
+  {
+   "find": "power-then-mercy-then-guilt-then-plea",
+   "work": "Prayer of Manasseh",
+   "place": "Prayer of Manasseh 1:1-15",
+   "account": "The speaker calls on God who made heaven and earth and whose anger none can bear. At verse 6 he turns to God's unmeasurable mercy. He confesses in verses 9 and 10, bows the knee of his heart and asks for forgiveness, and ends with a promise to praise God all his life.",
+   "quote": "Now therefore I bow the knee of my heart, asking you for grace.",
+   "source": "https://ebible.org/eng-web/MAN01.htm",
+   "scholar": "Only the title names Manasseh; the prayer itself does not tell who speaks or what happens after.",
+   "checked": "opened"
+  }
+ ],
+ "tried-on-those-least-fit-for-it": [
+  {
+   "find": "worst-case-shows-the-rule-holds",
+   "work": "Prayer of Manasseh",
+   "place": "Prayer of Manasseh 1:13-14",
+   "account": "The speaker says that the Lord is the God of those who repent. In him God will show all his goodness, for he will save him though he is unworthy.",
+   "quote": "In me you will show all your goodness, for you will save me, even though I am unworthy",
+   "source": "https://ebible.org/eng-web/MAN01.htm",
+   "checked": "opened"
+  }
+ ],
+ "promises-back-what-he-asks-for": [
+  {
+   "find": "promises-what-he-will-do-after",
+   "work": "Prayer of Manasseh",
+   "place": "Prayer of Manasseh 1:15",
+   "account": "After asking to be forgiven, the speaker says that he will then praise God forever, all the days of his life, as the army of heaven does. The prayer ends there.",
+   "quote": "Then I will praise you forever all the days of my life",
+   "source": "https://ebible.org/eng-web/MAN01.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-marker-for-lines-that-count": [
+  {
+   "find": "said-twice-to-mark-the-weight",
+   "work": "Prayer of Manasseh",
+   "place": "Prayer of Manasseh 1:9-13",
+   "account": "The speaker says twice that his transgressions are multiplied and twice that he has sinned. When he asks, he says \"forgive me\" twice.",
+   "quote": "but, I humbly ask you, forgive me, O Lord, forgive me, and please don’t destroy me with my iniquities.",
+   "source": "https://ebible.org/eng-web/MAN01.htm",
+   "checked": "opened"
+  }
+ ],
+ "purpose-settles-who-is-admitted": [
+  {
+   "find": "repair-is-for-those-who-broke-it",
+   "work": "Prayer of Manasseh",
+   "place": "Prayer of Manasseh 1:7-8",
+   "account": "The speaker says that God promised repentance and forgiveness to those who have sinned. He did not appoint it for the just, for Abraham, Isaac and Jacob, who did not sin against him. He appointed it for the speaker, a sinner.",
+   "quote": "have not appointed repentance to the just, to Abraham, Isaac, and Jacob, which have not sinned against you, but you have appointed repentance to me, a sinner.",
+   "source": "https://ebible.org/eng-web/MAN01.htm",
+   "checked": "opened"
+  }
+ ],
+ "asks-on-no-merit-of-their-own": [
+  {
+   "find": "asks-on-no-merit-of-their-own",
+   "work": "Prayer of Manasseh",
+   "place": "Prayer of Manasseh 1:9-14",
+   "account": "The speaker says that he is not worthy to look up at heaven. He asks to be forgiven. God will save him, he says, though he is unworthy, according to his great mercy.",
+   "quote": "for you will save me, even though I am unworthy, according to your great mercy.",
+   "source": "https://ebible.org/eng-web/MAN01.htm",
+   "checked": "opened"
+  }
+ ]
+}

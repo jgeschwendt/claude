@@ -126,16 +126,8 @@ summary .work { display: block; }
     <p class="docs-note">And how far to trust it.</p>
   </header>
   <ul class="stack claims" role="list">
-    <li><strong>read whole</strong> — the <a class="link" href="?work=Divine%20Comedy">Divine Comedy</a>, the
-      <a class="link" href="?work=Iliad">Iliad</a>, the <a class="link" href="?work=Odyssey">Odyssey</a>, the
-      <a class="link" href="?work=Aeneid">Aeneid</a>, the five books of Moses (<a class="link" href="?work=Genesis">Genesis</a>, <a class="link" href="?work=Exodus">Exodus</a>,
-      <a class="link" href="?work=Leviticus">Leviticus</a>, <a class="link" href="?work=Numbers">Numbers</a>,
-      <a class="link" href="?work=Deuteronomy">Deuteronomy</a>), the
-      <a class="link" href="?work=Rule%20of%20Benedict">Rule of Benedict</a>, the
-      <a class="link" href="?work=Analects">Analects</a>, the <a class="link" href="?work=Tao%20Te%20Ching">Tao Te
-      Ching</a> and <a class="link" href="?work=The%20Art%20of%20War">The Art of War</a>. The others were searched for
-      their likely places, so there is more in them than stands here: searching the Comedy had found 21 passages,
-      reading it found over 1,100.</li>
+    <li><strong>read whole</strong> — <span class="whole"></span>. The others were searched for their likely places, so there is
+      more in them than stands here: searching the Comedy had found 21 passages, reading it found over 1,100.</li>
     <li><strong>read twice</strong> — one reading of each of these but the Comedy missed about a fifth of what a second
       reader then found in it; the Comedy had one reading, so more is in it still.</li>
     <li><strong>nothing found is left out</strong> — a weak or common structure stays, ranked low. Two with one mechanism are one
@@ -158,7 +150,7 @@ summary .work { display: block; }
 </main>
 <script type="module">
 // The page is a function of its address: ?q= and ?work= say what is drawn, #id what is opened and scrolled to. What a
-// question, a family or a structure holds is drawn when it opens, and sources.json is fetched for the first that needs it.
+// question, a family or a structure holds is drawn when it opens, and a file of texts/ is fetched for the first that needs it.
 const form = document.querySelector('.finder');
 const status = form.querySelector('output');
 const list = document.querySelector('#entries');
@@ -168,23 +160,37 @@ const load = async (name) => {
   if (!response.ok) throw new Error(`${name} did not load: ${response.status} ${response.statusText}`);
   return response.json();
 };
-const { families, questions, structures } = await load('kanon.json').catch((error) => {
+const { families, questions, structures, texts } = await load('kanon.json').catch((error) => {
   status.textContent = error.message;
   throw error;
 });
-let sourcesAsked;
-/** every structure's sources by its id, each with the text a search reads */
-const loadSources = () =>
-  (sourcesAsked ??= load('sources.json').then((sources) => {
-    for (const source of Object.values(sources).flat()) {
-      const { account, author, place, quote, work } = source;
-      source.text = fold([work, author, place, account, quote].join(' '));
-    }
-    return sources;
-  }).catch((error) => {
-    sourcesAsked = undefined;
-    throw error;
-  }));
+const filesAsked = new Map();
+/** one file's sources by their structure's id, each with the text a search reads */
+const loadFile = (file) => {
+  if (!filesAsked.has(file)) {
+    filesAsked.set(file, load(`texts/${file}.json`).then((sources) => {
+      for (const source of Object.values(sources).flat()) {
+        const { account, author, place, quote, work } = source;
+        source.text = fold([work, author, place, account, quote].join(' '));
+      }
+      return sources;
+    }).catch((error) => {
+      filesAsked.delete(file);
+      throw error;
+    }));
+  }
+  return filesAsked.get(file);
+};
+const filesOf = Map.groupBy(texts, ({ work }) => work);
+/** what gives a structure's sources in these works, in its own order of works; a work with no file of its own is in searched.json */
+const loadSources = async (asked) => {
+  const files = new Set(asked.flatMap((work) => filesOf.get(work)?.map(({ file }) => file) ?? ['searched']));
+  const held = await Promise.all([...files].map(loadFile));
+  return ({ id, works }) =>
+    held.flatMap((sources) => sources[id] ?? [])
+      .filter(({ work }) => asked.includes(work))
+      .toSorted((one, other) => works.indexOf(one.work) - works.indexOf(other.work));
+};
 
 /** an element; append() makes each string a text node, never HTML */
 const el = (tag, attributes, ...children) => {
@@ -219,7 +225,7 @@ const finder = (words) => {
 const byId = new Map(structures.flatMap((structure) => [structure.id, ...(structure.was ?? [])].map((id) => [id, structure])));
 const familyOf = new Map(families.map((family) => [family.id, family]));
 const questionOf = new Map(questions.map((question) => [question.id, question]));
-const texts = new Map(structures.map(({ id, mechanism, name }) => [id, fold(`${name} ${mechanism}`)]));
+const said = new Map(structures.map(({ id, mechanism, name }) => [id, fold(`${name} ${mechanism}`)]));
 const rank = (one, other) => other.strength - one.strength || one.name.localeCompare(other.name);
 const inFamily = Map.groupBy(
   structures.toSorted(rank).flatMap((structure) => [structure.family, ...(structure.alsoIn ?? [])].map((id) => ({ id, structure }))),
@@ -282,12 +288,12 @@ const drawSource = (source) => {
       ...(take ? [el('p', { class: 'aside' }, el('b', {}, 'Here: '), take)] : []),
       ...(scholar ? [el('p', { class: 'aside' }, el('b', {}, 'On the source: '), scholar)] : [])));
 };
-const drawSources = async (holder, { id, sources: count }) => {
+const drawSources = async (holder, structure) => {
   try {
-    const { [id]: own } = await loadSources();
+    const own = (await loadSources(structure.works))(structure);
     const also = own.flatMap((source) => source.also ?? []);
     holder.replaceChildren(
-      el('h6', {}, `Sources · ${count}`),
+      el('h6', {}, `Sources · ${own.length}`),
       el('ul', { role: 'list' }, ...own.map(drawSource)),
       ...(also.length > 0
         ? [el('details', { class: 'elsewhere' },
@@ -354,11 +360,11 @@ const byPlace = (one, other) => compare(placed(one), placed(other));
 /** the structures that have every word in their name and mechanism, or in those and one source; `hits` are the sources
     that were needed, or in a work all of its own */
 const search = async (words, work) => {
-  const sources = await loadSources();
+  const sourcesOf = await loadSources(work === '' ? [...new Set(structures.flatMap(({ works }) => works))] : [work]);
   const has = finder(words);
   return structures.flatMap((structure) => {
-    const own = sources[structure.id].filter((source) => work === '' || source.work === work);
-    const text = texts.get(structure.id);
+    const own = sourcesOf(structure);
+    const text = said.get(structure.id);
     const isOwn = has(text);
     const hits = isOwn ? (work === '' ? [] : own) : own.filter((source) => has(text, source.text));
     const places = [...new Set(hits.map(({ place }) => place))].toSorted(byPlace);
@@ -425,6 +431,9 @@ const go = async () => {
   target?.querySelector('summary')?.focus({ preventScroll: true });
 };
 
+document.querySelector('.whole').append(
+  ...[...new Set(texts.filter(({ whole }) => whole).map(({ work }) => work))].flatMap((work, at) =>
+    [...(at > 0 ? [', '] : []), el('a', { class: 'link', href: `?${new URLSearchParams({ work })}` }, work)]));
 form.work.append(
   ...[...Map.groupBy(structures.flatMap(({ works }) => works), (work) => work)]
     .toSorted(([one], [other]) => compare(one, other))

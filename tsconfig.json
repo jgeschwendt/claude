@@ -9,12 +9,5 @@
     "types": ["bun"]
   },
   "exclude": ["node_modules", "skills/show"],
-  "include": [
-    ".mise/tasks",
-    "oxfmt.config.ts",
-    "oxlint.config.ts",
-    "plugins/subether/settle",
-    "scripts",
-    "skills"
-  ]
+  "include": [".mise/tasks", "oxfmt.config.ts", "oxlint.config.ts", "scripts", "skills"]
 }

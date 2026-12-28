@@ -1,0 +1,428 @@
+{
+ "rule-woven-in-the-towel": [
+  {
+   "find": "set-me-as-a-seal",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:6-7",
+   "account": "Set me as a seal on your heart and on your arm, for love is strong as death. Many waters can’t quench it, and wealth offered for it is scorned.",
+   "quote": "Set me as a seal on your heart, as a seal on your arm; for love is strong as death.",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "end-by-repeating-the-start": [
+  {
+   "find": "do-not-stir-love-until-it-will",
+   "work": "Song of Songs",
+   "place": "Song of Songs 2:7; 3:5; 8:4",
+   "account": "Three times the woman puts the daughters of Jerusalem under oath, twice by the deer of the field, not to stir up love until it wants to wake. The same words return each time after the lovers come together, and then a new scene begins with a voice or a figure from afar.",
+   "take": "Close each part with the same fixed sentence, so that a reader who is lost knows that one part is over and another starts.",
+   "quote": "that you not stir up, nor awaken love, until it so desires.",
+   "source": "https://ebible.org/eng-web/SNG02.htm",
+   "scholar": "That the refrain marks the ends of sections is the reading of many commentators; the text has no headings.",
+   "checked": "opened"
+  }
+ ],
+ "stamp-it-out-while-single": [
+  {
+   "find": "catch-the-little-foxes-in-blossom-time",
+   "work": "Song of Songs",
+   "place": "Song of Songs 2:15",
+   "account": "Catch for us the foxes, the little foxes that plunder the vineyards; for our vineyards are in blossom.",
+   "quote": "Catch for us the foxes, the little foxes that plunder the vineyards; for our vineyards are in blossom.",
+   "source": "https://ebible.org/eng-web/SNG02.htm",
+   "checked": "opened"
+  }
+ ],
+ "sponsor-takes-the-boast": [
+  {
+   "find": "let-another-say-it",
+   "work": "Song of Songs",
+   "place": "Song of Songs 6:9",
+   "account": "The lover says that the queens and the concubines saw her, and they praised her.",
+   "quote": "The queens and the concubines saw her, and they praised her.",
+   "source": "https://ebible.org/eng-web/SNG06.htm",
+   "checked": "opened"
+  }
+ ],
+ "sky-sign-starts-the-task": [
+  {
+   "find": "signs-that-it-is-time",
+   "work": "Song of Songs",
+   "place": "Song of Songs 2:10-13",
+   "account": "He says: rise up, come away, for the winter is past. He lists flowers, singing, the turtledove, figs and vines, and repeats: arise, come away.",
+   "quote": "For behold, the winter is past. The rain is over and gone.",
+   "source": "https://ebible.org/eng-web/SNG02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "signs-that-it-is-time",
+   "work": "Song of Songs",
+   "place": "Song of Songs 6:11",
+   "account": "The speaker went down to see whether the vine budded and the pomegranates were in flower.",
+   "quote": "I went down into the nut tree grove, to see the green plants of the valley, to see whether the vine budded, and the pomegranates were in flower.",
+   "source": "https://ebible.org/eng-web/SNG06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "signs-that-it-is-time",
+   "work": "Song of Songs",
+   "place": "Song of Songs 7:12",
+   "account": "She says: let’s go early and see whether the vine has budded. There I will give you my love.",
+   "quote": "Let’s see whether the vine has budded, its blossom is open, and the pomegranates are in flower.",
+   "source": "https://ebible.org/eng-web/SNG07.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "praise-taken-up-and-handed-back",
+   "work": "Song of Songs",
+   "place": "Song of Songs 2:1-3",
+   "account": "She says: I am a rose of Sharon, a lily of the valleys. He says: as a lily among thorns, so is my love. She says: as the apple tree among the trees of the wood, so is my beloved.",
+   "quote": "As a lily among thorns, so is my love among the daughters.",
+   "source": "https://ebible.org/eng-web/SNG02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "praise-taken-up-and-handed-back",
+   "work": "Song of Songs",
+   "place": "Song of Songs 1:15-16",
+   "account": "He says: behold, you are beautiful, my love. She says: behold, you are beautiful, my beloved.",
+   "quote": "Behold, you are beautiful, my beloved, yes, pleasant; and our couch is verdant.",
+   "source": "https://ebible.org/eng-web/SNG01.htm",
+   "checked": "opened"
+  }
+ ],
+ "arriving-is-not-being-let-in": [
+  {
+   "find": "locked-garden-opened-from-inside",
+   "work": "Song of Songs",
+   "place": "Song of Songs 4:12-5:1",
+   "account": "He calls her a locked garden, a sealed fountain. The answer calls the winds to blow on ‘my garden’ and says: let my beloved come into his garden. He says: I have come into my garden.",
+   "quote": "My sister, my bride, is a locked up garden; a locked up spring, a sealed fountain.",
+   "source": "https://ebible.org/eng-web/SNG04.htm",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "heading-with-who-when-and-where": [
+  {
+   "find": "voices-with-no-narrator",
+   "work": "Song of Songs",
+   "place": "Song of Songs 1:2-7",
+   "account": "It opens in the middle of a wish, with no scene set. She speaks to him, a group answers, she turns to the daughters of Jerusalem, then to him again. In this translation the words ‘Friends’ and ‘Beloved’ mark some of the changes.",
+   "quote": "Take me away with you. Let’s hurry. The king has brought me into his rooms.",
+   "source": "https://ebible.org/eng-web/SNG01.htm",
+   "scholar": "The speaker labels are the translators’ (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "voices-with-no-narrator",
+   "work": "Song of Songs",
+   "place": "Song of Songs 5:1",
+   "account": "He says he has come into his garden and eaten and drunk. Then others say: eat, friends, drink. In this translation the word ‘Friends’ marks the change.",
+   "quote": "Eat, friends! Drink, yes, drink abundantly, beloved.",
+   "source": "https://ebible.org/eng-web/SNG05.htm",
+   "checked": "opened"
+  }
+ ],
+ "terms-restated-after-breach": [
+  {
+   "find": "the-same-praise-said-again-later",
+   "work": "Song of Songs",
+   "place": "Song of Songs 6:4-7",
+   "account": "He says again that her hair is like goats from Gilead, her teeth like washed ewes with twins, her temples like pomegranate. These lines stood at 4:1-3, before she sought him and was beaten.",
+   "quote": "Your teeth are like a flock of ewes, which have come up from the washing, of which every one has twins; not one is bereaved among them.",
+   "source": "https://ebible.org/eng-web/SNG06.htm",
+   "checked": "opened"
+  }
+ ],
+ "porter-who-is-always-there": [
+  {
+   "find": "opened-when-he-had-gone",
+   "work": "Song of Songs",
+   "place": "Song of Songs 5:2-6",
+   "account": "He knocks, wet with dew. She says she has taken off her robe and washed her feet. She rises to open, but he has left. She looks for him and does not find him.",
+   "quote": "I have taken off my robe. Indeed, must I put it on? I have washed my feet. Indeed, must I soil them?",
+   "source": "https://ebible.org/eng-web/SNG05.htm",
+   "checked": "opened"
+  }
+ ],
+ "keep-it-from-coming-too-soon": [
+  {
+   "find": "not-until-it-so-desires",
+   "work": "Song of Songs",
+   "place": "Song of Songs 2:7",
+   "account": "She adjures the daughters of Jerusalem, by the roes and hinds, not to stir up or awaken love until it so desires. She has just said that he embraces her.",
+   "quote": "I adjure you, daughters of Jerusalem, by the roes, or by the hinds of the field, that you not stir up, nor awaken love, until it so desires.",
+   "source": "https://ebible.org/eng-web/SNG02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "not-until-it-so-desires",
+   "work": "Song of Songs",
+   "place": "Song of Songs 3:5",
+   "account": "The same oath follows when she has found him and brought him into her mother’s house.",
+   "quote": "I adjure you, daughters of Jerusalem, by the roes, or by the hinds of the field, that you not stir up nor awaken love, until it so desires.",
+   "source": "https://ebible.org/eng-web/SNG03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "not-until-it-so-desires",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:4",
+   "account": "It comes a third time, shorter, without the roes and hinds.",
+   "quote": "I adjure you, daughters of Jerusalem, that you not stir up, nor awaken love, until it so desires.",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-probe-at-intervals": [
+  {
+   "find": "same-search-twice-two-endings",
+   "work": "Song of Songs",
+   "place": "Song of Songs 3:1-4",
+   "account": "On her bed at night she seeks him, then goes through the streets. The watchmen find her and she asks them. She has scarcely passed them when she finds him, and does not let him go.",
+   "quote": "The watchmen who go about the city found me; “Have you seen him whom my soul loves?”",
+   "source": "https://ebible.org/eng-web/SNG03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "same-search-twice-two-endings",
+   "work": "Song of Songs",
+   "place": "Song of Songs 5:6-8",
+   "account": "She looks and calls, and he does not answer. The watchmen find her, beat her, bruise her and take her cloak. She asks the daughters of Jerusalem to tell him if they find him.",
+   "quote": "The watchmen who go about the city found me. They beat me. They bruised me. The keepers of the walls took my cloak away from me.",
+   "source": "https://ebible.org/eng-web/SNG05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "whose-is-whose-said-three-ways",
+   "work": "Song of Songs",
+   "place": "Song of Songs 2:16",
+   "account": "My beloved is mine, and I am his. He browses among the lilies.",
+   "quote": "My beloved is mine, and I am his. He browses among the lilies.",
+   "source": "https://ebible.org/eng-web/SNG02.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "whose-is-whose-said-three-ways",
+   "work": "Song of Songs",
+   "place": "Song of Songs 6:3",
+   "account": "I am my beloved’s, and my beloved is mine. The lilies follow again.",
+   "quote": "I am my beloved’s, and my beloved is mine. He browses among the lilies.",
+   "source": "https://ebible.org/eng-web/SNG06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "whose-is-whose-said-three-ways",
+   "work": "Song of Songs",
+   "place": "Song of Songs 7:10",
+   "account": "I am my beloved’s. His desire is toward me.",
+   "quote": "I am my beloved’s. His desire is toward me.",
+   "source": "https://ebible.org/eng-web/SNG07.htm",
+   "checked": "opened"
+  }
+ ],
+ "work-in-order-worker-worn-out": [
+  {
+   "find": "kept-theirs-not-mine",
+   "work": "Song of Songs",
+   "place": "Song of Songs 1:5-6",
+   "account": "She tells the daughters not to stare. Her brothers were angry and made her keeper of the vineyards; she has not kept her own.",
+   "quote": "They made me keeper of the vineyards. I haven’t kept my own vineyard.",
+   "source": "https://ebible.org/eng-web/SNG01.htm",
+   "checked": "opened"
+  }
+ ],
+ "moving-ring-round-one-person": [
+  {
+   "find": "guard-on-the-wedding-road",
+   "work": "Song of Songs",
+   "place": "Song of Songs 3:7-8",
+   "account": "Sixty of Israel’s mighty men are round Solomon’s carriage. All are expert in war, each with a sword on his thigh, because of fear in the night.",
+   "quote": "They all handle the sword, and are expert in war. Every man has his sword on his thigh, because of fear in the night.",
+   "source": "https://ebible.org/eng-web/SNG03.htm",
+   "checked": "opened"
+  }
+ ],
+ "way-to-find-it-not-its-place": [
+  {
+   "find": "follow-the-tracks",
+   "work": "Song of Songs",
+   "place": "Song of Songs 1:7-8",
+   "account": "She asks where he rests his flock at noon. The answer: if you don’t know, follow the tracks of the sheep and graze your goats beside the shepherds’ tents.",
+   "quote": "If you don’t know, most beautiful among women, follow the tracks of the sheep. Graze your young goats beside the shepherds’ tents.",
+   "source": "https://ebible.org/eng-web/SNG01.htm",
+   "checked": "opened"
+  }
+ ],
+ "price-it-by-what-it-outweighs": [
+  {
+   "find": "buy-it-never-sell-it",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:7",
+   "account": "Of love: if a man gave all the wealth of his house for it, he would be scorned.",
+   "quote": "If a man would give all the wealth of his house for love, he would be utterly scorned.",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-is-seen-first-and-its-cause-after": [
+  {
+   "find": "who-is-this-coming",
+   "work": "Song of Songs",
+   "place": "Song of Songs 3:6-7",
+   "account": "Who is this who comes up from the wilderness like pillars of smoke? Then: it is Solomon’s carriage, with sixty mighty men around it.",
+   "quote": "Who is this who comes up from the wilderness like pillars of smoke, perfumed with myrrh and frankincense, with all spices of the merchant?",
+   "source": "https://ebible.org/eng-web/SNG03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "who-is-this-coming",
+   "work": "Song of Songs",
+   "place": "Song of Songs 6:10",
+   "account": "Who is she who looks out as the morning, awesome as an army with banners?",
+   "quote": "Who is she who looks out as the morning, beautiful as the moon, clear as the sun, and awesome as an army with banners?",
+   "source": "https://ebible.org/eng-web/SNG06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "who-is-this-coming",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:5",
+   "account": "Who is this who comes up from the wilderness, leaning on her beloved?",
+   "quote": "Who is this who comes up from the wilderness, leaning on her beloved?",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened"
+  }
+ ],
+ "gone-over-in-one-direction-and-rated-last": [
+  {
+   "find": "part-by-part-in-one-direction",
+   "work": "Song of Songs",
+   "place": "Song of Songs 4:1-7",
+   "account": "He goes from her eyes and hair down to teeth, lips, neck and breasts, and closes: you are all beautiful, there is no spot in you.",
+   "quote": "You are all beautiful, my love. There is no spot in you.",
+   "source": "https://ebible.org/eng-web/SNG04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "part-by-part-in-one-direction",
+   "work": "Song of Songs",
+   "place": "Song of Songs 5:10-16",
+   "account": "She goes from his head and hair down to his legs, then his mouth, and closes: he is altogether lovely.",
+   "quote": "His mouth is sweetness; yes, he is altogether lovely. This is my beloved, and this is my friend, daughters of Jerusalem.",
+   "source": "https://ebible.org/eng-web/SNG05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "part-by-part-in-one-direction",
+   "work": "Song of Songs",
+   "place": "Song of Songs 7:1-6",
+   "account": "This time the list starts at the feet and goes up to the hair.",
+   "quote": "How beautiful are your feet in sandals, prince’s daughter! Your rounded thighs are like jewels, the work of the hands of a skillful workman.",
+   "source": "https://ebible.org/eng-web/SNG07.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-set-against-the-count-of-the-rest": [
+  {
+   "find": "one-against-the-count",
+   "work": "Song of Songs",
+   "place": "Song of Songs 6:8-9",
+   "account": "Sixty queens, eighty concubines, virgins without number. My dove, my perfect one, is unique.",
+   "quote": "There are sixty queens, eighty concubines, and virgins without number.",
+   "source": "https://ebible.org/eng-web/SNG06.htm",
+   "checked": "opened"
+  }
+ ],
+ "asleep-with-one-listener-on": [
+  {
+   "find": "asleep-but-listening-for-one-voice",
+   "work": "Song of Songs",
+   "place": "Song of Songs 5:2-6",
+   "account": "She says she was asleep but her heart was awake. She knows the voice of her beloved, who knocks and asks her to open. She speaks of her robe and her washed feet, then rises and opens, and he has gone.",
+   "quote": "I was asleep, but my heart was awake. It is the voice of my beloved who knocks:",
+   "source": "https://ebible.org/eng-web/SNG05.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-makes-him-different-they-ask": [
+  {
+   "find": "what-makes-him-different-they-ask",
+   "work": "Song of Songs",
+   "place": "Song of Songs 5:8-6:1",
+   "account": "She adjures the daughters to tell him she is faint with love. They ask twice, how is your beloved better than another? She describes him from head to foot. They ask where he has gone, ‘that we may seek him with you’.",
+   "quote": "How is your beloved better than another beloved, that you do so adjure us?",
+   "source": "https://ebible.org/eng-web/SNG05.htm",
+   "checked": "opened"
+  }
+ ],
+ "the-lease-and-my-own": [
+  {
+   "find": "the-lease-and-my-own",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:11-12",
+   "account": "Solomon leased his vineyard to keepers, each to bring a thousand shekels for its fruit. The speaker says: my own vineyard is before me; the thousand are for you, Solomon, two hundred for those who tend it. Who speaks is not said.",
+   "quote": "My own vineyard is before me. The thousand are for you, Solomon, two hundred for those who tend its fruit.",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-only-you-held-that-role": [
+  {
+   "find": "if-only-you-held-that-role",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:1-2",
+   "account": "Oh that you were like my brother: if I found you outside I would kiss you and no one would despise me. I would bring you into my mother’s house.",
+   "quote": "If I found you outside, I would kiss you; yes, and no one would despise me.",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened"
+  }
+ ],
+ "they-plan-for-her-and-she-answers": [
+  {
+   "find": "they-plan-for-her-and-she-answers",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:8-10",
+   "account": "We have a little sister; what shall we do for her when she is spoken for? If she is a wall we will build a turret of silver; if a door, enclose her with cedar. The answer: I am a wall, and my breasts like towers.",
+   "quote": "If she is a wall, we will build on her a turret of silver. If she is a door, we will enclose her with boards of cedar.",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened"
+  }
+ ],
+ "why-do-you-want-to-look": [
+  {
+   "find": "why-do-you-want-to-look",
+   "work": "Song of Songs",
+   "place": "Song of Songs 6:13",
+   "account": "The call goes out four times: return, that we may gaze at you. The answer, which this edition marks as the lover's, asks why they desire to gaze at the Shulammite, as at the dance of Mahanaim. No reply to the question is given.",
+   "quote": "Why do you desire to gaze at the Shulammite, as at the dance of Mahanaim?",
+   "source": "https://ebible.org/eng-web/SNG06.htm",
+   "checked": "opened"
+  }
+ ],
+ "ends-by-handing-the-reader-a-question": [
+  {
+   "find": "ends-on-a-call",
+   "work": "Song of Songs",
+   "place": "Song of Songs 8:13-14",
+   "account": "He asks to hear her voice. She says: come away, my beloved, be like a gazelle on the mountains of spices. Nothing follows.",
+   "quote": "Come away, my beloved! Be like a gazelle or a young stag on the mountains of spices!",
+   "source": "https://ebible.org/eng-web/SNG08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "ends-on-a-call",
+   "work": "Song of Songs",
+   "place": "Song of Songs 2:17",
+   "account": "Earlier the same likeness closed a scene: turn, my beloved, and be like a roe on the mountains of Bether.",
+   "quote": "Until the day is cool, and the shadows flee away, turn, my beloved, and be like a roe or a young deer on the mountains of Bether.",
+   "source": "https://ebible.org/eng-web/SNG02.htm",
+   "checked": "opened"
+  }
+ ]
+}

@@ -1,0 +1,695 @@
+{
+ "word-for-word-message": [
+  {
+   "find": "letters-set-in-whole",
+   "work": "Ezra",
+   "place": "Ezra 4:11-22",
+   "account": "The accusation to Artaxerxes and his answer are both given as copies, with addresses and greeting.",
+   "quote": "This is the copy of the letter that they sent",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "scholar": "The text notes the letter was written and delivered in the Syrian language (4:7).",
+   "checked": "opened"
+  },
+  {
+   "find": "letters-set-in-whole",
+   "work": "Ezra",
+   "place": "Ezra 5:6-17",
+   "account": "Tattenai's report to Darius is given in full, with the elders' answer quoted inside it.",
+   "quote": "The copy of the letter that Tattenai, the governor beyond the River, and Shetharbozenai, and his companions the Apharsachites who were beyond the River, sent to Darius the king follows.",
+   "source": "https://ebible.org/eng-web/EZR05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "letters-set-in-whole",
+   "work": "Ezra",
+   "place": "Ezra 7:11-26",
+   "account": "The letter Artaxerxes gives to Ezra is copied whole, and Ezra's own thanks follow straight after it.",
+   "quote": "Now this is the copy of the letter that King Artaxerxes gave to Ezra the priest",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "checked": "opened"
+  }
+ ],
+ "nothing-added-nothing-taken": [
+  {
+   "find": "clause-against-altering-the-order",
+   "work": "Ezra",
+   "place": "Ezra 6:11-12",
+   "account": "Darius decrees that whoever alters the message shall have a beam pulled from his house and be fastened on it, and his house made a dunghill. He calls on God to overthrow any king or people who reaches out to alter it.",
+   "quote": "whoever alters this message, let a beam be pulled out from his house, and let him be lifted up and fastened on it",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "checked": "opened"
+  }
+ ],
+ "work-goes-on-while-archives-are-searched": [
+  {
+   "find": "work-goes-on-while-archives-are-searched",
+   "work": "Ezra",
+   "place": "Ezra 5:3-6:12, against 4:21-24",
+   "account": "A governor asks who allowed the building, and takes down names. The builders cite a decree by the old king. He does not stop them; he writes to the top, reports fairly, and asks that the archive be searched. The scroll is found in another city, and it settles the matter in full.",
+   "quote": "they didn’t make them cease until the matter should come to Darius",
+   "source": "https://ebible.org/eng-web/EZR05.htm",
+   "checked": "opened",
+   "also": [
+    "1 Esdras 6:20-34, the same story in a second version"
+   ]
+  }
+ ],
+ "weighed-out-weighed-in": [
+  {
+   "find": "weighed-out-weighed-in",
+   "work": "Ezra",
+   "place": "Ezra 8:24-34",
+   "account": "Ezra sets apart twelve chief priests and weighs out gold, silver and vessels to them for a long and dangerous road. They are to keep it until they weigh it again before the chiefs in Jerusalem. On the fourth day there it is weighed into other hands, four named men, and all the weight is written down.",
+   "quote": "Everything was counted and weighed; and all the weight was written at that time.",
+   "source": "https://ebible.org/eng-web/EZR08.htm",
+   "checked": "opened",
+   "also": [
+    "2 Corinthians 8:18-23, gifts carried by men the giving churches chose, so nobody can blame Paul"
+   ]
+  },
+  {
+   "find": "spoils-returned-by-count",
+   "work": "Ezra",
+   "place": "Ezra 1:7-11",
+   "account": "Cyrus brings out the temple vessels Nebuchadnezzar had put in the house of his gods. Mithredath the treasurer counts them out to Sheshbazzar, prince of Judah. The text gives numbers by kind and a total of five thousand four hundred, and Sheshbazzar brings them all up to Jerusalem.",
+   "quote": "brought out by the hand of Mithredath the treasurer, and counted them out to Sheshbazzar the prince of Judah",
+   "source": "https://ebible.org/eng-web/EZR01.htm",
+   "scholar": "The kinds listed add up to 2,499, not 5,400; the text does not explain it.",
+   "checked": "opened"
+  },
+  {
+   "find": "spoils-returned-by-count",
+   "work": "Ezra",
+   "place": "Ezra 5:14-15",
+   "account": "The elders of the Jews tell the governor how Cyrus took the vessels out of the temple of Babylon and delivered them to Sheshbazzar, whom he had made governor. He was told to put them in the temple in Jerusalem and let the house be built in its place.",
+   "quote": "they were delivered to one whose name was Sheshbazzar, whom he had made governor",
+   "source": "https://ebible.org/eng-web/EZR05.htm",
+   "scholar": "Told a second time, years on, as part of the elders' defence. No count is given here; the count is in Ezra 1:9-11.",
+   "checked": "opened"
+  }
+ ],
+ "ask-back-to-the-first-who-saw": [
+  {
+   "find": "complaint-in-many-names",
+   "work": "Ezra",
+   "place": "Ezra 4:8-11",
+   "account": "Rehum the chancellor and Shimshai the scribe write a letter against Jerusalem to Artaxerxes. Before the copy of the letter the text gives as senders these two, their companions, nine named peoples and the rest of the nations settled in Samaria and beyond the River. The letter itself opens as from the king’s servants, the people beyond the River.",
+   "quote": "Then Rehum the chancellor, Shimshai the scribe, and the rest of their companions",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "scholar": "Whether those peoples agreed to the letter, and whether the king saw their names, is not said.",
+   "checked": "opened"
+  }
+ ],
+ "one-phrase-for-one-slot": [
+  {
+   "find": "good-hand-formula",
+   "work": "Ezra",
+   "place": "Ezra 7:6-9",
+   "account": "The king grants Ezra all his request, by God's hand on him. He then reaches Jerusalem on the first of the fifth month, by the good hand of his God on him.",
+   "quote": "according to the good hand of his God on him",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "scholar": "Again in 7:28, 8:18 and 8:31.",
+   "checked": "opened"
+  }
+ ],
+ "the-drop-that-carries-over": [
+  {
+   "find": "filed-by-topic-not-date",
+   "work": "Ezra",
+   "place": "Ezra 4:5-24",
+   "account": "The text says the builders were hindered from Cyrus until Darius. It then tells of an accusation under Ahasuerus and letters under Artaxerxes about the city and its walls. It ends with the work on God's house stopped until the second year of Darius.",
+   "quote": "It stopped until the second year of the reign of Darius king of Persia.",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "scholar": "The detour shows from the text's own order of kings: Cyrus, Darius, Artaxerxes (6:14), with Artaxerxes 'after these things' (7:1). Where Ahasuerus falls is from memory, not checked. The text itself does not say that it leaves the time line.",
+   "checked": "opened"
+  }
+ ],
+ "minority-opinion-kept-for-overturning": [
+  {
+   "find": "dissenters-kept-by-name",
+   "work": "Ezra",
+   "place": "Ezra 10:15-16",
+   "account": "Only Jonathan and Jahzeiah stand up against this, helped by Meshullam and Shabbethai the Levite. The rest of the returned exiles go ahead.",
+   "quote": "Only Jonathan the son of Asahel and Jahzeiah the son of Tikvah stood up against this",
+   "source": "https://ebible.org/eng-web/EZR10.htm",
+   "scholar": "Whether they opposed the measure or the delay is not said, and readers differ (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "authority-cited-not-argued": [
+  {
+   "find": "commissions-delivered-to-local-power",
+   "work": "Ezra",
+   "place": "Ezra 8:36",
+   "account": "After the offerings, those who came deliver the king's commissions to his local governors and the governors beyond the River. These then support the people and God's house.",
+   "quote": "They delivered the king’s commissions to the king’s local governors and to the governors beyond the River.",
+   "source": "https://ebible.org/eng-web/EZR08.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-carriers-that-fail-apart": [
+  {
+   "find": "decree-cried-and-written",
+   "work": "Ezra",
+   "place": "Ezra 1:1-4",
+   "account": "In his first year Cyrus makes a proclamation through all his kingdom and also puts it in writing. It says Yahweh has charged him to build a house in Jerusalem, lets any of the people go up to build it, and tells the neighbours of those who are left to help with silver, gold, goods and animals.",
+   "quote": "he made a proclamation throughout all his kingdom, and put it also in writing",
+   "source": "https://ebible.org/eng-web/EZR01.htm",
+   "scholar": "When the work is challenged years later, the search turns up a written decree of Cyrus (Ezra 6:1-5); its wording differs from the one given here.",
+   "checked": "opened"
+  }
+ ],
+ "last-penalty-out-of-private-hands": [
+  {
+   "find": "accuser-carries-out-the-order",
+   "work": "Ezra",
+   "place": "Ezra 4:17-24",
+   "account": "The king's reply is addressed to Rehum, Shimshai and their companions, the writers of the letter. When it is read to them they go in haste to Jerusalem and make the Jews cease by force of arms. Work on God's house stops.",
+   "quote": "they went in haste to Jerusalem to the Jews, and made them to cease by force of arms",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "checked": "opened"
+  }
+ ],
+ "line-for-each-who-had-a-hand": [
+  {
+   "find": "finish-credited-to-every-authority",
+   "work": "Ezra",
+   "place": "Ezra 6:14-15",
+   "account": "The elders build and finish the house through the prophesying of Haggai and Zechariah, by the commandment of God and the decree of Cyrus, Darius and Artaxerxes. The day is then given.",
+   "quote": "They built and finished it, according to the commandment of the God of Israel, and according to the decree of Cyrus, Darius, and Artaxerxes king of Persia.",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "scholar": "Artaxerxes is named though the house is finished under Darius and his reign is told afterwards (7:1).",
+   "checked": "opened"
+  }
+ ],
+ "one-step-in-then-one-law": [
+  {
+   "find": "joined-by-leaving",
+   "work": "Ezra",
+   "place": "Ezra 6:19-22",
+   "account": "The returned exiles keep the Passover, killed by priests and Levites who are all pure. The children of Israel who had returned eat it, with all who had separated themselves from the filthiness of the nations to seek Yahweh. They keep the feast seven days with joy.",
+   "quote": "all who had separated themselves to them from the filthiness of the nations of the land to seek Yahweh",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "scholar": "Whether these are foreigners or Israelites who had stayed in the land is not said.",
+   "checked": "opened"
+  }
+ ],
+ "stages-dated-on-one-clock": [
+  {
+   "find": "finish-line-with-date-and-days",
+   "work": "Ezra",
+   "place": "Ezra 6:14-15",
+   "account": "The house is finished on the third day of Adar in the sixth year of Darius, by God's command and the decree of three kings.",
+   "quote": "This house was finished on the third day of the month Adar",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-register-by-several-keys": [
+  {
+   "find": "roll-by-kin-place-and-task",
+   "work": "Ezra",
+   "place": "Ezra 2:1-67",
+   "account": "The returners are listed with numbers: lay families, men of named towns, priests, Levites, singers, gatekeepers, temple servants and the children of Solomon's servants. Then come those who cannot show their descent. The whole assembly is given as 42,360, besides servants, singers, horses, mules, camels and donkeys.",
+   "quote": "The whole assembly together was forty-two thousand three hundred sixty",
+   "source": "https://ebible.org/eng-web/EZR02.htm",
+   "checked": "opened"
+  }
+ ],
+ "count-that-can-be-added-up": [
+  {
+   "find": "total-that-does-not-match",
+   "work": "Ezra",
+   "place": "Ezra 2:3-64",
+   "account": "The text gives a number for each group, then says the whole assembly together was 42,360. It gives no reason for any difference.",
+   "quote": "The whole assembly together was forty-two thousand three hundred sixty",
+   "source": "https://ebible.org/eng-web/EZR02.htm",
+   "scholar": "The groups add up to 29,818 by our count. That the rest were women, children or other tribes is a guess the text does not make.",
+   "checked": "opened"
+  }
+ ],
+ "elders-first": [
+  {
+   "find": "swear-the-willing-before-the-wide-call",
+   "work": "Ezra",
+   "place": "Ezra 10:5-8",
+   "account": "Ezra rises and makes the chiefs of the priests, the Levites and all Israel swear to do according to this word. After that a proclamation calls all the returned exiles to Jerusalem within three days. By the counsel of the princes and elders, whoever stays away loses his goods and his place in the assembly.",
+   "quote": "made the chiefs of the priests, the Levites, and all Israel to swear that they would do according to this word",
+   "source": "https://ebible.org/eng-web/EZR10.htm",
+   "scholar": "'All Israel' here can only be those already gathered (10:1); that is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "teach-before-you-spend": [
+  {
+   "find": "judges-who-know-and-teach",
+   "work": "Ezra",
+   "place": "Ezra 7:25-26",
+   "account": "The king tells Ezra to appoint magistrates and judges for all the people beyond the River who know the laws of his God, and to teach him who does not know them. Whoever will not do the law of God and of the king is to be judged: death, banishment, confiscation or prison.",
+   "quote": "who all know the laws of your God; and teach him who doesn’t know them",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "scholar": "The text reports the grant; it does not show Ezra appointing them. 'Who all know the laws' can be read of the judges or of the people they judge.",
+   "checked": "opened"
+  }
+ ],
+ "each-gives-by-what-he-has": [
+  {
+   "find": "gifts-by-means-into-one-treasury",
+   "work": "Ezra",
+   "place": "Ezra 2:68-69",
+   "account": "On coming to the site, some heads of households offer willingly to set God's house up in its place. They give by ability into the treasury of the work: gold, silver and a hundred priests' garments.",
+   "quote": "They gave according to their ability into the treasury of the work",
+   "source": "https://ebible.org/eng-web/EZR02.htm",
+   "checked": "opened"
+  }
+ ],
+ "servers-kept-off-the-common-roll": [
+  {
+   "find": "servants-of-the-house-untaxed",
+   "work": "Ezra",
+   "place": "Ezra 7:24",
+   "account": "The king tells his treasurers that no tribute, custom or toll may be laid on priests, Levites, singers, gatekeepers, temple servants or labourers of the house.",
+   "quote": "it shall not be lawful to impose tribute, custom, or toll on any of the priests, Levites, singers, gatekeepers, temple servants, or laborers of this house of God",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-the-post-needs-before-the-names": [
+  {
+   "find": "oversight-by-standing-order-of-men",
+   "work": "Ezra",
+   "place": "Ezra 3:8-9",
+   "account": "In the second month of the second year Zerubbabel, Jeshua and all who had come out of the captivity begin the work and appoint Levites from twenty years old and upward to oversee it. Jeshua, Kadmiel, their sons and the sons of Henadad stand together over the workmen.",
+   "quote": "appointed the Levites, from twenty years old and upward, to have the oversight of the work of Yahweh’s house",
+   "source": "https://ebible.org/eng-web/EZR03.htm",
+   "checked": "opened"
+  }
+ ],
+ "thing-with-its-list-of-holders": [
+  {
+   "find": "envoy-opened-by-pedigree",
+   "work": "Ezra",
+   "place": "Ezra 7:1-6",
+   "account": "Ezra is named with his fathers, back through Zadok, Phinehas and Eleazar to Aaron the chief priest. Then the text says he is a skilled scribe in the law of Moses, and that the king granted all his request.",
+   "quote": "the son of Eleazar, the son of Aaron the chief priest",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "checked": "opened"
+  }
+ ],
+ "grant-the-rebuke-make-an-offer": [
+  {
+   "find": "defence-that-owns-the-old-fault",
+   "work": "Ezra",
+   "place": "Ezra 5:11-16",
+   "account": "The elders say a great king of Israel built the house, and that their fathers provoked God and it was destroyed. They name the first year of Cyrus, his decree, the vessels and Sheshbazzar, and say the work is still not completed.",
+   "quote": "But after our fathers had provoked the God of heaven to wrath, he gave them into the hand of Nebuchadnezzar",
+   "source": "https://ebible.org/eng-web/EZR05.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-second-summons": [
+  {
+   "find": "summons-with-deadline-and-forfeit",
+   "work": "Ezra",
+   "place": "Ezra 10:7-9",
+   "account": "A proclamation calls all the returned exiles to Jerusalem within three days, or lose their possessions and be separated from the assembly. All the men of Judah and Benjamin come and sit trembling in the open place, because of the matter and the great rain.",
+   "quote": "whoever didn’t come within three days, according to the counsel of the princes and the elders, all his possessions should be forfeited",
+   "source": "https://ebible.org/eng-web/EZR10.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-power-its-own-offering": [
+  {
+   "find": "supply-chain-under-a-grant",
+   "work": "Ezra",
+   "place": "Ezra 3:7",
+   "account": "The people give money to masons and carpenters, and food, drink and oil to the people of Sidon and Tyre, who are to bring cedar from Lebanon by sea to Joppa. This is done under the grant they had from Cyrus.",
+   "quote": "according to the grant that they had from Cyrus King of Persia",
+   "source": "https://ebible.org/eng-web/EZR03.htm",
+   "checked": "opened"
+  }
+ ],
+ "equipped-by-those-who-stay": [
+  {
+   "find": "stayers-equip-goers",
+   "work": "Ezra",
+   "place": "Ezra 1:3-6",
+   "account": "Cyrus lets whoever wishes go up and tells the men of each place to help with silver, gold, goods and animals, besides the free will offering. The heads of households, priests and Levites whose spirit God has stirred rise to go. All those around them strengthen their hands with vessels, goods and animals.",
+   "quote": "All those who were around them strengthened their hands with vessels of silver, with gold, with goods, with animals, and with precious things",
+   "source": "https://ebible.org/eng-web/EZR01.htm",
+   "checked": "opened"
+  }
+ ],
+ "offer-of-help-refused-by-naming-the-mandate": [
+  {
+   "find": "offer-of-help-refused-on-mandate",
+   "work": "Ezra",
+   "place": "Ezra 4:1-5",
+   "account": "The adversaries of Judah and Benjamin ask to build too, saying they seek the same God and have sacrificed to him since Esar Haddon. Zerubbabel, Jeshua and the heads answer that they themselves will build, as Cyrus commanded. The people of the land then weaken the builders' hands and hire counselors against them.",
+   "quote": "You have nothing to do with us in building a house to our God; but we ourselves together will build to Yahweh",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "scholar": "The narrator names them adversaries at once; whether the offer was honest is not discussed. That 'the people of the land' who then trouble the builders are the same men is how it reads, but it is not said.",
+   "checked": "opened"
+  }
+ ],
+ "fixed-uses-free-rest-and-capped-credit": [
+  {
+   "find": "commission-with-caps-and-free-remainder",
+   "work": "Ezra",
+   "place": "Ezra 7:14-24",
+   "account": "Artaxerxes sends Ezra to inquire about Judah by the law of his God and to carry silver and gold. He must buy animals and offerings, and may do what seems good with the rest. The treasurers beyond the River must give what he requires, up to set amounts of silver, wheat, wine and oil, and salt without limit; temple staff may not be taxed.",
+   "quote": "up to one hundred talents of silver, and to one hundred cors of wheat, and to one hundred baths of wine, and to one hundred baths of oil, and salt without prescribing how much",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "checked": "opened"
+  }
+ ],
+ "boast-that-bars-the-request": [
+  {
+   "find": "claim-that-closes-off-help",
+   "work": "Ezra",
+   "place": "Ezra 8:21-23",
+   "account": "Ezra calls a fast at the river to ask for a safe way. He says he was ashamed to ask the king for soldiers, because they had told the king that God's hand is on all who seek him. They fast, and God grants the request.",
+   "quote": "For I was ashamed to ask of the king a band of soldiers and horsemen to help us against the enemy on the way",
+   "source": "https://ebible.org/eng-web/EZR08.htm",
+   "scholar": "Ezra 8:31 says they were kept from enemies and bandits by the way. Nehemiah, by contrast, travels with captains and horsemen of the king (Nehemiah 2:9).",
+   "checked": "opened"
+  }
+ ],
+ "leader-mourns-until-another-names-the-cure": [
+  {
+   "find": "leader-mourns-until-others-propose",
+   "work": "Ezra",
+   "place": "Ezra 9:1-10:5",
+   "account": "The princes tell Ezra that the people have married among the peoples of the lands and that leaders were first in it. He tears his garment, sits confounded until evening and prays. A great assembly weeps with him, and Shecaniah proposes a covenant to put the wives away and says the matter belongs to Ezra. Ezra rises and makes them swear.",
+   "quote": "Arise, for the matter belongs to you and we are with you. Be courageous, and do it.",
+   "source": "https://ebible.org/eng-web/EZR10.htm",
+   "scholar": "That Ezra waits on purpose is a reader's inference. Shecaniah says the plan is 'according to the counsel of my lord' (10:3), so Ezra may have had a part in it. The remedy sends away wives and their children, who do not speak in the text.",
+   "checked": "opened"
+  }
+ ],
+ "funder-says-what-he-wants-in-return": [
+  {
+   "find": "funder-asks-for-a-return-in-kind",
+   "work": "Ezra",
+   "place": "Ezra 6:9-10",
+   "account": "Darius orders animals, wheat, salt, wine and oil to be given day by day, so that the priests may offer sacrifices and pray for the life of the king and his sons.",
+   "quote": "that they may offer sacrifices of pleasant aroma to the God of heaven, and pray for the life of the king and of his sons",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "funder-asks-for-a-return-in-kind",
+   "work": "Ezra",
+   "place": "Ezra 7:23",
+   "account": "Artaxerxes orders that what God commands be done exactly for his house, and asks why there should be wrath against the realm of the king and his sons.",
+   "quote": "for why should there be wrath against the realm of the king and his sons?",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "checked": "opened"
+  }
+ ],
+ "joy-and-grief-in-one-loud-sound": [
+  {
+   "find": "two-verdicts-one-noise",
+   "work": "Ezra",
+   "place": "Ezra 3:12-13",
+   "account": "Old priests, Levites and heads of households who had seen the first house weep loudly when this foundation is laid, while many shout for joy. The people cannot tell the shout of joy from the weeping, and the noise is heard far off.",
+   "quote": "the people could not discern the noise of the shout of joy from the noise of the weeping of the people",
+   "source": "https://ebible.org/eng-web/EZR03.htm",
+   "scholar": "Why the old men weep is not said; that the new house is smaller is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "accuser-says-where-to-look": [
+  {
+   "find": "accuser-points-to-your-own-archive",
+   "work": "Ezra",
+   "place": "Ezra 4:8-22",
+   "account": "Rehum and Shimshai write to Artaxerxes that the Jews are rebuilding a rebellious city, that tribute will stop, and that he should search the book of his fathers' records. The king has a search made and it is found that the city had risen against kings. He orders the work stopped.",
+   "quote": "that search may be made in the book of the records of your fathers",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "scholar": "The letter does not mention Cyrus's decree. That the leaving out is deliberate is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "finding-with-their-answer-and-one-open-check": [
+  {
+   "find": "report-carries-the-answer",
+   "work": "Ezra",
+   "place": "Ezra 5:7-17",
+   "account": "Tattenai tells Darius that the house is being built with great stones and goes on well. He quotes the elders' account: the first house, its fall, the decree of Cyrus and the vessels. He asks that the treasure house at Babylon be searched for the decree and that the king send his pleasure.",
+   "quote": "let a search be made in the king’s treasure house, which is there at Babylon, whether it is so that a decree was made by Cyrus the king",
+   "source": "https://ebible.org/eng-web/EZR05.htm",
+   "checked": "opened"
+  }
+ ],
+ "found-in-a-place-nobody-named": [
+  {
+   "find": "found-in-another-archive",
+   "work": "Ezra",
+   "place": "Ezra 6:1-5",
+   "account": "Darius orders a search, and the archives in Babylon are searched. A scroll is found at Achmetha, in the palace in Media. It records Cyrus's decree: the size of the house, the cost to be paid from the king's house, and the vessels to be returned.",
+   "quote": "A scroll was found at Achmetha, in the palace that is in the province of Media",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "scholar": "The text says Babylon was searched and the scroll found in Media; it does not tell how the search got there. The scroll has measurements and payment that the proclamation in Ezra 1:2-4 lacks.",
+   "checked": "opened"
+  }
+ ],
+ "crowd-settles-the-rule-and-a-panel-the-cases": [
+  {
+   "find": "crowd-moves-cases-to-appointed-sittings",
+   "work": "Ezra",
+   "place": "Ezra 10:10-17",
+   "account": "Ezra tells the assembly to separate from foreign wives. They answer aloud that they must, but the people are many, it is raining, and it is not a work of one or two days. They ask that men come at appointed times with the elders and judges of their city. Named heads of households sit from the first day of the tenth month and finish by the first day of the first month.",
+   "quote": "let all those who are in our cities who have married foreign women come at appointed times, and with them the elders of every city and its judges",
+   "source": "https://ebible.org/eng-web/EZR10.htm",
+   "checked": "opened"
+  }
+ ],
+ "inspected-by-the-rules-they-live-by": [
+  {
+   "find": "inspect-a-place-by-its-own-law",
+   "work": "Ezra",
+   "place": "Ezra 7:14",
+   "account": "The king and his seven counselors send Ezra to inquire concerning Judah and Jerusalem, according to the law of his God which is in his hand.",
+   "quote": "to inquire concerning Judah and Jerusalem, according to the law of your God which is in your hand",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "scholar": "In 7:26 the law of the king stands beside it.",
+   "checked": "opened"
+  }
+ ],
+ "let-off-lightly-so-next-time-counts-more": [
+  {
+   "find": "mild-penalty-raises-the-next",
+   "work": "Ezra",
+   "place": "Ezra 9:13-14",
+   "account": "Ezra says God has punished them less than their iniquities deserve and left a remnant. He asks whether, if they break the commandments again, God would not be angry until there was no remnant.",
+   "quote": "since you, our God, have punished us less than our iniquities deserve, and have given us such a remnant",
+   "source": "https://ebible.org/eng-web/EZR09.htm",
+   "checked": "opened"
+  }
+ ],
+ "unproven-claim-held-open": [
+  {
+   "find": "unproven-claim-held-open",
+   "work": "Ezra",
+   "place": "Ezra 2:59-63",
+   "account": "Some who come up cannot show their fathers' houses. Three priestly families look for their place among the registered and are not found, so they are removed from the priesthood. The governor says they must not eat of the most holy things until a priest stands up to serve with Urim and Thummim.",
+   "quote": "they should not eat of the most holy things until a priest stood up to serve with Urim and with Thummim",
+   "source": "https://ebible.org/eng-web/EZR02.htm",
+   "scholar": "The text never says such a priest came. Meremoth 'the son of Uriah, the son of Hakkoz' works on the wall in Nehemiah 3:4 and a Meremoth son of Uriah the priest receives the silver in Ezra 8:33; whether that is the barred Hakkoz family is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "one-list-two-copies-drift": [
+  {
+   "find": "one-list-two-copies-drift",
+   "work": "Ezra",
+   "place": "Ezra 2:1-70",
+   "account": "The list of returners gives the children of Arah as 775, Adin as 454 and Azgad as 1,222, with a total of 42,360.",
+   "quote": "The children of Arah, seven hundred seventy-five.",
+   "source": "https://ebible.org/eng-web/EZR02.htm",
+   "scholar": "Which copy is older is debated (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "offenders-listed-by-office": [
+  {
+   "find": "offenders-listed-by-office",
+   "work": "Ezra",
+   "place": "Ezra 10:18-44",
+   "account": "The text lists the men found with foreign wives, beginning with the sons of Jeshua the son of Jozadak and his brothers. These give their hand to put their wives away and offer a ram for their guilt. The list ends by saying some of the wives had borne children.",
+   "quote": "They gave their hand that they would put away their wives; and being guilty, they offered a ram of the flock for their guilt.",
+   "source": "https://ebible.org/eng-web/EZR10.htm",
+   "scholar": "The list stops at the children and does not say what became of them. This chapter does not call Jeshua high priest; that his line held the office is seen from Nehemiah 12:10 and 3:1.",
+   "checked": "opened"
+  }
+ ],
+ "narrator-changes-from-he-to-i": [
+  {
+   "find": "narrator-changes-from-he-to-i",
+   "work": "Ezra",
+   "place": "Ezra 7:27-8:1",
+   "account": "The narrator has spoken of Ezra as 'he' and copied the king's letter. With no introduction Ezra then speaks as 'I', blessing God for the king's favour and listing those who went up with him.",
+   "quote": "I gathered together chief men out of Israel to go up with me",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "scholar": "In Ezra 10:1 the account is again about Ezra as 'he'.",
+   "checked": "opened"
+  }
+ ],
+ "permit-with-size-and-payer": [
+  {
+   "find": "permit-with-size-and-payer",
+   "work": "Ezra",
+   "place": "Ezra 6:3-5",
+   "account": "The scroll says the house is to be built where sacrifices are offered, sixty cubits high and sixty wide, with three courses of great stones and one of new timber. The expenses come from the king's house, and the vessels are to go back.",
+   "quote": "with three courses of great stones and a course of new timber. Let the expenses be given out of the king’s house.",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "checked": "opened"
+  }
+ ],
+ "rebuilt-for-all-who-once-belonged": [
+  {
+   "find": "count-for-the-absent-whole",
+   "work": "Ezra",
+   "place": "Ezra 6:16-17",
+   "account": "At the dedication the returned exiles offer bulls, rams and lambs. For a sin offering for all Israel they offer twelve male goats, by the number of the tribes.",
+   "quote": "for a sin offering for all Israel, twelve male goats, according to the number of the tribes of Israel",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "scholar": "That only part of the tribes had returned is a reader's inference from the lists of Judah, Benjamin and Levi.",
+   "checked": "opened"
+  },
+  {
+   "find": "count-for-the-absent-whole",
+   "work": "Ezra",
+   "place": "Ezra 8:35",
+   "account": "Those who came with Ezra offer twelve bulls for all Israel and twelve male goats for a sin offering, with rams and lambs.",
+   "quote": "twelve bulls for all Israel, ninety-six rams, seventy-seven lambs, and twelve male goats for a sin offering",
+   "source": "https://ebible.org/eng-web/EZR08.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-core-duty-runs-before-the-building-stands": [
+  {
+   "find": "service-before-building",
+   "work": "Ezra",
+   "place": "Ezra 3:1-6",
+   "account": "In the seventh month the people gather as one man and Jeshua and Zerubbabel build the altar and set it on its base, in spite of their fear of the surrounding peoples. They begin the morning and evening offerings, keep the feast of booths, then the regular round. The temple foundation is not yet laid.",
+   "quote": "they began to offer burnt offerings to Yahweh; but the foundation of Yahweh’s temple was not yet laid",
+   "source": "https://ebible.org/eng-web/EZR03.htm",
+   "scholar": "The foundation is laid in the second year (Ezra 3:8-10).",
+   "checked": "opened"
+  }
+ ],
+ "first-stage-marked-in-the-old-form": [
+  {
+   "find": "milestone-kept-by-old-directions",
+   "work": "Ezra",
+   "place": "Ezra 3:10-11",
+   "account": "When the builders lay the foundation, priests stand in vestments with trumpets and Levites with cymbals, by the directions of David. They sing to one another and all the people shout because the foundation has been laid.",
+   "quote": "to praise Yahweh, according to the directions of David king of Israel",
+   "source": "https://ebible.org/eng-web/EZR03.htm",
+   "checked": "opened"
+  }
+ ],
+ "obstruction-kept-up-by-paid-experts": [
+  {
+   "find": "obstruct-by-hired-counsel",
+   "work": "Ezra",
+   "place": "Ezra 4:4-6",
+   "account": "The people of the land weaken the hands of Judah and trouble them in building. They hire counselors against them all the days of Cyrus until the reign of Darius. In the reign of Ahasuerus they write an accusation.",
+   "quote": "They hired counselors against them to frustrate their purpose all the days of Cyrus king of Persia",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "checked": "opened"
+  }
+ ],
+ "challenge-ends-in-a-larger-permission": [
+  {
+   "find": "challenge-ends-in-a-larger-grant",
+   "work": "Ezra",
+   "place": "Ezra 6:6-13",
+   "account": "Darius tells Tattenai and his companions to stay far away and leave the work alone. He decrees that costs be paid from the tribute beyond the River, and animals, wheat, salt, wine and oil be given day by day. Tattenai and the others do so with all diligence.",
+   "quote": "of the king’s goods, even of the tribute beyond the River, expenses must be given with all diligence to these men",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "checked": "opened"
+  }
+ ],
+ "learn-it-keep-it-then-teach-it": [
+  {
+   "find": "learn-do-teach",
+   "work": "Ezra",
+   "place": "Ezra 7:8-10",
+   "account": "Ezra goes up from Babylon and arrives in the fifth month. The reason given is that he had set his heart to seek Yahweh's law, to do it, and to teach statutes and ordinances in Israel.",
+   "quote": "Ezra had set his heart to seek Yahweh’s law, and to do it, and to teach statutes and ordinances in Israel",
+   "source": "https://ebible.org/eng-web/EZR07.htm",
+   "checked": "opened"
+  }
+ ],
+ "roll-call-by-role-at-the-last-stop": [
+  {
+   "find": "muster-shows-the-missing-role",
+   "work": "Ezra",
+   "place": "Ezra 8:15-20",
+   "account": "Ezra camps three days at the river Ahava and finds no sons of Levi among the people. He sends chief men and two teachers to Iddo at Casiphia and tells them what to say. They bring back Sherebiah with eighteen, Hashabiah and his kin, twenty, and two hundred twenty temple servants, all mentioned by name.",
+   "quote": "Then I looked around at the people and the priests, and found there were none of the sons of Levi.",
+   "source": "https://ebible.org/eng-web/EZR08.htm",
+   "checked": "opened"
+  }
+ ],
+ "fault-stated-and-nothing-asked": [
+  {
+   "find": "confession-without-a-plea",
+   "work": "Ezra",
+   "place": "Ezra 9:5-15",
+   "account": "At the evening offering Ezra kneels and says 'our guiltiness' though he has just heard of the marriages. He tells of exile, then of a remnant left by God's grace and of kindness in the sight of the kings of Persia, then quotes the command against such marriages. He ends by saying no one can stand before God because of this.",
+   "quote": "Behold, we are before you in our guiltiness; for no one can stand before you because of this.",
+   "source": "https://ebible.org/eng-web/EZR09.htm",
+   "checked": "opened"
+  }
+ ],
+ "halted-until-the-same-one-lifts-it": [
+  {
+   "find": "stop-until-i-say",
+   "work": "Ezra",
+   "place": "Ezra 4:21-24",
+   "account": "Artaxerxes orders the men to cease and says the city is not to be built until a decree is made by him. He warns the officials not to be slack. Work on God's house stops until the second year of Darius.",
+   "quote": "that this city not be built until a decree is made by me",
+   "source": "https://ebible.org/eng-web/EZR04.htm",
+   "scholar": "The work starts again on the prophets' word, and a decree of Darius confirms it (Ezra 5:1-2; 6:6-12); this king is not said to lift the halt there.",
+   "checked": "opened"
+  }
+ ],
+ "staff-named-on-the-opening-day": [
+  {
+   "find": "staff-put-back-by-the-book",
+   "work": "Ezra",
+   "place": "Ezra 6:18",
+   "account": "After the dedication they set the priests in their divisions and the Levites in their courses for the service in Jerusalem, as written in the book of Moses.",
+   "quote": "They set the priests in their divisions and the Levites in their courses",
+   "source": "https://ebible.org/eng-web/EZR06.htm",
+   "checked": "opened"
+  }
+ ],
+ "carrier-ranks-with-the-load": [
+  {
+   "find": "carriers-given-the-rank-of-the-load",
+   "work": "Ezra",
+   "place": "Ezra 8:28-29",
+   "account": "Ezra tells the chosen carriers that they are holy to Yahweh and the vessels are holy, and that the silver and gold are a free will offering. He then tells them to watch and keep them.",
+   "quote": "You are holy to Yahweh, and the vessels are holy.",
+   "source": "https://ebible.org/eng-web/EZR08.htm",
+   "checked": "opened"
+  }
+ ],
+ "two-sides-sing-to-each-other": [
+  {
+   "find": "song-passed-side-to-side",
+   "work": "Ezra",
+   "place": "Ezra 3:11",
+   "account": "At the laying of the foundation the priests stand with trumpets and the Levites, the sons of Asaph, with cymbals. They sing to one another in praise and thanks, and all the people shout.",
+   "quote": "They sang to one another in praising and giving thanks to Yahweh",
+   "source": "https://ebible.org/eng-web/EZR03.htm",
+   "scholar": "How the song is shared out is not said. That they stand in sections comes from Nehemiah 12:24.",
+   "checked": "opened"
+  }
+ ]
+}

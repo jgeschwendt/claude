@@ -1,0 +1,1351 @@
+{
+ "first-refusal-at-the-gate": [
+  {
+   "find": "first-claim-of-the-nearest-kin",
+   "work": "Tobit",
+   "place": "Tobit 6:10-12",
+   "account": "Raphael tells Tobias that Sarah's inheritance belongs to him and that he only is of her kindred. By the law of Moses, he says, Raguel may not marry her to another, or he would be liable to death.",
+   "quote": "because it belongs to you to take the inheritance, rather than any other.",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "first-claim-of-the-nearest-kin",
+   "work": "Tobit",
+   "place": "Tobit 7:9-12",
+   "account": "Raguel agrees that it belongs to Tobias to take his child, though he has given her to seven others. He says: you are her relative, and she is yours.",
+   "quote": "for it belongs to you to take my child.",
+   "source": "https://ebible.org/eng-web/TOB07.htm",
+   "scholar": "Raguel calls the seven \"men of our relatives\"; how that fits \"you only are of her kindred\" (6:11) is not explained.",
+   "checked": "opened"
+  }
+ ],
+ "torn-bond": [
+  {
+   "find": "torn-bond",
+   "work": "Tobit",
+   "place": "Tobit 5:1-3; 9:1-5",
+   "account": "Tobit has left money in trust with Gabael far away. Their bond is divided in two; each takes one part, and Tobit puts one with the money. Twenty years later he tells his son to find a man to go with him and fetch it. The son's hired companion, whom Gabael does not know, brings the bond, and Gabael counts out the bags with their seals still whole.",
+   "quote": "we each took one part, and I put one with the money",
+   "source": "https://www.biblegateway.com/passage/?search=Tobit+5%3A1-3&version=NRSVCE",
+   "scholar": "The torn bond is in the longer Greek form used by the NRSV; the shorter form in the World English Bible has only a written note.",
+   "checked": "opened"
+  },
+  {
+   "find": "deposit-kept-until-claimed",
+   "work": "Tobit",
+   "place": "Tobit 1:14-15",
+   "account": "On a journey to Media Tobit leaves ten talents of silver in trust with Gabael at Rages. The old king dies, the highways are troubled under the new one, and Tobit can no longer go into Media.",
+   "quote": "And I went into Media, and left ten talents of silver in trust with Gabael, the brother of Gabrias, at Rages of Media.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "deposit-kept-until-claimed",
+   "work": "Tobit",
+   "place": "Tobit 4:20-21",
+   "account": "Tobit, now blind and poor, tells his son Tobias of the ten talents: the sum, the keeper and the town. He adds that Tobias should not fear because they have become poor.",
+   "quote": "And now I explain to you about the ten talents of silver, which I left in trust with Gabael the son of Gabrias at Rages of Media.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "scholar": "Gabael is \"the brother of Gabrias\" in 1:14 and \"the son of Gabrias\" here; the text does not explain it.",
+   "checked": "opened"
+  },
+  {
+   "find": "deposit-kept-until-claimed",
+   "work": "Tobit",
+   "place": "Tobit 9:5",
+   "account": "Raphael comes to Gabael with the handwriting and lodges there. Gabael brings out the bags with their seals and hands them over. No question or dispute is told.",
+   "quote": "gave him the handwriting; so he brought forth the bags with their seals, and gave them to him.",
+   "source": "https://ebible.org/eng-web/TOB09.htm",
+   "checked": "opened"
+  }
+ ],
+ "leader-varies-crowd-holds": [
+  {
+   "find": "others-close-it-with-amen",
+   "work": "Tobit",
+   "place": "Tobit 8:7-8",
+   "account": "Tobias prays for mercy and for growing old with his wife. She says \"Amen\" with him, and they sleep that night.",
+   "quote": "She said with him, “Amen.” And they both slept that night.",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "checked": "opened"
+  }
+ ],
+ "sword-told-to-strike-its-bringer": [
+  {
+   "find": "falls-into-the-snare-he-set",
+   "work": "Tobit",
+   "place": "Tobit 14:10-11",
+   "account": "Tobit tells his son what Aman did to Achiacharus who had nourished him, bringing him out of light into darkness. Achiacharus was saved, and the other had his recompense. Then Tobit says that Manasses gave alms and escaped the snare of death set for him, but Aman fell into it and perished.",
+   "quote": "but Aman fell into the snare, and perished.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "scholar": "The text names Achiacharus as the one who was saved and Manasses as the one who escaped the snare. It does not say whether they are one man.",
+   "checked": "opened"
+  }
+ ],
+ "late-with-no-word-home": [
+  {
+   "find": "overdue-and-no-word-sent",
+   "work": "Tobit",
+   "place": "Tobit 9:3-4",
+   "account": "Tobias tells Raphael that his father counts the days and will be very grieved if he waits long. He sends Raphael for the money. No message home is told.",
+   "quote": "My father counts the days; and if I wait long, he will be very grieved.",
+   "source": "https://ebible.org/eng-web/TOB09.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "overdue-and-no-word-sent",
+   "work": "Tobit",
+   "place": "Tobit 10:1-9",
+   "account": "Tobit counts every day. The days run out, and he wonders whether his son is detained or Gabael is dead. Anna says the child has perished; she eats no bread by day and mourns whole nights until the feast is over. Only then does Raguel offer to send word, and Tobias says no and goes himself.",
+   "quote": "Is he perchance detained? Or is Gabael perchance dead, and there is no one to give him the money?",
+   "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "guide-has-walked-it-before": [
+  {
+   "find": "guide-who-knows-road-and-host",
+   "work": "Tobit",
+   "place": "Tobit 5:4-7",
+   "account": "Tobias asks the stranger whether he can go with him to Rages and knows those places well. The stranger says he knows the way well and has lodged with Gabael. Tobias goes to tell his father.",
+   "quote": "I know the way well. I have lodged with our brother Gabael.",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "pardon-as-you-pardon": [
+  {
+   "find": "turned-face-for-turned-face",
+   "work": "Tobit",
+   "place": "Tobit 4:7",
+   "account": "Tobit tells his son to give alms from his possessions and not to turn his face away from any poor man. Then the face of God will not be turned away from him.",
+   "quote": "Don’t turn away your face from any poor man, and the face of God won’t be turned away from you.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "turned-face-for-turned-face",
+   "work": "Tobit",
+   "place": "Tobit 13:6",
+   "account": "In his written prayer Tobit tells Israel that if they turn to God with their whole heart, he will turn to them and not hide his face. A few lines on he asks sinners to turn too, and there he says only: who can tell if he will accept you?",
+   "quote": "then he will turn to you, and won’t hide his face from you.",
+   "source": "https://ebible.org/eng-web/TOB13.htm",
+   "checked": "opened"
+  }
+ ],
+ "filled-then-passed-on": [
+  {
+   "find": "next-in-line-teaches-the-rule",
+   "work": "Tobit",
+   "place": "Tobit 1:8",
+   "account": "Tobit gives his third tenth as Deborah, his father's mother, had commanded him. He gives the reason: his father had left him an orphan.",
+   "quote": "as Deborah my father’s mother had commanded me, because I was left an orphan by my father.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "others-ask-for-what-he-has-not-asked": [
+  {
+   "find": "go-between-makes-the-ask",
+   "work": "Tobit",
+   "place": "Tobit 6:10-12",
+   "account": "On the road Raphael tells Tobias that they will lodge with Raguel, who has an only daughter. He says that he will speak to the father about her for Tobias, and that the claim is his.",
+   "quote": "I will speak about her, that she should be given to you for a wife.",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "go-between-makes-the-ask",
+   "work": "Tobit",
+   "place": "Tobit 7:8-12",
+   "account": "At the table Tobias asks \"Azarias\" to speak of the things they talked of on the way and let the matter be finished. Raphael tells Raguel. Raguel answers Tobias directly, and the two settle it.",
+   "quote": "speak of those things of which you talked about in the way, and let the matter be finished.",
+   "source": "https://ebible.org/eng-web/TOB07.htm",
+   "checked": "opened"
+  }
+ ],
+ "master-fixes-his-wording-before-he-dies": [
+  {
+   "find": "write-it-down-then-he-is-gone",
+   "work": "Tobit",
+   "place": "Tobit 12:20-22",
+   "account": "Raphael says he is ascending to him who sent him, and tells them to write all that has been done in a book. They rise up and see him no more. They confess the works of God and how the angel appeared to them.",
+   "quote": "Write in a book all the things which have been done.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "write-it-down-then-he-is-gone",
+   "work": "Tobit",
+   "place": "Tobit 13:1",
+   "account": "Raphael has gone. The next thing told is that Tobit writes a prayer for rejoicing, which the book then gives.",
+   "quote": "And Tobit wrote a prayer for rejoicing, and said,",
+   "source": "https://ebible.org/eng-web/TOB13.htm",
+   "scholar": "Whether this is the writing the angel asked for is not said.",
+   "checked": "opened"
+  }
+ ],
+ "duties-on-both-sides": [
+  {
+   "find": "handover-with-a-charge-to-each-side",
+   "work": "Tobit",
+   "place": "Tobit 10:12",
+   "account": "Raguel tells Sarah to honor her parents-in-law, who are now her parents, and to let him hear a good report of her. Edna tells Tobias that she commits her daughter to him in special trust, and that he is not to cause her grief.",
+   "quote": "Behold, I commit my daughter to you in special trust. Don’t cause her grief.",
+   "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "self-as-the-measure": [
+  {
+   "find": "test-by-what-you-would-hate",
+   "work": "Tobit",
+   "place": "Tobit 4:15",
+   "account": "In the middle of his advice Tobit tells his son: what you yourself hate, do to no man. He goes straight on to warn him against drunkenness.",
+   "quote": "And what you yourself hate, do to no man.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "word-and-man-apart": [
+  {
+   "find": "counsel-from-any-wise-man",
+   "work": "Tobit",
+   "place": "Tobit 4:18-19",
+   "account": "Tobit tells his son to ask counsel of every wise man and to despise no counsel that is profitable. He is then to ask the Lord that his paths and counsels prosper, for it is the Lord himself who gives all good things.",
+   "quote": "Ask counsel of every man who is wise, and don’t despise any counsel that is profitable.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "strict-form-broken-only-where-it-differs": [
+  {
+   "find": "life-closed-with-its-numbers",
+   "work": "Tobit",
+   "place": "Tobit 14:2",
+   "account": "Tobit has finished his prayer. The text says he was fifty-eight when he lost his sight, and after eight years he received it again.",
+   "quote": "He was fifty-eight years old when he lost his sight. After eight years, he received it again.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "life-closed-with-its-numbers",
+   "work": "Tobit",
+   "place": "Tobit 14:11-14",
+   "account": "Tobit dies at one hundred fifty-eight, and Tobias buries him. Anna, Raguel and Edna are buried in turn. Tobias dies at Ecbatana at one hundred twenty-seven.",
+   "quote": "He died at Ecbatana of Media, being one hundred twenty seven years old.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "checked": "opened"
+  }
+ ],
+ "nobody-else-is-left": [
+  {
+   "find": "says-none-is-left-but-one-is",
+   "work": "Tobit",
+   "place": "Tobit 3:15-17",
+   "account": "Sarah prays that her father has no heir, no brother near and no son belonging to him for whom she should keep herself as wife. Two verses later the text says it belonged to Tobias, the son of Tobit, to inherit her.",
+   "quote": "nor brother near him, nor son belonging to him, that I should keep myself for a wife to him.",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "says-none-is-left-but-one-is",
+   "work": "Tobit",
+   "place": "Tobit 6:10-11",
+   "account": "On the road Raphael tells Tobias of Raguel's daughter Sarah. Her inheritance belongs to him, and he only is of her kindred.",
+   "quote": "For her inheritance belongs to you, and you only are of her kindred.",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "business-before-the-meal": [
+  {
+   "find": "no-meal-before-the-bond",
+   "work": "Tobit",
+   "place": "Tobit 7:9-15",
+   "account": "Raguel twice tells Tobias to eat and be merry, and tells of the seven dead men between. Tobias says he will taste nothing until they make a covenant with him. Raguel gives Sarah to him at once, the contract is written and sealed, and then they begin to eat.",
+   "quote": "I will taste nothing here, until you all make a covenant and enter into that covenant with me.",
+   "source": "https://ebible.org/eng-web/TOB07.htm",
+   "checked": "opened"
+  }
+ ],
+ "frame-goes-ahead-of-what-it-holds": [
+  {
+   "find": "two-run-ahead-to-prepare",
+   "work": "Tobit",
+   "place": "Tobit 11:1-17",
+   "account": "Near Nineveh Raphael reminds Tobias how he left his father, and says they should run ahead of his wife and prepare the house. He tells him to take the bile. They come first and Tobias heals his father. Then Tobit goes out to the gate to meet his daughter-in-law.",
+   "quote": "Let’s run forward before your wife, and prepare the house.",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-gives-by-what-he-has": [
+  {
+   "find": "give-by-what-you-have",
+   "work": "Tobit",
+   "place": "Tobit 4:7-8",
+   "account": "Tobit tells his son to give alms from what he owns. If he has much, let him give by that; if he has little, let him not be afraid to give by that little.",
+   "quote": "If you have little, don’t be afraid to give alms according to that little;",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "give-by-what-you-have",
+   "work": "Tobit",
+   "place": "Tobit 4:16",
+   "account": "Later in the same list he says it again. Bread is for the hungry and garments for the naked; alms are to come from all his abundance, with no envious eye.",
+   "quote": "Give alms from all your abundance.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "paid-before-the-sun-goes-down": [
+  {
+   "find": "wage-not-kept-overnight",
+   "work": "Tobit",
+   "place": "Tobit 4:14",
+   "account": "Tobit tells his son not to let the wages of any man who works for him wait with him, but to give them out of hand. He adds that if he serves God he will be rewarded.",
+   "quote": "Don’t let the wages of any man who works for you wait with you, but give it to him out of hand.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "wage-not-kept-overnight",
+   "work": "Tobit",
+   "place": "Tobit 12:1",
+   "account": "When the journey and the wedding feast are over, Tobit himself calls his son and says: see that the man who went with you has his wages. He adds that he must be given more.",
+   "quote": "See, my child, that the man which went with you have his wages, and you must give him more.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "someone-whose-only-task-is-to-look": [
+  {
+   "find": "one-keeps-watching-the-road",
+   "work": "Tobit",
+   "place": "Tobit 10:7",
+   "account": "Anna says her child has perished. She still goes out every day to the way by which they went.",
+   "quote": "And she went out every day into the way by which they went, and ate no bread in the day-time,",
+   "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-keeps-watching-the-road",
+   "work": "Tobit",
+   "place": "Tobit 11:5-9",
+   "account": "Anna sits looking toward the path for her son. She sees him coming and says so to his blind father, with the man who went with him. Then she runs to him.",
+   "quote": "Behold, your son is coming with the man that went with him!",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "sort-by-what-can-be-got-back": [
+  {
+   "find": "objects-that-the-gain-is-less-than-the-one-sent",
+   "work": "Tobit",
+   "place": "Tobit 5:17-22",
+   "account": "When Tobias has gone Anna weeps and asks why they sent away the staff of their hand. Do not be greedy to add money to money; what the Lord has given is enough. Tobit says he will return safe, for a good angel will go with him. She stops weeping.",
+   "quote": "Don’t be greedy to add money to money; but let it be as refuse compared to our child.",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "offer-with-the-exit-dated": [
+  {
+   "find": "host-swears-guest-stays-a-set-time",
+   "work": "Tobit",
+   "place": "Tobit 8:19-21",
+   "account": "Raguel keeps the wedding feast fourteen days and swears to Tobias that he shall not leave until they are fulfilled. Tobias tells Raphael that he must not depart because Raguel has sworn it.",
+   "quote": "that he should not depart till the fourteen days of the wedding feast were fulfilled;",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "host-swears-guest-stays-a-set-time",
+   "work": "Tobit",
+   "place": "Tobit 10:7-10",
+   "account": "The days are done and Tobias asks to be sent home. Raguel asks him to stay longer and offers to send word. Tobias says no, and Raguel lets him go with half his goods.",
+   "quote": "until the fourteen days of the wedding feast were expired, which Raguel had sworn that he should spend there.",
+   "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "unseen-is-only-unknown": [
+  {
+   "find": "two-readings-of-one-silence",
+   "work": "Tobit",
+   "place": "Tobit 10:1-7",
+   "account": "Tobit asks whether his son has been detained, and tells Anna he is in good health. Anna says the child has perished, seeing he waits so long. He says \"Hold your peace. Don't worry.\" She says \"Hold your peace. Don't deceive me.\"",
+   "quote": "Hold your peace. Don’t deceive me. My child has perished.",
+   "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "told-as-that-old-case-again": [
+  {
+   "find": "old-case-first-then-mine",
+   "work": "Tobit",
+   "place": "Tobit 8:5-8",
+   "account": "On the wedding night Tobias prays. God made Adam and gave him Eve as helper, for it is not good for man to be alone. And now he takes this kinswoman not for lust but in truth; may he find mercy and grow old with her. She says Amen with him.",
+   "quote": "And now, O Lord, I take not this my sister for lust, but in truth.",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "checked": "opened"
+  }
+ ],
+ "guide-hides-who-he-is": [
+  {
+   "find": "helper-names-himself-when-the-work-is-done",
+   "work": "Tobit",
+   "place": "Tobit 5:4-16",
+   "account": "Raphael meets Tobias as a man who can be hired. He gives the name Azarias, agrees to a drachma a day, and sets out with him. The text tells the reader that he is an angel and that Tobias does not know it.",
+   "quote": "and he didn’t know it. He said to him, “Can I go with you to Rages of Media?",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "helper-names-himself-when-the-work-is-done",
+   "work": "Tobit",
+   "place": "Tobit 12:5-21",
+   "account": "Offered half of all they brought back, he calls father and son aside privately. He speaks of prayer and alms, then says he is Raphael, one of seven holy angels, sent by God. They fall on their faces. He tells them not to fear, says he is ascending to him who sent him, and they see him no more.",
+   "quote": "I am Raphael, one of the seven holy angels which present the prayers of the saints and go in before the glory of the Holy One.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "test-that-can-change-nothing": [
+  {
+   "find": "origin-check-nobody-can-pass",
+   "work": "Tobit",
+   "place": "Tobit 2:11-14",
+   "account": "Anna weaves for pay. The owners pay her wages and give her a kid as well. Blind Tobit hears it cry and asks whether it is stolen, and tells her to give it back. She says it was a gift beyond her wages. He does not believe her and asks her again to return it. She answers by asking where his alms and righteous deeds are.",
+   "quote": "It has been given to me for a gift more than the wages.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "scholar": "The text does not say whether the kid was returned.",
+   "checked": "opened"
+  }
+ ],
+ "request-with-its-fallback": [
+  {
+   "find": "ask-with-a-second-choice",
+   "work": "Tobit",
+   "place": "Tobit 3:13-17",
+   "account": "Sarah asks to be released from the earth and hear no more reproach. Then she adds: if it does not please you to kill me, have some regard for me, and let me hear no more reproach. Both prayers are heard and Raphael is sent. What she gets is a husband and the demon bound, not death.",
+   "quote": "If it doesn’t please you to kill me, command some regard to be had of me, and pity taken of me,",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  }
+ ],
+ "moves-told-ahead-with-an-answer-each": [
+  {
+   "find": "briefed-in-steps-then-done-in-steps",
+   "work": "Tobit",
+   "place": "Tobit 6:16-8:8",
+   "account": "On the road Raphael says: take ashes of incense, lay on heart and liver, make smoke, the demon will flee; then both rise and pray. In the chamber Tobias does this. The demon flees, he calls Sarah to rise, they pray and sleep the night.",
+   "quote": "The demon will smell it, and flee away, and never come again any more.",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "bind-now-judge-later": [
+  {
+   "find": "secure-now-finish-after-dark",
+   "work": "Tobit",
+   "place": "Tobit 2:3-7",
+   "account": "Told that one of his race lies strangled in the marketplace, Tobit springs up before tasting anything and takes the body into a chamber until sunset. He returns, washes, and eats in heaviness. After sunset he digs a grave and buries him.",
+   "quote": "I sprang up, and took him up into a chamber until the sun had set.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "scholar": "The text does not say why he waits for sunset; that it is to avoid being seen is a reader's inference from 1:18.",
+   "checked": "opened"
+  }
+ ],
+ "real-first-part-and-named-balance": [
+  {
+   "find": "day-rate-keep-and-a-bonus-on-return",
+   "work": "Tobit",
+   "place": "Tobit 5:14-16",
+   "account": "Tobit offers the companion a drachma a day and whatever he needs, as for his own son. If both return safe and sound he will add something to the wages. They agree.",
+   "quote": "And moreover, if you both return safe and sound, I will add something to your wages.",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "outcome-first-then-the-way": [
+  {
+   "find": "reader-told-the-answer-first",
+   "work": "Tobit",
+   "place": "Tobit 3:16-17",
+   "account": "Straight after the two prayers the text says both were heard. It lists what Raphael is sent to do: scale away the films, give Sarah to Tobias, bind Asmodaeus. Nobody in the story is told of it here.",
+   "quote": "The prayer of both was heard before the glory of the great God.",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "reader-told-the-answer-first",
+   "work": "Tobit",
+   "place": "Tobit 5:4-5",
+   "account": "Tobias goes to look for a guide and finds Raphael. The text says at once that he was an angel, and that Tobias did not know it.",
+   "quote": "He went to seek a man, and found Raphael who was an angel;",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "receiver-seals-it-himself": [
+  {
+   "find": "seals-still-on-the-bags",
+   "work": "Tobit",
+   "place": "Tobit 9:5",
+   "account": "Gabael is shown the handwriting. He brings out the bags with their seals and gives them to Raphael.",
+   "quote": "so he brought forth the bags with their seals, and gave them to him.",
+   "source": "https://ebible.org/eng-web/TOB09.htm",
+   "scholar": "That the seals are unbroken, and that no counting was needed, is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "mark-at-the-spot-and-at-home": [
+  {
+   "find": "each-house-holds-its-own-feast",
+   "work": "Tobit",
+   "place": "Tobit 8:19",
+   "account": "Raguel finds that the couple have lived through the night. He keeps the wedding feast for them in his house for fourteen days.",
+   "quote": "He kept the wedding feast for them fourteen days.",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "each-house-holds-its-own-feast",
+   "work": "Tobit",
+   "place": "Tobit 11:17-19",
+   "account": "At Nineveh there is joy among all Tobit's kindred, and Achiacharus and Nasbas come. The wedding feast is kept there for seven days.",
+   "quote": "Tobias’ wedding feast was kept seven days with great gladness.",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "exile-kept-at-a-rival-court": [
+  {
+   "find": "ban-ends-with-the-ruler",
+   "work": "Tobit",
+   "place": "Tobit 1:21-22",
+   "account": "Within fifty-five days two of the king's sons kill him and flee. Sarchedonus reigns and sets Achiacharus, the son of Tobit's brother, over all the accounts of the kingdom. Achiacharus makes a request for Tobit, and Tobit comes to Nineveh.",
+   "quote": "Achiacharus requested me, and I came to Nineveh.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "forecast-closed-by-name": [
+  {
+   "find": "the-heir-lives-to-check-the-forecast",
+   "work": "Tobit",
+   "place": "Tobit 14:15",
+   "account": "Before Tobias dies in Media he hears of the destruction of Nineveh, which Nebuchadnezzar and Ahasuerus took captive. He rejoices over it. The book ends there.",
+   "quote": "Before he died, he heard of the destruction of Nineveh, which Nebuchadnezzar and Ahasuerus took captive.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "old-saying-fits-the-day",
+   "work": "Tobit",
+   "place": "Tobit 2:5-7",
+   "account": "Eating in heaviness on the feast day, Tobit remembers the prophecy of Amos that feasts will be turned into mourning. He weeps, and when the sun has set he goes to bury the dead man.",
+   "quote": "Your feasts will be turned into mourning, and all your mirth into lamentation.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "narrator-changes-from-he-to-i": [
+  {
+   "find": "he-speaks-then-he-is-spoken-of",
+   "work": "Tobit",
+   "place": "Tobit 1:1-3",
+   "account": "The book opens as the words of Tobit, with his fathers' names, his tribe and the place he was taken from. In the next line he speaks himself: \"I, Tobit\". He goes on as \"I\" to the end of his prayer in chapter 3.",
+   "quote": "I, Tobit walked in the ways of truth and righteousness all the days of my life,",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "he-speaks-then-he-is-spoken-of",
+   "work": "Tobit",
+   "place": "Tobit 3:7-17",
+   "account": "Tobit's own prayer ends. The story moves the same day to Sarah in Ecbatana. At the end of the scene Tobit himself is \"he\": he returned and entered his house.",
+   "quote": "At that very time, Tobit returned and entered into his house,",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "scholar": "That the change of voice follows what Tobit could know is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "open-accounts-by-name": [
+  {
+   "find": "care-owed-for-risk-once-borne",
+   "work": "Tobit",
+   "place": "Tobit 4:3-4",
+   "account": "Tobit tells his son to honor his mother all his life and not grieve her. He is to remember the many dangers she saw for him when he was in her womb, and to bury her beside Tobit in one grave.",
+   "quote": "Remember, my child, that she has seen many dangers for you, when you were in her womb.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "care-owed-for-risk-once-borne",
+   "work": "Tobit",
+   "place": "Tobit 14:10-12",
+   "account": "Dying, Tobit asks again that his son bury him decently, and his mother with him. When Anna dies, Tobias buries her with his father.",
+   "quote": "When Anna died, he buried her with his father.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-part-conceded-before-the-request": [
+  {
+   "find": "grant-the-judge-is-right-then-ask",
+   "work": "Tobit",
+   "place": "Tobit 3:1-6",
+   "account": "Tobit prays that the Lord is righteous and judges truly. He names his sins and his fathers', and says the plunder and captivity were deserved. Then he asks that his spirit be taken, because he has heard false reproaches and it is better for him to die.",
+   "quote": "Now your judgments are many and true, that you should deal with me according to my sins and the sins of my fathers,",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  }
+ ],
+ "pushed-back-then-fenced": [
+  {
+   "find": "driven-out-and-then-bound",
+   "work": "Tobit",
+   "place": "Tobit 8:2-3",
+   "account": "Tobias makes the smoke. The demon smells it and flees into the uppermost parts of Egypt, and there the angel binds him.",
+   "quote": "When the demon smelled that smell, it fled into the uppermost parts of Egypt, and the angel bound him.",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "scholar": "At 6:17 Raphael had said that the demon would flee and never come again; what the binding adds is not explained.",
+   "checked": "opened"
+  }
+ ],
+ "helper-of-the-weak-is-helped": [
+  {
+   "find": "given-away-counted-as-stored",
+   "work": "Tobit",
+   "place": "Tobit 4:9-11",
+   "account": "Tobit tells his son that by giving alms he lays up a good treasure for himself against the day of necessity. The reason he gives is that alms-giving delivers from death, and it is a good gift in the sight of the Most High.",
+   "quote": "for you lay up a good treasure for yourself against the day of necessity;",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "given-away-counted-as-stored",
+   "work": "Tobit",
+   "place": "Tobit 12:8-9",
+   "account": "Raphael, still unknown to them, tells Tobit and Tobias that it is better to give alms than to lay up gold. Alms delivers from death and purges away sin, he says, and those who give will be filled with life.",
+   "quote": "It is better to give alms than to lay up gold.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "scattered-like-seed": [
+  {
+   "find": "scattered-so-tell-it-there",
+   "work": "Tobit",
+   "place": "Tobit 13:3-6",
+   "account": "Tobit tells Israel to give thanks before the Gentiles, for God has scattered them among them, and to declare his greatness there. He says he gives thanks in the land of his captivity and shows God's strength to a nation of sinners.",
+   "quote": "Give thanks to him before the Gentiles, all you children of Israel! For he has scattered us among them.",
+   "source": "https://ebible.org/eng-web/TOB13.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-advice-held-against-him": [
+  {
+   "find": "asker-s-own-record-thrown-back",
+   "work": "Tobit",
+   "place": "Tobit 2:14-3:1",
+   "account": "Anna, not believed about the kid, answers Tobit: where are your alms and your righteous deeds? You and all your works are known. Tobit is grieved, weeps, and prays to die.",
+   "quote": "Where are your alms and your righteous deeds? Behold, you and all your works are known.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "stand-by-me-here-and-i-stand-by-you-there": [
+  {
+   "find": "those-who-mourned-share-the-joy",
+   "work": "Tobit",
+   "place": "Tobit 13:12-14",
+   "account": "Speaking to Jerusalem, Tobit says all who hate her are cursed and all who love her will be blessed. Blessed are those who mourned for all her scourges, because they will rejoice when they have seen her glory.",
+   "quote": "Blessed are all those who mourned for all your scourges; because they will rejoice for you when they have seen all your glory.",
+   "source": "https://ebible.org/eng-web/TOB13.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-you-do-not-trust-me-look-at-the-work": [
+  {
+   "find": "seen-walking-is-the-proof",
+   "work": "Tobit",
+   "place": "Tobit 11:16-17",
+   "account": "Tobit goes out to the gate of Nineveh to meet Sarah. Those who see him go marvel, because he has received his sight. He gives thanks before them, because God has shown him mercy.",
+   "quote": "Those who saw him go marveled, because he had received his sight.",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "sentence-turns-out-truer-than-he-meant": [
+  {
+   "find": "says-more-truth-than-he-knows",
+   "work": "Tobit",
+   "place": "Tobit 5:16-22",
+   "account": "Sending off his son with the unknown angel, Tobit says: may his angel go with you. To his weeping wife he says that a good angel will go with him and he will return safe. Both things then happen as he said.",
+   "quote": "For a good angel will go with him. His journey will be prospered, and he will return safe and sound.",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-event-bad-for-them-and-good-for-you": [
+  {
+   "find": "the-sting-is-part-of-the-cure",
+   "work": "Tobit",
+   "place": "Tobit 11:7-13",
+   "account": "Raphael tells Tobias to anoint his father's eyes: pricked by the bile he will rub, and the films will fall away. Tobias rubs it on and says \"Cheer up, my father.\" The eyes hurt, Tobit rubs them, the films peel from the corners, and he sees his son.",
+   "quote": "being pricked with it, he will rub, and will make the white films fall away. Then he will see you.",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "falling-curve-is-drawn-and-the-growing-one-is-not": [
+  {
+   "find": "counted-poor-on-one-account-rich-on-another",
+   "work": "Tobit",
+   "place": "Tobit 4:20-21",
+   "account": "Tobit has just told his son of the silver. He says not to fear because they are made poor. He has much wealth if he fears God, departs from all sin and does what pleases him.",
+   "quote": "And fear not, my child, because we are made poor. You have much wealth, if you fear God,",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "claim-in-one-line-then-its-cases": [
+  {
+   "find": "rule-backed-by-named-forerunners",
+   "work": "Tobit",
+   "place": "Tobit 4:12-13",
+   "account": "Tobit tells his son to take a wife of his fathers' seed and no strange wife. He names Noah, Abraham, Isaac and Jacob, who all took wives of their kindred and were blessed in their children.",
+   "quote": "Remember, my child, that Noah, Abraham, Isaac, and Jacob, our fathers of old time, all took wives of their kindred,",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "turn-the-credit-away": [
+  {
+   "find": "thanks-passed-to-the-sender",
+   "work": "Tobit",
+   "place": "Tobit 12:17-20",
+   "account": "Tobit and Tobias are on their faces. Raphael says he came not of any favor of his own but by the will of their God. Therefore they are to bless God forever.",
+   "quote": "For I came not of any favor of my own, but by the will of your God. Therefore bless him forever.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-will-the-receiver-do-with-it": [
+  {
+   "find": "gift-with-a-bar",
+   "work": "Tobit",
+   "place": "Tobit 4:17",
+   "account": "Tobit has just told his son to give bread to the hungry and clothes to the naked. Then he sets a limit: pour out your bread on the burial of the just, and give nothing to sinners.",
+   "quote": "Pour out your bread on the burial of the just, and give nothing to sinners.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "first-part-here-the-rest-in-order": [
+  {
+   "find": "first-rebuild-is-not-the-last",
+   "work": "Tobit",
+   "place": "Tobit 14:4-7",
+   "account": "Dying, Tobit says Jerusalem will be desolate and the house of God burned for a time. God will bring the people back, and they will build the house, but not like the former one, until the times of that age are fulfilled. Afterward they will build it with honor, and all nations will turn.",
+   "quote": "they will build the house, but not like to the former house, until the times of that age are fulfilled.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-keeps-it-when-all-have-dropped-it": [
+  {
+   "find": "one-keeps-the-rule-when-all-drop-it",
+   "work": "Tobit",
+   "place": "Tobit 1:4-6",
+   "account": "Tobit says that when he was young his whole tribe fell away from the house at Jerusalem, chosen for all the tribes, and sacrificed to Baal. He alone went often to Jerusalem at the feasts, as an everlasting decree orders all Israel, bringing first fruits, tenths and first shearings.",
+   "quote": "I alone went often to Jerusalem at the feasts, as it has been ordained to all Israel by an everlasting decree,",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "scholar": "At 5:13 Tobit himself says that he went to Jerusalem together with Ananias and Jathan, who did not go astray; so \"alone\" is not the whole of it.",
+   "checked": "opened"
+  }
+ ],
+ "the-gap-gives-the-deed-away": [
+  {
+   "find": "forbidden-duty-done-in-private",
+   "work": "Tobit",
+   "place": "Tobit 1:17-19",
+   "account": "Tobit buries those of his race thrown out on the wall of Nineveh. Those the king kills in his wrath he buries privately; the king seeks the bodies and they are not found. Then one of the Ninevites tells the king who is burying them. Tobit learns he is sought for death and withdraws.",
+   "quote": "the bodies were sought for by the king, and were not found.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "does-again-what-he-was-punished-for": [
+  {
+   "find": "does-again-what-ruined-him",
+   "work": "Tobit",
+   "place": "Tobit 1:19-2:8",
+   "account": "For burying the dead Tobit is sought by the king, flees, and loses all his goods. The king is killed and he comes home. At the first feast told he hears of a strangled man in the marketplace and buries him that night. The neighbors mock him: he fled for this before, and look, he buries the dead again.",
+   "quote": "He is no longer afraid to be put to death for this matter; and yet he fled away. Behold, he buries the dead again.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-words-from-a-second-voice-then-a-case": [
+  {
+   "find": "claim-repeated-then-shown-by-a-case",
+   "work": "Tobit",
+   "place": "Tobit 4:10",
+   "account": "Tobit, expecting to die, gives his son rules to live by. He tells him to give alms, because alms-giving delivers from death and keeps one from coming into darkness.",
+   "quote": "because alms-giving delivers from death, and doesn’t allow you to come into darkness.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-repeated-then-shown-by-a-case",
+   "work": "Tobit",
+   "place": "Tobit 12:9",
+   "account": "Raphael, whom they still take for a hired man, speaks to Tobit and his son in private. He says nearly the same sentence, and adds that alms purges away all sin.",
+   "quote": "Alms delivers from death, and it purges away all sin.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-repeated-then-shown-by-a-case",
+   "work": "Tobit",
+   "place": "Tobit 14:10-11",
+   "account": "On his deathbed Tobit names a man who gave alms and escaped a snare set to kill him, while the one who set it perished in it. He tells his children to consider what alms does.",
+   "quote": "And now, my children, consider what alms does, and how righteousness delivers.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "scholar": "The verse names Achiacharus and then Manasses as the one who escaped; the text does not explain the second name.",
+   "checked": "opened"
+  }
+ ],
+ "failures-told-before-he-is-bound": [
+  {
+   "find": "bad-record-told-before-the-deal",
+   "work": "Tobit",
+   "place": "Tobit 7:9-12",
+   "account": "Raguel says it belongs to Tobias to take his child, but he will tell him the truth. He gave her to seven men and each died the night he came in to her. He adds: for the present be merry. Tobias will not eat until it is agreed, and Raguel gives her to him.",
+   "quote": "I have given my child to seven men of our relatives, and whenever they came in to her, they died in the night.",
+   "source": "https://ebible.org/eng-web/TOB07.htm",
+   "scholar": "Tobias had already heard of the seven deaths on the road (6:13), so the warning is not news to him.",
+   "checked": "opened"
+  }
+ ],
+ "says-which-part-was-only-for-show": [
+  {
+   "find": "says-what-was-only-appearance",
+   "work": "Tobit",
+   "place": "Tobit 12:19",
+   "account": "Raphael tells them that all these days he appeared to them. He did not eat or drink; they saw a vision.",
+   "quote": "All these days I appeared to you. I didn’t eat or drink, but you all saw a vision.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "told-afterwards-what-was-guarding-them": [
+  {
+   "find": "unseen-witness-gives-the-dates",
+   "work": "Tobit",
+   "place": "Tobit 12:12-14",
+   "account": "Raphael says that when Tobit and Sarah prayed he brought the memorial of their prayer before the Holy One. When Tobit buried the dead he was with him. When he left his dinner to cover the dead man, the deed was not hidden from him.",
+   "quote": "your good deed was not hidden from me. I was with you.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "states-a-clean-record-then-asks": [
+  {
+   "find": "states-a-clean-record-then-asks",
+   "work": "Tobit",
+   "place": "Tobit 3:11-15",
+   "account": "Sarah prays at the window. She says the Lord knows she is pure and has not polluted her name or her father's. She is his only child, he has no heir and no kinsman for whom she should keep herself, and seven husbands are dead. Why should she live?",
+   "quote": "You know, Lord, that I am pure from all sin with man,",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  }
+ ],
+ "pay-by-the-list-of-what-was-done": [
+  {
+   "find": "pay-by-the-list-of-what-was-done",
+   "work": "Tobit",
+   "place": "Tobit 12:1-6",
+   "account": "Tobit tells his son to pay the man and add to it. Tobias proposes half of all he brought back: the man led him safely, cured his wife, brought the money and cured his father. Tobit says it is due to him. They offer it; the helper answers by telling them to thank God, and no taking of it is told.",
+   "quote": "for he has led me for you in safety, and he cured my wife, and brought my money, and likewise cured you.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "fear-answered-with-rule-method-and-company": [
+  {
+   "find": "fear-answered-with-rule-method-and-company",
+   "work": "Tobit",
+   "place": "Tobit 6:13-17",
+   "account": "Tobias has heard that seven men died in Sarah's bride-chamber and fears the demon that loves her. Raphael asks whether he has forgotten his father's command to marry within his kindred. He tells him to make smoke with the fish's heart and liver and then to rise with her and pray, and says the demon will never return. Tobias's soul is joined to her.",
+   "quote": "Don’t you remember the words which your father commanded you, that you should take a wife of your own kindred?",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-share-has-one-receiver-and-one-use": [
+  {
+   "find": "three-tenths-three-uses",
+   "work": "Tobit",
+   "place": "Tobit 1:6-8",
+   "account": "Tobit gives first fruits, tenths and first shearings to the priests at the altar. One tenth goes to the sons of Levi who serve at Jerusalem. A second he sells and spends each year at Jerusalem. A third he gives to those to whom it is due, as his father's mother Deborah told him.",
+   "quote": "A second tenth part I sold away, and went, and spent it each year at Jerusalem.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "table-waits-while-someone-in-need-is-looked-for": [
+  {
+   "find": "meal-waits-for-one-who-lacks",
+   "work": "Tobit",
+   "place": "Tobit 2:1-4",
+   "account": "At the feast of Pentecost Tobit sees abundance of meat. He tells his son to bring any poor man of their kindred who is mindful of the Lord, and says he will wait. The son comes back with news of a dead man instead, and Tobit springs up before he has tasted anything. He eats later, in heaviness.",
+   "quote": "Go and bring whatever poor man you find of our kindred, who is mindful of the Lord. Behold, I wait for you.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-errand-answers-two-pleas": [
+  {
+   "find": "one-errand-for-two-pleas",
+   "work": "Tobit",
+   "place": "Tobit 3:7-17",
+   "account": "Tobit in Nineveh and Sarah in Ecbatana are both reproached and both pray for death on one day. Both prayers are heard together. Raphael is sent to heal them both: to take the films from Tobit's eyes, and to give Sarah to Tobit's son and bind the demon.",
+   "quote": "Raphael also was sent to heal them both,",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-errand-for-two-pleas",
+   "work": "Tobit",
+   "place": "Tobit 12:12-15",
+   "account": "At the end Raphael tells Tobit and Tobias how it was. When Tobit prayed, and Sarah too, he brought the memorial of their prayer before the Holy One, and God sent him to heal both.",
+   "quote": "And now God sent me to heal you and Sarah your daughter-in-law.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "scenes-far-apart-tied-by-one-hour": [
+  {
+   "find": "same-hour-ties-two-places",
+   "work": "Tobit",
+   "place": "Tobit 3:7-17",
+   "account": "The scene moves from Nineveh to Ecbatana with \"the same day\". It closes on both at once: at that very time Tobit goes into his house and Sarah comes down from her upper chamber.",
+   "quote": "The same day it happened to Sarah the daughter of Raguel in Ecbatana of Media,",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  }
+ ],
+ "same-small-detail-at-both-ends": [
+  {
+   "find": "dog-at-the-start-and-the-end",
+   "work": "Tobit",
+   "place": "Tobit 5:16",
+   "account": "Tobit blesses his son and the guide, and the two depart for Media. The young man's dog goes with them.",
+   "quote": "Then they both departed, and the young man’s dog went with them.",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "dog-at-the-start-and-the-end",
+   "work": "Tobit",
+   "place": "Tobit 11:4",
+   "account": "Near Nineveh Raphael and Tobias go on ahead with the bile of the fish. The dog goes after them.",
+   "quote": "So they went their way, and the dog went after them.",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "keep-it-now-hear-why-on-the-way": [
+  {
+   "find": "take-it-now-learn-why-later",
+   "work": "Tobit",
+   "place": "Tobit 6:4-8",
+   "account": "The angel tells Tobias to cut open the fish and keep its heart, liver and bile. Near Ecbatana Tobias asks what they are for. Smoke of the heart and liver drives off an evil spirit; the bile heals white films in the eyes.",
+   "quote": "Brother Azarias, of what use is the heart, the liver, and the bile of the fish?",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "scholar": "The angel does not say here that the bile is for Tobit; that comes at 11:7-8.",
+   "checked": "opened"
+  },
+  {
+   "find": "take-it-now-learn-why-later",
+   "work": "Tobit",
+   "place": "Tobit 8:2-3",
+   "account": "Going in to Sarah, Tobias remembers Raphael's words. He puts the heart and liver on the ashes of incense, and the demon flees from the smell.",
+   "quote": "But as he went, he remembered the words of Raphael,",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "take-it-now-learn-why-later",
+   "work": "Tobit",
+   "place": "Tobit 11:4-13",
+   "account": "Near Nineveh Raphael tells Tobias to take the bile in his hand. Tobias rubs it on his father's eyes. They hurt, he rubs them, the films peel away and he sees his son.",
+   "quote": "But take in your hand the bile of the fish.",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-mans-recovery-is-the-pattern-for-all": [
+  {
+   "find": "down-then-up-as-a-refrain",
+   "work": "Tobit",
+   "place": "Tobit 11:14-15",
+   "account": "The films are off and Tobit sees his son again. He weeps and blesses God, and says: you scourged, and had mercy on me.",
+   "quote": "For you scourged, and had mercy on me. Behold, I see my son Tobias.",
+   "source": "https://ebible.org/eng-web/TOB11.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "down-then-up-as-a-refrain",
+   "work": "Tobit",
+   "place": "Tobit 13:2-9",
+   "account": "In his written prayer he says it of God: he scourges and shows mercy, leads down to the grave and brings up again. Of the people: he will scourge us for our iniquities, will again show mercy and gather us. Of Jerusalem: he will scourge you for the works of your sons and again have mercy.",
+   "quote": "For he scourges, and shows mercy. He leads down to the grave, and brings up again.",
+   "source": "https://ebible.org/eng-web/TOB13.htm",
+   "checked": "opened"
+  }
+ ],
+ "goal-described-part-by-part": [
+  {
+   "find": "the-future-city-listed-part-by-part",
+   "work": "Tobit",
+   "place": "Tobit 13:16-18",
+   "account": "Tobit says Jerusalem will be built with sapphires, emeralds and precious stones, her walls, towers and battlements with pure gold, her streets paved with beryl and carbuncle. All her streets will say \"Hallelujah!\"",
+   "quote": "your walls and towers and battlements with pure gold.",
+   "source": "https://ebible.org/eng-web/TOB13.htm",
+   "checked": "opened"
+  }
+ ],
+ "rule-named-when-its-case-comes": [
+  {
+   "find": "rules-first-then-each-meets-its-case",
+   "work": "Tobit",
+   "place": "Tobit 6:13-17",
+   "account": "Tobias fears to marry Sarah, because seven husbands have died in her bride-chamber. Raphael, whom he takes for a kinsman, asks whether he does not remember his father's words that he should take a wife of his own kindred (4:12). He also tells him how to drive the demon off with smoke. When Tobias has heard this he loves her, and later he marries her (7:13).",
+   "quote": "Don’t you remember the words which your father commanded you, that you should take a wife of your own kindred?",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-first-then-each-meets-its-case",
+   "work": "Tobit",
+   "place": "Tobit 12:1-21",
+   "account": "Tobit had told his son not to let a worker's wages wait (4:14). After the journey he tells him to see that the companion has his wages, and more. The son proposes half of what he brought back, Tobit agrees, and he offers it. The companion answers that he is Raphael, sent by God, and is seen no more. No payment is told of.",
+   "quote": "See, my child, that the man which went with you have his wages, and you must give him more.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "scholar": "The text does not point back to 4:14; the link is a reader's. The \"more\" was promised to the companion in 5:15.",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-first-then-each-meets-its-case",
+   "work": "Tobit",
+   "place": "Tobit 14:11-12",
+   "account": "Tobit had told his son to bury him and to lay his mother beside him in one grave (4:3-4), and says it again at his end. Tobias buries his father, and when Anna dies he buries her with him.",
+   "quote": "When Anna died, he buried her with his father.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "scholar": "The text does not point back to 4:3-4; the link is a reader's, though Tobit repeats the request in 14:10.",
+   "checked": "opened"
+  }
+ ],
+ "one-line-kept-daily-inside-their-rule": [
+  {
+   "find": "own-food-at-a-foreign-table",
+   "work": "Tobit",
+   "place": "Tobit 1:10-13",
+   "account": "In Nineveh all Tobit's kindred eat the bread of the Gentiles. He keeps himself from it, because he remembers God. He says God then gave him favor with king Enemessar, and he became the king's purchasing agent.",
+   "quote": "but I kept myself from eating,",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "all-keys-with-one-man": [
+  {
+   "find": "seal-accounts-and-cup-in-one-hand",
+   "work": "Tobit",
+   "place": "Tobit 1:21-22",
+   "account": "Sarchedonus sets Achiacharus over all the accounts and affairs of his kingdom. Tobit lists his offices: cupbearer, keeper of the signet, steward and overseer of the accounts, appointed next to the king.",
+   "quote": "Now Achiacharus was cupbearer, keeper of the signet, steward, and overseer of the accounts.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "checked": "opened"
+  }
+ ],
+ "named-carrier-while-it-cannot-be-fixed": [
+  {
+   "find": "keeps-him-when-none-can-cure",
+   "work": "Tobit",
+   "place": "Tobit 2:10",
+   "account": "Tobit goes to the physicians and they do not help him. Achiacharus nourishes him until he goes into Elymais.",
+   "quote": "I went to the physicians, and they didn’t help me; but Achiacharus nourished me, until I went into Elymais.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "finder-does-not-approve": [
+  {
+   "find": "finder-is-not-the-one-who-vets",
+   "work": "Tobit",
+   "place": "Tobit 5:7-16",
+   "account": "Tobias tells the stranger to wait while he tells his father. Tobit says to call him in, so that he may know his tribe and whether he can be trusted with his son. After the questions Tobit offers a wage, they agree, and he tells his son to prepare.",
+   "quote": "Call him to me, that I may know of what tribe he is, and whether he be a trustworthy man to go with you.",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "checker-completes-the-proof-himself": [
+  {
+   "find": "check-passed-on-a-false-name",
+   "work": "Tobit",
+   "place": "Tobit 5:10-13",
+   "account": "Tobit asks the stranger's tribe and family. He is asked in return whether he wants a tribe or a hired man. Tobit insists, and the angel says he is Azarias, son of Ananias the great, of his kindred. Tobit welcomes him, asks him not to be angry at the question, and says he knew the father from journeys to Jerusalem.",
+   "quote": "Do you seek a tribe and a family, or a hired man which will go with your son?",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "scholar": "The reader knows from 5:4 that he is Raphael. He gives his true name in 12:15 and says nothing there of the false one.",
+   "checked": "opened"
+  }
+ ],
+ "said-shown-and-written-before-it-counts": [
+  {
+   "find": "word-then-hand-then-writing",
+   "work": "Tobit",
+   "place": "Tobit 7:12-15",
+   "account": "Raguel says to take her according to custom. He calls Sarah, takes her by the hand, gives her to Tobias after the law of Moses and blesses them. He calls his wife, takes a book, writes a contract and seals it. Then they begin to eat.",
+   "quote": "He called Edna his wife, then took a book, wrote a contract, and sealed it.",
+   "source": "https://ebible.org/eng-web/TOB07.htm",
+   "checked": "opened"
+  }
+ ],
+ "some-to-be-kept-secret-some-to-be-told": [
+  {
+   "find": "hide-the-king-s-secret-tell-god-s-works",
+   "work": "Tobit",
+   "place": "Tobit 12:6-11",
+   "account": "Raphael tells Tobit and Tobias in private that it is good to conceal the secret of a king but to reveal the works of God. A few lines later he says he will conceal nothing from them, repeats the saying word for word, and tells what he did unseen.",
+   "quote": "It is good to conceal the secret of a king, but to reveal gloriously the works of God.",
+   "source": "https://ebible.org/eng-web/TOB12.htm",
+   "checked": "opened"
+  }
+ ],
+ "leave-on-the-warning-after-one-last-duty": [
+  {
+   "find": "leave-on-the-warning-not-the-event",
+   "work": "Tobit",
+   "place": "Tobit 14:3-12",
+   "account": "Tobit tells Tobias to go into Media, for he surely believes what Jonah spoke of Nineveh. He is to bury him, and his mother with him, and not stay. Tobias buries his father, later his mother beside him, and then leaves with his family for Ecbatana.",
+   "quote": "depart from Nineveh, because those things which the prophet Jonah spoke will surely come to pass.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "checked": "opened"
+  }
+ ],
+ "check-closed-with-a-kind-word": [
+  {
+   "find": "asker-begs-pardon-for-the-check",
+   "work": "Tobit",
+   "place": "Tobit 5:10-13",
+   "account": "Tobit is about to hire a companion for his son's journey and asks the stranger's tribe and family. The stranger asks whether he wants a tribe or a hired man. Tobit says that he wants to know his kindred and name, and is given a name of his own kindred. He welcomes him, asks him not to be angry that he sought to know, and says that he knew the family. The name is not the stranger's own: he is the angel Raphael (5:4; 12:15), and Tobit does not notice.",
+   "quote": "Don’t be angry with me, because I sought to know your tribe and family.",
+   "source": "https://ebible.org/eng-web/TOB05.htm",
+   "checked": "opened"
+  }
+ ],
+ "store-safe-but-road-shut": [
+  {
+   "find": "road-to-the-store-closes",
+   "work": "Tobit",
+   "place": "Tobit 1:15-20",
+   "account": "When Sennacherib reigns the highways are troubled, and Tobit can no longer go to Media where his silver lies. Later all his goods in Nineveh are taken by force, and he is left with only his wife and his son.",
+   "quote": "In his time, the highways were troubled, and I could no longer go into Media.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
+   "scholar": "That the silver escaped the seizure because it lay far off is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "harmed-in-the-unusual-state-after": [
+  {
+   "find": "harm-by-way-of-the-good-deed",
+   "work": "Tobit",
+   "place": "Tobit 2:9-10",
+   "account": "Back from the burial and polluted, Tobit sleeps by the wall of his courtyard with his face uncovered. He does not know there are sparrows in the wall. Their warm dung falls into his open eyes and white films come over them. The physicians do not help him.",
+   "quote": "I didn’t know that there were sparrows in the wall.",
+   "source": "https://ebible.org/eng-web/TOB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "found-at-every-failure-taken-for-the-cause": [
+  {
+   "find": "whoever-was-there-each-time-is-blamed",
+   "work": "Tobit",
+   "place": "Tobit 3:7-10",
+   "account": "Sarah has been given to seven husbands, and the evil spirit Asmodaeus killed each before he lay with her. Her father's maidservants say to her that she strangles her husbands, and tell her to go with them. She is so grieved that she thinks of hanging herself.",
+   "quote": "Do you not know that you strangle your husbands?",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  }
+ ],
+ "who-else-will-carry-it": [
+  {
+   "find": "stopped-by-who-would-pay",
+   "work": "Tobit",
+   "place": "Tobit 3:10",
+   "account": "Grieved by the maidservants, Sarah thinks of hanging herself. She says she is her father's only daughter; it would be a reproach to him and bring his old age to the grave with sorrow. She prays instead.",
+   "quote": "If I do this, it will be a reproach to him, and I will bring down his old age with sorrow to the grave.",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "stopped-by-who-would-pay",
+   "work": "Tobit",
+   "place": "Tobit 6:13-14",
+   "account": "Tobias hesitates to marry Sarah, whose seven husbands died. He is his father's only son, he says; if he dies his parents go to the grave in sorrow and have no other son to bury them. The angel answers his fear and he goes on.",
+   "quote": "They have no other son to bury them.",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "what-do-i-alone-know": [
+  {
+   "find": "ready-to-go-so-tell-what-only-you-know",
+   "work": "Tobit",
+   "place": "Tobit 4:1-2",
+   "account": "On the day of his prayer Tobit remembers the money left with Gabael. He says to himself: I have asked for death; why do I not call my son and explain the money before I die?",
+   "quote": "I have asked for death; why do I not call my son Tobias, that I may explain to him about the money before I die?",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "goods-last-principles-first": [
+  {
+   "find": "called-for-one-thing-taught-the-rest-first",
+   "work": "Tobit",
+   "place": "Tobit 4:1-21",
+   "account": "Tobit calls Tobias to tell him of the money. He speaks first of burial, his mother, alms, marriage, wages, drink and counsel, and asks him to keep these commandments in mind. Then he says, \"And now I explain to you about the ten talents\".",
+   "quote": "And now, my child, remember my commandments, and let them not be blotted out of your mind.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  }
+ ],
+ "attacker-kept-as-the-remedy": [
+  {
+   "find": "attacker-becomes-the-supply",
+   "work": "Tobit",
+   "place": "Tobit 6:2-8",
+   "account": "At the Tigris a fish leaps out and would have swallowed the young man. The angel says to grab it, and he hauls it onto the land. The angel has him keep the heart, liver and bile. They roast the fish and eat it.",
+   "quote": "a fish leaped out of the river, and would have swallowed up the young man.",
+   "source": "https://ebible.org/eng-web/TOB06.htm",
+   "checked": "opened"
+  }
+ ],
+ "grave-dug-in-secret-and-filled-in": [
+  {
+   "find": "grave-dug-in-secret-and-filled-in",
+   "work": "Tobit",
+   "place": "Tobit 8:9-18",
+   "account": "While the couple sleep Raguel gets up and digs a grave, lest Tobias die too. He has his wife send a maidservant to see if he lives; if not, they will bury him and no man will know. She finds them both asleep and says he is alive. Raguel blesses God and orders his servants to fill the grave.",
+   "quote": "If not, we will bury him, and no man will know it.",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "checked": "opened"
+  }
+ ],
+ "handed-over-in-two-parts": [
+  {
+   "find": "half-now-the-rest-when-we-are-gone",
+   "work": "Tobit",
+   "place": "Tobit 8:20-21",
+   "account": "Raguel swears that Tobias shall not leave before the fourteen days are done. Then he is to take half of his goods and go safely to his father, and the rest when Raguel and his wife die.",
+   "quote": "that then he should take half of his goods, and go in safety to his father; and the rest, said he, when my wife and I die.",
+   "source": "https://ebible.org/eng-web/TOB08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "half-now-the-rest-when-we-are-gone",
+   "work": "Tobit",
+   "place": "Tobit 10:10",
+   "account": "The feast is over and Tobias asks to go home. Raguel gives him his wife Sarah and half his goods, servants, cattle and money.",
+   "quote": "Raguel arose, and gave him Sarah his wife, and half his goods, servants and cattle and money;",
+   "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "half-now-the-rest-when-we-are-gone",
+   "work": "Tobit",
+   "place": "Tobit 14:12-13",
+   "account": "Years later Tobias goes back to Raguel in Ecbatana. He buries both parents-in-law and inherits their possessions, and his own father's too.",
+   "quote": "and he inherited their possessions, and his father Tobit’s.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "checked": "opened"
+  }
+ ],
+ "which-duty-needs-me-in-person": [
+  {
+   "find": "bound-here-so-another-goes",
+   "work": "Tobit",
+   "place": "Tobit 9:1-6",
+   "account": "Tobias may not leave the feast, and his father is counting the days. He asks Raphael to take a servant and two camels, go to Gabael, collect the money and bring him to the feast. Raphael lodges there, receives the bags, and next morning both come to the feast.",
+   "quote": "because Raguel has sworn that I must not depart.",
+   "source": "https://ebible.org/eng-web/TOB09.htm",
+   "checked": "opened"
+  }
+ ],
+ "trouble-behind-the-request-is-met": [
+  {
+   "find": "need-met-and-not-the-request",
+   "work": "Tobit",
+   "place": "Tobit 3:6-17",
+   "account": "Tobit, who is blind, asks that his spirit be taken from him, because he has heard false reproaches and there is much sorrow in him. The same day Sarah, whose seven husbands have died, asks to be released from the earth; if that does not please God, she asks for pity and to hear no more reproach. Both prayers are heard. Raphael is sent to take the white films from his eyes and to give her as wife to Tobias. Neither dies then; later he sees again (11:13) and she is married (7:13).",
+   "quote": "Command that I be released from my distress, now, and go to the everlasting place.",
+   "source": "https://ebible.org/eng-web/TOB03.htm",
+   "scholar": "The text does not remark that they get something other than they first asked for; that is a reader's comparison. Tobit does not name his blindness in the prayer.",
+   "checked": "opened"
+  }
+ ],
+ "full-farewell-early-short-one-at-the-end": [
+  {
+   "find": "farewell-given-early-and-again-at-the-end",
+   "work": "Tobit",
+   "place": "Tobit 4:1-21",
+   "account": "Tobit has asked for death. He remembers the money he left in trust and calls his son to explain about it before he dies. First he tells him to bury him and to honor his mother, and gives him many rules. Only at the end does he tell him of the ten talents left with Gabael. The son promises to do it all and asks how he can get the money (5:1-2).",
+   "quote": "My child, if I die, bury me. Don’t despise your mother.",
+   "source": "https://ebible.org/eng-web/TOB04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "farewell-given-early-and-again-at-the-end",
+   "work": "Tobit",
+   "place": "Tobit 14:3-12",
+   "account": "Grown very old, Tobit calls his son again, now with his son's six sons. He asks again to be buried, and his wife with him, and speaks again of keeping the law and of alms. New is the order to leave Nineveh for Media, because the city will be overthrown. While he is speaking he dies. When his mother too is buried, the son moves to Ecbatana.",
+   "quote": "Behold, I have grown old, and am ready to depart out of this life.",
+   "source": "https://ebible.org/eng-web/TOB14.htm",
+   "scholar": "The text does not point back to the first farewell; the comparison is a reader's.",
+   "checked": "opened"
+  }
+ ],
+ "host-keeps-his-guess-while-he-asks": [
+  {
+   "find": "known-step-by-step",
+   "work": "Tobit",
+   "place": "Tobit 7:2-7",
+   "account": "Raguel tells his wife how much the young man resembles his cousin Tobit. He asks where they are from: Naphtali, captives in Nineveh. Do they know Tobit? They do. Is he well? He is. Then Tobias says, \"He is my father\", and Raguel springs up and kisses him.",
+   "quote": "This young man really resembles Tobit my cousin!",
+   "source": "https://ebible.org/eng-web/TOB07.htm",
+   "checked": "opened"
+  }
+ ],
+ "a-report-cannot-stand-in-for-seeing-him": [
+  {
+   "find": "a-message-will-not-do",
+   "work": "Tobit",
+   "place": "Tobit 10:7-9",
+   "account": "Tobias asks to leave because his parents no longer look to see him. Raguel asks him to stay and offers to send to his father to say how things are. Tobias says: no, send me away to my father.",
+   "quote": "Tobias said, “No. Send me away to my father.”",
+   "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  }
+ ]
+}

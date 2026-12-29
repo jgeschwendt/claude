@@ -1,0 +1,1519 @@
+{
+ "record-the-retraction": [
+  {
+   "find": "school-changes-its-teaching",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:3",
+   "account": "Bet Hillel ask why, and are told that the vessel is impure and cannot screen. They press the point about the food inside and are answered. Then they change their mind and teach according to Bet Shammai.",
+   "quote": "Then Beth Hillel changed their mind and taught according to the opinion of Beth Shammai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "school-changes-its-teaching",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:4",
+   "account": "A flagon of pure liquid is defiled for seven days while the liquid stays clean, and a woman and her trough are defiled while the dough stays clean. If the liquid or dough is moved to another vessel it becomes unclean. The text adds that Bet Hillel changed their opinion and taught as Bet Shammai; no argument is given here.",
+   "quote": "Bet Hillel changed their opinion and taught as Bet Shammai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "three-graves-make-a-graveyard": [
+  {
+   "find": "three-graves-make-a-graveyard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 16:3",
+   "account": "One unexpected body is moved, and two are moved. At the third, if they lie in a plausible spacing, the place counts as a graveyard and may not be cleared piece by piece. The finder searches twenty cubits on; a new find at the far end starts another twenty.",
+   "quote": "he must search for a further twenty cubits from that place, since there are already grounds for belief",
+   "source": "https://www.sefaria.org/Mishnah_Oholot.16.3",
+   "checked": "opened",
+   "also": [
+    "Bava Kamma 2:4, an ox becomes a known gorer after three days and loses the label after three quiet ones"
+   ]
+  }
+ ],
+ "unit-defined-beside-the-figure": [
+  {
+   "find": "measure-names-its-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:3",
+   "account": "A drill hole in the skull is one measure of deficiency. The text asks of what drill they spoke. Rabbi Meir says the small one used by physicians; the sages say the large one in the Temple chamber.",
+   "quote": "Of what drill did they speak? Of the small one [used] by physicians, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "measure-names-its-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:6",
+   "account": "A beam brings uncleanness to all beneath it if it is one handbreadth wide. The text turns width into a distance around: three handbreadths for a round beam and four for a square one. It gives the reason, that a square is a quarter greater than a circle.",
+   "quote": "If it is round, its circumference must be three handbreadths; If square, four handbreadths",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-step-away-costs-less": [
+  {
+   "find": "chain-weakens-to-fixed-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 1:1-3",
+   "account": "The Mishnah counts two, three and four that are defiled through a corpse; in each count the last is defiled only until evening and the rest for seven days. A person who touches a corpse gives a chain of two; vessels touching vessels give three; vessels, then a person, then vessels give four. Rabbi Akiva says he has a fifth, starting with a peg fixed in a tent. They answer him that the tent does not count.",
+   "quote": "Four are defiled through a corpse, three being defiled with seven days’ defilement and one with a defilement lasting until the evening.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-case-then-one-fact-changed": [
+  {
+   "find": "rule-then-turn-each-assumption",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 9:1-8",
+   "account": "A beehive lies in a doorway with its mouth outside. The uncleanness is put below, in the house, above and within. The case is then raised a handbreadth, made defective or stuck in place, and lastly turned with its mouth inward, and each time the places are asked again.",
+   "quote": "When do these rules apply? When the mouth [of the hive is pointing] outwards",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-then-turn-each-assumption",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 9:11-14",
+   "account": "The hive is taken to the open air, lying on its side and then standing on its base. Again the text asks about on the ground or raised, a sound vessel or a defective one. Rabbi Eliezer and Rabbi Shimon say of the defective hive that uncleanness neither rises into it nor descends from it.",
+   "quote": "uncleanness can neither ascend into [the defective hive] nor descend from it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-then-turn-each-assumption",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 9:16",
+   "account": "A jar stands on its base in the open with uncleanness under it, in it, or below its bulging side. After the rulings the text says they apply only when the jar is clean. If it was unclean, raised, covered or upside down, everything becomes unclean.",
+   "quote": "When do these rules apply? When the jar is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-then-turn-each-assumption",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 4:3",
+   "account": "A cupboard's wheeled base sticks out behind it, with uncleanness inside it under the roof beams, and the house stays clean. The text then gives three conditions: a cubic handbreadth of space, not easily detached, and a cupboard of the set size.",
+   "quote": "When there is a space of one cubic handbreadth, when it is not easily detachable, and when the cupboard is of the stipulated size.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-cite-the-same-case-for-different-things": [
+  {
+   "find": "source-named-in-two-opposite-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:5",
+   "account": "What is 'mixed blood'? Rabbi Akiva says an eighth in life and an eighth after death; Rabbi Ishmael says a quarter of each; Rabbi Elazar bar Judah says these are both as water. The next answer is blood streaming from a crucified person, which is unclean, while blood dripping from a corpse is clean. Rabbi Judah says the reverse: the streaming is clean and the dripping unclean.",
+   "quote": "Rabbi Judah says: not so, but that which streams forth is clean and that which drips forth is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "compare-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 1:4-5",
+   "account": "Persons and vessels are each stricter than the other for corpse defilement: vessels can make a series of three where persons make two, but a person in the middle makes a series of four possible. The same is done for persons and garments with a zav. A person who touches a zav can defile garments and touched garments cannot; garments that support a zav defile persons, and a person who supports him does not.",
+   "quote": "A greater stringency applies to persons than to vessels and to vessels than to persons.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "decide-it-rule-by-rule-not-by-kind": [
+  {
+   "find": "two-duties-judged-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:7",
+   "account": "One buys a field in Syria near the land of Israel. If he can enter it in cleanness it is deemed clean, and if not, unclean. In both cases it is subject to tithes and sheviit.",
+   "quote": "If he can enter it in cleanness, it is deemed clean and is subject to [the laws of] tithes and sheviit [produce]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-wide-an-opening-makes-two-one": [
+  {
+   "find": "how-wide-is-a-real-split",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 11:1",
+   "account": "A house is split. Uncleanness in the outer part leaves vessels in the inner part clean. For uncleanness in the inner part, Bet Shammai ask for a split of four handbreadths and Bet Hillel for any size. Rabbi Yose reports Bet Hillel as saying one handbreadth.",
+   "quote": "Rabbi Yose says in the name of Bet Hillel: [when it is] one handbreadth wide.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "side-room-spoils-the-hall-not-back": [
+  {
+   "find": "flows-out-not-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:7",
+   "account": "A covered drain runs under a house. With space and outlet of a handbreadth, neither side affects the other. With the space but a smaller outlet, uncleanness in the drain defiles the house, but uncleanness in the house leaves the drain clean. With neither, each defiles the other.",
+   "quote": "for the manner of the uncleanness is to go out and not to go in",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flows-out-not-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 4:1-2",
+   "account": "A cupboard stands in a house. Uncleanness in it defiles the house, but uncleanness in the house leaves its contents clean. The same holds for a drawer whose outlet is less than a handbreadth; there Rabbi Yose declares the house clean, since the thing could be taken out in halves or burnt where it stands.",
+   "quote": "If there is uncleanness inside [the cupboard], the house is unclean; If there is uncleanness in the house that which is within [the cupboard] remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flows-out-not-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 4:3",
+   "account": "The cupboard stands in the doorway and opens outward. Now uncleanness in it leaves the house clean, and uncleanness in the house defiles what is in it. The same reason is given for the reversed result.",
+   "quote": "If there is uncleanness in the house, that which is within [the cupboard] becomes unclean, for the manner of uncleanness is to go out and not to go in.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flows-out-not-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 9:9-10",
+   "account": "A hive wholly inside the house, too near the beams, defiles the house from within but is not defiled by it. A hive standing in the doorway, too near the lintel, gives the reverse. Both are explained by the same line.",
+   "quote": "If there is uncleanness within it, the house remains clean. But if there is uncleanness in the house, what is within [the hive] becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flows-out-not-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:4",
+   "account": "A house is sectioned off by boards or curtains from the sides or the roof beams. Uncleanness in the house leaves the vessels behind the partition clean. Uncleanness behind the partition defiles vessels in the house. As for vessels behind the partition, they are unclean if there is a handbreadth of space there, and if not they are clean. No reason is given here.",
+   "quote": "If there is uncleanness beyond the partition, vessels in the house become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flows-out-not-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 14:4",
+   "account": "A projection runs all round a house, three fingerbreadths over the doorway. Uncleanness in the house defiles vessels beneath the projection. With uncleanness beneath the projection, Rabbi Eliezer says the house is unclean and Rabbi Joshua says clean. The text gives no reason here.",
+   "quote": "If the uncleanness is beneath [the projection]: Rabbi Eliezer declares the house unclean, But Rabbi Joshua declares it clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "carries-it-on-or-keeps-it-off": [
+  {
+   "find": "spreads-but-does-not-shield",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 8:1-5",
+   "account": "The chapter opens with four classes: bring and protect, bring only, protect only, neither. A chest that holds forty seahs brings and protects; the same chest holding less only brings. A curtain protects when made into a tent and not otherwise. A loom, bed-ropes and window lattices protect but do not bring; seeds, hail and a flying bird do neither.",
+   "quote": "Some things bring forth uncleanness and [also] a protect [against it]; [Some things] bring forth uncleanness but do not protect against it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "spreads-but-does-not-shield",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 6:1",
+   "account": "Persons and vessels can form a tent to bring uncleanness but not to keep things clean. When four people carry a chest, uncleanness on one side of it defiles vessels on the other; Rabbi Eliezer says they are clean. If the chest rests on four stones or on any living creature, vessels on the other side stay clean.",
+   "quote": "Both persons and vessels can form ‘tents’ to bring uncleanness, but not to [protect objects so that they] remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-side-did-he-touch": [
+  {
+   "find": "side-touched-sets-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:2",
+   "account": "The sloping sides of a tent count as the tent. With uncleanness inside, touching it from the inside defiles for seven days and from the outside until evening. With uncleanness outside, it is the other way round.",
+   "quote": "a person who touches [the tent] from the inside acquires a seven [days’] defilement, but from the outside, a defilement [lasting till] evening",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shape-tells-where-inside-reaches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 9:15",
+   "account": "A coffin broad below and narrow above defiles one who touches it above but not below. Broad above and narrow below, it defiles anywhere. For an even one Rabbi Eliezer says anywhere; Rabbi Joshua says a handbreadth from the bottom is clean and above that unclean. If made like a case, it is clean except where it opens.",
+   "quote": "If it was made like a case, a person touching it anywhere remains clean, except at the place where it opens.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ways-across-listed-for-each-link": [
+  {
+   "find": "channels-by-portion",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:1-3",
+   "account": "One list names what defiles by overshadowing, such as a corpse, an olive-size of flesh, or the spine. A second names what defiles by contact and carriage but not by overshadowing: a barleycorn of bone, foreign earth, a bet peras, a limb without its flesh, a deficient spine or skull.",
+   "quote": "The following defile by contact and carriage but not by overshadowing",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "channels-by-portion",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:2-3",
+   "account": "A field in which a grave was plowed conveys uncleanness by contact and carriage but not by overshadowing. A field in which a grave was lost conveys it by all three.",
+   "quote": "[Such a field] conveys uncleanness by contact, carriage and overshadowing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "big-enough-to-be-its-own-place": [
+  {
+   "find": "pocket-needs-room-of-its-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:5",
+   "account": "A house is partitioned off from the floor. With uncleanness in the house, vessels beneath the partition are clean if there is a cubic handbreadth there. If not they are unclean, since the floor counts as the house all the way down.",
+   "quote": "since the floor of the house is reckoned as the house even to the nethermost deep",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "pocket-needs-room-of-its-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:6",
+   "account": "A house is filled with straw up to near the beams. With uncleanness outside the straw, vessels within it are clean if they have a cubic handbreadth of space and unclean if not. If a handbreadth is left between straw and beams, the vessels are unclean either way.",
+   "quote": "If they are in a space of a cubic handbreadth, they remain clean, But if not they become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "pocket-needs-room-of-its-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 11:9",
+   "account": "Uncleanness is in a house with a cellar. Vessels in the cellar's walls stay clean if their place holds a cubic handbreadth, and if not they are unclean. If the cellar's walls are wider apart than the house's, they are clean either way.",
+   "quote": "vessels in the walls of the cellar remain clean, if the place where they are has a content of one cubic handbreadth",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-label-over-unlike-cases": [
+  {
+   "find": "three-kinds-of-suspect-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:2",
+   "account": "A field where a grave was plowed may be planted with anything but sown only with what is reaped. If such produce was plucked, it is threshed in the field and sifted through two sieves, says Rabbi Meir; the sages say two for grain and three for pulse. The stubble and stalks are burnt.",
+   "quote": "A field in which a grave was plowed may be planted with any kind of plant, But must not be sown with any kind of seed, except with seed [yielding produce] which is reaped.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "three-kinds-of-suspect-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:3-4",
+   "account": "A field where a grave was lost may be sown with anything but not planted, and only shade-trees may stay. A kokhin field may be neither planted nor sown, but its earth is clean and ovens for holy use may be made of it.",
+   "quote": "A field in which a grave has been lost may be sown with any kind of seed, But must not be planted with any kind of plant",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "support-counts-the-support-of-it-does-not": [
+  {
+   "find": "dependency-stops-at-first-degree",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:4",
+   "account": "The covering stone of a grave and the stone it rests on defile by contact and overshadowing. Rabbi Eliezer says also by carriage; Rabbi Joshua says by carriage only if there is grave dust beneath them. The buttressing stone is defined as the one that supports the cover. A stone that supports the buttressing stone is clean.",
+   "quote": "But the stone that serves as buttress to the buttressing stone is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-runs-past-does-not-add-up": [
+  {
+   "find": "running-or-pooled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:3",
+   "account": "Blood is poured out in the open. If the place slopes and a person or vessel overshadows part of it, he stays clean. If there is a hollow or the blood has congealed, he becomes unclean. The same split is made for blood on a threshold that slopes in or out of the house.",
+   "quote": "If it was a cavity, or if the blood congealed, he [becomes] unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-by-nature-not-by-hand": [
+  {
+   "find": "attached-counts-by-nature-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:3-4",
+   "account": "Teeth, hair and nails are the only parts of a corpse that are not unclean, yet when joined to it they are. If the corpse is outside and its hair inside, the house is unclean. Two bones with half-olives of flesh, brought partly in, defile the house; but if a person set the flesh into the bone, the house is clean.",
+   "quote": "connections created by human agency are not [regarded as] connections",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fluttering-it-links-nothing-tied-down-it-does": [
+  {
+   "find": "only-the-fixed-can-carry",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 8:5",
+   "account": "Things that leap from place to place, a flying bird, a loosely flapping garment and a ship floating free neither bring uncleanness nor protect. If the ship is tied so it stays steady, or a stone holds the garment down, it can bring uncleanness. Rabbi Yose says a house on a ship cannot.",
+   "quote": "If the ship were tied with something that can keep it steady, or a stone were [placed so as] to hold down the garment, it can bring uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cramped-it-strikes-in-a-line-with-room-it-fills": [
+  {
+   "find": "boxed-in-goes-straight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:1",
+   "account": "A solid tomb monument touched from the side leaves a person clean, since its uncleanness goes only up and down. If there is a cubic handbreadth free where the uncleanness is, touching it anywhere defiles, because it is like a closed grave. A wall with such a space defiles every story above it, even ten.",
+   "quote": "But if there was a [free] space of a cubic handbreadth in the place where the uncleanness was, a person touching it anywhere becomes unclean, because it is like a closed grave.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "boxed-in-goes-straight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:6-7",
+   "account": "A beam a handbreadth wide conveys uncleanness to everything beneath it; a narrower one leaves the uncleanness to go straight up and down. A pillar lying in the open has the same split at a circumference of twenty-four handbreadths.",
+   "quote": "If it is not [one handbreadth wide], the uncleanness cleaves upwards and downwards.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "boxed-in-goes-straight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:7",
+   "account": "A house is filled with earth or pebbles that the owner decided to leave there. Even if the uncleanness is beside the vessels, it goes only up and down. The same is said of a heap of produce or a mound of pebbles.",
+   "quote": "even if the uncleanness is by the side of the vessels, the uncleanness cleaves upwards and downwards",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "aligned-or-staggered",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:3",
+   "account": "Jars stand in the open, touching each other. When they are clean, uncleanness beneath one goes only up and down. When they were unclean or are raised a handbreadth, uncleanness beneath one defiles what is beneath all.",
+   "quote": "if there is uncleanness beneath one of them, what is beneath all becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "someone-steps-over-the-gap-and-joins-it": [
+  {
+   "find": "passer-by-closes-the-gap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 10:1",
+   "account": "A hatchway of a handbreadth keeps the house and the space below the hatch apart. Uncleanness in one leaves the other clean. If a person puts his foot over the hatchway, he has combined with the roof to bring the uncleanness.",
+   "quote": "and a person placed his foot above [the hatchway] he has combined [with the roof to bring] uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "passer-by-closes-the-gap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 11:2",
+   "account": "A portico is split, and uncleanness on one side leaves the other clean. A leg or a reed laid over the split joins them. A reed on the ground forms no passage until it is a handbreadth up.",
+   "quote": "If a person placed his leg or a reed above [the split], he has combined [with the roof to bring the] uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "passer-by-closes-the-gap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:10",
+   "account": "Each of two houses holds half an olive of a corpse, and a man puts one hand into each. If his hands are a handbreadth wide he brings uncleanness; if not, he does not.",
+   "quote": "Two houses, and in each there is a half an olive's worth of corpse and he puts one hand into each house",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-layer-of-the-pile-is-measured": [
+  {
+   "find": "stack-measured-by-its-top",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 11:3",
+   "account": "A thick jacket or block does not bring uncleanness until it is a handbreadth off the ground. Folded garments do not until the uppermost is. For a person lying there, Bet Shammai say he does not bring it; Bet Hillel say a person is hollow and his upper side brings it.",
+   "quote": "a person is hollow and his uppermost side brings the uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stack-measured-by-its-top",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:1",
+   "account": "The same rule is given again for the jacket, the block and the folded garments, and is applied to wooden tablets. If they are of marble, the uncleanness goes only up and down.",
+   "quote": "Tablets of wood [placed] one above the other do not bring uncleanness unless the uppermost is one handbreadth high off the ground",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "covers-in-line-or-overlapping": [
+  {
+   "find": "aligned-or-staggered",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:5",
+   "account": "Bare roof beams of a house and upper story lie in line: uncleanness beneath one defiles only what is beneath that one. When the upper beams lie over the gaps between the lower, uncleanness beneath one defiles what is beneath all of them.",
+   "quote": "If there is uncleanness beneath one of them, what is beneath all of them becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "aligned-or-staggered",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 14:5-7",
+   "account": "Two projections a handbreadth wide stand one above the other with a handbreadth between. If they are in line, uncleanness below stays below and uncleanness between stays between. If the upper overlaps the lower by a handbreadth, both spaces are joined. If it overlaps by less, uncleanness below still reaches both; when it is between them, Rabbi Eliezer joins the two spaces and Rabbi Joshua leaves what is beneath the lower one clean. With less than a handbreadth between them, uncleanness between goes up to the sky and not below. If they are narrower than a handbreadth, it only goes straight up and down.",
+   "quote": "If the upper [projection] overlapped the lower to the extent of one handbreadth: If there is uncleanness beneath or between them, what is beneath and between them becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "under-the-hole-and-under-the-roof": [
+  {
+   "find": "open-shaft-stands-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:2",
+   "account": "Netting lies over the mouth of an oven that is closed with a sealed lid. Uncleanness below or above the netting makes everything unclean, except what is straight above the oven's air-space. Uncleanness straight above the air-space defiles only what is above it, up to the sky.",
+   "quote": "But what is directly [above] the air-space of the oven remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "open-shaft-stands-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 10:4",
+   "account": "Hatchways of a handbreadth lie one above the other. Uncleanness in the house leaves clean what is straight below the hatchways, and uncleanness there leaves the house clean.",
+   "quote": "If the uncleanness is directly [below] the hatchways, the house remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clean-itself-but-its-post-is-not": [
+  {
+   "find": "taints-by-its-post",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:9",
+   "account": "A tightly sealed jar of clean liquid has been made the covering stone of a tomb. One who touches it is unclean for seven days, but the jar and its liquid stay clean. One who touches an animal used that way is unclean for seven days too. Rabbi Meir says that anything with the breath of life does convey uncleanness as a covering stone.",
+   "quote": "a person touching it contracts seven-day uncleanness but the jar and the liquid remain clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Other texts of this line have Rabbi Meir say that a living thing does not convey it (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "upper-floor-is-safe-if-its-way-in-is-the-same": [
+  {
+   "find": "upper-door-in-line-with-lower",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 17:5",
+   "account": "A house with an upper story has been built on a field in which a grave was lost. If the entrance of the upper room is directly above the entrance of the house, the upper story stays clean. If not, it becomes unclean. No reason is given.",
+   "quote": "If the entrance of the upper room was directly above the entrance of the house, the upper story remains clean; But if not the upper story becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Why the line of the doors matters is not said; the take is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "pipe-that-cannot-catch-it": [
+  {
+   "find": "plug-that-can-be-tainted-passes-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 10:4-5",
+   "account": "Several hatchways stand one above the other. If something susceptible is placed in one of them, everything becomes unclean. If it is insusceptible, what is below becomes unclean but what is above stays clean. For small hatchways with uncleanness straight below, the same split is made.",
+   "quote": "If the article is insusceptible to uncleanness, what is below becomes unclean, but what is above remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-two-events-other-order-other-verdict": [
+  {
+   "find": "order-of-arrival-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:5",
+   "account": "Of twins, if the first comes out dead and the second alive, the living one is clean. If the first is alive and the second dead, the living one is unclean. Rabbi Meir says it depends on the sac: in one sac unclean, in two clean.",
+   "quote": "If the first was alive and the second dead, the [live child] is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "order-of-arrival-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 10:2",
+   "account": "A small hatchway has uncleanness straight below it and a man's leg above it. Rabbi Meir says he is unclean. The sages say he is unclean if the uncleanness was there before his leg, and clean if his leg was there first. Rabbi Shimon adds two men's legs, one above the other: if the first man withdraws, the second stays clean, because the first leg was there before.",
+   "quote": "if his leg was [in position] before the uncleanness, he remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-exit-named-frees-the-other-doors": [
+  {
+   "find": "known-exit-clears-other-doors",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:3",
+   "account": "A corpse lies in a house with many doors and all are unclean. If one is opened, that one is unclean and the rest are clean. Intending to carry the corpse out by one door, or by a window four handbreadths square, protects all the others. Bet Shammai say the intention must come before the death; Bet Hillel say even after it.",
+   "quote": "If one of them was opened, that one becomes unclean but all the rest remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "known-exit-clears-other-doors",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:6",
+   "account": "The size of the opening that keeps uncleanness from the other openings depends on what lies inside: one handbreadth for an olive-size, four for a whole corpse. For letting uncleanness out, one handbreadth is enough. More than an olive-size counts as a whole corpse; Rabbi Yose says only the spine and the skull do.",
+   "quote": "for a [whole] corpse, an opening of four handbreadths [square, is enough] to prevent the uncleanness from [spreading to the other] openings",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleaned-before-it-leaves-the-suspect-ground": [
+  {
+   "find": "crop-worked-inside-sifted-and-rest-burnt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:2",
+   "account": "A field in which a grave was plowed may be sown only with seed whose produce is reaped. If the produce was plucked, the threshing-floor is piled up in the field itself. Rabbi Meir says the grain is sifted through two sieves. The sages say two for grain and three for pulse. The stubble and the stalks are burnt.",
+   "quote": "the threshing-floor must be piled up in [the field] itself, and the [grain] sifted through two sieves, the words of Rabbi Meir",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the plucked produce may hold pieces of bone is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "stranger-cannot-change-its-status": [
+  {
+   "find": "cannot-taint-what-is-not-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 17:3",
+   "account": "One who plows from a pit or heap of bones, or a field where a grave was lost or found later, or plows a field not his own, does not make a bet peras; nor does a non-Jew. The rule does not apply even to Samaritans.",
+   "quote": "Or if he plows a field which was not his own, Or if a non-Jew plowed, he does not make a bet peras.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cannot-taint-what-is-not-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 17:4",
+   "account": "Rain washes soil from a bet peras to a clean field below, enough to change its colour from red to white or white to red. This does not make it a bet peras.",
+   "quote": "this does not make it a bet peras",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "split-at-the-middle-and-the-middle-is-both": [
+  {
+   "find": "shared-wall-split-at-middle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 6:3",
+   "account": "A house wall faces the open and has uncleanness in it. In the inner half it makes the house unclean and what is above the wall clean; in the outer half the reverse. Exactly in the middle the house is unclean, and Rabbi Meir and the sages differ about what is above. Rabbi Judah says the whole wall belongs to the house.",
+   "quote": "Rabbi Judah says: the whole of the wall belongs to the house.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-wall-split-at-middle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 6:4",
+   "account": "A wall stands between two houses. The house nearer the uncleanness is unclean and the other clean; in the middle both are unclean. Vessels in the wall are treated by the same halves, and so is plaster between a house and its upper story. Rabbi Judah gives all the plaster to the upper story.",
+   "quote": "If [the uncleanness] is in the middle, both are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-wall-split-at-middle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 4:1",
+   "account": "A cupboard stands in the open. Uncleanness within it leaves vessels in the niches of its walls clean, and the reverse. Rabbi Yose says it goes half and half.",
+   "quote": "Rabbi Yose says: half and half.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-wall-split-at-middle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:8",
+   "account": "An olive-size lies beneath the threshold. The case is judged by the half in which it lies. If instead it is stuck to the threshold, Rabbi Eliezer says the house is unclean and Rabbi Joshua says clean.",
+   "quote": "If it was placed beneath the threshold, the [case] is judged by the half [in which the uncleanness is found].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "priority-ends-once-the-greater-part-is-out": [
+  {
+   "find": "priority-flips-at-the-greater-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:6",
+   "account": "If a woman has trouble giving birth, they cut up the child in her womb and bring it out limb by limb, because her life comes before its life. If the greater part has come out, it may not be touched, for one life is not set aside for another.",
+   "quote": "But if the greater part has come out, one may not touch it, for one may not set aside one person's life for that of another.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "relief-only-if-the-trouble-came-after": [
+  {
+   "find": "relief-only-if-trouble-came-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:1",
+   "account": "After the two procedures for harvesting, Rabbi Yose asks when these rules apply. Only for a vineyard which subsequently became a bet peras, he says. A person who plants vines in a bet peras must sell the grapes in the market.",
+   "quote": "[Only] in the case of a vineyard which subsequently became a bet peras; but a person who plants [vines] in a bet peras must sell [the grapes] in the market.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "good-where-it-lies-and-spoiled-by-the-move": [
+  {
+   "find": "safe-until-moved",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:4",
+   "account": "A flagon full of pure liquid is over the uncleanness: the flagon is defiled for seven days and the liquid stays clean. If it is poured into another vessel it becomes unclean. The same is said of dough in a trough when it is turned out into another vessel.",
+   "quote": "the flagon is defiled with seven days' impurity but the liquid remains clean. But if one poured it out into another vessel, it becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "inside-crew-and-outside-crew-never-touch": [
+  {
+   "find": "two-crews-meet-at-the-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:1",
+   "account": "To harvest a bet peras, Bet Hillel say the harvesters and vessels are sprinkled twice, they harvest and bring the grapes out, and others take these to the winepress; if the second group touches the first they become unclean. Bet Shammai say one man cuts with a sickle wrapped in sinew-rope or with a sharp flint, lets the grapes fall in a basket and takes them himself. Rabbi Yose limits all this to a vineyard that later became a bet peras; who plants in one must sell in the market.",
+   "quote": "Others then receive [the grapes] and take them to the winepress. If the latter set [of persons] came into contact with the former, they become unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "suspect-rule-traced-to-its-case-and-narrowed": [
+  {
+   "find": "misheard-rule-rebuilt-from-its-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 16:1",
+   "account": "The rule says all movable things convey uncleanness at the thickness of an ox-goad. Rabbi Tarfon swears by his sons that someone heard and misunderstood: a farmer passed with a goad on his shoulder, one end overshadowed a grave, and he was declared unclean on account of vessels overshadowing a corpse. Rabbi Akiva fixes it so the sages' words can stand. At goad thickness they defile the one carrying them, at any thickness themselves, and at a handbreadth other people or vessels.",
+   "quote": "I can fix [the halakhah] so that the words of the sages can exist [as they are]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "misheard-rule-rebuilt-from-its-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 16:2",
+   "account": "The text asks 'How so?' and shows the scopes by cases. A spindle in a wall with half an olive above it and half below becomes unclean itself, whatever its thickness. A pot seller's yoke has one end over a grave: vessels on the other side are clean, unless the yoke is a handbreadth wide.",
+   "quote": "Hence it is found that [a movable object] conveys uncleanness to come upon itself whatever its thickness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tested-by-the-largest-load": [
+  {
+   "find": "firm-footing-separates",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:6",
+   "account": "One who walks a bet peras on stones not easily moved, or rides a man or beast of great strength, stays clean. On stones that move easily, or on a weak mount, he becomes unclean. In the land of the gentiles, crossing mountains or rocks makes him unclean, but the sea and the strand do not; the strand is as far as the sea rises in a storm.",
+   "quote": "walks through a bet peras on stones that cannot [easily] be moved, or [who rides] on a man or beast whose strength is great, remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-away-the-prop": [
+  {
+   "find": "holds-without-the-prop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 6:2",
+   "account": "Corpse-bearers pass along a portico and one of them shuts a door and locks it with a key. If the door can stay in place on its own, what is in the house is clean; if not, unclean. The same test is put to figs or straw set in a window, and to clay plastered on wine-jars that divide a house.",
+   "quote": "If the door can remain in its position on its own,[the contents of the house] remain clean, But if not, they become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "holds-without-the-prop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 11:8",
+   "account": "A basket lies over the mouth of a cellar where a candlestick sticks up. If the basket would stay with the candlestick taken away, the cellar is clean; Bet Shammai call the candlestick unclean and Bet Hillel call it clean too. They agree that if the basket would fall in without the candlestick, all becomes unclean.",
+   "quote": "But they agree that if the olive-basket would fall [into the cellar] if the candlestick was removed, all would become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-if-it-can-bear-a-load": [
+  {
+   "find": "counts-if-it-can-bear-a-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 8:2",
+   "account": "Projections from a wall, balconies, dovecotes, crevices, grottoes, pinnacles, interlaced boughs and protruding stones are listed with the things that bring and protect, as long as they can sustain plasterwork. Rabbi Meir says thin plasterwork; the sages say medium. Interlaced boughs and protruding stones are then defined.",
+   "quote": "as long as they are cable of sustaining thin plasterwork, the words of Rabbi Meir. But the sages say a medium plasterwork",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-for-him-or-for-everyone": [
+  {
+   "find": "cleared-for-him-or-for-everyone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:3",
+   "account": "A whole pot covers the hatch. Bet Hillel say it protects everything; Bet Shammai say only food, drink and earthenware vessels, because the pot is impure with respect to an ignoramus and an impure vessel cannot screen. Bet Hillel object that they did clear the food inside. Bet Shammai answer that they cleared it for him only, while clearing the vessel clears it for you as well. Bet Hillel change their mind and teach as Bet Shammai.",
+   "quote": "we pronounced them pure for him [the ignoramus] only, but when you pronounced the vessel pure you pronounced it pure for yourself and for him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "strict-points-both-ways": [
+  {
+   "find": "size-differs-by-direction",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:6",
+   "account": "For a whole corpse an opening of four handbreadths is needed to keep the uncleanness from the other openings; for an olive-size, one handbreadth. For letting the uncleanness go out, one handbreadth is enough. So the two measures part only for the whole corpse; for the olive-size they are the same. More than an olive-size counts as a whole corpse; Rabbi Yose says only the spine and the skull do.",
+   "quote": "But for allowing the uncleanness to go out, an opening of one handbreadth [square is enough].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "size-differs-by-direction",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 13:1",
+   "account": "After giving the least sizes of light-holes, the text says they apply for uncleanness coming in and going out. Rabbi Shimon says they apply only for its coming in. For its going out he requires one handbreadth square.",
+   "quote": "only for allowing the uncleanness to come in; but for allowing the uncleanness to go out [the minimum size] is one handbreadth square",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barrier-must-be-one-whole-wall": [
+  {
+   "find": "barrier-must-be-one-whole-wall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:6",
+   "account": "A large basket over a cistern or cellar in a house keeps the contents clean. Over a well level with the ground, or a deficient beehive, it does not. A smooth board or netting without rims also leaves them clean. The reason given is that vessels protect along with the walls of a tent only if they have walls themselves, at least a handbreadth high. Half a handbreadth on one side and half on the other is no wall.",
+   "quote": "as there must be a whole handbreadth on one object",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "open-one-the-others-stay-sealed": [
+  {
+   "find": "open-one-the-others-stay-sealed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 8:6",
+   "account": "Two jars with half an olive of corpse in each, tightly sealed, lie in a house. The jars are clean and the house is unclean. If one is opened, that jar and the house are unclean and the other jar stays clean. Two rooms opening into a house are treated alike.",
+   "quote": "If one of them was opened, that [jar] and the house become unclean, but the other remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "open-one-the-others-stay-sealed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 6:7",
+   "account": "Two wall-cupboards stand side by side or one above the other. If one is opened, it and the house become unclean but its companion stays clean.",
+   "quote": "if one of them was opened, both it and the house become unclean, but its companion remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "size-by-purpose": [
+  {
+   "find": "size-by-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 13:1",
+   "account": "A new light-hole counts from the size of the Temple chamber's large drill. What remains of one blocked but not finished counts from two fingers by a thumb. A hole made by water, reptiles or salt counts from a fist; if he means to use it, from a handbreadth. For small holes in lattice Bet Shammai add them up, and Bet Hillel want one full hole.",
+   "quote": "If he intended to use it, its minimum size is one handbreadth square; For lighting its minimum size is that of a hole made by the drill.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "size-by-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 13:2",
+   "account": "A window made for air has the drill-hole minimum. If a house is built outside it, the minimum becomes a handbreadth. If a roof is put at the middle of its height, the lower part has one minimum and the upper part the other.",
+   "quote": "If a house was built outside it, its minimum size becomes one handbreadth square.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "size-by-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 13:3-4",
+   "account": "For a hole in a door Rabbi Akiva says a fist and Rabbi Tarfon a handbreadth. A place made for a rod, tongs or a lamp counts, for Bet Shammai, at whatever is needful, and for Bet Hillel at a handbreadth. A peep-hole or a hole for speaking counts from a handbreadth.",
+   "quote": "the minimum size is whatever is needful, according to the word of Bet Shammai",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-clean-can-fill": [
+  {
+   "find": "only-the-clean-can-fill",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 13:5-6",
+   "account": "Less than an olive of flesh reduces the opening for a quarter kav of bones, and less than a barleycorn of bone reduces it for flesh; but bone does not reduce it for bones, nor flesh for flesh. A cobweb with substance reduces and one without does not. Rabbi Meir says a brick from a bet haperas does not reduce; the sages say it does, because the dust is clean. The general rule follows.",
+   "quote": "This is the general rule: what is clean reduces [the area], and what is unclean does not reduce it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-holds-within-distance": [
+  {
+   "find": "rule-holds-within-distance",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 14:1-2",
+   "account": "A projection brings uncleanness at any width. The text asks in what circumstances they said so, and answers: when it is up to three rows of stones, or twelve handbreadths, above the doorway. Higher than that, it needs a handbreadth. The next line gives different measures over a doorway and over a small window.",
+   "quote": "When higher than that, it brings uncleanness only if it is one handbreadth wide.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "thin-skin-is-enough": [
+  {
+   "find": "thin-skin-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 6:6",
+   "account": "A wall stands between two tomb-niches or caverns. If the uncleanness is in them and vessels in the wall, or the reverse, and a covering thin as garlic-skin lies over the vessels or over the uncleanness, the vessels stay clean. Uncleanness beneath a pillar goes up and down.",
+   "quote": "If the uncleanness is in the wall and the vessels are in them, and there is a covering thin as garlic-skin over the uncleanness, they remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "too-small-for-this-rule-goes-to-another": [
+  {
+   "find": "too-small-for-this-rule-goes-to-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:4",
+   "account": "A hole has been made through the ceiling for the shoe of a cradle. If the hole is a handbreadth square, everything becomes unclean. If not, its uncleanness is reckoned the way one reckons contact with a corpse.",
+   "quote": "But if it was not [one handbreadth square] its [uncleanness] is reckoned as one reckons with [cases of contact with] a corpse.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-must-be-set-up-in-the-usual-way": [
+  {
+   "find": "guard-must-be-set-up-in-the-usual-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:2",
+   "account": "A tent is put up in an upper story, and part of its side trails over the hatch between the house and the upper story. Rabbi Yose says it protects. Rabbi Shimon says it does not, unless it is put up in the usual manner of putting up tents. No ruling is given.",
+   "quote": "it does not protect unless it put up in the usual manner of erecting tents",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-marks-needed-to-be-food": [
+  {
+   "find": "two-marks-needed-to-be-food",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 13:5-6",
+   "account": "The text lists what makes an opening smaller and what does not. The carcass of an unclean bird that was intended for food but not rendered susceptible, or rendered susceptible but not intended for food, reduces it. If it was both, it does not. For a clean bird only the intention is asked about: not meant to be eaten it reduces, meant for food it does not. The general rule closes the list: what is clean reduces the opening, what is unclean does not.",
+   "quote": "the carcass of an unclean bird that had been intended [for food] that had not been rendered susceptible [to uncleanness], or which had been rendered susceptible [to uncleanness] but had not been intended [for food]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-kinds-of-contact-count": [
+  {
+   "find": "chain-weakens-to-fixed-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:2",
+   "account": "Wooden tablets touch at their corners, a handbreadth off the ground, with uncleanness under one. A person who touches the second tablet is defiled for seven days. Vessels under the first tablet are unclean, but those under the second stay clean. A table brings uncleanness only if it holds a square of a handbreadth.",
+   "quote": "Vessels under the first [tablet] become unclean; but those under the second remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That touch crosses the corner and covering does not is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "one-verdict-for-each-use": [
+  {
+   "find": "check-allowed-for-one-need-not-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:4",
+   "account": "Both schools agree that a bet peras is examined for one who wants to do the pesah sacrifice, but not for one who wants to eat terumah. For a nazirite Bet Shammai say it is examined and Bet Hillel say it is not. The check is to sift and crumble the loose earth. A barleycorn of bone makes him unclean.",
+   "quote": "is examined for one who wished to perform the pesah sacrifice,but is not examined for one who wants to eat terumah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "do-fragments-from-two-sources-add",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:6",
+   "account": "A backbone, a quarter log of blood, a quarter kav of bones or a limb is made up from two corpses, or a severed limb from two living persons. Rabbi Akiva declares them all unclean. The sages declare them clean.",
+   "quote": "Rabbi Akiva declares [the all] unclean But the sages declare them clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-fragments-from-two-sources-add",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:7",
+   "account": "A barleycorn-sized bone is split in two. Rabbi Akiva says unclean. Rabbi Yohanan ben Nuri says clean, and argues from the wording: they said 'bone' of that size, not 'bones'. For a quarter kav of bones crushed so fine that no piece is a barleycorn, Rabbi Shimon says clean and the sages say unclean.",
+   "quote": "they did not say 'bones’ the size of a barley-corn, but ‘bone’ the size of a barley-corn",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-fragments-from-two-sources-add",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 17:5",
+   "account": "Soil from a bet peras or from a foreign country comes in with vegetables. Rabbi Eliezer says the bits join to make the size of a packing-bag seal. The sages say one portion of that size is needed.",
+   "quote": "But the sages say: there must be one portion of the size of a packing-bag seal.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "add-only-along-one-path",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:1",
+   "account": "Two pieces of a corpse, each half an olive, reach one person: he touches both, touches one and is over or under the other, or is over or under both. Rabbi Dosa ben Harkinas declares him clean and the sages unclean. If he touches one half while another object covers him and the other half, he is clean; Rabbi Meir says the two sides differ even there. Every case is unclean except touch with carriage, or carriage with overshadowing. The general principle given is that one cause makes unclean and two causes leave clean.",
+   "quote": "This is the general principle: every object [whose defilement] proceeds from one cause is unclean, from two causes is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-it-by-what-it-will-release": [
+  {
+   "find": "sealed-in-is-out-of-play",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:2",
+   "account": "A quarter log of blood absorbed in the ground of a house leaves the house clean. If a garment absorbed it, the garment is washed: if a quarter log comes out it is unclean, and if not it is clean. The reason is stated as a rule.",
+   "quote": "anything absorbed that cannot emerge is clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sealed-in-is-out-of-play",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 6:5",
+   "account": "Uncleanness lies among the roof beams above a covering as thin as garlic-skin. With a cubic handbreadth of space there everything becomes unclean; without it the uncleanness counts as plugged up. But if it can be seen from within the house, the house is unclean either way.",
+   "quote": "If the uncleanness was visible within the house, in either case the house becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "majority-of-what": [
+  {
+   "find": "majority-two-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:1",
+   "account": "Among the things that defile by overshadowing are a quarter kav of bones from most of the structure or most of the number, and also such a majority that does not fill a quarter kav. The text asks how many bones make the numerical majority and answers one hundred and twenty-five. The chapter before counted two hundred and forty-eight.",
+   "quote": "How many [bones] form the numerical majority? One hundred and twenty-five.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "last-act-it-would-have-made-impossible": [
+  {
+   "find": "act-as-evidence-of-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:4",
+   "account": "A woman in hard labour is carried from one house to another; the first house is in doubt and the second is certainly unclean. Rabbi Judah limits this to when she is held up by the armpits. If she could walk, the first house is clean, for once the 'tomb' is open she cannot walk. Stillborn children open it only when they show a head round like a spindle-knob.",
+   "quote": "for after the \"tomb\" has been opened there is no possibility of walking",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "suppose-it-moved-one-step": [
+  {
+   "find": "test-by-raising-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 10:6-7",
+   "account": "A pot stands on the ground below a hatchway so that, if raised, its rims would not touch the edges. Uncleanness below, in or above it then goes straight up and down; a handbreadth off the ground other results follow. A pot by the threshold is asked the same of the lintel. If raised it would touch the lintel over a handbreadth, and on the ground the same up-and-down rule holds. If it would not, or if it is joined to the lintel, uncleanness below the pot defiles only what is below it.",
+   "quote": "with a pot placed below it that, if it was raised, its rims would not touch the [edges of the] hatchway",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "where-in-the-carrier-and-until-when": [
+  {
+   "find": "four-ways-to-place-hidden-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 11:7",
+   "account": "A dog that ate from a corpse dies and lies over the threshold. Rabbi Meir looks at whether its neck is a handbreadth thick; Rabbi Yose at whether the uncleanness lies inward or outward of the lintel; Rabbi Eliezer at which way its mouth points. Rabbi Judah ben Batera says the house is unclean in either case. It remains in the entrails three whole days; for fish and birds, Rabbi Shimon says as long as it would take to burn up, and ben Batera says twenty-four hours.",
+   "quote": "How long can [the uncleanness] remain in its entrails? Three whole days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-the-exempt-part-out-and-check-the-rest": [
+  {
+   "find": "judge-as-if-not-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:3",
+   "account": "A betach does not bring uncleanness. If it has a projection, Rabbi Eliezer says it still does not. Rabbi Joshua says to look at the betach as if it were not there, and the projection above brings uncleanness.",
+   "quote": "we look at the betach as if it is not there, and the projection above brings uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dig-down-to-ground-nobody-touched": [
+  {
+   "find": "search-every-other-square",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 16:4",
+   "account": "One who searches must search a square cubit and leave a cubit, digging until he reaches rock or virgin soil. A priest carrying out the earth from an unclean place may eat his terumah mixed with hullin; one clearing away a heap of stones may not.",
+   "quote": "One who searches, must search over a square cubit and then leave a cubit, [digging down] until he reaches rock or virgin soil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "search-every-other-square",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 16:5",
+   "account": "If one who is searching comes to a river bed, a pool or a public road, he may end his search.",
+   "quote": "If he was searching and came to a river bed, or a pool or a public road, he may end [his search].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "far-more-than-this-and-nobody-minded": [
+  {
+   "find": "precedent-of-no-concern",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 17:5",
+   "account": "After the dispute on joining bits of foreign soil, Rabbi Judah tells that letters once came from overseas for the sons of the high priests with about a se'ah or two of dirt seals on them. The sages were not concerned about uncleanness.",
+   "quote": "but the sages were not concerned on account of uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-due-by-time-in-use": [
+  {
+   "find": "presumed-after-forty-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:7",
+   "account": "Dwellings of non-Jews are unclean. After forty days' dwelling they require examination, even if no woman was with him. If a slave or an Israelite woman watched over the place, it needs none.",
+   "quote": "If, however, a slave or [an Israelite] woman watched over [the dwelling-place], it does not require examination.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "presumed-after-forty-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:8",
+   "account": "They examine deep drains and foul waters. Bet Shammai add garbage dumps and crumbled earth. Bet Hillel say a place where a pig or a weasel can go needs no examination.",
+   "quote": "any place where a pig or a weasel can go requires no examination",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "presumed-after-forty-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:9-10",
+   "account": "Colonnades are outside the rule, and Rabban Shimon ben Gamaliel adds a destroyed city. Ten places are then listed as outside it, among them Arabs' tents, field-huts, gate-houses, courtyards, bath-houses, armories and the places where the legions camp.",
+   "quote": "Ten places are not [subject to the laws] of non-Jewish dwelling-places",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trust-by-topic-not-by-person": [
+  {
+   "find": "trusted-in-the-graver-matter",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:5",
+   "account": "Vessels of dung, stone or unbaked earth over the hatch keep the upper story clean. So does a vessel known to be clean for holy things or for the water of purification, since everyone is trusted about purification.",
+   "quote": "since everyone is trusted with [regard to matters of] purification",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-amount-or-all-of-it": [
+  {
+   "find": "whole-unit-needs-no-size",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 1:7",
+   "account": "Whole limbs have no minimum size. A limb smaller than an olive from a corpse or from carrion, or smaller than a lentil from a sheretz, still defiles, each in its own way.",
+   "quote": "Whole limbs [of the body] have no [restriction as to] size",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "whole-unit-needs-no-size",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 1:8",
+   "account": "The text counts two hundred and forty-eight limbs, area by area. Each defiles by contact, carriage and overshadowing, but only when it has the right amount of flesh on it. Without the flesh it still defiles by contact and carriage, but no longer by overshadowing.",
+   "quote": "When they have upon them the appropriate amount of flesh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "all-there-was-meets-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:2",
+   "account": "The blood of a child has flowed out completely. Rabbi Akiva says it defiles in even the smallest quantity. The sages say there must be a quarter of a log, the amount named before for blood.",
+   "quote": "the blood of a child that has completely flowed forth: Rabbi Akiva says: [it defiles] in even the smallest quantity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the child may have less than the set amount is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "old-doubt-closed-by-a-named-body": [
+  {
+   "find": "standing-doubt-ended-by-vote",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:9",
+   "account": "The east and west sides of Caesaron are graveyards. The east side of Acre was doubtful, but the sages declared it clean. Rabbi and his court voted about Keni and declared it clean.",
+   "quote": "Rabbi and his law court voted [to decide] about Keni and declared it clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "define-by-state-number-or-common-use": [
+  {
+   "find": "old-and-near-by-number-or-relation",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 16:2",
+   "account": "Mounds near a city or a road are unclean, new or old. Far ones are clean if new and unclean if old. Rabbi Meir says near is fifty cubits and old is sixty years. Rabbi Judah says near means none is nearer, and old means no one remembers when it was made.",
+   "quote": "Near means there is none nearer than it, and old means that no one remembers [when it was made].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "derived-case-gets-no-more-than-its-source": [
+  {
+   "find": "copy-not-stricter-than-model",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 14:3",
+   "account": "A rod is above a doorway. Rabbi Joshua says it passes uncleanness at any width, even a hundred cubits up. Rabbi Yohanan ben Nuri says not to be more stringent than for a projection. The chapter had limited a projection of any width to three rows of stones, twelve handbreadths, above the door.",
+   "quote": "Rabbi Yohanan ben Nuri says: don't be more stringent than the case of a projection.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lay-the-positions-on-a-grid": [
+  {
+   "find": "three-widths-of-one-ruling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:1",
+   "account": "An oven in a house has its outlet curved outside, and corpse-bearers overshadow the outlet. Bet Shammai say all becomes unclean. Bet Hillel say the oven but not the house. Rabbi Akiva says even the oven stays clean. No ruling is given.",
+   "quote": "Bet Hillel says: the oven becomes unclean, but the house remains clean. Rabbi Akiva says: even the oven remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "three-widths-of-one-ruling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:2",
+   "account": "A pot with a hole large enough to admit liquid stands over a hatch between house and upper story. Bet Shammai say all is unclean, Bet Hillel say the pot but not the upper story, Rabbi Akiva says all stays clean.",
+   "quote": "Bet Hillel says: the pot becomes unclean but the upper story remains clean. Rabbi Akiva says: all remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "both-agree-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 11:4-6",
+   "account": "A man leans from a window over a funeral. Bet Shammai say he does not bring uncleanness and Bet Hillel say he does. They agree that he does if he is dressed or if two persons are there, one above the other. The same two views are given for a man lying on the threshold under a funeral, and for clean persons who overshadow him with uncleanness in the house.",
+   "quote": "They agree that if he was dressed in his clothes or if there were two persons, one above the other, they bring the uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "both-agree-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:7",
+   "account": "A limb from a living person is divided in two and is clean; Rabbi Yose says unclean. But he agrees that if it was taken off by halves it is clean.",
+   "quote": "But he agrees that if it is taken from a living person by halves it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-tied-to-its-setting": [
+  {
+   "find": "guard-turned-outward",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 5:7",
+   "account": "A large basket on pegs outside a tent, with uncleanness beneath it, keeps its vessels clean. By the wall of a courtyard or a garden it does not protect. A pot hangs from a beam laid from wall to wall: Rabbi Akiva says vessels in it are clean, the sages unclean.",
+   "quote": "Just as they protect inside so they protect outside.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "enough-in-it-for-two-cases": [
+  {
+   "find": "enough-for-two-places",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 10:3",
+   "account": "Part of the uncleanness is in the house and part below the hatchway. Rabbi Meir says both the house and what is above become unclean. Rabbi Judah says only the house. Rabbi Yose says both if there is enough to divide between them; if not, the house alone.",
+   "quote": "if there is sufficient of the uncleanness for it to be divided so that [one part] defiles the house and [the other part] defiles what is directly [above] the uncleanness, [both spaces] become unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "other-ways-to-be-rid-of-it-clear-the-route": [
+  {
+   "find": "another-way-out-breaks-the-presumption",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 4:2",
+   "account": "A drawer in a cupboard has a cubic handbreadth of space and an outlet smaller than a handbreadth. If uncleanness is in the drawer the house is unclean. If it is in the house, what is in the drawer stays clean, for the manner of uncleanness is to go out and not to go in. Rabbi Yose declares the house clean, since the uncleanness can be removed by halves or burnt where it stands.",
+   "quote": "since he can remove [the uncleanness] by halves or burn it where it stands",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pick-out-piece-by-piece-and-it-is-clean": [
+  {
+   "find": "gather-one-by-one-then-all-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 16:5",
+   "account": "In a field where men were slain, in a field from which a grave is removed, and in a pit for fetuses or the slain, he gathers the bones one by one and all is clean. Rabbi Shimon says that if it had been prepared as a grave in the first place, there is blood-soaked earth.",
+   "quote": "he may gather the bones one by one, and all [the area] may be accounted clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dug-out-covered-or-paved-to-a-stated-depth": [
+  {
+   "find": "remove-cover-or-pave",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 18:5",
+   "account": "A bet haperas is cleaned by removing three handbreadths of soil or adding three. Doing half the field each way also works. Rabbi Shimon allows a handbreadth and a half removed and as much put on. Paving with stones not easily moved cleans it, and Rabbi Shimon adds digging it up.",
+   "quote": "They remove [soil to a depth of] three handbreadths, or [soil to a height of] three handbreadths is placed upon it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "it-counts-whoever-meant-it-or-not": [
+  {
+   "find": "natural-gap-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 3:7",
+   "account": "A cavity cut by water, by a sheretz or by salt is the same as any other, and so is one in a row of stones or a pile of beams. Rabbi Judah says a tent not made by a person is no tent. But he agrees that crevices and crags can be tents.",
+   "quote": "It makes no difference if the cavity was carved out by water or by a sheretz or if it had been eaten out by salt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mark-a-set-stretch-after-the-fault": [
+  {
+   "find": "disturbing-spreads-to-set-length",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 17:1",
+   "account": "One who plows a grave makes the field a bet haperas for a furrow of a hundred cubits, four se'ahs; Rabbi Yose says five. On a slope he puts a quarter kav of vetch seed on the knee of the plow, and the reach is to where the last three vetches grow together. Rabbi Yose says it is made only going downwards.",
+   "quote": "he puts a quarter [of a kav] of vetch seed on the knee of the plough, and the space where [the last] three vetches grow next to each other is a bet peras",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "disturbing-spreads-to-set-length",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 17:2",
+   "account": "If the plow struck a rock or a fence, or he shook the plowshare, the bet peras reaches only to that spot. On whether one bet peras makes another, Rabbi Elazar says it can; Rabbi Joshua says sometimes. Plowing on after half a furrow does; plowing on after a full furrow does not.",
+   "quote": "If a person was plowing and struck against a rock or a fence, or if he shook the plowshare, he only makes a bet peras up until that spot.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "next-contact-decides-not-how-he-got-it": [
+  {
+   "find": "passing-on-depends-on-last-contact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:10",
+   "account": "One who touches or overshadows a corpse and then touches vessels makes the vessels unclean. One who touches or overshadows a corpse and only overshadows vessels leaves them clean. If his hands are a handbreadth wide, the vessels are unclean.",
+   "quote": "One who overshadows a corpse and overshadows vessels, one who touches a corpse and overshadows vessels, they [the vessels] are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the second meeting alone decides is a reader's inference from the four rulings.",
+   "checked": "opened"
+  }
+ ],
+ "old-way-counts-from-the-first-stone": [
+  {
+   "find": "when-does-the-start-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 7:3",
+   "account": "A blocked door is to be opened for the corpse. Bet Shammai say it is effective once four handbreadths are open; Bet Hillel say as soon as the process has begun. They agree that when an opening is made for the first time, four handbreadths must be opened.",
+   "quote": "They agree, however, that when making an opening for the first time, four handbreadths must be opened up.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-now-by-what-is-planned-for-it": [
+  {
+   "find": "left-for-good-becomes-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:7",
+   "account": "A house is filled with earth or pebbles which he decided to leave there. The uncleanness beside vessels then goes only up and down.",
+   "quote": "a house filled with earth or pebbles which he [decided] to leave there",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "left-for-good-becomes-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 15:8",
+   "account": "The end of a roof beam is made the covering stone of a grave. Only the part up to four handbreadths from the grave becomes unclean, and this applies when the beam is going to be cut. Rabbi Judah says all the beam is connected.",
+   "quote": "[This applies] when [the beam] is going to be cut. Rabbi Judah says: all the beam is connected.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-later-form-with-its-own-status": [
+  {
+   "find": "does-what-it-turned-into-keep-the-status",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:2",
+   "account": "Rabbi Eliezer declares an olive-size of worms from a corpse, alive or dead, unclean like the flesh. The sages declare it clean. For the ashes of burnt persons Rabbi Eliezer sets a minimum of a quarter kav, and the sages declare them clean.",
+   "quote": "Rabbi Eliezer declares [it] unclean, like the flesh, But the sages declare [it] clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dying-is-not-yet-dead": [
+  {
+   "find": "status-only-at-the-event",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 1:6",
+   "account": "A person does not defile as a corpse until he dies. Even cut up or about to die, he still binds or frees others for levirate marriage, and gives his mother the right to terumah or takes it from her. Cattle and wild animals likewise do not defile until they die; but if their heads have been cut off they are unclean even while they move, like a lizard's tail that twitches.",
+   "quote": "A person does not defile [as a corpse] until he dies.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "any-shortfall-ends-it-or-only-a-stated-one": [
+  {
+   "find": "shortfall-ends-status",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:5",
+   "account": "A list of things are clean if they are deficient: an olive-size of a corpse or of nezel, a ladle of corpse-mold, a quarter log of blood, a barleycorn of bone, and a limb from a living person whose bone is lacking.",
+   "quote": "These are clean if they are deficient",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shortfall-ends-status",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 2:3",
+   "account": "A deficient spine or skull drops from the overshadowing list. How much is a deficiency? For the spine Bet Shammai say two vertebrae and Bet Hillel say even one. For the skull Bet Shammai say a drill hole; Bet Hillel say as much as would kill a living person if taken from him.",
+   "quote": "as much as would be taken from a living person and he would die",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-cover-over-new-and-over-used": [
+  {
+   "find": "plug-that-can-be-tainted-passes-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oholot 12:1",
+   "account": "A board overlaps the mouth of a new oven, and uncleanness on one side of it leaves vessels on the other clean. With an old oven they become unclean. Rabbi Yohanan ben Nuri calls them clean there too. The text does not say why new and old differ.",
+   "quote": "In the case of an old oven, they become unclean. Rabbi Yohanan ben Nuri declares them clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oholot.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

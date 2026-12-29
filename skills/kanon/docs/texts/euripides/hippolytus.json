@@ -1,0 +1,1285 @@
+{
+ "blank-promise": [
+  {
+   "find": "sworn-before-hearing",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 609-660",
+   "account": "The nurse reminds Hippolytus of his oath, and he answers that his tongue swore but not his heart. Yet he says a moment later that only his scruple saves her: he was caught by an oath unawares, or he would have told his father everything. He says he will keep strict silence, and he does.",
+   "quote": "For had not I unawares been caught by an oath, ’fore heaven! I would not have refrained from telling all unto my father.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sworn-before-hearing",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1060-1063",
+   "account": "Accused and about to be banished, Hippolytus asks the gods, aside, why he does not open his lips. He decides not to: he would not convince those he needs to, and would have broken his oath for nothing. He goes into exile without telling his father what he knows.",
+   "quote": "No, I will not; I should nowise persuade those whom I ought to, and in vain should break the oath I swore.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sworn-before-hearing",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1303-1309",
+   "account": "Artemis tells Theseus that the nurse revealed the illness to his son under oath. The son refused her counsel, and even when his father reviled him he did not break the oath, out of piety. Theseus learns this only when his son is dying.",
+   "quote": "would he break the oath he swore, from piety.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sealed-thunders": [
+  {
+   "find": "marks-the-gap",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1031-1040",
+   "account": "At the end of his defence Hippolytus says he cannot tell if fear made her take her life, for he is forbidden to say more. He adds that she was discreet though not chaste, while he was chaste and used it without discretion. The chorus speaks only of his oath. Theseus does not ask who forbids him.",
+   "quote": "I cannot say if she through fear destroyed herself, for more than this am I forbid.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "everyone-knew-and-no-one-told-him": [
+  {
+   "find": "bystanders-leave-it-to-others",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 776-789",
+   "account": "A voice from the palace calls all who are near to help: the queen has hanged herself; bring a knife. One half of the chorus asks if they should go in and cut her loose. The other half asks if there are not young servants there. Before they settle it, the call comes to lay out the corpse.",
+   "quote": "To do too much is not a safe course in life.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "second-vote-before-the-irreversible": [
+  {
+   "find": "no-act-before-proof",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "lines 1051-1059 and 1320-1324",
+   "account": "Theseus finds a letter accusing his son and at once spends a wish that cannot be called back. His son asks for oath, proof and seers; he is refused. Artemis later lists what was skipped: he waited for no proof, no prophet, and gave it no time.",
+   "take": "Attach the checklist to the kind of act, not to how sure you feel. Before anything that cannot be undone, hold until the accused side has answered, a second source is seen and a set time has passed.",
+   "quote": "who neither didst await nor examine proof, nor the voice of the prophets",
+   "source": "https://www.gutenberg.org/cache/epub/15081/pg15081.txt",
+   "checked": "opened",
+   "also": [
+    "Othello 3.3-5.2: death on the strength of one handkerchief (from memory)"
+   ]
+  }
+ ],
+ "second-thoughts-eat-the-start": [
+  {
+   "find": "adviser-reverses",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 353-497",
+   "account": "From Phaedra's hints the nurse says the name of Hippolytus, and Phaedra does not deny it. The nurse cries that she will not live. A little later she tells Phaedra that this was foolish and that second thoughts are often best. She now says that love is common, that gods yield to it, and that Phaedra should face it and look for charms. When Phaedra objects, she says she would never have urged this if a life were not at stake.",
+   "quote": "but now I do reflect upon my foolishness; second thoughts are often best even with men.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-what-bends-lives-there": [
+  {
+   "find": "opinions-held-lightly",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1102-1119",
+   "account": "After Hippolytus is banished, the chorus sings that belief in a guiding will is shaken when one looks at what happens to people. It prays for good fortune and for opinions neither too precise nor too hollow, changing its habits lightly with each morrow.",
+   "quote": "opinions let me hold not too precise nor yet too hollow; but, lightly changing my habits to each morrow as it comes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "bridle-mended-saddle-empty": [
+  {
+   "find": "bad-example-runs-down",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 405-414",
+   "account": "Phaedra curses the wife who first shamed her marriage with other men. She says the evil began in noble houses, and that when the noble approve what is disgraceful, poor people will think it right. She gives this among her reasons for not yielding.",
+   "quote": "For when the noble countenance disgrace, poor folk of course will think that it is right.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-act-judged-two-ways": [
+  {
+   "find": "useful-and-praised-split",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 482-489",
+   "account": "After Phaedra and the nurse have both spoken, the chorus says that the nurse gives the wiser counsel for the present need, but that it praises Phaedra. It adds that this praise may hurt her more than the advice. Phaedra answers that one should not speak to please the ear.",
+   "quote": "Although she gives thee at thy present need the wiser counsel, Phaedra, yet do I praise thee.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "poke-each-part-and-watch": [
+  {
+   "find": "flinch-finds-it",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 297-352",
+   "account": "The nurse has tried every plan. She warns Phaedra that if she dies her children will lose the house to the Amazon's son, and names Hippolytus. Phaedra cries out and begs her never to name him again. The nurse asks if that touched the quick, but takes it as concern for the children; only later, after pleading and hints, does she learn that it is love.",
+   "quote": "Ha! doth that touch the quick?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "how-much-bad-spoils-the-whole": [
+  {
+   "find": "more-good-than-bad",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 467-476",
+   "account": "The nurse tells Phaedra that people should not aim at too much refinement, for they cannot even finish the roof of a house exactly. If she has more good than bad in her, she does very well for a human being. To want to be perfect like gods is mere pride. Phaedra does not accept it.",
+   "quote": "Nay, if thou hast more of good than bad, thou wilt fare exceeding well, thy human nature considered.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "some-means-barred-even-in-rescue": [
+  {
+   "find": "life-at-stake-lowers-the-bar",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 490-502",
+   "account": "The nurse tells Phaedra that they must tell the prince frankly. Had her life not come to such a crisis, she says, she would never have urged this; now it is a struggle to save it and so less to blame. She grants that it may be shameful but calls it better for her than the code of honour. The prince is told, and Phaedra hangs herself.",
+   "quote": "’tis a struggle fierce to save thy life, and therefore less to blame.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "accuser-strikes-first": [
+  {
+   "find": "carry-it-out-yourself",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1084-1101",
+   "account": "Theseus orders his servants to drag his son away. Hippolytus says that whoever touches him will be sorry, and that his father should expel him with his own hand if he wants it. Theseus says he will, unless he obeys at once. Theseus goes in, and Hippolytus leaves of his own accord.",
+   "quote": "Whoso of them doth lay a hand on me shall rue it; thyself expel me, if thy spirit move thee, from the land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "new-trouble-names-the-old-wrong": [
+  {
+   "find": "ancestral-guilt",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 817-835",
+   "account": "Before his wife's body, Theseus says that this must be a judgement from God for the sin of some ancestor, which he is drawing on himself from a far source. He has not yet seen the letter in her hand.",
+   "quote": "This must be a judgment sent by God for the sins of an ancestor, which from some far source I am bringing on myself.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ancestral-guilt",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1375-1388",
+   "account": "Hippolytus, in pain, says that the crimes of bloody ancestors have passed their bounds and come upon him, though he is guiltless. He asks why. Soon after, Artemis tells him that Cypris devised it.",
+   "quote": "now pass their boundaries and tarry not, and upon me are they come all guiltless as I am; ah! why? Alas, alas!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-cleared-in-front-of-all": [
+  {
+   "find": "name-cleared-when-nothing-can-be-saved",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1296-1312",
+   "account": "Artemis tells Theseus that she will lay out his case, though it will do nothing but vex his heart. She has come to show that his son's heart was pure, so that he may die with honour, and to show the passion and in a sense the nobleness of his wife. Then she tells what happened. The son is reconciled with his father and dies.",
+   "quote": "to show thy son’s pure heart,—that he may die with honour,—",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "appeal-to-a-rule-the-hearer-does-not-hold": [
+  {
+   "find": "suppliant-touch",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 325-335",
+   "account": "The nurse clings to Phaedra's hand and knees and says she will not let go until she is told the secret. Phaedra says this is force, and warns that it will be the nurse's ruin. In the end she grants it out of reverence for the suppliant's touch, and what the nurse does with the secret ruins them.",
+   "quote": "I will grant it out of reverence for thy holy sup- pliant touch.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "suppliant-touch",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 603-615",
+   "account": "The nurse takes Hippolytus's hand, reaches for his robe and begs by his knees that he keep silent. He tells her to let go. The plea does not move him; he says later that only his oath saves her.",
+   "quote": "Let go my hand, touch not my robe.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stake-nobody-could-collect": [
+  {
+   "find": "curse-on-oneself",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1025-1040",
+   "account": "Hippolytus swears by Zeus and the earth that he never touched his father's wife. If he did, may he lose name, home and life, and may neither sea nor land take his bones. The chorus calls this a sufficient refutation. Theseus calls him a wizard and is not moved.",
+   "quote": "nor sea nor land receive my bones when I am dead, if I am such a miscreant!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "curse-on-oneself",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1190-1193",
+   "account": "At the chariot, before he leaves, Hippolytus lifts his hands and asks Zeus to strike him dead if he has sinned, and to let his father learn the wrong, in death if not in life. Soon the bull comes and wrecks him. The harm comes from his father's curse and not from guilt, and his father does learn the truth.",
+   "quote": "O Zeus, now strike me dead, if I have sinned, and let my father learn how he is wronging me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "options-struck-off-by-one-tired-mind": [
+  {
+   "find": "ladder-of-remedies",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 388-430",
+   "account": "Phaedra tells the women of Troezen the way her judgement went. First she hid her love in silence, for she does not trust counsellors; next she tried to conquer it by self-control; last, when that failed, she thought it best to die. She wants her virtue seen by all and her shame by few. She does die, but by then the secret is out and she leaves a false charge behind.",
+   "quote": "And last when I could not succeed in mastering love hereby, methought it best to die; and none can gainsay my purpose.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "most-wronged-gives-the-yes": [
+  {
+   "find": "victim-releases",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1431-1461",
+   "account": "Artemis tells Theseus to take his son in his arms, and tells Hippolytus not to hate his father. Hippolytus says he is reconciled at her wish. Theseus asks if he will leave him with murder on his soul. The son says he sets him free of the blood and calls Artemis as his witness; then he dies.",
+   "quote": "No, no; I set thee free from this bloodguiltiness.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "deeds-retold-at-the-well": [
+  {
+   "find": "repeated-rite-as-amends",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1423-1430",
+   "account": "Artemis promises the dying Hippolytus honours at Troezen. Girls will cut off their hair for him before they marry, through long ages, and choirs of maidens will sing of him. Phaedra's love for him will not be forgotten either.",
+   "quote": "for thee shall maids unwed before their marriage cut off their hair",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "still-yields-when-old": [
+  {
+   "find": "time-as-the-test",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 428-430",
+   "account": "Phaedra tells the women that time sooner or later unmasks the villain and holds up a mirror to him, as to a girl. She hopes never to be seen among such people. After her death her lie is indeed brought to light, by Artemis.",
+   "quote": "For time unmasks the villain sooner or later, holding up to them a mirror as to some blooming maid.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "time-as-the-test",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1051-1054",
+   "account": "Hippolytus asks his father whether he will banish him without waiting for what time will show about his case. Theseus says yes, and beyond the sea if he could, so much does he hate him. The truth comes out the same day, when his son is dying.",
+   "quote": "Wilt thou banish me, without so much as waiting for Time’s evidence on my case?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "result-is-no-grade": [
+  {
+   "find": "wisdom-scored-by-result",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 695-709",
+   "account": "Reproached by Phaedra, the nurse says she looked for a medicine and found what she least sought. Had she succeeded, she would be counted wise, for credit for wisdom is measured by success. Phaedra asks if it is fair to wound her first and then bandy words. The nurse then grants that she was not wise, and is sent away.",
+   "quote": "Had I but succeeded, I had been counted wise, for the credit we get for wisdom is measured by our success.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "easy-questions-up-to-the-hard-one": [
+  {
+   "find": "warning-by-general-questions",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 88-113",
+   "account": "A servant asks Hippolytus if he will hear a friendly word, and he says yes. The prince agrees that people hate haughty reserve, that courtesy pays at small cost, and that the same law holds among gods. Then the servant asks why he does not greet Cypris at his gate. Hippolytus says he greets her from afar, orders food and horses, and bids her a long farewell.",
+   "quote": "Why, then, dost thou neglect to greet an august goddess?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-beforehand-what-the-other-voice-will-tell-them": [
+  {
+   "find": "answers-the-defence-first",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 960-972",
+   "account": "Theseus tells Hippolytus what he will say: that the dead woman hated him as a bastard, and that lust is a fault of women and not of men. He answers both himself. Then he asks why he argues at all with the corpse before him, and orders exile. Only after that does Hippolytus make his speech.",
+   "quote": "Thou wilt assert she hated thee, that ’twixt the bastard and the true-born child nature has herself put war;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-cite-the-same-case-for-different-things": [
+  {
+   "find": "mute-witnesses",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1074-1077",
+   "account": "Hippolytus wishes that the house could speak and testify whether he is so vile. Theseus asks if he flies to speechless witnesses. Then he says that the deed, though it does not speak, plainly proves the guilt. Neither of them has a witness who can be asked.",
+   "quote": "This deed, though it speaketh not, proves thy guilt clearly.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-word-for-opposite-ends": [
+  {
+   "find": "one-name-two-things",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 380-387",
+   "account": "Phaedra tells the women why people know what is right and do not do it: some from sloth, some because they prefer a pleasure. Among these she names shame, which is of two kinds, one noble and one a curse to families. She says that if the proper time of each were clear, they would not be written with the same letters.",
+   "quote": "these twain could not have had the selfsame letters to denote them.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "he-agrees-with-the-rule-and-breaks-it": [
+  {
+   "find": "known-but-not-done",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 373-384",
+   "account": "Phaedra tells the women of Troezen that she has often lain awake wondering why lives are spoiled. She says it is not from poor judgement, since many have good sense. We learn the right and neglect it, from sloth or because we put some pleasure before it.",
+   "quote": "by teaching and experience we learn the right but neglect it in practice, some from sloth,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "closes-on-what-the-onlookers-said": [
+  {
+   "find": "closing-words-of-the-group",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1462-1465",
+   "account": "Hippolytus is dead and Theseus has said that he will long remember what Cypris did. The chorus says that this sorrow has come unforeseen on all the citizens. News of great men, it says, takes more than the usual hold on the heart.",
+   "quote": "On all our citizens hath come this universal sorrow, unforeseen.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "precedent-tested-against-the-purpose": [
+  {
+   "find": "precedent-from-above",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 451-476",
+   "account": "The nurse tells Phaedra that those who know the old writings know how Zeus loved Semele and how the Dawn carried off Cephalus. Yet these gods stay in heaven and are content to yield. Will Phaedra refuse the laws they accept? She calls it pride to wish to rival gods in perfection. Phaedra answers that such a plausible tongue ruins cities and homes.",
+   "quote": "yet these in heaven abide nor shun the gods’ approach, content, I trow, to yield to their misfortune.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "order-with-no-hand-between": [
+  {
+   "find": "wish-that-cannot-be-recalled",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 43-46",
+   "account": "Aphrodite tells the audience that Poseidon granted Theseus three wishes, none of which he will ask in vain. She says the father will kill his son by these curses. So the tool of the killing is known from the start.",
+   "quote": "for the lord Poseidon granted this boon to Theseus; three wishes of the god to ask, nor ever ask in vain.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wish-that-cannot-be-recalled",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 885-898",
+   "account": "Having read the letter, Theseus calls on Poseidon to use one of the three prayers to kill his son within the day. The chorus begs him to call it back. He says that is impossible, and adds banishment.",
+   "quote": "answer one of these and slay my son, let him not escape this single day,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wish-that-cannot-be-recalled",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1313-1324",
+   "account": "Artemis reminds Theseus of the three prayers and says he misused one against his own son and not an enemy. She says that Poseidon, though kindly disposed, had to grant it because of his promise. She adds that in the sea-god's eyes as in hers he was wrong to use it before any proof.",
+   "quote": "Thy sea-god sire, ’tis true, for all his kind intent, hath granted that boon he was compelled, by reason of his promise, to grant.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wish-that-cannot-be-recalled",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1410-1415",
+   "account": "Theseus wishes he had never spoken the prayer, and Hippolytus calls the gifts of Poseidon fatal. He adds that his father, in that rage, would have killed him in any case. Theseus agrees and says that heaven had turned his mind.",
+   "quote": "Would God these lips had never uttered that prayer!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-else-will-carry-it": [
+  {
+   "find": "third-party-spent",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 24-50",
+   "account": "Aphrodite says that by her own designs Phaedra fell in love with Hippolytus. She grants that Phaedra dies with honour, but says she will not let that suffering count for more than the punishment of her enemies.",
+   "quote": "for I will not let her suffering outweigh the payment of such forfeit by my foes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "third-party-spent",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1400-1407",
+   "account": "The dying Hippolytus learns from Artemis which goddess ruined him. He counts three victims of that one hand, and Artemis names them: his father, himself and his father's wife.",
+   "quote": "Ah! then I see her single hand hath struck down three of us.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-ruin-a-sentence-for-each-part-in-it": [
+  {
+   "find": "blame-walked-link-by-link",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1296-1337",
+   "account": "Artemis goes through it for Theseus: Phaedra resisted a love sent by Cypris, the nurse told it under oath, Hippolytus kept the oath, Phaedra in fear wrote the lie. Then she says what Theseus did: he used the wish without inquiry. She adds that he may still be pardoned, since Cypris wanted it so, he did not know, and his wife's proofs were strong.",
+   "quote": "first thy ignorance absolves thee from its villainy, next thy wife, who is dead, was lavish in her use of convincing arguments to influence thy mind.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-walked-link-by-link",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1400-1415",
+   "account": "Hippolytus, his father and Artemis go through it once more in single lines. Artemis names Cypris; Hippolytus counts three victims; Artemis says that his father was deceived by a goddess. The son says he grieves for his father more than for himself.",
+   "quote": "He was deceived by a goddess’s design.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "nobody-keeps-such-promises": [
+  {
+   "find": "asked-to-overlook",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 459-466",
+   "account": "The nurse argues to Phaedra that sensible husbands who see that their wives are unfaithful act as if they had not seen it, and that fathers help their erring sons. She calls hiding the shameful deed a part of human wisdom. Phaedra answers that such a plausible tongue overthrows cities and homes.",
+   "quote": "How many, prithee, men of sterling sense, when they see their wives unfaithful, make as though they saw it not?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "silent-below-and-pleading-above": [
+  {
+   "find": "reporter-adds-dissent",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1249-1267",
+   "account": "Having told of the wreck, the servant says he is only a slave in the king's house. Yet he will never believe the charge, not if every woman hanged herself and every tablet on Ida were filled with writing. He asks the king not to treat his son harshly. Theseus only orders him to be brought in so that he can convict him.",
+   "quote": "yet will I never believe so monstrous a charge against thy son’s character",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plan-told-first-then-the-run": [
+  {
+   "find": "outcome-told-first",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1-57",
+   "account": "Aphrodite, alone, says that Hippolytus slights her and that she will punish him this very day. She names the steps: Phaedra's love will be laid bare to Theseus, the father will kill the son by one of Poseidon's three wishes, and Phaedra will die too. Both die as she says, but Theseus first learns a lie from Phaedra's letter, and the truth only from Artemis after his curse has struck.",
+   "quote": "So Phaedra is to die, an honoured death ’tis true, but still to die",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-voice-tells-how-things-stand": [
+  {
+   "find": "prologue-sets-state",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 9-50",
+   "account": "Aphrodite tells where Phaedra first saw Hippolytus, that she built a temple, why Theseus is in exile for a year, and that no servant knows her illness. She adds that Theseus holds three wishes from Poseidon. The hidden illness and the wishes drive the rest of the play.",
+   "quote": "and none of her servants knows what ails her. But this passion of hers must not fail thus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ties-that-can-be-slipped-or-drawn-tight": [
+  {
+   "find": "loose-ties",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 250-266",
+   "account": "The nurse, worn out by Phaedra's illness, says that mortals should form only moderate friendships that do not reach the heart's core. One heart grieving for two is a heavy burden. She does not follow her own advice: a few lines later she says she will not relax her zeal.",
+   "quote": "affection’s ties should be light upon them to let them slip or draw them tight.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-first-which-ear-it-is-for": [
+  {
+   "find": "channel-by-sensitivity",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 288-303",
+   "account": "The nurse tells Phaedra that if her illness cannot be named, women are there to help; if it can be told to men, she should speak so that physicians can judge. Phaedra stays silent. The nurse tells the women that their work has been for nothing.",
+   "quote": "but if thy trouble can to men’s ears be divulged, speak, that physicians may pronounce on it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "grief-in-bursts-and-each-is-answered": [
+  {
+   "find": "mourning-by-turns",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 811-855",
+   "account": "Before the opened palace Theseus and the chorus mourn Phaedra in turns. The chorus says that he is not the only man to have lost a good wife. He keeps asking what caused it and why the servants tell him nothing. The mourning breaks off when he sees the letter in her hand.",
+   "quote": "My prince, ’tis not to thee alone such sorrows come;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stopped-only-when-he-turns-to-safety": [
+  {
+   "find": "only-safe-turns-blocked",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1225-1234",
+   "account": "The messenger says that whenever Hippolytus tried to steer for softer ground, the bull showed itself in front and drove the horses back in terror. But if they ran toward the rocks, it came up beside the car and kept with them. Then the wheel struck a stone and the car was wrecked.",
+   "quote": "And oft as he would take the guiding rein and steer for softer ground, showed that bull in front to turn him back again",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plan-by-one-side-review-by-its-rival": [
+  {
+   "find": "opened-by-one-power-closed-by-its-rival",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1-57",
+   "account": "Aphrodite speaks first and alone. She says that Hippolytus slights her and honours Artemis, and tells how she will destroy him this day. She leaves as he comes in, singing to Artemis. None of the people hears her.",
+   "quote": "I will this very day take vengeance on Hippolytus;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "opened-by-one-power-closed-by-its-rival",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1283-1439",
+   "account": "At the end Artemis appears to Theseus and tells him that Cypris devised it all. She says why she did not step in, promises revenge on a favourite of Cypris and honours for the dying man, and leaves before he dies. Only now do father and son learn what the audience has known from the start.",
+   "quote": "for it was Cypris that would have it so, sating the fury of her soul.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "song-while-it-happens-behind-the-door": [
+  {
+   "find": "song-fills-the-hidden-act",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 521-600",
+   "account": "The nurse goes in, saying she will do all things well. The chorus sings of the power of Love and whom it has ruined. As the song ends Phaedra calls for silence at the door: inside, Hippolytus is cursing the nurse, who has told him.",
+   "quote": "it will be enough for me to tell it to Our friends within the house.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "song-fills-the-hidden-act",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 723-781",
+   "account": "Phaedra says that she will die this day. The chorus sings of flying away and of her unhappy voyage from Crete, and says that she will tie a noose in her bridal room. Nobody goes in to stop her. Then a voice from inside cries that the queen has hanged herself.",
+   "quote": "so she by bitter grief o’erwhelmed will tie a noose within her bridal bower to fit it to her fair white neck,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helper-will-not-say-what-it-will-do": [
+  {
+   "find": "helper-will-not-say",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 507-524",
+   "account": "The nurse offers a charm to cure Phaedra's love and asks for a token from the man. Phaedra asks if it is a salve or a drink, and is told to profit and not to ask. Phaedra says she fears the nurse will tell Theseus's son. The nurse says she will do all things well, and goes in.",
+   "quote": "I cannot tell; be content, my child, to profit by it and ask no questions.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "helper-will-not-say",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 565-600",
+   "account": "At the door Phaedra hears Hippolytus cursing the nurse as a go-between. The nurse has done the very thing Phaedra named. Phaedra says that it was meant kindly but was a bad way to cure her, and that she knows only one way out now, death.",
+   "quote": "She hath ruined me by speaking of my misfortune; ’twas kindly meant, but an ill way to cure my malady.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "helper-will-not-say",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 682-709",
+   "account": "Phaedra reproaches the nurse: did I not foresee your purpose and tell you to keep silent on this very matter? She now says she must find another scheme, and sends the nurse away. That scheme is her death together with the false letter.",
+   "quote": "Did I not foresee thy purpose, did I not bid thee keep silence on the very matter which is now my shame?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helper-barred-from-the-worst-moment": [
+  {
+   "find": "patron-leaves-before-end",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1437-1458",
+   "account": "Artemis says goodbye: it is not for her to look upon the dead, and she sees him near his end. Hippolytus says how easily she gives up their long friendship. He then asks his father to take him in his arms, and at the last to cover his face.",
+   "quote": "How easily thou resignest our long friendship!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "tied-himself-to-what-he-steers": [
+  {
+   "find": "lashed-to-the-team",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1218-1245",
+   "account": "When the bull comes out of the sea, Hippolytus, used to horses, takes the reins in both hands, ties them to his body and pulls back like a rower. The horses run on. A wheel hits a rock, the car breaks up, and he is dragged by a stubborn knot, crying to his horses to stop. At last he gets loose, the messenger does not know how, barely alive.",
+   "quote": "gripped in both hands his reins, and tying them to his body pulled them backward as the sailor pulls his oar;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "heard-but-never-seen": [
+  {
+   "find": "voice-without-face",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 84-87",
+   "account": "Hippolytus tells Artemis that he has a privilege no other mortal has. He keeps company with her and talks with her, hearing her voice but not seeing her face.",
+   "quote": "to be with thee, with thee converse, hearing thy voice, though not thy face beholding.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "voice-without-face",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1391-1398",
+   "account": "Carried in dying, Hippolytus knows by the fragrance that his goddess is near and feels relief. He asks if she sees him, and she says yes, but that her eyes may shed no tear. She stays to speak but leaves before he dies.",
+   "quote": "Even in my agony I feel thee near and find relief; she is here in this very place, my goddess Artemis.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "equals-who-never-stand-in-each-others-way": [
+  {
+   "find": "no-one-crosses-a-peer",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1325-1334",
+   "account": "Artemis explains to Theseus why she let it happen. It is law among the gods that none opposes what another wants; they stand aside. But for fear of Zeus, she says, she would never have borne the shame of handing over to death the man dearest to her.",
+   "quote": "his neighbour’s will, but ever we stand aloof.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "wrong-guesses-turned-toward-the-loss": [
+  {
+   "find": "news-by-narrowing",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 790-805",
+   "account": "Theseus comes home and hears weeping. He guesses the old Pittheus; the chorus says that the blow is not against the old. He guesses a child; they say the children live but their mother is dead. He asks how, and they say by the noose. When he asks why, they say that they know no more.",
+   "quote": "They live; but, cruellest news of all for thee, their mother is no more.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "a-hidden-fault-gags-whoever-inherits-it": [
+  {
+   "find": "parents-stain-gags-the-child",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 419-430",
+   "account": "Phaedra says she must die so that she is never found to have disgraced her husband or her children. She wants them to live in Athens free to speak and act, with their mother's good name as inheritance. To know that a father or mother has sinned, she says, makes the boldest heart slavish. She later makes her false charge partly to secure her children's honour.",
+   "quote": "For to know that father or mother have sinned doth turn the stoutest heart to slavishness.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "result-then-course-then-what-to-do": [
+  {
+   "find": "headline-then-account",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1153-1248",
+   "account": "A servant tells Theseus in one word that Hippolytus is dead, then corrects it: a thin thread still holds him to life. Theseus asks how. The servant tells it from the grooming of the horses to the wreck, says that the men were left far behind, and says plainly what he does not know: how he got loose and where the bull went.",
+   "quote": "In one brief word, Hippolytus is dead. ’Tis true one slender thread still links him to the light of life.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "open-to-the-born-fit-not-the-taught": [
+  {
+   "find": "access-by-nature",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 73-87",
+   "account": "Hippolytus brings Artemis a wreath from a meadow where no shepherd grazes and no scythe has cut. He says that only those whose self-control is in their nature, not learned, may pick there, and the wicked may not. He says he alone of mortals may be with her and talk with her.",
+   "quote": "these may pluck the flowers, but not the wicked world.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-one-senses-it-and-the-rest-explain-him": [
+  {
+   "find": "one-ear-at-the-door",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 565-600",
+   "account": "Phaedra hushes the chorus and listens at the palace door. The women ask what she hears; she says she is undone before she says what it is. She invites them to listen too, but they say she is the one at the door, and that they hear a noise but cannot make it out. Piece by piece she reports that Hippolytus is cursing her servant.",
+   "quote": "I hear a noise, but cannot clearly tell which way it comes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-seal-says-from-whom-not-whether-safe": [
+  {
+   "find": "seal-proves-sender-only",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 856-890",
+   "account": "Theseus sees the print of his dead wife's gold ring on the seal and is moved by it. He unfolds the packet, reads the charge against his son, and at once curses him. He asks no one whether it is so. The seal was real; the charge was a lie, as Artemis later tells him.",
+   "quote": "Ah! how yon seal of my dead wife stamped with her golden ring affects my sight!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-mark-on-a-person-shows-that-he-is-true": [
+  {
+   "find": "two-voices-wish",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 925-935",
+   "account": "Theseus, who thinks his son a liar, says that people need a sure test of friends. All men should have two voices, one honest and one for expediency, so that the honest one could prove the other wrong. Hippolytus asks if some friend has slandered him. Theseus goes on to accuse him and does not put the letter to any such test.",
+   "quote": "all men should have two voices, one the voice of honesty, expediency’s the other,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "odd-remarks-that-all-point-one-way": [
+  {
+   "find": "leak-taken-for-noise",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 198-249",
+   "account": "Phaedra, who tells nobody what ails her, wishes aloud for a spring in a meadow, for hunting with hounds and for horses on the plains of Artemis. The nurse calls it wild talk, says it should not be said in public, and says it needs a seer. Phaedra comes to herself, is ashamed of what she has said and asks to be covered. The nurse covers her and does not see the link to Hippolytus.",
+   "quote": "This needs a cunning seer to say what god it is that reins thee from the course, distracting thy senses, child.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "scholar": "That the wishes all point to Hippolytus is a reader's inference; the text lets it be seen but does not say it.",
+   "checked": "opened"
+  }
+ ],
+ "gets-the-other-to-say-the-word": [
+  {
+   "find": "made-to-say-it",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 337-352",
+   "account": "Phaedra has agreed to tell the nurse but wishes the nurse could say it for her. She speaks of her mother's love, of her sister, of herself as third, asks what love is, and then mentions the Amazon's son. The nurse says the name Hippolytus. Phaedra answers that it was the nurse who said it, and the nurse at once takes it as true.",
+   "quote": "’Twas thou, not I, that spoke his name.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-watcher-announces-the-test-and-leaves": [
+  {
+   "find": "test-announced-to-the-tested",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 651-663",
+   "account": "Hippolytus tells the nurse that he will go away while Theseus is abroad and keep silent, then return with his father and see how she and her mistress look him in the face. Before Theseus is back, Phaedra has hanged herself and left a letter that accuses Hippolytus. The test he planned never takes place.",
+   "quote": "But, when my father comes, I will return and see how thou and thy mistress face him",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "he-pays-to-be-rid-of-it": [
+  {
+   "find": "payment-as-proof",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 616-637",
+   "account": "Hippolytus, in a rage at all women, argues that a father who bred and raised a daughter gives a dower to be rid of her. From this he says it is clear how great an evil she is. Before this he wishes that men could buy children in temples, each in proportion to his offering.",
+   "quote": "to rid him of the mischief gives her a dower and packs her off;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sworn-to-silence-before-they-know-what-it-covers": [
+  {
+   "find": "sworn-bystanders",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 710-714",
+   "account": "Phaedra asks the women of Troezen for one favour: to bury in silence what they have heard. They swear by Artemis never to reveal her troubles. Only after that does she say that her death will be a curse to another.",
+   "quote": "I swear I will never divulge aught of thy sorrows.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sworn-bystanders",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 803-805",
+   "account": "Theseus asks what had come over his wife that she hanged herself. The chorus, who heard the whole quarrel, says it knows only this much, as it has just arrived at the house to mourn. The question goes no further.",
+   "quote": "I know but this, for I am myself but now arrived at the house",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sworn-bystanders",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 891-901",
+   "account": "Theseus has read the letter and cursed his son. The chorus begs him to call the prayer back and says that he will later know his mistake. It does not say how it knows. Theseus says it is impossible and adds banishment.",
+   "quote": "O king, I do conjure thee, call back that prayer; hereafter thou wilt know thy error.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sworn-bystanders",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1142-1150",
+   "account": "When Hippolytus has been driven out, the chorus sings that he is guiltless, that its own lot is undeserved, and that it is angry with the gods. It says this with Theseus gone from the stage. The next to come is the messenger with news of the wreck.",
+   "quote": "why are ye sending from his native land this poor youth, a guiltless sufferer,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-accuser-can-no-longer-be-questioned": [
+  {
+   "find": "dead-accuser",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 715-731",
+   "account": "Phaedra tells the chorus that she has found one way to secure her children's honour. She will die this day, but her death shall be a curse to another, so that he learns not to exult over her. She does not say how.",
+   "quote": "Yet shall my dying be another’s curse, that he may learn not to exult at my misfortunes;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "dead-accuser",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 856-890",
+   "account": "Theseus finds a letter in the dead woman's hand. He expects a last wish about his marriage and the children. It says that Hippolytus violated her. He believes it at once and prays to Poseidon to kill his son that day.",
+   "quote": "This letter loudly tells a hideous tale! where can I escape my load of woe?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "dead-accuser",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 958-972",
+   "account": "Theseus tells his son that the death convicts him more than anything. He asks what oaths can outweigh the letter, and says she would have made a poor bargain if she gave her life merely out of hatred. The corpse is to him the clearest witness.",
+   "quote": "Yet why do I thus bandy words with thee, when before me lies the corpse, to be the clearest witness?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "dead-accuser",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1021-1040",
+   "account": "Hippolytus says that if he had a witness to his purity and could argue his case while she was still alive, an inquiry into the facts would show who was guilty. He has neither. Theseus calls him a wizard and holds to his decision.",
+   "quote": "Had I a witness to attest my purity, and were I pitted ’gainst her still alive, facts would show thee on enquiry who the culprit was.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-accused-strikes-out-every-motive": [
+  {
+   "find": "every-motive-struck-out",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1007-1020",
+   "account": "Hippolytus says his father should show how he was corrupted. Was she the most beautiful of women? Did he hope to take over the house? That would be folly. Does he want to rule? He would sooner be first in the games and second in the state. Theseus is not moved.",
+   "quote": "well, ’tis then for thee to show the way I was corrupted.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "he-asked-for-the-blow-and-reads-it-as-proof": [
+  {
+   "find": "punishment-read-as-proof",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1164-1172",
+   "account": "Told that his son is as good as dead by his own curse, Theseus thanks Poseidon for having heard his prayer. He asks how the hand of Justice struck the villain who dishonoured him. The curse was bound to work whatever the truth was.",
+   "quote": "how fell the uplifted hand of Justice to smite the villain who dishonoured me?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "punishment-read-as-proof",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1265-1267",
+   "account": "Asked what to do with the dying man, Theseus has him brought. He wants to see him face to face and convict him by words and by what heaven has done to him. Before that can happen Artemis appears and tells him that his son was innocent.",
+   "quote": "I may by words and heaven’s visitation convict him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-granted-wish-taken-as-approval": [
+  {
+   "find": "granted-request-proves-the-tie",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1169-1170",
+   "account": "Told that his son is dying by the curse, Theseus calls on Poseidon and says that by hearing his prayer the god has proved that he is his father. Artemis later says that the god granted it only because his promise compelled him, and thought ill of Theseus for it.",
+   "quote": "Ye gods and king Poseidon, thou hast proved my parentage by hearkening to my prayer!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "would-it-bear-being-told-to-all": [
+  {
+   "find": "would-it-bear-telling",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 603-615",
+   "account": "The nurse begs Hippolytus to lower his voice, for this is no tale to be spread. He asks why she says this if her lips are free from blame, and says that a virtuous tale grows fairer when told to many. She then falls back on the oath he swore, and that does hold him.",
+   "quote": "A virtuous tale grows fairer told to many.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "once-suspected-everything-confirms-it": [
+  {
+   "find": "virtue-as-evidence-against",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 943-957",
+   "account": "Theseus asks if this is the man who keeps company with gods, the chaste and sinless one. He mocks his diet and his books, says he is now caught, and warns all against such people, who hunt with fine words while they plan evil. His only ground is the letter and the corpse.",
+   "quote": "Let all beware, I say, of such hypocrites! who hunt their prey with fine words, and all the while are scheming villainy.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "judge-defends-his-name-for-severity": [
+  {
+   "find": "past-record-forces-hand",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 973-980",
+   "account": "Theseus orders his son out of Athens and all his lands. He says that if he submits to such treatment, the robber Sinis, whom he killed, will call his boasts idle, and the Scironian rocks will no longer call him the scourge of evildoers. He gives this right after the sentence.",
+   "quote": "but say my boasts are idle, nor will those rocks Scironian, that fringe the sea,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "penalty-and-charge-do-not-match": [
+  {
+   "find": "accused-names-harsher-penalty",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1041-1050",
+   "account": "Hippolytus says he is amazed: if he were the father and had been wronged so, he would have killed the son and not banished him. Theseus calls that a just remark but says he shall not have the sentence he names for himself. A quick death is an easy end; he shall drag out his life in a foreign land.",
+   "quote": "yet shalt thou not die by the sentence thine own lips pronounce upon thyself;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "open-checks-left-unused": [
+  {
+   "find": "sentence-before-evidence",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1051-1059",
+   "account": "Hippolytus asks if his father will banish him without waiting for what time will show, and then without testing his oath, his pledge or the voice of seers. Theseus says the letter is enough and that he has no use for birds overhead. He tells him to be gone.",
+   "quote": "What! banish me untried, without even testing my oath, the pledge I offer, or the voice of seers?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sentence-before-evidence",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1320-1324",
+   "account": "Artemis tells Theseus his fault in the terms of what he left out. He waited for no proof and no prophet, made no inquiry and took no time, but cursed his son to death with undue haste. The curse has struck; Hippolytus is dying.",
+   "quote": "in that thou hast forestalled all proof or voice prophetic, hast made no inquiry, nor taken time for consideration,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "full-speeches-short-lines-and-no-judge": [
+  {
+   "find": "speech-then-line-for-line",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 936-1101",
+   "account": "Theseus accuses, Hippolytus defends, with a sentence from the chorus after each. The chorus finds the son's oath enough, but it does not decide. Then follow short exchanges about exile, seers and tears. Theseus is both accuser and judge, and it ends when he repeats the sentence and goes in.",
+   "quote": "Thy oath by heaven, strong security, sufficiently refutes the charge.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speaks-about-how-he-speaks": [
+  {
+   "find": "speech-fitted-to-room",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 983-991",
+   "account": "Hippolytus begins his defence by saying that his father's charge looks good but falls apart when laid open. He has little skill before a crowd and is readier among a few of his own age. He says that those whom the wise despise do better before a mob. He speaks because he is forced to.",
+   "quote": "Small skill have I in speaking to a crowd, but have a readier wit for comrades of mine own age and small companies.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "cannot-touch-the-rival-so-strikes-the-favourite": [
+  {
+   "find": "strike-the-favourite",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1416-1422",
+   "account": "Artemis tells the dying Hippolytus that the anger of Cypris will not go unpaid. With her own arrows she will take revenge on another, the mortal whom Cypris loves best. She names no one, and the play ends before it is done.",
+   "quote": "avenge me on another, who is her votary, dearest to her of all the sons of men.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-my-tongue-swore-and-he-keeps-it": [
+  {
+   "find": "tongue-swore-not-the-mind",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 609-660",
+   "account": "The nurse begs Hippolytus not to dishonour his oath. He says that his tongue took an oath but not his heart. A little later he says that only his religious scruple saves her, and that he will keep strict silence. He keeps it even when his father banishes him.",
+   "quote": "My tongue an oath did take, but not my heart.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stop-because-this-is-persuading-me": [
+  {
+   "find": "stop-before-i-am-persuaded",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 498-524",
+   "account": "The nurse says that they must sound out the prince. Phaedra begs her to go no further, for her words are plausible but infamous. If the foul advice is dressed in fine words she will be caught in the snare she is now escaping. The nurse then changes the offer to a charm, and Phaedra lets her go in.",
+   "quote": "I conjure thee, go no further! for thy words are plausible but infamous;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stronger-one-asked-not-to-notice": [
+  {
+   "find": "asked-to-overlook",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 114-120",
+   "account": "After Hippolytus has gone in, his servant prays to the image of Cypris on his master's behalf. He asks her to forgive a youth's hot words and to act as though she did not hear, since gods should be wiser than men. She has already told the audience that she will punish him this very day, and she does.",
+   "quote": "make as though thou hearest not,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "list-of-causes-and-no-way-to-strike-one": [
+  {
+   "find": "causes-listed-without-test",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 121-175",
+   "account": "The chorus has heard from a friend at the washing place that the queen has not eaten for three days. They guess: a god has possessed her, she missed a sacrifice, her husband has another woman, bad news came by ship from Crete, or it is labour pain or passionate desire. They reach no answer and turn to the nurse, who comes out with the queen.",
+   "quote": "Or hath some mariner sailing hither from Crete reached this port that sailors love, with evil tidings for our queen",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "channel-shut-for-what-came-through-it": [
+  {
+   "find": "go-between-shut-out",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 645-650",
+   "account": "Hippolytus, enraged by the nurse's offer, says that no servant should have access to a wife. Biting, speechless beasts should live with women, so that no one could carry talk. As it is, he says, the wicked plot indoors and the servants bring it out. This is his wish; nobody does it.",
+   "quote": "But, as it is, the wicked in their chambers plot wickedness,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "strikes-first-at-what-would-not-have-come": [
+  {
+   "find": "strikes-first-on-a-guess",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 656-731",
+   "account": "Hippolytus tells the nurse that he is held by an oath and will keep strict silence while Theseus is away; when his father comes he will watch how she and her mistress face him. Phaedra then says that in his fury he will tell his father and old Pittheus and fill the world with her shame. She decides to die and to make her death a curse to him. He never does tell; the text does not say whether she heard his promise.",
+   "quote": "will tell his father of my sin, and the aged Pittheus of my state, and fill the world with stories to my shame.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-penalties-so-that-one-will-hit": [
+  {
+   "find": "two-sentences-for-one",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 893-898",
+   "account": "Theseus says that one of two fates shall strike his son. Either Poseidon will honour the prayer and kill him, or he will wander in exile and eke out a life of misery. Both come: the bull rises from the sea on the road the young man takes into exile.",
+   "quote": "Impossible! Moreover I will banish him from this land, and by one of two fates shall he be struck down;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stopped-from-above-and-each-given-a-place": [
+  {
+   "find": "god-closes-the-case",
+   "work": "Hippolytus",
+   "author": "Euripides",
+   "date": "428 BC",
+   "place": "Hippolytus 1283-1439",
+   "account": "Artemis calls to Theseus and tells him that he has killed his son on a false charge. She says it will not help him to hear it but that she has come to show his son's pure heart, so that he may die with honour. She tells him the love, the nurse, the oath and the letter. When the dying son is brought, she promises him a rite, tells the father to hold him and the son not to hate his father, and goes. The truth comes too late to save him.",
+   "quote": "Yet will it naught avail thee, if I do, but vex thy heart; still with this intent I came, to show thy son’s pure heart,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg005/tlg0006.tlg005.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

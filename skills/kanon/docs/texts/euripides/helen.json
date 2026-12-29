@@ -1,0 +1,1160 @@
+{
+ "one-lie-among-true-details": [
+  {
+   "find": "lie-built-of-true-parts",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1077-1082",
+   "account": "Planning the false news of his death, Helen tells Menelaos to say he is the only one who escaped the wreck. He notes that his rags will bear witness. The wreck is real, only the drowned man is not. Helen says that what seemed an ill-timed loss may turn to good fortune.",
+   "quote": "will bear witness with me as to the shipwreck.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "canon-tables": [
+  {
+   "find": "two-reports-kept-side-by-side",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 137-142",
+   "account": "Helen asks if the sons of Tyndareus are alive. Teucer says they are dead and not dead: it is a double story. She asks which report is the stronger. He gives both: that they are gods in the likeness of stars, and that they killed themselves because of their sister. At the end the two appear as gods and say that Zeus made them so (1658-1659).",
+   "quote": "They are dead, and not dead: it is a double story.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "end-by-repeating-the-start": [
+  {
+   "find": "closing-words-step-out-of-the-story",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1688-1692",
+   "account": "When the king has yielded, the chorus says in general words that the gods have many forms, that the expected is not fulfilled and a god finds a way for the unexpected. It ends by saying that this is how the matter came out. What becomes of the chorus itself is not said.",
+   "quote": "And what was expected has not been fulfilled; for what was not expected, a god finds a way.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "scholar": "Euripides closes other plays with nearly the same lines (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "no-name-until-the-deed": [
+  {
+   "find": "name-given-for-what-the-holder-does",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 10-15",
+   "account": "Helen says that the king's daughter was called Eido as a child. When she came to the age of marriage she was called Theonoe, for she knew what the gods design, both present and to come. She has this honour from her grandfather Nereus.",
+   "quote": "she was called Theonoe; for she knew whatever the gods design, both present and to come,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "custom-nobody-can-check": [
+  {
+   "find": "custom-nobody-can-check",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "lines 1240-1278",
+   "account": "Helen asks the king for a sea burial by Greek custom. He does not know Greek custom, so he asks what is needed. She sends him to the stranger, who is her husband in disguise. One by one he names a blood offering, arms, a ship with rowers, a good distance from shore, and that the wife must do it. Each is granted as a requirement, and together they are an escape.",
+   "quote": "I know nothing of the customs in Hellas",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "rite-as-the-way-out",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1057-1068",
+   "account": "Helen proposes to beg the king for leave to bury Menelaos, as drowned, in an empty tomb, and for a ship from which to let the offerings down. If he orders a grave on land, she will say it is not the custom in Hellas for those who died at sea. Menelaos will sail along as a helper.",
+   "quote": "But I will say it is not the custom in Hellas to bury those who have died at sea on the dry land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speaker-ends-the-interview": [
+  {
+   "find": "subject-closed-by-the-teller",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 761-776",
+   "account": "Helen asks how Menelaos was saved from Troy. He names the wrecks and places in one breath and refuses the tale: telling it would double his grief. She says his answer is better than her question and asks only how long he wandered. He answers: seven years beside the ten at Troy.",
+   "quote": "Your answer is better than my question. Leave out the rest, and tell me only this",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "secret-question-when-the-other-was-there": [
+  {
+   "find": "proof-by-household-tokens",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 285-292",
+   "account": "Helen says that if she came home the doors would be barred, since people would take her for the Helen of Troy. If her husband lived they could know each other by tokens clear to the two alone. She thinks him dead, so that way is shut. When they do meet, it is the messenger's news and not a token that settles it.",
+   "quote": "we could have recognized each other by recourse to tokens which are evident to us alone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reported-dead-and-let-in": [
+  {
+   "find": "dead-man-brings-his-own-news",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1196-1217",
+   "account": "Helen in mourning tells the king that Menelaos is dead, as Theonoe and one who was there have said. She points to the man crouched at the tomb. The king questions her on where, how and in what ship, and how this man survived when the other did not. She says that common men sometimes have more luck than their betters.",
+   "quote": "That one, who is sitting crouched at this tomb.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "dead-man-brings-his-own-news",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1250-1284",
+   "account": "The king tells the stranger that he has brought welcome news and asks him how the burial is done. For the good news he promises him clothes, food and help home. He never asks his name. After the escape the messenger tells the king that this man was the one who came with the news of his own death.",
+   "quote": "As you have brought me good news, you will receive clothing instead of going in rags, and food, so that you may reach your country",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "check-the-news-before-you-strike": [
+  {
+   "find": "check-the-report-before-grieving",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 306-333",
+   "account": "Helen takes Teucer's word that her husband is dead and speaks of killing herself. The chorus leader says that many words may be false and sends her in to ask Theonoe, who knows all things. Until she knows, grief does no good; the women go with her. Helen accepts.",
+   "quote": "and when you know for certain, rejoice or be full of mourning, according to your fortune.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "check-the-report-before-grieving",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 515-534",
+   "account": "The chorus and Helen return with the seer's answer: Menelaos is not dead but wandering on the sea, and will come when his suffering ends. The first report is overturned. A moment later he stands before her.",
+   "quote": "I have heard the prophetic maiden, who gave a clear answer within the palace: Menelaos is not yet dead and buried",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shelter-holds-only-inside-the-line": [
+  {
+   "find": "seat-at-the-tomb",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 541-556",
+   "account": "Coming back from the house, Helen sees a wild-looking man and runs for the tomb, thinking that he is sent by the king. She calls to the women that he is keeping her from it. When she has reached it she stops running and is ready to talk. The man is Menelaos.",
+   "quote": "I do so, now that I have reached this spot.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seat-at-the-tomb",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 794-801",
+   "account": "Menelaos asks what could persuade him that she escaped the king's bed. She points to the straw bed at the tomb where she has sat as a suppliant. He wonders if there was no altar. She says that this was as good a protection as the temples of the gods.",
+   "quote": "This was as good a protection to me as the temples of the gods.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seat-at-the-tomb",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1085-1087",
+   "account": "While Helen goes in to dress as a mourner, she tells Menelaos to wait at the tomb. If the king does something harsh, the tomb and his sword would protect him. The king finds him crouched there and takes him for a castaway.",
+   "quote": "Stay here; for if he does something harsh to you, this tomb and your sword would protect you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refuse-with-a-reason": [
+  {
+   "find": "same-words-in-a-softer-tone",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 437-451",
+   "account": "The old woman shouts Menelaos away from the door and threatens death. He says she can say these same words in a different tone, for he will be persuaded. She says her orders are to let no Greek near. He asks not to be pushed, claims a guest's safety and says he is going in. Later she says that she spoke harshly out of fear of her master (481-482).",
+   "quote": "My good woman, you can say these same words in a different tone, for I shall be persuaded; but let go your angry speech.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-gift-even-for-a-good-judge": [
+  {
+   "find": "judge-paid-with-anothers-goods",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 23-35",
+   "account": "Helen tells how three goddesses came to Paris to have their beauty judged. Kypris offered him Helen's beauty in marriage and so won. Hera, angry at not winning, made that marriage an airy nothing by giving Paris a living image. Helen herself was carried off to Egypt.",
+   "quote": "Kypris offered my beauty, if misfortune is beautiful, for Paris to marry, and so she won.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-paid-with-anothers-goods",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 878-886",
+   "account": "Theonoe says the gods will quarrel over Menelaos that very day. Hera now wants him home with Helen so that all Greece learns that Kypris' gift was false. Kypris wants to ruin the voyage so that she is not shown to have bought the prize with a marriage that was void. How that assembly ends is not told.",
+   "quote": "so that she may not be convicted, or seem to have bought the prize of beauty by a marriage that was profitless as regards Helen.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "next-step-waits-for-the-effect": [
+  {
+   "find": "wait-with-both-branches-set",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 424-432",
+   "account": "Menelaos hides the woman he brought from Troy deep in a cave with his surviving friends as her guard. He goes alone to look for help and picks a rich house, since the poor could not help even if they wished to. He is turned away at the gate.",
+   "quote": "I have come alone, seeking help for those friends there, if I may find it somehow after careful search.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wait-with-both-branches-set",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 500-514",
+   "account": "Warned that the master kills Greeks, he decides to stay all the same. If the king is cruel he will hide and go back to the wreck; if he shows any softening he will ask for help. He calls it a misery for a king to beg from kings, but necessary. Helen comes out before the king does.",
+   "quote": "if he is a cruel sort of person, I will keep myself hidden and go back to the shipwreck; but if he shows any softening, I will ask for help in my present state.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "plea-that-stakes-the-judges-name",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 894-943",
+   "account": "Helen kneels to Theonoe. Hermes gave her to Theonoe's father to keep, so the dead father would give her back. It would be a disgrace for a prophet to know all that will be and not what is right. She asks her to take after a just father. Theonoe later says she will not defile her father's fame.",
+   "quote": "it is disgraceful that you should have full knowledge of divine matters, both what is and what will be, and yet not know what is right.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "plea-that-stakes-the-judges-name",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 959-976",
+   "account": "Menelaos will not weep. He speaks to the dead Proteus in his tomb and demands his wife back, saying that the daughter will not let her father bear a tarnished name. Then he claims Hades as ally: he has paid with all the bodies he sent below for Helen's sake.",
+   "quote": "but this woman here will not think it right that her father, invoked from below, once so glorious, should bear a tarnished name",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "feed-the-servers-first": [
+  {
+   "find": "give-the-worker-his-due-first",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1294-1300",
+   "account": "Before the king Helen sends the supposed sailor in to bathe and change his clothes. He will do the services for her dearest Menelaos with more kindly feeling, she says, if he gets from her what he ought to have. The sailor is Menelaos.",
+   "quote": "For you will perform the due services with more kindly feeling for my dearest Menelaos,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "done-is-done": [
+  {
+   "find": "do-not-pay-the-harm-twice",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 765-771",
+   "account": "Asked how he was saved from Troy, Menelaos names a few places and stops. The tale would not satisfy her, and in telling these evils he would suffer them again. His grief would be doubled. Helen accepts and asks for one fact only.",
+   "quote": "by telling you these evils I would suffer still, as I did when I experienced them; and so my grief would be doubled.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "do-not-pay-the-harm-twice",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 142-143",
+   "account": "Teucer tells Helen the second story about her brothers, that they killed themselves because of their sister. Then he breaks off: enough of such talk, he does not need to grieve twice. He turns to why he came.",
+   "quote": "But enough of such talk! I do not need to grieve twice.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shares-by-lot-with-one-part-in-common": [
+  {
+   "find": "common-goods-bound-what-may-be-taken",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 903-908",
+   "account": "Pleading with Theonoe, Helen says the god hates violence and commands everyone to have their possessions without robbery. Heaven and earth are common to all mortals. There people should fill their homes without having another's property or taking it by force. She uses it to claim that she must be given back.",
+   "quote": "Heaven is common to all mortals, and so is the earth, where people ought to fill up their homes without having another’s property, or taking it away by force.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "petition-the-one-who-moves-the-seat": [
+  {
+   "find": "council-above-waits-on-one-below",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 876-891",
+   "account": "Theonoe tells Menelaos that he does not know whether he will get home, for the gods will hold an assembly before Zeus about him this very day. Hera is for him and Kypris against. Yet she says that the decision rests with her. She later casts her vote for Hera and asks Kypris to be gracious. The play never reports what the assembly decided.",
+   "quote": "For there will be strife among the gods, and a solemn assembly held by Zeus on your account this very day.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-one-all-depend-on-threatens-to-stop": [
+  {
+   "find": "supplier-of-all-stops",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1301-1337",
+   "account": "The chorus sings how the mountain mother searched for her snatched daughter, and how Zeus brought about another destiny. She threw herself down in the snow and let nothing grow. Herds had no food, cities were dying, no offerings came to the gods, and she stopped the springs, as avenger for her child.",
+   "quote": "She would not send forth the rich nourishment of leafy tendrils for the herds, and life was leaving the cities.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "supplier-of-all-stops",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1338-1352",
+   "account": "When she had put an end to the banquets of gods and men, Zeus sent the Graces and Muses to take the grief from Demeter's heart with song and dance. Kypris took up bronze and drum. The goddess smiled and received the flute, pleased with its loud note. The song does not say here that the daughter was given back.",
+   "quote": "and the goddess smiled,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sue-first-to-the-opponent": [
+  {
+   "find": "win-the-one-who-cannot-be-evaded",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 815-833",
+   "account": "Helen says there is one hope: that the king does not learn who has come. But his sister Theonoe knows everything and will tell him. Menelaos despairs of escaping her notice. Helen proposes to persuade her by supplication; with her they could leave easily, secretly not at all. If she refuses, he dies and Helen is married by force.",
+   "quote": "Easily, in common with her; but secretly we could not.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "message-in-a-trusted-voice": [
+  {
+   "find": "false-beacon",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1126-1131",
+   "account": "The chorus sings of an Achaean with only a single ship who lit a blazing beacon on Euboia. It cast many of the homebound Greeks on the rocks of Kaphareus. The song does not name him or say why; earlier Menelaos speaks of 'Nauplios' beacons on Euboia' (766-767). It is told among the war's losses.",
+   "quote": "by the treacherous flame he kindled.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "survivor-says-why-he-lived": [
+  {
+   "find": "survivor-under-suspicion",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 90-104",
+   "account": "Teucer tells Helen that his own father drove him out of his country. The cause is his brother Aias, who killed himself at Troy when another got the armor. Teucer did not do it; asked if he is ill through his brother's suffering, he says yes, because he did not die with him. He is on his way to found a new home.",
+   "quote": "Yes, because I did not die together with him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "closed-without-the-thing-itself": [
+  {
+   "find": "token-buried-for-the-missing-body",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1239-1261",
+   "account": "Helen asks to bury her husband, and the king asks if there is a tomb for the absent, or if she will bury a shadow. She says that Greeks who die at sea get their rites in empty woven robes. Menelaos adds a couch with no body on it, carried in procession. He is himself the man said to be dead.",
+   "quote": "To carry out the funeral rites in empty woven robes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "given-a-harmless-purpose-for-the-parts": [
+  {
+   "find": "arms-handed-over-as-gifts",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1263-1264",
+   "account": "Asked what else is customary, Menelaos names bronze arms, since the dead man delighted in war. The king promises arms worthy of the race of Pelops. He is giving them to Menelaos himself.",
+   "quote": "These will be worthy of the race of Pelops, and these we will give.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "arms-handed-over-as-gifts",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1374-1384",
+   "account": "Helen tells the chorus that Menelaos carries the armor meant for the sea, with his arm through the shield-strap and a spear in his hand, as if helping in the service for the dead. He is armed for the fight that comes once they are aboard. She has washed him and given him robes. Later he fights on the ship in full armor.",
+   "quote": "for he is carrying away the armor he was intending to let fall into the sea, putting his noble arm through the shield-strap",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reader-knows-before-the-actors": [
+  {
+   "find": "prologue-gives-the-key",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1-67",
+   "account": "Helen names the land, the dead king and his children, then herself, and tells of the image that went to Troy in her place. She says why she sits at the tomb. Teucer then comes in and curses the Helen of Troy to her face.",
+   "quote": "My name is Helen; I will tell the evils I have suffered.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "deeds-retold-at-the-well": [
+  {
+   "find": "reminder-where-you-must-pass",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1165-1168",
+   "account": "Theoklymenos greets the tomb of his father Proteus. He says he buried him in the passageway so that he could speak to him, and that he calls on him whenever he leaves or enters the house. At this same tomb Helen sits for protection from the son's own courtship.",
+   "quote": "For I buried you, Proteus, in the passageway so that I could address you; and always as I leave and enter the house",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "story-ends-in-a-standing-custom",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1666-1675",
+   "account": "The Dioskouroi tell Helen that at the end of her life she will be named a goddess and share offerings with them. The island off Attica where Hermes first set her down will bear her name among men, because it received her when she was stolen from home.",
+   "quote": "shall be called by your name among men for the future, since it welcomed you",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stops-to-ask-what-this-one-is": [
+  {
+   "find": "rule-kills-by-kind",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 151-157",
+   "account": "Helen tells Teucer to leave before the king comes back from hunting, because he kills every visitor from Hellas that he catches. She will not say why and tells him not to ask. Teucer thanks her and goes, without the oracle he came for.",
+   "quote": "for he kills every visitor from Hellas that he catches. Do not seek to learn his reason, and I will not say; for how could I help you?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-says-he-only-answers-the-last-blow": [
+  {
+   "find": "strife-settled-by-blood-never-ends",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1151-1163",
+   "account": "The chorus calls those fools who seek a name for virtue in war. If a bloody quarrel is to decide, strife will never leave the towns of men. The strife over Helen could have been set right by discussion; now men are in Hades and the walls are burnt. It is their song; soon after, Menelaos cuts his way out with swords.",
+   "quote": "for if a bloody quarrel is to decide it, strife will never leave off in the towns of men",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "late-answer-says-what-held-it": [
+  {
+   "find": "power-explains-why-it-did-not-act",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1650-1661",
+   "account": "The Dioskouroi say it was ordained that Helen live in Egypt until Troy was destroyed and she had lent the gods her name. They would have saved their sister long ago, now that Zeus has made them gods. But they are weaker than fate and than the gods who decreed it.",
+   "quote": "but we are weaker than fate and also than the gods, who decreed these things to happen in this way.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-which-part-was-only-for-show": [
+  {
+   "find": "copy-withdraws-and-testifies",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 597-624",
+   "account": "A comrade runs up to say that the wife in the cave has gone up into the air. As she left she said that Greeks and Trojans had died for nothing by Hera's contrivance, that her appointed time was over, and that Tyndareus' daughter was guiltless. The man then sees Helen and thinks that she is the vanished one playing tricks. Menelaos sees that Helen's words were true and embraces her.",
+   "quote": "But I, since I have stayed my appointed time, and kept the laws of fate, will now depart into the sky, my father",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "grief-in-bursts-and-each-is-answered": [
+  {
+   "find": "one-laments-the-group-answers",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 164-251",
+   "account": "Helen calls for songs to match her woes. The chorus hears her from the water's edge and comes. She sings the news of Troy, her mother, husband and brothers. The chorus sings the same losses back to her, and she goes on to how it began.",
+   "quote": "What evil is not yours? What life have you not endured? Your mother is dead;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-beside-each-before-the-signal": [
+  {
+   "find": "man-beside-man-before-the-signal",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1069-1072",
+   "account": "Helen says that Menelaos must be at hand with the sailors who escaped the wreck. He promises that once there is a ship at anchor they will be posted man beside man, each with his sword. It is still a plan here.",
+   "quote": "they will be posted, man beside man, each with his sword.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "man-beside-man-before-the-signal",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1537-1612",
+   "account": "The messenger tells how Menelaos greets his own men as unknown castaways and invites them to the burial, and how they weep on purpose and carry the offerings. They sit down on both sides, each beside his man, with swords under their cloaks. At his call they fight; he goes wherever his men are hard pressed. The benches are cleared and the helmsman is told to steer for Hellas.",
+   "quote": "sat down, each beside his man, with swords concealed beneath their cloaks,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "turns-shrink-as-it-tightens": [
+  {
+   "find": "half-lines-when-pressed",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1630-1639",
+   "account": "King and servant split each line. He names a charge and the servant turns it: who betrayed me, a noble betrayal; fortune gave her to me, and necessity took her away. Neither gives way. It ends with the servant's offer to die, and then the gods speak.",
+   "quote": "And necessity took her away.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "song-while-it-happens-behind-the-door": [
+  {
+   "find": "song-covers-the-unseen-action",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1451-1511",
+   "account": "Menelaos and Helen have left for the ship. The chorus sings to the ship, pictures Helen's return to Sparta, and calls on her brothers to send fair winds and clear her name. Then the messenger comes in hurriedly to tell the king of new troubles.",
+   "quote": "O swift Phoenician ship of Sidon, dear to the surging waves, mother of the oar",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-per-plan-one-line-to-kill-it": [
+  {
+   "find": "plan-by-line-for-line-knockout",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1035-1070",
+   "account": "Menelaos proposes a chariot; they do not know the country. He proposes to kill the king; the sister would not keep silent. There is no ship. Helen then proposes that he be called dead and buried at sea, and he tests it: what use is it, how do we leave, what if he orders a grave on land. She answers each.",
+   "quote": "You have spoken well, except for one thing: if he commands you to set up a tomb on the dry land, your pretext comes to nothing.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "way-checked-before-the-protected-one-walks-it": [
+  {
+   "find": "path-cleansed-ahead",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 865-872",
+   "account": "Theonoe comes out of the house and tells her servants to lead with torches and purify the air by the sacred law, so that she may breathe it pure. If anyone has harmed the path with unholy foot, they are to treat it with the cleansing fire. When it is done they take the flame inside, and she speaks to Helen.",
+   "quote": "if someone has harmed the path by treading with unholy foot, submit it to the cleansing fire,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "leader-goes-to-the-failing-part": [
+  {
+   "find": "leader-goes-where-the-line-is-weak",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1600-1612",
+   "account": "In the fight on the ship some fall and some stand. Menelaos, in full armor, goes sword in hand wherever he sees his comrades suffer. The rowers dive overboard and the benches are cleared. Then he goes to the helmsman and sets the course.",
+   "quote": "wherever he spied that his comrades were suffering, would go there, sword in hand",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "onlookers-asked-for-silence-and-promised-a-share": [
+  {
+   "find": "silence-bought-with-a-share",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1385-1389",
+   "account": "As the king comes out, Helen asks the chorus for goodwill and strict silence. If she and Menelaos are saved, they may some day save the women too. The women keep silent; when all is known the leader even says she never would have believed that Menelaos could deceive them and the king. The play does not come back to the promise.",
+   "quote": "so that, when we have saved ourselves, we may be able some day to save you also.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "harm-to-self-at-his-door": [
+  {
+   "find": "death-threat-at-the-shrine",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 977-995",
+   "account": "Menelaos tells Theonoe he is bound by oath to fight her brother. If the king tries to starve them out at the tomb, he will kill Helen and himself upon it, so that blood runs down the grave. That would be a lasting grief to her and a reproach to her father. She decides in their favour, giving her own piety as her reason.",
+   "quote": "we will lie, two corpses side by side upon this polished slab, a deathless grief to you, and a reproach to your father.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "partner-who-could-survive-it-is-bound": [
+  {
+   "find": "pact-that-closes-the-soft-way-out",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 833-854",
+   "account": "Helen says that if the seer refuses, he dies and she is married by force. Menelaos calls that force an excuse. She swears by his life to die by the same sword, touches his right hand, and he swears the same. He will kill her on the tomb and then himself, after a fight. It is not needed, but he uses it as an argument before Theonoe.",
+   "quote": "You would be a traitor; that force of yours is all an excuse.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "told-to-obey-him-in-everything": [
+  {
+   "find": "command-signed-over",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1414-1418",
+   "account": "Helen asks if the man ordering the funeral will command the ship. The king says that his sailors must obey him. She asks him to repeat it so that they understand clearly; he repeats it and offers a third time. She wishes him benefit from it, and herself from her plans.",
+   "quote": "Repeat the order, so that they may clearly understand you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "command-signed-over",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1549-1553",
+   "account": "The messenger tells the king that when ragged Greeks came aboard as mourners, the crew grew suspicious and said to each other that there were too many. They kept silent out of respect for his orders. He tells the king to his face that putting the stranger in command threw everything into confusion.",
+   "quote": "for by bidding the stranger command the vessel, you threw everything into confusion.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "command-signed-over",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1577-1612",
+   "account": "Out at sea the helmsman asks the stranger if this is far enough, since the command is his. Menelaos kills the bull and prays for a safe way home to Nauplia, with no word of a dead man. Only then does someone call out treachery and give orders to turn back. Menelaos calls his men to kill, the boatswain calls his to resist, and the rowers are beaten.",
+   "quote": "For the command of this ship is yours.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "leads-because-they-wish-it": [
+  {
+   "find": "leader-by-consent",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 391-399",
+   "account": "Menelaos, alone and in rags, says he carried a mighty army to Troy, not as a tyrant commanding by force but leading the young men of Hellas by their consent. Some are dead and some are home. A little later he says he compelled the friends left to him to guard his wife in the cave.",
+   "quote": "no tyrant commanding any troops by force, but leading the young men of Hellas by voluntary consent.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "trust-binds-the-keepers-heir": [
+  {
+   "find": "trust-outlives-the-keeper",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 44-65",
+   "account": "Hermes set Helen down in the house of Proteus, chosen as the most self-controlled of all men, to keep her for Menelaos. While he lived she was safe. Now his son hunts her for marriage, and she sits at the dead man's tomb asking him to go on keeping her.",
+   "quote": "having selected the most self-controlled of all mankind, so that I might keep my bed pure for Menelaos.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "trust-outlives-the-keeper",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 909-918",
+   "account": "Helen argues before Theonoe that Hermes gave her to Theonoe's father to be kept for this husband, who is here and wants her back. If he is killed, nothing can be given back to him. She tells her to ask whether the god and the dead father would return a neighbour's goods, and says they would.",
+   "quote": "would the deity and your dead father be willing to give back again their neighbor’s goods, or would they not?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "trust-outlives-the-keeper",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1009-1012",
+   "account": "Theonoe answers the reproaches made at the tomb by saying she has the same words to say. She would do wrong not to give Helen back, for her father, if he were alive, would have given each to the other. On this she keeps the secret from her brother.",
+   "quote": "I would be doing wrong if I do not give her back; for that man, if he were alive, would have given her back for you to have, and you to her.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helper-is-told-how-it-came-out": [
+  {
+   "find": "servant-asks-for-his-share-of-the-news",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 700-743",
+   "account": "The old messenger asks Menelaos for a share of the joy that he grasps only half. He is called in and learns that the woman fought over at Troy was a cloud. He says that a servant who does not feel with his master is worthless. Menelaos, naming their shared hardship, sends him to tell the friends and have them watch for a struggle.",
+   "quote": "you have had your full share of trouble and hard work—now also have a share in my success",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "result-then-course-then-what-to-do": [
+  {
+   "find": "messenger-head-then-tale",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1512-1618",
+   "account": "The messenger tells Theoklymenos to court another woman, for Helen has left. Then come who, by what ship, and the whole course from the dockyard to the fight, told by a man who let himself down by the anchor and was fished out. He closes with a maxim on distrust. The ship is out of reach, and the king can only turn on his sister.",
+   "quote": "Nothing is more useful to mankind than a prudent distrust.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guard-says-the-order-then-his-own-view": [
+  {
+   "find": "harsh-guard-friendly-inside",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 437-482",
+   "account": "An old woman orders Menelaos off: she has orders to let no Greek near. He pleads that a shipwrecked guest is safe from violence, and gets nowhere. While sending him away she tells him that Helen is in the house and that her master will kill him. She ends by saying she likes Greeks and spoke harshly out of fear.",
+   "quote": "For I am well-disposed to Hellenes, for all that I spoke harshly to you in fear of my master.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "talked-out-of-each-check": [
+  {
+   "find": "safeguards-offered-and-declined",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1390-1413",
+   "account": "Theoklymenos asks Helen to stay on land, for she would serve her husband equally well. He fears that she may throw herself into the sea for grief. She answers that she must honour her first marriage and that dying with him would do him no good. She promises to be the wife he ought to have. He gives way and orders the ship.",
+   "quote": "But you, Helen, if you will agree with my words, be persuaded and stay here",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "safeguards-offered-and-declined",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1427-1440",
+   "account": "He offers to go out with the equipment and work alongside her. She says that a lord should not become a slave to his slaves. He agrees that the customs of Pelops' race are no concern of his. He sends for wedding gifts and tells the stranger to bring his wife back quickly.",
+   "quote": "Not at all! Do not become a slave to your slaves, lord.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "true-words-taken-in-the-hoped-for-sense": [
+  {
+   "find": "true-words-heard-otherwise",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1201-1225",
+   "account": "Helen tells the king that a man has come with the news, and may he go where she wants him to go. Of the dead man she says that he is dear to her, whoever he is, being here. The man in question sits by the tomb and listens. The king takes it all as mourning.",
+   "quote": "Yes, for he is dear to me, whoever he is, being here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "true-words-heard-otherwise",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1288-1300",
+   "account": "Menelaos, taken for a common sailor, tells Helen to be content with the husband at her side and let go the one who no longer exists. She answers that her husband will never find fault with her. The king, standing there as the husband to be, hears a promise to himself. All three go in satisfied.",
+   "quote": "This is your duty, young woman; you must be content with the husband at your side",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "true-words-heard-otherwise",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1405-1426",
+   "account": "Helen wishes the king what she wishes him, says surely these events lead to good fortune, and that this day will show her gratitude. When he repeats his order to the crew, she hopes he will benefit from it and she from her plans. He answers only by telling her not to spoil her skin with weeping.",
+   "quote": "This day will show my gratitude to you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "half-the-danger-cleared-is-taken-for-all": [
+  {
+   "find": "alarm-raised-and-dropped",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1170-1207",
+   "account": "Theoklymenos has heard that a Greek has landed unnoticed by the guards, as a spy or to steal Helen, and says that he will die if caught. Seeing the tomb deserted he calls for horses and chariot to stop her. Then he sees her in mourning at the house and calls it off. He asks why she weeps, and is told that a Greek has come with news of a death.",
+   "quote": "Wait! for I see that the one I am pursuing",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-did-the-source-fail-to-say": [
+  {
+   "find": "adviser-judged-by-the-warning-not-given",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 744-760",
+   "account": "The old servant says he now sees how worthless the seers are. Calchas gave the army no word while friends died for a cloud, nor did Helenos at Troy. If the god did not want it told, why ask prophets? Pray for a blessing and trust sound judgment. The chorus agrees with him; soon after, everything turns on a prophetess who does know.",
+   "quote": "when he saw his friends dying on behalf of a cloud, nor did Helenos; but the city was taken by storm in vain.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-good-answer-stops-the-questions": [
+  {
+   "find": "good-news-stops-the-questions",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 535-539",
+   "account": "Helen says that Theonoe left one thing unsaid: whether her husband will escape once he has come. She held back from asking it clearly because she was so glad to hear him safe. When he arrives she has to tell him that a sword is waiting for him.",
+   "quote": "And I refrained from asking that question clearly; I was so glad when she told me he was safe.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-copy-acts-and-the-name-bears-the-blame": [
+  {
+   "find": "name-goes-body-stays",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 31-67",
+   "account": "Helen says that Hera gave Paris a living image made of sky, while Hermes hid her in a cloud and set her down in Egypt. War was made for her name. She sits here innocent, cursed all over Greece, seeming to have betrayed her husband. She wants at least to keep her body from disgrace.",
+   "quote": "or rather not me, but my name.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "name-goes-body-stays",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 267-289",
+   "account": "Counting her troubles, Helen puts the lost name first and says that blame for a wrong not one's own is worse than the reality. Even if she got home the doors would be barred, because people would think she was that Helen of Troy. The facts would not help her.",
+   "quote": "And this trouble is stronger than the reality, if someone incurs blame for wrongs that are not his own.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "name-goes-body-stays",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 582-593",
+   "account": "Helen tells Menelaos that she never went to Troy; that was a phantom made of air by Hera as a substitute. He asks how she could be here and in Troy at once. She answers that a name may be in many places though not the body. He is not convinced and turns to go.",
+   "quote": "The name may be in many places, though not the body.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-sure-eyewitness-saw-a-copy": [
+  {
+   "find": "sure-witness-of-a-copy",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 115-122",
+   "account": "Helen asks Teucer whether he saw the Spartan woman taken at Troy or has it from hearsay. He saw her with his own eyes, he says, just as he sees her now. She asks him to consider a fancy sent by the gods. He repeats that he saw it and that the mind has sight. The audience knows from the prologue that it was an image, and he is speaking to Helen.",
+   "quote": "I saw her with my own eyes, just as I see you, no less.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "every-point-matches-and-he-says-coincidence": [
+  {
+   "find": "contradiction-filed-as-coincidence",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 483-499",
+   "account": "The old woman has told Menelaos that Helen, child of Zeus, daughter of Tyndareus, from Sparta, is in the house. He goes through the names: there is one Zeus, one Sparta, one Tyndareus. Then he decides that many things in the wide world probably share names, cities and women alike, so there is nothing to marvel at. A few moments later he meets her.",
+   "quote": "for there are probably many things in the wide world that have the same names, both cities and women; there is nothing, then, to marvel at.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-it-cost-him-outweighs-what-he-sees": [
+  {
+   "find": "past-cost-outweighs-the-eyes",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 557-593",
+   "account": "Menelaos and Helen each see a likeness; she knows him, but he will not be touched. He says his eyes must be ailing, because he has another wife in the cave. She explains the phantom. He turns to leave, saying that the greatness of his troubles over there convinces him and she does not.",
+   "quote": "The greatness of my troubles over there convinces me; you do not.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "loser-stays-and-can-do-harm": [
+  {
+   "find": "keep-terms-with-the-side-you-vote-against",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1005-1027",
+   "account": "Theonoe says she casts her vote on Hera's side. She asks Kypris to be gracious to her, though the goddess has had nothing to do with her. Then she tells the couple to begin with the gods: to beg Kypris to let them go home, and Hera to keep to her intention. Helen prays to both at 1093-1106.",
+   "quote": "I will cast my vote on her side. May Kypris be gracious to me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-one-who-knows-stands-aside": [
+  {
+   "find": "decision-by-keeping-silent",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 887-893",
+   "account": "Theonoe says the decision rests with her: tell her brother and ruin Menelaos, as Kypris wants, or side with Hera and hide it. Her brother has ordered her to tell him. She then tells someone to go and inform him, so as to secure her own position. Helen falls at her knees and no one is seen to go.",
+   "quote": "Now the decision rests with me, whether to ruin you, as Kypris wishes, by telling my brother of your presence here",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "decision-by-keeping-silent",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 998-1029",
+   "account": "After both pleas Theonoe says that her nature leans to piety and that a temple of justice is in her. She will not please her brother at the cost of infamy. She votes with Hera, promises silence, and tells the couple to find their own way and begin with the gods.",
+   "quote": "You yourselves devise some course of action; I will stand out of your way by my silence.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "decision-by-keeping-silent",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1369-1373",
+   "account": "Helen reports from the house that Theonoe, when questioned about her husband's coming, told her brother nothing. She did more: for Helen's sake she said that he was dead and buried. The king's trust in her knowledge now supports the plan.",
+   "quote": "for my sake she said that he was not alive, but dead and buried.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-plead-one-cause-on-different-grounds": [
+  {
+   "find": "two-pleas-in-two-keys",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 894-1029",
+   "account": "Helen falls at Theonoe's knees and argues that she was left in trust, that wealth taken by force is wrong, and that a good father should be copied. The chorus leader finds it moving and wants to hear Menelaos. He says tears would shame Troy, calls on the dead father and on Hades, and tells of his oath to kill. The leader asks for a decision to please all, and Theonoe gives hers, naming her own piety.",
+   "quote": "The arguments here proposed are worthy of pity,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "gives-in-on-the-large-thing-then-asks-a-small-one": [
+  {
+   "find": "give-in-first-then-ask",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1228-1244",
+   "account": "The king asks if she will go on living at the tomb. She says: begin my wedding now, let us forget the past and make a truce. He gives up his quarrel. Then she kneels, he asks what she is after, and she says that she wants to bury her dead husband. He tells her to hold the funeral wherever she wishes. The wedding was never meant.",
+   "quote": "No longer; begin my wedding now.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refuses-him-for-his-own-sake": [
+  {
+   "find": "disobey-for-the-masters-good",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1018-1023",
+   "account": "Theonoe was ordered to report any arrival of Menelaos. She says that she will never aid her brother's folly with her counsel. She is doing him a service, though he does not think it, if she turns him from a godless life to holiness. He finds out only after the escape, and wants to kill her.",
+   "quote": "For I am doing him a service, though he does not think it, if I turn him from his godless life to holiness.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "disobey-for-the-masters-good",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1627-1641",
+   "account": "The king rushes off to kill his sister and a servant holds on to his robe. Asked if a slave will rule his master, he says yes, for he is in his right mind; he is subject to do right, not wrong. He offers to be killed in her place. He holds the king up until the Dioskouroi speak.",
+   "quote": "I will not let go of your robe, for you are striving after great wickedness.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "blow-slides-to-whoever-can-be-reached": [
+  {
+   "find": "anger-turns-on-the-one-in-reach",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1621-1626",
+   "account": "Theoklymenos says that he would chase the strangers if the ship could be overtaken. As it cannot, he will avenge himself on his sister, who saw Menelaos in the house and did not tell him. She will deceive no other man by her oracles. A servant holds him back, and the Dioskouroi stop him.",
+   "quote": "but now I will avenge myself upon my treacherous sister,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "fighters-know-one-cause-planners-another": [
+  {
+   "find": "one-war-several-purposes",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 36-43",
+   "account": "Helen says that the plans of Zeus were added to Hera's trick. He brought the war on Greeks and Phrygians to relieve mother earth of her crowd of mortals and to bring fame to the bravest man of Hellas. She was set up as the prize to test the Trojans' courage. This is her account in the prologue.",
+   "quote": "he brought a war upon the land of the Hellenes and the unhappy Phrygians, so that he might lighten mother earth",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "new-place-gets-the-lost-ones-name": [
+  {
+   "find": "new-place-takes-the-lost-name",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 144-150",
+   "account": "Teucer, driven out of Salamis by his father, wants an oracle on how to steer to Cyprus. Apollo has declared that he is to live there and give it the island name of Salamis in honour of his old fatherland.",
+   "quote": "giving it the island name of Salamis in honor of that fatherland over there.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "bears-it-for-one-expected-end": [
+  {
+   "find": "one-expected-end-holds-the-waiting",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 56-67",
+   "account": "Helen asks why she is still alive. She answers that she heard Hermes declare she would yet live in Sparta with her husband; the god knew that she never went to Troy. So she keeps herself for him and sits at the tomb for protection.",
+   "quote": "Why then am I still alive? I heard the god Hermes declare that I would yet live in the glorious country of Sparta, with my husband",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-expected-end-holds-the-waiting",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 277-302",
+   "account": "After Teucer's report Helen says that the only anchor of her fortunes is gone, the hope that her husband would come and free her. She asks why she still lives, turns down marriage to the king, and weighs which way of dying is the more noble. The report later proves false.",
+   "quote": "And the only anchor of my fortunes is gone, the hope that my husband would come one day and free me of my woes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stopped-from-above-and-each-given-a-place": [
+  {
+   "find": "god-closes-the-case",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1642-1687",
+   "account": "Theoklymenos is about to kill his sister when the Dioskouroi call to him to restrain his anger. The marriage was not destined for him, and Theonoe did right by the gods and her father. They tell Helen to sail on and promise her a fair wind and honours, and tell what awaits Menelaos. The king drops both quarrels.",
+   "quote": "and mine I shall no longer try to kill. Let Helen go home, if the gods think it right.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "failure-known-because-one-got-away": [
+  {
+   "find": "one-of-the-losers-gets-away-to-tell",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 1613-1618",
+   "account": "The messenger ends his report: Menelaos and Helen are gone. He himself escaped death and let himself down by the anchor into the sea. When he was worn out a fisherman took him up and put him on land, to bring the king this report. Others of the crew dived overboard too; what became of them is not said.",
+   "quote": "some fisherman took me up, and put me out on land, to bring you this report.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-about-herself-as-about-a-stranger": [
+  {
+   "find": "ask-of-yourself-as-a-stranger",
+   "work": "Helen",
+   "author": "Euripides",
+   "date": "412 BC",
+   "place": "Helen 78-163",
+   "account": "Helen questions Teucer, who hates Helen and has only noted her likeness. She asks about Troy, its fall, 'the Spartan woman', then Menelaos, her mother and her brothers. She learns that her husband is reported dead and that her mother hanged herself, they say, over Helen's disgrace. Teucer leaves without knowing, wishing Helen dead and her well.",
+   "quote": "It wasn’t Helen’s disgraceful fame that killed her, surely?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

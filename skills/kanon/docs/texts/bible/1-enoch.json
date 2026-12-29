@@ -923,6 +923,17 @@
    "checked": "opened"
   }
  ],
+ "by-need-and-both-told": [
+  {
+   "find": "given-only-to-those-who-lack",
+   "work": "1 Enoch",
+   "place": "1 Enoch 15:4-7",
+   "account": "The Lord explains to the Watchers why men have wives and they do not. Men die and perish, so they were given wives to beget children and lack nothing on earth. The Watchers were spiritual and immortal for all generations. Therefore He appointed no wives for them.",
+   "quote": "And therefore I have not appointed wives for you;",
+   "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM",
+   "checked": "opened"
+  }
+ ],
  "fine-court-empty-granary": [
   {
    "find": "display-leaves-no-wisdom",
@@ -1239,17 +1250,6 @@
    "quote": "And into the heaven they shall not ascend, And on the earth they shall not come:",
    "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_2.HTM",
    "scholar": "That the 'I' is the Lord of Spirits is the plain reading; the verse does not name him.",
-   "checked": "opened"
-  }
- ],
- "shares-by-load-not-equal": [
-  {
-   "find": "given-only-to-those-who-lack",
-   "work": "1 Enoch",
-   "place": "1 Enoch 15:4-7",
-   "account": "The Lord explains to the Watchers why men have wives and they do not. Men die and perish, so they were given wives to beget children and lack nothing on earth. The Watchers were spiritual and immortal for all generations. Therefore He appointed no wives for them.",
-   "quote": "And therefore I have not appointed wives for you;",
-   "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM",
    "checked": "opened"
   }
  ],
@@ -1898,6 +1898,25 @@
    "quote": "Whence have ye good things to eat and to drink and to be filled ?",
    "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_5.HTM",
    "checked": "opened"
+  },
+  {
+   "find": "power-lost-for-its-source-unowned",
+   "work": "1 Enoch",
+   "place": "1 Enoch 46:4-8",
+   "account": "The angel tells Enoch what the Son of Man will do. He will raise the kings and the mighty from their seats, loosen the reins of the strong and fill them with shame, with darkness for a dwelling. The reasons are listed: they do not praise Him or humbly acknowledge where their kingdom came from, their power rests on riches and their faith on gods they made, and they persecute the houses of His congregations.",
+   "quote": "Nor humbly acknowledge whence the kingdom was bestowed upon them.",
+   "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_2.HTM",
+   "scholar": "Several lines in the passage stand in square brackets on the page; the reason quoted does not.",
+   "checked": "opened"
+  },
+  {
+   "find": "power-lost-for-its-source-unowned",
+   "work": "1 Enoch",
+   "place": "1 Enoch 63:4-7",
+   "account": "It is foretold that the kings and the mighty will bless the Lord of Spirits when it is too late. They have now learnt that they should glorify the one who is king over all kings. They admit that they did not believe before Him or glorify His name; their hope was in the sceptre of their kingdom and in their glory. They long for a little rest and do not find it.",
+   "quote": "But our hope was in the sceptre of our kingdom, And in our glory.",
+   "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_2.HTM",
+   "checked": "opened"
   }
  ],
  "what-did-you-change-after-their-failure": [
@@ -2264,27 +2283,6 @@
    "place": "1 Enoch 69:27-29",
    "account": "The Son of Man sat on the throne of his glory, and the sum of judgement was given to him. He made the sinners and those who led the world astray pass away. They shall be bound with chains, and from then on nothing corruptible shall be left. The text says that he has seated himself; what is given to him is the judgement.",
    "quote": "And the sum of judgement was given unto the Son of Man,",
-   "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_2.HTM",
-   "checked": "opened"
-  }
- ],
- "claims-to-have-made-his-source": [
-  {
-   "find": "power-lost-for-its-source-unowned",
-   "work": "1 Enoch",
-   "place": "1 Enoch 46:4-8",
-   "account": "The angel tells Enoch what the Son of Man will do. He will raise the kings and the mighty from their seats, loosen the reins of the strong and fill them with shame, with darkness for a dwelling. The reasons are listed: they do not praise Him or humbly acknowledge where their kingdom came from, their power rests on riches and their faith on gods they made, and they persecute the houses of His congregations.",
-   "quote": "Nor humbly acknowledge whence the kingdom was bestowed upon them.",
-   "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_2.HTM",
-   "scholar": "Several lines in the passage stand in square brackets on the page; the reason quoted does not.",
-   "checked": "opened"
-  },
-  {
-   "find": "power-lost-for-its-source-unowned",
-   "work": "1 Enoch",
-   "place": "1 Enoch 63:4-7",
-   "account": "It is foretold that the kings and the mighty will bless the Lord of Spirits when it is too late. They have now learnt that they should glorify the one who is king over all kings. They admit that they did not believe before Him or glorify His name; their hope was in the sceptre of their kingdom and in their glory. They long for a little rest and do not find it.",
-   "quote": "But our hope was in the sceptre of our kingdom, And in our glory.",
    "source": "https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_2.HTM",
    "checked": "opened"
   }

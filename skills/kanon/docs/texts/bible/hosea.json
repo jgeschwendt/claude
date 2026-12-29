@@ -471,18 +471,6 @@
    "checked": "opened"
   }
  ],
- "founders-story-with-its-fault-and-its-turn": [
-  {
-   "find": "ancestor-as-precedent-for-both-sides",
-   "work": "Hosea",
-   "place": "Hosea 12:2-6",
-   "account": "Yahweh has a controversy with Judah and will punish Jacob according to his ways. In the womb he took his brother by the heel; as a man he struggled with the angel, prevailed, wept and made supplication. Therefore turn to your God, keep kindness and justice, and wait for him.",
-   "quote": "In the womb he took his brother by the heel, and in his manhood he contended with God.",
-   "source": "https://ebible.org/eng-web/HOS12.htm",
-   "scholar": "Whether the Jacob lines are meant as blame, as model or both is debated; the reading as both is a reader's inference.",
-   "checked": "opened"
-  }
- ],
  "what-will-you-do-on-the-next-fixed-day": [
   {
    "find": "what-will-you-do-on-the-feast-day",
@@ -905,6 +893,18 @@
    "quote": "shall live many days without king, without prince, without sacrifice, without sacred stone, and without ephod or idols.",
    "source": "https://ebible.org/eng-web/HOS03.htm",
    "scholar": "That the list mixes proper and forbidden things, and that this is its point, is a reader's inference; the text does not sort it.",
+   "checked": "opened"
+  }
+ ],
+ "failure-taught-together-with-its-mending": [
+  {
+   "find": "ancestor-as-precedent-for-both-sides",
+   "work": "Hosea",
+   "place": "Hosea 12:2-6",
+   "account": "Yahweh has a controversy with Judah and will punish Jacob according to his ways. In the womb he took his brother by the heel; as a man he struggled with the angel, prevailed, wept and made supplication. Therefore turn to your God, keep kindness and justice, and wait for him.",
+   "quote": "In the womb he took his brother by the heel, and in his manhood he contended with God.",
+   "source": "https://ebible.org/eng-web/HOS12.htm",
+   "scholar": "Whether the Jacob lines are meant as blame, as model or both is debated; the reading as both is a reader's inference.",
    "checked": "opened"
   }
  ]

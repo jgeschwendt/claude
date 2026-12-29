@@ -54,6 +54,28 @@ const pids = async (sock: string): Promise<number[]> => {
   await Bun.sleep(POLL_MS);
   return pids(sock);
 };
+
+/**
+Resolves once the screen is not `before`
+*/
+const changed = async (flag: string, before: unknown): Promise<void> => {
+  const [, screen] = await pty(plain, 'screen', flag);
+  if (screen !== before) {
+    return;
+  }
+  await Bun.sleep(POLL_MS);
+  await changed(flag, before);
+};
+
+/**
+`keys` sent, and what they change drawn, so the next are not read as one with them
+*/
+const send = async (flag: string, keys: string): Promise<(number | string)[]> => {
+  const [, before] = await pty(plain, 'screen', flag);
+  const sent = await pty(plain, 'send', flag, keys);
+  await changed(flag, before);
+  return sent;
+};
 const isAlive = (pid: number): boolean => {
   try {
     return process.kill(pid, 0);
@@ -86,10 +108,10 @@ macos(
       await pty(plain, 'select', flag, 'alp'),
       await pty(plain, 'remove', flag, 'beta'),
       await pty(plain, 'rename', flag, 'gam', 'delta'),
-      await pty(plain, 'send', flag, String.raw`\x12`),
-      await pty(plain, 'send', flag, String.raw`\x15`),
-      await pty(plain, 'send', flag, String.raw`a\\b`),
-      await pty(plain, 'send', flag, String.raw`\r`),
+      await send(flag, String.raw`\x12`),
+      await send(flag, String.raw`\x15`),
+      await send(flag, String.raw`a\\b`),
+      await send(flag, String.raw`\r`),
       [await mode(sock)],
     ];
     const held = await pids(sock);

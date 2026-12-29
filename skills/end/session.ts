@@ -2,8 +2,9 @@
 // session.ts [--erase] — the last call of /end and /forget: close THIS session from a detached child, so the tool call
 // returns before the CLI dies. A background job is removed from the sessions list, which stops it. `--erase` runs
 // `sandman forget` first, and the child, once the CLI is gone, forgets again (an exit regrows the transcript, verified
-// 2026-11-19 on a `claude stop`) and removes what forget leaves, the session's own pastes and plans included. A CLI that
-// outlives 60 s, or a step that fails, is a macOS notification that names what is left: by then no session can say it.
+// 2026-11-19 on a `claude stop`) and removes what forget leaves, the session's own pastes and plans included, and last
+// its lines in agent-tap's ledger. A CLI that outlives 60 s, or a step that fails, is a macOS notification that names
+// what is left: by then no session can say it.
 // Exit 0: armed, the rest is the child's; 1: no safe identity; 2: forget failed. Both close nothing.
 // session.ts --plans — only prints the plan files that the session created and `--erase` leaves, one per line, in JSON
 // when a name needs it; exit 1: a transcript or a folder cannot be read, or the session has no transcript.
@@ -79,9 +80,17 @@ const linesIn = (path: string): string =>
     ? `delete the pastes that only its lines in ${path} name, then those lines`
     : `delete its lines in ${path}`;
 const FORGET = `run: sandman forget ${sid}`;
-const ALL = [FORGET, filesIn(claude), filesIn(temporary), linesIn(logs), linesIn(history)].join(
-  '; ',
-);
+const ledger = `${state}/agent-tap/events.jsonl`;
+const hasTap = Bun.which('agent-tap') !== null;
+const FORGET_TAP = hasTap ? `run: agent-tap forget ${sid}` : linesIn(ledger);
+const ALL = [
+  FORGET,
+  filesIn(claude),
+  filesIn(temporary),
+  linesIn(logs),
+  linesIn(history),
+  FORGET_TAP,
+].join('; ');
 
 /**
 What `pattern` finds under `~/.claude`, through no link below its fixed part; a folder that cannot be read throws
@@ -294,14 +303,9 @@ const removeFiles = async (): Promise<void> => {
 };
 
 /**
-Everything the exit left of this session goes, and what does not is `owed`
+The lines that carry the session's id go from the files it shares
 */
-const erase = async (): Promise<void> => {
-  await Bun.sleep(Number(flush));
-  if (run('sandman', 'forget', sid) !== 0) {
-    owed.push(FORGET);
-  }
-  await removeFiles();
+const removeLines = async (): Promise<void> => {
   if (!hasLock()) {
     owed.push(linesIn(history), linesIn(logs));
     return;
@@ -316,6 +320,35 @@ const erase = async (): Promise<void> => {
       }),
     ),
   );
+};
+
+/**
+The session's lines go from agent-tap's ledger; not installed, agent-tap leaves nothing to do only where it has no ledger
+*/
+const forgetTap = async (): Promise<void> => {
+  const isLeft = hasTap
+    ? !Bun.spawnSync(['agent-tap', 'forget', sid], {
+        stdio: ['ignore', 'ignore', 'ignore'],
+        timeout: Number(limit),
+      }).success
+    : await Bun.file(ledger).exists();
+  if (isLeft) {
+    owed.push(FORGET_TAP);
+  }
+};
+
+/**
+Everything the exit left of this session goes, and what does not is `owed`
+*/
+const erase = async (): Promise<void> => {
+  await Bun.sleep(Number(flush));
+  if (run('sandman', 'forget', sid) !== 0) {
+    owed.push(FORGET);
+  }
+  await removeFiles();
+  await removeLines();
+  // last: a hook may still be emitting as the CLI exits
+  await forgetTap();
 };
 if (isErase) {
   await attend(ALL, async () =>

@@ -1,0 +1,421 @@
+{
+ "layman-repair-in-the-holiday": [
+  {
+   "find": "layman-repair-in-the-holiday",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:10",
+   "account": "In the middle days of a festival work is held back but not banned. A railing may be put up if it is done roughly, as a layman does, and not as a craftsman does. A broken lock or hinge may be fixed.",
+   "take": "Define a freeze by quality of work, not only by area: a rough stopgap that keeps things safe is allowed, a finished improvement waits. The roughness marks it for redoing.",
+   "quote": "if it is done in a nonprofessional manner, as the work of a layman, but not if it is done skillfully",
+   "source": "https://www.sefaria.org/Mishnah_Moed_Katan.1.10",
+   "checked": "opened"
+  },
+  {
+   "find": "only-in-an-unusual-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:8",
+   "account": "In the festival an ordinary person may sew as usual, but a craftsman only with uneven stitches. Bed ropes may be woven; Rabbi Yose adds that they may even be tightened.",
+   "quote": "An ordinary person may sew in the usual way, but a craftsman may sew [only using] uneven stitches.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stopgap-now-proper-build-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:6",
+   "account": "In the festival no new grave is dug, but a temporary grave may be made, and a coffin if a dead body is close by in the courtyard. Rabbi Judah forbids it unless sawn boards are at hand.",
+   "quote": "And they may make a temporary grave during the festival, and a coffin, if a dead [body] is close by in the courtyard.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stop-with-its-grade-and-exception": [
+  {
+   "find": "which-papers-may-be-written",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:3",
+   "account": "In the festival papers of betrothal and divorce, receipts, wills of the dying, bequests and prosbols may be written. So may evaluations, orders for support, papers of halitzah and of refusal, arbitration records, court decrees and correspondence. The next mishnah says that loan documents may not.",
+   "quote": "evaluation certificates and orders for support, documents of halitzah and of repudiation [of marriage] and arbitration records; decrees of the court and correspondence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-date-for-the-hindered": [
+  {
+   "find": "those-who-only-just-got-free",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:1",
+   "account": "These may shave in the festival: one back from abroad, and one out of captivity or prison. So may one excommunicated and now released, one released from a vow by a sage, and a nazirite or leper on passing from impurity to purification.",
+   "quote": "And these may shave during the festival: one coming back from a trip abroad, or one coming out from a place of captivity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "those-who-only-just-got-free",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:2",
+   "account": "The travellers and those released may launder as well. So may people going from impurity to purity, and hand, barber's and bath towels may be laundered. Everyone else is prohibited.",
+   "quote": "and anyone going from a state of impurity to purity, are permitted [to launder their clothes]. But everyone else is prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grouped-by-likeness-and-later-ones-join": [
+  {
+   "find": "file-the-odd-one-under-a-known-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:6",
+   "account": "Rabbi Eliezer says that since the Temple was destroyed Atzeret is like Shabbat. Rabban Gamaliel says Rosh Hashanah and Yom Kippur are like festivals. The sages follow neither: Atzeret is like the festivals, and Rosh Hashanah and Yom Kippur are like Shabbat.",
+   "quote": "[the rule is] not according to the words of this one nor that one, rather Atzeret is like the festivals and Rosh Hashanah and Yom Kippur are like Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "to-safety-but-not-to-its-goal": [
+  {
+   "find": "move-it-the-shortest-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 2:4",
+   "account": "In the festival belongings are not moved from house to house, though a man may move them within his courtyard. Vessels are not brought back from the craftsman's house, but one who is anxious about them may remove them to another courtyard.",
+   "quote": "They may not bring back vessels from the house of the craftsman, but if one is anxious about them, he may remove them to another courtyard.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "plain-baskets-from-everyone": [
+  {
+   "find": "plain-baskets-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:7",
+   "account": "In the festival only relatives of the dead rend their clothes, bare the shoulder and are given the mourners' meal, and it is given on an upright couch. Food is not brought on a tray, platter or flat basket, but in plain baskets.",
+   "quote": "They do not bring [food] to the house of mourning on an [ornamental] tray, platter, or flat basket, but in plain baskets.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-not-set-the-stage-for-it": [
+  {
+   "find": "do-not-set-up-the-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:8",
+   "account": "In the festival the bier is not placed on the thruway, so as not to encourage eulogizing. A woman's bier is never set down there, for propriety.",
+   "quote": "They do not place the bier on the thruway [during the festival] so as not to encourage eulogizing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-voices-at-once-or-one-and-the-answer": [
+  {
+   "find": "all-at-once-or-one-and-response",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:9",
+   "account": "The text asks what wailing is, and answers: when all wail in unison. A lament is when one speaks and all respond after her, with a verse about women teaching one another a lamentation.",
+   "quote": "What is meant by wailing? When all wail in unison. What is meant by a lament? When one speaks and all respond after her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-the-day-count-and-does-it-break-the-run": [
+  {
+   "find": "counts-but-does-not-interrupt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:5",
+   "account": "One who buries his dead three days before a festival is freed from the decrees of the seven days; eight days before, from the decrees of the thirty. The reason given is a rule of the sages: Shabbat counts but does not interrupt, while festivals interrupt and do not count.",
+   "quote": "Because they [the sages] said that Shabbat counts but does not interrupt, while festivals interrupt and do not count.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "closed-period-has-margins": [
+  {
+   "find": "quiet-run-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:5",
+   "account": "A man should not stir up wailing for his dead, nor hold a lamentation for him, in the thirty days before the festival. The line stands at the end of a rule about what may be done in the festival itself.",
+   "quote": "A man should not stir up wailing for his dead, nor hold a lamentation for him thirty days before the festival.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "but-not-in-sight-of-the-people": [
+  {
+   "find": "allowed-if-done-quietly",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 2:5",
+   "account": "Sellers of produce, clothing and vessels may sell privately for the needs of the festival. Trappers, groats-makers and grist-millers may work privately for the same. Rabbi Yose says: they were strict upon themselves.",
+   "quote": "may engage in their work privately for the requirements of the festival. Rabbi Yose says: they were strict upon themselves",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "public-needs-pass-the-freeze": [
+  {
+   "find": "public-needs-pass-the-freeze",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:2",
+   "account": "In the festival the sages allow damaged water works in the public domain to be repaired and cleaned out, and roads, squares and pools to be repaired. All public needs may be done, graves may be marked, and inspectors go out to look for mixed seeds.",
+   "quote": "and they may do all public needs may be performed, and mark graves, and [inspectors] may go out to inspect kilayim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "planned-emergency-is-left-to-spoil": [
+  {
+   "find": "planned-emergency-is-left-to-spoil",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:10",
+   "account": "A hinge, a socket, a beam, a lock or a key that broke may be repaired in the festival. The one condition is that he did not mean to do this work during the festival.",
+   "quote": "they may repair them during the festival, as long as he doesn’t intend to do this work during the festival",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "planned-emergency-is-left-to-spoil",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 2:3",
+   "account": "A man may bring in his produce for fear of thieves and take his flax out of the pool so it does not spoil, as long as he did not intend this work for the festival. All who did plan their work for the festival must leave it to spoil.",
+   "quote": "And all those who deliberately intended to do their work on the festival, they must leave it to spoil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-the-window-needs": [
+  {
+   "find": "only-what-the-window-needs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:10",
+   "account": "The chapter ends with pickling. Whatever pickled food a man may eat during the festival, he may pickle during it.",
+   "quote": "And all the pickled food that he may eat during the festival, he may pickle.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-the-window-needs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 2:4",
+   "account": "Houses, slaves and cattle may not be bought in the festival. Two needs open the ban: the needs of the festival, and the need of a seller who has not enough to eat.",
+   "quote": "They may not purchase houses, slaves or cattle unless it is for the needs of the festival",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-other-sides-need-opens-it": [
+  {
+   "find": "the-other-sides-need-opens-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 2:4",
+   "account": "In the festival houses, slaves and cattle may not be bought except for the festival's own needs. The ban also gives way for the seller's sake, when he has not enough to eat.",
+   "quote": "or the need of the seller who does not have enough to eat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-other-sides-need-opens-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:4",
+   "account": "Loan documents are not written in the festival. If the creditor does not trust the borrower, or there is one who has no food to eat, he may write.",
+   "quote": "if he [the creditor] does not trust him or he does not have food to eat, he may write",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "graded-acts-against-graded-days": [
+  {
+   "find": "grades-of-day-grades-of-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:8",
+   "account": "In the festival women may wail but not clap their hands in grief. Rabbi Ishmael says those who are close to the bier do clap.",
+   "quote": "Women may raise a wail during the festival, but not clap [their hands in grief].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "grades-of-day-grades-of-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:9",
+   "account": "On the new month, Hannukah and Purim they may both wail and clap, but on none of these times lament. Once the dead is buried they neither wail nor clap.",
+   "quote": "After the dead has been buried they neither wail nor clap [their hands in grief].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "running-water-yes-stored-water-no",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:1",
+   "account": "In the festival week and in the sabbatical year an irrigated field may be watered from a spring, whether newly emerging or not. It may not be watered from stored rain, nor with a swipe and bucket. Small ditches around the vines may not be made.",
+   "quote": "But they may not water the field with water from stored rain, and not with a swipe and bucket.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "inspect-only-if-the-answer-can-clear": [
+  {
+   "find": "inspect-only-to-clear",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:5",
+   "account": "Rabbi Meir says signs of leprosy may be inspected in the festival for a lenient assessment, not for a strict one. The sages say: neither for a lenient nor for a severe one. No further ruling is given.",
+   "quote": "But the sages say: neither for a lenient nor for a severe assessment.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leave-to-save-or-leave-to-finish": [
+  {
+   "find": "save-it-or-finish-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 2:1",
+   "account": "A man had turned his olives when mourning or some mishap came, or his workmen misled him. Rabbi Judah lets him put on the beam for the first time and then leave it until after the festival. Rabbi Yose lets him pour off the oil, complete the process and seal the jars as usual; no ruling is given.",
+   "quote": "put on the beam for the first time and leave it until after the festival, the words of Rabbi Judah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "save-it-or-finish-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 2:2",
+   "account": "The same befalls a man with wine in a cistern. Rabbi Yose lets him draw it off, complete the process and seal the jars as usual. Rabbi Judah lets him only cover the cistern with boards so that it does not turn to vinegar.",
+   "quote": "he [may only] cover [the cistern] with boards to prevent it from turning into vinegar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "allowed-or-barred-by-its-effect-on-the-doer": [
+  {
+   "find": "judged-by-what-it-does-to-the-doer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:5",
+   "account": "Rabbi Meir says a man may gather the bones of his father and mother in the festival, since it is a joy for him. Rabbi Yose says it is mourning for him.",
+   "quote": "a man may gather his father’s and mother’s bones, since this is a joy for him. Rabbi Yose says: it is mourning for him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-what-it-does-to-the-doer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:7",
+   "account": "A man may not marry in the festival, nor take his dead brother's widow, because it is a joy for him; but he may take back the wife he divorced. A woman may prepare her adornments. Rabbi Judah says she may not put on lime, as it disfigures her for a time.",
+   "quote": "because this is a joy for him. But one may remarry his divorced wife",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-edit-too-small-for-the-freeze": [
+  {
+   "find": "not-even-one-letter",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:4",
+   "account": "Scrolls, tefillin and mezuzot are not written in the festival, and not one letter may be corrected, even in the Temple scroll. Rabbi Judah says a man may write tefillin and mezuzot for himself. One may spin the blue wool for his fringe on his thigh.",
+   "quote": "nor may they correct [even] a single letter, even in the [ancient] Temple-scroll",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "allowed-in-a-form-nobody-takes-for-usual": [
+  {
+   "find": "only-in-an-unusual-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:4",
+   "account": "Moles and mice may be trapped in a tree-field or a white field in an unusual way, in the festival and in the sabbatical year. The sages say: in the tree-field in the usual way, in the white field in an unusual way.",
+   "quote": "in the tree-field in the usual way and in the white field in an unusual way",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "freeze-as-two-lists-mend-and-make": [
+  {
+   "find": "mend-but-start-nothing-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:2",
+   "account": "Rabbi Elazar ben Azariah forbids a new water channel both in the festival week and in the sabbatical year. The sages allow a new channel in the sabbatical year, and in the festival only the repair of broken ones. No further ruling is given.",
+   "quote": "they may make a new water channel during the sabbatical year, and they may repair broken ones during the festival",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "mend-but-start-nothing-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:3",
+   "account": "Rabbi Eliezer ben Yaakov lets water be drawn from tree to tree so long as the whole field is not watered. Seeds that had no drink before the festival may not get their first one during it. The sages allow both.",
+   "quote": "Seeds that have not had [any] drink before the festival, he may not water them during the festival. The sages however allow it in both cases.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "mend-but-start-nothing-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:6",
+   "account": "Burial niches and graves may not be dug during the festival. A niche already there may be adapted.",
+   "quote": "They may not dig burial niches and graves during the festival. But they may adapt burial niches",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "mend-but-start-nothing-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 1:9",
+   "account": "An oven, a stove or a millstone may be set up during the festival. Rabbi Judah draws one line: millstones may not be roughened for the first time.",
+   "quote": "Rabbi Judah says: they may not roughen millstones for the first time.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "those-who-are-helped-send-the-helpers-home": [
+  {
+   "find": "the-mourners-dismiss-the-row",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:7",
+   "account": "The mourners' blessing is not said during the festival. The people may still stand in a row and give comfort, and the mourners may formally dismiss them.",
+   "quote": "But they may stand in a row and comfort [the mourners] and [the mourners] may formally dismiss the community.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "disputes-end-and-the-last-word-is-peace": [
+  {
+   "find": "close-on-the-end-of-the-matter",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Moed Katan 3:9",
+   "account": "The tractate ends with the rules of wailing and lament. Then it says that as to the future death will be destroyed and tears wiped from all faces, and it stops there.",
+   "quote": "But as to the future, it says: “He will destroy death forever, and the Lord God will wipe away the tears from all faces”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Moed_Katan.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

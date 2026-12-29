@@ -1,0 +1,1626 @@
+{
+ "prize-no-one-can-share": [
+  {
+   "find": "my-tree-your-soil",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:5",
+   "account": "Olive trees sold for firewood bear fruit. If it gives less than a quarter-log of oil per seah it belongs to the new owner of the trees. If more, and one says 'my trees' and the other 'my land', they share. So too if a flood carried the trees into another's field.",
+   "quote": "“It was my trees that produced it”, and the other said, “It was my land that produced it”, let them share the produce",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-it-before-the-box-opens": [
+  {
+   "find": "say-what-marks-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:1-7",
+   "account": "Whoever finds something with a mark on it must call it out. The one who claims it has to say its marks. If he says what it is and not how it can be known, it is not given to him. A known cheat does not get it even with the marks. Things with no mark belong to the finder, since the loser gives them up.",
+   "take": "Announce what you found and not how it is marked; the mark is the question.",
+   "quote": "In the case of a swindler, even though he stated its distinguishing marks, the finder shall not give the lost item to him",
+   "source": "https://www.sefaria.org/api/texts/Mishnah_Bava_Metzia.2?context=0&commentary=0",
+   "checked": "opened"
+  }
+ ],
+ "teiku": [
+  {
+   "find": "leave-it-until-elijah",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:8",
+   "account": "A man finds a document among his documents and does not know its nature. It must be left until Elijah comes.",
+   "quote": "he does not know what is its nature, it must be left until Elijah comes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leave-it-until-elijah",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:8",
+   "account": "A finder who holds vessels of gold or glass may not touch them until Elijah comes. Silver and copper, by contrast, he must use for their own good.",
+   "quote": "[If he found] vessels of gold or glass he may not touch them until Elijah comes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "undecided-until-the-date-decides": [
+  {
+   "find": "forfeit-on-a-set-date",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:3",
+   "account": "A seller takes part of the price and says 'pay the rest whenever you wish and then take what is yours': forbidden. A lender says of a field 'if you do not pay me within three years it is mine': it becomes his. Boethus son of Zunin used to do this with the consent of the Sages.",
+   "quote": "“If you do not pay me within three years it will be mine”, then it becomes his.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "secret-question-when-the-other-was-there": [
+  {
+   "find": "test-the-claim-and-the-claimant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:7",
+   "account": "If the claimant names the thing but not its marks, it is not given to him. A deceiver does not get it even if he describes its marks. 'Until your fellow claims it' is read: until you inquire whether your fellow is a deceiver or not.",
+   "quote": "until you inquire about your fellow, if he is a deceiver or not",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-rule-for-native-and-stranger": [
+  {
+   "find": "of-two-laws-one-reaches-the-outsider",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:12",
+   "account": "Two verses command prompt pay: to pay wages on the same day, and not to keep them until morning. Both apply to the hire of a man, a beast or utensils. The first applies to the resident alien too, and the second does not.",
+   "quote": "The law “You must pay him his wages on the same day” applies also to the resident alien, but not the law, “The wages of a laborer shall not remain with you until the morning”.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rejected-here-and-used-there": [
+  {
+   "find": "below-standard-for-one-use-good-for-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:6",
+   "account": "A faulty coin can be returned only within a set time; after that the one who took it has only cause for complaint. It is permitted to use it for redeeming the Second Tithe without concern, and one who would not receive it is called a cheapskate.",
+   "quote": "it is permitted to use it for redeeming the Second Tithe without concern",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pledge-back-by-sundown": [
+  {
+   "find": "pledge-with-limits",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:13",
+   "account": "A pledge is taken only with a court's permission, and he may not enter the house, by 'you shall stand outside'. The pillow is returned at night and the plow by day; if the creditor dies he need not return it to the heirs. Rabban Shimon ben Gamaliel limits the returning to thirty days, after which he may sell with the court's consent. Nothing is taken from a widow, nor a mill or anything needed for food.",
+   "quote": "he must give back the pillow at night and the plow during the day",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keeper-owes-by-how-he-holds-it": [
+  {
+   "find": "four-keepers-four-standards",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:8",
+   "account": "The four are the unpaid guardian, the borrower, the paid guardian and the hirer. The unpaid one may swear in every case and the borrower must pay in every case. The other two may swear if the beast was injured, captured or dead, and must pay if it was lost or stolen.",
+   "quote": "A paid guardian or a hirer may take an oath if the beast was injured, or taken captive or dead, but he must make restitution if it was lost or stolen.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "four-keepers-four-standards",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:6",
+   "account": "All craftsmen count as paid guardians. 'Guard mine and I will guard yours' makes a paid guardian. But if the reply to 'guard this for me' is 'put it down in front of me', he is an unpaid guardian.",
+   "quote": "“Put it down in front of me”, he is accounted an unpaid guardian",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "four-keepers-four-standards",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:7",
+   "account": "One who lends and takes a pledge is a paid guardian of it. Rabbi Judah says so only if he lent produce, and unpaid if he lent money.",
+   "quote": "If one gave a loan and took a pledge he is accounted a paid guardian.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ox-not-muzzled": [
+  {
+   "find": "worker-eats-at-the-right-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:2",
+   "account": "One who works on what is attached to the ground may eat when that work is finished, at harvest; on what is detached, before the work is completely finished. It applies only to what grows from the ground. Outside those windows he may not.",
+   "quote": "This applies only to that which grows from the ground.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "worker-eats-at-the-right-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:3",
+   "account": "One who works with only his hands, only his feet or only his shoulders may still eat. Rabbi Yose bar Rabbi Judah says only if he works with both hands and feet.",
+   "quote": "or even with his shoulders only, he still may eat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "worker-eats-at-the-right-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:4",
+   "account": "Working among figs he may not eat grapes, but he may hold back until he reaches the best produce. The right is only during work. But on the ground of returning lost property to its owner, they said that laborers may eat going from furrow to furrow or back from the winepress, and a donkey while it is unloading.",
+   "quote": "But because of the principle of restoring lost property to its owner they have said, “Field laborers may eat as they go from one furrow to another",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "paid-before-the-sun-goes-down": [
+  {
+   "find": "pay-within-the-next-half-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:11",
+   "account": "One hired by day collects all the following night, and one by night all the following day. One hired by the hour collects all day or all night. For a week, month, year or seven years, if the term ended by day he collects all that day; if by night, all that night and day.",
+   "quote": "One that is hired during the day collects his wages all during [the ensuing] night.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "deadline-set-by-something-that-ripens": [
+  {
+   "find": "end-set-by-growth-not-by-date",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:4",
+   "account": "One may receive the care of calves and foals in return for half the profits. They are reared until they reach a third of their growth, and donkeys until they can carry a burden.",
+   "quote": "rear them until they reach a third of their growth, and donkeys until they can carry a burden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-rule-read-for-its-reason": [
+  {
+   "find": "example-gives-the-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:5",
+   "account": "A garment was already included among lost things, so why name it? To compare: a garment has special marks and someone who claims it, so everything that has both must be proclaimed.",
+   "quote": "so too everything that has special marks and those who claim it must be proclaimed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "example-gives-the-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:13",
+   "account": "A creditor may not take a mill or an upper millstone as a pledge. They did not mean only these but anything needed for food, since the verse calls it taking a life as a pledge.",
+   "quote": "they didn’t say just an upper millstone or a mill but anything that is necessary for food",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "cases-first-general-rule-last",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:1",
+   "account": "Five pairs are given, from gold and silver to movable goods and coin, with the one that acquires the other in each. The mishnah then closes with a general rule: movable property acquires other movable property.",
+   "quote": "This is the general rule: movable property acquires other movable property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "everything-except-these-and-the-list-is-closed": [
+  {
+   "find": "the-list-of-exceptions-is-closed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:9",
+   "account": "Slaves, debt documents, land and Temple goods are outside the laws of overcharging, of multiple restitution, and of guardians' oaths and payments. Rabbi Judah would add a Torah scroll, an animal and a pearl. They said to him, 'They only said these.' Rabbi Shimon divides holy things by whether one is responsible for them.",
+   "quote": "They (the Sages) said to him: “They only said these.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "twin-lists-one-detail-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:2",
+   "account": "The mishnah before lists finds that belong to the finder; this one lists those that must be proclaimed. Small sheaves in the public domain stand against small sheaves in the private one, bakers' loaves against home-made ones, scattered fruit against fruit in a vessel or in piles, and wool as it comes from its country of origin against wool from the craftsman's shop.",
+   "quote": "small sheaves in the private domain; home-made loaves of bread; wool shearings as they come from the craftsman’s shop",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-threshold-used-by-many-rules": [
+  {
+   "find": "one-smallest-unit-for-many-gates",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:7",
+   "account": "Fraud is four pieces of silver, a claim at least two. Five rules use the perutah: an admission, a betrothal, misuse of the sanctuary's goods, a find to be proclaimed, and a theft with false oath, which he must return even to Medea.",
+   "quote": "There are five [rules involving] that which is worth a perutah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-smallest-unit-for-many-gates",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:8",
+   "account": "Five cases add a fifth: eating terumah and its like, redeeming fourth-year fruit or second tithe, redeeming what he dedicated, benefit from the sanctuary, and theft of a perutah's worth from his fellow.",
+   "quote": "There are five cases in which one must add a fifth",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-banned-gain-in-every-other-form": [
+  {
+   "find": "the-gain-hidden-in-another-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:1",
+   "account": "Usury is lending a sela for five dinars or two seahs for three. Increase is subtler: wheat bought at 25 has risen to 30, and the debt is restated at 30 and turned into a claim on wine, though the seller has no wine.",
+   "quote": "although the creditor has no wine",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-gain-hidden-in-another-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:2",
+   "account": "A lender may not live in the borrower's courtyard for free or rent it at a reduced rate, since that counts as usury.",
+   "quote": "One who lends money to his fellow may not dwell in his courtyard for free or rent it from him at a reduced rate",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-gain-hidden-in-another-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:10",
+   "account": "Rabban Gamaliel names interest paid in advance, a gift so that he will lend, and interest paid afterward, a gift for the time the money was out of use. Rabbi Shimon adds interest in words: one may not tell his creditor that such a person has come from such a place.",
+   "quote": "There is interest that is paid in advance and interest that is paid afterward.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cheaper-now-or-dearer-later": [
+  {
+   "find": "two-prices-by-when-you-pay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:2",
+   "account": "A courtyard at ten selas a year if paid now, or one sela a month, is permitted. A field at 1,000 zuz now or 1,200 at threshing time is forbidden.",
+   "quote": "“If you pay me now it is yours for 1,000 zuz, but if you pay me at the time of threshing it will be 1,200 zuz”, it is forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-days-work-for-the-same-days-work": [
+  {
+   "find": "swap-like-work-for-like-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:10",
+   "account": "'Help me weed and I will help you weed' is allowed; 'help me weed and I will help you hoe' is not. All days of the dry season count alike, and all of the rainy season, but plowing in one may not be traded for plowing in the other.",
+   "quote": "“Help me weed and I will help you hoe”, or “Help me hoe and I will help you weed”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-is-first-is-asked-for-each-kind-of-help": [
+  {
+   "find": "whose-need-comes-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:11",
+   "account": "His own loss comes before his father's or his teacher's. His teacher's comes before his father's, since the father brought him into this world and the teacher into the world to come. For relieving a load and for ransom, too, the teacher comes before the father. If his father is a sage, the father comes first in the return of lost things and in ransom.",
+   "quote": "his teacher’s takes priority for his father brought him into this world, but his teacher who taught him wisdom brings him into the world to come",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "terms-named-before-the-first-move": [
+  {
+   "find": "state-the-terms-before-you-begin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:9",
+   "account": "One who returns a lost thing and loses time worth a sela may ask only the wages of an unemployed laborer. If there is a court there, he may stipulate before it. If there is none, before whom can he stipulate? His own comes first.",
+   "quote": "If there was no court of law, before whom can he stipulate? His comes first.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "state-the-terms-before-you-begin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:1",
+   "account": "Rabbi Yochanan ben Mattia's son hired laborers and agreed to feed them. The father said that even a banquet like Solomon's would not fulfil that. He told him to go before they began work and limit it to bread and beans. Rabban Shimon ben Gamaliel says this was not needed, since all follows local use.",
+   "quote": "before they begin to work go and say to them, “On condition that I am not bound to give you more than bread and beans only.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owner-at-work-beside-it-keeps-the-risk": [
+  {
+   "find": "owner-came-with-the-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:1",
+   "account": "One borrowed or hired the owner's service with the cow, or before he borrowed the cow, and it died: he is not liable, by 'if its owner was with it'. If he borrowed the cow first and engaged the owner afterward, he is liable.",
+   "quote": "But if he first borrowed the cow and afterward borrowed or hired the service of its owner, and the cow died, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "common-ground-for-passing-through-only": [
+  {
+   "find": "short-use-of-the-common-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:5",
+   "account": "One may not soak clay or make bricks in the public domain, but may knead clay there. A builder has one bring the stones and another build, and pays for what he damages. Rabban Shimon ben Gamaliel lets him prepare for his work for thirty days.",
+   "quote": "clay may be kneaded in the public domain but not bricks",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "messenger-takes-it-for-himself": [
+  {
+   "find": "agent-takes-it-for-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:3",
+   "account": "A rider sees lost property and says to his fellow, 'Give it to me'. The other takes it and says, 'I have acquired it', and he has. But if he first gave it to the rider and then says 'I acquired it first', he has said nothing.",
+   "quote": "But if after he gave it to him he said, “I acquired it first”, he has said nothing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keep-it-alive-without-using-it": [
+  {
+   "find": "keep-it-alive-without-using-it-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:8",
+   "account": "Scrolls are read, or at least unrolled, once every thirty days, but he may not study new matter in them nor read with another. Clothing is shaken out every thirty days and spread for its own good, not his honour. Silver and copper are used but not worn out.",
+   "quote": "spread it out for [the clothing’s] own good, but not for his own honor",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "keep-it-alive-without-using-it-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:7",
+   "account": "Whatever works and eats is to work and eat while it is held. Whatever does not is sold, from 'you shall return it to him': see how you can return it to him.",
+   "quote": "Whatsoever works and eats, let it work and eat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "help-ends-when-the-owner-sits-down": [
+  {
+   "find": "help-works-with-the-owner",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:10",
+   "account": "The owner sat down and said, 'Since the commandment is upon you, if you wish to unload, unload.' The helper is not obliged, for it says 'with him'. If the owner is aged or sick he is. Rabbi Yose the Galilean says a load beyond the proper one brings no duty.",
+   "quote": "If the owner went and sat down and said, “Since the commandment is upon you, if you wish to unload, unload”, he is not obligated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "middleman-must-not-gain-from-the-loss": [
+  {
+   "find": "no-profit-from-anothers-cow",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:2",
+   "account": "A man rents a cow and lends it to another, and it dies naturally. The hirer swears that it did, and the borrower pays the hirer. Rabbi Yose says: how can this one make business out of his friend's cow? The value returns to the owner.",
+   "quote": "How can this one make business out of his friend’s cow? Rather [the value of the cow] returns to the owner.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "profit-share-does-not-cover-labour": [
+  {
+   "find": "pay-the-partner-for-his-labour",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:4",
+   "account": "One may not set up a shopkeeper for half the profit, or give out hens, calves or foals to be raised for a share, unless he pays a wage for labour, and food for the animals. Calves and foals may be reared for half until a third of their growth, and donkeys until they carry a burden.",
+   "quote": "unless he pays him his wage as a laborer",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "pay-the-partner-for-his-labour",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:5",
+   "account": "Cows, donkeys and anything that works and eats may be given out to share the profit. Where custom shares the young at birth they do so, and where custom rears them first, they do so. A tenant may offer more rent for a loan to improve the field.",
+   "quote": "One may evaluate cows and donkeys and anything that works and eats",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-role-in-the-deal-is-in-breach": [
+  {
+   "find": "everyone-who-touched-the-deal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:11",
+   "account": "Those who transgress are the lender, the borrower, the guarantor and the witnesses. The Sages say the scribe also. Five verses are cited, among them not to put a stumbling block before the blind.",
+   "quote": "the lender, the borrower, the guarantor, and the witnesses. And the Sages say, “The scribe also.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "skilled-upkeep-to-the-owner-the-rest-to-the-user": [
+  {
+   "find": "landlord-does-what-needs-a-craftsman",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:7",
+   "account": "One who rents out a house must provide a door, a bolt, a lock and anything that is a craftsman's work. What is not a craftsman's work the tenant makes himself.",
+   "quote": "However, that which is not the work of a craftsman, the tenant must make himself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "yield-and-burden-go-together": [
+  {
+   "find": "no-share-without-a-share-of-the-risk",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:6",
+   "account": "One may not accept a flock from an Israelite on iron terms, but may from a gentile, and may borrow from and lend to him. An Israelite may lend a gentile's money with the gentile's knowledge, but not with the knowledge of an Israelite.",
+   "quote": "One may not accept a flock from an Israelite on “iron terms”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "What 'iron terms' are stands only in the translator's brackets: the keeper shares the profit and accepts full responsibility for the value of the flock.",
+   "checked": "opened"
+  }
+ ],
+ "duties-that-no-clause-can-lift": [
+  {
+   "find": "contract-out-of-the-default",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:10",
+   "account": "An unpaid guardian may stipulate to be exempt from the oath, a borrower from restitution, and a paid guardian or hirer from either.",
+   "quote": "An unpaid guardian may make a stipulation that he will be exempt from taking an oath",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "left-in-the-way-goes-to-the-first-comer": [
+  {
+   "find": "anyone-may-take-the-obstruction",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:5",
+   "account": "When a man removes his manure into the public domain, from the time he removes it another may take it to manure his fields.",
+   "quote": "from the time he removes it another may take it to manure",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-may-use-it-answers-for-it": [
+  {
+   "find": "leave-to-use-brings-the-risk",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:7",
+   "account": "On money from the sale of a find, Rabbi Tarfon says he may use it, therefore if it is lost he is responsible. Rabbi Akiva says he may not use it, therefore he is not responsible.",
+   "quote": "He may use it, therefore if it is lost he is responsible for it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leave-to-use-brings-the-risk",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:11",
+   "account": "Coins left with a money-changer tied up may not be used, so he is not responsible for loss; loose ones may be used, so he is. A householder may never use them, so he is not responsible. Rabbi Meir puts a shopkeeper with the householder, Rabbi Judah with the money-changer.",
+   "quote": "If they were tied up [in a bag], he may not use them. Therefore, if they were lost, he is not responsible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "order-that-no-superior-can-give": [
+  {
+   "find": "an-order-against-the-rule-is-not-heard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:10",
+   "account": "A lost beast stands in a cemetery. If his father says 'contract uncleanness', or 'do not return it', he may not listen to him.",
+   "quote": "“Contract uncleanness”, or if he said to him, “Do not return it”, he may not listen to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keeper-sells-what-spoils-before-a-court": [
+  {
+   "find": "let-it-rot-or-sell-before-a-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:6",
+   "account": "A man deposits produce with another. Even if it should perish, he may not touch it. Rabban Shimon ben Gamaliel says he may sell it before a court, since he is like someone who returns a lost object.",
+   "quote": "He may sell it before a court of law, since he is like someone who returns a lost object to its owners.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "swap-allowed-toward-the-lighter-use": [
+  {
+   "find": "swap-only-toward-the-lighter-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:8",
+   "account": "Leased for barley he may not sow wheat, but leased for wheat he may sow barley. Leased for grain he may not sow beans, but leased for beans he may sow grain. Rabban Shimon ben Gamaliel forbids both swaps.",
+   "quote": "If one leased a field from his fellow with the condition that he sow barley, he may not sow wheat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "local-custom-fills-the-gap": [
+  {
+   "find": "custom-fills-the-silence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:1",
+   "account": "An employer who tells laborers to start early or work late cannot compel it where that is not the custom. Where custom is to feed them, or give them sweet food, he must. Everything follows local custom.",
+   "quote": "he has no right to compel them to do so where the custom is not to work early or not to work late",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "custom-fills-the-silence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:1",
+   "account": "A tenant cuts or uproots the crop and ploughs after reaping as the place does. As they share the grain so they share straw and stubble, and as the wine so the branches and reeds. Both provide the reeds.",
+   "quote": "If the custom was to uproot them, he must uproot them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "custom-fills-the-silence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:8",
+   "account": "Those who guard gathered produce may eat from it because that is the custom of the land, and not by the law of the Torah.",
+   "quote": "because that is the custom of the land and not because that is the law of the Torah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-bargain-for-those-who-cannot-follow": [
+  {
+   "find": "terms-only-for-those-who-understand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:6",
+   "account": "One may exact terms for himself, his grown children, grown slaves and wife, since these have understanding. He may not for minor children, minor slaves or cattle, since these have none.",
+   "quote": "But he may not exact terms for his son and daughter that are not of age, or for his slave or female slave that are not of age, or for his cattle, since these have no understanding.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lasting-change-needs-a-long-hold": [
+  {
+   "find": "long-effects-need-a-long-lease",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:9",
+   "account": "For but a few years he may not sow flax and has no right to cut beams from the sycamore tree. For seven years, he may sow flax the first year and has a right to the beams.",
+   "quote": "If he leased it for seven years he may sow flax the first year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-named-act-binds-both-sides": [
+  {
+   "find": "one-act-closes-both-sides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:1",
+   "account": "Pairs are ranked by which side's taking acquires the other. Gold acquires silver but silver does not acquire gold; bad coins acquire good coins but not the reverse; movable goods acquire coin, but coin does not acquire goods. Movable property acquires other movable property.",
+   "quote": "Movable property acquires coined money, but coined money does not acquire movable property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-act-closes-both-sides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:2",
+   "account": "If the buyer drew the produce to himself but has not paid, he cannot retract. If he paid but did not draw the produce, he can. Rabbi Shimon says that he who has the money has the upper hand.",
+   "quote": "drew the produce away from [the seller] but did not give over the money, he cannot retract",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "taking-hold-beats-seeing-it-first": [
+  {
+   "find": "holding-beats-seeing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:4",
+   "account": "A man falls on lost property and another seizes it: the one who seized it has it. If a deer with a broken leg or pigeons that cannot fly are in his field and he says 'my field acquires them for me', he has them. If the deer runs normally or the birds fly, he has said nothing.",
+   "quote": "he that seized it acquired it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tell-the-user-but-do-not-give-it-to-a-reseller": [
+  {
+   "find": "tell-the-user-but-do-not-sell-to-the-reseller",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:11",
+   "account": "One whose wine was mixed with water may sell it in a store only if he informs the buyer, and not to a merchant even if informed, since that is only to deceive with it. Where it is customary to water wine, they may. Produce may not be mixed with other produce, but sharp wine may go into weak, since this improves it.",
+   "quote": "not to a merchant even if he has informed him, since [the merchant would buy it] only to deceive with it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-come-and-take-it-lightens-the-duty": [
+  {
+   "find": "take-yours-lowers-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:6",
+   "account": "All craftsmen are paid guardians. But all who have said 'take what is yours and give me the money' are unpaid guardians.",
+   "quote": "But all that have said, “Take what is yours and give me the money”, are accounted unpaid guardians.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "untold-limit-is-at-the-cost-of-the-one-who-knew": [
+  {
+   "find": "untold-limit-falls-on-the-one-who-knew",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:7",
+   "account": "Laborers hired for fourth-year plantings may not eat of them. If he had not told them, he must first redeem the fruit and then let them eat. So with fig-cakes or jars that broke open: if he had not told them, he first separates the tithes.",
+   "quote": "If he had not told them [that they were fourth-year plantings] he must first redeem the fruit and then allow them to eat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "risk-on-the-road-by-who-agreed-to-the-carrier": [
+  {
+   "find": "risk-on-the-road",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:3",
+   "account": "The owner sent the cow by his own or the borrower's son, slave or agent, and it died on the way: the borrower is not liable. If the borrower said to send it by one of these, or the lender proposed it and he said 'send it', he is liable. So too when the cow is returned.",
+   "quote": "“by the hand of your son or your slave or your agent”, and the borrower said, “Send it”, and he sent it and it died [on the way], the borrower is liable. So, too, when the cow is returned.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "full-rent-does-not-excuse-what-shows-later": [
+  {
+   "find": "tomorrow-you-leave-and-i-have-the-weeds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:4",
+   "account": "A tenant who does not want to weed says, 'What do you care, as long as I pay you the agreed rental?' They do not listen to him. The owner can say, 'Tomorrow you will leave the field and it won't bring forth anything but weeds.'",
+   "quote": "“Tomorrow you will leave the field and it won’t bring forth anything but weeds.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "paid-from-this-source-good-or-bad": [
+  {
+   "find": "pay-from-the-crop-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:7",
+   "account": "A field is leased for ten kors of wheat a year. If it produced bad wheat he may pay out of that crop. If good, he may not say 'I will buy other wheat from the market' but pays from the field's crop.",
+   "quote": "rather he must pay him from the crop of that field",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "he-need-not-take-it-and-once-taken-it-stays-taken": [
+  {
+   "find": "no-dumping-and-no-taking-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:5",
+   "account": "A wall falls into a neighbour's garden. Told to clear his stones, he says 'they have become yours': he is not heard. If the neighbour had accepted and he then offers to pay and take them back, he is not heard. The same goes for paying a laborer with straw in place of wages.",
+   "quote": "“Clear away your stones”, and he answered, “They have become yours”, they do not listen to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-stricter-practice-marked-as-not-the-rule": [
+  {
+   "find": "stricter-on-himself-and-says-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:8",
+   "account": "A landowner may lend tenants wheat for wheat if it is for planting, not for food. Rabban Gamaliel did so. Whether the price fell or rose after the loan, he took wheat back at the lower rate.",
+   "quote": "not because such was the rule but because he wanted to be strict upon himself",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "written-does-not-mean-issued": [
+  {
+   "find": "written-is-not-yet-issued",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:7",
+   "account": "One who finds bills of divorce, writs of emancipation, wills, deeds of gift or receipts should not return them. The reason given: they were written, and the writer might have changed his mind and decided not to give them.",
+   "quote": "they were written out, and the writer might have changed his mind and decided not to give them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "written-is-not-yet-issued",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:8",
+   "account": "By contrast, letters of evaluation, letters of sustenance, documents of halitzah, refusal or arbitration, and any document drawn out by the court are returned.",
+   "quote": "documents of arbitration or any document drawn out by the court he should return them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-back-because-a-court-would-act-on-it": [
+  {
+   "find": "do-not-hand-back-what-would-collect",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:6",
+   "account": "Debt documents that record a lien on property are not returned, since the court would collect from the property. If they record none, Rabbi Meir says they may be returned. The Sages say not in either case, since the court would collect in either case.",
+   "quote": "In either case he should not return them, since [in either case] the court would exact payment from the property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "present-standing-noted-on-the-paper": [
+  {
+   "find": "follow-the-note-attached",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:8",
+   "account": "A man finds a document among his own and does not know its nature: it is left until Elijah comes. If there were postscripts among them, he does what is stated in the postscript.",
+   "quote": "If there were postscripts amongst them, he should do what is stated in the postscript.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "named-in-the-deal-so-it-is-a-term": [
+  {
+   "find": "naming-the-feature-makes-it-a-term",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:2",
+   "account": "One leased a field that was irrigated or had trees, and the spring dried up or the trees were cut down: he may not pay less. But if he had said 'lease me this irrigated field' or 'this field with trees', he may.",
+   "quote": "But if he had said, “Lease me this irrigated field, or this field with trees”, and the spring dried up or the trees were cut down, he may give less than the prescribed rental.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-a-condition-is-void": [
+  {
+   "find": "when-a-condition-is-void",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:11",
+   "account": "A stipulation against what is written in the Torah is void, and so is one that mentions the action first. One that can in the end be fulfilled, and was laid down as a condition from the beginning, is valid.",
+   "quote": "Any stipulation that mentions first the action is void.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tolerance-before-it-counts": [
+  {
+   "find": "tolerance-before-it-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:5",
+   "account": "Rabbi Meir allows a sela to be short by four issars, one per dinar. Rabbi Judah allows four pondions, one per dinar. Rabbi Shimon allows eight pondions, two per dinar.",
+   "quote": "How much may be missing from a sela and still not fall within the rule of fraud?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-price-before-there-is-a-market": [
+  {
+   "find": "no-price-before-there-is-a-market",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:7",
+   "account": "One may set no price before the market-price is known; after it, one may, for if this one has no produce another does. The first to harvest may price grain in a heap, grapes in the basket, olives in the vat, a potter's clay-balls, and lime once it is sunk in the kiln. Rabbi Judah lets a buyer who did not ask for the lowest rate demand it or his money.",
+   "quote": "for even though this one does not have [the produce] another does have it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "idle-pays-as-if-worked": [
+  {
+   "find": "idle-pays-as-if-worked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:3",
+   "account": "A tenant let the field lie fallow. They assess how much it was likely to have yielded and he pays that, since he wrote: 'If I suffer the land to lie fallow and do not till it, I will pay at the rate of its highest yield.'",
+   "quote": "“If I suffer the land to lie fallow and do not till it, I will pay thee at the rate of its highest yield.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-duty-wakes-when-he-asks": [
+  {
+   "find": "the-duty-wakes-when-he-asks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:12",
+   "account": "Same-day pay applies to the hire of man, beast or utensils when the worker has laid claim to it. If he has not, there is no transgression. If he was given a draft on a shopkeeper or moneychanger, there is none either.",
+   "quote": "if he had not laid claim to it the employer does not commit a transgression",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-liable-until-the-deadline-passes": [
+  {
+   "find": "not-liable-until-the-deadline-passes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:4",
+   "account": "A wall or tree fell into the public domain and did damage: he is not liable. If a time had been set to cut down the tree or pull down the wall and they fell within it, he is not liable. If after it, he is.",
+   "quote": "they fell down within the time, he is not liable. If after that time, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "overload-limit-by-carrier": [
+  {
+   "find": "overload-limit-by-carrier",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:5",
+   "account": "One who hired a donkey and increased the weight is liable. What increase makes him liable? Symmachos says in the name of Rabbi Meir: one seah for a camel and three kavs for a donkey.",
+   "quote": "One seah for a camel and three kavs for a donkey.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-does-a-plan-to-misuse-count": [
+  {
+   "find": "when-intent-becomes-misuse",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:12",
+   "account": "One who says he will use a deposit is liable at once by the school of Shammai, and only on use by the school of Hillel. If he tilted the jug, took a quarter-log and it then broke, he pays only the quarter-log. If he lifted it, took a quarter-log and it broke, he pays for the whole jug.",
+   "quote": "If he lifted it and then took a quarter-log and the jug was then broken, he pays for the whole jug.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pay-each-when-you-lost-track-of-whom": [
+  {
+   "find": "own-admission-pays-each",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:3",
+   "account": "A man says to two others, 'I robbed one of you of 100 zuz and do not know which', or 'the father of one of you left me 100'. He must give each 100, since he himself admitted liability.",
+   "quote": "he must give each of them 100 zuz, since he himself admitted liability",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-the-bundle-shares-names-its-owner": [
+  {
+   "find": "bundle-points-to-its-owner",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:8",
+   "account": "Documents found in a satchel, or a bundle of three tied together, are returned. Rabban Shimon ben Gamaliel says that if one man borrowed from three others they go back to the borrower, and if one lent to three, to the lender.",
+   "quote": "But if [one found three documents in which] one loaned to three, they should be returned to the lender.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "announce-only-what-someone-could-prove": [
+  {
+   "find": "does-it-have-a-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:1",
+   "account": "Scattered fruit or money, bakers' loaves, strings of fish and wool as it comes from the country belong to the finder, says Rabbi Meir. Rabbi Judah says anything with something unusual in it must be proclaimed, like a fig cake with a potsherd in it. Rabbi Shimon ben Elazar exempts new merchandise.",
+   "quote": "Anything which has in it something unusual, must be proclaimed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "This mishnah gives lists and no reason. That the marks let an owner claim the thing is said in 2:5.",
+   "checked": "opened"
+  },
+  {
+   "find": "does-it-have-a-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:2",
+   "account": "These must be proclaimed: fruit in a vessel or an empty vessel, piles of fruit or money, three coins one on top of the other, home-made loaves, wool from the craftsman's shop, and jugs of wine or oil.",
+   "quote": "three coins one on top of the other",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "This mishnah gives a list and no reason. That the marks let an owner claim the thing is said in 2:5.",
+   "checked": "opened"
+  }
+ ],
+ "where-it-lay-says-whose": [
+  {
+   "find": "where-it-lay-says-whose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:4",
+   "account": "Found in a shop, it is the finder's; between the counter and the shopkeeper, the shopkeeper's. In front of the money-changer it is the finder's; between the stool and him, his. Coins found loose in bought fruit are the buyer's, but if tied up he must proclaim them.",
+   "quote": "But if he found it between the counter and the shopkeeper it belongs to the shopkeeper.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "where-it-lay-says-whose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:3",
+   "account": "Pigeons tied behind a fence and things covered in a dungheap are not to be touched. A find in an old wall is his; in a new wall, the outer side is his and the inner side the householder's. If the house had been hired out to others, even what is inside is his.",
+   "quote": "If he found an object in the dungheap and it was covered up he may not touch it, but if it was exposed he should take it and proclaim.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "disorder-is-the-sign-not-being-alone": [
+  {
+   "find": "signs-that-something-is-lost",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:9",
+   "account": "An ass or cow grazing on the path does not count as lost property. An ass with its trappings turned over, or a cow running in the vineyards, does.",
+   "quote": "But if he found an ass with its trappings turned over, or a cow running in the vineyards, this is lost property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "signs-that-something-is-lost",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:10",
+   "account": "An animal found in a stable is not his responsibility, but one found in the public domain is. If it was in a cemetery he need not become unclean for it.",
+   "quote": "But if he found it in the public domain he is responsible for it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pool-but-do-not-dress-the-top": [
+  {
+   "find": "pooling-is-fine-hiding-is-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:12",
+   "account": "A merchant may buy from five threshing floors into one storeroom, as long as he does not intend to mix. Abba Shaul bars sifting beans and the Sages permit it. They agree that he should not sift only at the entry of the storeroom, since he would deceive the eye, nor beautify what he sells.",
+   "quote": "he should not sift them [only] at the entry of the storage chamber, since he would be a deceiver of the eye",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "oath-counts-inside-the-window": [
+  {
+   "find": "his-oath-counts-inside-the-window",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:12",
+   "account": "Within the set time an employee may take an oath and take his wages. If the time has passed he may not. If witnesses testify that he claimed at the set time, he may take an oath and receive them.",
+   "quote": "[But] if the set time had passed he may not take an oath and take his wages.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-mark-beside-what-can-be-enforced": [
+  {
+   "find": "right-to-complain-but-no-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:2",
+   "account": "One who paid but has not drawn the goods can retract. But they said that he who punished the generations of the flood and the dispersion will punish one who does not keep his word.",
+   "quote": "will exact punishment from one who does not keep by his word",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "right-to-complain-but-no-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:6",
+   "account": "If the giver recognizes a faulty coin he should accept it back even after twelve months. If he does not, the other has only cause for complaint.",
+   "quote": "even after twelve months he should accept it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "right-to-complain-but-no-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:1",
+   "account": "If craftsmen and employer deceived each other, neither has a legally valid complaint against the other, only cause for complaint.",
+   "quote": "they have no legally valid complaint against each other, but only cause for complaint",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-if-he-guarded-as-one-should": [
+  {
+   "find": "how-much-guarding-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:10",
+   "account": "A keeper of money bound it up and hung it on his back, gave it to his minor children, or locked it up improperly. He is liable, since he did not guard as guardians do; if he did guard so, he is exempt.",
+   "quote": "If he guarded it in the way of guardians he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "loss-valued-at-one-named-moment": [
+  {
+   "find": "value-fixed-at-one-moment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:12",
+   "account": "One makes use of a deposit. The school of Shammai puts him at a disadvantage whether the value rises or falls. The school of Hillel goes by its value when he put it to use. Rabbi Akiva goes by its value when claimed. No ruling is given.",
+   "quote": "[He must restore the deposit] at its value at the time at which it is claimed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "expected-loss-published-only-the-excess-is-a-fault": [
+  {
+   "find": "allowed-shrinkage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:7",
+   "account": "Rates are given per kor for wheat, barley and spelt, by quantity and time. Rabbi Yochanan ben Nuri says the mice eat the same whether there is a lot or a little, so only one kor's reduction counts. Rabbi Judah allows none on a large quantity, since produce increases in bulk.",
+   "quote": "“But what do the mice care about [the quantity]? Won’t they eat [the same amount] whether there is a lot or a little?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "allowed-shrinkage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:8",
+   "account": "For wine a sixth is allowed, or a fifth by Rabbi Judah. For oil three logs in a hundred, half for sediment and half for absorption. Refined oil has no sediment and old jars do not absorb, so those parts drop out.",
+   "quote": "If the oil was refined he may not exact for sediment. If the jars were old he may not exact for absorption.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-done-by-a-question-or-a-reminder": [
+  {
+   "find": "wrong-by-words-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:10",
+   "account": "One may not ask 'how much is this' if he does not wish to buy. One may not say to a penitent 'remember your earlier deeds', nor to a child of converts 'remember the deeds of your ancestors'.",
+   "quote": "One may not say, “How much is this object?, if he does not wish to buy it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "outcome-by-who-is-sure": [
+  {
+   "find": "certain-word-beats-i-do-not-know",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:2",
+   "account": "A cow was borrowed for part of the time and hired for part, and it died. If the lender says it died while borrowed and the other does not know, he pays. If the hirer says it died while hired and the other does not know, he does not. If both are firm the hirer swears; if neither knows, they share the loss.",
+   "quote": "“I do not know”, and the other says, “I do not know”, they share in the loss",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "certain-word-beats-i-do-not-know",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:4",
+   "account": "One of two slaves or two fields was sold. If the buyer is sure it was the large one and the seller does not know, he gets the large one. If the seller is sure of the small one and the buyer is not, the small. If both are sure the seller swears, and if neither knows they divide. If the time of a birth in a sale is disputed, the value is divided.",
+   "quote": "the seller must take an oath that it was the small one that he sold",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "divide-only-the-part-in-dispute": [
+  {
+   "find": "split-with-an-oath-that-fits-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:1",
+   "account": "Two grasp a cloak and each says 'it is all mine'. Each swears that he owns no less than half, and they split it. If one claims all and the other half, the first swears to no less than three quarters and the second to no less than a quarter, and they take those shares.",
+   "quote": "they each swear that they don’t own less than half of the cloak and they split the cloak",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "split-with-an-oath-that-fits-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:2",
+   "account": "Two are riding an animal, or one rides and one leads, and each claims all. They swear and split it the same way. If they admit to each other or there are witnesses, they split it without an oath.",
+   "quote": "if there are witnesses they can split the animal without an oath",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pay-nothing-until-the-liar-risks-something": [
+  {
+   "find": "what-does-the-deceiver-lose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:4",
+   "account": "One man deposited 100 and another 200, and both claim the 200. Each gets 100 and the rest stays until Elijah comes. Rabbi Yose says the whole is left until Elijah comes, for otherwise what does the deceiver lose?",
+   "quote": "If so, what does the deceiver lose? Rather the whole is left until Elijah comes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-does-the-deceiver-lose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:5",
+   "account": "With two vessels, worth 100 and 1000, both claim the better. One gets the lesser vessel, the other its worth out of the greater, and the rest is held. Rabbi Yose again holds back the whole.",
+   "quote": "He gives the less valuable one to one of them and from the value of the more valuable one he gives the value of the lesser one to the other person, and the rest remains until Elijah comes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whoever-departs-bears-the-doubt": [
+  {
+   "find": "who-changes-has-the-lower-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:2",
+   "account": "If hired craftsmen retract, they are at a disadvantage. If the householder retracts, he is. Whoever changes is at a disadvantage, and so is whoever retracts.",
+   "quote": "And anyone who retracts is at a disadvantage.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-both-hold-a-veto-ask-what-feeds-it": [
+  {
+   "find": "each-could-spoil-it-so-look-to-the-root",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:6",
+   "account": "Vegetables grow between an upper and a lower garden. Rabbi Meir gives them to the upper and Rabbi Judah to the lower, each saying that his owner could end them by moving soil. Rabbi Meir then says to ask from where they derive their life. Rabbi Shimon gives the upper what he can reach by stretching out his hand and the rest to the lower.",
+   "quote": "Since each is able to thwart the other, we should consider from where these vegetables derive their life.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-term-in-two-units": [
+  {
+   "find": "stated-in-two-units",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:8",
+   "account": "By the year, a leap month goes to the tenant; by the month, to the owner. In Tzippori a bath-house was let 'at twelve golden dinars a year, one dinar per month' and the year was leap. Rabban Shimon ben Gamaliel and Rabbi Yose said, 'Let them share the extra month.'",
+   "quote": "and they said: “Let them share the extra month.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stated-in-two-units",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:10",
+   "account": "Two phrasings of a seven-year lease differ. If for 'a week of years' the Seventh Year is counted in it. If for 'seven years', it is not.",
+   "quote": "If he leased it for “seven years” for 700 zuz, the Seventh Year is not included in the number.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "accepts-the-ruling-and-notes-where-he-stands": [
+  {
+   "find": "passes-on-the-rule-with-his-doubt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:8",
+   "account": "One who moved a jar and broke it may take an oath, whether paid or unpaid. Rabbi Eliezer says that in either case he may take an oath, but he wonders whether in either case the oath is valid. No answer is given.",
+   "quote": "in either case he may take an oath, but I wonder whether in either case the oath is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-ways-of-drawing-buyers-are-fair": [
+  {
+   "find": "may-you-draw-customers-and-cut-prices",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:12",
+   "account": "Rabbi Judah says a storekeeper should not give parched corn or nuts to children, for it accustoms them to come to him, and should not lower the price. The Sages permit the first, and of the second say, 'Let him be remembered for good.'",
+   "quote": "for that accustoms them to come [only] to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-limit-but-told-what-overuse-costs": [
+  {
+   "find": "no-cap-but-teach-restraint",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:5",
+   "account": "A laborer may eat cucumbers or dates even to a denar's worth. Rabbi Elazar ben Hisma says not more than his wages. The Sages permit it but teach a man not to be so gluttonous as to close the door against himself.",
+   "quote": "they teach a man not to be gluttonous as to close the door against himself",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hands-back-the-thing-whose-worth-is-gone": [
+  {
+   "find": "here-is-yours-before-you",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:3",
+   "account": "A hired donkey goes blind or is taken for the king's service: the owner may say 'here is yours before you'. If it died or was broken, he must give another.",
+   "quote": "If a man hired a donkey and it went blind or was conscripted into the king’s service, the owner may say to the hirer, “Here is yours before you”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "later-gain-goes-to-who-bore-the-loss": [
+  {
+   "find": "who-paid-the-loss-gets-the-recovery",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:1",
+   "account": "An unpaid keeper could swear and be exempt. If he chose to pay and the thief is found, the thief's twofold, fourfold or fivefold payment goes to the keeper. If he chose to swear and not pay, it goes to the owner.",
+   "quote": "To whom does he pay? He with whom the money was deposited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-cheated-one-chooses-undo-or-difference": [
+  {
+   "find": "the-wronged-one-picks-the-remedy",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:4",
+   "account": "Buyer and seller, layman and merchant, are all under the law of fraud; Rabbi Judah exempts the merchant. The one defrauded has the upper hand and may ask for his money back or for the amount of the overcharge.",
+   "quote": "“Give me back my money or give me back the amount you defrauded me.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "work-that-spoils-gets-a-stronger-remedy": [
+  {
+   "find": "work-that-cannot-wait",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:1",
+   "account": "One hired drivers to bring pipers for a bride or for the dead, or laborers to take flax out of the steep, or any matter lost by delay, and they retracted. In a place where there were no others, he may hire others at their expense or deceive them.",
+   "quote": "he may hire others at their (the original workers) expense or he may deceive them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pledge-works-off-the-debt": [
+  {
+   "find": "put-the-pledge-to-work-for-the-debtor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:7",
+   "account": "Abba Shaul says one may hire out a poor man's pledge and thereby reduce the debt, for he is like one who returns lost property.",
+   "quote": "“One may hire out a poor man’s pledge and thereby reduce the debt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "replacement-no-worse-and-no-better": [
+  {
+   "find": "replace-it-in-the-same-shape",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:9",
+   "account": "The owner must build the tenant a new house. A small one may not be made larger nor a large one smaller, one may not become two nor two one. Windows may not be added or taken away except with the consent of both.",
+   "quote": "If it was small he may not make it larger, and if it was large he may not make it smaller.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shared-wreck-divided-by-place-and-by-mark": [
+  {
+   "find": "sort-the-shared-wreck",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:1",
+   "account": "A house and its upper room, with two owners, fall down. The two share the wood, stones and earth, and consider which stones were the more likely to have been broken. If one recognizes some stones as his he takes them, and they count as part of his share.",
+   "quote": "they consider which stones were the more likely to have been broken",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dependent-party-steps-in-until-repaid": [
+  {
+   "find": "move-in-below-until-he-mends-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:2",
+   "account": "The floor of the upper room breaks and the owner below does not want to fix it. The owner above comes down and lives below until he does. Rabbi Yose says the one below supplies the beams and the one above the plastering.",
+   "quote": "the owner of the upper room may come down and dwell below, until the owner [of the bottom story] fixes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "move-in-below-until-he-mends-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:3",
+   "account": "Both stories fall and the lower owner will not rebuild. The upper owner may rebuild the house and live in it until he is repaid. Rabbi Judah says he would then owe rent, so he should build both and roof the upper, and live below until repaid.",
+   "quote": "the owner of the upper room may rebuild the house below and live in it until the other repays him what he has spent",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "move-in-below-until-he-mends-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 10:4",
+   "account": "A garden lies on top of an olive press cut in rock, and part of the press breaks down. The garden's owner may come down and sow below until the other rebuilds the ceiling of his press.",
+   "quote": "the owner of the garden may come down and sow below until the other rebuilds the ceiling of his olive press",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "did-the-neighbours-fail-too": [
+  {
+   "find": "everyones-disaster-or-only-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:6",
+   "account": "Locusts or blight take a leased field's crop. If it was region-wide the tenant may pay less than the agreed rent; if not, he may not. Rabbi Judah says that with a rent fixed in money he may not reduce it in either case.",
+   "quote": "if it was a region-wide mishap he may reduce the amount of the rental agreement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "moved-for-its-sake-or-for-yours": [
+  {
+   "find": "moved-for-whose-sake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 3:9",
+   "account": "With no assigned place, a jar broken while handled is his to pay if he moved it for his own sake, not if for the jar's. Broken after he put it down, he is exempt either way. With an assigned place, handled or put down, he pays if it was for his own sake and not if for the jar's.",
+   "quote": "But if it was broken after he had put it in place, whether he moved it for his own sake or for the sake of the jar, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "did-the-change-make-this-failure-likelier": [
+  {
+   "find": "off-plan-and-the-risk-it-raised",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:3",
+   "account": "If a donkey dies on the wrong route, the hirer is liable though both were ten miles. If hired for the hills and driven in the valley, he is not liable if it slipped but is if it overheated. If hired for the valley and driven in the hills, it is the reverse, unless the ascent caused the heat.",
+   "quote": "if it slipped he is not liable, but if it overheated he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "off-plan-and-the-risk-it-raised",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:4",
+   "account": "Hired to plow in the hills and used in the valley, he is exempt if the plowshare breaks; the reverse makes him liable. Hired to thresh beans and used for grain, he is exempt if the cow slips; the reverse makes him liable.",
+   "quote": "[If one hired it] to thresh grain and he threshed beans [and the cow slipped and was injured], he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "off-plan-and-the-risk-it-raised",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 6:5",
+   "account": "Hired for wheat and used for barley, or for grain and used for straw, he is liable, since greater bulk is harder to carry; that the weight was the same is the translator's word. If it carried a letech of barley in place of a letech of wheat he is not liable. More weight makes him liable: Symmachos, in the name of Rabbi Meir, says from a seah for a camel and three kavs for a donkey.",
+   "quote": "he is liable, since the greater bulk is more difficult to carry",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "list-of-what-could-not-be-helped": [
+  {
+   "find": "what-counts-as-could-not-be-helped",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:9",
+   "account": "One wolf is not an unavoidable accident, two are; Rabbi Judah counts even one when wolves are attacking settlements. Two dogs count only from two directions, says Yadua the Babylonian for Rabbi Meir. A bandit, lion, bear or serpent counts. But not if he took the flock to where they are.",
+   "quote": "But if he took the flock to a place of wild animals or bandits they do not count as an unavoidable accident.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-counts-as-could-not-be-helped",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 7:10",
+   "account": "A natural death is an unavoidable accident, but not if he tortured the beast. If it was led up to the top of a crag and fell, that is not one.",
+   "quote": "If it was led up to the top of a crag and it fell down and died, this does not count as an unavoidable accident.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "looser-limit-longer-window": [
+  {
+   "find": "looser-limit-came-with-a-longer-window",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:3",
+   "account": "Rabbi Tarfon taught in Lod that fraud is a third of the price, and the merchants celebrated. He said a buyer may retract within a whole day. They said 'Leave us as we were, Rabbi Tarfon', and returned to the teaching of the Sages.",
+   "quote": "They said to him: “Leave us as we were, Rabbi Tarfon”, and they reverted to the teaching of the Sages.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-measure-back-may-be-worth-more": [
+  {
+   "find": "lend-in-kind-only-if-price-cannot-drift",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:9",
+   "account": "One may not say 'lend me a kor and I will repay at threshing time', but may say 'until my son comes' or 'until I find my key'. Hillel forbade this, and said a woman may not lend a loaf unless she sets its value in money, lest wheat rise and they be found engaging in usury.",
+   "quote": "“A woman may not lend a loaf of bread to her neighbor unless she determines its value in money",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "paid-ahead-gets-the-lowest-price": [
+  {
+   "find": "cheapest-rate-at-delivery",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:7",
+   "account": "One may set the price at the cheapest rate; by the translator's words, the rate at the time of delivery. Rabbi Judah says that even if he did not set it so, he may say, 'Give me at such a price or give me back my money.'",
+   "quote": "Even if he didn’t set the price at the cheapest rate he may say, “Give me at the such a price or give me back my money.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "window-worked-out-from-what-the-other-must-do-in-it": [
+  {
+   "find": "notice-long-enough-to-hear-go-home-and-return",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:6",
+   "account": "Rabbi Meir says he proclaims until all the neighbours know. Rabbi Judah says at the three pilgrimage festivals and seven days after the last. That allows three days to go home, three to return and one on which to proclaim his loss.",
+   "quote": "to allow him three days to go back to his house, three days to return and one day on which to proclaim his loss",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "window-as-long-as-asking-an-expert",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:3",
+   "account": "Fraud is an overcharge of a sixth. The buyer may retract until he has time to show his purchase to a merchant or to his kinsman.",
+   "quote": "Until he [has time] to show [his purchase] to a merchant or to his kinsman.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "window-as-long-as-asking-an-expert",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 4:6",
+   "account": "A bad coin may be returned in large towns until he has had time to show it to a money-changer, and in villages until the Sabbath eve.",
+   "quote": "In large towns until he has had time to show it to a money-changer. In villages until the Sabbath eve.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "notice-by-season-and-by-trade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:6",
+   "account": "A house let in the rainy season may not be taken back from Sukkot to Pesach. In summer the notice is thirty days, in large cities twelve months in any season, and for shops twelve months anywhere. Rabban Shimon ben Gamaliel says three years for bakers or dyers.",
+   "quote": "If it is a shop occupied by bakers or dyers [he must give] three years",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "poor-yield-tended-down-to-a-floor": [
+  {
+   "find": "poor-yield-still-tend-to-a-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 9:5",
+   "account": "If an unfruitful field gives enough for a heap, he must still tend it. Rabbi Judah asks what type of measure a heap is, and says only if it yields as much grain as was sown there.",
+   "quote": "“What type of measure is a ‘heap’? Rather, [he must tend to it] only if it yields as much grain as was sown there.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owed-again-each-time-it-comes-back": [
+  {
+   "find": "no-quota-on-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:9",
+   "account": "He returned the beast and it escaped again, even four or five times. He must return it yet again, from the words 'you shall surely return it'.",
+   "quote": "even four or five times, he is obligated to return it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-quota-on-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 2:10",
+   "account": "He unloaded a fallen ass and reloaded it, even four or five times. He is still obliged, from 'you must surely raise it with him'. Unloading is a duty from the Torah and reloading is not; Rabbi Shimon says reloading is too.",
+   "quote": "even four or five times he is still obligated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whose-the-find-is-goes-by-whose-house-he-is-in": [
+  {
+   "find": "finds-go-to-the-one-who-keeps-them",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 1:5",
+   "account": "The finds of a man's minor son or daughter, Canaanite slave and wife belong to him. The finds of grown children, a Hebrew slave, and a wife he has divorced belong to them, even though he has not yet paid her ketubah.",
+   "quote": "found by his wife whom he has divorced, even though he has not yet paid her ketubah, belongs to them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-with-one-who-used-it-and-by-whose-leave": [
+  {
+   "find": "a-named-persons-practice-backs-the-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 5:3",
+   "account": "A lender on the security of a field may say that it becomes his if he is not paid within three years, and then it does. The text adds that Boethus the son of Zunin used to do this with the consent of the Sages.",
+   "quote": "This is what Boethus the son of Zunin used to do with the consent of the Sages.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leavings-go-by-where-they-arise": [
+  {
+   "find": "scraps-by-size-and-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Metzia 8:7",
+   "account": "In a rented house the manure in the courtyard belongs to the owner. The tenant can claim only the refuse from the oven and the stove.",
+   "quote": "the tenant can only claim the refuse from the oven and the stove",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Metzia.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

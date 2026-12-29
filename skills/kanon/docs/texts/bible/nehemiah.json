@@ -439,18 +439,6 @@
    "checked": "opened"
   }
  ],
- "insiders-tied-to-the-other-side": [
-  {
-   "find": "insiders-tied-to-the-opponent",
-   "work": "Nehemiah",
-   "place": "Nehemiah 6:17-19",
-   "account": "Nobles of Judah and Tobiah exchange many letters. Many are sworn to him because he and his son married into Judah's families, his son into that of Meshullam the son of Berechiah. They speak of his good deeds before Nehemiah and report Nehemiah's words to him.",
-   "quote": "they spoke of his good deeds before me, and reported my words to him",
-   "source": "https://ebible.org/eng-web/NEH06.htm",
-   "scholar": "A Meshullam son of Berechiah built two portions of the wall (3:4, 3:30).",
-   "checked": "opened"
-  }
- ],
  "loss-heard-in-the-children": [
   {
    "find": "drift-heard-in-the-children",
@@ -659,6 +647,18 @@
    "account": "On the second day the heads of fathers' households, the priests and the Levites gather to Ezra to study the law. They find the command about booths, and the people go out for branches.",
    "quote": "On the second day, the heads of fathers’ households of all the people, the priests, and the Levites were gathered together to Ezra the scribe, to study the words of the law.",
    "source": "https://ebible.org/eng-web/NEH08.htm",
+   "checked": "opened"
+  }
+ ],
+ "order-reaches-whom-it-is-against": [
+  {
+   "find": "insiders-tied-to-the-opponent",
+   "work": "Nehemiah",
+   "place": "Nehemiah 6:17-19",
+   "account": "Nobles of Judah and Tobiah exchange many letters. Many are sworn to him because he and his son married into Judah's families, his son into that of Meshullam the son of Berechiah. They speak of his good deeds before Nehemiah and report Nehemiah's words to him.",
+   "quote": "they spoke of his good deeds before me, and reported my words to him",
+   "source": "https://ebible.org/eng-web/NEH06.htm",
+   "scholar": "A Meshullam son of Berechiah built two portions of the wall (3:4, 3:30).",
    "checked": "opened"
   }
  ],

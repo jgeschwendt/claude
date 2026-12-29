@@ -1,0 +1,557 @@
+{
+ "when-is-a-bed-a-bed": [
+  {
+   "find": "each-kind-has-its-own-ready-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:2-3",
+   "account": "Figs are liable for tithes from when they begin to ripen, red fruits when they redden, dates when they swell, black fruits when they show dark spots, white fruits when they grow smooth, grain and olives when a third ripe. For walnuts Rabbi Judah gives another sign.",
+   "quote": "Sumac and mulberries after they become red; [similarly] all red fruits, after they become red.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-kind-has-its-own-ready-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:4",
+   "account": "Cucumbers, gourds, melons, apples and etrogs are liable whether picked early or late; Rabbi Shimon exempts the early etrog. Bitter and sweet almonds are opposites: the state in which one is liable leaves the other exempt.",
+   "quote": "The condition in which bitter almonds are liable [to tithes] is exempt in the case of sweet almonds",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-with-fallback-marks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:5",
+   "account": "Cucumbers are liable once their fuzz is removed; if he does not remove it, once he piles them. Vegetables once bundled; if not, once the vessel is full; if not, once he has gathered all he wishes. This is for market. If he brings them home, he may eat by chance until he reaches his house.",
+   "quote": "If he does not tie them up in bundles, until he fills the vessel with them. And if he does not fill the vessel, after he has gathered all that he wishes to gather.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-with-fallback-marks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:6",
+   "account": "Grain is finished once the pile is smoothed, or if he does not smooth it, once it is piled. Pulse once sifted, or if not, once smoothed. Onions once the seeds are off, or if not, once piled.",
+   "quote": "Grain, once he smoothes out the pile. If he does not smooth the pile, after he makes a pile.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "general-rule-then-which-are-they",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:1-4",
+   "account": "Tithe falls on whatever is food, is looked after and grows from the land. A second rule adds: what is food both early and late is liable at either stage, what is food only late is liable only when it can be counted food. The next lines ask when fruits and vegetables become liable and list them by kind.",
+   "quote": "whatever is food, and is looked after, and grows from the land, is liable for tithes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "rule-then-when-does-this-apply",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:5",
+   "account": "After the long ladder of finishing marks: 'When does this apply?' When he brings the goods to market. When to his own house, he may eat by chance until he reaches it.",
+   "quote": "When does this apply? When one brings [the produce] to the market.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "parts-ruled-one-by-one": [
+  {
+   "find": "parts-of-one-thing-sorted-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:6",
+   "account": "Rabban Gamaliel makes shoots of fenugreek, mustard and white beans liable. For the caper bush Rabbi Eliezer tithes shoots, berries and blossoms. Rabbi Akiba tithes only the berries, since only they count as fruit.",
+   "quote": "only the berries are tithed since they [alone] count as fruit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "helper-takes-the-rank-of-what-it-serves": [
+  {
+   "find": "tests-for-a-private-yard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:6",
+   "account": "Gate house, portico and balcony follow the yard they belong to: liable if it is, free if it is not. Roofs never make liable, even over a yard that does.",
+   "quote": "A gate house, portico, or balcony, are like the courtyard [to which it belongs]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "straddles-the-line-root-reach-or-cut": [
+  {
+   "find": "by-root-or-by-branch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:10",
+   "account": "A fig tree rooted in the yard and hanging into the garden is eaten freely; rooted in the garden and hanging into the yard, singly. At the land's border and for walled-city houses the root decides, for cities of refuge also the branches, for Jerusalem the branches.",
+   "quote": "And in what concerns Jerusalem, everything is decided by the location of the branches.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-is-owed-on-left-alone-is-free": [
+  {
+   "find": "guarded-is-owed-on-unguarded-is-free",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:9",
+   "account": "After the vine and the coriander in a courtyard come savory, hyssop and thyme growing there. If they are kept watch over, they are liable for tithe. No other test is put to them.",
+   "quote": "Savory and hyssop, and thyme which are in the courtyard, if they are kept watch over, they are liable for tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "guarded-is-owed-on-unguarded-is-free",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:1",
+   "account": "The first general rule on tithes gives three marks: it is food, it is looked after, and it grows from the land. What has them is liable. The rule is given without an example, and a second rule on early and late stages follows.",
+   "quote": "whatever is food, and is looked after, and grows from the land, is liable for tithes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "allowance-by-right-is-not-pay": [
+  {
+   "find": "workers-lawful-share-is-not-wages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:7",
+   "account": "A fig picker makes it a condition that he may eat: exempt. If for himself and his son, or his son in place of wages, he is exempt and the son liable. If during and after harvest, he is liable after. The rule: eating in the manner the Torah gives is exempt, otherwise liable.",
+   "quote": "one who eats in a manner mandated by the Torah is exempt [from tithes], and one who does not eat in the manner mandated by the Torah is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "workers-lawful-share-is-not-wages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:1",
+   "account": "Figs are carried through a yard to dry: his children and household may eat free of tithe. Workers may too as long as he is not obliged to feed them. If he is, they may not eat.",
+   "quote": "The workers [who work] with him may eat and be exempt so long as he is not obliged to provide for them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "workers-lawful-share-is-not-wages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:2",
+   "account": "In the field, workers he need not feed may eat exempt. Those he must feed may eat from the tree singly, but not from the basket or the storage yard.",
+   "quote": "they may eat of the figs one at a time, but not from the basket, nor from the large basket, nor from the storage yard",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "workers-lawful-share-is-not-wages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:8",
+   "account": "One who works among cooking figs may not eat of white figs, nor the reverse. But he may hold back until he reaches the better ones and then eat.",
+   "quote": "but he may restrain himself until he reaches the place where there are the better figs, and then he may eat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-stated-use-tells-what-was-left-undone": [
+  {
+   "find": "givers-words-show-what-is-still-owed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:1",
+   "account": "A passer-by says 'take from my figs': they may eat on the spot free of tithe, but if they bring them home they tithe as surely untithed. If he says 'take and bring it into your houses', they may not eat by chance, and at home tithe only as doubtful.",
+   "quote": "“Take and bring it into your houses,” they may not make a chance meal of them. Therefore if they brought them into their houses, they need tithe them only as demai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-open-duty-to-one-who-will-not-do-it": [
+  {
+   "find": "do-not-pass-an-open-duty-to-one-who-will-not-do-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:3",
+   "account": "Produce whose season for tithing has come may not be sold to one not trusted on tithes, nor seventh year produce to a suspect. If only some is ripe, he takes out the ripe and sells the rest.",
+   "quote": "If only [some] produce ripened, he takes the ripe ones and may sell the remainder.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-not-pass-an-open-duty-to-one-who-will-not-do-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:4",
+   "account": "Nor may straw, olive peat or grape pulp be sold to such a man to press the juice from. If the juice is drawn, it is liable for tithes and free of terumah.",
+   "quote": "One may not sell his straw, nor his olive peat, or his grape pulp to one who is not to be trusted in [with respect to] tithes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "status-fixed-at-one-moment": [
+  {
+   "find": "owner-at-the-moment-it-falls-due",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:5",
+   "account": "A man buys a field of vegetables in Syria. Before the season for tithing he is liable; after it he is exempt and gathers on as usual. Rabban Shimon ben Gamaliel limits this to when he bought the land too. Rabbi has him tithe by calculation.",
+   "quote": "If before the season for tithing arrived, then he is liable to tithe. If after the season for tithing he is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "duty-starts-on-reaching-home": [
+  {
+   "find": "duty-starts-on-reaching-home",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:3",
+   "account": "One who brings produce from Galilee to Judea may eat of it until he reaches where he means to go, and so on the return. Rabbi Meir says until where he means to rest. Peddlers may eat until where they stay the night; Rabbi Judah says the first house is his house.",
+   "quote": "he may eat of them until he arrives at the place to which he intends to go",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "duty-starts-on-reaching-home",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:2",
+   "account": "Men sit at a gate or shop and are told 'take figs'. They eat free of tithe, but the owner of the gate or shop is liable. Rabbi Judah frees him unless he turns his face or changes his seat.",
+   "quote": "they may eat and be exempt from tithes, but the owner of the gate, or the owner of the shop, is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-at-a-time-free-gathered-bound": [
+  {
+   "find": "one-at-a-time-free-gathered-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:5-6",
+   "account": "A man pays an issar for five figs. Rabbi Meir: he must tithe first. Rabbi Judah: one by one he is exempt, gathered together he is liable. If he buys 'ten figs which I choose' he may choose and eat them singly; if 'these twenty figs', he eats as he likes, since he bought them on the tree.",
+   "quote": "if he ate them one by one, he is exempt, but if he gathered them [to eat them] together, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-at-a-time-free-gathered-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:3",
+   "account": "A worker with olives who has leave to eat may take one at a time and be exempt; several together make him liable. One who weeds onions may pluck leaf by leaf on the same terms.",
+   "quote": "he may eat of them one at a time and be exempt [from tithes]. If, however, he gathered several together he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-at-a-time-free-gathered-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:8",
+   "account": "From a fig tree in a courtyard one eats singly and is exempt. Rabbi Shimon still exempts one in the right hand, one in the left and one in the mouth. If he climbs to the top he may fill his bosom and eat.",
+   "quote": "one may eat the figs from it one at a time and be exempt [from tithes], but if he gathered some together he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-at-a-time-free-gathered-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:9",
+   "account": "From a vine in the yard Rabbi Tarfon allows a whole cluster at once. Rabbi Akiva allows single berries from the cluster, and slices of melon. Coriander is plucked leaf by leaf; eaten together it is liable.",
+   "quote": "he can pick single berries from the cluster, or split the pomegranate into slices",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-at-a-time-free-gathered-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:5",
+   "account": "One who husks barley may husk grain by grain and eat. If he husks into his hand he is liable. Wheat may be blown clean from hand to hand; put into the lap it is liable.",
+   "quote": "if he husked and put them into his hand, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-at-a-time-free-gathered-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:1",
+   "account": "Olives pressed against the skin are exempt; if the oil goes into his hand he is liable. A thickened juice made into a dish is exempt, but into an empty pot liable, for that is like a small vat.",
+   "quote": "If he squeezed olives against his skin, he is exempt. If he squeezed them and put [the oil] into his hand, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-final-while-it-can-go-back": [
+  {
+   "find": "not-final-while-it-can-go-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:3",
+   "account": "Olives from a vat may be dipped in salt and eaten singly, but salted and set before him they are liable. Rabbi Eliezer: from a pure vat he is liable, from an impure one he is exempt, because he can put back the leftovers.",
+   "quote": "from an impure [vat] he is exempt because can put back the leftovers",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "not-final-while-it-can-go-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:4",
+   "account": "Carobs not yet up on the roof may be taken down for the animals without tithe, since he returns what is left over. The leave is for feeding animals.",
+   "quote": "he may take some down for his animals and be exempt [from tithe] since he returns that which is left over",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "swap-counts-as-a-sale": [
+  {
+   "find": "swap-counts-as-a-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:8",
+   "account": "A man exchanges figs with his friend: figs to eat for figs to eat, figs to dry for figs to dry, or one sort for the other. He is liable to give tithes. Rabbi Judah says that exchanging for figs to eat makes him liable, but for figs to dry he is exempt.",
+   "quote": "one who exchanges [figs] for [other figs for eating] is liable, but [if for figs] for drying he is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the exchange makes him liable because it is like a sale is a reader's inference; Maasrot 2:5 has figs bought for a coin tithed.",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "early-payment-before-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:4",
+   "account": "Terumah was separated before the work was finished. Rabbi Eliezer forbids a chance meal of the rest. The sages permit it except from a basket of figs, which Rabbi Shimon permits as well.",
+   "quote": "it is forbidden to make a chance meal of it, But the sages permit it except when it is a basket of figs",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "preparing-it-for-the-table-ends-the-free-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:1",
+   "account": "If he pickled, stewed or salted produce he is liable to tithe. If he stored it in the ground, dipped it while still in the field, or split olives to let the bitter taste out, he is exempt. The line goes on to olives squeezed on the skin or into the hand.",
+   "quote": "If he pickled, stewed, or salted [produce], he is liable [to give tithes].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "preparing-it-for-the-table-ends-the-free-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:7",
+   "account": "Oil may still be taken untithed from the bale, the beam or the boards of the press, and put on a cake or a large plate. It should not be put in a dish or stewpot while they are boiling. Rabbi Judah allows it in anything except what holds vinegar or brine.",
+   "quote": "But he should not put the oil in a dish or stewpot, while they are boiling.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-aside-for-a-day-becomes-a-meal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:2",
+   "account": "Children hid figs for Shabbat and forgot to tithe: after Shabbat they still may not be eaten untithed. A basket of fruit for Shabbat is exempt by Bet Shammai and liable by Bet Hillel. Rabbi Judah also binds one who gathered a basket to send to a friend.",
+   "quote": "Children who have hidden figs [in the field] for Shabbat and they forgot to tithe them, they must not be eaten after Shabbat until they have been tithed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-change-in-serving-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:4",
+   "account": "May wine be drunk untithed at the winepress? Rabbi Meir: yes, mixed with hot or cold water. Rabbi Eliezer bar Zadok: he is liable. The sages: with hot water liable, with cold exempt.",
+   "quote": "with hot water he is liable [to tithe] but with cold water, he is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-only-what-someone-could-gain-by": [
+  {
+   "find": "check-only-where-suspicion-has-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:8",
+   "account": "Garlic from Balbeck, onions from Rikpa, Cilician beans and Egyptian lentils are free of tithe and may be bought from any man in the seventh year. So are garden seeds that are not eaten, and even if the plants they grew from were terumah they may be eaten. No reason is given.",
+   "quote": "are exempt from tithes and may be brought from any man in the seventh year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tests-for-a-private-place": [
+  {
+   "find": "tests-for-a-private-yard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:5",
+   "account": "Which yard makes produce liable? Rabbi Ishmael: one like the Tyrian yard, where vessels are safe. Rabbi Akiva frees one that one person opens and another shuts. Rabbi Nehemiah: one where a man is not ashamed to eat. Rabbi Yose frees one where no one asks an entrant what he seeks. Rabbi Judah: of two, the inner.",
+   "quote": "any courtyard into which a person may enter and no one says to him, “what are you looking for” is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tests-for-a-private-yard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:7",
+   "account": "Huts, watchtowers and field sheds do not make produce liable, even a Ginnosar hut with millstones and poultry. Of a potter's hut the inner part does. Rabbi Yose: what is not a dwelling for both summer and winter does not. On the festival sukkah Rabbi Judah says yes, the sages no.",
+   "quote": "anything which is not both a sunny season and rainy season dwelling does not render [produce] liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "giver-had-the-scraps-in-mind": [
+  {
+   "find": "giver-has-the-scraps-in-mind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:4",
+   "account": "Juice pressed from straw and pulp is liable for tithes but exempt from terumah. The reason: one who separates terumah has in mind the fragments at the sides and in the straw.",
+   "quote": "because when one separates terumah he has in mind the fragments which [is] by the sides, and that which is inside the straw",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-out-as-in": [
+  {
+   "find": "same-out-as-in-nothing-was-taken",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:6",
+   "account": "A man pours a measured amount of water on grape skins and finds the same amount afterwards: he is exempt from tithe. Rabbi Judah makes him liable. If he finds more, he gives for it from elsewhere in proportion.",
+   "quote": "and he put water on by measure, and he finds [afterwards] the same quantity, he is exempt from tithe",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-place-time-and-form": [
+  {
+   "find": "state-of-a-found-thing-by-what-most-have-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 3:4",
+   "account": "Cut figs found on the road, or under a tree that hangs over it, are not theft and are free of tithe; olives and carobs are liable. Dried figs are liable if most people have already trodden theirs. Slices of fig-cake are liable, as they plainly come from finished work.",
+   "quote": "if the majority of people had already trodden [their figs], he must tithe [them], but if not he is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "state-of-a-found-thing-by-what-most-have-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:7",
+   "account": "Grain is found in anthills that stood all night by a pile that was liable to tithe. It is liable, since it is plain that the ants carried it all night from a finished pile.",
+   "quote": "since it is obvious that they [the ants] have been dragging away the whole night from something [of which the work] had been completed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "received-or-reasoned": [
+  {
+   "find": "view-given-as-heard-or-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 2:5",
+   "account": "Rabbi Judah holds that figs bought for a coin and eaten one by one are free of tithe. He tells of a rose-garden in Jerusalem where figs were sold three or four for an issar and no terumah or tithe was ever given from it.",
+   "quote": "it happened in a rose-garden in Jerusalem that there were figs being sold three or four for an issar, and neither terumah nor tithe was ever given from it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "new-growth-is-clean-the-old-part-is-not": [
+  {
+   "find": "replanting-resets-the-taint",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:2",
+   "account": "Onions take root in an upper storey and become clean from any impurity. If debris fell on them and they are uncovered, they count as if planted in the field.",
+   "quote": "If onions take root in an upper story they become clean from any impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "usual-use-first-then-stated-intent": [
+  {
+   "find": "set-use-fixes-status-intent-fills-the-gap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 4:5",
+   "account": "Coriander sown for its seed: the plant is free of tithe. Sown for the plant, both seed and plant are tithed. Rabbi Eliezer has dill tithed from seed, plant and pods; the sages say only cress and eruca are tithed in both seed and plant.",
+   "quote": "If he sowed it for the sake of the plant then both the seed and the plant must be tithed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "batch-is-done-but-not-what-is-still-in-the-works": [
+  {
+   "find": "finished-batch-unfinished-edges",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:6",
+   "account": "Even after he has smoothed the pile, he may take untithed from the broken ears, from the sides of the piles and from what is mixed in with the chaff, and eat. This comes right after smoothing was named as the finish for grain.",
+   "quote": "take from the broken ears, from the sides of the piles, and from that which is mixed in with the chaff",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "finished-batch-unfinished-edges",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:7",
+   "account": "Wine is liable once skimmed in the lower press, yet he may drink from the upper press or the duct. Oil is liable once down in the trough, yet he may take from the bale, the beam or the boards.",
+   "quote": "Even though it has been skimmed, he may take from the upper winepress, or from the duct, and drink",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finished-and-then-the-container-breaks": [
+  {
+   "find": "finished-stays-finished-if-container-breaks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 1:8",
+   "account": "Dried figs are liable once pressed into a jar, stored figs once pressed in the bin. If he was pressing them and the jar broke or the bin came open, he may not eat of them by chance. Rabbi Yose permits it.",
+   "quote": "and the jar was broken or the storage bin opened, he may not make a chance meal of them. Rabbi Yose permits this.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "moving-it-is-not-finishing-it": [
+  {
+   "find": "moved-stock-is-not-finished-stock",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:1",
+   "account": "Saplings moved within one's own land, bought while in the ground, or gathered to send to a fellow are exempt. Rabbi Elazar ben Azariah says that if the like are sold in the market, they are liable.",
+   "quote": "One who uproots saplings from of his own [property] and plants them [elsewhere] within his own [property] is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "moved-stock-is-not-finished-stock",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maasrot 5:2",
+   "account": "Turnips and radishes pulled up and replanted in his own land for seed are liable to tithe, since this is their threshing floor. The mishnah before exempts saplings that are moved in the same way.",
+   "quote": "for the purpose of seed, he is liable to tithe, since this is [equivalent to] their threshing floor",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maasrot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

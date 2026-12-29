@@ -1963,18 +1963,6 @@
    "checked": "opened"
   }
  ],
- "asked-are-you-the-one-sends-what-was-seen": [
-  {
-   "find": "asked-who-he-is-he-sends-evidence",
-   "work": "Matthew",
-   "place": "Matthew 11:2-6",
-   "account": "John, in prison, sends two disciples to ask Jesus if he is the one who comes or if they should look for another. Jesus tells them to tell John what they hear and see: the blind see, the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor have good news. Blessed is he who does not stumble over him.",
-   "quote": "Go and tell John the things which you hear and see:",
-   "source": "https://ebible.org/eng-web/MAT11.htm",
-   "scholar": "Most items match deeds told in Matthew 8-9 (8:3; 9:7; 9:25; 9:30; 9:33). How John took the answer is not told.",
-   "checked": "opened"
-  }
- ],
  "careless-words-count-too": [
   {
    "find": "idle-words-in-the-account",
@@ -2337,6 +2325,18 @@
    "account": "Sending out the twelve, Jesus says whoever confesses him before men he will confess before his Father. Whoever denies him before men he will deny there. The two halves match word for word.",
    "quote": "But whoever denies me before men, I will also deny him before my Father who is in heaven.",
    "source": "https://ebible.org/eng-web/MAT10.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-you-do-not-trust-me-look-at-the-work": [
+  {
+   "find": "asked-who-he-is-he-sends-evidence",
+   "work": "Matthew",
+   "place": "Matthew 11:2-6",
+   "account": "John, in prison, sends two disciples to ask Jesus if he is the one who comes or if they should look for another. Jesus tells them to tell John what they hear and see: the blind see, the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor have good news. Blessed is he who does not stumble over him.",
+   "quote": "Go and tell John the things which you hear and see:",
+   "source": "https://ebible.org/eng-web/MAT11.htm",
+   "scholar": "Most items match deeds told in Matthew 8-9 (8:3; 9:7; 9:25; 9:30; 9:33). How John took the answer is not told.",
    "checked": "opened"
   }
  ],

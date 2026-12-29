@@ -1424,27 +1424,6 @@
    "checked": "opened"
   }
  ],
- "plain-question-and-nobody-answers": [
-  {
-   "find": "silence-under-a-plain-question",
-   "work": "Mark",
-   "place": "Mark 3:4-5",
-   "account": "Jesus asks those who watch him whether it is lawful on the Sabbath to do good or harm. They are silent. He looks round at them, grieved at the hardening of their hearts, and heals the man.",
-   "quote": "But they were silent.",
-   "source": "https://ebible.org/eng-web/MRK03.htm",
-   "scholar": "Why they are silent the text does not say; that any answer would tell against them is a reader's inference.",
-   "checked": "opened"
-  },
-  {
-   "find": "silence-under-a-plain-question",
-   "work": "Mark",
-   "place": "Mark 9:33-35",
-   "account": "In the house Jesus asks the disciples what they were arguing about on the way. They are silent, for they had argued about who was the greatest. He sits down and tells the twelve that whoever wants to be first shall be last of all.",
-   "quote": "But they were silent, for they had disputed with one another on the way about who was the greatest.",
-   "source": "https://ebible.org/eng-web/MRK09.htm",
-   "checked": "opened"
-  }
- ],
  "misheard-and-they-wait-to-see": [
   {
    "find": "last-words-misheard",
@@ -2771,17 +2750,6 @@
    "checked": "opened"
   }
  ],
- "warning-heard-as-about-their-own-worry": [
-  {
-   "find": "warning-drowned-by-the-worry",
-   "work": "Mark",
-   "place": "Mark 8:14-17",
-   "account": "The disciples forgot bread and have one loaf in the boat. Jesus warns them of the yeast of the Pharisees and of Herod. They tell one another it is because they have no bread. He asks why they reason so, and turns to what they have forgotten.",
-   "quote": "They reasoned with one another, saying, “It’s because we have no bread.”",
-   "source": "https://ebible.org/eng-web/MRK08.htm",
-   "checked": "opened"
-  }
- ],
  "error-named-by-what-they-do-not-know": [
   {
    "find": "error-traced-to-two-gaps",
@@ -3102,6 +3070,38 @@
    "account": "A man asks what he must do. Jesus loves him and tells him to sell what he has, give to the poor and follow, taking up the cross. His face falls and he goes away sorrowful. Jesus does not call him back.",
    "quote": "he went away sorrowful, for he was one who had great possessions.",
    "source": "https://ebible.org/eng-web/MRK10.htm",
+   "checked": "opened"
+  }
+ ],
+ "his-next-question-shows-the-false-premise": [
+  {
+   "find": "warning-drowned-by-the-worry",
+   "work": "Mark",
+   "place": "Mark 8:14-17",
+   "account": "The disciples forgot bread and have one loaf in the boat. Jesus warns them of the yeast of the Pharisees and of Herod. They tell one another it is because they have no bread. He asks why they reason so, and turns to what they have forgotten.",
+   "quote": "They reasoned with one another, saying, “It’s because we have no bread.”",
+   "source": "https://ebible.org/eng-web/MRK08.htm",
+   "checked": "opened"
+  }
+ ],
+ "another-answers-for-the-one-who-was-asked": [
+  {
+   "find": "silence-under-a-plain-question",
+   "work": "Mark",
+   "place": "Mark 3:4-5",
+   "account": "Jesus asks those who watch him whether it is lawful on the Sabbath to do good or harm. They are silent. He looks round at them, grieved at the hardening of their hearts, and heals the man.",
+   "quote": "But they were silent.",
+   "source": "https://ebible.org/eng-web/MRK03.htm",
+   "scholar": "Why they are silent the text does not say; that any answer would tell against them is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-under-a-plain-question",
+   "work": "Mark",
+   "place": "Mark 9:33-35",
+   "account": "In the house Jesus asks the disciples what they were arguing about on the way. They are silent, for they had argued about who was the greatest. He sits down and tells the twelve that whoever wants to be first shall be last of all.",
+   "quote": "But they were silent, for they had disputed with one another on the way about who was the greatest.",
+   "source": "https://ebible.org/eng-web/MRK09.htm",
    "checked": "opened"
   }
  ]

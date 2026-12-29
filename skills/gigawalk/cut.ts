@@ -23,6 +23,7 @@ type Part = {
   from: number;
   holes: Hole[];
   id: string;
+  isData: boolean;
   isInner: boolean;
   to: number;
 };
@@ -140,6 +141,7 @@ const grouped = (text: string, spans: readonly Span[]): [Span, ...Span[]][] => {
 `file`'s parts: together they own each character of `text` once; no id is one of `taken`, or twice there after
 */
 const cut = (file: string, text: string, taken = new Set<string>()): Part[] => {
+  const isData = !isCode(file, text) && !isDocument(file);
   const partOf = (spans: readonly [Span, ...Span[]], holes: Hole[], above: string): Part => {
     const ground = { from: spans[0].from, to: spans.at(-1)?.to ?? 0 };
     const labels = [...new Set(spans.map(({ label }) => label))];
@@ -158,6 +160,7 @@ const cut = (file: string, text: string, taken = new Set<string>()): Part[] => {
       from: ground.from,
       holes,
       id,
+      isData,
       isInner: above !== '',
       to: ground.to,
     };
@@ -182,7 +185,15 @@ const cut = (file: string, text: string, taken = new Set<string>()): Part[] => {
   );
 };
 
-const wordsOf = (text: string): Set<string> => new Set(text.match(/[\p{L}_$][\w$]*/gu));
+// a hump, `_` or `$` in a word, which no word of plain prose has
+const CODED = /[\p{Ll}\d]\p{Lu}|[_$]/u;
+/**
+the names `text`, some of `part`, may use: its words, and of data's, prose for the most, those only code would write
+*/
+const wordsOf = ({ isData }: Part, text: string): Set<string> => {
+  const words = text.match(/[\p{L}_$][\w$]*/gu) ?? [];
+  return new Set(isData ? words.filter((word) => CODED.test(word)) : words);
+};
 
 /**
 each part's users and what it uses, by the names declared: a name's own file first, an inner part's only there
@@ -196,7 +207,7 @@ const link = (parts: readonly Part[]): Map<string, Links> => {
     ({ name }) => name,
   );
   for (const user of parts) {
-    const words = [...wordsOf(speaking(user.file, user.code))];
+    const words = [...wordsOf(user, speaking(user.file, user.code))];
     const used = words.flatMap((word) => {
       const all = (declarers.get(word) ?? []).map(({ part }) => part);
       const near = all.filter(({ file }) => file === user.file);
@@ -216,7 +227,7 @@ const saidIn = (part: Part): Said => {
   const lines = speaking(part.file, part.code).split('\n');
   const at = new Map<string, number[]>();
   for (const [index, line] of lines.entries()) {
-    for (const word of wordsOf(line)) {
+    for (const word of wordsOf(part, line)) {
       at.set(word, at.get(word) ?? []);
       at.get(word)?.push(index);
     }
@@ -239,7 +250,7 @@ what `own` meets of each neighbour, all that a look at it is shown of them: the 
 name it in what uses it
 */
 const meets = (own: Part, { usedBy, uses }: Links = NO_LINKS): { part: Part; text: string }[] => {
-  const words = wordsOf(speaking(own.file, own.code));
+  const words = wordsOf(own, speaking(own.file, own.code));
   const names = new Set(own.blocks.flatMap((block) => block.names));
   return [
     ...uses.map((part) => ({

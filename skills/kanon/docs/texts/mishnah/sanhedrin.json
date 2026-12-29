@@ -1,0 +1,1429 @@
+{
+ "king-copies-the-law": [
+  {
+   "find": "the-rule-goes-where-the-ruler-goes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:4",
+   "account": "The king must write a Torah scroll for himself. It goes out with him to battle and comes back with him. It is with him when he sits in judgement and when he sits to eat.",
+   "quote": "when he goes forth to battle he shall take it with him, and when he returns he shall bring it back with him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "question-them-apart": [
+  {
+   "find": "witnesses-heard-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:6",
+   "account": "In a money case they bring the witnesses in, warn them and take them out, leaving the most important. He is questioned, then the second is brought in and checked. If their words agree, the judges discuss the matter.",
+   "quote": "then they take them out and leave behind the most important of [the witnesses]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "witnesses-heard-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:4",
+   "account": "In a capital case the second witness is brought in after the first and examined. If their words agree, they begin with the evidence in favour of acquittal.",
+   "quote": "They afterward bring in the second witness and examine him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mice-ate-iron-so-a-hawk-took-the-boy": [
+  {
+   "find": "the-cure-fails-by-its-own-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:3",
+   "account": "Slaying was by the sword, as the civil authorities do it. Rabbi Judah calls this a disgrace and wants the head laid on a block and cut with an axe. They answer that no death is more disgraceful than that.",
+   "quote": "No death is more disgraceful than this.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tie-rule-before-the-count": [
+  {
+   "find": "add-two-judges-until-seventy-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:5",
+   "account": "A judge who says 'I do not know' is counted as absent. When there is no ruling the court adds two judges, then two more, and stops at seventy-one. At the ceiling one vote is still not enough to condemn: they argue on until one of those for guilt is persuaded.",
+   "take": "Give a panel three written rules: abstention removes the seat, a tie adds two reviewers, and a hard maximum. Say what the outcome is at the maximum before anyone reaches it.",
+   "quote": "They add pairs of two judges each time they do not reach a ruling until there are seventy-one judges, but no more than that.",
+   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.5.5",
+   "checked": "opened"
+  }
+ ],
+ "ranks-of-proof": [
+  {
+   "find": "no-proof-but-a-hint",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:2",
+   "account": "The rebellious son must eat meat and drink wine to be liable. The verse says glutton and drunkard. The mishnah then says there is no clear proof for this, but a hint, and cites a proverb on wine drinkers and meat eaters.",
+   "quote": "Although there is no clear proof for this, there is at least a hint",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-vote-before-the-irreversible": [
+  {
+   "find": "court-and-execution-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:1",
+   "account": "After the trial the condemned is led out. The place of stoning is outside the court, and a verse on bringing him out is cited. On the way he can still be called back, by a man at the court door and a rider.",
+   "quote": "The place of stoning was outside of the court",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-way-ratchet-court": [
+  {
+   "find": "one-way-ratchet-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:1 and 5:5",
+   "account": "Money cases are symmetric. Capital cases are not: talk opens with the defence, a majority of one frees but two are needed to condemn, new evidence reopens only toward release, and one who argued for release may not switch while one who argued for guilt may. Acquittal can come the same day, guilt must wait until the next.",
+   "quote": "based on a majority of one judge to acquit and based on a majority of two judges to find liable",
+   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.4.1",
+   "checked": "opened"
+  },
+  {
+   "find": "every-rule-tilted-one-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:4",
+   "account": "If a disciple says he has something for conviction, they silence him. If he has something for acquittal, they bring him up and he sits among them all day. Even the accused is heard in his own favour, if there is substance to his words. A witness who wants to argue for acquittal is silenced too.",
+   "quote": "they bring him up and set him among them and he does not come down from there all day",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "juniors-speak-first": [
+  {
+   "find": "juniors-speak-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:2",
+   "account": "In money and purity cases the greatest judge speaks first. In capital cases the order turns round and starts from the side benches, where the least senior sit. So their view is on the table before a greater one can silence it.",
+   "quote": "the judges commence issuing their opinions from the side, where the least significant judges sit",
+   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.4.2",
+   "scholar": "The Mishnah gives no reason. The Talmud does (Sanhedrin 36a): one must not speak against the greatest judge, so if he spoke first for guilt nobody would acquit.",
+   "checked": "opened"
+  }
+ ],
+ "teach-it-but-do-not-order-it": [
+  {
+   "find": "teach-it-but-do-not-order-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:2",
+   "account": "An elder who differs from his colleagues goes with them to a court and lays out both readings. If that court has no clear tradition on it they go to a second, and then to the high court, which is final. If he goes home and teaches as before he is not punished. If he tells others to act on his view, he is put to death.",
+   "quote": "one is not liable unless he instructs others to act",
+   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.11.2",
+   "checked": "opened",
+   "also": [
+    "Rosh Hashanah 2:8-9: Joshua thinks the calendar wrong and still appears with staff and money on the day he holds to be the fast"
+   ]
+  }
+ ],
+ "one-arbiter-from-each-side": [
+  {
+   "find": "each-picks-one-they-pick-the-third",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:1",
+   "account": "Property cases go to three judges. Each litigant chooses one. Rabbi Meir says the two litigants choose the other; the Sages say the two judges choose him.",
+   "quote": "The two judges choose the other judge.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-it-in-figures-then-name-it": [
+  {
+   "find": "decent-word-with-its-meaning-beside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:1",
+   "account": "The son is liable from two hairs until the beard is full. The mishnah says that this means the hair of the genitals and not of the face, and that the Sages used euphemisms.",
+   "quote": "that of the face, but the Sages used euphemisms",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sky-sign-starts-the-task": [
+  {
+   "find": "stations-by-distance",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:2-3",
+   "account": "About ten cubits from the place they tell him to confess. About four cubits from it he is stripped. Rabbi Judah has a man covered in front and a woman in front and behind. The Sages say a man is stoned naked and a woman is not.",
+   "quote": "When he is about four cubits distant from the place of stoning, he is stripped of his clothing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-thing-harms-one-and-helps-the-other": [
+  {
+   "find": "same-event-opposite-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:5",
+   "account": "Death, wine and sleep, and scattering benefit the world when they come to the wicked and injure it when they come to the righteous. Assembling and tranquillity are the reverse.",
+   "quote": "The assembling of the wicked injures themselves and the world; of the righteous, benefits themselves and the world.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "accuser-strikes-first": [
+  {
+   "find": "witness-must-act-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:4",
+   "account": "The place is twice a man's height. One of the witnesses pushes him down by the hips. If he does not die, the second witness throws a stone on his chest. If he still lives, all Israel stones him, as the verse puts the hand of the witnesses first.",
+   "quote": "The hand of the witnesses shall be first upon him to put him to death, and afterwards the hand of all the people",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "false-accuser-gets-what-he-sought": [
+  {
+   "find": "false-witness-gets-what-he-sought",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:6",
+   "account": "All false witnesses are led out to meet the same death. The exception is those who testified falsely about a priest's daughter and the man with her. They are in the list of those who are strangled.",
+   "quote": "for all false witnesses are led forth to meet the same death",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "near-copy-is-the-thief": [
+  {
+   "find": "adding-is-graver-than-denying",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:3",
+   "account": "If the elder says there is no commandment of tefillin, against the biblical law, he is exempt. If he rules five compartments, adding to the words of the scribes, he is liable.",
+   "quote": "five compartments, thus adding to the words of the scribes, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shut-out-for-a-fixed-time-while-all-wait": [
+  {
+   "find": "apart-for-a-time-then-home",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:5",
+   "account": "They did not bury him in his ancestral tomb. The court kept two burial places, one for those beheaded or strangled and one for those stoned or burned.",
+   "quote": "two burial places were prepared by the court",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "apart-for-a-time-then-home",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:6",
+   "account": "The first burial lasts until the flesh is completely decomposed. Then the bones are gathered and buried in their proper place.",
+   "quote": "When the flesh was completely decomposed, the bones were gathered and buried in their proper place.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shown-until-evening-only": [
+  {
+   "find": "shown-then-taken-down",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:4",
+   "account": "Rabbi Eliezer has all who are stoned hanged afterwards; the Sages only the blasphemer and the idolater. The man is hung and let down at once. To leave him overnight breaks a command, for his hanging recalls why he was hanged, and the name of Heaven is profaned.",
+   "quote": "He is immediately let down.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shown-then-taken-down",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:5",
+   "account": "Whoever keeps his dead overnight breaks the command too. If he kept him for the sake of his honour, to get a coffin or a shroud, he does not.",
+   "quote": "If he kept him over night for the sake of his honor, to procure for him a coffin or a shroud, he does not transgress.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stop-must-reach-the-hand": [
+  {
+   "find": "flag-and-horseman",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:1",
+   "account": "A man stands at the court door with handkerchiefs and a man on a horse at a distance within sight. If one says he has something in his favour, the cloth is waved and the rider runs and stops them. The convict too is brought back, four or five times, if there is substance in it. If found innocent he is discharged; if not, he goes out to be stoned.",
+   "quote": "he [the signaler] waves the handkerchief, and the man on the horse runs and stops them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "saying-you-will-is-already-the-breach": [
+  {
+   "find": "the-offence-is-in-the-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:10",
+   "account": "One who invites another to serve an idol can be brought to court for what he says. If he is cunning, witnesses are hidden and he is asked to say it again. If he retracts, it is well; if he says it is our duty, he is stoned. The forms are listed: I will worship it, I will go and worship, let us go and worship, and the same for sacrifice, incense, libation and bowing.",
+   "quote": "is one who says, “I will worship it”, or, “I will go and worship”, or, “let us go and worship”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That no act has to follow is not said outright; it is read from the listing of words alone.",
+   "checked": "opened"
+  }
+ ],
+ "one-ruin-a-sentence-for-each-part-in-it": [
+  {
+   "find": "provider-graver-than-user",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:7",
+   "account": "The mishnah says what the Ba'al Ob and the Yidde'oni are: one speaks from his armpit, the other from his mouth. These two are stoned. He who inquires of them transgresses a formal prohibition.",
+   "quote": "These two are stoned; while he who inquires of them transgresses a formal prohibition.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-taken-other-rules-hold": [
+  {
+   "find": "first-act-changes-the-second-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:9",
+   "account": "The mishnah lists what must be so of the betrothed woman: young, a virgin, betrothed, and in her father's house. If two men had relations with her, the first is stoned and the second is strangled. It does not give the reason for the difference.",
+   "quote": "the first is stoned, but the second is strangled",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That she is no longer a virgin at the second act is a reader's inference from the list just before.",
+   "checked": "opened"
+  }
+ ],
+ "each-side-finds-itself-in-the-dark-text": [
+  {
+   "find": "one-phrase-read-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:3",
+   "account": "The ten tribes were cast out, as is this day. Rabbi Akiva reads that a day goes and does not return, so they will not return. Rabbi Eliezer reads that a day darkens and grows light again, and so will it for them.",
+   "quote": "just as the day darkens and then becomes light again, so the ten tribes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-phrase-read-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:6",
+   "account": "The condemned city is never to be rebuilt. Rabbi Yose the Galilean reads that it may not even become gardens and orchards. Rabbi Akiva reads that it may not be built as it was, but may be made into gardens.",
+   "quote": "it may not be built as it was, but it may be made into gardens and orchards",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whole-list-first-then-each-line-opened": [
+  {
+   "find": "list-first-then-item-by-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:4",
+   "account": "Those who are stoned are listed, from the forbidden unions to the sorcerer and the rebellious son. The mishnayot after it take up the blasphemer, the idolater, Molech, the necromancer, the Sabbath, the curser, the betrothed, the inciter and the sorcerer. The rebellious son comes last and opens the next chapter.",
+   "quote": "one who seduces [a whole town to idolatry]; a sorcerer; and a wayward and rebellious son",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "list-first-then-item-by-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:1",
+   "account": "Those who are strangled are listed: who strikes a parent, the kidnapper, the rebel elder, the false prophet, the prophet of an idol, the adulterer and the false witnesses. The striker and the kidnapper are treated at once, and the others follow in that order to the end of the chapter.",
+   "quote": "One who strikes his father or mother; One who kidnaps a Jew; An elder who rebels against the ruling of the court; A false prophet",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "everything-except-these-and-the-list-is-closed": [
+  {
+   "find": "all-in-except-those-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:1",
+   "account": "All Israel have a portion in the world to come. Out are he who denies that resurrection is taught, or that the torah is from heaven, and the epikoros. Rabbi Akiva adds readers of outside books and one who whispers over a wound; Abba Shaul adds one who pronounces the name as spelled.",
+   "quote": "All Israel have a portion in the world to come",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "all-in-except-those-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:2",
+   "account": "Three kings and four commoners are named as having no portion: Jeroboam, Ahab, Manasseh; Bilaam, Doeg, Ahitophel and Gehazi. Rabbi Judah would restore Manasseh and is answered.",
+   "quote": "Three kings and four commoners have no portion in the world to come",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "all-in-except-those-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:3",
+   "account": "The flood, the dispersion, Sodom, the spies, the wilderness generation, Korah's company and the ten tribes follow. For some it is asked separately if they have a portion and if they stand at judgment. For the last three Rabbi Eliezer answers Rabbi Akiva with a hopeful verse. No ruling is given.",
+   "quote": "They will not stand in the congregation of the righteous, but they will stand in the congregation of the wicked.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "each-is-stricter-in-one-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:1",
+   "account": "Both cursing and striking a parent are capital. Striking counts only if it wounds. Cursing is more stringent in that one who curses after the parent's death is liable, and one who strikes then is not.",
+   "quote": "one who curses [his/her parents] after death is liable, while one who strikes them after death is not",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-ancestor-so-nobody-is-higher": [
+  {
+   "find": "one-origin-so-none-outranks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:5",
+   "account": "The warning to witnesses gives reasons why a single person was created. The first is to teach that whoever destroys one life is as if he destroyed a whole world, and whoever saves one as if he saved a world. Then: for peace, that none should say his father was greater; against heretics who say there are many powers; and to show God's greatness, for a man stamps many coins alike with one seal, but every human is from one seal and none is like another.",
+   "quote": "for the sake of peace among humankind, that one should not say to another, “My father was greater than your father”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-deed-that-breaks-the-most-rules": [
+  {
+   "find": "one-act-counted-twice",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:4",
+   "account": "He who lies with his mother is liable for her as his mother and as his father's wife. Rabbi Judah says as his mother only. With his father's wife he is liable for that and for a married woman, in his father's lifetime and after; so too with a daughter-in-law.",
+   "quote": "He is liable in respect of her as his mother only.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-turn-behind-up-to-a-set-line": [
+  {
+   "find": "follow-one-turn-behind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:1",
+   "account": "When his kin die the high priest may not walk behind the bier. When the bearers are not visible he is visible, and the other way round, as far as the city gate, says Rabbi Meir. Rabbi Judah says he may not leave the Temple. When he comforts mourners, the people pass by one after another and the appointed priest stands between.",
+   "quote": "when the bearers are not visible, he is visible, when they are visible he is not visible",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ceiling-on-the-gravest-power": [
+  {
+   "find": "a-cap-on-the-gravest-sentence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 1:5",
+   "account": "Only the seventy-one may proclaim an apostate city. No city on the frontier may be so proclaimed. Three may not be proclaimed together, but one or two may.",
+   "quote": "No city on the frontier may be proclaimed an Apostate City, nor three together, but only one or two.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-is-not-judged-does-not-judge": [
+  {
+   "find": "who-judges-can-be-judged",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:1",
+   "account": "The high priest can judge and be judged, testify and be testified against. He can perform halitzah and others can for his wife. He cannot contract levirate marriage, being forbidden a widow.",
+   "quote": "The High Priest can judge and be judged; he can testify and others can testify against him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "who-judges-can-be-judged",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:2",
+   "account": "The king neither judges nor is judged, neither testifies nor is testified against. Rabbi Judah would praise him if he chose to perform halitzah or levirate marriage; they answer that he should not be listened to. None may marry his widow, though Rabbi Judah lets another king do so.",
+   "quote": "The king can neither judge nor be judged, he cannot testify and others cannot testify against him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "as-much-as-the-task-needs": [
+  {
+   "find": "only-as-much-as-the-task-needs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:4",
+   "account": "The king has horses for his chariot only and silver enough for his soldiers' wages. He has eighteen wives; Rabbi Judah allows more if they do not turn his heart, and Rabbi Shimon forbids even one that might. He has wide powers too: he may break through a man's land for a road and take first of the spoil. A war of free choice needs the court of seventy-one.",
+   "quote": "enough for his chariot only",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keeps-his-tools-and-private-hours-apart": [
+  {
+   "find": "office-kept-apart-by-what-is-never-shared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:5",
+   "account": "Horse, throne and scepter are for the king alone. He may not be seen when his hair is cut, when he is naked or in the bath house. The reason is taken from a verse: that his awe should be over you.",
+   "quote": "None may ride his horse and none may sit on his throne and none may make use of his scepter.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "force-at-once-only-to-save-another": [
+  {
+   "find": "stop-him-by-force-only-for-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:7",
+   "account": "Those who pursue a neighbour to kill him, or a male or a betrothed maiden to rape them, can be saved from sinning even at the cost of their lives. One who pursues an animal, would violate the Sabbath or commit idolatry must not be.",
+   "quote": "The following can be saved [from sinning] even at the cost of their lives: he who pursues after his neighbor to slay him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "some-breaches-belong-to-no-court": [
+  {
+   "find": "left-to-other-hands-than-the-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:6",
+   "account": "He who steals the kasvah, curses by an idol's name or lies with an Aramean woman is punished by zealots. A priest who served while impure is not brought to court; the young priests take him out and split his skull with clubs. For a layman who served, Rabbi Akiva says strangling, the Sages, death at the hands of heaven.",
+   "quote": "his fellow priests do not bring him to the court",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "left-to-other-hands-than-the-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:5",
+   "account": "The false prophet is executed by man. He who holds back his prophecy, disregards a prophet's words, or is a prophet who breaks his own word, dies at the hands of heaven.",
+   "quote": "he who suppresses his prophecy, or disregards the words of a prophet, or a prophet who transgresses his own word , his death is at the hands of heaven",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sits-one-step-higher-in-the-shared-grief": [
+  {
+   "find": "seat-shows-rank-in-grief",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:1",
+   "account": "The people give the high priest the funeral meal. They sit around on the ground and he sits on a stool. Before that they say to him, let us be your atonement, and he answers, may you be blessed by Heaven.",
+   "quote": "all the people sit around on the ground and he sits on a stool",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "seat-shows-rank-in-grief",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:3",
+   "account": "When the king has a death among his kin, he is given the funeral meal in the same way. All the people sit on the floor and he sits on a couch.",
+   "quote": "all the people sit on the floor and he sits on a couch",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ruler-may-cut-a-road-through": [
+  {
+   "find": "ruler-may-cut-through",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:4",
+   "account": "The king may break through a man's private domain to make himself a road, and none may protest. His road has no limit. This stands in the same mishnah as the limits on his wives, horses and silver.",
+   "quote": "to make himself a road and none may protest him. The king’s road has no limit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That it is a man's private domain he breaks through stands in the translator's brackets; the text has 'break through to make himself a road and none may protest him'.",
+   "checked": "opened"
+  }
+ ],
+ "one-gap-moves-every-row-up": [
+  {
+   "find": "rows-of-learners-move-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:4",
+   "account": "Three rows of disciples sat before the court and each knew his place. A new judge came from the first row, the second row fed the first, the third the second, and one from the congregation went to the third. He sat not in the former's place but in the one proper for him.",
+   "quote": "He did not sit in the place of the former, but he sat in the place that was proper for him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "adding-is-caught-and-holding-back-is-not": [
+  {
+   "find": "saying-more-or-less-than-was-given",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:5",
+   "account": "He who prophesies what he has not heard, or what was not told to him, is executed by man. He who suppresses his prophecy, he who disregards a prophet's words, and a prophet who transgresses his own word die at the hands of heaven.",
+   "quote": "he who prophesies what he has not heard, or what was not told to him, is executed by man",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-clerk-for-each-side-of-the-case": [
+  {
+   "find": "a-scribe-for-each-side",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:3",
+   "account": "The Sanhedrin sat like half of a round threshing-floor so that they might see one another. Two scribes stood to right and left, one for the words of acquittal and one for those of conviction. Rabbi Judah says three: one for each, and a third for both.",
+   "quote": "The Sanhedrin was arranged like the half of a round threshing-floor so that they all might see one another.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-scribe-for-each-side",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:5",
+   "account": "On the second day the judges restate their views. If they have made any mistake, the two judges' scribes are to remind them.",
+   "quote": "If they have made any mistake, the two judges’ scribes are to remind them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "status-from-entry-not-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:6",
+   "account": "A woman has entered her husband's home for marriage but has not had relations with him. The one who has relations with her is already dealt with as for a married woman, and is strangled.",
+   "quote": "after her entry into her husband’s home for marriage, though she did not have sexual relations with her husband",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "an-exception-all-would-claim": [
+  {
+   "find": "an-exception-all-would-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:2",
+   "account": "Rabbi Judah says that one who knows he is the victim of false evidence can say, may my death be an expiation for all my sins but this. The Sages answer that then everyone will speak likewise in order to clear himself.",
+   "quote": "If so, everyone will speak likewise in order to clear himself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "right-end-wrong-means": [
+  {
+   "find": "right-end-wrong-means",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:2",
+   "account": "For burning, a cloth is wound round his neck and pulled so that he opens his mouth and a wick is thrown in. Rabbi Judah says that if he died by the cloth, the requirement of burning would not have been fulfilled. So he has the mouth forced open with pincers.",
+   "quote": "they would not have fulfilled the requirements of execution by fire",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-if-every-part-is-there": [
+  {
+   "find": "only-if-every-part-is-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:7",
+   "account": "He who gives of his seed to Molech is liable only if he hands it over and causes it to pass through the fire. Either without the other brings no penalty.",
+   "quote": "he incurs no penalty, unless he does both",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-if-every-part-is-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:8-9",
+   "account": "Cursing a parent is punished only when done by the divine name; for a nickname Rabbi Meir holds him liable and the Sages exempt him. The case of the betrothed woman needs her to be young, a virgin, betrothed, and in her father's house. If two men came to her, the first is stoned and the second strangled.",
+   "quote": "is not punished until she is a young woman, a virgin, betrothed, and in her father’s house",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-if-every-part-is-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:1",
+   "account": "A kidnapper is liable only once he brings the man onto his own property. Rabbi Judah adds that he must also put him to service. Who strikes his parent is liable only if he wounds.",
+   "quote": "One who kidnaps a Jew is not liable unless he brings him onto his own property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harsh-rule-hedged-by-its-own-words": [
+  {
+   "find": "harsh-rule-hedged-by-its-own-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:1",
+   "account": "The rebellious son is liable only between the first two hairs and the full growth. A son, says the verse, and not a daughter; a son, and not an adult man. A minor is exempt.",
+   "quote": "From the time that he produces two hairs until the beard is full",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "harsh-rule-hedged-by-its-own-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:2-3",
+   "account": "He must have eaten a tartemar of meat and drunk half a log of wine; Rabbi Yose says a maneh and a whole log. A meal that was a religious act or a transgression does not count. He must have stolen from his father and eaten it on others' property; Rabbi Yose bar Yehudah says from father and mother.",
+   "quote": "until he steals from his father and eats on other’s property",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "harsh-rule-hedged-by-its-own-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:4",
+   "account": "Both parents must want it. If one of them lacks a hand, is lame, mute, blind or deaf, the law does not apply, since the verse has them take hold, bring him out, speak, point and be heard. Rabbi Judah adds that the mother must be fit for the father.",
+   "quote": "he is not treated as a ‘wayward a rebellious son’, unless they both desire it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "make-the-missing-condition": [
+  {
+   "find": "make-the-missing-condition",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:6",
+   "account": "The spoil is to be gathered into the public square. If the city had none, one is made for it. If the square was outside, it is brought within.",
+   "quote": "if it had no public square, one is made for it; if the public square was outside of [the city], it is brought within it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-grave-case-a-day": [
+  {
+   "find": "one-grave-case-a-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:4",
+   "account": "Rabbi Eliezer cites Shimon ben Shetah, who hanged women at Ashkelon. The Sages answer that he hanged eighty women, even though two must not be tried on the same day. The rule is given only within this answer.",
+   "quote": "even though two must not be tried on the same day",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the day was an emergency is a reader's inference; the text says only that it went against the rule.",
+   "checked": "opened"
+  }
+ ],
+ "grade-read-from-another-track": [
+  {
+   "find": "grade-read-from-another-track",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:8",
+   "account": "He who desecrates the Sabbath is stoned. That is so only for an offence that brings kareth when it is deliberate and a sin-offering when it is unwitting.",
+   "quote": "providing that it is an offence punished by “kareth” if deliberate, and by a sin-offering if unwitting",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-heavy-penalty-without-a-warning-first": [
+  {
+   "find": "warned-before-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:1",
+   "account": "After the fixed questions of time and place, the witnesses are asked if they recognize the man, and if they warned him. For idolatry they are also asked what he worshipped and how.",
+   "quote": "Do you recognize him? Did you warn him?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "What follows if the witnesses did not warn him is not said here; that a warning is necessary stands in 10:4.",
+   "checked": "opened"
+  },
+  {
+   "find": "warned-before-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:4",
+   "account": "If the terms for judging a whole town are not met, its people are treated as individuals. Then two witnesses and a formal warning are necessary for each offender.",
+   "quote": "two witnesses and a formal warning are necessary for each [offender]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-repeat-has-work-to-do": [
+  {
+   "find": "each-half-of-the-phrase-does-its-own-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:3",
+   "account": "The men of Sodom were wicked and sinners: wicked in this world, sinners in the world to come. The verse on the spies is split the same way, and so, by Rabbi Akiba, is the one on Korah's company, though Rabbi Eliezer cites another verse for their rising. For the generation of the dispersion two verses that both say they were scattered are shared out between the two worlds.",
+   "quote": "“wicked” in this world, and “sinners” in the world to come",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "local-custom-says-what-the-act-is": [
+  {
+   "find": "worship-by-its-own-custom",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:6",
+   "account": "Who serves, sacrifices, burns incense, pours libations, bows, or says, you are my god, is executed. Who embraces, kisses, sweeps, washes or clothes it, or vows by its name, breaks a negative commandment only. But uncovering oneself before Baal-Peor and casting a stone on Merculis are how these are worshipped.",
+   "quote": "He who casts a stone on Merculis [is guilty and is to be stoned for] this is how it is worshipped.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "slack-from-the-known-honest-error": [
+  {
+   "find": "allow-the-mismatch-you-can-explain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:3",
+   "account": "One says the second of the month, the other the third: valid, since one may not have known the month was intercalated. Third and fifth: invalid. Second and third hour stand; third and fifth do not. Rabbi Judah lets that stand, but not the fifth and seventh hour, since the sun is in the east at one and in the west at the other.",
+   "quote": "since one may have known that the month was intercalated and the other may not have known that the month was intercalated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "precedent-answered-by-what-was-left-out": [
+  {
+   "find": "precedent-set-aside-as-one-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 2:3",
+   "account": "The king may not go out behind his dead. Rabbi Judah says he may, since David followed Avner's bier. They answer that this was only to appease the people.",
+   "quote": "That was only to appease the people.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "precedent-set-aside-as-one-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:4",
+   "account": "The Sages say a woman is not hanged. Rabbi Eliezer asks if Shimon ben Shetah did not hang women at Ashkelon. They answer that he hanged eighty women, though two must not be tried on the same day.",
+   "quote": "he hanged eighty women, even though two must not be tried on the same day",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "precedent-set-aside-as-one-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:2",
+   "account": "Rabbi Eleazar ben Zadok tells of a priest's daughter who was burned with bundles of sticks around her, not by the wick. The Sages answer that the court of that time was not well learned in law.",
+   "quote": "That was because the court at that time was not well learned in law.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-happened-in-front-of-you": [
+  {
+   "find": "only-what-was-done-before-you",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:6",
+   "account": "If the witness says, he told me, I am in debt to him, or so-and-so told me so, he has said nothing. He must say that in our presence the one acknowledged to the other that he owed him 200 zuz.",
+   "quote": "In our presence he acknowledged to the other one that he owed him 200 zuz.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-was-done-before-you",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:5",
+   "account": "This stands in the warning given in capital cases. The witnesses are told not to say what is only a supposition, hearsay or secondhand, even from a trustworthy man.",
+   "quote": "Perhaps you will say something that is only a supposition or hearsay or secondhand, or even from a trustworthy man.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-more-proof-he-said-and-then-it-appeared": [
+  {
+   "find": "late-proof-and-the-wallet",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:8",
+   "account": "A litigant can overturn the verdict so long as he produces proof. If given thirty days, only within them. If he said he had no witnesses or proof and then found some, they are invalid. Rabban Shimon ben Gamaliel asks both times what he could have done if he did not know. Last, one about to be found obligated calls witnesses near or takes proof from his wallet: totally invalid, and here no objection is recorded.",
+   "quote": "or if he brought forth some proof from his wallet, then they are totally invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "witness-hears-the-cost-and-his-excuses-answered": [
+  {
+   "find": "tell-the-witness-what-it-costs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:5",
+   "account": "They say that in a money case a man may pay and atone, but in a capital case he answers for the blood of the condemned and his descendants to the end of the world. Cain and the single first human are brought: who destroys one life is deemed to destroy a world, who saves one saves a world. To the witness who would rather keep out of it, they quote the verse on one who saw and does not speak.",
+   "quote": "in non-capital cases a man may pay money and so make atonement, but in capital cases the witness is answerable for the blood of him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "must-know-here-may-not-know-there": [
+  {
+   "find": "must-know-and-may-not-know",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:1",
+   "account": "Seven inquiries are asked: week of years, year, month, date, day, hour and place. Rabbi Yose says only day, hour and place. They also ask if the witness knows the man and warned him, and, for idolatry, what he worshipped and how.",
+   "quote": "They used to examine witnesses with seven inquiries",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "must-know-and-may-not-know",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:2",
+   "account": "If one witness says, I do not know, to an inquiry, the evidence is invalid. In the examinations it stays valid even if both say so. If they contradict each other in either, it is invalid. The more a judge examines the more he is praised; Ben Zakkai once checked about the stalks of figs.",
+   "quote": "Yet if they contradict each other, whether during the inquiries or examinations, their evidence becomes invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "herald-asks-for-the-other-side": [
+  {
+   "find": "herald-asks-for-the-other-side",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:1",
+   "account": "A herald goes before the condemned and cries that so and so is going to be stoned for such an offence, and that so and so are his witnesses. Whoever knows anything in his favour should come and state it.",
+   "quote": "Whoever knows anything in his favor, let him come and state it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stand-in-for-the-forbidden-word": [
+  {
+   "find": "a-stand-in-for-the-forbidden-word",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:5",
+   "account": "The blasphemer is liable only if he uttered the name. Rabbi Joshua ben Korcha says the witnesses are examined all day with, may Yose smite Yose. The accused is not executed on that. All are sent out, and the chief witness is told to state literally what he heard. The judges stand and tear their garments; the second and third say, I too heard thus.",
+   "quote": "all persons were removed [from court], and the chief witness was told, ‘State literally what you heard.’",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hidden-witnesses-only-with-a-way-to-withdraw": [
+  {
+   "find": "hidden-witnesses-for-one-crime",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:10",
+   "account": "If the inciter spoke to two, they are the witnesses. If to one, he answers that he has friends who would like it too. If the man is cunning and will not, witnesses are hidden behind a partition and he is asked to say it again. The other says, how can we leave our God in heaven for wood and stones. If he retracts, it is well; if he says it is our duty, they take him to court.",
+   "quote": "For all who are liable for the death penalty according to the Torah no witnesses are hidden to entrap them, excepting for this one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "did-it-or-only-made-it-seem-so": [
+  {
+   "find": "did-it-or-only-seemed-to",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:11",
+   "account": "A sorcerer is liable if he performs magic, not if he creates illusions. Rabbi Akiva says in Rabbi Joshua's name that of two who gather cucumbers, he who really gathers them is punished and he who produces an illusion is exempt.",
+   "quote": "he who really gathers them is punished: while he who produces an illusion is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guilty-one-lost-in-the-crowd": [
+  {
+   "find": "guilty-one-lost-in-the-crowd",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:3",
+   "account": "If a murderer became mixed up with others, they are all exempted. Rabbi Judah says they are placed in a cell. No ruling is given.",
+   "quote": "If a murderer became mixed up with others, they are all exempted [from the death penalty].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cell-for-those-the-court-cannot-convict": [
+  {
+   "find": "the-cell-beyond-the-sentence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:5",
+   "account": "He who was flogged and flogged again is placed by the court in a cell and fed barley bread until his stomach bursts. One who murders without witnesses is placed in a cell and fed bread of adversity and water of affliction.",
+   "quote": "One who commits murder without witnesses is placed in a cell",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-those-passing-through-count": [
+  {
+   "find": "those-passing-through-save-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:5",
+   "account": "The verse speaks of the inhabitants of the city. A company of donkey-drivers or camel-drivers passing from place to place saves the city.",
+   "quote": "a company of donkey-drivers or camel-drivers passing from place to place saves the city",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That they count toward the majority of the town is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "right-answer-in-a-false-name": [
+  {
+   "find": "true-word-from-the-wrong-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:6",
+   "account": "This is the one who says, thus has the idol declared. He is liable even if he declared the unclean unclean and the clean clean.",
+   "quote": "even if he directed the teaching to declare the unclean, unclean, or the clean, clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "panel-size-reckoned-from-what-it-must-do": [
+  {
+   "find": "build-the-number-from-its-duties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 1:6",
+   "account": "The great court is seventy-one, Moses and seventy elders; Rabbi Judah says seventy. The small court is built from verses: two assemblies of ten, then more because acquittal needs a majority of one and condemnation of two, and one more so that it cannot divide equally. A city needs 120 men for one; Rabbi Nehemiah says 230, so that each judge matches a chief of ten.",
+   "quote": "The court must not be divisible equally, therefore they add to them one more; thus they are twenty three.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bench-sized-by-the-worst-it-can-come-to": [
+  {
+   "find": "bench-sized-by-stake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 1:1",
+   "account": "Property, robbery, injury and fines are decided by three. Rabbi Meir includes one who defames a virgin. The Sages say twenty-three, since a capital case may arise from it.",
+   "quote": "for there may arise from it a capital case",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bench-sized-by-stake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 1:2-3",
+   "account": "Beating is decided by three; in Rabbi Yishmael's name, twenty-three. Many rites and valuations are before three. Valuing land, or a man, needs nine and a priest.",
+   "quote": "[to be redeemed] with land [are evaluated] before nine and a priest",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bench-sized-by-stake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 1:5",
+   "account": "Only the seventy-one may try a tribe, a false prophet or the high priest. Only they may send the people to a war of free choice, add to the City or the Temple courts, set up tribal sanhedrins, or proclaim an apostate city.",
+   "quote": "A tribe, a false prophet, or the high priest may not be tried save by the court of seventy-one",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "graver-case-fewer-may-judge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 4:2",
+   "account": "All are qualified to try non-capital cases. For capital cases not all are: only priests, levites and Israelites who may give their daughters in marriage to priests.",
+   "quote": "All are qualified to try non-capital cases, but not all are qualified to try capital cases",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The bench itself is larger for capital cases: twenty-three against three (4:1).",
+   "checked": "opened"
+  }
+ ],
+ "few-open-it-more-decide-it": [
+  {
+   "find": "few-begin-more-decide",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 1:2",
+   "account": "Rabbi Meir gives the intercalation of month and year to three. Rabban Shimon ben Gamaliel has it begun by three, discussed by five and decided by seven. If they decided with three, it is valid.",
+   "quote": "The matter is begun by three, discussed by five, and decided upon by seven.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clear-danger-strike-now-or-full-trial": [
+  {
+   "find": "even-the-beast-gets-the-full-bench",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 1:4",
+   "account": "The ox that is stoned is judged by twenty-three, as the death of the owner so the death of the ox. The wolf, lion, bear, leopard, panther or serpent that killed is judged by twenty-three. Rabbi Eliezer says anyone who kills them before they come to court merits; Rabbi Akiva says their death must be by twenty-three.",
+   "quote": "Anyone who kills them before they come to court merits.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "challenge-a-judge-only-on-proved-grounds": [
+  {
+   "find": "challenge-a-judge-with-proof",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:1",
+   "account": "Rabbi Meir says each litigant can invalidate the other's judge, and his witnesses. The Sages limit both to when he brings proof that they are relatives or otherwise invalid. If they are valid, he cannot.",
+   "quote": "When they bring proof against them that they are relatives or otherwise invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-a-waived-safeguard-is-gone-for-good": [
+  {
+   "find": "can-you-take-back-your-consent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:2",
+   "account": "A litigant says, I accept my father, or yours, or three herdsmen as trustworthy. Rabbi Meir says he may retract, the Sages that he cannot. The same two answers are given when he lets the other vow by the life of his head in place of an oath.",
+   "quote": "“I accept three herdsman as trustworthy”, Rabbi Meir says, “He may retract.” But the Sages say, “He cannot retract.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bars-to-judging-are-a-written-list": [
+  {
+   "find": "kin-friend-and-foe-step-down",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:4",
+   "account": "Father, brother, uncles, brothers-in-law and others are listed with their sons and sons-in-law. Rabbi Yose says this is Rabbi Akiva's mishnah and that the first one named the uncle, his son and all who could be heirs. Those who have ceased to be kin become qualified; Rabbi Judah still counts a dead daughter's husband if she left children.",
+   "quote": "kinsmen that have ceased to be kinsmen become qualified",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "kin-friend-and-foe-step-down",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:5",
+   "account": "A friend or an enemy is disqualified. A friend is one's groomsman; an enemy is one he has not spoken to in three days out of anger. They reply that Israelites are not suspected of such.",
+   "quote": "anyone whom he has not spoken to in three days because of anger",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "unfit-by-trade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:3",
+   "account": "Dice players, usurers, pigeon racers and traffickers in Seventh Year produce are not qualified. Rabbi Judah says this is only so if they have no other trade.",
+   "quote": "This applies only if they have no other trade",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "i-do-not-know-means-add-judges": [
+  {
+   "find": "i-do-not-know-adds-judges",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:6",
+   "account": "Of three judges two decide against one. But if one says he does not know, even if the other two agree in either direction, they must add more judges.",
+   "quote": "even if two declared him not guilty or declared him guilty while one said, “I do not know”, they must add more judges",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "i-do-not-know-adds-judges",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:5",
+   "account": "In the court of twenty-three it is the same. Even if twenty-two acquit or condemn and a single one says he does not know, they add to the judges.",
+   "quote": "even if twenty-two acquit or condemn and a single one says, ‘I do not know,’ they add to the judges",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hung-panel-grows-by-twos-to-a-limit": [
+  {
+   "find": "grow-by-twos-then-argue-it-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:5",
+   "account": "If twelve condemn and eleven acquit, or one is undecided, they add judges by twos up to seventy-one. There thirty-six for acquittal acquit. If thirty-six condemn and thirty-five acquit, the two sides debate until one of those who condemn agrees with those who acquit.",
+   "quote": "the two sides debate the case together until one of those who condemn agrees with the view of those who are for acquittal",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nobody-tells-how-he-voted": [
+  {
+   "find": "verdict-without-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:7",
+   "account": "The litigants are brought in and the chief judge says, you are obligated, or you are not. When a judge has gone out he may not say, I declared him not obligated, but my colleagues outvoted me. Two verses against talebearing are brought.",
+   "quote": "I declared him not obligated and my colleagues declared him obligated, so what can I do since they outvoted me?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unsure-which-takes-the-lightest-several-counts-the-heaviest": [
+  {
+   "find": "ranked-penalties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:1",
+   "account": "The mishnah says that four deaths were given to the court and lists stoning, burning, slaying and strangulation. Rabbi Simeon lists burning, stoning, strangulation and slaying. It does not say what the order stands for.",
+   "quote": "Four deaths have been entrusted to the court",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the order is by severity is a reader's inference; it agrees with the dispute in Sanhedrin 9:3.",
+   "checked": "opened"
+  },
+  {
+   "find": "ranked-penalties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:3",
+   "account": "People condemned to different deaths became mixed: all are executed by the most lenient. With stoning and burning, Rabbi Shimon says they are stoned, as burning is severer, being given for a priest's daughter. The Sages say they are burned, as stoning is severer, being given for the blasphemer and idolater. They differ likewise on sword and strangling.",
+   "quote": "If a number of persons condemned to different types of sentences became mixed with one another, they are executed by the most lenient.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "ranked-penalties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:4",
+   "account": "He who incurs two death penalties is executed by the severer, and so for one sin with a twofold penalty. Rabbi Jose says he is judged by the first penalty that fell on him.",
+   "quote": "He who incurs two death penalties imposed by the court is executed by the severer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-bench-must-sit-at-the-second-trial": [
+  {
+   "find": "first-panel-sits-in-the-second",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:4",
+   "account": "The rebellious son is warned before three and beaten. If he does it again he is tried by twenty-three. He cannot be sentenced unless the first three are present, since, this our son, implies this one who was whipped in your presence.",
+   "quote": "He cannot be sentenced to stoning unless the first three are present",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-as-a-group-only-on-strict-terms": [
+  {
+   "find": "tried-as-a-crowd-or-one-by-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:4",
+   "account": "The seducers must be of that city and tribe and be men, and most of the city must be seduced. If women, minors or outsiders seduced it, or only a minority was, they are treated as individuals, each needing two witnesses and a warning. Individuals are stoned and their property saved; the many are beheaded and theirs destroyed.",
+   "quote": "they are treated as individuals, and therefore two witnesses and a formal warning are necessary for each [offender]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "onlooker-with-a-point-sits-with-the-judges": [
+  {
+   "find": "speak-for-him-and-stay-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 5:4",
+   "account": "If one of the disciples says he has something to argue for conviction, they silence him. If he has something to argue for acquittal, they bring him up and set him among them, and he does not come down all day. If there is anything of substance in his words, they listen to him. The accused is heard on the same terms.",
+   "quote": "he does not come down from there all day. If there is anything of substance in his words they listen to him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "answer-only-from-what-is-on-record": [
+  {
+   "find": "both-sides-go-up-three-courts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:2",
+   "account": "One court sat at the entrance to the Temple mount, one at the door of the Temple court, one in the Chamber of Hewn Stone. At each of the first two he says, thus have I expounded and thus have my colleagues. If they had heard, they state it; if not, all go on to the great court.",
+   "quote": "If not, they go to the [second court] which is at the entrance of the Temple court",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-for-where-it-is-heading": [
+  {
+   "find": "judged-on-where-it-leads",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:5",
+   "account": "The rebellious son is judged on account of his outcome: let him die innocent and not guilty. The mishnah then says the death of the wicked benefits themselves and the world.",
+   "quote": "let him die innocent and let him not die guilty",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-on-where-it-leads",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:6",
+   "account": "The thief who burrows in is judged on account of his outcome. If he broke a jug and there would be blood-guilt for killing him, he pays for the jug. If there would be none, he is not liable for it.",
+   "quote": "[The thief] who burrows his way in [to someone’s home] is judged on account of his outcome.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "could-the-other-have-got-out": [
+  {
+   "find": "could-he-have-got-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:1",
+   "account": "He who holds a man under water or in fire so that he cannot get out is executed. If he pushed him in and he could get out, yet died, he is not liable. If he set a dog or snake on him he is free. If he made a snake bite him, Rabbi Judah holds him liable and the Sages do not.",
+   "quote": "If he pushed him into water or fire, but he could get out of there , yet he died, he is not liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "better-then-worse-is-it-the-same-fault": [
+  {
+   "find": "he-rallied-and-then-died",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:1",
+   "account": "A man struck his fellow with a stone or his fist, and it was declared that he would die. Then its effect lessened, and later increased, and he died. The striker is liable. Rabbi Nehemiah exempts him, since there is a strong possibility; of what, the text leaves to the translator, who adds: that he did not die of his injuries.",
+   "quote": "but then its effect lessened [so that it was thought that he would live], only to increase subsequently, so that he died he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "test-the-aim-and-the-effect-apart": [
+  {
+   "find": "aim-and-force-must-both-fit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 9:2",
+   "account": "A blow meant for the loins, too weak to kill there, strikes the heart and kills: not liable. A blow meant for the heart strikes the loins, where it was not enough, yet he dies: not liable. A blow strong enough for the loins that strikes the heart: liable. The same is run for adult and child. Who meant to kill a beast and killed a man is not liable. Rabbi Shimon frees even one who meant to kill one man and killed another.",
+   "quote": "Even if he intended to kill one but killed another, he is not liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-act-renamed-under-pressure": [
+  {
+   "find": "the-bar-moved-when-times-grew-hard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 3:3",
+   "account": "Rabbi Shimon tells how the list changed. At first they spoke of gatherers of Seventh Year produce. After the oppressors grew many they changed this and called them traffickers.",
+   "quote": "after the oppressors grew many they changed this and called them ‘traffickers’ of Seventh Year produce",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-last-word-with-a-text-for-those-who-have-none": [
+  {
+   "find": "last-words-with-a-given-text",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:2",
+   "account": "About ten cubits from the place they say to him, confess, for he who confesses has a portion in the world to come. Achan before Joshua is the proof: a calamity this day, but not in the next world. If he does not know how, they have him say, may my death be an expiation for all my sins.",
+   "quote": "if he does not know how to confess, they say to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "losing-side-greets-the-judges": [
+  {
+   "find": "the-kin-greet-the-judges",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 6:6",
+   "account": "After the bones are buried, the relatives come and greet the judges and the witnesses, as if to say, we have nothing against you, for you gave a true judgment. They keep no mourning rites but grieve, for grief is in the heart alone.",
+   "quote": "The relatives then came and greeted the judges and witnesses",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "removed-so-that-it-does-not-keep-telling": [
+  {
+   "find": "remove-what-would-keep-telling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 7:4",
+   "account": "The mishnah asks how the animal has sinned. First answer: because the human was enticed to sin by it. Another: so that it should not pass through the market and people say, this is the animal for which so and so was stoned.",
+   "quote": "the animal should not pass through the market, and people say, this is the animal on account of which so and so was stoned",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-verdict-is-the-cut-off-for-changes": [
+  {
+   "find": "verdict-freezes-the-facts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 8:4",
+   "account": "The rebellious son is liable only up to a certain growth. If he fled before the trial was completed and then grew past it, he is free. If he fled after it was completed and then grew, he remains liable.",
+   "quote": "if he fled after his trial was completed, and then his pubic hair grew in fully, he remains liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "before-a-total-wipe-sort-by-owner-and-place": [
+  {
+   "find": "what-the-ruin-does-not-take",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:5",
+   "account": "Property of the righteous within the city is destroyed and outside it is saved. That of the wicked is destroyed, in or out.",
+   "quote": "the property of the righteous, which is within [the city] is destroyed, but that which is outside of the city is saved",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-the-ruin-does-not-take",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:6",
+   "account": "The spoil burned is the city's and not heaven's. So holy objects are redeemed, heave offerings are left to rot, and second tithe and sacred writings are hidden.",
+   "quote": "the holy objects in the city must be redeemed and the heave offerings (terumoth) allowed to rot; and the second tithe and the sacred writings hidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wait-for-the-gathering-or-act-and-send-word": [
+  {
+   "find": "wait-for-the-crowd-or-send-word",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 11:4",
+   "account": "Rabbi Akiba has the elder taken not to his local court nor to Yavneh's but to the great court in Jerusalem, kept until the festival and executed then. Rabbi Judah says his judgment must not be delayed: he is executed immediately, and proclamations go by messengers to all places.",
+   "quote": "His judgment must not be delayed, but he is executed immediately, and proclamations are written and sent by messengers to all places",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "proof-granted-for-something-smaller": [
+  {
+   "find": "precedent-set-aside-as-one-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sanhedrin 10:2",
+   "account": "Rabbi Judah says Manasseh has a portion in the world to come, since his prayer was heard and he was restored to his kingdom. The Sages answer that he was restored to his kingdom, not to the world to come.",
+   "quote": "They restored him to his kingdom, but not to [his portion in] the world to come.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sanhedrin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

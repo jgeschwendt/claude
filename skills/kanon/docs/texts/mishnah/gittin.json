@@ -1,0 +1,1326 @@
+{
+ "one-home-many-pointers": [
+  {
+   "find": "consequences-listed-once",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:5",
+   "account": "A get has a wrong era, region or name, and she remarried. The text spells out what follows for both husbands, her support, her children, her rank and her heirs. For the case of a wrong name it already points back to the list.",
+   "quote": "she must leave both husbands and all the above consequences apply to her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "consequences-listed-once",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:8",
+   "account": "A scribe by mistake gives the get to the wife and the receipt to the husband, and they exchange them. After some time the get comes out of the man's hands and the receipt out of the woman's. She must leave both husbands and 'all these things' apply; they are not listed again. Rabbi Eliezer says that if it comes out only after some time it is a get, since the first man cannot void the right of the second.",
+   "quote": "she must leave both husbands and all these things apply to her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-with-its-history": [
+  {
+   "find": "rule-kept-with-its-revisions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:6",
+   "account": "First mishnah: buying from the Sicaricon first is void. The next court: such a buyer gives the owner a quarter, though the owner has first right to buy. Rabbi's assembled court decided by vote: after twelve months in the Sicaricon's hands, whoever buys first gets title and gives a quarter.",
+   "quote": "This was [the ruling] of the first mishnah. The court that came after them said",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-kept-with-its-revisions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:5",
+   "account": "Originally, 'write a get' alone was enough only from a man led out to execution. Later they added one leaving by sea or caravan; Rabbi Shimon Shezuri adds one dangerously ill.",
+   "quote": "Later they said, even if he were leaving for a sea voyage or for a caravan journey.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bearer-says-what-he-saw-made": [
+  {
+   "find": "written-and-signed-before-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 1:1-3",
+   "account": "A man who brings a divorce paper from abroad must state at handover: it was written before me and signed before me. If he cannot say it, the paper is proved by its signatures. Within the land no such word is needed; if someone contests the paper, its signatures are proved then.",
+   "quote": "This bill of divorce was written in my presence and it was signed in my presence.",
+   "source": "https://www.sefaria.org/Mishnah_Gittin.1.1",
+   "scholar": "That his word stands in for witnesses too far away to call is the later explanation, not in the Mishnah.",
+   "checked": "opened"
+  },
+  {
+   "find": "own-paper-with-own-statement",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:7",
+   "account": "After naming the relatives who may bring a woman's get, the text says that she may bring it herself. She must say that it was signed and delivered in her presence.",
+   "quote": "A woman may bring her own get but she must say, “In my presence it was signed and in my presence it was delivered.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The messenger's words in 1:1 are 'written' and 'signed'; hers in this English are 'signed' and 'delivered'.",
+   "checked": "opened"
+  }
+ ],
+ "harm-by-the-holder-frees": [
+  {
+   "find": "wrongful-transfer-undoes-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:6",
+   "account": "If a man sells his slave to a Gentile, or to someone outside the land, the slave goes free. No reason is stated.",
+   "quote": "If a man sells his slave to a Gentile or [to someone living] outside the land [of Israel] the slave goes free.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "turns-by-the-wine-order": [
+  {
+   "find": "fixed-turn-for-peace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:8",
+   "account": "A priest is called to the Torah first, then a Levite, then an Israelite. The eruv stays in the room where it has always been. The cistern nearest the channel is filled first. Each is because of the ways of peace.",
+   "quote": "The cistern which is nearest to the channel is filled first, because of the ways of peace.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "written-in-stone-or-in-dust": [
+  {
+   "find": "ink-chosen-by-need-to-erase",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:3",
+   "account": "A get may be written with ink, red chalk, gum, sulfate of copper or anything lasting, and not with liquids or fruit juice. Two of the stuffs barred from the other scroll are allowed here.",
+   "quote": "or with anything which is lasting. It may not be written with liquids or with fruit juice",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-side-finds-itself-in-the-dark-text": [
+  {
+   "find": "one-clause-three-bars",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:10",
+   "account": "Bet Shammai: he should not divorce unless he found some unseemly conduct. Bet Hillel: even if she merely burnt his dish, from the same words. Rabbi Akiva: even if he finds another more beautiful, from 'if she find no favour in his eyes'. No ruling is given.",
+   "quote": "Bet Hillel says [that he may divorce her] even if she has merely burnt his dish",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-class-of-claim-has-its-own-pool": [
+  {
+   "find": "claims-paid-by-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:1",
+   "account": "Damages are paid from the best property, a creditor from medium land, a ketubah from the poorest. Rabbi Meir says that a ketubah too is paid from medium.",
+   "quote": "Damages are paid out of [property of] the best quality; A creditor is paid out of land of medium quality",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "claims-paid-by-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:2",
+   "account": "Mortgaged property is not touched while free property is available, even if that is the lowest quality. From orphans payment comes only from land of the lowest quality.",
+   "quote": "Payment cannot be recovered from mortgaged property where there free property is available, even if it is only of the lowest quality.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "claims-paid-by-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:3",
+   "account": "Produce consumed, improvements, and the upkeep of a widow and daughters are not collected from mortgaged property at all, because of tikkun olam.",
+   "quote": "[Creditors] do not collect from mortgaged property for produce consumed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ask-the-wronged-one-before-the-strong-one": [
+  {
+   "find": "settle-with-the-first-owner-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:6",
+   "account": "A man who buys a field from the Sicaricon and then from the original owner has bought nothing. If he buys from the owner first and then the Sicaricon, it is valid. This is the first mishnah's rule; a later court let the buyer keep it but give the owner a quarter.",
+   "quote": "if he buys it first from the original owner and then from the Sicaricon it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "holds-from-now-on-condition": [
+  {
+   "find": "from-now-if",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:3",
+   "account": "'This is your get if I die' or 'after my death': he has said nothing. 'From today if I die' or 'from now if I die': the get is valid.",
+   "quote": "“This is your get] from today if I die”, [or “This is your get] from now if I die”, the get is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "A reader's inference: with 'if' alone the act would fall after his death, when he can no longer divorce. The text gives no reason.",
+   "checked": "opened"
+  },
+  {
+   "find": "from-now-if",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:8",
+   "account": "'If I do not return within twelve months', and he dies within them: not a get. 'From now if I do not return', and he dies within them: a get.",
+   "quote": "“This is your get from now if I do not return within twelve months”, and he dies within twelve months, it is a get",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "written-before-its-condition-came-true": [
+  {
+   "find": "prepared-before-the-condition",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:9",
+   "account": "He orders a get if he does not return in twelve months; they write it before and give it after. It is no get in either order of words. After the second, 'write and give if I do not come', Rabbi Yose says that like this is a get. If it is both written and given after the twelve months, it is valid, so long as it was given before he died.",
+   "quote": "[If he said,] “Write a get and give it to my wife if I do not come back within twelve months”, and they wrote it before the twelve months had passed and gave it after, it is no get.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "watcher-he-is-not-ashamed-before": [
+  {
+   "find": "familiar-watcher-does-not-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:4",
+   "account": "A woman whose get waits on her husband's death may not be alone with him except before witnesses, and even a slave or handmaid will do. Her own female slave will not, since she takes liberties in front of her.",
+   "quote": "except for her own female slave, since she can take liberties in front of her own handmaid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "anyone-drafts-the-signers-carry-it": [
+  {
+   "find": "anyone-writes-the-signers-carry-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:5",
+   "account": "Even a deaf-mute, an imbecile or a minor may write a get; a woman may write her own, and a man his own receipt. All may bring one except a deaf-mute, an imbecile, a minor, a blind person and a non-Jew.",
+   "quote": "since the document is upheld only by its signatures",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "any-of-you-or-all-of-you": [
+  {
+   "find": "all-named-all-must-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:7",
+   "account": "Ten are told 'write a get': one writes and two sign. If he said 'all of you write', one writes and all sign, and if one of them dies the get is invalid.",
+   "quote": "[If he said,] “All of you write”, one writes and all sign. Therefore, if one of them dies, the get is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "order-to-whoever-hears-it": [
+  {
+   "find": "order-to-whoever-hears",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:6",
+   "account": "A man thrown into a pit cries that whoever hears his voice should write a get for his wife. Those who hear should write it and give it to her. A healthy man who says 'write a get for my wife' is taken to be only playing with her.",
+   "quote": "those who hear should write a get and give it to her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "help-him-up-to-the-forbidden-step": [
+  {
+   "find": "lend-the-tool-not-the-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:9",
+   "account": "A woman may lend a fan, sieve, mill or stove to one suspected over the sabbatical year, but not sift or grind with her. A haver's wife may grind and sift with the other's wife, but once water is poured on the flour she touches nothing with her, since we do not assist those who commit a transgression. The rules are because of the ways of peace.",
+   "quote": "once she has poured water over the flour she should not touch anything with her, because we do not assist those who commit a transgression",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "good-behind-his-back-burden-to-his-face": [
+  {
+   "find": "benefit-absent-burden-present",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 1:6",
+   "account": "A man hands over a get for his wife or a writ freeing his slave. Rabbi Meir says he may take back either. The Sages say he may take back the get but not the writ, since a benefit may be conferred on a person not in his presence and a disability only in his presence. Meir objects that the slave loses terumah; they answer that he had it only as the priest's property.",
+   "quote": "since a benefit may be conferred on a person not in his presence but a disability may be imposed on him only in his presence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-ransom-above-worth": [
+  {
+   "find": "no-ransom-above-value",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:6",
+   "account": "Captives should not be redeemed for more than their value, nor helped to escape, because of tikkun olam. Rabban Shimon ben Gamaliel gives as the reason the ill-treatment of fellow captives. Torah scrolls, tefillin and mezuzoth are not bought from Gentiles above their value.",
+   "quote": "Captives should not be redeemed for more than their value, because of tikkun olam.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "closing-oath-by-who-appointed-him": [
+  {
+   "find": "guardian-oath-by-appointer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:4",
+   "account": "A householder the orphans rely on, or a guardian their father appointed, must tithe their produce. A guardian appointed by the father is required to take an oath, one appointed by the court is not. Abba Shaul says the rule is the reverse.",
+   "quote": "A guardian who was appointed by the father of the orphans is required to take an oath.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "weak-hold-protected-for-peace": [
+  {
+   "find": "weak-hold-treated-as-ownership",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:8",
+   "account": "Taking beasts, birds or fish from traps, or what a deaf-mute, an idiot or a minor has found, is robbery because of the ways of peace. So is taking olives a poor man knocked down from the tree top. Rabbi Yose says it is actual robbery. Poor Gentiles are not kept from the gleanings.",
+   "quote": "[Taking away] anything found by a deaf-mute, an idiot or a minor is robbery, because of the ways of peace.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cancel-from-an-unsound-mind-is-void-too": [
+  {
+   "find": "impaired-word-neither-gives-nor-recalls",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:1",
+   "account": "A man gripped by kordiakos says 'write a get': he has said nothing. If he said it first and in the fit says 'do not write it', his latter words are of no effect.",
+   "quote": "“Do not write it”, his latter words are of no effect",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-doer-hears-it-from-him": [
+  {
+   "find": "each-doer-hears-it-from-him",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:2",
+   "account": "They ask, 'Shall we write a get for your wife?' and he says 'Write'. They tell a scribe, witnesses sign, and he even hands it to her himself. It is void until he himself tells the scribe 'write' and the witnesses 'sign'.",
+   "quote": "the get is void until he himself says to the scribe “Write” and to the witnesses, “Sign”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-doer-hears-it-from-him",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:7",
+   "account": "Told 'write and give', they must do it themselves. Three told only 'give' may have others write it, says Rabbi Meir, since he made them a court; Rabbi Hanina of Ono brought that ruling out of prison. Rabbi Yose answers with a contrary tradition: even the great court would have to learn to write and do it.",
+   "quote": "they may tell others to write the get because he has made them into a court",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "force-counts-only-behind-the-right-court": [
+  {
+   "find": "force-valid-only-from-the-right-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:8",
+   "account": "A get imposed by a Jewish court is valid, by a Gentile court invalid. If Gentiles beat him and say 'do what the Israelites say to you', it is valid.",
+   "quote": "in the case of a Jewish court is valid, and in the case of a Gentile court is invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fit-when-he-takes-it-and-when-he-gives-it": [
+  {
+   "find": "fit-at-start-and-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:6",
+   "account": "A minor, deaf-mute, blind person, imbecile or Gentile who received the get and then became fit cannot validly bring it. One who was sound, lost speech, sight or reason, and recovered it, can.",
+   "quote": "anyone who begins and finishes [his mission] in full possession of his mental faculties is qualified",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lost-from-sight-good-only-if-known-again": [
+  {
+   "find": "lost-on-the-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:3",
+   "account": "A bearer loses a get on the way. Found immediately it is valid, if not it is not. If he finds it in a small bag or folder and recognises it, it is valid.",
+   "quote": "If he finds it immediately it is valid, and if not it is not valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-send-another-unless-he-holds-something-of-yours": [
+  {
+   "find": "pass-it-on-unless-trusted-personally",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:5",
+   "account": "One bringing a get in the land of Israel who becomes sick can send it with another. But if the husband told him to take an object from her for him, he may not.",
+   "quote": "since the husband may not want his deposit in the hand of another",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-hand-word-lodged-once": [
+  {
+   "find": "statement-lodged-with-a-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:6",
+   "account": "One bringing a get from abroad falls sick. He arranges a court and sends it on, declaring before them that it was written and signed in his presence. The last agent need not say this; he says 'I am the messenger of a court'.",
+   "quote": "rather he declares, “I am the messenger of a court.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "callable-back-until-their-own-agent-has-it": [
+  {
+   "find": "recall-until-it-is-in-her-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:1",
+   "account": "A husband sends a get, then catches up with the messenger, sends another after him, or reaches his wife first, and says it is annulled: it is. Once it has reached her hand he cannot annul it.",
+   "quote": "Once the get has reached her hand, he cannot annul it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "recall-until-it-is-in-her-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:1",
+   "account": "If the husband appointed the man, he may retract until she has it. If she told him 'receive it for me' and he did, the husband may not. So a husband who wants to be able to retract tells him: I do not want you to receive it for her, but carry it to her.",
+   "quote": "“I do not want you to receive it on her behalf, but rather carry it and give it to her”, then if he wishes to retract he may do so",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "recall-until-it-is-in-her-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:4",
+   "account": "If she said 'bring me my get' she may eat terumah until it reaches her. If she said 'receive it for me' she is forbidden at once, or, if she named a place, when it reaches that place; Rabbi Eliezer says at once.",
+   "quote": "[If she says,] “Receive for me my get”, she is forbidden to eat terumah immediately.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cannot-keep-it-so-cannot-be-given-it": [
+  {
+   "find": "cannot-keep-cannot-receive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:2",
+   "account": "A betrothed young girl's get may be received by her or by her father. Rabbi Judah says two hands cannot take possession as one: only her father. One who is not able to keep her get cannot be divorced.",
+   "quote": "One who is not able to keep her get is not capable of being divorced.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cannot-keep-cannot-receive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:3",
+   "account": "If a young girl tells someone to receive her get it is not a get until it reaches her hand, since a minor cannot appoint an agent. If her father told him, the husband may not retract.",
+   "quote": "since a minor cannot appoint an agent",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "delivered-by-whose-ground-it-lands-on": [
+  {
+   "find": "whose-ground-it-lands-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:1",
+   "account": "Thrown to her in her own house or courtyard she is divorced. In his, even on the same bed, she is not, unless it lands in her lap or her basket.",
+   "quote": "even though it is with her on the same bed, she is not divorced",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "whose-ground-it-lands-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:2",
+   "account": "In the public domain, if it lands near her she is divorced, near him she is not, midway she is divorced and not divorced.",
+   "quote": "If it lands midway, she is divorced and not divorced.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "whose-ground-it-lands-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:3",
+   "account": "A debt thrown at the creditor's request is paid if it lands nearer to him, still owed if nearer to the borrower, and divided if midway. Thrown up to her on a roof, the get counts from the roof's airspace; thrown down, once it has left his, even if it is then burnt.",
+   "quote": "if it lands midway, they divide",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-given-until-he-says-what-it-is": [
+  {
+   "find": "say-what-it-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:2",
+   "account": "He says 'take in this debt document', or she finds it behind him, or he puts it in her hand asleep and she reads on waking that it is her get. It is not a get until he says to her, 'Here is your get.'",
+   "quote": "it is not a get, until he says to her, “Here is your get.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-term-binds-and-a-hint-only-helps": [
+  {
+   "find": "place-as-term-or-as-hint",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:3",
+   "account": "'Give it to my wife in such a place', and he gives it elsewhere: invalid. 'She is in such a place', and he gives it elsewhere: valid. With her own agent, 'receive it in such a place' binds, though Rabbi Eliezer validates it; 'bring it from such a place' does not.",
+   "quote": "[If he says,] “She is in such-and-such a place”, and he gives it to her in another place, [it is] valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exceptions-tagged-by-shared-purpose": [
+  {
+   "find": "rules-gathered-by-one-reason",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:3",
+   "account": "A widow collects from orphans only on oath. When the court refrained from imposing the oath, Rabban Gamaliel the Elder established that she take any vow the orphans wish, and collect. Witnesses sign a get, and Hillel instituted the prosbul. The last two are each said to be because of tikkun olam; for the widow no reason is given.",
+   "quote": "Witnesses sign their names on a get because of tikkun olam. Hillel instituted the prosbul because of tikkun olam.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-gathered-by-one-reason",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:6",
+   "account": "Captives are not redeemed above their value, nor helped to escape, and sacred scrolls are not bought from Gentiles above their value. Each is because of tikkun olam. Rabban Shimon ben Gamaliel gives another reason for the second: the ill-treatment of fellow captives.",
+   "quote": "Captives should not be helped to escape, because of tikkun olam.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-gathered-by-one-reason",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:8",
+   "account": "Another list opens with its own reason, the ways of peace. Under it stand the order of reading the Torah, the place of the eruv, the filling of cisterns, taking from traps, what a deaf-mute, an idiot or a minor finds, olives a poor man strikes down, and the gleanings. The reason is repeated after most of them. On the traps, the finds and the olives Rabbi Yose says that taking them is actual robbery.",
+   "quote": "These were the rules they laid down because of the ways of peace",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rulings-kept-per-judge-with-a-count": [
+  {
+   "find": "ruling-enters-by-named-testimony",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:5",
+   "account": "Rabbi Yohanan ben Gudgada testifies to four things: a deaf-mute wife may be divorced, a minor married to a priest may eat terumah, a stolen beam built into a palace is repaid in value, and a stolen sin-offering not widely known as such atones.",
+   "quote": "Rabbi Yohanan ben Gudgada testified concerning a deaf-mute whose father had given her in marriage, that she could be sent away with a bill of divorcement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "ruling-enters-by-named-testimony",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:4",
+   "account": "Rabbi Elazar ben Parta makes three statements before the Sages: people in a besieged town, on a ship listing at sea, and on trial are presumed alive. The Sages uphold his words. The text then sets three cases against them: once the town is taken, the ship lost or the man led out to execution, the strict rules of both the living and the dead apply.",
+   "quote": "Three statements were made by Rabbi Elazar ben Parta before the Sages, and they upheld his words.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "operative-line-found-and-kept": [
+  {
+   "find": "the-one-line-that-does-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:3",
+   "account": "The body of a get is 'Behold you are permitted to any man'. Rabbi Judah adds that this is a writ of divorce, a letter of release and a bill of dismissal. For a writ of emancipation it is 'you are a free woman' or 'you belong to yourself'.",
+   "quote": "The body of the get is: “Behold you are permitted to any man.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "written-and-signed-on-one-day": [
+  {
+   "find": "written-and-signed-in-one-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:2",
+   "account": "Written and signed by day, or both by night, or written by night and signed the day following: valid. Written by day and signed the following night: invalid. Rabbi Shimon validates it for bills of divorce only.",
+   "quote": "If it was written by day and signed on the night [following], it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-it-is-written-on-goes-with-it": [
+  {
+   "find": "carrier-goes-with-the-message",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:3",
+   "account": "A get may be written on an olive leaf, on an ox's horn, and then he must give her the ox, or on a slave's hand, and he must give her the slave. Rabbi Yose the Galilean bars anything living, and food.",
+   "quote": "on the horn of an ox and he must give her the ox",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "approval-made-for-this-very-case": [
+  {
+   "find": "made-for-this-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:1",
+   "account": "A passer-by hears a scribe dictating names that are his own and his wife's: he cannot use it. Nor can a man use the discarded get of a namesake, nor a husband with two wives of one name use the elder's get for the younger, nor one written for 'whichever I choose'.",
+   "quote": "Any get which is not written [expressly] for the woman [for whom it is intended] is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "and-any-other-name-he-has": [
+  {
+   "find": "any-name-he-has",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:2",
+   "account": "A husband would change his name, his wife's name or the town's. Rabban Gamaliel the Elder established that he write 'the man so-and-so or any name that he has', and the same for the woman, because of tikkun olam.",
+   "quote": "The man so-and-so or any name that he has",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-an-unused-order-leave-a-mark": [
+  {
+   "find": "unused-draft-leaves-no-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:8",
+   "account": "A man wrote a get and changed his mind. Bet Shammai: he has disqualified her from marrying a priest. Bet Hillel: even if he gave it on a condition that was not fulfilled, he has not.",
+   "quote": "even if he gave it to her with a certain stipulation, if the condition was not fulfilled, he has not disqualified her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "as-many-signatures-as-folds": [
+  {
+   "find": "a-signature-for-each-fold",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:10",
+   "account": "A bald get has more folds than signatures. Ben Nannas says anyone can complete its signatures; Rabbi Akiva says only relatives who are qualified to testify elsewhere.",
+   "quote": "What is a “bald” get? One which has more folds than signatures.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-signature-for-each-fold",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:9",
+   "account": "A man marries a woman divorced through a bald get. She must leave both husbands, and all the consequences listed apply.",
+   "quote": "If a man marries a [divorced] woman through a “bald” get, she must leave both husbands",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "signature-covers-only-what-it-follows": [
+  {
+   "find": "signature-covers-what-it-reads-with",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:5",
+   "account": "Five men write jointly in one get and witnesses sign below: all are valid, and it is given to each woman. If the scribe wrote the formula for each apart, only the one with which the signatures are read is valid.",
+   "quote": "only the one with which the signatures are read is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "signature-covers-what-it-reads-with",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:6",
+   "account": "Two gittin stand side by side with signatures running under both. The one that the first two signatures read with is valid. If the scripts alternate from signature to signature, both are invalid.",
+   "quote": "the one with which the two first signatures are read is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "signature-covers-what-it-reads-with",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:7",
+   "account": "A get running into the next column with witnesses below is valid; signed at the top, side or back it is invalid. If two are joined top to top with the signatures between, both are invalid. Joined end to end, or top to bottom, the one the signatures read with is valid.",
+   "quote": "If he connected the top of one get to the top of another and the witnesses’ signatures are between the two, both of them are invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stale-because-of-what-happened-since": [
+  {
+   "find": "stale-after-they-met-again",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:4",
+   "account": "Bet Shammai lets a man divorce with an old get, Bet Hillel forbids it. An old get is one where he was secluded with her after he wrote it.",
+   "quote": "One where he was secluded with her after he wrote it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stale-after-they-met-again",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:9",
+   "account": "A divorced couple spend a night at one inn. Bet Shammai: no second get; Beth Hillel: she needs one, if she had been fully married. They agree that after betrothal only she does not, because he would not yet take liberties with her.",
+   "quote": "she does not require a second get from him, because he would not [yet] take liberties with her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-line-inside-the-doorway": [
+  {
+   "find": "where-the-border-runs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 1:2",
+   "account": "Rabbi Judah: from Rekem eastwards, Ashkelon southwards and Acco northwards is abroad, and each of these counts as outside. Rabbi Meir says that Acco counts as the land of Israel in the matter of bills of divorce.",
+   "quote": "Rabbi Meir says: Acco counts as the land of Israel in the matter of bills of divorce.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exact-order-or-nothing": [
+  {
+   "find": "exact-order-or-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:5",
+   "account": "'Write a get and give it', 'divorce her', 'write a letter and give it to her': they do so. 'Release her', 'provide for her', 'do as the law dictates', 'do the proper thing for her': he has not said anything.",
+   "quote": "[or] “Do the proper thing for her”, he has not said anything",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "void-before-but-spared-after": [
+  {
+   "find": "void-before-but-spared-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:4",
+   "account": "Three gittin are invalid but a child of the new marriage is fit: in the husband's own hand with no witnesses, witnessed with no date, dated with one witness. Rabbi Elazar holds one with no witnesses on it valid if it was given before witnesses, since they sign only because of tikkun olam.",
+   "quote": "These are three gittin which are invalid but if a woman marries [on the strength of one of them] the child is fit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-passes-and-what-we-use": [
+  {
+   "find": "careful-ones-do-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:8",
+   "account": "Several short ways of signing a get are valid. If he wrote his own family name and hers, it is valid, and the text adds that the scrupulous in Jerusalem did so.",
+   "quote": "And this is how the scrupulous in Jerusalem would do.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the form with family names is fuller than the others is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "a-case-really-done-against-the-rule": [
+  {
+   "find": "case-brought-against-a-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:7",
+   "account": "The rule is that one who divorces because of a vow may not remarry her, and teachers dispute which vows. Rabbi Yose son of Rabbi Judah tells of a man in Sidon who vowed to divorce and did so, and whom the Sages let remarry her because of tikkun olam.",
+   "quote": "a case happened in Sidon of a man who said to his wife, “Konam, if I do not divorce you”, and he did divorce her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "case-brought-against-a-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 1:5",
+   "account": "A Samaritan's signature voids any document but a divorce bill or a writ freeing a slave. A case is then told: at Kefar Otnai Rabban Gamaliel had such a get before him, with Samaritan witnesses, and declared it valid.",
+   "quote": "a bill of divorce was once brought before Rabban Gamaliel at Kefar Otnai and its witnesses were Samaritan, and he declared it valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unknown-class-bears-both-limits": [
+  {
+   "find": "strict-rules-of-both-states",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:4",
+   "account": "Rabbi Elazar ben Parta said, and the Sages upheld it: people in a besieged town, on a listing ship, or on trial are presumed alive. If the town was captured, the ship lost, or the man led out to execution, the stringencies of both the living and the dead apply. Then neither an Israelite's daughter married to a priest nor a priest's daughter married to an Israelite eats terumah.",
+   "quote": "we put upon them all of the stringencies of their being alive and all of the stringencies of their being dead",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "strict-rules-of-both-states",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:3",
+   "account": "A man says 'this is your get from today and after my death'. It is both a get and not a get: if he dies childless she performs halitzah but cannot marry his brother.",
+   "quote": "it is both a get and not a get",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "strict-rules-of-both-states",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:4",
+   "account": "In the days before a get that waits on his death takes hold, Rabbi Judah treats her as fully married; Rabbi Yose says she is both divorced and not divorced.",
+   "quote": "Rabbi Yose says that she is both divorced and not divorced.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "strict-rules-of-both-states",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:9",
+   "account": "A get was written and delivered after the twelve months, and the husband died. If delivery came first it is valid, if death came first it is not. If nobody knows which came first she is divorced and not divorced.",
+   "quote": "If it is not known which was first, this is the woman about whom they said, “[She is] divorced and not divorced.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "paper-that-carries-its-own-proof": [
+  {
+   "find": "the-paper-carries-the-trust",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:7",
+   "account": "The mother-in-law, her daughter, a rival wife, a sister-in-law and the husband's daughter are not trusted to say 'her husband died', but are trusted to bring her get. The text asks the difference: the writing proves.",
+   "quote": "What is the difference between the get and death? The writing [on the get] proves",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-much-rumour-is-enough": [
+  {
+   "find": "how-much-rumour-acts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:9",
+   "account": "A report goes round that a woman is betrothed, or divorced, and she is so regarded, provided that it has no qualification. Such would be that he divorced her with a stipulation, or that it is uncertain nearer to whom the money fell.",
+   "quote": "[This is only the case] provided the report has no qualification.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-halves-from-two-weak-mouths": [
+  {
+   "find": "one-mouth-for-both-steps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:1",
+   "account": "If the bearer saw only the writing, only the signing, one signer, or half the writing, the get is invalid. If one saw it written and another saw it signed, it is invalid. Two for the writing and one for the signing is invalid, though Rabbi Judah validates it; one for the writing and two for the signing is valid.",
+   "quote": "If one says, “It was written in my presence” and two say, “It was signed in our presence”, it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "checked-when-it-usually-fails": [
+  {
+   "find": "check-at-the-known-risk-times",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:8",
+   "account": "Rabbi Judah names three seasons at which the wine is checked: when the east wind begins to blow at the end of Sukkot, when the first buds appear, and when juice forms in the grapes. If the goods set aside are lost, Rabbi Elazar ben Shammua says that one must be concerned from time period to time period.",
+   "quote": "at three seasons they check the wine",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That wine tends to turn at these seasons is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "three-trials-of-a-nod": [
+  {
+   "find": "three-trials-of-a-nod",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:1",
+   "account": "A man becomes mute. They ask if they should write a get for his wife, and he nods. He is tested three times; if he answers 'no' and 'yes' properly each time, they write it.",
+   "quote": "he is tested three times. If he answers ‘no’ and ‘yes’ properly each time, then they should write the get",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "request-and-receipt-proved-apart": [
+  {
+   "find": "request-and-receipt-proved-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:2",
+   "account": "A woman who appointed an agent to receive her get needs two to say she told him, and two to say he received it and tore it. The same pair may do both, or one from each may be joined by a third.",
+   "quote": "requires two sets of witnesses, two to say, “In our presence she told him”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "danger-completes-the-half-order": [
+  {
+   "find": "danger-completes-the-half-order",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:5",
+   "account": "At first the rule is for a man led out to execution: he says 'write a get for my wife', with no word of giving, and they may write it and give it. Later they add one leaving on a sea voyage or with a caravan. Rabbi Shimon Shezuri adds one who is dangerously ill.",
+   "quote": "if a man was being led out to execution and said, “Write a get for my wife”, they may write a get and give [it to her]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "danger-completes-the-half-order",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 6:6",
+   "account": "A man in a pit cries that whoever hears his voice should write a get for his wife: those who hear write and give it. A healthy man who says 'write' is only playing with her. One such man then went up on a roof, fell and died: if he threw himself down it is a get, if the wind blew him it is not.",
+   "quote": "if he had thrown himself down this is a get, but if the wind had blown him over it was not a get",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "named-point-on-the-road-counts-as-gone": [
+  {
+   "find": "reaching-the-border-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:7",
+   "account": "'If I do not return within thirty days': going from Judea to Galilee and turning back at Antipatras, his condition is broken; likewise Kefar Otnai the other way and Acco for foreign parts. 'As long as I keep away from you thirty days': though he comes and goes, if he was not secluded with her it is valid.",
+   "quote": "if he got as far as Antipatras and then returned, his condition is broken",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harmless-variations-are-listed": [
+  {
+   "find": "loose-in-form-where-identity-is-clear",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:8",
+   "account": "A get in Hebrew with Greek signatures, or the reverse, or one of each, or signed by the scribe and one witness, is valid. So is a signature with only the name, only the father's name, or without the word 'witness'.",
+   "quote": "[If he signs,] “Son of so-and-so, witness, it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "stays-as-last-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:3",
+   "account": "A messenger left the husband old or sick: he still delivers the get on the presumption that he is alive. A priest's wife goes on eating terumah while her husband is abroad, and a sin-offering sent from abroad is sacrificed, on the same presumption.",
+   "quote": "he should deliver it to her on the presumption that he is still alive",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-as-last-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:7",
+   "account": "A man lends to a priest, a levite or a poor man, to be repaid by keeping their dues. He may go on doing so on the presumption that they are alive, and need not worry that they died or grew rich. If they did die, he needs the heirs' leave, unless the loan was made before a court.",
+   "quote": "he need not be concerned that the priest or the levite may have died or the poor man may have become rich",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-as-last-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:8",
+   "account": "A man sets aside produce or money to count tithes against. He may go on counting on the presumption that it still exists; if it is lost, he must be concerned about what he counted.",
+   "quote": "he may continue to count it as such in the presumption that they still exist",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trust-by-topic-not-by-person": [
+  {
+   "find": "weak-signers-by-document-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 1:5",
+   "account": "A Samaritan's signature voids any document except bills of divorce and writs of emancipation; Rabban Gamaliel once validated such a get at Kefar Otnai. Documents from non-Jewish courts are valid except those two; Rabbi Shimon says those too, unless made by ordinary persons.",
+   "quote": "Any document which has upon it the signature of a Samaritan is invalid, except for bills of divorce or a writ of emancipation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fair-half-that-nobody-can-live-in": [
+  {
+   "find": "fair-split-leaves-him-stuck",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:5",
+   "account": "Beth Hillel: one half slave and half free works a day for his master and a day for himself. Beth Shammai: you have set it right for the master, not for the slave, who can marry neither a slave nor a free woman. So the master is compelled to free him, and he writes a note for half his price. Beth Hillel retracted and ruled like Beth Shammai.",
+   "quote": "you have set things right for the master but you have not set things right for the slave",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "built-on-a-false-paper-both-ends-unwind": [
+  {
+   "find": "clerical-flaw-full-cost",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:6",
+   "account": "Certain near relatives free their rival wives to marry without halitzah. The rivals marry, and the relative is then found to be an aylonit. The rival who married must leave both husbands, with all the consequences listed before.",
+   "quote": "it was then found that this one (the near relative) was an aylonit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "clerical-flaw-full-cost",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:7",
+   "account": "A man marries his sister-in-law and her rival marries another man; the first is found to be an aylonit. The other must leave both, with all these consequences.",
+   "quote": "the other must leave both husbands and all these consequences apply to her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "status-after-rescue-by-its-stated-purpose": [
+  {
+   "find": "status-by-purpose-of-the-ransom",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:4",
+   "account": "A slave taken captive is ransomed. If as a slave, he goes back to slavery; if as a free man, he does not. Rabban Shimon ben Gamaliel says he goes back either way.",
+   "quote": "If [he is ransomed] as a free man he does not go back to slavery.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "free-those-he-tied-not-the-one-who-chose": [
+  {
+   "find": "children-of-the-one-who-sold-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:9",
+   "account": "If a man sells himself and his children to a Gentile he is not redeemed, but his children are redeemed after their father's death.",
+   "quote": "he is not to be redeemed but his children are to be redeemed after the death of their father",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owning-up-must-not-ruin-him": [
+  {
+   "find": "make-honest-return-cheap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:5",
+   "account": "Rabbi Yohanan ben Gudgada testified that a stolen beam built into a palace may be made good by paying its value, because of the enactment to encourage repentance.",
+   "quote": "concerning a stolen beam that had been built into a palace, that it might be restored by the payment of its value, because of the enactment to encourage repentance",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "make-honest-return-cheap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:3",
+   "account": "The finder of a lost article is not required to take an oath, because of tikkun olam.",
+   "quote": "The finder of a lost article is not required to take an oath, because of tikkun olam.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pass-both-through-each-receiver": [
+  {
+   "find": "give-both-to-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:5",
+   "account": "Two men sent two identical gittin and they were mixed up. Both are given to this wife and both to that wife. Therefore if one was lost, the other is void.",
+   "quote": "they give both of them to this wife and both of them to this wife. Therefore, if one of them was lost the other is void.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-call-for-a-time-then-a-fixed-share": [
+  {
+   "find": "seized-goods-share-and-deadline",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:6",
+   "account": "The first rule is that one who buys a field from the Sicaricon and then from the owner has bought nothing; he must buy from the owner first. A later court rules that the buyer gives the original owner a quarter. That is when the owner cannot buy, for if he can he comes before everyone. Rabbi's court votes that after twelve months with the Sicaricon whoever buys first gets title, but gives the owner a quarter.",
+   "quote": "When the original owners cannot buy it themselves, but if they can they have preemption over everyone else.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text does not explain 'Sicaricon'; that it means land seized from its owner by force is the usual sense (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "condition-blocked-from-the-other-side": [
+  {
+   "find": "condition-blocked-not-by-her",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:6",
+   "account": "The get depends on her looking after his father or nursing his child. If no term was set and one of them dies, it is valid. If two years were set and the child dies or the father refuses her care, though she gave no cause, it is invalid; Rabban Shimon ben Gamaliel holds it a get.",
+   "quote": "wherever the obstacle does not arise from her side, the get is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "condition-blocked-not-by-her",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:5",
+   "account": "A get on condition of two hundred zuz holds and she owes the money; with a thirty-day limit she must pay in time. In Sidon a man asked for his robe, and it was lost. The Sages said she should give him its value in money.",
+   "quote": "his robe was lost, and the Sages said that she should give him its value in money",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "some-losses-owed-only-if-meant": [
+  {
+   "find": "unseen-spoiling-by-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:4",
+   "account": "One who makes another's pure food impure, mixes terumah into his produce, or makes a libation with his wine is exempt if inadvertent and liable if intentional. Priests who on purpose make another's sacrifice piggul are liable.",
+   "quote": "if he does so inadvertently, he is exempt, but if intentionally he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-recall-behind-the-carriers-back": [
+  {
+   "find": "no-cancelling-out-of-sight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:2",
+   "account": "Originally a husband would bring together a court wherever he was and annul the get. Rabban Gamaliel the Elder established that this should not be done, because of tikkun olam.",
+   "quote": "Originally, a husband would bring together a court wherever he was and annul the get.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-nobody-runs-swapped-for-one-the-opponent-picks": [
+  {
+   "find": "replace-the-step-nobody-will-do",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:3",
+   "account": "A widow collects her ketubah from orphans only by oath. When the court refrained from imposing the oath, Rabban Gamaliel the Elder established that she take any vow the orphans wanted, and collect. In the same place, witnesses signing a get and Hillel's prosbul are set down as made because of tikkun olam.",
+   "quote": "she could take any vow which the orphans wanted and collect her kethubah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "order-dies-with-the-sender-payment-does-not": [
+  {
+   "find": "order-dies-with-the-sender",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 1:6",
+   "account": "A man says to give this get to his wife or this writ to his slave, and dies: they do not give them. If he said to give a maneh to so-and-so and died, the money should be given.",
+   "quote": "[If he said], “Give a maneh to so-and-so” and died, the money should be given after his death.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "reason-given-for-leaving-closes-the-way-back": [
+  {
+   "find": "stated-ground-closes-the-way-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:7",
+   "account": "Divorce for ill-repute or for a vow bars remarriage. Rabbi Judah bars it for vows made before many; Rabbi Meir for vows that need a sage's inquiry; Rabbi Eliezer says they forbade one because of the other. Yet in Sidon a man vowed to divorce, did so, and the Sages let him remarry her because of tikkun olam.",
+   "quote": "If a man divorces his wife because of ill-repute, he cannot remarry her.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stated-ground-closes-the-way-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:8",
+   "account": "A man divorces his wife as an aylonit: Rabbi Judah says he may not take her back, the sages say he may. If she marries another, has children, and then claims her ketubah from the first, Rabbi Judah says she is told: your silence is better than your speaking.",
+   "quote": "Your silence is better than your speaking.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "flaw-that-few-know-of-is-let-stand": [
+  {
+   "find": "flaw-not-widely-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:5",
+   "account": "Rabbi Yohanan ben Gudgada testified that a stolen sin-offering, not known to many to be stolen, caused atonement because of the welfare of the altar.",
+   "quote": "a sin-offering that had been stolen, and this was not known to many, that it caused atonement because of the welfare of the altar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mix-up-raised-late-cannot-strip-the-next-holder": [
+  {
+   "find": "late-claim-cannot-undo-the-second",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 8:8",
+   "account": "A scribe gave the get to the wife and the receipt to the husband by mistake, and it surfaces later. The first view has her leave both husbands. Rabbi Eliezer: at once, it is not a get; after some time it is, for the first cannot void the right of the second.",
+   "quote": "it is not in the power of the first to render void the right of the second",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "release-with-one-hold-kept-is-no-release": [
+  {
+   "find": "release-with-one-hold-is-no-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:1",
+   "account": "'You are free to marry any man but so-and-so': Rabbi Eliezer permits her, the rabbis forbid. He should take it back and give it again saying 'any man'. If the restriction was written in it, it is invalid even if erased.",
+   "quote": "If he wrote [the restriction] in the get, even though he went back and erased it, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "release-with-one-hold-is-no-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 9:2",
+   "account": "'Any man but my father, your brother, a slave' and others to whom she could never be betrothed: valid. An exception for one who could betroth her, even in transgression, makes it invalid.",
+   "quote": "or anyone to whom she is incapable of being betrothed,” the get is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "alike-in-these-named-points": [
+  {
+   "find": "stricter-in-this-looser-in-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 1:4",
+   "account": "Divorce bills and writs freeing a slave are put side by side for likeness instead: a messenger is treated the same whether he takes them abroad or brings them in. The text calls it one of the ways the two are similar.",
+   "quote": "This is one of the ways in which bills of divorce are similar to writs of emancipation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "condition-that-names-a-cause": [
+  {
+   "find": "cause-through-a-partial-recovery",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 7:3",
+   "account": "A man gives a get 'from today if I die from this illness', gets up, goes about, falls sick and dies. They estimate the cause: if he died from the first illness the get is valid, otherwise not.",
+   "quote": "if he died from the first illness, the get is valid, but otherwise not",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-record-where-a-change-would-not-show": [
+  {
+   "find": "ink-chosen-by-need-to-erase",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:4",
+   "account": "Rabbi Judah ben Batera bars writing a get on an erased sheet or semi-finished parchment, for it can be faked. The sages accept such a get.",
+   "quote": "they do not write [a get] on a sheet from which writing has been erased nor on semi-finished parchment, for it can be faked",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "right-state-needed-only-at-the-last-steps": [
+  {
+   "find": "carrier-goes-with-the-message",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 2:4",
+   "account": "A get is not written on something attached to the ground. If it was, and was then detached, signed and given, it is valid. Rabbi Judah says it must be both written and signed when detached.",
+   "quote": "They do not write [a get] on something still attached to the ground.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "form-ready-with-the-deciding-fields-blank": [
+  {
+   "find": "made-for-this-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 3:2",
+   "account": "A scribe may prepare forms but must leave blank the names and the date, and in loans and sales the amount and property too, because of an enactment. Rabbi Judah disqualifies all such forms. Rabbi Elazar allows all but divorce bills, since the verse says 'he writes for her', which he takes as expressly for her.",
+   "quote": "must leave blank spaces for the name of the man and the name of the woman and the date",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-to-let-go-with-a-note-for-the-price": [
+  {
+   "find": "fair-split-leaves-him-stuck",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:4",
+   "account": "A man pledges his slave for a debt and then frees him. By the letter of the law the slave is not liable for anything. Because of tikkun olam the second master is forced to free him, and the slave writes a note for his price. Rabban Shimon ben Gamaliel says that the one who emancipates him writes it, not the slave.",
+   "quote": "But because of tikkun olam we force his [second] master to emancipate him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "back-from-outside-it-owes-again": [
+  {
+   "find": "children-of-the-one-who-sold-himself-2",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 4:9",
+   "account": "A man sells his field to a Gentile, and an Israelite buys it back. The purchaser must bring first fruits from it, because of tikkun olam.",
+   "quote": "the purchaser must bring first fruits from it, because of tikkun olam",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "signs-are-enough-for-small-dealings": [
+  {
+   "find": "three-trials-of-a-nod",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Gittin 5:7",
+   "account": "A deaf-mute may gesture and be gestured at, and so deal. Ben Betera says that he may use lip-motions if movable property is dealt in. What young children buy or sell in movable property is valid.",
+   "quote": "A deaf-mute can gesture and be gestured at",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Gittin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

@@ -1494,17 +1494,6 @@
    "checked": "opened"
   }
  ],
- "asked-are-you-the-one-sends-what-was-seen": [
-  {
-   "find": "asked-who-shows-what",
-   "work": "Luke",
-   "place": "Luke 7:18-23",
-   "account": "John sends two disciples to ask Jesus if he is the one who is coming or if they should look for another. In that hour he cures many. He tells them to report what they have seen and heard: the blind see, the lame walk, the dead are raised, the poor hear good news. He adds a blessing on whoever does not stumble over him.",
-   "quote": "Go and tell John the things which you have seen and heard: that the blind receive their sight, the lame walk, the lepers are cleansed,",
-   "source": "https://ebible.org/eng-web/LUK07.htm",
-   "checked": "opened"
-  }
- ],
  "no-new-proof-to-order": [
   {
    "find": "sign-asked-for-and-refused",
@@ -1883,6 +1872,17 @@
    "account": "The women go into the tomb, do not find the body and are perplexed. Two men in dazzling clothing ask why they seek the living among the dead. They say, \"He isn't here, but is risen,\" and tell them to remember what he said in Galilee. The women remember, go back and tell the eleven.",
    "quote": "Why do you seek the living among the dead?",
    "source": "https://ebible.org/eng-web/LUK24.htm",
+   "checked": "opened"
+  }
+ ],
+ "if-you-do-not-trust-me-look-at-the-work": [
+  {
+   "find": "asked-who-shows-what",
+   "work": "Luke",
+   "place": "Luke 7:18-23",
+   "account": "John sends two disciples to ask Jesus if he is the one who is coming or if they should look for another. In that hour he cures many. He tells them to report what they have seen and heard: the blind see, the lame walk, the dead are raised, the poor hear good news. He adds a blessing on whoever does not stumble over him.",
+   "quote": "Go and tell John the things which you have seen and heard: that the blind receive their sight, the lame walk, the lepers are cleansed,",
+   "source": "https://ebible.org/eng-web/LUK07.htm",
    "checked": "opened"
   }
  ],

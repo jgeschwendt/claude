@@ -229,8 +229,8 @@ claude plugin test plugins/subether</pre>
       <li class="fig-box"><span class="fig-when">⑦ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason</span></li>
     </ol>
     <figcaption>One session, event by event: the events subether acts on and what it does at each. A
-      failure inside one is a dim log line, never a stalled session, but for damage the
-      <a class="link" href="#hold">hold</a> finds.</figcaption>
+      failure inside one is a dim log line, never a stalled session, but for damage or silence the
+      <a class="link" href="#hold">hold</a> meets.</figcaption>
   </figure>
   <figure class="figure">
     <div class="chart" id="hook-graph"><noscript><p class="docs-note">The hook graph needs JavaScript; its data is <a class="link" href="data/hooks.json">docs/data/hooks.json</a>.</p></noscript></div>
@@ -493,7 +493,8 @@ claude plugin test plugins/subether</pre>
       errors and damage hold it still and the repo's unowned ones do not; with neither, a repo that does
       not read holds it once, to tell the person.</li>
     <li><strong>no answer there either</strong> — nociceptor not installed, or stalled: a second log
-      line, and the session stops.</li>
+      line, and held to tell the person that whether errors are open is not known, unless a Stop hook held
+      this turn before; once, until it has answered again.</li>
     <li><strong>waiting on a background agent</strong> — is a stop like any other, and held.</li>
     <li><strong>beside other Stop hooks</strong> — those of settings, and of mods loaded after this
       one, run first and their answer stands, a block of theirs ahead of this one; where one ends the

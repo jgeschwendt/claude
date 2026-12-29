@@ -8,7 +8,8 @@
     { "doc": "the open errors /clear or /exit was last refused over, as nociceptor listed them", "file": "hold.ts", "name": "refused", "resetBy": "/clear · /resume · /branch" },
     { "doc": "the gauge's token trend for its ETA, the newest 40", "file": "gauge.tsx", "name": "samples", "resetBy": "/clear · /resume · /branch" },
     { "doc": "planned · chunk 8: the sandman shift the band shows; no atom yet", "file": null, "name": "shift", "resetBy": "/clear · /resume · /branch" },
-    { "doc": "the pane's rows pressed away from their default, by key; the newest recall open, the rest shut", "file": "pane.tsx", "name": "toggled", "resetBy": "/clear · /resume · /branch" }
+    { "doc": "the pane's rows pressed away from their default, by key; the newest recall open, the rest shut", "file": "pane.tsx", "name": "toggled", "resetBy": "/clear · /resume · /branch" },
+    { "doc": "whether the session was held over a nociceptor that has not answered since", "file": "hold.ts", "name": "unheard", "resetBy": "/clear · /resume · /branch" }
   ],
   "events": [
     { "doc": "a subagent is about to spawn", "kind": "agent", "name": "agent.spawn" },
@@ -30,10 +31,10 @@
       "reads": [], "status": "live", "writes": []
     },
     {
-      "catch": "pass", "chunk": 11, "does": "hold the session while nociceptor open says it has an error open, once on damage",
+      "catch": "pass", "chunk": 11, "does": "hold the session while nociceptor open says it has an error open, once on damage or no answer",
       "effects": [{ "kind": "process", "target": "nociceptor open" }, { "kind": "reply", "target": "stop block" }, { "kind": "ui", "target": "log line" }],
       "event": "classic.Stop", "file": "hold.ts", "fn": "hold", "id": "hold.hold", "matcher": null,
-      "reads": [], "status": "live", "writes": ["refused"]
+      "reads": ["unheard"], "status": "live", "writes": ["refused", "unheard"]
     },
     {
       "catch": "pass", "chunk": 11, "does": "refuse the person's /clear or /exit once over the same listing of open errors, but not an /exit that only detaches from a --bg session",

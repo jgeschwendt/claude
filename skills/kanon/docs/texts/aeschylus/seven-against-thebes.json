@@ -1,0 +1,934 @@
+{
+ "last-pair-is-not-chosen": [
+  {
+   "find": "last-pair-is-not-chosen",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "lines 282-286 (himself as seventh) and 375-676 (the seven gates)",
+   "account": "Eteocles sets out to post six men and himself as the seventh. A scout names one attacker at a time and he answers each with the best man for that gate. When the seventh attacker proves to be his own brother, he is the only one left to send.",
+   "quote": "Brother with brother matched, and foe with foe,",
+   "source": "http://classics.mit.edu/Aeschylus/seventhebes.pl.txt",
+   "scholar": "Whether the posts are fixed before the scene or chosen in it is disputed; the point holds only if they are chosen in it",
+   "checked": "opened"
+  }
+ ],
+ "shape-the-plan-to-the-opponent": [
+  {
+   "find": "lots-outside-choice-inside",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 55-58",
+   "account": "The Scout left the enemy commanders casting lots for the gates. From this he draws his advice: choose the bravest men of the city and station them quickly at the gates.",
+   "quote": "for I left them casting lots to decide how each commander, his post assigned by chance, would lead his regiment against the gates. Therefore, choose the bravest men of the city",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "lots-outside-choice-inside",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 375-416",
+   "account": "The Scout reports that each man has been posted by lot, and that Tydeus is at the Proetid gates. He asks whom Eteocles will send. Eteocles chooses Melanippus, slow to disgrace and a hater of proud speech, though he says that Ares will decide the outcome with a throw of the dice.",
+   "quote": "It is with certain knowledge that I will give my account of the enemy’s actions, how each man according to lot has been posted at the gates.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "lots-outside-choice-inside",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 457-480",
+   "account": "The third lot leapt from the upturned helmet for Eteoclus, at the Neistan gates. The Scout asks for a dependable opponent. Eteocles says he would send Megareus, and then that he has already been sent, his only boast in his hands.",
+   "quote": "The third lot leaped out of the upturned bronze helmet for Eteoclus,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "scholar": "Whether the defenders were chosen before or during the report is a known question about this scene (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "owner-says-it-seems": [
+  {
+   "find": "watcher-reports-ruler-decides",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 36-68",
+   "account": "Eteocles has sent scouts and trusts that with their report he will not be tricked. The Scout says that he is himself an eyewitness and left the enemy casting lots. He urges Eteocles to post the bravest men at the gates, promises to go on keeping watch, and leaves.",
+   "quote": "I have returned with a sure report of the army outside the walls; I myself am an eyewitness of their actions.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "watcher-reports-ruler-decides",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 631-652",
+   "account": "The Scout has described the last of the seven, who is the king's own brother. He names no candidate. He says that no fault will be found in his report, and that Eteocles himself must determine the course for the city. Then he goes.",
+   "quote": "Know that you will find no fault with me in the substance of my report, but you yourself determine on what course to pilot the city.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "strict-form-broken-only-where-it-differs": [
+  {
+   "find": "same-three-steps-until-the-seventh-breaks-them",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 375-421",
+   "account": "The first round sets the form. The Scout describes Tydeus, his place and his shield, and asks whom the king will send. Eteocles answers the shield, names Melanippus and sends him off. The chorus prays for the champion and shudders at the deaths to come.",
+   "quote": "Whom will you send against him? Who will be capable of standing as our champion at the Proetid gate when its bars are loosened?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "same-three-steps-until-the-seventh-breaks-them",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 631-719",
+   "account": "At the seventh gate the Scout leaves the choice to the king and goes. The king names himself. The chorus does not pray for this champion as it did for the others: it begs him not to go. He goes, and the form is not taken up again.",
+   "quote": "Do not yourself take the road to the seventh gate!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "anger-passes-and-the-ruin-stays": [
+  {
+   "find": "wait-because-the-pressure-may-pass",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 698-711",
+   "account": "The chorus asks whether the Erinys will not leave the house when the gods receive sacrifice from his hands. Death stands close only at this moment; the spirit may change even after a long time and come on a gentler wind. Eteocles says that the gods have already banished them, and that his father's curses made it seethe. He does not wait.",
+   "quote": "It is only at this moment that death stands close by you, for the divine spirit may change its purpose even after a long time and come on a gentler wind. But now it still seethes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "protectors-reminded-of-their-own-stake",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 69-77",
+   "account": "When the Scout has gone Eteocles prays to Zeus, Earth, the city's gods and his father's Curse not to destroy the city. He says that what he asks is in their common interest, since a State that prospers honours its gods.",
+   "quote": "Be our protection! I am certain that what I ask is in our common interest; for a State that prospers pays honors to its gods.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "protectors-reminded-of-their-own-stake",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 174-180",
+   "account": "The chorus asks the gods to go round the city and deliver it. They are to consider the people's offerings and remember the city's worship, rich in sacrifice.",
+   "quote": "encompass the city to deliver it from ruin and show that you love it. Consider the people’s offerings, and as you consider, help us.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "protectors-reminded-of-their-own-stake",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 271-281",
+   "account": "Eteocles makes a vow to the gods of plain, meeting-place and springs. If the city is saved, the citizens will sacrifice sheep and bulls and set up trophies, and he will crown the temples with the enemy's garments.",
+   "quote": "the citizens shall redden the gods’ altars with the blood of sheep and sacrifice bulls to the gods—this is my vow—and offer trophies,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "protectors-reminded-of-their-own-stake",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 304-320",
+   "account": "The chorus asks the gods what more fertile plain they will find if they give up this one, with the water of Dirce. They should bring panic on the men outside and so remain in possession of their home and throne.",
+   "quote": "What more fertile plain will you find in place of ours,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "taken-whole": [
+  {
+   "find": "claimed-backing-tested-against-the-record",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 580-586",
+   "account": "The Scout reports what the seer Amphiaraus, on the attackers' own side, says to Polynices. Will it please the gods, and be fine to tell, that he sacked his own city with a foreign army? What justice is it to drain dry the font of one's existence, and how will a fatherland taken by the spear be won to his cause? No answer is reported, and the seer says: let us fight.",
+   "quote": "What justice is it to drain dry the font of your existence?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-by-what-follows-for-others": [
+  {
+   "find": "the-calmed-now-calm-the-commander",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 677-719",
+   "account": "The chorus begs Eteocles not to face his brother. It is enough that Cadmeans meet Argives; kindred blood is a stain that never grows old. He will not be called a coward; the spirit may change with time; even a cowardly victory is honoured. He answers with honour, the curse and the gods, says that words will not blunt him, and goes to his death.",
+   "quote": "Obey us women, although you do not like to.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "early-signal-with-hope-and-fear": [
+  {
+   "find": "read-the-coming-news-from-its-signs",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 78-86",
+   "account": "No one has told the chorus that the army is moving. They see the dust whirling in the air and call it a message without speech, yet clear and true. Then they hear the hooves.",
+   "quote": "—look!—the mounted throng floods swiftly ahead. The dust whirling in the air tells me this is so—its message is speechless, yet clear and true.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "read-the-coming-news-from-its-signs",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 369-374",
+   "account": "The leader of one half of the chorus sees the scout and believes that he brings fresh news, because his legs carry him so fast. The leader of the other half sees the king come at the right moment, his stride uneven with haste too.",
+   "quote": "is bringing some fresh news of the army to us, my friends, since the joints of his legs are hastily speeding as they carry him on his mission.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "outside-word-before-the-grave-act": [
+  {
+   "find": "seer-holds-back-the-attack",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 375-394",
+   "account": "Tydeus storms opposite the Proetid gates, but the seer will not let him ford the Ismenus because the sacrifices are not favourable. He taunts the seer with cringing before death and battle. He shouts by the river like a charger waiting for the trumpet.",
+   "quote": "but the seer will not allow him to ford the Ismenus because the omens from the sacrifices are not favorable.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "laments-in-turn-with-answer": [
+  {
+   "find": "the-mourners-have-an-order",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 861-870, 957-1010",
+   "account": "The bodies are carried in, and the chorus sees Antigone and Ismene coming to sing the dirge over their brothers. It says that it is right for the chorus, before they sing, to cry out the hymn of the Erinys and the victory song of Hades. It does so; then the sisters answer each other over the two biers, and the chorus only puts in a refrain.",
+   "quote": "But it is right for us, before their singing, to cry out the awful hymn of the Erinys and thereafter",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "penalty-that-goes-on-after-the-end": [
+  {
+   "find": "two-burials-by-decree",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 1011-1031",
+   "account": "A herald announces the council's decrees. Eteocles is to be buried in the city's soil because he died for it. Polyneices is to be cast out for the dogs because he brought a foreign army: no mound, no laments, no procession. The herald says that he speaks as he was commanded.",
+   "quote": "is to be cast out of the city unburied to be torn by dogs, since he would have been the destroyer of the land of the Cadmeans,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "win-or-not-come-back-said-beforehand": [
+  {
+   "find": "two-ends-named-beforehand",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 42-53",
+   "account": "The Scout saw seven commanders touch the blood of a bull slaughtered over a black shield and swear by Ares, Enyo and Rout. They will either level the city or smear its soil with their blood. They placed keepsakes for their parents on Adrastus's chariot, weeping but without wailing.",
+   "quote": "by Ares, by Enyo, and by Rout who delights in blood, that either they will level the city and sack the Cadmeans’ town by force, or will in death smear this soil with their blood.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "two-ends-named-beforehand",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 472-480",
+   "account": "Eteocles says that Megareus, sent to the third gate, will not withdraw. Either he will die and pay the earth in full for his nurture, or he will take two men, the attacker and the man on his shield, with the city shown on it, and adorn his father's house with the spoils.",
+   "quote": "but either he will die and pay the earth the full price of his nurture, or will capture two men and the city on the shield, and then adorn his father’s house with the spoils.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "two-ends-named-beforehand",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 631-641",
+   "account": "The Scout reports the prayer of Polynices. He wants to be proclaimed king, then to meet Eteocles and die at his side after killing him, or, if Eteocles lives, to repay him with exile as he was exiled. In the end both die, each by the other.",
+   "quote": "he may then meet you in combat, and once he kills you, that he may perish at your side, or, if you survive, make you pay with banishment in the same way as you dishonored him with exile.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "claim-of-credit-is-an-admission": [
+  {
+   "find": "the-boast-is-testimony",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 422-446",
+   "account": "The Scout reports that Capaneus will destroy the city with or without god's will, and has the words I will burn the city on his shield. Eteocles calls this gain upon gain, because the tongue is an unerring accuser of wicked thoughts. He trusts that the thunderbolt will come justly.",
+   "quote": "Here too gain follows with interest from gain. The tongue proves in the end to be an unerring accuser of men’s wicked thoughts.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "walls-built-while-nobody-attacks": [
+  {
+   "find": "post-the-guards-before-the-urgent-news",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 282-286",
+   "account": "Having calmed the women, Eteocles says that he will go and station six men, with himself as the seventh, at the seven exits in the wall. He means to do it before speedy messengers or swift-rushing reports arrive and inflame them with urgent need. He leaves; when he comes back, the scout arrives at the same time. In the scene that follows he names a man for each gate in answer to the scout's report on it.",
+   "quote": "at the seven exits in the wall, even before speedy messengers or swift-rushing reports arrive and inflame us with urgent need.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-held-then-what-broke": [
+  {
+   "find": "good-news-first-then-the-seventh-gate",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 792-821",
+   "account": "The messenger tells the women to take heart: the city has escaped slavery, and all is well at six of the gates. Then he comes to the seventh. The city is saved, but the kings; the sons of Oedipus; struck down; the chorus breaks in at each step, until he says that they died by their own hands. He names it cause for both joy and tears.",
+   "quote": "The walls hold, and we have fortified the gates with champions fully capable in single-handed combat. For the most part all is well, at six of the gates.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "load-over-board-to-save-the-ship": [
+  {
+   "find": "throw-the-surplus-overboard",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 766-771",
+   "account": "The chorus is singing of old curses that come true. They add a likeness: when the fortune of seafaring merchants has grown too great, it must be thrown overboard. They then turn to Oedipus, whom all once admired. Nobody in the play does this.",
+   "quote": "it must be thrown overboard.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "his-own-plan-told-to-its-end-in-his-words": [
+  {
+   "find": "the-boast-is-testimony",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 548-553",
+   "account": "The Scout has reported the oath of Parthenopaeus and prayed that it may not be fulfilled. Eteocles wishes that the boasters would get from the gods what they wish for, given their unholy boasts; then they would perish utterly.",
+   "quote": "If only they would get from the gods what they wish for, because of those unholy boasts of theirs, then surely they would perish in utter ruin and misery.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "keeps-their-picture-and-changes-who-is-what": [
+  {
+   "find": "the-emblem-read-back-on-its-bearer",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 387-406",
+   "account": "Tydeus carries a shield with a night sky, stars and a full moon. Eteocles says that ornaments do not wound. He then reads the night: if it falls on this man's eyes in death, the sign will be rightly named, and he will have prophesied against himself.",
+   "quote": "would prove rightly and justly named; and it is against himself that he will have prophesied this outrageous violence.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-emblem-read-back-on-its-bearer",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 465-480",
+   "account": "The shield of Eteoclus shows an armed man climbing a ladder to an enemy tower. Eteocles counts what is on the shield as loot: Megareus will either die or take two men and the city on the shield.",
+   "quote": "His shield is decorated in great style: an armored man climbs a ladder’s rungs to mount an enemy tower that he wants to destroy.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refuses-to-the-face-of-the-one-who-orders": [
+  {
+   "find": "refusal-announced-to-the-herald",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 1032-1058",
+   "account": "Antigone tells the herald that she will bury her brother even if no one helps, and that she is not ashamed to defy the rulers, because of the womb they share. They forbid each other in turn. She says that her brother gave evil for evil; he says that the act was against all the citizens. She calls discord the last of the gods to close an argument, and tells him to stop. He goes, still forbidding it.",
+   "quote": "I at least will say something to the rulers of the Cadmeans: even if no one else is willing to share in burying him, I will bury him alone and risk the peril",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "last-ones-pay-for-the-whole-measure": [
+  {
+   "find": "old-wrong-comes-due-in-the-third-generation",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 742-771",
+   "account": "The chorus tells that Apollo said three times that Laius would save his city if he died without offspring. Overcome by longing, he fathered Oedipus, who killed him and had children by his own mother. The wrong remains into the third generation. A curse once in being, they say, does not pass away.",
+   "quote": "Indeed I speak of the ancient transgression, now swift in its retribution. It remains even into the third generation,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "old-wrong-comes-due-in-the-third-generation",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 785-804",
+   "account": "Oedipus, having blinded himself, cursed his sons: one day, iron in hand, they would divide his property. The messenger then reports that at the seventh gate Apollo has accomplished the old follies of Laius upon the children of Oedipus.",
+   "quote": "But lord Apollo, the reverend leader of the seventh, took for himself the seventh gate, accomplishing upon the children of Oedipus the ancient follies of Laius.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "old-wrong-comes-due-in-the-third-generation",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 840-844",
+   "account": "Having heard of the deaths, the chorus says that the father's curse has done its work. Laius's plans, made in disobedience, have kept their force. They are still anxious for the city.",
+   "quote": "The curseful utterance of their father has done its work and not fallen short. Laius’ plans, made in disobedience, have kept their force.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "joy-counted-over-the-saved-only": [
+  {
+   "find": "good-news-first-then-the-seventh-gate",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 822-832",
+   "account": "The messenger has gone. The chorus does not know which half to answer: should it shout in triumph for the safety of the city or lament the leaders? It laments.",
+   "quote": "should I rejoice and shout in triumph for the unharmed safety of the city, or should I lament our leaders in war,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stops-only-when-nothing-is-left": [
+  {
+   "find": "it-stops-when-both-sides-are-down",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 933-940",
+   "account": "Over the bodies the chorus says that the brothers were destroyed in the ending of their strife. Their hatred has ceased, their life is mingled in the earth, and their blood is now one. What resolved the strife, they say, was ruthless iron.",
+   "quote": "Their hatred has ceased. Their life has been mingled in the blood-soaked earth. Now truly their blood is one.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "it-stops-when-both-sides-are-down",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 951-956",
+   "account": "The chorus says that the Curses have raised their cry over the family they have put to flight. A trophy to Ruin stands at the gate where the brothers struck each other. There the divine power, having conquered them both, stayed its hand.",
+   "quote": "where they struck each other and where, having conquered them both, the divine power stayed its hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "last-one-asks-that-it-stop-with-him": [
+  {
+   "find": "ask-the-curse-to-spare-the-rest",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 69-77",
+   "account": "After the first report Eteocles prays to Zeus, Earth, the gods of the city, and the Curse, which he calls the agent of his father's vengeance. He asks them not to destroy the city with its hearths and homes. He asks nothing for himself.",
+   "quote": "and Curse, potent agent of my father’s vengeance, do not destroy my city, ripping it up from its foundations, captive of the enemy,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-the-curse-to-spare-the-rest",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 758-765, 792-821",
+   "account": "When Eteocles has gone to his brother's gate, the chorus fears that the city will be overthrown along with its kings. The messenger reports otherwise: the city has escaped, all is well at six gates, and the two brothers have killed each other as their father cursed them to. The harm stops at the family.",
+   "quote": "The city is saved, but through their mutual murder the earth has drunk the blood of the two kings born of the same seed.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "scholar": "That the curse keeps to the family because Eteocles asked is a reader's inference; the messenger does not say it.",
+   "checked": "opened"
+  }
+ ],
+ "called-by-the-names-that-fit-the-need": [
+  {
+   "find": "each-protector-called-by-his-own-office",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 109-165",
+   "account": "The chorus calls on all the gods, then on each. Pallas, who delights in battle, is to save the city, Poseidon to use his fish-spear, Ares to guard the city named for Cadmus, Cypris to defend her own blood. Apollo, lord of the Wolf, is to be a wolf to the enemy, and Artemis to ready her bow.",
+   "quote": "And you, Apollo, lord of the Wolf, be a wolf to the enemy force and give them groan for groan!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "harm-told-in-paired-lines": [
+  {
+   "find": "mourned-line-for-line-side-by-side",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 957-1010",
+   "account": "Antigone stands by Polynices, Ismene by Eteocles. You were struck as you struck, says one; you died as you killed, says the other. The chorus twice puts in the same refrain to Fate and the Erinys. They speak of pity for both and of delusion, and ask where to bury them: beside their father. Then the herald enters.",
+   "quote": "You were struck as you struck.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-attacker-met-by-his-opposite": [
+  {
+   "find": "each-attacker-gets-his-opposite",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 437-451",
+   "account": "Against Capaneus, who says that not even Zeus will stop him, Eteocles posts Polyphontes, a man of fiery spirit and a dependable sentinel who has the good will of Artemis. He trusts that the thunderbolt will come to Capaneus.",
+   "quote": "And against him, even though he is a big talker, a man of fiery spirit, mighty Polyphontes, is stationed, a dependable sentinel",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "each-attacker-gets-his-opposite",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 501-520",
+   "account": "Hippomedon has Typhon breathing fire on his shield. Eteocles sends Hyperbius, whose shield bears Zeus with his bolt, and says that Hermes has matched them well. No one has yet seen Zeus conquered, and it is likely that the men will fare as their gods do.",
+   "quote": "and the gods on their shields also meet as enemies. The one has fire-breathing Typhon, while father Zeus stands upright on Hyperbius’ shield, his lightening bolt aflame in his hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "each-attacker-gets-his-opposite",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 550-562",
+   "account": "Against Parthenopaeus, who swears to sack the city in spite of Zeus, Eteocles sends Actor. He is a man who does not boast but knows the thing to do. He will not let words without deeds past his gate.",
+   "quote": "There is a man for this one, too, whom you name an Arcadian, a man who does not boast, but who knows the thing to do—",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "crisis-work-split-by-the-door": [
+  {
+   "find": "roles-fixed-by-inside-and-outside",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 200-202, 230-232",
+   "account": "Eteocles tells the women that business outside the house is for the man, that no woman is to make decrees in it, and that they should keep inside and do no harm. When they speak of the gods' power he divides that too: the men offer the victims when they test the enemy, the women are to be silent and stay in the house. They answer that they came in fear.",
+   "quote": "It is for the man to take care of business outside the house; let no woman make decrees in those matters.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "failure-will-carry-one-name": [
+  {
+   "find": "success-is-shared-failure-has-one-name",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 1-9",
+   "account": "Eteocles tells the citizens that he who steers the State must speak to the point. If they succeed, the responsibility is heaven's. If disaster comes, his would be the one name shouted through the city in uproar and lament. He prays to Zeus the Defender to prevent it.",
+   "quote": "but if—may it not happen—disaster is our lot, Eteocles would be the one name shouted many times throughout the city in the citizens’ resounding uproars and laments.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "every-group-named-with-what-it-has-received": [
+  {
+   "find": "called-up-by-what-they-owe",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 10-35",
+   "account": "Eteocles calls on those not yet in their prime, those past it and those in it. They owe help to the altars, their children and Mother Earth, who raised them to bear the shield. He then gives the seer's word that the greatest attack is planned, and sends them to the battlements, the towers and the gates.",
+   "quote": "Hurry each of you to the battlements and the gates of our towered walls! Rush with all your armor!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "other-words-for-the-frightened": [
+  {
+   "find": "give-fear-other-words-to-say",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 181-263",
+   "account": "Eteocles tells the women that their shrieks have rattled the citizens and strengthen the enemy, and threatens death for disobedience. They answer with what they hear and with trust in the gods. He commands and curses, and they go on praying. Then he asks for a small service, that they be silent and not terrify their own men, and the chorus says: I am silent.",
+   "quote": "So now your cries as you rushed here and there in panicked flight have rattled the citizens into dispirited cowardice.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "give-fear-other-words-to-say",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 264-300",
+   "account": "He accepts, and gives them something to do: leave the images, pray that the gods fight on their side, and after his vow raise the victory cry that gives courage to friends. When he has gone, the chorus says that it heeds him but its heart finds no repose. It goes back to picturing the siege.",
+   "quote": "And in addition, keep your distance from the gods’ images and make a stronger prayer, that the gods fight on our side.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-emergency-penalty-with-no-end": [
+  {
+   "find": "one-penalty-for-all-who-disobey",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 196-202",
+   "account": "Angry at the women's cries, Eteocles says that anyone who fails to obey him, man or woman or something in between, will be sentenced to death by stoning at the people's hands. He orders the women to stay inside. The dispute goes on, and nobody is stoned.",
+   "quote": "Now if anyone fails to obey my authority—whether man or woman or something in between—a sentence of death will be decreed for him",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "may-hear-it-but-not-call-it-out": [
+  {
+   "find": "hear-the-bad-news-but-do-not-carry-it",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 242-263",
+   "account": "Eteocles tells the women that if they hear of men dying or wounded they must not seize on it with loud wailing. They hear horses; he says to hear them, but not too clearly. He asks them to say none of this in the city, and they go on calling to the gods. At last he asks for silence as a small service, and they say that they are silent.",
+   "quote": "Won’t you be silent, and speak none of this throughout the city?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-open-thing-gets-its-keeper-before-the-risk": [
+  {
+   "find": "keepsakes-sent-home-before-the-fight",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 42-53",
+   "account": "The Scout reports that the seven commanders swore to level the city or die. Then they placed remembrances of themselves for their parents at home on the chariot of Adrastus. They shed tears while doing it, but no wailing escaped them.",
+   "quote": "And on Adrastus’ chariot they were placing remembrances of themselves",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "scholar": "That the chariot of Adrastus was chosen because he would return is not in this text.",
+   "checked": "opened"
+  }
+ ],
+ "the-one-who-displays-nothing": [
+  {
+   "find": "the-shield-with-no-sign",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 590-596",
+   "account": "The Scout describes Amphiaraus at the sixth gate, calm, with an all-bronze shield and no symbol on it. He explains that the man wishes to be the bravest and not to appear so. He advises sending wise and brave opponents, since one who reveres the gods is to be feared.",
+   "quote": "No symbol was fixed to his shield’s circle. For he does not wish to appear the bravest, but to be the bravest,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-loss-told-through-by-those-it-would-hit": [
+  {
+   "find": "the-loss-told-through-before-it-comes",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 321-368",
+   "account": "The chorus sings of a captured city: women dragged off by the hair, girls taken before their marriage rites, smoke, killing, infants, plunder, the fruits of the earth spilled on the ground, slavery and the bed of the victor. They say that the dead will do better than the captives. None of it happens to Thebes in this play.",
+   "quote": "I declare that the dead will do better than the captives; for when a city is subdued—ah, ah!—many and miserable are its sufferings.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-read-back-as-proof": [
+  {
+   "find": "a-name-taken-as-a-verdict",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 568-582",
+   "account": "The Scout reports that the seer Amphiaraus called on Polynices by name and dwelt twice on the latter part of it. The reproach for attacking his own city follows. The Scout does not explain the name.",
+   "quote": "and called him by name, dwelling twice upon its latter part.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "scholar": "The latter part of the name is taken as strife. This passage does not say so; the chorus at 829-832 does, with 'men of much strife'.",
+   "checked": "opened"
+  },
+  {
+   "find": "a-name-taken-as-a-verdict",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 829-832",
+   "account": "The messenger has reported both brothers dead. The chorus says that they have perished in exact accordance with their name, as men of much strife. It gives their impious intent as the cause beside the name.",
+   "quote": "Indeed, in exact accordance with their name and as men of much strife, they have perished through their impious intent.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "own-forewarning-first-told-at-the-last-step": [
+  {
+   "find": "forewarning-first-mentioned-at-the-last-step",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 705-719",
+   "account": "The chorus asks Eteocles to wait, since the spirit that now seethes may change. He says that the curses of Oedipus made it seethe, and that the phantoms in his sleep, which foretold the division of their father's wealth, were too true. They ask him not to go to the seventh gate. He goes.",
+   "quote": "Too true were the phantoms in my sleeping visions, predicting the division of our father’s wealth!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "claimed-principle-looked-for-at-each-stage": [
+  {
+   "find": "claimed-backing-tested-against-the-record",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 642-673",
+   "account": "Polynices's shield says that Justice will bring him home. Eteocles goes through birth, childhood, early manhood and first beard, and says that at no point did Justice acknowledge him. He does not think that she now helps destroy his fatherland. On this ground he goes to fight him himself.",
+   "quote": "nor in childhood, nor at any point in his early manhood, nor when the beard first thickened on his cheek, did Justice acknowledge him and consider him worthy.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-emblem-read-back-on-its-bearer",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 642-671",
+   "account": "Polynices's shield shows Justice leading a man in arms, with letters saying she will bring him back to his city. Eteocles says they will soon know what the golden letters accomplish. He denies that Justice stands by such a man, for then she would be false to her name. Both men die.",
+   "quote": "whether the babbling letters shaped in gold on his shield, together with his mind’s wanderings, will bring him back.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "next-ruling-already-expected": [
+  {
+   "find": "todays-ruling-is-not-the-last-one",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 1072-1080",
+   "account": "The herald has forbidden the burial of Polynices and gone. One half of the chorus says that it will go and bury him with Antigone, whether the city acts against the mourners or not. Its reasons are that the grief is shared by all their race, and that the city approves different things as just at different times. The other half goes with Eteocles, as the city and justice approve.",
+   "quote": "For this grief is shared by all our race, and the city approves as just different things at different times.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "force-divides-it-into-equal-graves": [
+  {
+   "find": "iron-divides-the-inheritance",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 727-733",
+   "account": "While Eteocles goes to the gate, the chorus sings that a stranger from Scythia divides the inheritance: savage-hearted iron. It gives the brothers as much land as they can occupy in death, when they have lost the wide plains.",
+   "quote": "savage-hearted iron that apportions land for them to dwell in, as much as they can occupy in death when they have lost their share in these wide plains.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "iron-divides-the-inheritance",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 812-819",
+   "account": "The messenger confirms it. The two generals have divided all their property with hammered Scythian steel. They will possess only the land they take in burial, as their father's curses said.",
+   "quote": "They will possess only that land they take in burial, swept away as they were in accordance with their father’s curses.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "iron-divides-the-inheritance",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 902-914",
+   "account": "Over the bodies the chorus says that in their haste to anger the brothers divided their property so that each has an equal share. Those who loved them do not find the reconciler blameless. What awaits them is a share in their father's tomb.",
+   "quote": "In their haste to anger they apportioned their property so that each has an equal share.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "iron-divides-the-inheritance",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 933-944",
+   "account": "The chorus says that the hatred has ceased and their blood is now one, mingled in the earth. What settled the strife was ruthless: iron out of the fire, and Ares, the cruel divider.",
+   "quote": "Ruthless is that which resolved their strife, the stranger from across the sea, sharpened iron rushed from the fire.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "full-force-after-a-recorded-objection": [
+  {
+   "find": "condemns-the-cause-and-still-fights-in-it",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 568-589",
+   "account": "The seer Amphiaraus, at the sixth gate, calls Tydeus the teacher of evils and the bad counsellor of Adrastus. He asks Polynices what justice there is in sacking his own city with a foreign army. He foretells that he will himself be buried in this enemy soil, and says: let us fight.",
+   "quote": "As for me, I will enrich this earth, a seer interred beneath enemy soil. Let us fight! I anticipate no dishonorable death.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-half-does-its-own-duty": [
+  {
+   "find": "the-company-divides-and-both-are-escorted",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 1059-1084",
+   "account": "The chorus is torn between weeping for Polynices and fear of the citizens. One half says: let the city act or not, we will bury him with her, for the city approves different things as just at different times. The other half goes with Eteocles, as city and justice approve, because he saved the city. All leave, and the play ends there.",
+   "quote": "bury him with her, following the funeral procession. For this grief is shared by all our race, and the city approves as just different things at different times.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "place-they-run-to-when-all-fails": [
+  {
+   "find": "hold-to-the-statues",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 93-110",
+   "account": "Hearing the army come, the chorus asks which god will rescue them and whether to fall at the feet of the statues. They decide that the time has come to hold fast to them, and speak of robes and wreaths to go with their prayers.",
+   "quote": "of our ancestral gods’ statues? Ah, blessed gods, firmly enthroned, the time has come to hold fast to your statues.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hold-to-the-statues",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 208-222",
+   "account": "Eteocles asks whether a helmsman ever found safety by running from stern to prow. The chorus answers that it came to the ancient statues trusting in the gods, when the stones thundered on the gates. He says to pray that the rampart holds, since the gods are said to leave a captured city. They hope never to live to see it. Later, at 265, he tells them to keep their distance from the images.",
+   "quote": "Pray that the rampart withstand the enemy spear. Yes, the outcome is in the gods’ hands—but then, it is said that the gods of a captured city abandon it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "act-that-uses-up-its-own-repairers": [
+  {
+   "find": "blood-that-can-be-cleansed-and-blood-that-cannot",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 679-682",
+   "account": "Pleading with Eteocles, the chorus separates two kinds of blood. That of Cadmeans and Argives can be expiated. When men of the same blood kill each other, the pollution never grows old.",
+   "quote": "are advancing to close combat with Argives. That bloodshed can be expiated. But when men of the same blood kill each other as you desire, the pollution from this act never grows old.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blood-that-can-be-cleansed-and-blood-that-cannot",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 734-741",
+   "account": "After Eteocles has gone, the chorus asks what happens when each has killed the other and the dust has drunk their blood. Who could offer the sacrifice, who could cleanse them? The song gives no answer.",
+   "quote": "the other in mutual slaughter, and the earth’s dust has swallowed the black streams of their blood, who could offer sacrifice that might make purification?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "blow-does-not-sort-the-members": [
+  {
+   "find": "good-man-goes-down-with-the-crew",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 597-625",
+   "account": "Eteocles pities the omen that joins a just man with the irreverent. He gives two cases: a pious man on a ship with criminals, and an upright man in a city that hates strangers; both perish with the rest. So, if Zeus wills it, will the seer be dragged down. He expects that the seer will not even charge, but posts Lasthenes against him all the same. The play does not report the seer's end.",
+   "quote": "For it may be that a pious man, embarked shipboard with sailors hot for some crime, perishes along with the sort of men hated by the gods;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hated-sign-draws-the-blows-on-its-bearer": [
+  {
+   "find": "an-emblem-that-draws-fire",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 537-562",
+   "account": "Parthenopaeus bears the Sphinx, the city's shame, bolted on his shield, with one Cadmean held under her. The Scout says that because of this the missiles will be hurled chiefly at 'this man'. Eteocles says that the beast will blame the man who carries her, when she has been beaten hard under the walls.",
+   "quote": "She carries under her a single Cadmean, so that against this man chiefly our missiles will be hurled.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "scholar": "'This man' can be read as the bearer or as the Cadmean pictured under the Sphinx; the second reading makes the defenders strike at their own man's image.",
+   "checked": "opened"
+  }
+ ],
+ "joins-in-the-taking-to-have-more-than-the-other": [
+  {
+   "find": "looters-partner-and-none-wants-equal-shares",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 351-356",
+   "account": "In the chorus's picture of the sacked city, plunderer meets plunderer. The empty-handed calls to the empty-handed because he wants a partner. Each is greedy for a share neither less nor equal. The song says that what follows from this can be imagined.",
+   "quote": "each greedy for neither less nor equal share. Reason exists for imagining what will come after this.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "protectors-stay-only-while-it-stands": [
+  {
+   "find": "protectors-leave-a-place-that-falls",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 211-222",
+   "account": "The chorus says that it ran to the statues to ask the gods to spread their protection over the city. Eteocles tells it to pray that the rampart withstands the spear, for it is said that the gods of a captured city abandon it. The chorus prays that this gathering of gods never leaves while it lives.",
+   "quote": "Yes, the outcome is in the gods’ hands—but then, it is said that the gods of a captured city abandon it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-name-says-gentle-and-he-is-not": [
+  {
+   "find": "a-name-taken-as-a-verdict",
+   "work": "Seven Against Thebes",
+   "author": "Aeschylus",
+   "date": "467 BC",
+   "place": "Seven Against Thebes 533-537",
+   "account": "Describing Parthenopaeus, the Scout says that he comes on with a savage heart and a terrifying look, not at all like the maidens he is named for. Here the name is reported as wrong.",
+   "quote": "But now he makes his advance with a savage heart and a terrifying look, not at all like the maidens he’s named for.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg004/tlg0085.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

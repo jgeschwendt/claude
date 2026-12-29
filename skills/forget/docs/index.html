@@ -46,7 +46,7 @@
       <li class="fig-box"><span class="fig-when">③ close</span><code>--child</code><span class="fig-does">a detached child removes the background job, or interrupts the CLI</span><span class="fig-leaves">the CLI exits</span></li>
       <li class="fig-box"><span class="fig-when">④ wait</span><code>60 s</code><span class="fig-does">checks every 300 ms that the CLI is gone</span><span class="fig-leaves">still up: a notification</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">⑤ forget again</span><code>sandman forget</code><span class="fig-does">the exit wrote the transcript back, so it is erased once nothing can write it</span><span class="fig-leaves">no transcript</span></li>
-      <li class="fig-box"><span class="fig-when">⑥ the rest</span><code>~/.claude · logs</code><span class="fig-does">removes the files, pastes, plans and log lines that are not sandman's; one that will not go stops no other</span><span class="fig-leaves">what survives, below</span></li>
+      <li class="fig-box"><span class="fig-when">⑥ the rest</span><code>~/.claude · logs · agent-tap</code><span class="fig-does">removes the files, pastes, plans and log lines that are not sandman's, agent-tap's last; one that will not go stops no other</span><span class="fig-leaves">what survives, below</span></li>
     </ol>
     <figcaption>One erasure. ② is in the session's own call; ③ to ⑥ belong to a child that outlives it.</figcaption>
   </figure>
@@ -62,7 +62,7 @@
   <table data-table>
     <thead><tr><th>when</th><th>what goes</th><th>how</th></tr></thead>
     <tbody>
-      <tr><td>before the close</td><td>the ledger's lines first, then the transcript and its archived copies, then the
+      <tr><td>before the close</td><td>the lines of sandman's ledger first, then the transcript and its archived copies, then the
         traces, memories and knowledge pages kept from it</td><td><code>sandman forget</code>; every store it touches is
         on <a href="https://gigantic.dev/sandman/#forget">its page</a></td></tr>
       <tr><td>1 s after the exit</td><td>the transcript the exit wrote back, and what a memory run in flight wrote
@@ -75,17 +75,21 @@
         Claude Code names a plan ⁅since 2.1.335⁆; and the transcripts of the session that Claude Code set aside,
         <code>&lt;id&gt;.orphaned-*</code> and <code>&lt;id&gt;.jsonl.superseded-*</code> in a project's folder</td>
         <td>removed whole, never through a link</td></tr>
-      <tr><td>last, one erasure at a time</td><td>its lines in <code>~/.claude/history.jsonl</code> and in every day of
+      <tr><td>after those, one erasure at a time</td><td>its lines in <code>~/.claude/history.jsonl</code> and in every day of
         the <a href="/plugins/subether/#log">tool log</a>; before the history's, the large pastes, in
         <code>~/.claude/paste-cache</code>, that no other session's line there names</td><td>under a lock on
         <code>~/.claude</code>, waited for 60 s at most, the file is written beside itself without them, then renamed
         over; a paste that will not go, or whose hash has an unknown form, keeps the history lines, which alone name
         it</td></tr>
+      <tr><td>last, as a hook may still emit while the CLI exits</td><td>its lines in agent-tap's ledger,
+        <code>~/.local/state/agent-tap/events.jsonl</code>, which hold the first 200 characters of each prompt, message,
+        report and error</td><td><code>agent-tap forget &lt;id&gt;</code>, given 60 s; where agent-tap is not installed,
+        a ledger that is there is left and named, and none is nothing to do</td></tr>
     </tbody>
   </table>
   </div>
   <ul class="stack claims" role="list">
-    <li><strong>the ledger goes first</strong> — the archiving that every exit triggers finds no start mark for the
+    <li><strong>sandman's ledger goes first</strong> — the archiving that every exit triggers finds no start mark for the
       session, so it archives nothing.</li>
     <li><strong>a plan under another name is the owner's to judge</strong> — before ②, <code>session.ts --plans</code>
       lists the files that the session and its subagents created in <code>~/.claude/plans</code> under names without its
@@ -103,10 +107,8 @@
       and a deferred intention, which stays without its link to the session. The git history of <code>~/.sandman</code>
       stays too, pushed to its private GitHub repository about every 15 minutes: what the session left there before the
       erasure, a memory, a knowledge page or a ledger line, can be read in it still.</li>
-    <li><strong>what survives in agent-tap</strong> — in <code>~/.local/state/agent-tap/events.jsonl</code>, the first
-      200 characters of each prompt, message, report and error.</li>
-    <li><strong>what survives elsewhere</strong> — another session's history or tool-log line that mentions this one, the text on screen or in
-      the terminal's scrollback, and whatever the session wrote or sent outside its own record.</li>
+    <li><strong>what survives elsewhere</strong> — another session's history, tool-log or agent-tap line that mentions this one, a line of
+      agent-tap's cut short as it was written, the text on screen or in the terminal's scrollback, and whatever the session wrote or sent outside its own record.</li>
   </ul>
 </section>
 
@@ -118,8 +120,8 @@
   </header>
   <ul class="stack claims" role="list">
     <li><strong>only a failure is heard</strong> — no session is left to report ③ to ⑥, so one that does not finish is a
-      macOS notification naming what is left to do: <code>sandman forget &lt;id&gt;</code> to run, the files and lines to
-      delete. A finished one says nothing, and neither does a child that is itself killed.</li>
+      macOS notification naming what is left to do: <code>sandman forget &lt;id&gt;</code> or
+      <code>agent-tap forget &lt;id&gt;</code> to run, the files and lines to delete. A finished one says nothing, and neither does a child that is itself killed.</li>
     <li><strong>a CLI that will not exit</strong> — past 60 s the child stops without ⑤ and ⑥, since the live session would
       only write its record again. <code>sandman forget &lt;id&gt;</code> by hand, once it is gone, covers ⑤ alone;
       the notification names the rest.</li>

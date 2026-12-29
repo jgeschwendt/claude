@@ -1,0 +1,801 @@
+{
+ "jethro-judges": [
+  {
+   "find": "door-sorts-the-callers",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 652-673",
+   "account": "Orestes, in disguise, calls three times at the outer door, and asks the servant to bring someone with authority, the mistress or better the master. Clytaemestra comes. She offers baths, beds and honest faces. If there is a matter of graver counsel, she says, that is for the men and will be passed to them. She does not ask for proof of who he is, and he is let in.",
+   "quote": "if there is another matter requiring graver counsel, that is the concern of men, and we will communicate with them",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "copies-that-survive-the-fire": [
+  {
+   "find": "heir-kept-out-of-reach",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 691-699",
+   "account": "Told by a stranger that Orestes is dead, Clytaemestra says that the curse brings down even what was laid well out of harm's way. He was prudent, she says, to keep his foot out of the mire, and he was the one hope of a cure. The stranger is Orestes himself. The nurse says later that the queen hid laughter behind this grief.",
+   "quote": "Even what was laid well out of harm’s way you bring down with your well-aimed shafts from far off",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-literal-wish": [
+  {
+   "find": "joint-oath-kept-in-death",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 973-979",
+   "account": "Orestes shows the two bodies to the people and calls them oppressors of the land. They are lovers even now, he says, and their oath holds. Together they vowed death to his father, and together they vowed to die, and they have kept their promise well.",
+   "quote": "together they vowed to die, and they have kept their promise well",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "find-the-point-at-issue": [
+  {
+   "find": "argue-only-the-contested-count",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 987-1006",
+   "account": "Orestes asks for a witness that he justly pursued his mother's death. He does not speak of Aegisthus, he says, who has suffered the penalty prescribed for adulterers. He then speaks at length of her: what she devised against her husband, what she is, and what the robe should be called.",
+   "quote": "he has suffered the penalty prescribed for adulterers",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sword-told-to-strike-its-bringer": [
+  {
+   "find": "same-trick-returned",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 554-559",
+   "account": "Orestes tells the women to keep the pact hidden. As the pair killed a worthy man by craft, so by craft they are to be caught in the same snare. This, he says, is how Loxias decreed it.",
+   "quote": "as by craft they killed a worthy man, so by craft they may likewise be caught and perish in the very same snare",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "same-trick-returned",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 885-891",
+   "account": "A servant shouts to Clytaemestra that the dead are killing the living. She understands the riddle at once: they are to perish by treachery, just as they did murder. She calls for a battle-axe, but Orestes meets her before she has one.",
+   "quote": "We are to perish by treachery, just as we committed murder",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "exit-rite": [
+  {
+   "find": "lament-returns-between-the-arguments",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 942-972",
+   "account": "As Clytaemestra is taken in to die, the chorus sing their call to triumph over the escape of the house, and then sing it a second time in the same words. The lines on the light that has come return in the same way. No one disputes with them here; soon Orestes sees the avengers.",
+   "quote": "Oh raise a shout of triumph over the escape of our master’s house from its misery",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "silence-confirms-the-way": [
+  {
+   "find": "obey-outside-grieve-inside",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 75-83",
+   "account": "The chorus of slave women say that the gods brought them from their father's house to a slave's lot. They must master their hate and submit to their masters' wishes, just or unjust. Beneath their veils they weep for their lord. Later in the play they help Orestes against those masters.",
+   "quote": "submit to the wishes of my masters, whether just or unjust",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "watch-this-and-write-it-down": [
+  {
+   "find": "witness-asked-ahead",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 980-989",
+   "account": "Orestes has the robe that trapped his father spread out before the people. He wants the Sun, who surveys all this, to see his mother's work and be his witness in court that he justly pursued her death. No court has yet been called.",
+   "quote": "that he may be my witness in court that I justly pursued this death, my own mother’s",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "witness-asked-ahead",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1034-1043",
+   "account": "Before he leaves for the precinct of Loxias, Orestes charges all men of Argos to bear him witness in time to come how this evil deed was wrought. He goes as a wanderer and leaves this repute behind in life or death.",
+   "quote": "I charge all men of Argos in time to come to bear me witness",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-condition-changed-on-the-way": [
+  {
+   "find": "condition-dropped-in-the-telling",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "lines 766-782 and 848-854",
+   "account": "The nurse is sent to tell Aegisthus to come with his armed guard. The chorus asks her how he was told to come, then has her change it: he is to come alone, so that he may hear the news without alarm. He comes, says he was summoned, and wants to question the bringer of the news himself. He goes in without his men and is killed.",
+   "quote": "in the mouth of a messenger a crooked message is made straight",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "line-for-line-dispute",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 908-930",
+   "account": "Clytaemestra pleads line by line: she nursed him, fate shares the blame, a parent's curse, his father's own follies. Orestes turns each one against her. She says at last that she pleads in vain, as before a tomb, and knows him for the serpent of her dream. He forces her inside.",
+   "quote": "You seem resolved, my child, to kill your mother",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reported-dead-and-let-in": [
+  {
+   "find": "false-report-of-ones-own-death",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 652-718",
+   "account": "Orestes knocks as a Phocian on business of his own. He says that a man he met, Strophius, asked him to tell the parents that Orestes is dead, and to learn whether they want the ashes. He says that he does not know if he is speaking to those concerned. Clytaemestra laments aloud and has him lodged with his companion. The nurse says later that she hid laughter behind her grief.",
+   "quote": "keep my message in mind most faithfully and tell his parents Orestes is dead, and by no means let it escape you",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-payment-in-place-of-the-sentence": [
+  {
+   "find": "cannot-be-paid-back",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 42-74",
+   "account": "The chorus have been sent by Clytaemestra to pour offerings at Agamemnon's tomb. They ask what atonement there is for blood fallen to earth. The gore lies clotted and will not dissolve, and all streams flowing as one rush in vain to clean a polluted hand.",
+   "quote": "For what atonement is there for blood fallen to earth?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "cannot-be-paid-back",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 514-522",
+   "account": "Orestes asks why his mother sent the offerings. He calls them too paltry for her offence and too late for a deed that has no remedy. Though a man pour out all he has for one deed of blood, he says, it is wasted effort.",
+   "quote": "though a man may pour out all he has in atonement for one deed of blood, it is wasted effort",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "ask-by-the-helpers-own-stake",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 246-263",
+   "account": "Orestes prays to Zeus for himself and Electra, the orphaned brood of an eagle. Their father sacrificed to him greatly; if he destroys these nestlings, from what like hand will he have rich feasts? If the royal stock withers, no one will serve his altars. If he fosters it, he can raise the house again.",
+   "quote": "If you destroy these nestlings of a father who made sacrifice and revered you greatly, from what like hand will you receive the homage of rich feasts?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-by-the-helpers-own-stake",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 479-509",
+   "account": "The children ask their dead father for help. If they win he will have the customary feasts and wedding offerings; if not, he goes without his portion. Children keep a dead man's name afloat as corks hold up a net. By honouring their plea, they say, he saves himself.",
+   "quote": "By honoring this plea of ours you save yourself",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "way-back-written-beside-the-penalty": [
+  {
+   "find": "one-named-place-of-clearing",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1034-1062",
+   "account": "Armed with branch and wreath, Orestes says that he goes as a suppliant and outcast to the precinct of Loxias, since the god bade him turn to no other hearth. When he sees the avengers, the chorus tell him that there is one way to be cleansed: the touch of Loxias will set him free. He runs out pursued.",
+   "quote": "To no other hearth did Loxias bid me turn",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "second-date-for-the-hindered": [
+  {
+   "find": "rite-owed-paid-late",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 5-9",
+   "account": "Back from exile, Orestes lays one lock of hair for the river Inachus, in return for his rearing, and a second on his father's tomb in grief. He was not there, he says, to lament the death or to stretch out his hand as the body was borne. His sister later finds the lock and guesses at him from it.",
+   "quote": "For I was not present, father, to lament your death",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "rite-owed-paid-late",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1010-1017",
+   "account": "After the killings Orestes stands before the robe that caught his father. Only now, he says, does he speak his father's praises and lament him, as he addresses the cloth. He grieves at once for the deed and the punishment too.",
+   "quote": "Now at last I am present to lament him",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "count-seven-after-it-stops": [
+  {
+   "find": "victory-called-too-early",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 942-972",
+   "account": "With Clytaemestra taken inside to die, the chorus sing that the light has come and the house is free of the curb. They tell the house to rise. Soon, they say, all pollution will be driven from the hearth by cleansing rites, and fortune's dice will fall well.",
+   "quote": "Look, the light has come, and I am freed from the cruel curb that restrained our household",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "victory-called-too-early",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1044-1051",
+   "account": "Orestes has just said that he goes out as a wanderer. The chorus tell him that he has done well and should not speak ill-omened words, for he has freed Argos by cutting off the heads of two serpents. He cries out at that moment and sees women wrapped in dark robes with swarming snakes.",
+   "quote": "since you have freed the whole realm of Argos by lopping off the heads of two serpents with a fortunate stroke",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helpers-promised-a-new-standing": [
+  {
+   "find": "ask-by-the-helpers-own-stake",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 783-793",
+   "account": "While Aegisthus is being fetched, the chorus pray to Zeus to set Orestes, now inside the palace, before his foes. They promise that if he exalts him, Orestes will gladly pay twice and three times over.",
+   "quote": "if you exalt him, he will gladly pay you with double and triple recompense",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "send-others-and-watch-how-they-fare": [
+  {
+   "find": "watch-before-showing-yourself",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 10-21, 212-219",
+   "account": "At his father's tomb Orestes sees a train of women in black and thinks that he knows his sister among them. He asks Pylades to stand apart with him, to learn what the band intends. He hears the prayer for his return and for an avenger. Then he comes out and tells Electra that what she prayed for is before her.",
+   "quote": "let us stand apart,that I may know clearly what this band of suppliant women intends",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "every-step-right-and-the-act-forbidden": [
+  {
+   "find": "killing-in-the-form-of-a-rite",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 577-578",
+   "account": "Laying out his plan, Orestes says that when he kills Aegisthus the fury of the house will have unmixed blood as her third and crowning drink. He speaks of what is to come. He later kills both Aegisthus and his mother.",
+   "quote": "shall for her third and crowning drink drink unmixed blood!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "all-errands-in-one-speech": [
+  {
+   "find": "plan-with-parts-and-branches",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 551-584",
+   "account": "The chorus ask Orestes to give his friends their parts. Electra is to go in, keep the pact secret and watch the house. He and Pylades will come as Phocian strangers, wait at the gate if refused, and kill Aegisthus on sight. The women are to be silent or say what is needed. In the event Clytaemestra opens to him, he brings news of his own death, and Aegisthus has to be sent for.",
+   "quote": "be silent when there is need and speak only what the occasion demands",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "judge-told-whose-judgment-he-gives": [
+  {
+   "find": "reader-of-signs-under-pledge",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 32-46",
+   "account": "A cry of terror came from the palace at night after a dream. The readers of the dreams, bound under pledge, said from the god that those beneath the earth rage at their murderers. Clytaemestra then sent offerings to the tomb, to ward the evil off.",
+   "quote": "the readers of these dreams, bound under pledge, cried out from the god",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rival-reads-our-gathering": [
+  {
+   "find": "joy-hushed-against-a-leak",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 230-234",
+   "account": "Having proved to his sister who he is, Orestes tells her to control herself and not go mad with joy. Their nearest kin, he knows, are bitter foes to them both. She greets him all the same with a long speech.",
+   "quote": "Control yourself! Do not go mad with joy! For I know that our nearest kin are bitter foes to us both",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "joy-hushed-against-a-leak",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 264-268",
+   "account": "After Electra has greeted her brother and he has prayed aloud to Zeus, the chorus tell the children not to speak so loud. Someone might overhear and report it to the masters merely for the sake of rumour. Nobody does.",
+   "quote": "in case someone should overhear and report all this to our masters merely for the sake of rumor",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "moved-by-another-yet-answers": [
+  {
+   "find": "blame-passed-up-the-chain",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 910-911",
+   "account": "Pleading for her life, Clytaemestra says that fate must share the blame for the killing of Agamemnon. Orestes takes the argument and turns it: then fate brings this death to pass as well. The excuse gives her nothing.",
+   "quote": "And fate now brings this destiny to pass",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "answer-on-several-separate-grounds": [
+  {
+   "find": "several-reasons-each-enough",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 297-304",
+   "account": "Having told of the oracle and its threats, Orestes asks whether he must not trust it. Even if he does not, he says, the deed must be done. He adds grief for his father, the pinch of poverty, and that the conquerors of Troy should not be subject to a pair of women. Many impulses, he says, come to one conclusion.",
+   "quote": "Yet even if I do not trust them, the deed must still be done. For many impulses conspire to one conclusion",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-says-he-only-answers-the-last-blow": [
+  {
+   "find": "strike-calls-for-strike",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 306-314",
+   "account": "The chorus open the song at the tomb with the claim of Justice: a word of hate for a word of hate, a murderous stroke for a murderous stroke. They call it age-old wisdom that it be done to him as he does. Here it is used to urge Orestes on.",
+   "quote": "for a murderous stroke let a murderous stroke be paid",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "strike-calls-for-strike",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 400-404",
+   "account": "Electra has demanded justice after injustice. The chorus state the rule: blood spilled on the ground demands more blood, and murder calls on the Fury, who brings one ruin after another from those killed before. Orestes then asks which way they can turn.",
+   "quote": "it is the eternal rule that drops of blood spilled on the ground demand yet more blood",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "cheerful-face-over-grief": [
+  {
+   "find": "feeling-put-on-for-the-room",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 734-740",
+   "account": "The nurse tells the chorus how her mistress took the news of Orestes' death. Before the servants she hid her laughter behind eyes that feigned grief, since for her it had turned out well. The nurse herself weeps for him.",
+   "quote": "before the servants, behind eyes that feigned grief she hid her laughter over what has occurred fortunately for her",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "aim-drawn-up-from-the-deep": [
+  {
+   "find": "advisers-lead-to-the-plain-ask",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 106-123",
+   "account": "Electra asks the chorus for whom to pray. First for herself, then for whoever hates Aegisthus, they say, and leave it to her whether that includes them. They remind her of Orestes, then come to the murderers. She asks whether they mean a judge or an avenger. They tell her to say plainly one who will take life for life. She asks if that is right to ask of the gods, and they say that it is.",
+   "quote": "As judge or as avenger, do you mean?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ends-by-handing-the-reader-a-question": [
+  {
+   "find": "count-the-blows-and-ask-when-it-ends",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1065-1075",
+   "account": "After Orestes has fled, the chorus count three storms on the royal house: the children killed for food, the king murdered in his bath, and now a third. They do not know whether to call it a deliverer or a doom. The play ends with their question of when the fury of calamity will find an end.",
+   "quote": "there has come from somewhere a third, a deliverer, or shall I say a doom?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sent-to-persuade-and-says-the-opposite": [
+  {
+   "find": "errand-turned-against-its-sender",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 84-151",
+   "account": "Electra carries her mother's offerings to the tomb of the father her mother killed. She asks the slave women what to say: that they come from a loving wife, the usual words for a return of benefits, or nothing at all. They advise her to pray for loyal hearts, for Orestes, and for one who will take life for life. She pours the libations with a prayer that her father's killers be killed.",
+   "quote": "I ask that your avenger appear to our foes, father, and that your killers may be killed in just retribution",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "not-yet-heard-is-not-cleared": [
+  {
+   "find": "penalty-with-three-dates",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 59-65",
+   "account": "The chorus say that prosperity is a god among mortals and more than a god. But the balance of Justice keeps watch: it falls swiftly on some in the light, pain waits for others on the frontier of twilight, and others are claimed by night.",
+   "quote": "swiftly it descends on those in the light; sometimes pain waits for those who linger on the frontier of twilight",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-voice-after-another-up-to-the-deed": [
+  {
+   "find": "voices-in-turn-build-resolve",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 306-478",
+   "account": "Orestes, Electra and the chorus sing in turn at the tomb. Orestes wishes that his father had fallen at Troy; Electra wishes instead that the murderers had been killed by their own. The chorus lose hope and regain it. Orestes vows that his mother will pay; the chorus tell him of the mangling, and then to resolve what follows. All call on the dead man together, and the chorus say that the cure must come from the house itself.",
+   "quote": "But you yourself be eager to resolve what is to follow",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "scholar": "Orestes has already said at 297-304 that the deed must be done. That the song makes his resolve, and does not only voice it, is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "own-act-staged-like-the-one-condemned": [
+  {
+   "find": "same-scene-with-the-roles-moved",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 973-1017",
+   "account": "Orestes stands by the bodies of Aegisthus and Clytaemestra with the robe shown to the people. He too says that the death was just and calls for a witness. Unlike her, he holds the suppliant's branch, and he grieves for deed and punishment alike.",
+   "quote": "Behold this pair, oppressors of the land, who murdered my father and ransacked my house!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "heard-through-the-closed-door": [
+  {
+   "find": "deed-within-result-shown",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 869-892",
+   "account": "A shriek is heard inside, and the chorus ask what is being accomplished. A servant runs out crying that Aegisthus is dead. The door opens on the corpse, with Orestes beside it and Pylades at a distance. Orestes tells his mother that she is next.",
+   "quote": "It is you I seek. He over there has had enough",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helpers-step-aside-until-it-is-decided": [
+  {
+   "find": "stand-apart-until-it-is-decided",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 870-874",
+   "account": "The chorus have told the nurse to leave the guard out of her message, and have sent Aegisthus in. When the shriek comes they do not know who has won. They propose to stand apart while the matter is unsettled, so as to be thought blameless, and withdraw to the side. Later they sing in triumph.",
+   "quote": "Let us stand apart while the matter is still unsettled so that we may be considered blameless in these ills",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "need-guessed-and-the-miss-cleaned-up": [
+  {
+   "find": "needs-foreseen-for-one-who-cannot-say",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 749-762",
+   "account": "Weeping for Orestes, the old nurse tells how she reared him. A baby in swaddling clothes has no speech, whether it is hunger, thirst or another call. She tried to anticipate it, was often wrong, and then had to wash the linen, so that nurse and laundress were one. She believes that he is dead; he is alive in the house.",
+   "quote": "I would anticipate these needs",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "they-name-the-one-who-will-come": [
+  {
+   "find": "name-the-one-who-will-come",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 115-151",
+   "account": "At the tomb the chorus tell Electra to remember Orestes in her prayer, though he is away. She prays to her father that Orestes may come home with good fortune and that an avenger may appear to their foes. He is standing hidden close by.",
+   "quote": "Remember Orestes, though he is still away from home",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "something-harmless-holds-him-first": [
+  {
+   "find": "bind-before-striking",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 491-494",
+   "account": "At the tomb the two children remind their father of how he was taken: the bath, the strange net, the fetters no smith forged, the shameful fabric. They say it to rouse him to help them.",
+   "quote": "You were caught, my father, in fetters forged by no smith’s hand",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "bind-before-striking",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 980-1004",
+   "account": "Orestes displays the robe that bound his father's hands and feet. He looks for its right name: a trap for a beast, a shroud, a hunting net. A highwayman, he says, might own such a snare and kill many with it.",
+   "quote": "This would be the kind of thing a highwayman might posses, who deceives strangers and earns his living by robbery",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-caused-the-loss-runs-the-farewell": [
+  {
+   "find": "killer-controls-the-rites",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 429-455",
+   "account": "Electra tells the tomb that her mother buried a king without mourning and without his people. Orestes says that with the gods' help his mother will atone for the dishonour. The chorus add that the body was mangled, so as to make the death a burden on his life. Electra says that she was shut in her room like a dog and wept in hiding.",
+   "quote": "You dared to give your husband a most cruel burial: unmourned, without lamentation, a king unattended by his people",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "waits-where-others-can-see-him": [
+  {
+   "find": "waiting-guest-shames-the-host",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 565-570",
+   "account": "Orestes foresees that the doorkeepers may turn them away, saying that the house is in trouble. Then, he says, they will wait, so that anyone passing asks why Aegisthus shuts his door on a suppliant if he is at home and knows. It is not needed, since they are let in.",
+   "quote": "then we will wait so that anyone passing the house will consider and say",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "bearer-of-bad-words-goes-free": [
+  {
+   "find": "bearer-not-charged-for-the-news",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 700-715",
+   "account": "Orestes, disguised, says that he would rather have been known to such hosts for good news, but that it would be wrong not to fulfil his charge. Clytaemestra assures him that he will have no less than he deserves and be no less welcome, for someone else might just as well have brought the message. She has him lodged with care. He is there to kill her.",
+   "quote": "someone else might just as well have brought your message",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "state-written-while-the-mind-still-holds": [
+  {
+   "find": "statement-while-still-sound",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1021-1043",
+   "account": "Orestes says that he is like a driver whose horses have left the course, and that his wits are whirling him away. While he is still in his senses he proclaims that he killed his mother with justice, that Loxias told him to, and that he is going to that shrine as a suppliant. He asks Argos to bear witness. Moments later he sees the avengers and runs.",
+   "quote": "But while I am still in my senses, I proclaim to those who hold me dear",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-gap-explained-before-anyone-asks": [
+  {
+   "find": "absence-explained-before-asked",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 913-917",
+   "account": "Facing his mother, Orestes says that she cast him out to misery. She answers that she sent him to the house of an ally. He says that he was sold in disgrace though born of a free father. She asks what price she got, and he says he is ashamed to name it outright.",
+   "quote": "No, surely I did not cast you out in sending you to the house of an ally",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "finds-himself-in-the-forecast-and-takes-the-part": [
+  {
+   "find": "dream-read-by-the-one-it-names",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 523-551",
+   "account": "Orestes asks the chorus why his mother sent offerings. They tell her dream: she bore a serpent, swaddled it, and gave it her breast, and it drew blood with the milk. He goes through the points one by one and says that they all fit him. Turned serpent, he is to kill her. The chorus choose his reading.",
+   "quote": "As I understand it, it fits at every point",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "dream-read-by-the-one-it-names",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 928-929",
+   "account": "At the end of her pleading Clytaemestra says that this is the serpent she bore and nourished. Orestes agrees that the terror of her dream was a prophet. He then takes her inside to kill her.",
+   "quote": "Yes, the terror from your dream was indeed a prophet",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-which-case-was-wrongly-cited": [
+  {
+   "find": "known-cases-set-beside-the-new-one",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 594-638",
+   "account": "The chorus sing of women whose passion destroyed their own. One burned the brand on which her son's life hung; another, for a gold necklace, robbed Nisus, a loved one, of his immortal lock while he slept. They come to a wife's plot against her warrior lord, and then to the Lemnian deed, which holds first place in evil. They ask which of these tales they cite without justice. Orestes then knocks at the door.",
+   "quote": "Is there one of these tales I have gathered that I do not justly cite?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-careful-check-is-the-bait": [
+  {
+   "find": "go-and-question-the-source-yourself",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 838-869",
+   "account": "Aegisthus comes and asks whether the news of Orestes' death is true or only a tale spread by frightened women. The chorus say that they only heard it, and that a messenger's report is nothing beside questioning the man himself. He says that he will test whether the man was present at the death or repeats vague reports, and that a mind with open eyes cannot be deceived. He goes in, and is heard crying out.",
+   "quote": "Be sure he cannot deceive a mind with eyes open",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-thing-itself-laid-beside-the-claim": [
+  {
+   "find": "instrument-shown-as-evidence",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 980-1017",
+   "account": "Orestes has the attendants spread out the robe and stand round it. He asks whether she did the deed or not, and calls the cloth his witness, dyed by Aegisthus' sword, its colours spoiled by blood and time. Only now, he says, can he praise and lament his father. He grieves for the deed and the punishment, and calls his victory a pollution.",
+   "quote": "Did she do the deed or not? No, this is my witness, dyed by Aegisthus’ sword",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-one-senses-it-and-the-rest-explain-him": [
+  {
+   "find": "only-one-can-see-it",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1048-1064",
+   "account": "Orestes points to women in dark robes with snakes in their hair. The chorus ask what fantasies disturb him, and put it down to the blood still fresh on his hands. He says that these are the hounds of wrath for his mother, that they do not see them but he does. He runs out, and they wish him well.",
+   "quote": "You do not see them, but I see them. I am pursued. I can stay no longer",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "open-mourning-brings-out-the-guilty": [
+  {
+   "find": "lament-that-searches-out-the-guilty",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 323-331",
+   "account": "Orestes doubts that any word of his can reach his father. The chorus tell him that fire does not overwhelm the mind of the dead. The murdered man has his dirge, the guilty man is revealed, and a just lament raised loud and strong searches everywhere. Electra then calls on her father in her turn.",
+   "quote": "when raised loud and strong, makes its search everywhere",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "weak-tokens-refused-one-mark-accepted": [
+  {
+   "find": "recognition-by-stacked-tokens",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 164-245",
+   "account": "Electra finds a lock of hair on the tomb, like her own, and then footprints that fit hers. She says that hope is only flattering her. Orestes steps out and names himself, and she suspects a snare. He bids her fit the lock to where it was cut and shows a piece of weaving that she made. Then she greets him, and gives him the love of father, mother and sister as well.",
+   "quote": "observe how it matches the hair on my head. And see this piece of weaving, your handiwork",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "promise-holder-asked-at-the-last-step": [
+  {
+   "find": "silent-third-speaks-once",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 896-903",
+   "account": "Clytaemestra asks her son to have pity on the breast that fed him. Orestes turns to Pylades and asks whether he should spare her. Pylades asks what will then become of the oracles of Loxias and their sworn pact, and tells him to count all men his enemies rather than the gods. Orestes judges him the victor and leads her in. In this part they are the only words Pylades speaks.",
+   "quote": "What then will become in the future of Loxias’ oracles declared at Pytho, and of our sworn pact?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-clean-way-so-both-wrongs-are-named": [
+  {
+   "find": "both-courses-carry-the-penalty",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 269-296",
+   "account": "Orestes tells his sister and the chorus what the oracle of Loxias threatened if he does not avenge his father. He lists ulcers, madness, exile, bars from altar and table, and a wasting death. This is the penalty on the side of not acting. He goes on to do the deed.",
+   "quote": "loudly proclaims calamities that chill the warmth of my heart, if I do not take vengeance on my father’s murderers",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "both-courses-carry-the-penalty",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 924-925",
+   "account": "At the door Clytaemestra warns her son of the hounds of wrath that avenge a mother. Orestes answers with a question: how is he to escape his father's if he leaves this undone? He kills her, and soon he sees her avengers coming for him.",
+   "quote": "And how shall I escape my father’s if I leave this undone?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "acted-on-orders-and-is-the-one-tried": [
+  {
+   "find": "the-orderer-named-as-source",
+   "work": "Libation Bearers",
+   "author": "Aeschylus",
+   "date": "458 BC",
+   "place": "Libation Bearers 1026-1039",
+   "account": "Standing by the bodies, Orestes says that he killed his mother with justice, and names Loxias of Pytho as chief source of his courage. The god declared that he would be acquitted if he did it, and set a penalty beyond words if he did not. He takes the suppliant's branch and goes to that god's shrine.",
+   "quote": "It was he who declared that, if I did this thing, I would be acquitted of wrongdoing",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

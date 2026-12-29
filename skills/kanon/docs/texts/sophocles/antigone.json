@@ -1,0 +1,1195 @@
+{
+ "living-harm-first": [
+  {
+   "find": "living-harm-first",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "lines 1100-1101 (the advice) against 1196-1215 (what was done)",
+   "account": "Creon gives in. The chorus tells him: free the girl, then build the tomb. He goes at once, but washes, burns and buries the body first, with full rites, and reaches the girl's cave after she has hanged herself. Both tasks were done and done well.",
+   "quote": "Go, free the maiden from her rocky cell; And for the unburied outlaw build a tomb.",
+   "source": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+   "scholar": "The change of order is much discussed by commentators; reasons offered differ",
+   "checked": "opened"
+  }
+ ],
+ "call-back-the-confessor-to-delay": [
+  {
+   "find": "last-words-cut-off",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 883-943",
+   "account": "Creon breaks in on Antigone's lament and says dirges before death would never end if they were allowed. She speaks on at length. He says her guards will be sorry for their slowness, and she is led away.",
+   "quote": "Then because of this her guards will have reason to lament their slowness.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guilt-stops-at-the-doer": [
+  {
+   "find": "one-question-trims-the-sentence",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 488-494",
+   "account": "Creon charges Ismene with an equal share in plotting the burial. His ground is that he saw her inside raving, and that a mind that plots in the dark often gives itself away before the deed.",
+   "quote": "I charge that other with an equal share in the plotting of this burial. Call her out!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-question-trims-the-sentence",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 769-771",
+   "account": "Creon says nothing will save these two girls. The chorus asks whether he really means to kill them both. He says not the one who did not put her hands to it, and tells them they are right.",
+   "quote": "Not the one who did not put her hands to the burial. You are right.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "top-place-is-replaced": [
+  {
+   "find": "no-state-counted-as-settled",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1155-1171",
+   "account": "The messenger says that he would praise or blame no human position as settled, for fortune lifts and sinks people from day to day. His case is Creon: he saved the land, ruled it alone and had fine children, and now all of it is lost. He then reports the deaths.",
+   "quote": "there is no station of human life that I would ever praise or blame as being settled.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "shall-thebes-prescribe-to-me",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Lines 726-765",
+   "account": "Creon and his son Haemon have each made a long speech. Then they change to one line each. All the people of Thebes deny that she did wrong. Shall Thebes tell me how to rule? Now you speak like a child. No city belongs to one man. After some thirty lines the threats grow longer than a line, and the son who came to plead leaves with 'you will never see my face again'.",
+   "take": "Look for the line after which nobody answers the other any more.",
+   "quote": "Shall Thebes prescribe to me how I must rule?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "line-for-line",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 508-525",
+   "account": "Creon and Antigone argue line by line whether equal rites wrong the brother who defended the city. She says Hades wants the rites for both and that she joins in love and not in hate. He ends it: she may go down and love them, no woman will rule him.",
+   "quote": "While I live, no woman will rule me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "suspicion-without-witness-goes-to-a-set-test": [
+  {
+   "find": "suspects-all-accuse-then-report-up",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 255-275",
+   "account": "The guard tells how guard accused guard and it almost came to blows, with no one to prevent it. They were ready to hold red-hot iron, walk through fire and swear oaths. Their inquiry got nowhere, until one said the deed must be reported to Creon, and that view prevailed.",
+   "quote": "every man was the culprit, and no one was plainly guilty, while all disclaimed knowledge of the act.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "word-and-man-apart": [
+  {
+   "find": "speaker-ruled-out",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 726-729",
+   "account": "Creon asks whether men of his age are to be schooled by a man of his son's. Haemon says only in what is right, and that his father should look at his conduct and not his years.",
+   "quote": "But if I am young, you should look to my conduct, not to my years.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sort-by-what-can-be-got-back": [
+  {
+   "find": "irreplaceable-comes-first",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 904-915",
+   "account": "On her way to the tomb Antigone says she would not have defied the citizens for a husband or a child, since another could be found or born. With father and mother dead no brother can come again. She says this is the law by which she honoured him first, and Creon judged it a crime.",
+   "quote": "and if bereft of a child, there could be a second from some other man. But when father and mother are hidden in Hades, no brother could ever bloom for me again.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "proposal-seconded-and-sent-to-the-one-who-decides": [
+  {
+   "find": "yes-to-the-power-not-the-rule",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 211-220",
+   "account": "The chorus answers Creon's edict by saying this is his will and he has the power to use every law over the dead and the living. Told to be guardians of the order, they ask that a younger man be given the task.",
+   "quote": "That is your will, Creon, towards this city’s enemy and its friend. And the power is yours, I believe, to make use of every law whatsoever",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "yes-to-the-power-not-the-rule",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 681-682",
+   "account": "After Creon's speech on obedience the chorus says he seems to speak wisely, unless age has robbed them of their wit. When Haemon has answered him they say that both have spoken wisely.",
+   "quote": "To us, unless our years have stolen our wit, you seem to say what you say wisely.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "grief-turned-to-what-can-still-be-reached": [
+  {
+   "find": "see-to-what-is-at-hand",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1325-1338",
+   "account": "Creon prays for his last day to come. The chorus says that is in the future and they must see to present affairs. When he says it is all he wants, they tell him to pray no more, as mortals have no release from what is fated.",
+   "quote": "These things are in the future. We must see to present affairs.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "penalty-that-goes-on-after-the-end": [
+  {
+   "find": "penalty-past-death",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 192-210",
+   "account": "Creon says Eteocles, who defended the city, shall have every honour in burial. Polyneices, who came to burn it, must lie unburied for birds and dogs. Whoever means well to Thebes will be honoured in death as in life.",
+   "quote": "but all must leave him unburied and a sight of shame, with his body there for birds and dogs to eat.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "penalty-past-death",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1029-1030",
+   "account": "Teiresias tells Creon to concede the claim of the dead and not kick at the fallen. He asks what prowess there is in killing a dead man again. Creon refuses at first and yields only after the seer has gone.",
+   "quote": "What prowess is it to kill the dead all over again?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "harmless-reason-for-a-missing-sign": [
+  {
+   "find": "too-much-silence-is-a-sign",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1244-1256, 1278-1283",
+   "account": "Eurydice goes in silently after hearing of her son's death. The messenger hopes that she will mourn indoors; the chorus says too strict a silence promises trouble. He goes in to find out and comes back to report that she is dead.",
+   "quote": "a silence too strict seems to promise trouble just as much as a fruitless abundance of weeping.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sign-then-scout-then-own-eyes": [
+  {
+   "find": "heard-then-seen",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1206-1222",
+   "account": "A servant hears wailing near the tomb and tells Creon. He thinks he knows his son's voice, and sends servants in to see whether it is Haemon or whether the gods deceive him. They find Haemon holding the hanged girl.",
+   "quote": "See if it is Haemon’s voice that I recognize, or if I am cheated by the gods.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-one-who-ordered-it-steps-in-front": [
+  {
+   "find": "blame-stops-with-the-taker",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1271-1276",
+   "account": "Creon has just said that his son died by his father's folly and not by his own. He says he has learned his bitter lesson. He adds that some god must have struck his head then and driven him into savage paths.",
+   "quote": "some god struck me on my head with a crushing weight, and drove me into savage paths,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-stops-with-the-taker",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1312-1346",
+   "account": "The messenger tells Creon that his wife charged him with both sons' deaths. He says this guilt can never be moved to anyone else, that it was he who killed her, and that he admits it. He asks to be led away. At the last he says that he killed them unwittingly and that a crushing fate has leapt on his head.",
+   "quote": "Ah this guilt can never be fastened onto any other mortal so as to remove my own! It was I, yes, I, who killed you, I the wretch.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "office-tests-the-man",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1261-1272",
+   "account": "Creon comes back with his son's body. He names the blunders of his own rigid mind and says his son died by his father's foolishness. The chorus tells him he sees the right late.",
+   "quote": "You have departed not by your foolishness, but by my own!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "trouble-traced-to-an-old-wrong": [
+  {
+   "find": "debt-handed-down-the-line",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 583-603",
+   "account": "The chorus sings that once the gods shake a house, ruin spreads over the whole race. In the Labdacid house each generation fails to free the next. The last hope there is now cut down too.",
+   "quote": "Each generation does not set its race free, but some god hurls it down and the race has no release.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "debt-handed-down-the-line",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 853-871",
+   "account": "The chorus tells Antigone that she fell against the throne of Justice, and that she is paying for some crime of her father's. She says they have touched her most bitter thought, and speaks of her parents' marriage and of her brother, whose death killed her.",
+   "quote": "But in this ordeal you are paying for some paternal crime.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "author-of-the-change-takes-it-down": [
+  {
+   "find": "who-bound-it-unbinds-it",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1107-1112",
+   "account": "The chorus tells Creon to do these things himself and not leave them to others. He calls all his servants to bring axes and says he will be there to free her, as he confined her. When he reaches the tomb she is dead.",
+   "quote": "I will be there to set her free, as I myself confined her.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "later-rounds-drop-the-way-back": [
+  {
+   "find": "advice-then-verdict",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1023-1090",
+   "account": "Teiresias tells Creon that all men err and that he who heals his error is not unblessed; he should concede to the dead. Creon says that seers trade in him for profit. The seer says he will be stirred to tell his secret, and foretells that Creon will soon give a child of his own for the corpses. Once he has gone Creon does give way, but his son dies.",
+   "quote": "You will stir me to utter the dire secret in my soul.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hard-rule-begins-at-home": [
+  {
+   "find": "strict-at-home-first",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 486-490",
+   "account": "Creon says that whether Antigone is his sister's child or nearer in blood than any at his household altar, she and her sister will not escape a harsh doom. He later lets the sister go, since she did not put a hand to the burial.",
+   "quote": "nearer to me in blood than any of my kin that worship Zeus at the altar of our house, she and her sister will not escape a doom most harsh.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "strict-at-home-first",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 655-662",
+   "account": "Creon tells Haemon that he caught her in open defiance and will not make himself a liar to his city. If he lets his own kin spurn order he must allow it to outsiders. Whoever does right in his household will be found righteous in the city.",
+   "quote": "For since I caught her alone of all the city in open defiance, I will not make myself a liar to my city.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "left-to-die-and-nobody-killed-him": [
+  {
+   "find": "killing-with-no-killer",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 773-780",
+   "account": "Creon says he will entomb Antigone alive where no one goes, with just enough food that the city is not defiled. There she may pray to Hades and perhaps win escape from death. The edict had first been reported as death by public stoning.",
+   "quote": "where the path is deserted, unvisited by men, and entomb her alive in a rocky vault,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "killing-with-no-killer",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 885-890",
+   "account": "Creon orders her shut in the tomb and left alone, to die or to live in it as she wishes. He says it makes no difference, as their hands are clean of her. She is later found there, hanged.",
+   "quote": "let her decide whether she wishes to die or to live entombed in such a home. It makes no difference, since our hands are clean so far as regards this girl.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "likeness-that-says-where-it-ends": [
+  {
+   "find": "set-beside-old-cases",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 823-852",
+   "account": "Antigone says her fate is most like that of Tantalus's daughter, who was turned to stone. The chorus objects that she was a goddess and they are mortal, though it is a great thing to be said to share such a lot. Antigone says they are mocking her.",
+   "quote": "Most like hers is the god-sent fate that leads me to my rest.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "set-beside-old-cases",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 944-987",
+   "account": "After Antigone is led out the chorus sings of Danae, of Dryas's son and of a wife of royal descent whose sons were blinded. The first two were shut in, one of them for mocking a god. High birth saved none of them from fate.",
+   "quote": "there is no deliverance from it by wealth or by war, by towered city, or dark, sea-beaten ships.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refuses-to-the-face-of-the-one-who-orders": [
+  {
+   "find": "breach-in-the-open",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 84-87",
+   "account": "Ismene begs her sister to tell no one and promises to keep the secret too. Antigone tells her to denounce it, and says that she will be hated far more if she keeps silent.",
+   "quote": "You will be far more hated for your silence, if you fail to proclaim these things to everyone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "breach-in-the-open",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 432-443",
+   "account": "The guard tells Creon that when they closed in on her she was not dismayed, and denied neither the past act nor the present one. Creon asks her directly whether she admits it, and she declares it. After the first burial the guards had found no trace of the doer, and she had not come forward.",
+   "quote": "I declare it and make no denial.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speaks-as-one-of-them": [
+  {
+   "find": "objection-in-a-sons-voice",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 635-723",
+   "account": "Haemon begins by saying he is his father's and follows his guidance. He says it is beyond him to state how his father is wrong, reports the city's talk, and asks him to give way. Creon asks whether men of his age are to be taught by one so young, and then calls him a traitor.",
+   "quote": "For my part, to state how you are wrong to say those things is beyond my power and my desire",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "harm-in-the-use-not-in-the-thing": [
+  {
+   "find": "skill-serves-either-way",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 332-375",
+   "account": "The chorus sings that man rules sea, earth, beasts, speech and sickness, and finds no escape only from death. His skill moves now to evil and now to good. Who honours the laws and the justice of the gods has a city that prospers. The rash man who does wrong has no city, and the singers want him in no home of theirs.",
+   "quote": "Possessing resourceful skill, a subtlety beyond expectation he moves now to evil, now to good.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "back-from-the-harm-to-the-first-want": [
+  {
+   "find": "cause-placed-outside",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 278-289",
+   "account": "The chorus wonders whether the burial is the work of gods. Creon orders them silent, since gods could not care for a man who came to burn their shrines. The doer proves to be Antigone.",
+   "quote": "my thoughts have long been deliberating whether this deed is somehow the work of gods?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "cause-placed-outside",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 781-800",
+   "account": "After father and son have parted in anger the chorus sings of Love. It seizes just minds and drags them to injustice, and it is Love that stirred this quarrel between men of one blood.",
+   "quote": "You it is who have incited this conflict of men whose flesh and blood are one.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "closes-on-what-the-onlookers-said": [
+  {
+   "find": "chorus-closes-with-a-rule",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1347",
+   "account": "As Creon is led in the chorus says that wisdom is the chief part of happiness and the gods must not be slighted. The great words of arrogant men are paid for with great blows, which teach wisdom in old age.",
+   "quote": "The great words of arrogant men have to make repayment with great blows, and in old age teach wisdom.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-judged-pass-sentence-on-the-judge": [
+  {
+   "find": "calls-witnesses-on-the-way",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 806-852",
+   "account": "Antigone calls the citizens to see her on her last journey. When she thinks that they mock her, she calls on the spring of Dirce and the ground of Thebes to witness how, unwept, and by what laws she goes to her tomb.",
+   "quote": "you, at least, will bear me witness how unwept by loved ones, and by what laws I go to the rock-closed prison",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "calls-witnesses-on-the-way",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 937-943",
+   "account": "As she is led off she tells the lords of Thebes to look at the last daughter of their kings, at what she suffers and at whose hands, because she honoured piety. No one steps in, and the guards take her away.",
+   "quote": "See what I suffer, and at whose hands, because I revered reverence!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-else-will-carry-it": [
+  {
+   "find": "one-sentence-three-deaths",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 568-576",
+   "account": "Ismene asks Creon whether he will kill his own son's bride. He says there are other fields to plough. The chorus asks whether he will really cheat his son of her, and he says death will end the marriage.",
+   "quote": "What? You will kill your own son’s bride?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-sentence-three-deaths",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1219-1243",
+   "account": "The searchers find Antigone hanged and Haemon with his arms round her. He attacks his father, misses, and drives the sword into his own side.",
+   "quote": "Corpse enfolding corpse he lay, having won his marriage rites, poor boy, not here, but in Hades’ palace",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-sentence-three-deaths",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1282-1305",
+   "account": "Creon comes home with his son's body and learns that his wife has killed herself at the altar. She mourned both her sons, and with her last breath she called him their slayer.",
+   "quote": "she called down evil fortune upon you, the slayer of her sons.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "equal-pair-destroys-both": [
+  {
+   "find": "even-match-both-win-both-die",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 141-147",
+   "account": "The chorus sings that seven captains stood against an equal number at the seven gates and left their arms as tribute to Zeus. The exception is the two brothers. They set spears against each other, both were victorious, and both share one death.",
+   "quote": "mother, set against each other their spears, both victorious, and who now share in a common death.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "even-match-both-win-both-die",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 170-174",
+   "account": "Creon tells the elders that the brothers fell in one day, each striking and each struck. He now holds all the power and the throne by his kinship with the dead.",
+   "quote": "I now possess all the power and the throne according to my kinship with the dead.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "glad-song-just-before-the-news": [
+  {
+   "find": "glad-song-before-the-news",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1115-1154",
+   "account": "Creon has gone to undo his orders. The chorus calls on Bacchus to come with his dancers and cleanse the city of its plague. It is a prayer for help and not yet a song of joy. Then the messenger enters to say that people are dead and the living are guilty.",
+   "quote": "And now when the whole city is held subject to a violent plague, come, we ask, with purifying feet over steep Parnassus,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "scholar": "That the song is hopeful because Creon has given way is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "account-first-then-the-thing-itself": [
+  {
+   "find": "reported-then-shown",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1278-1296",
+   "account": "The messenger comes out and tells Creon that he will soon see more grief indoors, and that his wife is dead. The palace doors open and show her body. Creon, with his son in his arms, sees a second corpse.",
+   "quote": "The sight is at hand. It is no longer hidden inside.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-short-question-until-the-answer-is-plain": [
+  {
+   "find": "story-drawn-out-by-short-questions",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 401-440",
+   "account": "The guard has brought Antigone in and says that Creon knows all there is to tell. Creon asks how and where he took her, whether he is sure of what he says, and how she was seen and caught. At the third question the guard tells the whole watch from the start.",
+   "quote": "And how was she observed? How taken in the act?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "those-present-name-each-newcomer": [
+  {
+   "find": "chorus-names-who-comes",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 155-161",
+   "account": "The chorus breaks off its song of victory because Creon is coming. It names him as the new ruler and asks what plan he has, since he has called the elders together. Creon then enters and tells them.",
+   "quote": "But look, the king of the land is coming here, Creon, the son of Menoeceus, our new ruler",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "chorus-names-who-comes",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 626-630",
+   "account": "The chorus says that Haemon is coming, Creon's last son, and asks whether he comes in grief over Antigone and his lost marriage. Creon says they will soon know better than seers could tell. Haemon begins with loyal words, and leaves in anger.",
+   "quote": "Does he come grieving for the doom of Antigone, his promised bride,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "lot-picks-who-goes-on-the-feared-errand": [
+  {
+   "find": "lot-for-the-dangerous-errand",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 274-277",
+   "account": "The guards decide to report the burial to Creon and cast lots for who must go. The lot falls on this guard, who says he stands there as unwelcome as he is unwilling.",
+   "quote": "the lot doomed miserable me to win this prize. So here I stand, as unwelcome to you as I am unwilling, I well know.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "watchers-keep-each-other-awake": [
+  {
+   "find": "watchers-keep-each-other-awake",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 413-421",
+   "account": "With Creon's threats fresh in mind, each guard stays wide awake and keeps his neighbour alert with threats. When the whirlwind comes they all close their eyes, and when it has passed the girl is there.",
+   "quote": "Each man was wide awake and kept his neighbor alert with torrents of threats, if any one should be careless of this task.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "expert-led-by-a-boy": [
+  {
+   "find": "guide-of-the-guide",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 988-990, 1012-1014",
+   "account": "Teiresias comes in led by a boy and says two walk by the eyes of one. He learned from the boy how the sacrifice failed. He says the boy is his guide as he is guide to others.",
+   "quote": "For he is my guide, as I am guide to others.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-to-step-outside-first": [
+  {
+   "find": "taken-outside-to-be-told-alone",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 18-43",
+   "account": "Antigone tells Ismene that she has brought her outside the courtyard gates so that she alone may hear. She tells her of the edict and asks her to help lift the body. Ismene refuses, though she offers to keep the secret, and Antigone goes alone.",
+   "quote": "I was trying to bring you outside the courtyard gates to this end, that you alone might hear.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "obey-the-one-you-will-serve-longer": [
+  {
+   "find": "serve-the-longer-term",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 69-77",
+   "account": "Antigone tells Ismene why she will bury Polyneices though it means death. She must serve the dead for a longer time than the living, since she will rest among them for ever.",
+   "quote": "that I must serve the dead than the living, since in that world I will rest forever.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "council-chosen-for-always-agreeing": [
+  {
+   "find": "council-picked-for-loyalty",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 159-222",
+   "account": "Creon tells the elders he called them apart because they were loyal to Laius, to Oedipus and to his children. He tells them the edict he has already published. They answer that it is his will and he has the power; he asks them not to give way to those who break it.",
+   "quote": "apart from all the rest, because I knew, first of all, how constant was your reverence for the power of the throne of Laius",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "known-only-once-he-holds-the-post": [
+  {
+   "find": "office-tests-the-man",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 175-191",
+   "account": "Creon, new on the throne, says a man's character, will and judgment cannot be fully known until rule has proved him. He adds that a ruler who does not hold to the best plans but keeps silent from fear is a traitor.",
+   "quote": "until he has been proved by the test of rule and law-giving.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "find-the-culprit-or-take-his-place": [
+  {
+   "find": "find-him-or-be-him",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 304-331",
+   "account": "Creon swears that unless the guards find the hand that made the burial, they will be hung up alive until they reveal the crime. The guard, alone, says Creon will not see him come there again.",
+   "quote": "If you do not find the very hand that made this burial, and reveal him before my eyes, mere death shall not suffice for you",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "find-him-or-be-him",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 395-405, 444-445",
+   "account": "The guard brings in Antigone and says he saw her bury the corpse. He tells Creon to question and convict her himself and claims his own release. When she has admitted it, Creon lets him go wherever he likes.",
+   "quote": "take her yourself, question her and convict her.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "obey-him-even-when-wrong": [
+  {
+   "find": "order-stands-on-obedience",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 663-680",
+   "account": "Creon tells his son that whomever the city appoints must be obeyed in small and great, just and unjust. Disobedience destroys cities and homes and breaks the ranks of spears. He adds that a woman must not defeat them.",
+   "quote": "that man must be obeyed in matters small and great and in matters just and unjust.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "claims-the-win-before-he-has-it": [
+  {
+   "find": "boast-draws-the-blow",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 127-140",
+   "account": "The chorus sings that Zeus hates a proud tongue above all. He struck down with fire an attacker who had reached the ramparts and was already starting to shout victory.",
+   "quote": "arrogant their clanging gold, he dashed with brandished fire one who was already starting to shout victory when he had reached our ramparts.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "bearer-of-bad-words-goes-free": [
+  {
+   "find": "bad-news-walks-slowly",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 223-247",
+   "account": "The guard tells Creon that he often stopped and turned back, so that a short road became long. He came because he would suffer if Creon learned it from another. He first says he neither did the deed nor saw the doer, until Creon tells him to say it and go.",
+   "quote": "If Creon learns it from another, must you not suffer for it?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "bad-news-walks-slowly",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1284-1292",
+   "account": "The messenger tells Creon that his wife is dead too. Creon calls him herald of evil and says he has killed a dead man anew; then he asks him to say again what he reports.",
+   "quote": "Herald of evil, of grief, what word do you say? Ah, you have done in a dead man anew!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "his-next-question-shows-the-false-premise": [
+  {
+   "find": "warning-heard-as-threat",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 750-770",
+   "account": "Creon says Haemon will never marry her while she lives. Haemon says then she will die and in death destroy another, and Creon calls it an open threat. The chorus warns that a young mind stung is fierce; Creon says let him do what he will.",
+   "quote": "Then she will die, and in death destroy another.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "warning-heard-as-threat",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1231-1239",
+   "account": "In the tomb Haemon draws his sword without a word, lunges at his father and misses. In anger at himself he then falls on the sword and dies holding Antigone.",
+   "quote": "As his father rushed out in flight, he missed his aim. Then the ill-fated boy was enraged with himself",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rule-known-by-hearsay-first": [
+  {
+   "find": "rule-heard-before-it-is-proclaimed",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 7-36",
+   "account": "Antigone asks whether Ismene has heard of the general's new edict. Ismene has heard nothing. Antigone tells it as reported: no burial for Polyneices, death by public stoning for whoever tries, and Creon coming to proclaim it to those who do not yet know.",
+   "quote": "it is said that he is coming here to proclaim it for the certain knowledge of those who do not already know.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "result-then-course-then-what-to-do": [
+  {
+   "find": "result-first-then-the-tale",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1172-1182",
+   "account": "The chorus asks what grief he reports. The messenger says they are dead and the living are guilty of it, then names Haemon and says it was by his own hand in anger at his father. He leaves it to them to consider the rest.",
+   "quote": "They are dead, and the living are guilty of the deaths.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "result-first-then-the-tale",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1183-1243",
+   "account": "Eurydice has overheard part of it at the gate and asks for the whole. The messenger says he will leave out no word of the truth, as soothing words would later prove false. He tells all he witnessed, from the burial to Haemon's death, and she goes in without a word.",
+   "quote": "I will tell what I witnessed and leave no word of the truth unspoken.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "smallest-act-that-still-counts": [
+  {
+   "find": "least-act-that-counts",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 245-258",
+   "account": "The guard reports that someone sprinkled dry dust on the corpse and did the other rites that piety demands. The body was not shut in a tomb but only lightly covered, as if by one who shunned a curse. Creon treats it as a burial and a crime.",
+   "quote": "not shut within a tomb, but a light cover of dust was on him, as if put there by the hand of one who shunned a curse.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "least-act-that-counts",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 773-776",
+   "account": "Creon says he will wall Antigone up alive and set out food with her. It will be only as much as piety requires, so that the city escapes defilement.",
+   "quote": "setting out a ration of food, but only as much as piety requires so that all the city may escape defilement.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "lists-the-marks-that-should-be-there": [
+  {
+   "find": "what-the-scene-does-not-show",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 249-258",
+   "account": "The guard says the hard ground showed no pickax scar, no thrown earth and no wheel track, and that the doer left no trace. No sign showed that a beast or dog had come near the body.",
+   "quote": "The ground was hard and dry, unbroken, not rolled over by wheels. The doer was someone who left no trace.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "undo-it-and-see-who-does-it-again": [
+  {
+   "find": "undo-it-and-watch",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 407-435",
+   "account": "The guards sweep the dust off the corpse and sit down upwind on the hill. After a dust storm at noon they see Antigone, who cries out at the bare body and scatters dust and pours libations again. They rush in and charge her with both acts, and she denies neither.",
+   "quote": "we swept away all the dust that covered",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hope-helps-and-deceives-in-equal-measure": [
+  {
+   "find": "hope-helps-half",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 615-625",
+   "account": "The chorus sings that wide-ranging hope is good for many men, and for an equal number a false lure. It comes on one who knows nothing until he burns his foot. To a man whose mind a god leads to ruin, evil seems good.",
+   "quote": "The deception comes to one who is wholly unawares until he burns his foot on a hot fire.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "both-instruments-fail-and-that-is-the-reading": [
+  {
+   "find": "dead-instrument-is-a-reading",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 998-1022",
+   "account": "At his old seat of augury Teiresias cannot understand the cries of the birds, and hears that they tear each other. In fear he tries burnt sacrifice, and it will not burn. He tells Creon that birds and dogs have fouled the altars with flesh of the unburied man, so the gods take no prayer and no bird gives a clear sign.",
+   "quote": "Such was the failure of the rites that yielded no sign, as I learned from this boy.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-record-weighed-once-the-adviser-has-left": [
+  {
+   "find": "past-record-turns-the-ruler",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 991-995",
+   "account": "Creon says he never used to stand apart from the seer's will, and that he can attest his benefits. Teiresias says that is why he steered the city straight. Creon rejects his advice all the same in what follows (1033-1063).",
+   "quote": "I have felt and can attest your benefits.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "past-record-turns-the-ruler",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1091-1106",
+   "account": "Teiresias has left. The chorus says that in all its years he was never a false prophet to the city. Creon says he knows it too and is troubled; he asks what to do, promises to obey and, after one more protest, yields.",
+   "quote": "I know that he has never been a false prophet to our city.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-soft-version-that-will-soon-be-found-out": [
+  {
+   "find": "no-softening-that-will-be-found-out",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1192-1256",
+   "account": "Eurydice asks for the news again. The messenger says that he will leave out no word, for why soothe her with words in which he must later be found false. He tells her all of her son's death. She goes in without a word and kills herself.",
+   "quote": "For what good would it do that should I soothe you with words in which I must later be found false?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "did-you-know-and-dare": [
+  {
+   "find": "admit-know-dare",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 441-470",
+   "account": "Creon asks Antigone whether she admits the deed, and she does. He lets the guard go, then asks her to say briefly whether she knew of the edict; she says it was public. He asks whether she dared overstep the law even so. She says yes and gives her reasons, and he condemns her all the same.",
+   "quote": "did you know that an edict had forbidden this?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-penalty-shows-the-harm": [
+  {
+   "find": "same-measure-curse",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 921-928",
+   "account": "Antigone asks what law of the gods she has broken. If the gods approve of her doom she will come to know her guilt after it. If her judges are guilty, she wishes them no greater evil than they do to her unjustly.",
+   "quote": "But if the guilt lies with my judges, I could wish for them no greater evils than they inflict unjustly on me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-valid-rules-and-nobody-ranks-them": [
+  {
+   "find": "older-law-against-decree",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 450-470",
+   "account": "Antigone tells Creon that neither Zeus nor Justice published his edict. She did not think a mortal's decree could override the unwritten laws of the gods, whose beginning no one knows. She would rather die than answer to the gods for breaking them, and Creon condemns her.",
+   "quote": "that a mortal could override the unwritten",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "older-law-against-decree",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1108-1114",
+   "account": "After the seer's prophecy Creon goes to free Antigone and undo what he ordered. He says he now fears it is best to keep the established laws to the end of life. She is dead when he arrives.",
+   "quote": "I am held by the fear that it is best to keep the established laws to life’s very end.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "scholar": "That the established laws he means are the gods' laws of burial is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "asks-who-is-behind-it-and-never-whether-it-is-true": [
+  {
+   "find": "one-motive-for-all-dissent",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 280-303",
+   "account": "The chorus wonders whether gods did the burial. Creon says no: men who mutter against him in the city bribed the guards. He goes on to call money the worst thing current among men.",
+   "quote": "By those men, I am certain, they were led astray and bribed to do this deed.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-motive-for-all-dissent",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 321-326",
+   "account": "The guard says he did not do it. Creon answers that he did, and sold his life for silver. The guard replies that it is sad when the judge judges wrong; the next scene shows that he was not the doer.",
+   "quote": "Yes, and what is more, you sold your life for silver.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-motive-for-all-dissent",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1033-1063",
+   "account": "Teiresias tells Creon that his will has made the city sick. Creon answers that seers have long traded in him and that their clan loves money. Only after the seer has spoken his prophecy and gone does Creon say he is troubled.",
+   "quote": "Yes, for the prophet-clan was ever fond of money.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "full-speeches-short-lines-and-no-judge": [
+  {
+   "find": "speech-speech-even-chorus",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 639-725",
+   "account": "Creon speaks at length on obedience and Haemon at length on listening. The chorus says each should learn from the other, as there were wise words on both sides. The two at once begin to quarrel.",
+   "quote": "On both sides there have been wise words.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "charge-fits-the-one-who-made-it": [
+  {
+   "find": "same-warning-both-ways",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 473-479",
+   "account": "Creon says of Antigone that over-hard spirits most often fall, as the stiffest iron is seen to snap, and spirited horses are ruled by a small bit. There is no place for pride, he says, in one who is another's slave.",
+   "quote": "Yet remember that over-hard spirits most often collapse. It is the stiffest iron, baked to",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "same-warning-both-ways",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 710-718",
+   "account": "Haemon tells Creon that trees which yield to a winter torrent save their branches and stiff ones perish. A pilot who never slackens the sheet upsets his boat. He asks his father to give way. Creon does so only later, after the seer has come.",
+   "quote": "yield to it and save their branches, while the stiff and rigid perish root and all?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "scholar": "Haemon does not refer back to his father's words about iron; that the two pictures answer each other is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "full-force-after-a-recorded-objection": [
+  {
+   "find": "obeys-and-asks-pardon",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 61-68",
+   "account": "Ismene tells her sister that they are ruled by the stronger and must obey in this and in worse. She will ask those below for pardon, since she is forced. Antigone answers that she would not now take her help even if it were offered.",
+   "quote": "I, therefore, will ask those below for pardon, since I am forced to this, and will obey those who have come to authority.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "talk-outside-his-hearing-brought-in": [
+  {
+   "find": "fear-hides-dissent",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 499-511",
+   "account": "Antigone says all present would approve of her if fear did not grip their tongues. Creon says she alone of the Thebans sees it so. She answers that they do too, but hold their tongues for him.",
+   "quote": "They do, too, but for you they hold their tongues.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "fear-hides-dissent",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 688-700, 733-739",
+   "account": "Haemon tells his father that citizens dare not say in his face what would offend him, but he hears the city moan for the girl in the dark. Creon asks whether Thebes shall tell him how to rule. Haemon says a city that belongs to one man is no city.",
+   "quote": "But I can hear these murmurs in the dark, how the city moans for this girl",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "swap-counts-as-two-faults": [
+  {
+   "find": "two-in-each-others-place",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1064-1076",
+   "account": "Teiresias tells Creon that he has lodged a living soul in the grave and keeps above a corpse that belongs to the gods below. The Furies wait for him, and he will pay with one of his own children, corpse for corpses.",
+   "quote": "while you detain in this world that which belongs to the infernal gods, a corpse unburied, unmourned, unholy.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "left-to-rot-and-carried-to-all": [
+  {
+   "find": "one-breach-fouls-the-shared-channel",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1015-1022",
+   "account": "Teiresias tells Creon that his will has made the city sick. Birds and dogs have brought flesh of the unburied man to all the altars and hearths. So the gods take no more prayer or sacrifice from the city, and no bird gives a clear sign.",
+   "quote": "the altars of our city and our hearths have one and all been tainted by the birds and dogs with the carrion",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-breach-fouls-the-shared-channel",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 1080-1083",
+   "account": "In his second speech Teiresias says that the cities are stirred up in hostility. Dogs, wild beasts or birds have carried an unholy stench from the mangled dead home to the city of each. The play does not show what those cities then do.",
+   "quote": "carrying an unholy stench to the city that held each man’s hearth.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "never-said-before-the-facts-changed": [
+  {
+   "find": "vow-undone-by-new-facts",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 327-331, 388-394",
+   "account": "The guard leaves saying Creon will not see him come there again. He comes back with the prisoner, says no man should swear he will not do a thing, and notes that he is there against his sworn oath.",
+   "quote": "there is nothing that a man can rightly swear he will not do. For second thought belies one’s first intent.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "declined-before-so-no-share-after": [
+  {
+   "find": "share-only-by-the-hand",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 41-81",
+   "account": "Antigone asks Ismene to help lift their brother's corpse. Ismene says they must obey those in power and will ask the dead for pardon. Antigone then says she would not take her as a partner even if she were willing later, and goes to do it alone.",
+   "quote": "would I welcome you as my partner in this action. No, be the sort that pleases you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "share-only-by-the-hand",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 531-560",
+   "account": "Creon asks Ismene whether she affirms her share in the burial or denies knowledge. She says she did it, as long as Antigone concurs. Antigone refuses: Ismene was not willing to help and was given no part. Ismene still says the offence is the same for both. Creon at first condemns both, and later spares the one who put no hand to it (771).",
+   "quote": "No, justice will not permit you to do this, since you were not willing to help with the deed, nor did I give you a part in it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "lots-for-the-bad-report-a-volunteer-for-the-good": [
+  {
+   "find": "lot-for-the-dangerous-errand",
+   "work": "Antigone",
+   "author": "Sophocles",
+   "date": "about 441 BC",
+   "place": "Antigone 395-400",
+   "account": "The guard comes back with Antigone as his prisoner. He says no lots were cast this time: this piece of luck is his alone, and it should set him free of the trouble.",
+   "quote": "This time there was no casting of lots. No, this piece of luck has fallen to me, and me alone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

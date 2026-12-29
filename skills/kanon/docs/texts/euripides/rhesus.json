@@ -1,0 +1,821 @@
+{
+ "shibboleth": [
+  {
+   "find": "identify-by-speech-then-ask",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 284-303",
+   "account": "The herdsman tells Hector that his people drove their flocks to the heights, fearing Greek raiders. When they heard voices that were not Greek they stopped being afraid. He went to those scouting the road and asked them in Thracian who led them and whose son he was, and then stayed to see Rhesus pass.",
+   "quote": "Then I went and questioned in the Thracian tongue those who were reconnoitring the road for their lord, who it was that lead them,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "many-false-reports-late-orders": [
+  {
+   "find": "stale-word-of-a-captive",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 574-584",
+   "account": "Diomedes says that Dolon surely told them Hector's couch was here, but it is empty. They wonder whether his company has moved to form some stratagem. Odysseus says that some god is preserving Hector and that they should go back. Hector had in fact gone to show Rhesus his quarters.",
+   "quote": "Yet Dolon surely said that here was Hector’s couch, against whom this sword of mine is drawn.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "scholar": "That they caught and questioned Dolon is a reader's inference; the text says that he spoke and that they killed him.",
+   "checked": "opened"
+  }
+ ],
+ "all-but-his-own": [
+  {
+   "find": "trial-of-skill-with-a-penalty",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 915-925",
+   "account": "The Muse recalls how she and her sisters went to Mount Pangaeus for a great trial of minstrel skill with the Thracian singer Thamyris. They blinded him, who had often reviled their craft. She does not say how the singing itself went. On the way there she met Strymon, and so became the mother of Rhesus.",
+   "quote": "furnished forth with all our music for one great trial of minstrel skill with that clever Thracian bard; and we blinded him,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "count-the-flock-not-the-watchman": [
+  {
+   "find": "sentries-report-as-cover",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 41-51",
+   "account": "The chorus of sentries tells Hector about the fires in the Greek camp. They say they grew suspicious and came to tell him so that he will have no cause to blame them afterwards. Hector says they come in good season.",
+   "quote": "and came to tell you, so that you may have no cause to blame me hereafter.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sentries-report-as-cover",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 808-832",
+   "account": "Hector says the sentries were there to guard the army and swears they will get the scourge or the axe. They answer that they came to him with news of the fires and never slept, and offer to be buried alive if they are found at fault. The charioteer breaks in with his own charge, and no punishment is carried out in the play.",
+   "quote": "when I brought news to you that the Argive army was kindling fires about the ships;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "all-clear-signal-in-a-captives-hands": [
+  {
+   "find": "password-taken-from-a-captive",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 570-573",
+   "account": "Inside the Trojan camp Odysseus asks whether Diomedes knows the password in case the guard is roused. Diomedes says it is Phoebus, and that he heard Dolon use it.",
+   "quote": "Yes, it is Phoebus; I heard Dolon use it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "scholar": "That they caught and questioned Dolon is a reader's inference; the text says that he spoke and that they killed him.",
+   "checked": "opened"
+  },
+  {
+   "find": "password-taken-from-a-captive",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 675-691",
+   "account": "The sentries seize Odysseus and ask who he is. He threatens, tells them to stop, asks whether they have slain Rhesus and calls himself a friend. Asked again for the password he says Phoebus; the chorus says right and has the spears held back. He says he saw the men somewhere there, they turn to the hunt, and he gets away.",
+   "quote": "Right! every man hold back his spear!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-hand-and-those-who-hired-it": [
+  {
+   "find": "blame-climbs-to-the-top",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 890-949",
+   "account": "The Muse, mother of Rhesus, first says that Odysseus killed him and will pay. She curses Diomedes, Odysseus and Helen, and speaks of the embassies that persuaded her son to come. Then she turns to Athena and says that she alone is to blame and that neither Odysseus nor Diomedes had anything to do with it.",
+   "quote": "This was your doing, Athena; you alone are to blame for his death —neither Odysseus nor the son of Tydeus",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-place-one-day-one-deed": [
+  {
+   "find": "play-of-one-night",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 1-10",
+   "account": "The chorus of guards comes straight to Hector's couch by night and calls for someone awake to fetch him. Nobody explains the war or the place first; the first subject is news from the fourth watch.",
+   "quote": "from the warriors who were set to guard the assembled army during the fourth watch of the night.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "scholar": "Ancient notes speak of an opening speech that is now lost, so the bare start may not be the first design (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "play-of-one-night",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 983-995",
+   "account": "The chorus leader tells Hector that day is dawning and that any plan must be carried out now. Hector orders the allies to arm and hopes to fire the ships. The chorus goes to arm and says that perhaps the god will give victory, and the play ends there.",
+   "quote": "now is the time, for day is dawning.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "sure-man-sets-his-own-penalty": [
+  {
+   "find": "accused-names-his-own-penalty",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 820-832",
+   "account": "Hector has threatened the sentries with death. They answer that they brought him the news of the fires and never slept, and that they are guiltless. If he finds later that they did wrong in word or deed, he may bury them alive. Nobody looks into it in the play.",
+   "quote": "bury me alive beneath the earth; I ask no mercy.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "next-step-waits-for-the-effect": [
+  {
+   "find": "orders-for-each-answer",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 137-146",
+   "account": "Hector tells Aeneas what will follow from the spying. If there is a plot, Aeneas shall be there to hear the report. If the Greeks are starting to flee, he shall listen for the trumpet, for then Hector will attack that same night. The spy never comes back, so neither answer arrives.",
+   "quote": "but in case they are starting off in flight, with eager ear await the trumpet’s call,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "need-met-though-asked-badly": [
+  {
+   "find": "accused-cares-for-the-accuser",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 866-881",
+   "account": "The charioteer holds that no enemy struck him. Hector says he may think so, and offers his own house for shelter and cure. The man asks how murderers' hands can care for him, then says that his tongue charges no one but that Justice is over all. Hector has him carried to the palace and tended.",
+   "quote": "Take him away; carry him to my palace and tend him carefully, that he may have no fault to find.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "appeal-to-a-rule-the-hearer-does-not-hold": [
+  {
+   "find": "rule-the-foe-does-not-keep",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 510-517",
+   "account": "Rhesus hears of Odysseus' stealth and says that no brave man kills his foe in secret. He says he will impale Odysseus at the gates for the vultures if he catches him alive. The threat is never carried out: that night Rhesus is killed asleep.",
+   "quote": "No brave man thinks it right to kill his foe in secret, but to meet him face to face.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "rebuked-leader-withdraws-and-opens-the-floor": [
+  {
+   "find": "leader-yields-to-the-room",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 105-139",
+   "account": "Aeneas tells Hector that he is bold but not as wise, since each man has his own gift. The chorus says it likes the plan of a spy and dislikes hazardous commands in generals. Hector answers that since all favour it, it shall prevail, and sends Aeneas to calm the allies.",
+   "quote": "Since this finds favor with you all, prevail.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "leader-yields-to-the-room",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 319-341",
+   "account": "Hector does not want Rhesus, who comes when the danger seems past, and will have him only as a guest. The chorus leader says that turning allies away earns hatred, and the herdsman says his mere look would frighten the foe. Hector says both are right and lets him join the allies.",
+   "quote": "You counsel rightly; you too take the proper view.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-one-all-depend-on-threatens-to-stop": [
+  {
+   "find": "patron-stops-the-gifts",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 938-949",
+   "account": "The Muse tells Athena that she and her sisters have honoured Athena's city most. Orpheus, cousin of the dead man, showed its people the mysteries, and Musaeus was trained by them. Her dead son is the reward for this, and she says she will bring no other learned man there.",
+   "quote": "And here is your reward for this; in my arms I hold my child and mourn for him. I’ll bring to you no other learned man.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-line-marked-seen-told-or-guessed": [
+  {
+   "find": "rumour-weighed-by-who-saw",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 653-660",
+   "account": "Paris tells the one he takes for Cypris that a rumour of Greek spies is among the guards. One man says so who did not see them; another saw them come and cannot describe them. So he is on his way to Hector's tent. He is then talked out of it.",
+   "quote": "One man, that did not see them, says so, while another, that saw them come, cannot describe them;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "witness-parts-seen-from-guessed",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 789-807",
+   "account": "The wounded charioteer has told of the groans, the blood and the blow he got. He says he knows what happened, for he saw it, but not how the others died or by whose hand. He adds that he can surmise that friends did it. The chorus leader tells him not to suspect them, since enemies did it.",
+   "quote": "I know what happened, for I saw it; but how the victims met their death I cannot say, nor at whose hand. But I can well surmise we have our friends to thank for this grief.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "leave-while-the-win-is-fresh": [
+  {
+   "find": "enough-done-to-go-home",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 580-607",
+   "account": "Hector is not found. Diomedes would go for Aeneas or Paris and says it would be shameful to return without doing harm. Odysseus asks how they would find them in the dark, and points to the spy they have killed and his spoils. Diomedes agrees to go home; then Athena stops them and names Rhesus.",
+   "quote": "What! no harm! Have we not slain Dolon who spied upon the anchored fleet, and have we not his spoils safe here? Or do you expect to sack the entire camp?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "lookout-calls-the-end",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 668-674",
+   "account": "Once Paris has gone, Athena calls loudly to Odysseus and Diomedes. She bids them sheathe their swords, for the Thracian chief is dead and the horses are taken, and the enemy knows and is coming. They are to flee to the ships. The guards then run in on them.",
+   "quote": "For the Thracian chief lies dead and his horses are captured, but the enemy know it, and are coming against you; fly with all speed to the ships’ station.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-holds-while-the-other-fetches": [
+  {
+   "find": "watch-leaves-to-wake-its-relief",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 527-576",
+   "account": "The guards ask whose watch it is and go through who woke whom. Theirs is the fourth, and the Lycians have the fifth, as the lot decided. They are sleepy and worried about the spy, and all go to wake the Lycians. As they leave, Odysseus and Diomedes come in with drawn swords. They pass the guard unseen and find Hector's own bivouac empty.",
+   "quote": "My counsel is we go and rouse the Lycians for the fifth watch, as the lot ordained.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "harmless-reason-for-a-missing-sign": [
+  {
+   "find": "warning-explained-away",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 770-798",
+   "account": "The charioteer gets up to feed the horses and sees two men roaming about. He calls to them to keep off, thinking they may be thieves from the allies; they do not answer and he sleeps again. He dreams that wolves ride his horses, wakes to the groans of dying men and is himself stabbed.",
+   "quote": "I called out to them to keep away from the army, for I thought they might be thieves from our allies. Nothing from them, so I too said no more, but came back to my couch and slept again.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "probe-with-what-is-lost-anyway": [
+  {
+   "find": "scout-before-commit",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 76-146",
+   "account": "Hector takes the fires as proof that the Greeks are fleeing and wants to attack in the dark. The chorus leader says he hastens before he knows. Aeneas asks for sure proof, then describes a rout at the ditch and palisades if the enemy stands firm, and Achilles still to be faced even after a win. He advises that the army sleep under arms while a volunteer spies. The chorus agrees and Hector gives way. The spy is killed and never reports.",
+   "quote": "but if this signalling is a trap to catch us, we shall discover from the spy the enemy’s designs",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "wait-for-the-one-with-the-right": [
+  {
+   "find": "check-that-never-reports",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 555-564",
+   "account": "The guards ask why the scout does not come. He has been gone so long that they fear he fell into an ambush and was killed. They do nothing about it but go to wake the next watch.",
+   "quote": "Why does not our scout draw near, whom Hector sent to spy on the fleet? He is so long away, I have my fears.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "check-that-never-reports",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 860-865",
+   "account": "Hector, accused of the killing of Rhesus, says it is the work of Odysseus. He adds that he is a little troubled that Odysseus may have met and killed Dolon as well, since Dolon has been gone long. He gives no order about it.",
+   "quote": "for he has been gone a long time and does not appear.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "check-that-never-reports",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 983-995",
+   "account": "At daybreak Hector orders the allies to arm and wait for the trumpet, and hopes to pass the enemy's walls and burn the ships. Neither he nor the chorus mentions the spy or the question he was sent to settle.",
+   "quote": "Go, bid our allies arm at once and yoke the horses; torch in hand you must await the blast of the Etrurian trumpet; for I hope to pass beyond their army",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "cause-never-told-to-the-one-it-hit": [
+  {
+   "find": "truth-comes-after-the-accuser-has-left",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 875-951",
+   "account": "The charioteer holds that Hector killed his own allies, and Hector has him carried off to be tended. Then the Muse appears above with the body of Rhesus. She says that Odysseus killed him and curses Diomedes with him; later she says that Athena alone is to blame. The chorus leader remarks that the charioteer reviled them in vain. The play does not show anyone telling him.",
+   "quote": "Vainly it seems the Thracian charioteer reviled us with plotting this man’s murder, Hector.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "lone-warning-against-owner-and-expert": [
+  {
+   "find": "warning-beaten-by-many-askers",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 899-937",
+   "account": "The Muse says her son left in spite of her warnings and his father's prayers. She knew his doom and forbade him to go to Troy. Hector's sages and countless embassies persuaded him to go and help his friends, and he is dead.",
+   "quote": "in my knowledge of your doom; but Hector’s sages and those countless embassies persuaded you to go and help your friends.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "closed-when-the-one-who-lost-has-it-back": [
+  {
+   "find": "restored-but-out-of-reach",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 962-973",
+   "account": "The Muse foretells that her son will be restored to life as a deified man, hidden in a cavern of the silver-bearing land. For her he will be as one dead, for he will never meet his mother again. This is what she says will happen; the play ends before it.",
+   "quote": "but he will lie hidden in a cavern of the land with veins of silver, restored to life, a deified man, just as the prophet of Bacchus dwelt in a grotto beneath Pangaeus, a god whom his votaries honored.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "both-sides-scout-on-the-same-night": [
+  {
+   "find": "errand-returned-upon-the-sender",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 219-223",
+   "account": "Dolon leaves for the Greek ships. He says he will come back before dawn with the head of Odysseus or of Diomedes as proof that he was there. He does not come back.",
+   "quote": "I shall return in safety, and bring to you the head of Odysseus",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "errand-returned-upon-the-sender",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 565-594",
+   "account": "Odysseus and Diomedes are inside the Trojan camp. They know the password and Hector's sleeping place from Dolon. Odysseus says that they have killed him and have his spoils safe, and that this is gain enough to go home with. Athena then sends them on to kill Rhesus.",
+   "quote": "Have we not slain Dolon who spied upon the anchored fleet, and have we not his spoils safe here?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "counts-on-the-enemy-to-wait-too": [
+  {
+   "find": "rule-that-assumes-the-foe-waits",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 59-69",
+   "account": "Hector tells the sentries that he wanted to go on and attack by night. His seers persuaded him to wait for dawn and then leave no Greek in the land. He now complains that the Greeks do not wait for the counsels of his soothsayers. That they are fleeing is his own reading of the fires; the chorus leader says at once that they do not know it.",
+   "quote": "But those others do not await the counsels of my soothsayers; darkness turns runaways to heroes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "neighbour-settled-before-the-long-march": [
+  {
+   "find": "secure-the-rear-first",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 424-442",
+   "account": "Rhesus explains his lateness to Hector. The Scythians made war on the eve of his march; he beat them, took their children as hostages and set a yearly payment. After that he crossed sea and land to Troy.",
+   "quote": "and appointed the yearly tribute they should pay my house, I have come, sailing across the sea’s mouth,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "newcomer-outside-the-lines-sets-no-watch": [
+  {
+   "find": "guest-camped-outside-the-guard",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 518-526",
+   "account": "Hector says he will show Rhesus a spot where his army can pass the night apart from the rest. He gives him the password and tells him to go in front of the ranks and keep a watchful guard, and to receive the spy Dolon.",
+   "quote": "You must advance in front of our ranks and keep a watchful guard, and receive Dolon,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "guest-camped-outside-the-guard",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 613-621",
+   "account": "Athena tells Odysseus where Rhesus lies. He is close by, not with the other troops but outside the ranks, where Hector has put him, and his white horses are easy to see in the dark. She bids them kill him and take the horses, and they do.",
+   "quote": "Here lies he close at hand, not marshalled with the other troops, but outside the ranks Hector has given him quarters,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "guest-camped-outside-the-guard",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 762-803",
+   "account": "The charioteer says that once they had quarters and password the Thracians lay down tired. They set no guard and laid out no arms, because their prince had been told that the Trojans were now masters. Two men came in the night, killed Rhesus and others, wounded the charioteer and got away with horses and chariot.",
+   "quote": "for our prince was told that you were masters now, and had encamped hard on their ships; so carelessly we threw ourselves down to sleep.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "names-both-tasks-and-lets-him-choose": [
+  {
+   "find": "split-the-work-by-skill",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 622-626",
+   "account": "Odysseus tells Diomedes to kill the Thracians or leave that to him and see to the horses. Diomedes takes the killing and gives Odysseus the horses, since he is good at clever tricks and has a ready wit.",
+   "quote": "For you are well versed in clever tricks, and have a ready wit. And it is right to station a man where he may best serve.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "late-friend-guest-or-partner": [
+  {
+   "find": "late-friend-gets-the-guests-place",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 319-341",
+   "account": "Hector hears that Rhesus is coming. He says he comes to the feast though he was not with the hunters, and may come to the table as a guest, not as an ally. The chorus leader says that to turn allies away earns hatred, and the messenger that his look alone would frighten the foe. Hector lets him join the allies.",
+   "quote": "for he comes to the feast, although he was not with the hunters when they took the prey, nor did he join his spear with theirs.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "scholar": "The feast and the hunt are Hector's image; the ranking as guest or ally is his ruling.",
+   "checked": "opened"
+  }
+ ],
+ "price-named-before-the-risk": [
+  {
+   "find": "wage-named-before-the-deed",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 149-194",
+   "account": "Dolon offers to spy, but asks for fitting pay. Hector offers a royal bride, gold, captives and spoils, keeping back his own rule and the captains of the fleet; Dolon declines each and at last asks for Achilles' horses. Hector wants them himself, yet says he will not break his word. The horses are still with Achilles, and Dolon is later killed on the errand.",
+   "quote": "Yet, for I urged you on, I will not break my word;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-target-and-what-to-leave-alone": [
+  {
+   "find": "seer-of-the-whole-picks-the-target",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 595-621",
+   "account": "Athena tells Odysseus and Diomedes that if Rhesus lives till dawn neither Achilles nor Aias can stop him from destroying the fleet. They are to kill him and leave Hector, who will die by another hand. She says where he lies and that his white horses shine in the dark.",
+   "quote": "Slay him, and all is yours; let Hector’s sleep alone, no throat-cutting slaughter; for he shall find death at another hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seer-of-the-whole-picks-the-target",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 627-641",
+   "account": "Paris comes up alone, and Diomedes asks whether he should not head the list of the slain. Athena says he cannot overreach destiny and that Paris is not to fall by his hand. She sends the two on to their appointed work and deals with Paris herself.",
+   "quote": "It is not decreed that he should fall by your hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "exception-paid-with-an-old-favour": [
+  {
+   "find": "debt-called-in-below",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 962-966",
+   "account": "The Muse says that her son shall not go into the dark earth. She will beg the bride of the nether world to release his soul, since that goddess is in her debt and should show honour to the friends of Orpheus. She says how he will live after; the play does not show the prayer answered.",
+   "quote": "debtor as she is to me, show that she honors the friends of Orpheus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "sworn-in-anger-and-never-done": [
+  {
+   "find": "sworn-penalty-then-dropped",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 808-832",
+   "account": "Hector blames the sentries for letting the spies in and out. He swears by Zeus that the scourge or the axe awaits them, or else he is to be held a mere coward. They plead that they reported and kept awake. The charioteer then accuses Hector himself. The sentries are not punished in the play; at dawn Hector's order to arm goes out through them.",
+   "quote": "either the scourge or the headsman’s axe awaits you for such conduct; or else consider Hector to be nothing, a mere coward.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "news-guessed-from-who-brings-it": [
+  {
+   "find": "messenger-judged-by-his-dress",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 264-281",
+   "account": "A herdsman says he has news for his master. Hector assumes it is about sheep, calls the rustic mind dull and points him to the palace. The man grants that herdsmen are dull, then says that a chief with a countless army is on the way as an ally. Hector now questions him and learns that it is Rhesus.",
+   "quote": "Cease your tale of how the sheep-fold fares; I have battles to fight and spears to wield.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "quietly-passed-on-to-fitter-keepers": [
+  {
+   "find": "child-passed-down-a-chain",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 926-937",
+   "account": "The Muse says that she felt shame before her sisters and sent her newborn son to his father, the river Strymon. He gave him not to mortals but to the fountain nymphs, who reared him well, and he came to rule Thrace. She later forbade him to go to Troy, and he went.",
+   "quote": "I sent you to the swirling stream of your father, the river; and Strymon did not entrust your nurture to mortal hands, but to the fountain nymphs.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "alarm-not-raised-so-as-not-to-disturb": [
+  {
+   "find": "alarm-kept-quiet-so-as-not-to-disturb",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 688-691",
+   "account": "The sentries have just let Odysseus go because he gave the password. They want to follow the intruders and ask whether to shout for aid. One answers that it would be strange to disturb friends with wild alarms by night, so they do not shout. The men are gone, and soon the wounded charioteer comes with the news that Rhesus is dead.",
+   "quote": "No, it would be strange conduct to disturb our friends with wild alarms by night.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "scholar": "Earlier that night Hector and Aeneas had both reproached them for rousing the army (17-18, 87-89). That this is why they now keep quiet is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "title-taken-in-place-of-the-password": [
+  {
+   "find": "password-asked-title-given",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 11-16",
+   "account": "Hector is woken in the dark and asks who is there, whether it is a friend, and for the password. The chorus answers only that they are sentinels of the army. Hector does not ask for the word again; he asks why they are in such haste. They are in fact his own guards.",
+   "quote": "Who is this? Is it a friend who calls? Who are you? Your password? Speak!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-shared-enemy-as-a-passport": [
+  {
+   "find": "abuse-your-own-side-to-be-let-in",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 497-509",
+   "account": "Hector tells Rhesus what Odysseus has done to Troy. He came inside the walls in beggar's clothes, loudly cursing the Greeks, though he was sent as a spy. He went out again after killing the guards at the gate.",
+   "quote": "clad as a vagrant in a beggar’s garb, and loudly did he curse",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "abuse-your-own-side-to-be-let-in",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 710-721",
+   "account": "The sentries, who have just let a man go, recall how Odysseus once came into the city in rags with a sword hidden in his cloak. He begged his living and spoke bitterly of the Atreidae, as if he were against them. They wish he had died before he set foot in Phrygia.",
+   "quote": "And like some vagrant menial he slunk about begging his living, his head rough and dirty; and he spoke bitterly of the royal house of the Atreidae—as though he were really opposed to those chiefs!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "closes-the-job-with-the-thing-itself": [
+  {
+   "find": "token-as-proof-of-the-errand",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 219-223",
+   "account": "As he leaves, Dolon promises to come back before dawn with the head of Odysseus or of Diomedes. With this clear proof they shall say that he went to the Greek fleet. He never returns; the two he named kill him.",
+   "quote": "when I have slain him, or the son of Tydeus, and with this clear proof before you you shall assert that Dolon went to the Argive fleet; for, before the dawn, I will come back home with bloodstained hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "say-what-you-saw-before-what-to-do": [
+  {
+   "find": "report-what-was-seen",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 11-51",
+   "account": "The sentries wake Hector and tell him to arm and rouse the allies. He answers that they use many words and have made no plain statement. Only then do they say that the Greeks have fires lit all night and crowd to Agamemnon's tent. They add that they were suspicious and came so that he could not blame them later.",
+   "quote": "but no plain statement have you made.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "acts-the-part-only-where-he-may-be-seen": [
+  {
+   "find": "gait-by-who-is-watching",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 204-215",
+   "account": "Dolon tells the chorus leader that he will tie a wolf-skin on his back and go on all fours near the enemy's trenches. In a deserted spot he will walk on two feet. This is his plan; later Odysseus says that he and Diomedes have killed him.",
+   "quote": "I will walk on two feet; such is the ruse I have decided on.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-big-claim-with-a-set-phrase-against-its-cost": [
+  {
+   "find": "boast-with-a-guard",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 342-387",
+   "account": "The chorus asks Nemesis to check any word that may offend, then says all it wishes. It calls Rhesus its Zeus and a very Ares and says that Achilles will die facing him.",
+   "quote": "May Nemesis, daughter of Zeus, check the word that may offend; for lo! I will utter all that it is dear",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "boast-with-a-guard",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 443-473",
+   "account": "Rhesus says that one day will be enough for him to sack the towers and kill the Greeks. The chorus asks Zeus to keep jealousy from him for his words. Rhesus then adds submission to Nemesis himself, and goes on to promise the waste of all Hellas. He is killed that same night.",
+   "quote": "Such exploits am I ready to achieve to atone for my long absence; (with due submission to Nemesis I say this); then when we have cleared this city of its foes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-all-clear-that-stops-the-report-on-its-way": [
+  {
+   "find": "false-all-clear-from-a-trusted-voice",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 636-667",
+   "account": "Paris comes to tell Hector that spies are said to be in the camp. Athena, posing as Cypris, thanks him for the honour he once did her, says that all is quiet and that Hector is settling the Thracians. Paris says he believes her and goes back to guard his post, free of fear. Meanwhile Odysseus and Diomedes kill Rhesus.",
+   "quote": "You persuade me, and I believe your words, and will go to guard my post, free of fear.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "he-would-never-against-what-was-found": [
+  {
+   "find": "clean-record-against-the-charge",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 856-867",
+   "account": "Accused of killing Rhesus for his horses, Hector says that he has dealt with allies ever since the Greeks landed and never heard a harsh word from them. He says he would not kill friends for horses, and that this is the work of Odysseus. The charioteer is not moved: he does not know this Odysseus, and no enemy struck them.",
+   "quote": "and never a harsh word have I known them say of me; but with you I am to make a beginning.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-says-it-once-then-they-go-on-to-the-work": [
+  {
+   "find": "charge-to-the-face",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 393-453",
+   "account": "Hector tells Rhesus that heralds and gifts went to him, that Hector had won him his rule in Thrace, and that others without ties of kin came and died. Rhesus replies that the Scythians attacked just as he was leaving and that he came as soon as he had beaten them. He adds that Hector has fought ten years without result. Hector does not answer the defence; he soon offers him a place in the line.",
+   "quote": "This is the charge I bring against you and utter to your face, that you may know how frank is Hector’s tongue.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "looks-like-his-work": [
+  {
+   "find": "guilt-read-from-past-acts",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 692-709",
+   "account": "The sentries ask who the man was that slipped away, and guess at his country and his god. One asks whether it is the deed of Odysseus; another says that from his former acts of course it is. Later they say they do not know whether it really was he.",
+   "quote": "If one may conjecture from his former acts, of course it is.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "guilt-read-from-past-acts",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 860-868",
+   "account": "Hector tells the charioteer that this is the work of Odysseus, since no other Greek would have planned or done it. The charioteer says he does not know this Odysseus and that no enemy struck them. Hector lets him think so.",
+   "quote": "This is the work of Odysseus; for who of all the Argives but he would have devised or carried out such a deed?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "guilt-read-from-past-acts",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 950-953",
+   "account": "The Muse has named Odysseus as the killer and then put the blame on Athena alone. The chorus leader says that the charioteer accused Hector in vain. Hector says he knew it, and that it needed no seer to say that Rhesus died by the arts of Odysseus.",
+   "quote": "I knew it; it needed no seer to say that he had perished by the arts of Odysseus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "elimination-that-crossed-off-one-too-many": [
+  {
+   "find": "who-could-have-known",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 833-855",
+   "account": "The charioteer accuses Hector of killing his allies for their horses. He asks who could have passed the Trojan lines unseen, who among the Trojans was wounded, and how an enemy could find the bed of Rhesus unless a god guided him, since they did not even know he had come. He concludes that it is Hector's plot. The audience has seen a goddess do exactly that guiding.",
+   "quote": "For what enemy could have come and found the lowly bed of Rhesus in the dark, unless some god were guiding the murderers’ steps?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "newcomers-larger-goal-is-parked": [
+  {
+   "find": "present-need-before-distant-scheme",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 467-487",
+   "account": "Rhesus proposes to march with Hector against Hellas once Troy is free. Hector says that this is no easy task and that he would be grateful just to be rid of the siege. Rhesus calls him content to suffer without repaying. Hector says he rules a great empire even so, and offers him left wing, right wing or centre.",
+   "quote": "Do not leave the present need to look to distant schemes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ],
+ "own-loss-answered-with-the-other-sides-loss": [
+  {
+   "find": "loss-weighed-by-the-other-sides-loss",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 974-982",
+   "account": "The Muse has said how her son will live on out of her reach. She then says that she will feel the sea-goddess's grief lightly, since her son Achilles must die too and Pallas will not save him. The Muses will sing the dirge for both. She ends by saying that whoever reckons up the troubles of mortals will have no children.",
+   "quote": "Pallas, your slayer, shall not save him; so true the shaft Loxias keeps in his quiver for him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "scholar": "That foretelling this makes her own grief lighter is one reading; the text says that she will feel the sea-goddess's grief lightly.",
+   "checked": "opened"
+  }
+ ],
+ "first-talk-after-the-breach-is-about-blame": [
+  {
+   "find": "sentries-report-as-cover",
+   "work": "Rhesus",
+   "author": "Euripides (ascribed)",
+   "date": "date disputed",
+   "place": "Rhesus 722-727",
+   "account": "After the intruders slip off, the sentries talk in single lines among themselves. One is afraid that Hector will blame them. Another asks what he can allege; the answer is that he will suspect. When asked what they have done, he says that the men got past them. The report they made earlier is not mentioned here.",
+   "quote": "for Hector will blame us sentinels.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg019/tlg0006.tlg019.perseus-eng3.xml",
+   "checked": "opened"
+  }
+ ]
+}

@@ -1,0 +1,962 @@
+{
+ "rule-with-its-history": [
+  {
+   "find": "one-office-holder-ends-old-practices",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:15",
+   "account": "Yohanan the high priest stopped the confession of the tithes. He also abolished the 'wakers' and the 'strikers'. Until his days the hammer used to beat in Jerusalem. In his days one did not have to ask about demai.",
+   "quote": "Yohanan the high priest stopped [the recitation] of the confession of the tithes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-denial-per-fault": [
+  {
+   "find": "closing-statement-item-by-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:10",
+   "account": "At minhah on the last festival day they made the confession. 'I have cleared out the holy portion' is second tithe and fourth year fruit, 'to the Levite' the Levites' tithe, 'to the stranger' the poor's tithe and gleanings, though these last do not prevent the confession. 'Out of the house' is hallah.",
+   "quote": "“I have cleared out the holy portion from the house” this refers to maaser sheni and the fruit of plants in their fourth year.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-statement-item-by-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:12",
+   "account": "'I have not eaten from it in my mourning': if he did he cannot make the confession. 'Nor removed any of it when unclean': the same. Then: not used for the dead, brought to the chosen house, rejoiced and made others rejoice.",
+   "quote": "thus, if he had eaten it in his mourning (aninut), he cannot make the confession",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-statement-item-by-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:11",
+   "account": "'According to all your commandments': if he took second tithe before first he cannot confess. 'I have not transgressed': not from one kind for another. 'Neither have I forgotten': to bless, and to name Your name over it.",
+   "quote": "I have not forgotten to bless You, nor to make mention of Your name over it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sold-carried-as-money-bought-again": [
+  {
+   "find": "near-brings-the-thing-far-brings-its-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:2",
+   "account": "Fourth year grapes were brought up to Jerusalem from within a day's journey on each side: Eilat to the south, Akrabat to the north, Lod to the west, the Jordan to the east. When produce increased it was decreed that they can be redeemed even if the vineyard is close to the wall. It was stipulated that the old arrangement could be restored.",
+   "quote": "was brought up to Jerusalem within a distance of one day’s journey on each side",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That those beyond a day's journey could redeem all along is a reader's inference from 'even if the vineyard was close to the wall'.",
+   "checked": "opened"
+  },
+  {
+   "find": "near-brings-the-thing-far-brings-its-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:10",
+   "account": "What was bought with second tithe money and became unclean should be redeemed; Rabbi Judah alone says it must be buried. Pressed with the case of second tithe itself, he answers that second tithe may be redeemed also when pure, at a distance from the holy place, while what was bought with its money may not.",
+   "quote": "it is because it may be redeemed also when pure at a distance from the [holy] place",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "like-runs-in-the-same-steps": [
+  {
+   "find": "mirror-list-of-two-near-cases",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:2",
+   "account": "Tithe of cattle may not be sold whole and alive, nor blemished, alive or slaughtered, nor used to betroth a wife. A first-born animal may be sold in each of those states, and used to betroth.",
+   "quote": "one may sell it when it is unblemished and alive, and when blemished [one may sell it] both alive and slaughtered, and one may betroth a wife with it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "general-rule-then-which-are-they",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:1",
+   "account": "Cases of wine with honey, fish with leek and baked dough come first. Then the rule: where the improvement can be recognized its value is shared by proportion; where it cannot, it all belongs to second tithe.",
+   "quote": "This is the general rule: whenever the improvement is recognizable the improved value [is divided] according to the proportion",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "rule-then-when-does-this-apply",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:1",
+   "account": "After the list of marks for vineyards, orlah and graves, Rabban Shimon ben Gamaliel asks when this applies, and answers: in the seventh year. The first statement is left standing unnarrowed before it.",
+   "quote": "When does this apply? In the seventh year.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-the-class-with-all-its-rules": [
+  {
+   "find": "one-classification-many-consequences",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:3",
+   "account": "On grapes of a vineyard's fourth year, Bet Shammai say the added fifth and removal do not apply, but the gleanings laws do and the poor redeem for themselves. Bet Hillel say the fifth and removal do apply, and all goes to the wine-press.",
+   "quote": "Bet Shammai says: the laws of the added fifth and removal do not apply to them; But Bet Hillel says: they do.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "straddles-the-line-root-reach-or-cut": [
+  {
+   "find": "by-root-or-by-branch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:7",
+   "account": "A tree leans over Jerusalem's wall: what is inward of the wall is inside, what is outward is outside. For olive-presses with door and space on different sides Bet Shammai count all as inside; Bet Hillel split at the wall.",
+   "quote": "what is opposite the wall and inwards is deemed as being within, and what is opposite the wall and outwards is deemed as being outside",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-root-or-by-branch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:8",
+   "account": "Temple chambers built on holy ground but open to common ground have a common interior and holy roofs. Those on common ground open to holy ground are the reverse. Those on both and open to both are split.",
+   "quote": "their interior was deemed common and their roofs were deemed holy",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-order-stands-but-shows-at-the-oath": [
+  {
+   "find": "order-of-dues-from-their-names",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:11",
+   "account": "The confession says 'according to all your commandments'. So if a man took out second tithe before first tithe he cannot make the confession.",
+   "quote": "if he took out maaser sheni before the first tithe he cannot make the confession",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-sum-laid-down-and-drawn-on": [
+  {
+   "find": "leave-a-deposit-and-draw-on-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:8",
+   "account": "A man sets aside an issar and eats half its worth. Elsewhere it is worth a pondion: he may eat another issar's worth. In the reverse case he eats another half issar. For a coin of second tithe itself a small last part is fixed: Bet Shammai say a tenth in all cases, Bet Hillel an eleventh for certain tithe and a tenth for doubtful.",
+   "quote": "and on its account he ate [the value of] half [an issar of maaser sheni] and then went to another place where [the issar] was worth a pondion",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leave-a-deposit-and-draw-on-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:9",
+   "account": "How may a second tithe sela be changed in Jerusalem? Six views run from all copper to nearly all silver. Shammai alone does not change it: he must leave it in a shop and eat as much as it is worth.",
+   "quote": "Shammai says: he must leave it in a shop and eat as much as it is worth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "declared-over-whatever-turns-out-to-be-so": [
+  {
+   "find": "declare-now-events-pick-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:10",
+   "account": "Some of a man's sons are pure and some impure. He puts down a sela and says: what the pure drink, this sela is redeemed for it. So pure and impure can drink from one jar.",
+   "quote": "“What the pure drink, this sela will be redeemed for it.” In this way the pure and the impure may drink from one jar.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "declare-now-events-pick-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:1",
+   "account": "The conscientious put down money and said that any fruit gathered from this fourth year vineyard may be exchanged for it. This stands beside the marks set to warn people off such fruit.",
+   "quote": "any fruit gathered from this vineyard may be exchanged for this money",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "declare-now-events-pick-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:4",
+   "account": "After the price is set before three people, the owner of a fourth year plant puts down money and says that whatever shall be picked from it be exchanged for this money at so many baskets for a sela. The words are said before the picking.",
+   "quote": "“Whatever shall be picked from this plant may it be exchanged for this money at the price of so many baskets for a sela.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gain-to-the-fund-cost-to-the-holder": [
+  {
+   "find": "gain-to-the-fund-cost-to-the-holder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:1",
+   "account": "Someone brings second tithe produce from the threshing-floor into the city, or jars of wine from the press. The increase in the price belongs to the second tithe. The expenses are from his own household.",
+   "quote": "the increase in the price belongs to maaser sheni and the expenses [must be covered] from his household",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-the-act-but-may-not-say-the-words": [
+  {
+   "find": "who-may-say-it-by-its-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:14",
+   "account": "Israelites and mamzerim may make the confession, but not converts or freed slaves, since they have no inheritance in the land. Rabbi Meir also bars priests and Levites, who took no share of the land. Rabbi Yose answers that they have the Levitical cities.",
+   "quote": "but not converts, nor freed slaves, since they have no inheritance in the land",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leftovers-by-a-test-at-the-bench": [
+  {
+   "find": "wrapping-follows-or-not-by-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:3",
+   "account": "A domesticated animal bought for a peace offering, or a wild one for ordinary meat: the hide becomes ordinary property, even if it is worth more than the flesh. So do the shells of walnuts and almonds.",
+   "quote": "the hide becomes hullin [non-sacred], even though the value of the hide exceeds the value of the flesh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wrapping-follows-or-not-by-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:4",
+   "account": "A wild animal bought for a peace offering, or a domesticated one for ordinary meat: the hide does not become ordinary. Nor do baskets bought together with olives or grapes.",
+   "quote": "One who bought a wild animal for a shelamim offering or a domesticated beast for non-sacrificial eating, the hide does not become hullin.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tighter-where-the-doer-gains": [
+  {
+   "find": "surcharge-for-freeing-your-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:3",
+   "account": "Owner and another man each offer a sela for second tithe, and the owner comes first because he must add a fifth. The text then gives the rule by itself: one who redeems his own second tithe must add a fifth, whether it was his own or was given to him.",
+   "quote": "When one redeems his maaser sheni he must add a fifth, whether it is his own or it was given him as a gift.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "surcharge-for-freeing-your-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:5",
+   "account": "After the rules on the price of fourth year fruit, the text says that one who redeems his own plant in its fourth year must add a fifth of its value. It makes no difference whether the fruit was his own or came as a gift.",
+   "quote": "One who redeems his own plant in its fourth year, he must add a fifth of its value",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-apart-thing-only-in-its-usual-use": [
+  {
+   "find": "use-it-only-as-it-is-usually-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:1",
+   "account": "Second tithe is for eating, drinking and anointing, each by what is usual. Its oil may not be spiced, nor may spiced oil be bought with its money, but wine may be spiced.",
+   "quote": "Second tithe is set apart for eating, for drinking and for anointing; for eating what is usually eaten",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-not-mix-what-fewer-may-then-use": [
+  {
+   "find": "do-not-narrow-who-may-use-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:2",
+   "account": "Terumah may not be bought with second tithe money, because this reduces the number of those who can eat it. Rabbi Shimon permits it and argues from offerings bought with such money. They answer that those are open to non-priests and terumah is not.",
+   "quote": "because this reduces the number of those who can eat it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gives-him-what-the-condition-asks": [
+  {
+   "find": "meet-the-condition-by-a-small-gift",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:4",
+   "account": "The mishnah before says that one who redeems his own second tithe adds a fifth. This one says a man may act in a deceptive manner here: he gives money to a grown son or daughter or Hebrew slave to redeem it for themselves. He may not do so with minor children or Canaanite slaves, because their hand is as his own hand.",
+   "quote": "because their hand is as his own hand",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "meet-the-condition-by-a-small-gift",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:5",
+   "account": "A man at the threshing-floor has no coins with him. He gives the produce to his friend as a gift, then says that it is exchanged for the money he has at home.",
+   "quote": "“Behold, this produce is given to you as a gift,” and then he may say again, “Behold, let this produce be exchanged for money which I have in the house.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "swap-the-duties-and-move-nothing": [
+  {
+   "find": "swap-the-status-leave-the-goods",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:3",
+   "account": "A man in Jerusalem has second tithe money he needs to spend, and his friend has ordinary produce. He says: let this money be exchanged for your produce. The friend now eats in purity, and he uses the money as he likes. He may not say so to an am haaretz, except with money from doubtful tithe.",
+   "quote": "It turns out that the one [must] eat his produce in purity and the other may do what he needs with his money.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "swap-the-status-leave-the-goods",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:4",
+   "account": "A man has produce in Jerusalem and second tithe money in the provinces: he says let that money be exchanged for this produce. If the money is in Jerusalem and the produce far off he may do the same, as long as he carries that produce up and eats it there.",
+   "quote": "“Let that money be exchanged for this produce.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "match-the-note-by-place-then-by-amount": [
+  {
+   "find": "found-does-not-match-the-word-left",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:12",
+   "account": "A father says there is second tithe in this corner and the son finds produce in another: it may be taken as ordinary. He said a hundred and two hundred are found: the rest is ordinary. He said two hundred and one hundred is found: it is all second tithe.",
+   "quote": "but the son found [produce] in another corner, this may be considered hullin",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hand-over-the-place-it-lies-in": [
+  {
+   "find": "hand-over-far-goods-by-word-and-lease",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:9",
+   "account": "Rabban Gamaliel and the elders were on a ship. He gave the tithe he would measure out later to Joshua and leased him its place, and the other tithe to Akiva ben Joseph to hold for the poor, with its place. Rabbi Joshua gave his to Elazar ben Azariah in the same way. They received rent from each other.",
+   "quote": "“The tithe which I shall measure out in the future is given to Joshua, and the place which it is in is leased to him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "less-trusted-get-only-the-doubtful-kind": [
+  {
+   "find": "give-the-less-trusted-only-the-lighter-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:3",
+   "account": "A man in Jerusalem exchanges his second tithe money for his friend's ordinary produce, and the friend then has to eat it in purity. He may not say this to an am haaretz, except when the money came from second tithe of doubtfully tithed produce.",
+   "quote": "But he may not say thus to an am haaretz except when [the money was] from [second tithe of] demai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the am haaretz is not trusted to eat it in purity is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "give-the-less-trusted-only-the-lighter-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:6",
+   "account": "A man took over second tithe at two selas and its worth fell to one. He may pay the owner one sela of ordinary money and one of his own second tithe money. If the owner is an am haaretz, he gives him of doubtful tithe.",
+   "quote": "If the owner was an am haaretz, he should give him out of [maaser sheni of] demai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pay-a-due-only-from-its-like": [
+  {
+   "find": "pay-a-due-only-from-its-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:11",
+   "account": "In the confession over tithes a man says he has broken none of the commandments. This is read as: I did not set apart from one kind for another, from plucked for attached, from new for old or old for new.",
+   "quote": "I have not set apart [tithes] from one kind for a different kind",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-passes-as-coin": [
+  {
+   "find": "what-passes-as-coin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:2",
+   "account": "Second tithe may not be redeemed with unstamped coins, with coins that are not current, or for money which is not in one's possession. The three are given in one line as things that may not be used.",
+   "quote": "One may not redeem second tithe with unstamped coins, nor with coins which are not current, nor for money which is not in one's possession.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-in-it-may-not-go-out": [
+  {
+   "find": "once-in-it-may-not-go-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:5",
+   "account": "Second tithe money may be brought into Jerusalem and taken out again. Produce may only be brought in. Rabban Shimon ben Gamaliel says that produce may go out again too.",
+   "quote": "but [second tithe] produce may only be brought in, but not taken out again",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "once-in-it-may-not-go-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:6",
+   "account": "Finished produce that only passed through Jerusalem must have its second tithe brought back and eaten there. For unfinished produce on its way to press or drying, Bet Shammai say the same and Bet Hillel let it be redeemed. Another report puts the dispute elsewhere.",
+   "quote": "Produce whose processing was completed and it passed through Jerusalem, its second tithe must be brought back and eaten in Jerusalem.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "closing-the-lid-is-the-moment": [
+  {
+   "find": "closing-the-lid-is-the-moment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:12",
+   "account": "Jars filled with second tithe wine: before corking they do not take on its status, after it they do. Before, they are neutralized in a hundred and one; after, they bind in any amount. Before, terumah from one jar serves all; after, from each apart. Lent jars never take the status, even corked.",
+   "quote": "Before they are corked terumah may be taken from one jar for all the others, but after they are corked terumah must be taken from each jar separately.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-the-lid-is-the-moment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:13",
+   "account": "To reverse it, Bet Shammai have the jars opened and emptied into the press. Bet Hillel have them opened and not emptied.",
+   "quote": "they must be opened but need not be emptied",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-buy-that-cannot-serve-does-not-count": [
+  {
+   "find": "a-buy-that-cannot-serve-does-not-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:5",
+   "account": "One who bought water or salt, or produce still joined to the soil, or produce that cannot reach Jerusalem, has not purchased second tithe. The text gives no reason and does not say what becomes of the money.",
+   "quote": "One who bought water or salt, or produce still joined to the soil, or produce which cannot reach Jerusalem, he has not purchased maaser [sheni].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the common ground is unfitness for the use is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "local-custom-says-what-the-act-is": [
+  {
+   "find": "local-custom-gives-the-act-its-meaning",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:3-4",
+   "account": "A man buys sealed jars of wine with second tithe money. Where wine is usually sold sealed, the jars become ordinary property. Where it is usually sold open, the jars do not, whether these were open or sealed.",
+   "quote": "Sealed jars of wine [which were bought] in a place where they were usually sold sealed, the jars are hullin.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "local-custom-gives-the-act-its-meaning",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:13",
+   "account": "Bet Shammai have the corked jars opened and emptied into the press, Bet Hillel only opened. This is where jars are usually sold closed; where they are usually sold open the jar does not go back to being ordinary. If the seller is strict with himself and sells only by measure, it does. Rabbi Shimon adds: also when he says that he sells the wine from its jar.",
+   "quote": "in a place where they are usually sold open, the jar does not revert to hullin",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "words-make-it-gift-or-payment": [
+  {
+   "find": "same-transfer-other-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:1",
+   "account": "One should not ask a friend to carry second tithe up to Jerusalem in order to divide it, but may ask him to carry it up so that both eat and drink of it there. As a free gift people may give it to each other.",
+   "quote": "Rather he should say to him, “Carry it up that so that we may eat and drink of it in Jerusalem.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-transfer-other-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:1",
+   "account": "Second tithe may not be sold, pledged, exchanged or used as a weight. Even in Jerusalem one may not say 'here is wine, give me oil'. As a free gift it may pass from one to another.",
+   "quote": "But people may give it to one another as a free gift.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-price-counts": [
+  {
+   "find": "which-price-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:1",
+   "account": "One who carries second tithe from a dear place to a cheap one, or the reverse, redeems it at the price of the place where he is. When goods come from threshing floor to city, the rise belongs to second tithe and the expense to his own house.",
+   "quote": "he redeems it according to the market price of the place [where he redeems it]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "which-price-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:2",
+   "account": "The lower price is allowed: what the shopkeeper pays, not what he asks, and the rate at which the changer takes small coin, not that at which he gives it. A lump estimate is not allowed.",
+   "quote": "At the price at which the shopkeeper buys and not at which he sells.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "which-price-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:6",
+   "account": "A man took possession of second tithe from its owner at one sela, and before he redeemed it the worth rose to two: he gives one sela, gains one, and the second tithe is his. If he took it at two and it fell to one, he gives one sela of ordinary money and one of his second tithe money. If the owner is an am haaretz, he gives him of doubtful tithe.",
+   "quote": "but before he had time to redeem it, it stood at the price of two selas, he may give him one sela and make a profit of one sela",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "must-the-act-be-named-aloud": [
+  {
+   "find": "must-the-act-be-named-aloud",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:7",
+   "account": "A man redeems second tithe and does not call it by name: enough for Rabbi Yose, not for Rabbi Judah. A man talks with a woman of her divorce or betrothal and hands over the document or money without saying what it is: again enough for Rabbi Yose, not for Rabbi Judah.",
+   "quote": "did not state explicitly [what he was doing]: Rabbi Yose says: it is sufficient. But Rabbi Judah says: he must say it explicitly",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unmarked-is-ordinary": [
+  {
+   "find": "unmarked-is-ordinary",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:9",
+   "account": "Any money found is ordinary, even gold dinars with silver and copper. If a potsherd with 'tithe' on it lies with it, it is second tithe.",
+   "quote": "Any money found is considered hullin, even gold dinars with silver and with copper coins.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "unmarked-is-ordinary",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:11",
+   "account": "A vessel marked with one letter is read by it: kof for korban, mem for maaser, dalet for demai, tet for tevel, tav for terumah. In the time of danger people wrote tav for terumah. Rabbi Yose says that all may stand for people's names.",
+   "quote": "For in the time of danger people would write a tav for terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "label-may-be-from-last-year": [
+  {
+   "find": "label-may-be-from-last-year",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:11",
+   "account": "Rabbi Yose says that even if a jar is found full of produce and 'terumah' is written on it, it may still be ordinary. For he can say that last year it was full of terumah and was afterwards emptied.",
+   "quote": "because I can say that last year it was full of produce of terumah and was afterwards emptied",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "label-on-the-box-or-the-contents": [
+  {
+   "find": "mark-on-box-or-on-contents",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:10",
+   "account": "A vessel is found with 'korban' on it. Rabbi Judah: if clay, the vessel is ordinary and its contents holy; if metal, the vessel is holy and its contents ordinary. They tell him that people do not put what is common into what is korban.",
+   "quote": "it is not the custom of people to put what is common into what is korban",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-sign-for-each-danger": [
+  {
+   "find": "a-mark-of-its-own-for-each-hazard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:1",
+   "account": "A vineyard in its fourth year is marked with clods of earth, orlah with potter's clay, graves with lime dissolved and poured. Rabban Shimon ben Gamaliel says that this applies in the seventh year.",
+   "quote": "they mark it with clods of earth, and of orlah with potter's clay, and graves with lime which is dissolved and poured on",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "received-or-reasoned": [
+  {
+   "find": "view-given-as-heard-or-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:7",
+   "account": "Bet Shammai forbid turning silver selas of second tithe into gold dinars; Bet Hillel permit. Rabbi Akiva adds that he did so for Rabban Gamaliel and Rabbi Joshua.",
+   "quote": "For Rabban Gamaliel and Rabbi Joshua I turned silver into gold dinars.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-the-more-so-until-a-difference-is-named": [
+  {
+   "find": "from-grave-to-light-answered-by-a-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:2",
+   "account": "Rabbi Shimon forbids anointing with second tithe oil in Jerusalem; the sages allow it. They say: terumah is graver and we were lenient there. He says no: with terumah we were lenient also on vetches and fenugreek, and with second tithe we were not.",
+   "quote": "if a lenient ruling has been adopted in the case of terumah which is a grave matter, should we not also adopt a lenient ruling in the case of second tithe which is a light matter?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "from-grave-to-light-answered-by-a-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:10",
+   "account": "What was bought with second tithe money became unclean. The first view redeems it; Rabbi Judah has it buried. They argue from second tithe itself, which may be redeemed when unclean. He says no: that may be redeemed also when clean, away from the place, and this may not.",
+   "quote": "If you say this of maaser sheni itself, it is because it may be redeemed also when pure at a distance from the [holy] place.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "from-grave-to-light-answered-by-a-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:2",
+   "account": "Rabbi Shimon permits buying terumah with second tithe money, and argues from peace offerings, which carry more ways to go wrong. They answer that those are open to non-priests and terumah is not.",
+   "quote": "The law was lenient in the case of wellbeing offerings, because they are permitted to non-priests",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gain-split-only-where-each-part-can-be-seen": [
+  {
+   "find": "share-the-gain-only-where-it-can-be-told-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:1",
+   "account": "Honey or spices fall into wine, or fish is cooked with second tithe leek, and the worth rises: it is divided by proportion. Second tithe dough is baked: the whole gain is second tithe. The rule is whether the improvement can be recognized.",
+   "quote": "whenever the improved value is not recognizable the improved value belongs to the second [tithe]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-judges-the-less-certain-the-value": [
+  {
+   "find": "one-appraiser-if-known-three-if-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:2",
+   "account": "Second tithe may not be redeemed by a rough lump. If its value is known, one person's estimate is enough. If not, it takes three, as with wine that has formed a film, rotting produce or rusty coins.",
+   "quote": "If its value is known, it may be redeemed according to the evaluation of one. But if its value is not known, it must be redeemed according to the evaluation of three",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-appraiser-if-known-three-if-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:4",
+   "account": "For a fourth year plant the owner sets a basket down before three people and asks how many such baskets a man would redeem for a sela, with the costs on his own house. Then he puts down the money at that price.",
+   "quote": "The owner puts down a basket in the presence of three [people]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rank-on-the-base-and-extras-break-ties": [
+  {
+   "find": "tie-to-the-owner-but-more-principal-wins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 4:3",
+   "account": "Owner and stranger both offer a sela for second tithe: the owner has the first right, since he must add a fifth. If the stranger offers a sela and an issar he has it, because he added to the principal.",
+   "quote": "the one who offered a sela and an issar has the first right, because he added to the principal",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "price-by-who-bore-the-cost-this-time": [
+  {
+   "find": "price-by-what-the-buyer-really-gets",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:5",
+   "account": "In the seventh year fourth year fruit is redeemed at its full value. If in another year it had all been made ownerless, the redeemer can claim only the cost of picking. One who redeems his own adds a fifth, even if it came as a gift.",
+   "quote": "If [in other years] it had all been made ownerless property, the person [who redeems it] can only claim the cost of picking it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lay-the-positions-on-a-grid": [
+  {
+   "find": "each-side-one-exception-in-opposite-corners",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:9",
+   "account": "Second tithe came into Jerusalem and became unclean. Bet Shammai: all is redeemed and eaten within, except what a principal defilement made unclean outside. Bet Hillel: all is redeemed and may be eaten outside, except what a secondary defilement made unclean within.",
+   "quote": "except that which became unclean by a principal defilement outside. But Bet Hillel says: it must all be redeemed and may be eaten outside except that which became unclean by a secondary defilement within",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-what-they-really-disputed": [
+  {
+   "find": "who-said-what-is-itself-disputed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:6",
+   "account": "The houses are said to disagree on produce not yet fully processed that passed through Jerusalem. Rabbi Shimon ben Judah, in Rabbi Yose's name, says they did not disagree on that at all, but on finished produce: Bet Shammai say its second tithe must be brought back and eaten there, Bet Hillel that it may be redeemed and eaten anywhere.",
+   "quote": "What did they disagree about? About produce whose processing was completed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "misspent-sum-spent-again-rightly": [
+  {
+   "find": "spend-the-same-sum-rightly",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:7",
+   "account": "The same list is barred to second tithe money. If he bought one of these, its value must be consumed. The general rule: whatever is bought with that money that cannot be eaten, drunk or used to anoint, its value must be consumed.",
+   "quote": "whatever [is bought] out of maaser sheni money which cannot be used for eating or drinking or anointing, its value must be consumed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "undo-for-the-slip-carry-through-for-the-wilful": [
+  {
+   "find": "slip-may-be-undone-wilful-act-must-stand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:5",
+   "account": "Produce was bought with second tithe money by mistake: the money goes back to its former place. If on purpose, the produce must be taken up and eaten in the holy place, and when there is no Temple it is left to rot.",
+   "quote": "One who bought produce unwittingly, the money must be restored to its former place.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "slip-may-be-undone-wilful-act-must-stand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:6",
+   "account": "So with a domesticated animal: by mistake, the money is restored; on purpose, the animal is taken up and eaten in the holy place. With no Temple it is buried together with its hide.",
+   "quote": "Intentionally, it must be taken up and eaten in the [holy] place.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "portions-too-small-for-the-harm-to-take": [
+  {
+   "find": "keep-each-portion-under-the-size-that-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:4",
+   "account": "Second tithe vetches became unclean. Rabbi Tarfon says they must be divided among pieces of dough. The sages say they may be redeemed.",
+   "quote": "Rabbi Tarfon says: they must be divided among pieces of dough.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-recovered-fills-the-protected-share": [
+  {
+   "find": "first-recovered-goes-to-the-protected-fund",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:5",
+   "account": "Ordinary and second tithe coins were scattered together. What is picked up belongs to second tithe until its sum is full, and the remainder is ordinary. If taken by the handful, they go by proportion.",
+   "quote": "whatever is picked up [one at a time] belongs to second tithe until the sum is completed, and the remainder is hullin",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "status-moved-off-then-back-onto-the-better": [
+  {
+   "find": "move-the-status-off-then-back-to-the-best",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:6",
+   "account": "A sela of second tithe was mixed up with an ordinary one. He brings copper for a sela and says: let the second tithe sela, wherever it may be, be exchanged for these. Then he picks the better sela and changes the copper back for it, as silver may be changed for copper only in need.",
+   "quote": "“Let the sela of maaser sheni wherever it may be, be exchanged for these coins.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "way-out-set-by-its-state-at-intake": [
+  {
+   "find": "way-back-depends-on-its-state-when-bought",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 3:11",
+   "account": "A deer bought with second tithe money died: it is buried with its hide; Rabbi Shimon has it redeemed. Bought alive, slaughtered and then unclean, it may be redeemed; Rabbi Yose has it buried. Bought already slaughtered and then unclean, it is like produce.",
+   "quote": "If it was bought slaughtered and it became unclean, behold it is like produce.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "relaxed-with-the-way-back-written-in": [
+  {
+   "find": "changed-with-a-clause-to-change-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:2",
+   "account": "Fourth year grapes from within a day's journey were brought up to Jerusalem. When produce increased it was decreed that they may be redeemed, even from close to the wall. It was stipulated that the arrangement could be restored whenever desired. Rabbi Yose dates the stipulation after the Temple fell, to hold until it is rebuilt.",
+   "quote": "that whenever it was so desired, the arrangement would be restored as it had been before",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "reminder-ended-by-reading-the-rule-again": [
+  {
+   "find": "reminder-dropped-when-the-rule-was-read-better",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:8",
+   "account": "Rabbi Judah tells that in early times they sent to householders in the provinces to hasten and set their produce right before the time of removal. This went on until Rabbi Akiva taught that produce which has not reached the time of tithing is exempt from the removal.",
+   "quote": "until Rabbi Akiva came and taught that all produce which has not reached the time of tithing is exempt from the removal",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "change-all-or-keep-half-in-each-form": [
+  {
+   "find": "convert-all-at-once-or-half",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:8",
+   "account": "Copper coins of second tithe are to be changed for a silver sela. Bet Shammai let a man change copper for the whole sela. Bet Hillel have him give a shekel in silver and a shekel's worth in copper. Rabbi Meir forbids putting silver and produce together for silver; the sages allow it.",
+   "quote": "he may change copper coins for a whole sela. But Bet Hillel says: a shekel of silver and a shekel’s worth of copper coins",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "convert-all-at-once-or-half",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:9",
+   "account": "The other way round, a sela is changed into copper in Jerusalem. Bet Shammai change the whole; Bet Hillel half in silver, half in copper. Others go to three quarters in silver and further.",
+   "quote": "he may exchange the whole sela for copper coins. Bet Hillel says: a shekel of silver and a shekel’s worth of copper coins",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-day-on-which-nothing-owed-may-stay": [
+  {
+   "find": "set-day-to-clear-every-open-due",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:6",
+   "account": "On the eve of the festival day of Pesah in the fourth and seventh years the removal was done. Terumah, first tithe and the poor's tithe went to their owners; second tithe and first-fruits were removed. Rabbi Shimon gives first-fruits to the priests. A cooked dish: Bet Shammai remove it, Bet Hillel count it as already removed.",
+   "quote": "Terumah and the terumah of tithe were given to their owners, the first tithe was given to its owner",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "we-did-ours-now-you-do-yours": [
+  {
+   "find": "we-did-ours-now-you-do-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:13",
+   "account": "'Look down from your holy abode' is read: we have done what you decreed upon us, you too do what you have promised us. Then follow sons and daughters, dew and rain and offspring of cattle, and good taste in the produce.",
+   "quote": "We have done what You decreed upon us, You too do what You have promised us.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-place-gone-so-it-is-retired": [
+  {
+   "find": "no-proper-place-left-so-it-is-retired",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:5",
+   "account": "Someone buys produce with second tithe money. If he did it on purpose, it must be taken up and eaten in the holy place. When there is no Temple, it must be left to rot. If he bought it unknowingly, the money goes back to where it was.",
+   "quote": "and when there is no Temple, it must be left to rot",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-proper-place-left-so-it-is-retired",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 1:6",
+   "account": "The same is said of a domesticated animal bought on purpose with that money: it is taken up and eaten in the holy place. When there is no Temple, it is buried, and its hide with it.",
+   "quote": "And when there is no Temple, it must be buried together with its hide.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "built-in-counts-as-gone-or-as-still-there": [
+  {
+   "find": "cooked-in-counts-as-already-cleared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:6",
+   "account": "On the eve of the festival day of Pesah in the fourth and seventh years, second tithe and first-fruits are removed wherever they are. On a cooked dish, Bet Shammai say it must be removed. Bet Hillel say it may be considered as already removed. No ruling is given.",
+   "quote": "But Bet Hillel say: lo, it may be considered as already removed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the dish holds second tithe is the translator's note.",
+   "checked": "opened"
+  }
+ ],
+ "say-step-by-step-which-ones-need-the-strict-care": [
+  {
+   "find": "how-careful-at-which-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:4",
+   "account": "Terumah vetches: Bet Shammai have them soaked and rubbed in purity and fed in impurity. Bet Hillel ask purity only for soaking. Shammai says they must be eaten dry. Rabbi Akiba allows every step in impurity.",
+   "quote": "they must be soaked [only] in a state of purity, but they may be rubbed and given as food [to an animal] in a state of impurity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-careful-at-which-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 2:3",
+   "account": "Terumah fenugreek: Bet Shammai ask purity for all that is done with it except washing the head. Bet Hillel ask none except for soaking it in water.",
+   "quote": "whatever is done with it may be done in a state of impurity, except soaking it in water",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "changed-into-money-is-it-cleared": [
+  {
+   "find": "set-day-to-clear-every-open-due",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Maaser Sheni 5:7",
+   "account": "One has produce at this time and the removal comes. Bet Shammai have him change it for money. Bet Hillel say it is all the same whether it becomes money or stays fruit.",
+   "quote": "it is all the same whether it becomes money or it remains fruit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Maaser_Sheni.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

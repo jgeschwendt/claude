@@ -405,18 +405,6 @@
    "checked": "opened"
   }
  ],
- "too-dear-to-be-enjoyed": [
-  {
-   "find": "refuses-what-was-got-at-others-risk",
-   "work": "4 Maccabees",
-   "place": "4 Maccabees 3:15-16",
-   "account": "Two soldiers have brought David water from the enemy's camp. Parched as he is, he reasons that a drink regarded as equal in value to blood would be terribly dangerous to his soul. He sets reasoning against desire and pours the drink out to God.",
-   "quote": "reasoned that a drink regarded of equal value to blood would be terribly dangerous to his soul",
-   "source": "https://ebible.org/eng-web/4MA03.htm",
-   "scholar": "Whose blood is meant the text does not say; that it is the soldiers' is a reader's inference. What they felt, or whether such raids ended, is not told.",
-   "checked": "opened"
-  }
- ],
  "strong-helper-becomes-the-master": [
   {
    "find": "the-patron-becomes-the-punisher",
@@ -437,6 +425,16 @@
    "quote": "two valiant young soldiers, respecting the desire of the king, fully armed themselves, and taking a pitcher, got over the ramparts of the enemies",
    "source": "https://ebible.org/eng-web/4MA03.htm",
    "scholar": "That he gave no order is read from the text's silence; it says only that they respected his desire.",
+   "checked": "opened"
+  },
+  {
+   "find": "refuses-what-was-got-at-others-risk",
+   "work": "4 Maccabees",
+   "place": "4 Maccabees 3:15-16",
+   "account": "Two soldiers have brought David water from the enemy's camp. Parched as he is, he reasons that a drink regarded as equal in value to blood would be terribly dangerous to his soul. He sets reasoning against desire and pours the drink out to God.",
+   "quote": "reasoned that a drink regarded of equal value to blood would be terribly dangerous to his soul",
+   "source": "https://ebible.org/eng-web/4MA03.htm",
+   "scholar": "Whose blood is meant the text does not say; that it is the soldiers' is a reader's inference. What they felt, or whether such raids ended, is not told.",
    "checked": "opened"
   }
  ],

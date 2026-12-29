@@ -1,18 +1,4 @@
 {
- "two-keys-one-door": [
-  {
-   "find": "expert-looks-priest-says",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Negaim 3:1",
-   "account": "Anyone qualified can inspect a mark, but only a priest's word makes it clean or unclean. He is told 'say unclean' or 'say clean', and he repeats it. Two marks may not be inspected at once: he deals with the first, then turns to the second.",
-   "take": "Keep finding and declaring as two roles with two records. The state changes only on the declaration, so there is one place to look for what is in force, and each case is declared on its own.",
-   "quote": "All are qualified to inspect negaim, but only a priest may declare them unclean or clean.",
-   "source": "https://www.sefaria.org/Mishnah_Negaim.3.1",
-   "scholar": "That the one who tells the priest what to say is an expert standing in for a priest without the skill is the usual reading; the Mishnah does not say who speaks.",
-   "checked": "opened"
-  }
- ],
  "fixed-terrace-form": [
   {
    "find": "frame-by-frame-shadow-show",
@@ -56,6 +42,7 @@
    "date": "about 1900 to 1600 BC",
    "place": "Lines 28-72 and 173-225 (ETCSL 1.4.1)",
    "account": "Before she enters, Inanna tells her minister exactly what to do: raise the alarm, go to Enlil, if he will not help go to Nanna, if he will not then to Enki, who can. The minister waits outside. After three days and nights with no return she starts the list on her own. The first two refuse, the third acts.",
+   "take": "Before a risky run, give an outside watcher three things in writing: how long to wait, what to do with no further word, and who to try in order. The start signal is silence, since the one in trouble cannot call.",
    "quote": "If Enlil does not help you in this matter, go to Urim",
    "source": "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm",
    "checked": "opened",
@@ -186,32 +173,6 @@
    "checked": "opened"
   }
  ],
- "drive-them-off-then-return": [
-  {
-   "find": "stop-at-what-you-came-for",
-   "work": "Suppliant Women",
-   "author": "Euripides",
-   "date": "about 423 BC",
-   "place": "lines 723-730",
-   "account": "Theseus goes to war to recover the unburied dead. He wins, panic fills the city and the way in is open. He holds his men back, because the aim stated at the start was the bodies and not the town. The aim, not the opportunity, says when it is over.",
-   "take": "Write the aim in one line before starting, and stop on it even when more is suddenly easy. The best moment to widen the work is also the moment nobody checks it.",
-   "quote": "he had not come, said he, to sack the town, but to ask for the bodies of the dead",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
-   "checked": "opened"
-  },
-  {
-   "find": "not-then-so-not-now",
-   "work": "Children of Heracles",
-   "author": "Euripides",
-   "date": "about 430 BC",
-   "place": "lines 961-1055",
-   "account": "Eurystheus is taken alive in battle. A messenger says that the city's rulers do not allow such a man to be killed; the time to do it was in the fight. The captive adds that by the laws of Hellas his death now is a curse on whoever kills him. Alcmena says she will kill him and then hand over the body, so that the city is still obeyed. At the end she has him led off to die and tells the servants to throw him to the dogs. The chorus agrees.",
-   "take": "Give an emergency power its own end: what you did not do during the emergency you may not do under its name later. Then read the rule as an enemy would, for the way round it.",
-   "quote": "Now therefore, since they did not slay me then, when I was prepared to die, by the laws of Hellas my death becomes a curse on him, who slays me now.",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg004/tlg0006.tlg004.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
  "keep-your-old-office": [
   {
    "find": "keep-your-old-office",
@@ -285,6 +246,7 @@
    "date": "about AD 8",
    "place": "Book 2, lines 36-102; the fire follows from line 200 or so",
    "account": "To prove he is the father, the Sun swears by the one oath no god can break to give his son whatever he asks. The boy asks to drive the chariot for a day. The Sun says this is the one thing he would refuse, and can now only try to talk him out of it. The boy goes and the world burns.",
+   "take": "Never grant 'whatever you need' before seeing the request, least of all to prove goodwill. Offer the proof itself, or a list to pick from, and keep a refusal for the last step.",
    "quote": "By thine have my words been made rash.",
    "source": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
    "checked": "opened",
@@ -423,18 +385,6 @@
    "also": [
     "Kiddushin 30a, where one global count is used instead"
    ]
-  },
-  {
-   "find": "thirty-six-that-are-cut-off",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Keritot 1:1",
-   "account": "The tractate begins with a number: there are thirty-six offences for which one is cut off. Then they are listed one after another, down to two that are duties left undone.",
-   "take": "State the number before the list. Then a lost line shows.",
-   "quote": "There are thirty-six cases in the Torah",
-   "source": "https://www.sefaria.org/api/texts/Mishnah_Keritot.1?context=0&commentary=0",
-   "scholar": "The use of the number as a check is the Talmud's discussion, recalled.",
-   "checked": "opened"
   },
   {
    "find": "sentence-that-counts-itself",
@@ -607,18 +557,6 @@
    "take": "When someone says a step is safe, ask what they will lose if it is not, and put that at risk before the step. How many are willing to is itself the evidence: here only one was.",
    "quote": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit.",
    "source": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
-   "checked": "opened"
-  },
-  {
-   "find": "head-on-the-block",
-   "work": "Acharnians",
-   "author": "Aristophanes",
-   "date": "425 BC",
-   "place": "lines 317-384",
-   "account": "The crowd will stone him unheard. He says he would uphold his words with his head on a block; they still refuse. Then he takes a basket of their own coals hostage. Stones and sword go down together, they tell him to bring the block, and he brings it. Before he speaks he goes off to borrow a pitiful costume.",
-   "take": "Let a lone objector buy a hearing with a stake: a named cost if it proves wrong, such as losing its next claim. A claim with something behind it gets read; one with nothing may be skipped.",
-   "quote": "Were my head on the block I would uphold what I say",
-   "source": "https://www.gutenberg.org/cache/epub/8688/pg8688.txt",
    "checked": "opened"
   }
  ],
@@ -921,22 +859,6 @@
    "checked": "recalled"
   }
  ],
- "turn-in-the-middle": [
-  {
-   "find": "ring-reading-of-the-suras",
-   "work": "Quran",
-   "date": "7th century",
-   "place": "sura 2 and others, Whole-sura layouts; the pattern runs A-B-C-D-C'-B'-A'",
-   "account": "In these readings the sections of a sura are matched in mirror pairs round a centre, and the centre is taken as the point of the whole. A reader who looks for sequence sees jumps; one who looks for pairs sees each opening matter closed in reverse order.",
-   "take": "In a long document heard once, close topics in the reverse order of opening and put the ruling in the middle. As a check, each opened section must have its partner.",
-   "source": "https://ora.ox.ac.uk/objects/uuid:a214da37-89d6-4431-8e4e-bc6b95be7822",
-   "scholar": "The rings are found by modern scholars, Raymond Farrin (2014) and Michel Cuypers, not stated by the text. Nicolai Sinai's review of both, 'Going Round in Circles' (Journal of Qur'anic Studies, 2017), was read: he grants some good observations, but finds many of the cuts arbitrary, one of Farrin's in sura 2 among them, and many of the links weak or picked to suit. Farrin and Cuypers themselves were not opened.",
-   "checked": "recalled",
-   "also": [
-    "Ring readings of the Bible and of Homer (other slices)"
-   ]
-  }
- ],
  "odd-thing-makes-child-ask": [
   {
    "find": "bears-stumpy-tail",
@@ -962,18 +884,6 @@
    "take": "Give anything that never stops by itself (a service account, a lease, a senior owner, a standing agent) a set age at which its rights lapse and pass on, even though it still runs. Leave it only what it needs.",
    "quote": "those immortals would in time become proprietors of the whole nation",
    "source": "https://www.gutenberg.org/cache/epub/829/pg829.txt",
-   "checked": "opened"
-  },
-  {
-   "find": "one-year-and-no-one-to-enforce-it",
-   "work": "Phoenician Women",
-   "author": "Euripides",
-   "date": "about 409 BC",
-   "place": "Lines 69-80 and 469-525",
-   "account": "Two brothers agree to rule in turn, a year each, and the first swears to it by the gods. He sits down on the throne and does not get up. If one must do wrong, he says, to do it for power is the fairest cause. The other comes back with an army.",
-   "take": "Fix the handover so that it happens without the holder's consent.",
-   "quote": "as soon as Eteocles was seated on the bench of power, he did not leave the throne",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
    "checked": "opened"
   }
  ],
@@ -1058,18 +968,6 @@
    "take": "When witnesses are fixed in their views, choose a few signs that both sides accept beforehand and that nobody can speak for. Take more than one.",
    "quote": "朕聞人行有影，鬼形怕鏡",
    "source": "https://www.gutenberg.org/cache/epub/23849/pg23849.txt",
-   "checked": "opened"
-  },
-  {
-   "find": "what-was-done-first-last-year",
-   "work": "Women at the Thesmophoria",
-   "author": "Aristophanes",
-   "date": "411 BC",
-   "place": "Lines 623-648",
-   "account": "A man dressed as a woman has slipped into a rite that is closed to men. A woman examines him alone about last year's rites: what was done first, and after that? He guesses 'we drank', which is right, and is told that anyone could have said it. The third answer gives him away.",
-   "take": "Ask for the order of things, and go on after a lucky hit.",
-   "quote": "You will have heard that from someone. And then?",
-   "source": "https://classics.mit.edu/Aristophanes/thesmoph.pl.txt",
    "checked": "opened"
   }
  ],
@@ -1228,22 +1126,6 @@
    "checked": "opened"
   }
  ],
- "two-qualify-then-lot": [
-  {
-   "find": "race-becomes-lottery",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Yoma 2:1-2",
-   "account": "Priests who want to clear the altar run up the ramp and the first within four cubits gets the task. A tie goes to a count of fingers. One day a runner is pushed and breaks his leg, and the tie-breaker becomes the whole method: four draws a day assign the work.",
-   "take": "Do not let workers race to claim a task. Assign by a draw or a stable hash, and look at your tie-break rule first: it may be the better main rule.",
-   "quote": "one of them shoved another and he fell and his leg was broken",
-   "source": "https://www.sefaria.org/Mishnah_Yoma.2.1-2",
-   "checked": "opened",
-   "also": [
-    "Doctrine and Covenants 102:12, councillors cast lots for the order of speaking"
-   ]
-  }
- ],
  "not-i-but-the-lord": [
   {
    "find": "stars-for-what-i-tried-myself",
@@ -1343,18 +1225,6 @@
    "take": "If you must withhold a fact, say plainly that a fact is withheld and ask for the other side's working guess, so it can at least be marked unconfirmed. Never let a rule stop someone reporting what they assume.",
    "quote": "Take nothing on its looks; take everything on evidence.",
    "source": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
-   "checked": "opened"
-  },
-  {
-   "find": "secret-that-will-open-the-chains",
-   "work": "Prometheus Bound",
-   "author": "Aeschylus (ascribed)",
-   "date": "5th century BC",
-   "place": "Lines 167-177 and 515-525",
-   "account": "Prometheus is chained to a rock and knows which marriage will cost Zeus his throne. He says openly that he knows it and that he will not tell. By keeping the secret he expects to be set free. Threats at the end do not get it out of him.",
-   "take": "If you hold something back as a lever, say that you hold it and what would release it.",
-   "quote": "it is by safeguarding it that I am to escape my dishonorable bonds",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
    "checked": "opened"
   }
  ],
@@ -1733,6 +1603,7 @@
    "date": "1897",
    "place": "The gathering of the papers, the burning of the originals, and the closing note",
    "account": "Diaries, wax recordings and cuttings sit apart, and no one sees the pattern. Mina types them all, with three copies, and the group reads the same record. Dracula burns the originals, but a copy is in the safe. At the end they note that nearly all they hold is typing, which proves nothing to an outsider.",
+   "take": "Merge the separate logs early into one shared order, and store a copy where the failure being studied cannot delete it. Keep a fingerprint of each original too, so that the copy still counts as evidence.",
    "quote": "in all the mass of material of which the record is composed, there is hardly one authentic document",
    "source": "https://www.gutenberg.org/cache/epub/345/pg345.txt",
    "checked": "opened"
@@ -1826,18 +1697,6 @@
    "take": "A rule text needs an outside copy or a history that the ruled and the rulers can both compare. Look hard at any change that only adds an exception, above all right after a breach, and from the one who broke it.",
    "quote": "Somehow or other, the last two words had slipped out of the animals' memory.",
    "source": "https://gutenberg.net.au/ebooks01/0100011h.html",
-   "checked": "opened"
-  },
-  {
-   "find": "abrogation-in-place",
-   "work": "Quran",
-   "date": "7th century",
-   "place": "2:106; example 58:12-13",
-   "account": "The book says that no verse is abrogated or caused to be forgotten unless one better or like it is brought. At 58:12 alms are asked before a private talk with the Prophet. The next verse asks if they fear to give it, says that God has forgiven them, and falls back to prayer, the ordinary dues and obedience. Both verses stand side by side in the text.",
-   "take": "When a rule is replaced, leave the old text and mark it out of force, with a pointer from new to old. State the promise too: a replacement must be at least as good.",
-   "quote": "we bring (in place) one better or the like thereof",
-   "source": "https://api.alquran.cloud/v1/ayah/2:106/en.pickthall",
-   "scholar": "Which verses are abrogated, and whether any inside the Quran are, is disputed among Muslim scholars. That 58:13 lifts 58:12 is the common reading, as is the view that such a verse is still recited but no longer in force.",
    "checked": "opened"
   },
   {
@@ -2053,18 +1912,6 @@
    "source": "https://www.gutenberg.org/cache/epub/11339/pg11339.txt",
    "scholar": "The fable is medieval, not in the ancient collections (recalled)",
    "checked": "opened"
-  },
-  {
-   "find": "penalty-for-the-bystander",
-   "work": "The Suppliants",
-   "author": "Aeschylus",
-   "date": "about 463 BC",
-   "place": "lines 605-614",
-   "account": "The city votes that the refugees may live there and that nobody may seize them. The same decree then turns to the citizens: if someone uses force, any landholder who does not come to help loses his rights and is banished. The protection is carried by a cost on the people nearest, not by a promise.",
-   "take": "When you write a protection, name who must act when it is broken and what they lose if they do nothing. A rule with no named helper protects nobody.",
-   "quote": "should both forfeit his rights and suffer public banishment",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
-   "checked": "opened"
   }
  ],
  "nine-masks-hear-the-case": [
@@ -2118,18 +1965,6 @@
    "source": "https://theanarchistlibrary.org/library/daniel-p-jaeckle-embodied-anarchy-in-ursula-k-le-guin-s-the-dispossessed",
    "scholar": "Checked against Daniel Jaeckle's essay and a plot summary, not the novel. That there is nobody to appeal to, because the power has no name, is the collector's reading.",
    "checked": "recalled"
-  },
-  {
-   "find": "wall-between-two-parties",
-   "work": "Birds",
-   "author": "Aristophanes",
-   "date": "414 BC",
-   "place": "lines 180-193 and 550-570",
-   "account": "Pisthetaerus sells the birds a plan. The air lies between earth and heaven, so wall it in, and the smoke of sacrifices cannot reach the gods unless they pay tribute. Men are to be told that the birds are kings and to sacrifice to them first. If Zeus refuses, they bar the gods from passing through.",
-   "take": "In a drawing of a system, look for the part everything passes through, not for the biggest part. Decide who may own it before someone builds there.",
-   "quote": "don't allow the smoke of the sacrifices to pass through your city and territory",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0019/tlg006/tlg0019.tlg006.perseus-eng2.xml",
-   "checked": "opened"
   }
  ],
  "sucking-stones": [
@@ -2555,6 +2390,7 @@
    "date": "about 1390",
    "place": "General Prologue, the Host's offer and the pilgrims' oath (near the end)",
    "account": "The Host proposes the game: so many tales each, the best teller wins a supper that the others pay for. He rides along at his own cost and is the judge. Anyone who rejects his judgement pays what all spend on the way. All swear to it the evening before the first tale.",
+   "take": "Settle before work starts who judges, what counts as best, and what it costs to reject a ruling. Make the cost real and larger than one share, so challenges are possible but rare. The judge must not care which entry wins.",
    "quote": "And whoso will my judgement withsay, Shall pay for all we spenden by the way.",
    "source": "https://www.gutenberg.org/ebooks/2383",
    "scholar": "That the Host has no stake in who wins is the collector's reading. He does have a stake in the game: the supper is eaten at his own inn.",
@@ -3204,21 +3040,6 @@
    "checked": "opened"
   }
  ],
- "my-name-is-noman": [
-  {
-   "find": "nobody-blinded-me",
-   "work": "Cyclops",
-   "author": "Euripides",
-   "date": "about 412 BC",
-   "place": "Lines 548-551 and 672-675",
-   "account": "On the stage as in the poem Odysseus gives his name as Noman. As a favour he will be eaten last. When the giant is blinded he shouts that Noman has done it, and the chorus answers that then he is not blind. He notices that they are mocking him and has to say it another way: it was the stranger.",
-   "take": "Check that a name put in a report cannot be read as 'none'.",
-   "quote": "Noman is blinding me. Chorus Then art thou not blind.",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
-   "scholar": "In the poem the neighbours are misled; here the chorus knows and plays on the name.",
-   "checked": "opened"
-  }
- ],
  "seat-kept-empty": [
   {
    "find": "seat-kept-empty",
@@ -3396,22 +3217,6 @@
  ],
  "tie-rule-before-the-count": [
   {
-   "find": "tie-rule-before-the-count",
-   "work": "Eumenides",
-   "author": "Aeschylus",
-   "date": "458 BC",
-   "place": "lines 734-753 (Athena's vote and the count)",
-   "account": "The judges drop their votes in two urns. Before anyone looks, Athena says how she votes and that equal votes free the accused. Only then are the urns emptied; the count is equal and the rule already spoken settles it.",
-   "quote": "if the votes Equal do fall, Orestes shall prevail.",
-   "source": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
-   "scholar": "Whether Athena's vote makes the tie or breaks it is an old dispute among editors; the rule being spoken first is in the text either way",
-   "checked": "opened",
-   "also": [
-    "1 Henry VI 2.4: Vernon stops the rose-plucking until all agree that the side with fewer roses yields",
-    "Natyashastra 27.72, 27.78-79: the award follows terms agreed beforehand; with equal success the king decides, and if he is undecided both get the banner"
-   ]
-  },
-  {
    "find": "five-jurists-majority-papinian",
    "work": "Law of Citations",
    "author": "Theodosius II and Valentinian III",
@@ -3422,17 +3227,6 @@
    "quote": "ut singulos vincit, ita cedit duobus",
    "source": "http://www.thelatinlibrary.com/theodosius/theod01.shtml",
    "scholar": "Alan Watson and others call it a low point of Roman law.",
-   "checked": "opened"
-  },
-  {
-   "find": "add-two-judges-until-seventy-one",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Sanhedrin 5:5",
-   "account": "A judge who says 'I do not know' is counted as absent. When there is no ruling the court adds two judges, then two more, and stops at seventy-one. At the ceiling one vote is still not enough to condemn: they argue on until one of those for guilt is persuaded.",
-   "take": "Give a panel three written rules: abstention removes the seat, a tie adds two reviewers, and a hard maximum. Say what the outcome is at the maximum before anyone reaches it.",
-   "quote": "They add pairs of two judges each time they do not reach a ruling until there are seventy-one judges, but no more than that.",
-   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.5.5",
    "checked": "opened"
   },
   {
@@ -3455,59 +3249,6 @@
    "take": "Before asking several advisers, write how their answers will be combined and what each is asked for: a vote, a fact or an objection.",
    "quote": "I am of opinion that we must deliberate further",
    "source": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0134/phi004/phi0134.phi004.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "seat-for-the-losing-side": [
-  {
-   "find": "seat-for-the-losing-side",
-   "work": "Eumenides",
-   "author": "Aeschylus",
-   "date": "458 BC",
-   "place": "lines 778-1020 (Athena and the Furies after the verdict)",
-   "account": "The Furies lose and threaten to blight the land. The verdict is not reopened. Athena offers them a permanent home and a power no house can prosper without; they ask what it is, for how long, and on whose pledge, and only then drop their anger.",
-   "quote": "No house shall prosper without grace of thine.",
-   "source": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
-   "checked": "opened"
-  },
-  {
-   "find": "give-the-loser-a-seat",
-   "work": "Eumenides",
-   "author": "Aeschylus",
-   "date": "458 BC",
-   "place": "lines 734-753 (the vote) and 794-926 (the settlement)",
-   "account": "The rule for a tied vote is announced before the votes are counted. The count is equal, so the accused goes free. The Furies, who lost, are then told they were not beaten but matched, and are given a home and a standing duty in the city, so their strength works for it instead of against it.",
-   "take": "Say what a tie means before you count. After a close ruling, turn the losing objection into a standing watch: the check, alarm or test that would have proved it right.",
-   "quote": "if the votes Equal do fall, Orestes shall prevail",
-   "source": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
-   "scholar": "Whether Athena's vote makes the tie or breaks it is a long-standing dispute.",
-   "checked": "opened"
-  }
- ],
- "polled-while-it-happens": [
-  {
-   "find": "polled-while-it-happens",
-   "work": "Agamemnon",
-   "author": "Aeschylus",
-   "date": "458 BC",
-   "place": "lines 1343-1371 (the elders hear the king struck)",
-   "account": "The king cries out inside. The elders stop to take counsel and each speaks one couplet in turn: call for help, rush in, wait, be sure first. The last ones settle on needing certainty, and the doors open on the finished murder.",
-   "take": "Sort decisions by whether the event waits for you. For a live failure name one agent that may act alone at once; use a round of opinions only for things that hold still.",
-   "quote": "Conjecture dwells afar from certainty.",
-   "source": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
-   "checked": "opened"
-  }
- ],
- "beacon-then-herald": [
-  {
-   "find": "beacon-then-herald",
-   "work": "Agamemnon",
-   "author": "Aeschylus",
-   "date": "458 BC",
-   "place": "lines 281-316 (the chain of fires) and 475-500 (the elders doubt it and wait for the herald)",
-   "account": "Fires are lit from peak to peak, each lit only on seeing the one before. The fire can carry one meaning agreed beforehand: Troy is taken. It cannot say how, or whether it is a mistake, so the elders hold back until a man who was there arrives and tells it.",
-   "quote": "Beacon to beacon sped the courier-flame.",
-   "source": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
    "checked": "opened"
   }
  ],
@@ -3618,17 +3359,6 @@
  ],
  "name-it-before-the-box-opens": [
   {
-   "find": "name-it-before-the-box-opens",
-   "work": "Ion",
-   "author": "Euripides",
-   "date": "about 413 BC",
-   "place": "lines 1412-1438",
-   "account": "Creusa claims to be Ion's mother. He holds the closed cradle and makes her list what is in it, unseen, with her life as the stake. She names three things and describes the weaving, down to its being unfinished; after each he looks and says yes or no.",
-   "quote": "And wilt thou name them to me, ere thou see them?",
-   "source": "http://classics.mit.edu/Euripides/ion.pl.txt",
-   "checked": "opened"
-  },
-  {
    "find": "planted-scene-two-watchers",
    "work": "Hamlet",
    "author": "William Shakespeare",
@@ -3652,17 +3382,6 @@
    "quote": "In the first place, there’s a little sword of gold, with an inscription.",
    "source": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0119/phi017/phi0119.phi017.perseus-eng2.xml",
    "checked": "opened"
-  },
-  {
-   "find": "say-what-marks-it",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Bava Metzia 2:1-7",
-   "account": "Whoever finds something with a mark on it must call it out. The one who claims it has to say its marks. If he says what it is and not how it can be known, it is not given to him. A known cheat does not get it even with the marks. Things with no mark belong to the finder, since the loser gives them up.",
-   "take": "Announce what you found and not how it is marked; the mark is the question.",
-   "quote": "In the case of a swindler, even though he stated its distinguishing marks, the finder shall not give the lost item to him",
-   "source": "https://www.sefaria.org/api/texts/Mishnah_Bava_Metzia.2?context=0&commentary=0",
-   "checked": "opened"
   }
  ],
  "the-recall-that-was-stopped": [
@@ -3676,17 +3395,6 @@
    "take": "Count a stop or cancel as sent only when the receiver confirms it, and set a time after which silence raises an alarm. Never let the carrier's departure stand as delivery.",
    "quote": "no sooner had he left Bagratión than his courage failed him",
    "source": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
-   "checked": "opened"
-  },
-  {
-   "find": "the-recall-that-was-stopped",
-   "work": "Iphigenia at Aulis",
-   "author": "Euripides",
-   "date": "405 BC",
-   "place": "lines 98-163 (the second letter), 303-334 (Menelaus takes it), 891-895 (the mother learns of it)",
-   "account": "Agamemnon sends for his daughter, repents and sends a second letter to stop her. The first is already acting. The second goes by one old man at night, and the one person who gains from the first order stops him. The order stands as if never recalled.",
-   "quote": "Menelaus, who is the cause of these evils, took it from me.",
-   "source": "https://www.gutenberg.org/cache/epub/15081/pg15081.txt",
    "checked": "opened"
   },
   {
@@ -3736,60 +3444,7 @@
    ]
   }
  ],
- "living-harm-first": [
-  {
-   "find": "living-harm-first",
-   "work": "Antigone",
-   "author": "Sophocles",
-   "date": "about 441 BC",
-   "place": "lines 1100-1101 (the advice) against 1196-1215 (what was done)",
-   "account": "Creon gives in. The chorus tells him: free the girl, then build the tomb. He goes at once, but washes, burns and buries the body first, with full rites, and reaches the girl's cave after she has hanged herself. Both tasks were done and done well.",
-   "quote": "Go, free the maiden from her rocky cell; And for the unburied outlaw build a tomb.",
-   "source": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
-   "scholar": "The change of order is much discussed by commentators; reasons offered differ",
-   "checked": "opened"
-  }
- ],
- "last-pair-is-not-chosen": [
-  {
-   "find": "last-pair-is-not-chosen",
-   "work": "Seven Against Thebes",
-   "author": "Aeschylus",
-   "date": "467 BC",
-   "place": "lines 282-286 (himself as seventh) and 375-676 (the seven gates)",
-   "account": "Eteocles sets out to post six men and himself as the seventh. A scout names one attacker at a time and he answers each with the best man for that gate. When the seventh attacker proves to be his own brother, he is the only one left to send.",
-   "quote": "Brother with brother matched, and foe with foe,",
-   "source": "http://classics.mit.edu/Aeschylus/seventhebes.pl.txt",
-   "scholar": "Whether the posts are fixed before the scene or chosen in it is disputed; the point holds only if they are chosen in it",
-   "checked": "opened"
-  }
- ],
- "fewer-on-the-rope": [
-  {
-   "find": "fewer-on-the-rope",
-   "work": "Peace",
-   "author": "Aristophanes",
-   "date": "421 BC",
-   "place": "lines 458-519",
-   "account": "All Greece hauls on ropes to free a buried goddess and nothing moves. They look at each group: some only pretend, some pull the other way, some gain from her staying buried, some stand in the way. They are scolded by name, and the Megarians are told to go. Then the call is for farmers only, who want her out, and she comes up.",
-   "quote": "Come, friends, none but husbandmen on the rope.",
-   "source": "https://www.gutenberg.org/cache/epub/8688/pg8688.txt",
-   "checked": "opened"
-  }
- ],
  "i-will-when-they-have": [
-  {
-   "find": "i-will-when-they-have",
-   "work": "Assemblywomen",
-   "author": "Aristophanes",
-   "date": "about 391 BC",
-   "place": "lines 746-876 (the two citizens and the common store)",
-   "account": "A law says all goods go into a common store. One man packs his things. The other will give when most have given, then plans to put it off again in case the law falls through, yet means to be at the free dinner tonight. The law has no moment at which it binds everyone together.",
-   "take": "If a change pays only when all make it, do not ask for it one by one. Collect promises that bind only when the count is reached, then switch everyone at once; and tie the benefit to having done it.",
-   "quote": "I'll take good care I don't until I see what the majority are doing.",
-   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
-   "checked": "opened"
-  },
   {
    "find": "promises-that-lock-together",
    "work": "As You Like It",
@@ -3804,18 +3459,6 @@
   }
  ],
  "the-phrase-that-fits-every-line": [
-  {
-   "find": "the-phrase-that-fits-every-line",
-   "work": "Frogs",
-   "author": "Aristophanes",
-   "date": "405 BC",
-   "place": "lines 1200-1247 (the little oil bottle)",
-   "account": "Aeschylus says he can ruin all his rival's openings with one phrase. Euripides recites opening after opening, sure each time that this one will not take it, and each time 'lost his little bottle' completes the sentence. The phrase says nothing about any one line; that it always fits shows that all of them have one shape.",
-   "quote": "Again he has popped in his little bottle.",
-   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
-   "scholar": "What the bottle joke is chiefly aimed at (metre, grammar or low detail) is debated",
-   "checked": "opened"
-  },
   {
    "find": "letters-side-by-side",
    "work": "The Merry Wives of Windsor",
@@ -3842,24 +3485,6 @@
    "quote": "Just so; the lungs.",
    "source": "https://www.gutenberg.org/cache/epub/9070/pg9070.txt",
    "checked": "opened"
-  }
- ],
- "step-out-of-the-play": [
-  {
-   "find": "step-out-of-the-play",
-   "work": "Wasps",
-   "author": "Aristophanes",
-   "date": "422 BC",
-   "place": "lines 1009-1121 (the parabasis)",
-   "account": "With the trial over and the actors off, the chorus turns to the audience and speaks for the poet: what he has done for them, how badly they treated him, what he wants. Then it takes up its part again and the play goes on.",
-   "quote": "The poet has a reproach to make against his audience",
-   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
-   "scholar": "The rest of the play is not free of asides: near the start a slave explains the plot to the spectators.",
-   "checked": "opened",
-   "also": [
-    "Acharnians 626-718, Knights 498-610, Clouds 510-626, Peace 729-818, Birds 676-800: the same slot (from memory)",
-    "The Tempest, epilogue: the actor asks the audience to release him"
-   ]
   }
  ],
  "votes-drawn-not-all-counted": [
@@ -4146,23 +3771,13 @@
    "date": "1660",
    "place": "the pages on 'liaison des scenes'",
    "account": "The linking of scenes ties all the actions of an act together. He grades the links. Best is someone who is present and speaks with the newcomer; weaker is one who only stays to listen, or who only sees; he dislikes a link by mere noise. He calls it an ornament and not a rule, which the ancients often ignored, and then says that it has become a rule, because audiences are now so used to it that a loose scene shocks them.",
+   "take": "Between two shifts keep one who was there and who talks with the newcomer. A note left behind is a weaker link, and an alert that wakes a stranger is the weakest. Put true empty stages only at planned breaks.",
    "quote": "ce qui n'étoit point une règle autrefois l'est devenu maintenant par l'assiduité de la pratique",
    "source": "https://www.gutenberg.org/cache/epub/31628/pg31628.txt",
    "checked": "opened",
    "also": [
     "D'Aubignac, La Pratique du theatre, 1657 (from memory)"
    ]
-  },
-  {
-   "find": "bread-never-off-the-table",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Menachot 11:7",
-   "account": "Four priests come in with new loaves and incense and four go before them to take the old. They stand on opposite sides of the table, facing each other. For each handbreadth drawn off, a handbreadth is laid down, so the table is never bare. Bread coming out rests on gold, not marble, because a holy thing is not lowered in rank.",
-   "take": "Swap a live thing by overlap: new in place before old is gone, separate hands for putting and taking, fixed positions so they cannot collide. Give the outgoing one a proper resting place until its last duty is done.",
-   "quote": "one elevates to a higher level in matters of sanctity and one does not downgrade",
-   "source": "https://www.sefaria.org/Mishnah_Menachot.11.7",
-   "checked": "opened"
   },
   {
    "find": "one-scene-hands-to-the-next",
@@ -4926,18 +4541,6 @@
    "source": "https://archive.org/stream/worksofarchimede00arch/worksofarchimede00arch_djvu.txt",
    "scholar": "Whether he planted them or made honest mistakes and saved face is disputed; the words about a warning are a supplement by the editors.",
    "checked": "opened"
-  },
-  {
-   "find": "full-court-for-a-dog",
-   "work": "Wasps",
-   "author": "Aristophanes",
-   "date": "422 BC",
-   "place": "lines 760-1008 (the trial of the dog Labes)",
-   "account": "An old man cannot live without judging and always condemns. His son keeps him home and builds him a court with everything in it: water clock, prayers, charge, defence, urns. The case is a dog and a cheese. He gets to judge, no citizen is hurt, and the habit is seen at work; at last the son leads him to the wrong urn and he acquits for the first time.",
-   "take": "Try a reviewer on a planted case with the real forms before you give it power. If it condemns whatever it is shown, you learn that on a dog. Include a case where 'nothing wrong' is the right answer.",
-   "quote": "No, I know no more how to acquit than to play the lyre.",
-   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
-   "checked": "opened"
   }
  ],
  "decide-drunk-confirm-sober": [
@@ -4958,21 +4561,6 @@
   }
  ],
  "second-vote-before-the-irreversible": [
-  {
-   "find": "no-act-before-proof",
-   "work": "Hippolytus",
-   "author": "Euripides",
-   "date": "428 BC",
-   "place": "lines 1051-1059 and 1320-1324",
-   "account": "Theseus finds a letter accusing his son and at once spends a wish that cannot be called back. His son asks for oath, proof and seers; he is refused. Artemis later lists what was skipped: he waited for no proof, no prophet, and gave it no time.",
-   "take": "Attach the checklist to the kind of act, not to how sure you feel. Before anything that cannot be undone, hold until the accused side has answered, a second source is seen and a set time has passed.",
-   "quote": "who neither didst await nor examine proof, nor the voice of the prophets",
-   "source": "https://www.gutenberg.org/cache/epub/15081/pg15081.txt",
-   "checked": "opened",
-   "also": [
-    "Othello 3.3-5.2: death on the strength of one handkerchief (from memory)"
-   ]
-  },
   {
    "find": "sent-out-cannot-come-back",
    "work": "The Art of Poetry",
@@ -5610,19 +5198,6 @@
    "quote": "For that very reason it is the rarest thing in the world!",
    "source": "https://archive.org/stream/miscellanyofjapa00yosh/miscellanyofjapa00yosh_djvu.txt",
    "checked": "opened"
-  },
-  {
-   "find": "one-or-many",
-   "work": "Oedipus the King",
-   "author": "Sophocles",
-   "date": "about 429 BC",
-   "place": "lines 836-862 (one or many) and 1121-1181 (the herdsman questioned)",
-   "account": "Oedipus boils the case down to one point: the witness said robbers, he was alone, and one cannot be many. He sends for the man to settle exactly that. By the time the man comes a bigger question has come up; he is asked about a baby, and the number of robbers is never raised again.",
-   "take": "Name the single fact that would overturn the finding and write it down as an open question. Do not close the case until it is answered or marked 'dropped, because'. A witness called for one question and asked another leaves the first still open.",
-   "quote": "“one” with “many” cannot square.",
-   "source": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
-   "scholar": "A few critics (Goodhart, Ahl) use the gap to argue his guilt is never proved; most do not accept that",
-   "checked": "opened"
   }
  ],
  "note-the-contrary-fact-at-once": [
@@ -5696,28 +5271,6 @@
    "also": [
     "Mishnah, Eduyot 1:5-6 (why a single man's view is recorded beside the majority's), recalled"
    ]
-  },
-  {
-   "find": "minority-opinion-kept-for-overturning",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Eduyot 1:5-6",
-   "account": "The ruling follows the many, but the opinion of the one is written beside it with his name. A later court that prefers it may rest on it, and only if that court is greater in both wisdom and number. Rabbi Judah gives the opposite use: when someone turns up with the old view as if it were new, the record shows it was heard and refused.",
-   "quote": "So that if a court prefers the opinion of the single person it may depend on him.",
-   "source": "https://www.sefaria.org/Mishnah_Eduyot.1.5-6",
-   "checked": "opened"
-  }
- ],
- "record-the-retraction": [
-  {
-   "find": "record-the-retraction",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Eduyot 1:4 and 1:12-14",
-   "account": "A list is kept of the cases where the school of Hillel gave way to the school of Shammai. Each item gives the first position, the argument that broke it, and the words 'then they changed their mind'. An opinion both founders lost is also kept, for one stated reason: to teach that a person should not always hold on.",
-   "quote": "the fathers of the world did not persist in their opinion",
-   "source": "https://www.sefaria.org/Mishnah_Eduyot.1.4",
-   "checked": "opened"
   }
  ],
  "state-the-other-side-first": [
@@ -5777,18 +5330,6 @@
    ]
   }
  ],
- "one-way-ratchet-court": [
-  {
-   "find": "one-way-ratchet-court",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Sanhedrin 4:1 and 5:5",
-   "account": "Money cases are symmetric. Capital cases are not: talk opens with the defence, a majority of one frees but two are needed to condemn, new evidence reopens only toward release, and one who argued for release may not switch while one who argued for guilt may. Acquittal can come the same day, guilt must wait until the next.",
-   "quote": "based on a majority of one judge to acquit and based on a majority of two judges to find liable",
-   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.4.1",
-   "checked": "opened"
-  }
- ],
  "juniors-speak-first": [
   {
    "find": "taught-by-the-ass",
@@ -5804,17 +5345,6 @@
    "also": [
     "The Sick Lion tales, types 50 and 51A (recalled)"
    ]
-  },
-  {
-   "find": "juniors-speak-first",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Sanhedrin 4:2",
-   "account": "In money and purity cases the greatest judge speaks first. In capital cases the order turns round and starts from the side benches, where the least senior sit. So their view is on the table before a greater one can silence it.",
-   "quote": "the judges commence issuing their opinions from the side, where the least significant judges sit",
-   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.4.2",
-   "scholar": "The Mishnah gives no reason. The Talmud does (Sanhedrin 36a): one must not speak against the greatest judge, so if he spoke first for guilt nobody would acquit.",
-   "checked": "opened"
   }
  ],
  "same-reason-counts-once": [
@@ -5860,91 +5390,9 @@
    "also": [
     "Rule of Benedict, ch. 68 (a monk given an impossible task explains why, then obeys), recalled"
    ]
-  },
-  {
-   "find": "teach-it-but-do-not-order-it",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Sanhedrin 11:2",
-   "account": "An elder who differs from his colleagues goes with them to a court and lays out both readings. If that court has no clear tradition on it they go to a second, and then to the high court, which is final. If he goes home and teaches as before he is not punished. If he tells others to act on his view, he is put to death.",
-   "quote": "one is not liable unless he instructs others to act",
-   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.11.2",
-   "checked": "opened",
-   "also": [
-    "Rosh Hashanah 2:8-9: Joshua thinks the calendar wrong and still appears with staff and money on the day he holds to be the fast"
-   ]
-  }
- ],
- "a-wrong-date-everyone-shares": [
-  {
-   "find": "a-wrong-date-everyone-shares",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Mishnah Rosh Hashanah 2:8-9; Talmud 25a (with Babylonian Talmud)",
-   "account": "The head of the court accepts doubtful witnesses and fixes the month. Two sages see that it must be wrong. The head orders one of them, Joshua, to come with staff and money on the day that Joshua holds to be the fast. One friend tells him that the festivals are the ones the court proclaims, on time or not. The other objector now says that to reopen this ruling is to reopen every ruling since Moses. Joshua goes, and is received as 'my teacher in wisdom'.",
-   "quote": "whether you have proclaimed them at their proper time or whether you have declared them not at their proper time",
-   "source": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2.8-9",
-   "scholar": "That Joshua was the better astronomer is a common inference; the text says only that he was the head's teacher in wisdom.",
-   "checked": "opened"
-  }
- ],
- "no-end-to-the-matter": [
-  {
-   "find": "no-end-to-the-matter",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Pesachim 1:2",
-   "account": "A house has been searched for leaven. Could a weasel have dragged some in since? The answer is that one need not worry, because the same doubt would then apply from yard to yard and town to town, and no search could ever be relied on. A doubt with no natural stopping place is dropped.",
-   "quote": "In that case, there is no end to the matter, and it would be impossible to rely on any search for leaven.",
-   "source": "https://www.sefaria.org/Mishnah_Pesachim.1.2",
-   "scholar": "The limit 'unless there is a sign of it' is the Talmud's (Pesachim 9a): if someone saw the weasel take leaven, the house is searched again.",
-   "checked": "opened"
-  }
- ],
- "three-graves-make-a-graveyard": [
-  {
-   "find": "three-graves-make-a-graveyard",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Oholot 16:3",
-   "account": "One unexpected body is moved, and two are moved. At the third, if they lie in a plausible spacing, the place counts as a graveyard and may not be cleared piece by piece. The finder searches twenty cubits on; a new find at the far end starts another twenty.",
-   "quote": "he must search for a further twenty cubits from that place, since there are already grounds for belief",
-   "source": "https://www.sefaria.org/Mishnah_Oholot.16.3",
-   "checked": "opened",
-   "also": [
-    "Bava Kamma 2:4, an ox becomes a known gorer after three days and loses the label after three quiet ones"
-   ]
-  }
- ],
- "back-to-the-last-good-check": [
-  {
-   "find": "back-to-the-last-good-check",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Niddah 1:1",
-   "account": "A woman with no fixed cycle finds blood, and what she touched before may be impure. Three rules compete for how far back that reaches. Shammai: only from the moment of finding. Hillel: back to the last time she checked and was clean. The sages: back to the last check or twenty-four hours, whichever is shorter. A woman with a fixed cycle who finds it on time counts only from then.",
-   "quote": "A twenty-four-hour period reduces the time from examination to examination.",
-   "source": "https://www.sefaria.org/Mishnah_Niddah.1.1",
-   "checked": "opened",
-   "also": [
-    "Mikvaot 2:2, a pool measured and found short spoils retroactively everything cleaned in it"
-   ]
   }
  ],
  "all-but-his-own": [
-  {
-   "find": "all-but-his-own",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Negaim 2:5",
-   "account": "Anyone qualified may inspect skin marks, release vows and examine firstborn animals. The one exception is repeated in all three cases: not his own. Rabbi Meir widens it to his relatives.",
-   "quote": "All negaim may be examined by a person, except his own.",
-   "source": "https://www.sefaria.org/Mishnah_Negaim.2.5",
-   "checked": "opened",
-   "also": [
-    "Khandhaka 2, 27.3: monks who share an offence may not hear each other's confession of it"
-   ]
-  },
   {
    "find": "judge-tries-his-own-break-in",
    "work": "The Broken Jug",
@@ -5958,158 +5406,7 @@
    "checked": "opened"
   }
  ],
- "prompt-everyone-alike": [
-  {
-   "find": "prompt-everyone-alike",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Bikkurim 3:7",
-   "account": "Each person bringing first fruits must recite a set text. At first those who knew it recited alone and those who did not were prompted. The second group stopped coming. So the rule became: prompt everyone, able or not.",
-   "quote": "they decreed that they should read the words to both those who could and those who could not",
-   "source": "https://www.sefaria.org/Mishnah_Bikkurim.3.7",
-   "checked": "opened"
-  }
- ],
- "standby-and-rehearsal": [
-  {
-   "find": "standby-and-rehearsal",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Yoma 1:1-3",
-   "account": "A week before the one day only he can serve, the high priest is moved out of his house. A replacement is named. He does the ordinary daily tasks all week to get his hands used to them, elders read him the order aloud, and he is asked to say it himself in case he forgot or never learned.",
-   "quote": "Read the order of the service with your own mouth, as perhaps you forgot this reading or perhaps you did not learn to read.",
-   "source": "https://www.sefaria.org/Mishnah_Yoma.1.1-3",
-   "checked": "opened"
-  }
- ],
- "walk-the-other-way": [
-  {
-   "find": "walk-the-other-way",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Middot 2:2",
-   "account": "Everyone enters the Temple Mount on the right, goes round to the right and leaves on the left. One to whom something has happened goes round to the left. He is asked why. A mourner and a banned man each get a set reply, though two rabbis differ on the words for the banned man.",
-   "quote": "save for one to whom something had happened, who entered and went round to the left",
-   "source": "https://www.sefaria.org/Mishnah_Middot.2.2",
-   "scholar": "That he meets the others face to face, and is noticed for that, is inferred from the route.",
-   "checked": "opened"
-  }
- ],
- "a-bow-at-each-repaired-breach": [
-  {
-   "find": "a-bow-at-each-repaired-breach",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Middot 2:3",
-   "account": "Kings of Greece made thirteen breaches in the low screen round the Temple court. When they were repaired it was also enacted that thirteen bows be made, facing them.",
-   "quote": "when they repaired them they enacted that thirteen prostrations should be made facing them",
-   "source": "https://www.sefaria.org/Mishnah_Middot.2.3",
-   "scholar": "That the routine keeps the number and places of mends no one can see is the collector's reading.",
-   "checked": "opened"
-  }
- ],
- "sleeves-with-no-hiding-place": [
-  {
-   "find": "sleeves-with-no-hiding-place",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Shekalim 3:2 and 5:2",
-   "account": "The person who draws coins from the treasury goes in without a cuffed garment, shoes, phylacteries or an amulet, because coins fit in them. If he later becomes poor, people would say it was for stealing; if rich, that he grew rich on it. Beside this, no authority over the public is held by fewer than two, with two named exceptions.",
-   "quote": "since all of these have places into which money can be inserted",
-   "source": "https://www.sefaria.org/Mishnah_Shekalim.3.2",
-   "checked": "opened"
-  }
- ],
- "when-is-a-bed-a-bed": [
-  {
-   "find": "when-is-a-bed-a-bed",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Kelim 16:1; Maasrot 1:5",
-   "account": "A wooden vessel can only become impure once it is finished, so 'finished' must be exact. For a bed it is the rubbing with fishskin. If the owner decides not to rub it, it is finished at that decision. Another tractate asks when a crop is ready to be tithed, and gives a chain of fallbacks: when bundled, or if never bundled when the basket is full, or if never filled when he has gathered all he wants.",
-   "quote": "If the owner determined not to sand them over they are susceptible to impurity.",
-   "source": "https://www.sefaria.org/Mishnah_Kelim.16.1",
-   "checked": "opened",
-   "also": [
-    "Bava Metzia 84a, two sages dispute whether a sword is finished at the furnace or at the water"
-   ]
-  }
- ],
- "broken-by-its-own-use": [
-  {
-   "find": "broken-by-its-own-use",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Kelim 17:1",
-   "account": "A broken vessel stops being a vessel, and stops carrying impurity, once its hole passes a size. For household vessels the size is a pomegranate. Rabbi Eliezer says it depends on what the vessel is used for. Baskets get their own sizes: a bundle of greens for the gardener's, a bundle of straw for the householder's. Rabbi Joshua wants the pomegranate for all.",
-   "quote": "[the size of the hole depends] on what it is used for",
-   "source": "https://www.sefaria.org/Mishnah_Kelim.17.1",
-   "checked": "opened"
-  }
- ],
- "handle-and-husk": [
-  {
-   "find": "handle-and-husk",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Oktzin 1:1",
-   "account": "A stalk or shell is sorted by two tests: do you hold the fruit by it, and does it protect the fruit? A handle that does not protect passes impurity but is not counted in the size. A husk that protects passes it and is counted. A part that does neither is outside altogether.",
-   "quote": "That which serves as a handle but does not protect, both contracts uncleanness and conveys uncleanness; but it is not included.",
-   "source": "https://www.sefaria.org/Mishnah_Oktzin.1.1",
-   "checked": "opened"
-  }
- ],
- "doubt-default-by-who-can-answer": [
-  {
-   "find": "doubt-default-by-who-can-answer",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Tahorot 3:6 and 4:7",
-   "account": "When it is unknown whether something became unclean there is a default, and it differs by place and person. In public the doubtful case is clean. In an alley with something unclean in it, one who cannot be questioned is presumed clean, and one with the sense to answer is presumed unclean.",
-   "quote": "that lacks understanding to be inquired of is in a case of doubtful uncleanness presumed to be clean",
-   "source": "https://www.sefaria.org/Mishnah_Tahorot.3.6",
-   "scholar": "The Mishnah gives the rule without its reason. The verse behind it, on the suspected wife, who can be asked, is supplied by the Talmud (Sotah 28b).",
-   "checked": "opened"
-  }
- ],
- "asked-together-asked-apart": [
-  {
-   "find": "asked-together-asked-apart",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Tahorot 5:5",
-   "account": "There are two paths, one clean and one not. Two men each take one and neither knows which. By Rabbi Judah, if each asks for himself, both are ruled clean. If they ask together both are ruled unclean, because one of them surely is not.",
-   "quote": "if they asked for a ruling simultaneously, both are to be declared unclean",
-   "source": "https://www.sefaria.org/Mishnah_Tahorot.5.5",
-   "checked": "opened"
-  }
- ],
- "stricter-view-brings-proof": [
-  {
-   "find": "stricter-view-brings-proof",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Yadayim 4:3",
-   "account": "In a debate on tithes Elazar is told that the stricter view carries the burden of proof. He answers that he has kept the usual order of years, so the burden is on Tarfon, who left it. The two argue and Tarfon is rebuked. Then Joshua speaks for Tarfon, but on better ground than Tarfon's own: compare a new act with a new act, not with an old one. They vote, and Tarfon's view wins.",
-   "quote": "whoever expresses a stricter view has the burden to produce the proof",
-   "source": "https://www.sefaria.org/Mishnah_Yadayim.4.3",
-   "checked": "opened"
-  }
- ],
  "fasts-that-climb-and-stop": [
-  {
-   "find": "fasts-that-climb-and-stop",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Taanit 1:4-7",
-   "account": "No rain by a set date: a few people fast three days, lightly. Still none by the next date: the whole town, three days, lightly. Then three harder fasts, then seven harder still. After that the court decrees no more. People cut back on trade, building and weddings, and the few go on fasting until the season ends. Then they stop, since rain after that is a sign of a curse.",
-   "quote": "If these fasts have passed and they have not been answered the court does not decree additional fasts",
-   "source": "https://www.sefaria.org/Mishnah_Ta'anit.1.4-7",
-   "checked": "opened",
-   "also": [
-    "Rule of Benedict 23-28: two private warnings, a public one, exclusion, the rod, prayer, and last the knife"
-   ]
-  },
   {
    "find": "white-red-black",
    "work": "Tamburlaine the Great",
@@ -6132,55 +5429,6 @@
    "take": "Count the calls, say beforehand what follows the last, and send another person each time.",
    "quote": "he muste be warned the thirde tyme for al and yf he come not thanne/he is thenne gylty in alle the trespaces",
    "source": "https://archive.org/download/TheHistoryOfReynardTheFoxArber/The_history_of_Reynard_the_fox_Arber_djvu.txt",
-   "checked": "opened"
-  }
- ],
- "layman-repair-in-the-holiday": [
-  {
-   "find": "layman-repair-in-the-holiday",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Moed Katan 1:10",
-   "account": "In the middle days of a festival work is held back but not banned. A railing may be put up if it is done roughly, as a layman does, and not as a craftsman does. A broken lock or hinge may be fixed.",
-   "quote": "if it is done in a nonprofessional manner, as the work of a layman, but not if it is done skillfully",
-   "source": "https://www.sefaria.org/Mishnah_Moed_Katan.1.10",
-   "checked": "opened"
-  }
- ],
- "pluck-it-when-i-reach-it": [
-  {
-   "find": "pluck-it-when-i-reach-it",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Kilayim 5:6",
-   "account": "A stray vegetable in a vineyard is forbidden if the owner lets it stay. If he sees it and says 'when I reach it I will pluck it', all is well. If he says 'when I come back', it becomes forbidden once it has grown by one part in two hundred.",
-   "quote": "When I reach it I will pluck it",
-   "source": "https://www.sefaria.org/Mishnah_Kilayim.5.6",
-   "checked": "opened"
-  }
- ],
- "prozbul": [
-  {
-   "find": "prozbul",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Sheviit 10:3-4",
-   "account": "Debts are cancelled every seventh year. Hillel sees that people stop lending as the year comes near, and so break another verse, which warns against refusing a poor neighbour for that reason. He does not repeal the rule. He adds a form, with fixed words and signed by judges or witnesses, in which the lender tells named judges that he will collect his debts whenever he likes. Those debts are not cancelled.",
-   "quote": "This was one of the things enacted by Hillel the elder; for when he observed people refraining from lending to one another",
-   "source": "https://www.sefaria.org/Mishnah_Sheviit.10.3-4",
-   "scholar": "That the cancelling is meant to protect the poor is the usual reading of Deuteronomy 15. That the form works by handing the debt to the court, whose debts are not cancelled, is the later explanation (recalled); the Mishnah gives only the words.",
-   "checked": "opened"
-  }
- ],
- "beacons-then-messengers": [
-  {
-   "find": "beacons-then-messengers",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Rosh Hashanah 2:1-4",
-   "account": "The new month is announced by fires from hill to hill, and each man waves his torch until he sees the next hill answer. Outsiders light false fires. The court switches to messengers. In the same way testimony was open to all until false witnesses were sent, and after that only known men could testify, with another sent along to vouch for them.",
-   "quote": "until he would see his colleague doing likewise on the top of the second mountain",
-   "source": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2.1-4",
    "checked": "opened"
   }
  ],
@@ -6527,29 +5775,7 @@
    ]
   }
  ],
- "the-debtor-dictates": [
-  {
-   "find": "the-debtor-dictates",
-   "work": "Quran",
-   "date": "7th century",
-   "place": "2:282",
-   "account": "A debt with a due date is written by a neutral scribe. The debtor dictates, and his guardian does if he cannot. Witnesses are called and must come when summoned, and neither scribe nor witness may be harmed. A hand-to-hand sale needs no writing.",
-   "quote": "let him who incurreth the debt dictate",
-   "source": "https://api.alquran.cloud/v1/ayah/2:282/en.pickthall",
-   "checked": "opened"
-  }
- ],
  "one-arbiter-from-each-side": [
-  {
-   "find": "one-arbiter-from-each-side",
-   "work": "Quran",
-   "date": "7th century",
-   "place": "Quran 4:35; Sanhedrin 3:1 (with Mishnah)",
-   "account": "In a feared break between husband and wife, one arbiter comes from his family and one from hers. In the money court each side picks one judge. Rabbi Meir says that the two sides choose the third; the Rabbis say that the two judges do. Rabbi Meir lets each side disqualify the other's choice; the Rabbis allow it only with evidence that he is unfit.",
-   "quote": "This litigant chooses one for himself and that litigant chooses one for himself",
-   "source": "https://www.sefaria.org/Mishnah_Sanhedrin.3.1",
-   "checked": "opened"
-  },
   {
    "find": "each-side-strikes-six",
    "work": "Njal's Saga",
@@ -7556,18 +6782,6 @@
    "also": [
     "Jamaica Anansi Stories, tale 32, Law against Back-biting: Anansi has a law passed that whoever speaks ill of another drops dead, then does foolish things in public to draw remarks and eats the dead, until Duck makes him speak. A rule whose maker lives off its breaches"
    ]
-  },
-  {
-   "find": "taught-to-win-and-beaten-by-it",
-   "work": "Clouds",
-   "author": "Aristophanes",
-   "date": "423 BC",
-   "place": "Lines 1321-1446",
-   "account": "An old man sends his son to learn the worse argument, so as to talk his way out of his debts. The son comes home trained. He beats his father, and proves by the same art that it is just.",
-   "take": "Before you have someone trained to win any argument, think of the day when you are the other side.",
-   "quote": "And will prove too, by Jupiter! that I beat you with justice.",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0019/tlg003/tlg0019.tlg003.perseus-eng2.xml",
-   "checked": "opened"
   }
  ],
  "mark-on-the-weak-spot": [
@@ -7711,18 +6925,6 @@
    "quote": "The king selected seven from them all, and questioned each of them upon his case.",
    "source": "https://archive.org/details/in.ernet.dli.2015.179166",
    "checked": "opened"
-  },
-  {
-   "find": "look-in-the-servers-basket",
-   "work": "Knights",
-   "author": "Aristophanes",
-   "date": "424 BC",
-   "place": "the contest of gifts, about lines 1211-1225",
-   "account": "Two servants compete by giving the master food, and he cannot tell who serves him better. One says: do not judge by what we put on your table, look into our baskets. His is empty. The rival's is full of what he kept back.",
-   "take": "To compare two helpers or vendors, do not compare what they show you. Ask to see what each kept: margin, unreported errors, the good part left out.",
-   "quote": "go and rummage through my basket",
-   "source": "https://www.gutenberg.org/cache/epub/8688/pg8688.txt",
-   "checked": "opened"
   }
  ],
  "condemned-man-kept-in-the-country": [
@@ -7857,6 +7059,7 @@
    "date": "1834",
    "place": "The Seneschal's tale of Domejko and Dowejko, books 4 and 5 (Noyes's translation)",
    "account": "Two men with nearly the same name are always taken for each other, and at last swear to fight at the distance of one bearskin, which is certain death. Their second makes them agree to two things: exactly that distance, and that he himself will lay out the skin. Overnight he cuts it into strips and stretches it across a river. The oath is kept to the letter, no one can be hurt, the crowd laughs, and he will not let them go until they are friends.",
+   "take": "When two sides have bound themselves to something ruinous, do not ask them to break their word. Take charge of how it is measured, and carry it out in full in a way that does no harm. Then deal with the cause: here, two names too much alike.",
    "quote": "with my own hands as second I will stretch the hide of the bear",
    "source": "https://www.gutenberg.org/cache/epub/28240/pg28240.txt",
    "checked": "opened",
@@ -7866,18 +7069,6 @@
   }
  ],
  "take-the-horns-off-first": [
-  {
-   "find": "one-more-day",
-   "work": "Medea",
-   "author": "Euripides",
-   "date": "431 BC",
-   "place": "lines 340-356",
-   "account": "Creon orders Medea out at once because he fears her. She asks for one day to pack. He says he sees he is making a mistake and grants it, reasoning that a day is too short for the harm he fears. The day is all she needs.",
-   "take": "When you withdraw access, take the powers away first and grant time second. Give a grace period only with what the leaver can still do cut down to leaving.",
-   "quote": "And now I see that I am doing wrong, O lady, but nevertheless thou shalt obtain thy request",
-   "source": "https://www.gutenberg.org/cache/epub/15081/pg15081.txt",
-   "checked": "opened"
-  },
   {
    "find": "take-the-horns-off-first",
    "work": "The Iroquois Book of Rites",
@@ -7968,113 +7159,6 @@
    "quote": "help the bard to remember and to find the thread of his story",
    "source": "https://archive.org/details/mwindo-epic-candi-rureke",
    "scholar": "Biebuyck describes the custom; he heard that a bard's calling was also put down to dreams.",
-   "checked": "opened"
-  }
- ],
- "danger-for-this-day-only": [
-  {
-   "find": "danger-for-this-day-only",
-   "work": "Ajax",
-   "author": "Sophocles",
-   "date": "about 440 BC",
-   "place": "lines 748-783",
-   "account": "The seer says the goddess's anger lasts for this day only. Nothing has to be cured: keep Ajax indoors until night and he lives. The order is right and cheap, and it reaches the tent after he has gone out.",
-   "quote": "For this day alone will the anger of divine Athena lash at him",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg003/tlg0011.tlg003.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "tuft-in-the-sun": [
-  {
-   "find": "tuft-in-the-sun",
-   "work": "Women of Trachis",
-   "author": "Sophocles",
-   "date": "about 450 BC",
-   "place": "the wool scene, about lines 569-587 and 672-722",
-   "account": "A dying enemy gives a wife a love charm and one odd rule: keep it from fire and sunlight. She obeys the rule for years, uses the charm on a robe and sends it. Only then does she see the scrap of wool she used, left in the sun, eat itself to dust. The rule had kept her from ever seeing what the charm does.",
-   "quote": "It fell away to nothing, crumbled small",
-   "source": "https://www.gutenberg.org/cache/epub/14484/pg14484.txt",
-   "checked": "opened",
-   "also": [
-    "Hercules Oetaeus (attributed to Seneca) tells the same scene"
-   ]
-  }
- ],
- "give-it-back-then-ask": [
-  {
-   "find": "give-it-back-then-ask",
-   "work": "Philoctetes",
-   "author": "Sophocles",
-   "date": "409 BC",
-   "place": "lines 839-842, 1054-1062, 1222-1292 and the new request from about 1314",
-   "account": "Neoptolemus gets the bow by a lie. Early on he says that the bow is worth nothing if they sail without the man; Odysseus later says that other hands will do. Neoptolemus comes back, says that he will undo his mistake, and puts the bow in the owner's hands although Odysseus forbids it. Only after that does he ask him to come. The man refuses, until a god tells him to go.",
-   "quote": "I come to undo the mistake that I made earlier",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "one-heir-at-a-time": [
-  {
-   "find": "one-heir-at-a-time",
-   "work": "Oedipus at Colonus",
-   "author": "Sophocles",
-   "date": "401 BC",
-   "place": "lines 1518-1534",
-   "account": "The place of the grave protects Athens and may not be told to the people or even to the daughters. Theseus alone learns it. When his life ends he is to tell his eldest son alone, and that one the next, always.",
-   "quote": "when you reach the end of life, reveal them to your eldest son alone, and let him reveal them to his successor in turn forever",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "silent-until-the-third-day": [
-  {
-   "find": "silent-until-the-third-day",
-   "work": "Alcestis",
-   "author": "Euripides",
-   "date": "438 BC",
-   "place": "lines 1143-1146",
-   "account": "Alcestis is brought back from death and handed to her husband, but she does not speak. Heracles says he may not hear her voice until she has been cleared of her tie to the dead and the third day has come. She is present and seen before she is allowed to act.",
-   "quote": "'Tis not lawful yet for thee to hear her speak, ere she be purified from the gods below and the third day be come.",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg002/tlg0006.tlg002.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "why-only-then-and-who-has-the-gold": [
-  {
-   "find": "why-only-then-and-who-has-the-gold",
-   "work": "Hecuba",
-   "author": "Euripides",
-   "date": "about 424 BC",
-   "place": "lines 1208-1223",
-   "account": "Polymestor says he killed the boy to help the Greeks. Hecuba does not deny the act. She asks two things: why he did not do it while Troy still stood and it would have helped, and why he still keeps the gold instead of giving it to the people he says he did it for. Timing and possession contradict the stated reason.",
-   "quote": "But not even now can you bring yourself to part with it",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg007/tlg0006.tlg007.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "custom-nobody-can-check": [
-  {
-   "find": "custom-nobody-can-check",
-   "work": "Helen",
-   "author": "Euripides",
-   "date": "412 BC",
-   "place": "lines 1240-1278",
-   "account": "Helen asks the king for a sea burial by Greek custom. He does not know Greek custom, so he asks what is needed. She sends him to the stranger, who is her husband in disguise. One by one he names a blood offering, arms, a ship with rowers, a good distance from shore, and that the wife must do it. Each is granted as a requirement, and together they are an escape.",
-   "quote": "I know nothing of the customs in Hellas",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg014/tlg0006.tlg014.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "vow-and-treasury": [
-  {
-   "find": "vow-and-treasury",
-   "work": "Lysistrata",
-   "author": "Aristophanes",
-   "date": "411 BC",
-   "place": "about lines 173-179 and 486-496",
-   "account": "The young women swear off their husbands, which makes the men want peace. That alone leaves the war money in reach, so the older women seize the treasury on the same day. One group takes away the wish to go on and the other takes away the means.",
-   "quote": "no more money, no more war",
-   "source": "https://www.gutenberg.org/cache/epub/8688/pg8688.txt",
    "checked": "opened"
   }
  ],
@@ -8213,6 +7297,7 @@
    "date": "about 1593",
    "place": "Act 3, scene 6",
    "account": "A scribe has just finished the fair copy of the charge against Hastings. He counts: copying took him eleven hours and the draft as long again. Five hours ago Hastings was alive and had not been accused. So the charge was written before there was a case. He says that everyone can see it and nobody will say it.",
+   "take": "Check a decision paper by its making time. If the reasons took longer to write than the time since the question arose, the verdict came first.",
    "quote": "Eleven hours I have spent to write it over",
    "source": "https://www.gutenberg.org/cache/epub/100/pg100.txt",
    "checked": "opened"
@@ -8232,18 +7317,6 @@
   }
  ],
  "prayed-to-win-prayed-for-her": [
-  {
-   "find": "the-scale-did-not-decide",
-   "work": "Frogs",
-   "author": "Aristophanes",
-   "date": "405 BC",
-   "place": "lines 1365-1413 (weighing the verses) and 1414-1478 (what the prize is for)",
-   "account": "Two poets' lines are put on a scale and one wins every time. The judge still will not choose. Then he says what he came for: a poet who can give the city good advice. He asks both about a dangerous man and about how to save the city. The answers leave him unsure as well, and at last he takes the one his heart prefers, who is also the one the scale favoured.",
-   "take": "Say what the winner will be used for before you choose the measure. If the scores are clear and you still hesitate, stop scoring: the hesitation is telling you the measure misses the purpose.",
-   "quote": "I have resolved to take back whichever of the two is prepared to give good advice to the citizens.",
-   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
-   "checked": "opened"
-  },
   {
    "find": "prayed-to-win-prayed-for-her",
    "work": "The Two Noble Kinsmen",
@@ -8322,6 +7395,7 @@
    "date": "about 189 BC",
    "place": "lines 728-747 and 807-812",
    "account": "The slave has already cheated the old man once and been found out. So he has the son write in his own hand: be on your guard against this slave, he plans to get your gold; do not beat him, but keep him in chains. The slave carries the letter himself. The father believes it, because it accuses the one who brings it, and has him tied up. Bound and warned against, the slave is believed in what he says next.",
+   "take": "A source that warns you against itself has not become safe. Check the next claim as you would without the warning.",
    "quote": "do you henceforth be on your guard against him",
    "source": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0119/phi004/phi0119.phi004.perseus-eng2.xml",
    "checked": "opened",
@@ -9397,18 +8471,6 @@
    "quote": "from the places where the sense in which they are used is more manifest we must gather the sense in which they are to be understood in obscure passages",
    "source": "https://www.newadvent.org/fathers/12023.htm",
    "checked": "opened"
-  },
-  {
-   "find": "clear-verses-hold-the-unclear",
-   "work": "Quran",
-   "date": "7th century",
-   "place": "3:7",
-   "account": "The book says of itself that some of its verses are clear and are its substance, and others are not. It names the abuse: people with doubt in their hearts go after the unclear ones to cause division. Those of sound instruction say that they believe in it and that the whole is from God.",
-   "take": "Mark which statements in a spec may be built on. When an unclear passage seems to beat a clear one, the clear one wins, and an argument resting only on unclear passages is refused.",
-   "quote": "wherein are clear revelations - they are the substance of the Book",
-   "source": "https://api.alquran.cloud/v1/ayah/3:7/en.pickthall",
-   "scholar": "That one may not build on the unclear verses alone is how commentators apply it. Whether 'those of sound instruction' also know the meaning depends on where one pauses; both readings are old. Pickthall renders the unclear verses as 'allegorical'.",
-   "checked": "opened"
   }
  ],
  "poke-each-part-and-watch": [
@@ -9468,22 +8530,6 @@
    ]
   }
  ],
- "two-carriers-that-fail-apart": [
-  {
-   "find": "letter-and-by-heart",
-   "work": "Iphigenia in Tauris",
-   "author": "Euripides",
-   "date": "about 414 BC",
-   "place": "lines 753-792",
-   "account": "Pylades will swear to deliver a letter but asks what happens if the ship sinks and he alone lives. So she reads him the words. If the letter arrives it speaks for itself; if it is lost but he lives, the words live. Saying it aloud also lets her brother, standing there, hear who she is.",
-   "quote": "Save but thyself, my words are saved with thee.",
-   "source": "https://www.gutenberg.org/cache/epub/5063/pg5063.txt",
-   "checked": "opened",
-   "also": [
-    "Iphigenia at Aulis 111-123: Agamemnon tells the old man the letter's contents so that word and letter agree"
-   ]
-  }
- ],
  "case-with-the-wrong-exits-closed": [
   {
    "find": "case-comment-verse",
@@ -9527,18 +8573,6 @@
    "checked": "opened"
   }
  ],
- "no-greeting-means-asleep": [
-  {
-   "find": "sleeping-guard-check",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Middot 1:2",
-   "account": "An officer walks to every watch with torches lit before him. A guard who does not rise and greet him is known to be asleep. The officer beats him with his rod and may burn his clothes. Others hear the noise and are told what it is.",
-   "quote": "The officer of the Temple Mount used to go round to every watch, with lighted torches before him",
-   "source": "https://www.sefaria.org/Mishnah_Middot.1.2",
-   "checked": "opened"
-  }
- ],
  "strike-the-move-that-loses-soonest": [
   {
    "find": "play-so-as-not-to-lose",
@@ -9549,19 +8583,6 @@
    "account": "A master of the game is asked for his method. He does not look for the winning move. He asks which move would lose soonest, drops it, and plays the one that puts off loss the longest, even by one step.",
    "quote": "You should not play to win, but you should play so as not to lose.",
    "source": "https://archive.org/stream/miscellanyofjapa00yosh/miscellanyofjapa00yosh_djvu.txt",
-   "checked": "opened"
-  }
- ],
- "one-condition-changed-on-the-way": [
-  {
-   "find": "condition-dropped-in-the-telling",
-   "work": "Libation Bearers",
-   "author": "Aeschylus",
-   "date": "458 BC",
-   "place": "lines 766-782 and 848-854",
-   "account": "The nurse is sent to tell Aegisthus to come with his armed guard. The chorus asks her how he was told to come, then has her change it: he is to come alone, so that he may hear the news without alarm. He comes, says he was summoned, and wants to question the bringer of the news himself. He goes in without his men and is killed.",
-   "quote": "in the mouth of a messenger a crooked message is made straight",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg006/tlg0085.tlg006.perseus-eng2.xml",
    "checked": "opened"
   }
  ],
@@ -10020,19 +9041,6 @@
    "also": [
     "The Red Inkstone (Zhiyanzhai) manuscripts of Dream of the Red Chamber, with notes by people close to the author"
    ]
-  }
- ],
- "bearer-says-what-he-saw-made": [
-  {
-   "find": "written-and-signed-before-me",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Gittin 1:1-3",
-   "account": "A man who brings a divorce paper from abroad must state at handover: it was written before me and signed before me. If he cannot say it, the paper is proved by its signatures. Within the land no such word is needed; if someone contests the paper, its signatures are proved then.",
-   "quote": "This bill of divorce was written in my presence and it was signed in my presence.",
-   "source": "https://www.sefaria.org/Mishnah_Gittin.1.1",
-   "scholar": "That his word stands in for witnesses too far away to call is the later explanation, not in the Mishnah.",
-   "checked": "opened"
   }
  ],
  "agree-the-words-while-the-teacher-lives": [
@@ -10627,76 +9635,6 @@
    "source": "https://zh.wikipedia.org/wiki/八股文",
    "scholar": "The voice and the parts are in a general account that was read; the ban on later events is recalled.",
    "checked": "recalled"
-  }
- ],
- "flight-that-leads-there": [
-  {
-   "find": "away-from-corinth",
-   "work": "Oedipus the King",
-   "author": "Sophocles",
-   "date": "about 429 BC",
-   "place": "Lines 771-813",
-   "account": "Oedipus grew up as the son of the king of Corinth. A drunk man calls him a false son, and he goes to Delphi. The god does not answer that question, and says that he will kill his father and marry his mother. He keeps away from Corinth for good, and on that road he kills an old man who strikes him.",
-   "take": "He had asked one question and got the answer to another. Go back and settle the first.",
-   "quote": "Apollo sent me back Baulked of the knowledge that I came to seek.",
-   "source": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
-   "checked": "opened"
-  }
- ],
- "danger-is-over-in-the-one-who-ends-it": [
-  {
-   "find": "heracles-turns-the-bow",
-   "work": "Heracles",
-   "author": "Euripides",
-   "date": "about 416 BC",
-   "place": "Lines 523-582, 815-1015 and 1089-1145",
-   "account": "Heracles comes back from the underworld just as a tyrant is about to kill his family, and kills the tyrant. Madness is sent against his house alone. He takes his own children for his enemy's and kills all three, two with arrows and one with his club, and his wife with them. When he wakes, his father has to tell him who did it.",
-   "take": "Ask, on the evening of the success, who is still armed.",
-   "quote": "You and your bow and some god, whoever is to blame.",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg009/tlg0006.tlg009.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "heard-though-the-sentence-stands": [
-  {
-   "find": "hecuba-asks-that-helen-speak",
-   "work": "Trojan Women (Euripides)",
-   "author": "Euripides",
-   "date": "415 BC",
-   "place": "Lines 895-1059",
-   "account": "Menelaus comes to take Helen away and kill her. She asks to show that this would be unjust. Hecuba, who hates her most, asks that she be heard and that she herself may answer. Both speak, and he agrees with Hecuba. He sends Helen to the ships, promises that she will not sail in the same one as he, and says that she will die at Argos.",
-   "take": "Watch what he does afterwards, not what he says at the end.",
-   "quote": "Hear her, Menelaus; let her not die for want of that, and let me answer her again",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg011/tlg0006.tlg011.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "seat-that-shows-you-to-them": [
-  {
-   "find": "pentheus-on-the-pine",
-   "work": "Bacchae",
-   "author": "Euripides",
-   "date": "405 BC",
-   "place": "Lines 1043-1152",
-   "account": "Pentheus wants to spy on the women in the hills, dressed as one of them. He cannot see well and says that a tree would help. The stranger bends down a pine, sets him on top and lets it rise. He is seen by the women more than he sees them; a voice calls them, and they tear the tree out.",
-   "take": "Look at who is holding the tree.",
-   "quote": "He was seen by the Maenads more than he saw them",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg017/tlg0006.tlg017.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "if-all-have-it-nobody-makes-it": [
-  {
-   "find": "poverty-speaks-for-herself",
-   "work": "Wealth",
-   "author": "Aristophanes",
-   "date": "388 BC",
-   "place": "Lines 415-618",
-   "account": "Two men want to heal the blind god of wealth so that he comes to all good people. Poverty appears and argues. If wealth were shared out equally nobody would forge iron, build ships, bake or plough. Asked who will do it then, they say slaves, and she asks who will risk his life to sell them. They drive her off without an answer.",
-   "take": "Let the thing you want to abolish speak for itself, and answer it before you drive it out.",
-   "quote": "Let Plutus recover his sight and divide his favours out equally to all, and none will ply either trade or art any longer",
-   "source": "https://classics.mit.edu/Aristophanes/plutus.pl.txt",
-   "checked": "opened"
   }
  ],
  "needs-nobody-until-the-well": [
@@ -11353,85 +10291,6 @@
    "checked": "opened"
   }
  ],
- "cases-under-fixed-heads": [
-  {
-   "find": "forty-less-one",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Shabbat 7:1-2",
-   "account": "The Mishnah first settles how many offerings someone owes who worked on the Sabbath without knowing. For many acts of one kind he owes one. Then it lists the main kinds of work, forty less one, in the order in which bread, cloth, a hide and a house are made.",
-   "take": "Follow the course of a real job when you make the list; then you notice what is missing.",
-   "quote": "One who performs numerous prohibited labors subsumed under a single category of labor is liable to bring only one sin-offering.",
-   "source": "https://www.sefaria.org/api/texts/Mishnah_Shabbat.7?context=0&commentary=0",
-   "checked": "opened"
-  }
- ],
- "mixed-past-telling-count-the-sure-ones": [
-  {
-   "find": "half-valid-half-invalid",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Kinnim 1:2-3 and 3:1-2",
-   "account": "Women have brought pairs of birds. One bird of each pair is offered above the red line and one below, and the priest has mixed up the birds of two women. If he offered them all in one way, half are valid. If he did half above and half below and the women brought unequal numbers, as many are valid as the larger share. But if a bird already named as a sin offering gets in among burnt offerings, or the other way round, all are left to die, even one in ten thousand.",
-   "take": "Say which of the two rules holds before you start counting.",
-   "quote": "and he offered all of them above [the red line], then half are valid and half are invalid",
-   "source": "https://www.sefaria.org/api/texts/Mishnah_Kinnim.3?context=0&commentary=0",
-   "checked": "opened"
-  }
- ],
- "how-much-bad-spoils-the-whole": [
-  {
-   "find": "one-in-a-hundred-one-in-ten-thousand",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Zevachim 8:1; Terumot 4:7",
-   "account": "If an ox condemned to stoning gets in among the animals for the altar, all must die, even with one in ten thousand. If grain set apart for the priests falls into other grain, it may be lifted out again when there is about a hundred times as much. Three rabbis differ on how much more than a hundred it has to be.",
-   "take": "Ask with each number who would be harmed if it were ten times as high.",
-   "quote": "even if the ratio is one in ten thousand, deriving benefit from them all is prohibited",
-   "source": "https://www.sefaria.org/api/texts/Mishnah_Zevachim.8?context=0&commentary=0",
-   "checked": "opened"
-  }
- ],
- "more-folds-more-witnesses": [
-  {
-   "find": "tied-deed-signed-on-the-back",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Bava Batra 10:1-2",
-   "account": "An ordinary document has its witnesses inside, a folded and tied one on its back. Signed the wrong way round, neither is valid. The ordinary one needs at least two witnesses, the tied one three. One rabbi says that a tied one can be made ordinary by undoing it.",
-   "take": "Make it impossible to take one form for the other.",
-   "quote": "In a folded and tied document, its witnesses are to sign on the back of it.",
-   "source": "https://www.sefaria.org/api/texts/Mishnah_Bava_Batra.10?context=0&commentary=0",
-   "scholar": "That the tied deed was to slow down a hasty divorce is told in the Talmud, not here.",
-   "checked": "opened"
-  }
- ],
- "who-followed-is-clear-who-knew-is-not": [
-  {
-   "find": "student-fit-to-rule",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Horayot 1:1-2",
-   "account": "The court permits something forbidden, and someone does it. If he acted on their word he is exempt. If one of the judges knew that they were wrong, or a student who was himself fit to rule, he owes an offering. The rule at the end says it in one line: who leans on himself is liable, who leans on the court is exempt.",
-   "take": "Write down on what each step was leaning.",
-   "quote": "One who associates his action with himself is liable, and one who associates his action with the ruling of the court is exempt.",
-   "source": "https://www.sefaria.org/api/texts/Mishnah_Horayot.1?context=0&commentary=0",
-   "checked": "opened"
-  }
- ],
- "margin-before-the-line": [
-  {
-   "find": "fence-round-the-torah",
-   "work": "Mishnah",
-   "date": "about 200",
-   "place": "Avot 1:1; the example in Berakhot 1:1",
-   "account": "The men of the Great Assembly said three things: be patient in judgment, raise many students, and make a fence round the Torah. The example stands elsewhere. The evening Shema may by law be said until dawn, and the sages say until midnight, to keep people away from transgression.",
-   "take": "Say that midnight is the fence and dawn the law.",
-   "quote": "raise many disciples and make a fence round the Torah",
-   "source": "https://www.sefaria.org/api/texts/Pirkei_Avot.1?context=0&commentary=0",
-   "checked": "opened"
-  }
- ],
  "say-from-which-side-it-holds": [
   {
    "find": "sevenfold-in-a-way",
@@ -11605,20 +10464,6 @@
    "take": "Stop on the cough.",
    "quote": "Is she then so pretty? Nay; nothing can be more ugly.",
    "source": "https://www.tertullian.org/fathers/martial_epigrams_book01.htm",
-   "checked": "opened"
-  }
- ],
- "one-line-each-in-turn": [
-  {
-   "find": "shall-thebes-prescribe-to-me",
-   "work": "Antigone",
-   "author": "Sophocles",
-   "date": "about 441 BC",
-   "place": "Lines 726-765",
-   "account": "Creon and his son Haemon have each made a long speech. Then they change to one line each. All the people of Thebes deny that she did wrong. Shall Thebes tell me how to rule? Now you speak like a child. No city belongs to one man. After some thirty lines the threats grow longer than a line, and the son who came to plead leaves with 'you will never see my face again'.",
-   "take": "Look for the line after which nobody answers the other any more.",
-   "quote": "Shall Thebes prescribe to me how I must rule?",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg002/tlg0011.tlg002.perseus-eng2.xml",
    "checked": "opened"
   }
  ],
@@ -11837,20 +10682,6 @@
    "checked": "opened"
   }
  ],
- "forecast-from-the-other-side": [
-  {
-   "find": "tip-from-the-greek-side",
-   "work": "Persians",
-   "author": "Aeschylus",
-   "date": "472 BC",
-   "place": "Lines 353-383",
-   "account": "A man from the Athenian side tells Xerxes that the Greeks will flee by night in all directions. The king believes it. He orders his ships to guard the straits all night, and says that every captain will lose his head if they escape. Nobody comes out, and at dawn the Greeks attack in good order and win.",
-   "quote": "the Hellenes would not remain in place, but, springing upon the rowing benches of their ships, would seek, some here, some there, to preserve their lives by stealthy flight",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
-   "scholar": "That it is what the king hoped to hear is a reading; the messenger says only that he did not see the trick.",
-   "checked": "opened"
-  }
- ],
  "brings-along-what-they-fight-for": [
   {
    "find": "men-of-klang-with-their-women",
@@ -11940,19 +10771,6 @@
    "checked": "opened"
   }
  ],
- "loudest-voice-carries-the-vote": [
-  {
-   "find": "assembly-told-speaker-by-speaker",
-   "work": "Orestes",
-   "author": "Euripides",
-   "date": "408 BC",
-   "place": "Lines 866-956",
-   "account": "A messenger reports the trial: the herald asks who wants to speak. One talks both ways and looks to those in power. One proposes exile. A loud man, put up to it by Tyndareus, proposes stoning, and a plain farmer proposes a crown. The accused speaks for himself last, and well, and the loud one wins. All he obtains is to die by his own hand.",
-   "quote": "a herald rose and said: Who wishes to give his opinion whether Orestes should be slain or not for the murder of his mother?",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg016/tlg0006.tlg016.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
  "told-that-it-has-happened": [
   {
    "find": "news-that-the-money-is-gone",
@@ -12025,31 +10843,6 @@
    "account": "Diotima describes the right way to go in matters of love. First one beautiful body, then two and all, then minds, then laws and institutions, then the sciences, and at the last the beautiful itself. Each step is used to get to the next and then thought little of.",
    "quote": "using these as steps only, and from one going on to two, and from two to all fair forms, and from fair forms to fair practices",
    "source": "https://www.gutenberg.org/cache/epub/1600/pg1600.txt",
-   "checked": "opened"
-  }
- ],
- "reported-dead-and-let-in": [
-  {
-   "find": "urn-with-no-ashes",
-   "work": "Electra (Sophocles)",
-   "author": "Sophocles",
-   "date": "about 410 BC",
-   "place": "Lines 44-66 and 1098-1229",
-   "account": "Orestes sends in the news that he is dead and brings a bronze urn as proof. His enemies feel safe. His sister weeps over it, and by that he sees who she is and that she is loyal, so he shows her his father's ring.",
-   "quote": "bearing in our hands an urn of hammered bronze",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg005/tlg0011.tlg005.perseus-eng2.xml",
-   "checked": "opened"
-  }
- ],
- "check-the-news-before-you-strike": [
-  {
-   "find": "verify-before-you-strike",
-   "work": "Quran",
-   "date": "7th century",
-   "place": "49:6",
-   "account": "If someone who is not to be trusted brings you news, look into it first. The reason comes at once: so that you do not strike people in ignorance and are sorry afterwards for what you did. The duty lies on the one who acts, not on the one who brings the news.",
-   "quote": "verify it, lest ye smite some folk in ignorance and afterward repent of what ye did",
-   "source": "https://api.alquran.cloud/v1/ayah/49:6/en.pickthall",
    "checked": "opened"
   }
  ],
@@ -12149,19 +10942,6 @@
    "source": "https://en.wikipedia.org/wiki/Khun_Chang_Khun_Phaen ; https://www.khunphaen.com/articles/wanthong.php",
    "scholar": "From two summaries, one of which gives fear and confusion as her reason; the translation by Baker and Phongpaichit was not opened.",
    "checked": "recalled"
-  }
- ],
- "one-hand-at-the-helm": [
-  {
-   "find": "dual-rule-doubles-the-burden",
-   "work": "Andromache",
-   "author": "Euripides",
-   "date": "about 425 BC",
-   "place": "Lines 465-485",
-   "account": "The chorus has seen the strife in a house with two wives. It goes through other pairs. Two rulers in a city double the burdens and cause faction, and two poets at one song fall into strife. When a storm drives a ship, two minds at the helm steer worse than one lesser mind with full power. That is where strength lies, in a house and in a city.",
-   "quote": "Not even in states is dual monarchy better to bear than undivided rule; it only doubles burdens",
-   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg006/tlg0006.tlg006.perseus-eng2.xml",
-   "checked": "opened"
   }
  ],
  "all-know-who-pays": [

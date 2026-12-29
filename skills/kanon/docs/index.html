@@ -102,6 +102,7 @@ summary .work { display: block; }
     its sister's subject, <a href="/skills/taxonomy/">taxonomy</a>.</p>
   <nav class="row docs-toc" aria-label="sections">
     <a class="pill" href="#questions">questions</a>
+    <a class="pill" href="#choices">choices</a>
     <a class="pill" href="#making">how it was made</a>
   </nav>
 </header>
@@ -113,11 +114,20 @@ summary .work { display: block; }
       questions; a structure opens on every text that shows it, and each text at the passage.</p>
   </header>
   <form class="finder" role="search">
-    <input class="input input-lg" type="search" name="q" placeholder="Search structures and their texts" aria-label="Search structures and their texts" autocomplete="off" />
+    <input class="input input-lg" type="search" name="q" placeholder="Search structures, choices and texts" aria-label="Search structures, choices and texts" autocomplete="off" />
     <select class="select" name="work" aria-label="Work"><option value="">every work</option></select>
     <output>Loading…</output>
   </form>
   <div id="entries"></div>
+</section>
+
+<section class="docs-section" id="choices" data-component="choices">
+  <header>
+    <h2 class="h2">Choices</h2>
+    <p class="docs-note">Where the texts pull two ways and nobody can do both. Each opens on its two sides, the harm each
+      guards against, and what decides between them.</p>
+  </header>
+  <div class="by-question"></div>
 </section>
 
 <section class="docs-section" id="making" data-component="making">
@@ -160,7 +170,7 @@ const load = async (name) => {
   if (!response.ok) throw new Error(`${name} did not load: ${response.status} ${response.statusText}`);
   return response.json();
 };
-const { families, questions, structures, texts } = await load('kanon.json').catch((error) => {
+const { choices, families, questions, structures, texts } = await load('kanon.json').catch((error) => {
   status.textContent = error.message;
   throw error;
 });
@@ -211,8 +221,9 @@ const fill = (node) => {
   bodies.delete(node);
   if (body) node.append(...body());
 };
-list.addEventListener('toggle', ({ target }) => target.open && fill(target), true);
+document.addEventListener('toggle', ({ target }) => target.open && fill(target), true);
 
+const counted = (number) => number.toLocaleString('en');
 /** lower case, without accents, so `kanon` finds `kanōn` */
 const fold = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 /** a test for text that has every word, each at a word's start: `oath` is not in `loathe` */
@@ -309,6 +320,40 @@ const drawSources = async (holder, structure) => {
 const pointed = (text) =>
   text.split(/([a-z0-9]+(?:-[a-z0-9]+)+|[a-z0-9]+(?=\.?$))/u).map((part) =>
     byId.has(part) ? el('a', { href: `#${part}` }, byId.get(part).name) : part);
+/** a choice between two sides: what each says and guards against, the structures on it, and what decides; `address` as a structure's */
+const drawChoice = ({ ask, decides, from, id, reader, sides }, { address = true } = {}) =>
+  details(address ? { class: 'entry', id } : { class: 'entry' },
+    [el('h5', {}, ask), el('span', { class: 'mechanism' }, sides.map(({ says }) => says).join(' Or: '))],
+    () => [el('div', { class: 'body' },
+      ...sides.map(({ guards, ids, says }) => el('div', {},
+        el('h6', {}, says),
+        el('p', {}, 'Guards against: ', guards),
+        el('ul', {}, ...ids.map((each) => el('li', {}, el('a', { href: `#${each}` }, byId.get(each).name)))))),
+      el('section', { class: 'wide' },
+        el('h6', {}, 'What decides'),
+        el('p', {}, decides ?? 'The texts leave it open.', ...(reader ? [' A reader suggests: ', reader] : [])),
+        ...(from ? [el('p', { class: 'aside' }, el('b', {}, 'Shown in: '), from)] : [])))]);
+/** the choices by the question most of their structures are at home under, as choice.ts has them */
+const choicesBy = Map.groupBy(choices, ({ sides }) => {
+  const homes = sides.flatMap(({ ids }) => ids.map((id) => familyOf.get(byId.get(id).family).question));
+  const [first] = questions
+    .map(({ id }) => ({ count: homes.filter((home) => home === id).length, id }))
+    .toSorted((one, other) => other.count - one.count);
+  return first.id;
+});
+const drawChoices = ({ covers, id, question }) => {
+  const held = choicesBy.get(id);
+  return details({ class: 'question', id: `choices-${id}` },
+    [el('h3', {}, question), el('span', { class: 'covers' }, covers), el('span', { class: 'count' }, counted(held.length))],
+    () => held.map((choice) => drawChoice(choice)));
+};
+/** the choices a structure takes a side in, each with what stands against it */
+const drawAgainst = (id) =>
+  choices.filter(({ sides }) => sides.some(({ ids }) => ids.includes(id))).map((choice) =>
+    el('section', { class: 'wide' },
+      el('h6', {}, 'The other side'),
+      el('p', {}, el('a', { href: `#${choice.id}` }, choice.ask), ' ',
+        ...choice.sides.filter(({ ids }) => !ids.includes(id)).map(({ says }) => says))));
 /** a structure; `address` where its #id leads, one place of the several it may be drawn in; `at` lines that say where in its sources it was found */
 const drawStructure = (structure, { address = true, at = [] } = {}) => {
   const { alsoIn = [], breaks, core, family, id, mechanism, name, take } = structure;
@@ -325,6 +370,7 @@ const drawStructure = (structure, { address = true, at = [] } = {}) => {
         block('What to do', 'do', ...pointed(take)),
         ...(breaks ? [block('Where it breaks', 'breaks', ...pointed(breaks))] : []),
         ...(core ? [block('When not', 'not', ...pointed(core.not))] : []),
+        ...drawAgainst(id),
         holder,
         el('p', { class: 'foot wide' },
           el('a', { href: `#${id}` }, `#${id}`),
@@ -335,15 +381,16 @@ const drawFamily = ({ ask, id }) => {
   const members = membersOf(id);
   const parts = partsOf(id);
   return details({ class: 'family', id },
-    [el('h4', {}, ask), el('span', { class: 'count' }, String(members.length))],
+    [el('h4', {}, ask), el('span', { class: 'count' }, counted(members.length))],
     () => parts.length > 0 ? parts.map(drawFamily) : members.map((structure) => drawStructure(structure, { address: structure.family === id })));
 };
 const drawQuestion = ({ covers, id, question }) => {
   const own = families.filter((family) => family.question === id && family.under === undefined);
   const core = structures.filter((structure) => structure.core?.problem === id).toSorted(rank);
-  const count = new Set([...core, ...own.flatMap((family) => membersOf(family.id))]).size;
+  // each structure counts under the one question it is at home in, as the command counts
+  const { length } = structures.filter(({ family }) => familyOf.get(family).question === id);
   return details({ class: 'question', id },
-    [el('h3', {}, question), el('span', { class: 'covers' }, covers), el('span', { class: 'count' }, String(count))],
+    [el('h3', {}, question), el('span', { class: 'covers' }, covers), el('span', { class: 'count' }, counted(length))],
     () => [
       el('p', { class: 'eyebrow' }, 'know first'),
       ...core.map((structure) => drawStructure(structure, { address: false })),
@@ -390,17 +437,24 @@ const render = async () => {
   const words = fold(q).split(/\s+/u).filter(Boolean);
   if (words.length === 0 && work === '') {
     list.replaceChildren(...questions.map(drawQuestion));
-    status.textContent = `${structures.length.toLocaleString('en')} structures, ${structures.reduce((sum, { sources }) => sum + sources, 0).toLocaleString('en')} sources`;
+    status.textContent = `${counted(structures.length)} structures, ${counted(structures.reduce((sum, { sources }) => sum + sources, 0))} sources`;
     return;
   }
   try {
     const found = await search(words, work);
     // another address was asked for meanwhile
     if (drawn !== now) return;
-    list.replaceChildren(...found.toSorted(work === '' ? byHit : byWork).map(({ hits, places, structure }) =>
+    const has = finder(words);
+    const torn = work === '' ? choices.filter(({ ask, decides = '', from = '', id, reader = '', sides }) =>
+      has(fold([id, ask, decides, from, reader, ...sides.flatMap(({ guards, says }) => [says, guards])].join(' ')))) : [];
+    const both = torn.length > 0
+      ? [details({ class: 'family' }, [el('h4', {}, 'Choices with these words'), el('span', { class: 'count' }, counted(torn.length))],
+          () => torn.map((choice) => drawChoice(choice, { address: false })))]
+      : [];
+    list.replaceChildren(...both, ...found.toSorted(work === '' ? byHit : byWork).map(({ hits, places, structure }) =>
       drawStructure(structure, { at: work === '' ? hits.map((hit) => `${hit.work} · ${hit.place}`) : [places.join(' · ')] })));
     const pool = structures.filter(({ works }) => work === '' || works.includes(work));
-    status.textContent = `${found.length.toLocaleString('en')} of ${pool.length.toLocaleString('en')} structures${work === '' ? '' : ` in ${work}, in the order of its places`}`;
+    status.textContent = `${counted(found.length)} of ${counted(pool.length)} structures${work === '' ? '' : ` in ${work}, in the order of its places`}`;
   } catch (error) {
     drawn = undefined;
     status.textContent = error.message;
@@ -420,7 +474,9 @@ const go = async () => {
     history.replaceState(null, '', `${location.pathname}#${id}`);
     await render();
   }
-  for (const step of [question, familyOf.get(family?.under), family, structure]) {
+  const [group] = [...choicesBy].find(([, held]) => held.some((choice) => choice.id === hash)) ?? [];
+  const torn = group ? [{ id: `choices-${group}` }, { id: hash }] : [];
+  for (const step of [question, familyOf.get(family?.under), family, structure, ...torn]) {
     const node = step && document.getElementById(step.id);
     if (!node) continue;
     fill(node);
@@ -431,6 +487,7 @@ const go = async () => {
   target?.querySelector('summary')?.focus({ preventScroll: true });
 };
 
+document.querySelector('.by-question').append(...questions.filter(({ id }) => choicesBy.has(id)).map(drawChoices));
 document.querySelector('.whole').append(
   ...[...new Set(texts.filter(({ whole }) => whole).map(({ work }) => work))].flatMap((work, at) =>
     [...(at > 0 ? [', '] : []), el('a', { class: 'link', href: `?${new URLSearchParams({ work })}` }, work)]));

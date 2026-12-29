@@ -1,0 +1,1197 @@
+{
+ "a-wrong-date-everyone-shares": [
+  {
+   "find": "later-calendar-ruling-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:2",
+   "account": "A man slaughters a cow and divides it up on Rosh Hashanah at the end of the seventh year. If the month had been given an added day, the debt is remitted. If not, it is not.",
+   "quote": "If the month had been intercalated, [the debt] is remitted. But if it had not been intercalated, it is not remitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-is-a-bed-a-bed": [
+  {
+   "find": "each-kind-has-its-own-ready-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:10",
+   "account": "For when a tree may no longer be cut, Bet Hillel give carobs, vines and olives each a sign of their own, and other trees the time when they have produced. Bet Shammai use one sign for all trees: once it has produced.",
+   "quote": "carob trees after [the carobs] begin to droop, vines after the berries begin to be moist, olive-trees after they had blossomed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "layman-repair-in-the-holiday": [
+  {
+   "find": "stop-it-getting-worse-do-not-heal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:6",
+   "account": "A tree that has split may be tied up in the seventh year. This is not so that it heals, but only so that the split does not widen.",
+   "quote": "may be tied up in the seventh year, not that it may heal, but only that it should not widen",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "prozbul": [
+  {
+   "find": "prozbul",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:3-4",
+   "account": "Debts are cancelled every seventh year. Hillel sees that people stop lending as the year comes near, and so break another verse, which warns against refusing a poor neighbour for that reason. He does not repeal the rule. He adds a form, with fixed words and signed by judges or witnesses, in which the lender tells named judges that he will collect his debts whenever he likes. Those debts are not cancelled.",
+   "quote": "This was one of the things enacted by Hillel the elder; for when he observed people refraining from lending to one another",
+   "source": "https://www.sefaria.org/Mishnah_Sheviit.10.3-4",
+   "scholar": "That the cancelling is meant to protect the poor is the usual reading of Deuteronomy 15. That the form works by handing the debt to the court, whose debts are not cancelled, is the later explanation (recalled); the Mishnah gives only the words.",
+   "checked": "opened"
+  }
+ ],
+ "sky-sign-starts-the-task": [
+  {
+   "find": "start-read-from-others-or-from-the-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:1",
+   "account": "From when may manure be brought to the dung-heaps? Rabbi Meir: from when the workers have ceased. Rabbi Judah: when its sweetness has dried up. Rabbi Yose: when it dries into knots.",
+   "quote": "From when the workers have ceased to work, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "higher-is-more-bound": [
+  {
+   "find": "higher-bar-for-a-person-of-standing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:11",
+   "account": "A bath was heated with straw or stubble of the seventh year. It is allowed to wash in it. An important man should not.",
+   "quote": "But if he is an important man, he should not wash in it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-barred-from-acting-prompts-another": [
+  {
+   "find": "barred-to-him-open-through-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:3",
+   "account": "In the rules on seventh year produce, one should not buy field vegetables and sell them in the market. But he may gather them and have his son sell them on his behalf. If he gathered for his own use and some is left, he may sell it himself.",
+   "quote": "But he may gather them and have his son sell them on his behalf.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unlike-things-in-one-known-unit": [
+  {
+   "find": "one-kind-as-yardstick",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:3",
+   "account": "Fruit trees and trees that bear no fruit are both treated as if they were fig trees. If, so treated, they could yield the cake of sixty manehs, the whole bet seah may be plowed. If not, only what the trees themselves need.",
+   "quote": "Whether they are fruit-bearing trees or non-fruit-bearing trees, we treat them as if they were fig-trees.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "general-rule-then-which-are-they",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:1-2",
+   "account": "Two rules are given in the same words. Food or dye that cannot stay in the soil is under both the seventh year law and the law of removal. What can stay in the soil is under the first only. After each the text asks 'which are they?' and lists plants.",
+   "quote": "And they said yet another general principle",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "rule-then-when-does-this-apply",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:6",
+   "account": "A rule limits the taking down of stone walls. 'When is this so?' In his own field, not another's. 'When is this so?' If he did not begin in the sixth year.",
+   "quote": "When is this so? When he did not begin [to remove the stones] in the sixth year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "parts-ruled-one-by-one": [
+  {
+   "find": "parts-of-one-thing-sorted-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:5",
+   "account": "Shoots of hawthorn and carob are under both the seventh year law and removal. Shoots of terebinth, pistachio and white thorn are under the first only. But to the leaves removal does apply, since they fall from the stem.",
+   "quote": "But as for the leaves the law of removal applies, since they fall from their stem.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-loosens-ring-by-ring": [
+  {
+   "find": "zones-with-fewer-rules-outward",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 6:1",
+   "account": "Land held by those who came up from Babylon: its produce may not be eaten nor its soil worked. Land held only by those who came from Egypt: produce may be eaten, soil not worked. Beyond that, both are allowed.",
+   "quote": "may be eaten, but [its soil] may not be cultivated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "zones-with-fewer-rules-outward",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 6:2",
+   "account": "In Syria one may work on produce already cut, but not on what is still attached: thresh and tread, but not harvest. Rabbi Akiva gives a rule: the kind of work allowed in the land of Israel may also be done in Syria.",
+   "quote": "In Syria, one may perform work on produce that has been detached, but not on produced attached [to the soil].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "boundary-anyone-can-check-on-the-spot": [
+  {
+   "find": "border-where-a-tree-stops-growing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:2",
+   "account": "For the law of removal there are Judea, Transjordan and Galilee, each in three parts. From Kefar Hananiah upwards, where sycamores do not grow, is Upper Galilee; downwards, where they do, Lower Galilee; the borders of Tiberias are the valley. From Bet Horon to the sea is one land.",
+   "quote": "From Kefar Hananiah upwards, the region where sycamores do not grow, is Upper Galilee.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-goes-by-one-feature-of-the-build": [
+  {
+   "find": "parts-of-one-thing-sorted-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:6",
+   "account": "Rose, henna, balsam and lotus are under the seventh year law, and so is their money. Rabbi Shimon leaves out balsam, since it is not a fruit.",
+   "quote": "sheviit does not apply to the balsam, since it is not a fruit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-crossing-either-way-between-two-regimes": [
+  {
+   "find": "bound-goods-do-not-cross",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 6:5",
+   "account": "Terumah oil that has to be burned and seventh year produce may not be taken from the land to other countries. Rabbi Shimon says he heard expressly that they may go to Syria but no further.",
+   "quote": "One may not take oil [of terumah] that had to be burned, nor produce of the seventh year, from the land [of Israel] to other countries.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bound-goods-do-not-cross",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 6:6",
+   "account": "Terumah may not be brought in from outside the land. Rabbi Shimon again says he heard that it may be brought from Syria, but from no other country.",
+   "quote": "They may not import terumah from outside the land of Israel into Israel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finish-what-runs-start-nothing-new": [
+  {
+   "find": "begun-before-the-line-may-go-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:6",
+   "account": "The limit on taking down a stone wall in one's own field in the seventh year holds only when he had not begun in the sixth. If he began in the sixth year, he may take whatever he wishes.",
+   "quote": "if he began in the sixth year, he may remove whatever he wishes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stop-comes-in-dated-steps": [
+  {
+   "find": "heavy-work-stops-early-light-care-runs-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:1-2",
+   "account": "In the sixth year a grain field may be plowed only until its moisture is gone, or by Rabbi Shimon until Pesah. Gourds may be manured and hoed, and trees stripped, covered at the roots and smoked, until Rosh Hashanah. Rabbi Shimon also lets leaves be taken from a grape cluster in the seventh year itself.",
+   "quote": "They may manure and hoe cucumbers and gourds until Rosh Hashanah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "heavy-work-stops-early-light-care-runs-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:4",
+   "account": "Saplings may be smeared, wrapped, trimmed, sheltered and watered until Rosh Hashanah. Rabbi Elazar bar Zadok says that in the sabbatical year one may even water the leaves, but not the roots.",
+   "quote": "he may even water the foliage on the sabbatical year, but not the roots",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "limit-counted-by-place-not-by-owner": [
+  {
+   "find": "parts-join-across-owners-and-kinds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:5",
+   "account": "Three trees owned by three people join together, and the whole bet seah may be plowed for them. Rabban Gamaliel gives the space needed between them: enough for the herd driver to pass with his gear.",
+   "quote": "Three trees belonging to three persons, they join together",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "parts-join-across-owners-and-kinds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:7",
+   "account": "Saplings and gourds are counted together within one bet seah. Rabban Shimon ben Gamaliel adds that ten gourds alone are enough to plow the whole area until Rosh Hashanah.",
+   "quote": "Saplings and gourds are counted together within space of a bet seah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leave-for-the-whole-covers-the-part": [
+  {
+   "find": "leave-to-tend-the-whole-covers-the-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:3",
+   "account": "Trimming and pruning are allowed until Rosh Hashanah. Rabbi Joshua reasons from the year before: what may be done in the fifth year may be done in the sixth. Rabbi Shimon reasons from the tree: as long as he may tend it, he may take parts off it.",
+   "quote": "as long as I may legally tend the tree itself, I may remove [excess parts of it]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leave-to-tend-the-whole-covers-the-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:5",
+   "account": "Oiling and piercing unripe figs is barred for figs that hang over from one side of the seventh year to the other. Rabbi Shimon permitted it where the tree is concerned, because he may do all work for the tree.",
+   "quote": "Rabbi Shimon permitted in connection with the tree, because he is permitted to do all work for the tree.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tighter-where-the-doer-gains": [
+  {
+   "find": "stricter-on-your-own-gain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:6",
+   "account": "A wall of ten big stones may be taken away if it stands ten handbreadths high; a lower one only down to a handbreadth from the ground. This holds for his own field. From another's field he may take what he likes.",
+   "quote": "From his own field, but from that of another, he may remove whatever he wishes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stricter-on-your-own-gain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:4",
+   "account": "The houses dispute how to thin out olive trees, and agree that one who levels three trees side by side may only cut them to the ground. This is for his own property. From another's, even one who levels may uproot.",
+   "quote": "This applies to his own property only, but from the property of another, even he that levels may uproot.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shared-ground-may-not-even-be-improved": [
+  {
+   "find": "shared-ground-neither-damage-nor-repair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:10",
+   "account": "A man digs a fence trench beside the public domain. Rabbi Joshua has him pile the soil in the public domain and then restore it. Rabbi Akiva says that as one may not damage it, so one may not repair it: he heaps the soil in his own field, as one does with dung. The same goes for a cistern, trench or cave. No ruling is given.",
+   "quote": "just as no damage may be done to a public domain, so one may not repair it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "help-him-up-to-the-forbidden-step": [
+  {
+   "find": "help-for-peace-up-to-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:9",
+   "account": "A woman may lend a sieve, mill or oven to a neighbour suspect about the sabbatical year, but not sift or grind with her. A haver's wife may lend to an am haaretz's wife and even sift and grind with her, but once water is poured on the flour she may not touch it. One may not aid those who transgress; all this was allowed only for peace.",
+   "quote": "And all these things were only allowed in the interests of peace.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "help-for-peace-up-to-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:3",
+   "account": "In the seventh year newly plowed land may be rented from a Gentile, not from an Israelite. Gentiles may be encouraged during that year, not Israelites. Greetings are exchanged with them because of the ways of peace.",
+   "quote": "They may exchange greetings with them because of the ways of peace.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-apart-thing-only-in-its-usual-use": [
+  {
+   "find": "use-it-only-as-it-is-usually-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:2",
+   "account": "Seventh year produce is for food, drink and anointing, each kind for its usual one. One may not anoint with wine or vinegar, but may with oil. The same goes for terumah and second tithe; seventh year oil is freer, since it can be used for lighting lamps.",
+   "quote": "That which is usually eaten can be used for food only; that which is usually used for anointing can be used only for anointing",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-not-mix-what-fewer-may-then-use": [
+  {
+   "find": "do-not-narrow-who-may-use-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:7",
+   "account": "Seventh year vegetables may not be cooked in terumah oil, lest they become invalid. Rabbi Shimon permits it.",
+   "quote": "One may not cook sheviit vegetables in oil of terumah lest they become invalidated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gives-him-what-the-condition-asks": [
+  {
+   "find": "meet-the-condition-by-a-small-gift",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:6",
+   "account": "A prozbul is written only on land. If the debtor has none, the lender gives him title to a share of his own field, however small. Rabbi Hutzpit also allows a wife's property for a husband, and a guardian's for an orphan.",
+   "quote": "then [the creditor] can give him title to a share, however small, of his own field",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-first-what-ends-your-claim": [
+  {
+   "find": "say-the-disqualifying-fact-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:8",
+   "account": "A debtor repays after the seventh year. The lender must say 'I remit it'. If the debtor says 'even so', he may accept, because the verse speaks of the word of the release. Likewise one exiled for a killing, when the citizens want to honour him, must say 'I am a murderer', and may accept if they say 'even so'.",
+   "quote": "he must say to them: “I am a murderer.” If they say: “Even so, [we want to honor you], then he may accept",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "false-report-stopped-true-one-withheld": [
+  {
+   "find": "false-report-stopped-truth-withheld",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:9",
+   "account": "A hide was oiled with seventh year oil. Rabbi Eliezer is said to require burning it; the sages have the man buy and eat food of equal worth. When this is told before Rabbi Akiba as Rabbi Eliezer's word, he says: Silence, I will not tell you what he actually said.",
+   "quote": "He replied: Silence! I won’t tell you what Rabbi Eliezer actually said in this connection.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "false-report-stopped-truth-withheld",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:10",
+   "account": "They also tell Rabbi Akiba that Rabbi Eliezer used to say that eating Samaritan bread is like eating pig. He gives the same answer and the true saying is again not given.",
+   "quote": "“Whoever eats bread [baked] by Samaritans is like one who eats the flesh of a pig.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "restriction-passes-to-what-it-is-swapped-for": [
+  {
+   "find": "status-follows-the-exchange",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:7",
+   "account": "Of seventh year produce that is exchanged, the text says that the last thing exchanged is always under the sabbatical law, while the produce itself stays forbidden. It stands without an example.",
+   "quote": "The last thing exchanged is always subject to the sabbatical law, and the produce itself remains forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "status-follows-the-exchange",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:1",
+   "account": "Food, fodder and dye plants that cannot stay in the soil are under the sabbatical law and the law of removal. Both laws are applied to the plant and to its money substitute.",
+   "quote": "the law of the sabbatical year is applied both to it and to its money substitute",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-date-allowed-in-one-direction": [
+  {
+   "find": "date-error-allowed-one-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:5",
+   "account": "A pre-dated prozbul is valid and a post-dated one is not. With loan documents it is the reverse: pre-dated are invalid, post-dated valid.",
+   "quote": "A pre-dated prozbul is valid, but a post-dated one, is invalid. Pre-dated loan documents [of loans] are invalid, but post-dated one valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-paper-for-each-who-has-a-claim": [
+  {
+   "find": "one-paper-per-claimant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:5",
+   "account": "If one man borrows from five, a separate prozbul is written for each lender. If five borrow from the same man, he writes one for them all.",
+   "quote": "But if five borrow from the same person, then he writes only one prozbul for them all.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fixed-date-not-private-sign": [
+  {
+   "find": "fixed-date-not-private-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:1",
+   "account": "The question is until when a white field (a grain field) may be plowed in the sixth year. The first answer is until the soil's moisture is gone, or as long as people still plow to plant cucumbers and gourds. Rabbi Shimon objects that this puts the law in each man's hands, and sets dates: a white field until Pesah, an orchard until Atzeret. No ruling between them is given.",
+   "quote": "in that case you are placing the law in the hands of each man!",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fixed-date-not-private-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:1",
+   "account": "For an orchard in the sixth year Bet Shammai allow plowing as long as the work benefits the fruit. Bet Hillel name a day, Atzeret. The text adds that the two views are close to each other.",
+   "quote": "Bet Shammai say: as long as such work will benefit the fruit. And Bet Hillel says: till Atzeret (Shavuot).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "closed-period-has-margins": [
+  {
+   "find": "closed-period-has-margins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:4",
+   "account": "A verse says to rest in plowing and in harvesting. It is read as not needed for the seventh year itself, so it is taken to mean the plowing of the year before that runs into the seventh, and the seventh year's harvest that runs into the year after. Rabbi Ishmael reads the verse otherwise: both words speak of optional acts, which leaves out the harvest of the omer.",
+   "quote": "the plowing of the year preceding which encroaches on the sabbatical year, and the harvest of the seventh year which extends into the year after",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "closed-period-has-margins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:6",
+   "account": "Planting, sinking vines and grafting are forbidden within thirty days before the new year of the seventh year. If a man did it anyway he must uproot. On how long a graft needs to take, Rabbi Judah says three days, Rabbi Yose and Rabbi Shimon two weeks.",
+   "quote": "If he has planted or sank or grafted, he must uproot.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "few-must-each-qualify-many-need-not": [
+  {
+   "find": "few-must-each-qualify-many-need-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:4",
+   "account": "From three to nine trees in a set area, if even one cannot bear the required cake of figs, plowing is only allowed for the trees' own needs. From ten trees up, whether they bear that much or not, the whole area may be plowed for them.",
+   "quote": "or, if two could do so, but one cannot, then they may plow them only for their own needs",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "few-must-each-qualify-many-need-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:2",
+   "account": "An orchard is a field with at least three trees to the bet seah. If each can yield a cake of pressed figs of sixty manehs, the whole area may be plowed. If less, only the space taken by the gatherer with his basket behind him.",
+   "quote": "Any field in which there are at least three trees for every bet seah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "started-by-the-cutoff-goes-with-this-round": [
+  {
+   "find": "border-item-dated-by-one-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:7-8",
+   "account": "Rice, millet, poppy and sesame that took root before Rosh Hashanah are tithed by the past year and allowed in the seventh. If not, they are forbidden and tithed by the next year. Some add beans to the list; Rabbi Elazar uses a later sign for large beans, the forming of pods.",
+   "quote": "had taken root before Rosh Hashanah must be tithed according to the previous year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "border-item-dated-by-one-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:9",
+   "account": "For seedless onions and Egyptian beans the sign is that he held water back for thirty days before the new year. In a rain-fed field it is missing two rains by Rabbi Meir, three by the sages. Then they go with the past year; if not, with the next.",
+   "quote": "from which he withheld water for thirty days prior to Rosh Hashanah are tithed with the preceding year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "border-item-dated-by-one-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:10",
+   "account": "Gourds left in the ground for seed may be kept in the seventh year only if before the new year they had hardened and were no longer fit for people to eat. Otherwise they must not be kept.",
+   "quote": "if they had hardened before Rosh Hashanah and had become unfit for human food, they may be kept during the seventh year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "act-allowed-only-in-set-form": [
+  {
+   "find": "act-allowed-only-in-set-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:2-3",
+   "account": "Manure may be brought out into three dung-heaps for each bet seah, ten baskets each. Baskets may be added, heaps may not; Rabbi Shimon allows more heaps too. The sages forbid his more heaps unless they are set three handbreadths below or above the ground.",
+   "quote": "They may add to the number of baskets, but not to the number of heaps.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "act-allowed-only-in-set-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:4",
+   "account": "A man who pens cattle on his field makes an enclosure of two bet seahs, then pulls up three sides and leaves the middle one, so he gets a pen of four. If his whole field is only four, he must leave part of it open for appearance's sake. He may take the dung and spread it as those who fertilize do.",
+   "quote": "he must allow a portion of it to remain [unenclosed] for appearance's sake",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "act-allowed-only-in-set-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:2",
+   "account": "Luf may be buried in the soil in the seventh year only in a set form: by Rabbi Meir at least two seahs, three handbreadths high; by the sages at least four kabs, one handbreadth high. Both ask a handbreadth of earth on top. It is to be buried where people walk.",
+   "quote": "And he should bury it in a place where people walk.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "act-allowed-only-in-set-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:5",
+   "account": "A man may not open a new quarry in his field unless it holds three layers of stones, each three by three by three, twenty-seven stones in all. The limit is put on opening one for the first time.",
+   "quote": "A man may not open a stone quarry within his field for the first time, unless there are in it three layers",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leave-the-last-layer": [
+  {
+   "find": "leave-the-last-layer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:7",
+   "account": "One who clears stones from his field takes the upper layers and leaves those touching the ground; so too with a heap of pebbles. If there is rocky soil or stubble beneath, all may be removed.",
+   "quote": "he may remove the top layers but must leave those touching the ground",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leave-the-last-layer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:6",
+   "account": "Rabbi Yose the Galilean says one who trims vines or cuts reeds in the seventh year must leave a handbreadth. Rabbi Akiba lets him cut in the usual manner, with whatever tool he pleases.",
+   "quote": "he must leave [uncut at least] one handbreadth",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "use-opens-in-stages": [
+  {
+   "find": "use-opens-in-stages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:7-8",
+   "account": "In the seventh year unripe figs may be eaten in the field with bread once they turn rosy, and taken home once they begin to ripen. Unripe grapes follow the same two steps, from the point when they hold juice. In other years the later stage is when tithe falls due.",
+   "quote": "With unripe figs as soon as they assume a rosy appearance, one may eat them in the field with his bread. Once they have begun to ripen, he may take them home.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "use-opens-in-stages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:9",
+   "account": "Olives have three steps by yield: at a quarter log to the seah they may be split and eaten in the field, at a half log crushed and used there, at a third of their full measure crushed and brought home. For all other fruit the season of tithe is the season when it is allowed in the seventh year.",
+   "quote": "When they produce a half-log, then he may crush them in a field and use their oil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "protected-between-two-stages": [
+  {
+   "find": "protected-between-two-stages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:10",
+   "account": "From when may trees not be cut down in the seventh year? Bet Shammai: every tree from when it has produced. Bet Hillel give each kind its own sign. Any tree that reaches its season for tithes may be cut. For an olive the least amount that protects it is a quarter kav; Rabban Shimon ben Gamaliel says it all depends on the olive tree.",
+   "quote": "And any tree as soon as it reaches the season for tithes it may be cut down.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "assume-lawful-use-until-told": [
+  {
+   "find": "assume-lawful-use-until-told",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:6",
+   "account": "A craftsman may not sell a plow, yoke, winnowing-fan or pickax in the seventh year, but may sell a hand sickle, scythe or cart. The principle: a tool made for forbidden work is barred; one for a forbidden and an allowed purpose may be sold.",
+   "quote": "any tools designed for work involving a transgression [in the seventh year] is prohibited; but if for a forbidden and a permissible purpose, it may be [sold]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "assume-lawful-use-until-told",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:8",
+   "account": "Bet Shammai forbid selling a plowing cow; Bet Hillel permit, since the buyer may slaughter it. Produce may be sold at sowing time, a measure lent though he has a threshing floor, coins changed though he has workers. If he says they are for unlawful use, all are forbidden.",
+   "quote": "But all these things, if he expresses [that they will be used for unlawful purposes], then they are forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "assume-lawful-use-until-told",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:7",
+   "account": "A potter may sell a man five oil-jars and fifteen wine-jars, the usual amount one gathers from ownerless produce. If he brought more it is still allowed. He may sell more to Gentiles in the land and to Jews outside it.",
+   "quote": "for this is the usual amount one collects from ownerless produce",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-without-measuring": [
+  {
+   "find": "done-without-measuring",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:3",
+   "account": "Produce of the seventh year may not be sold by measure, weight or number, nor figs by number or vegetables by weight. On bundles the houses differ: Bet Shammai forbid them, Bet Hillel allow those that people usually tie for the house.",
+   "quote": "Produce of the seventh year may not be sold by measure, weight or number.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-the-usual-way-and-if-it-heals-it-heals": [
+  {
+   "find": "local-custom-gives-the-act-its-meaning",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:3",
+   "account": "Seventh year produce may not be sold by measure, weight or number, and Bet Shammai also forbid selling it in bundles. Bet Hillel allow in the market whatever people usually tie in bundles to bring home, such as leeks.",
+   "quote": "that which is usually tied in bundles [to bring] to the house may even be tied into bundles for the market",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wait-as-long-as-it-would-have-taken": [
+  {
+   "find": "buy-again-once-lawful-supply-could-exist",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 6:4",
+   "account": "When may vegetables be bought after the seventh year ends? When time enough has passed for the like to grow. Where produce ripens early, even the late-ripening is allowed. Rabbi allowed buying at once.",
+   "quote": "When enough time has passed for similar [vegetables] to grow.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "buy-again-once-lawful-supply-could-exist",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:5",
+   "account": "From when may luf be bought after the seventh year? Rabbi Judah says at once. The sages say only after the new crop has appeared.",
+   "quote": "But the sages say: [only] after the new crop has appeared.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-repeat-has-work-to-do": [
+  {
+   "find": "needless-words-must-cover-another-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:4",
+   "account": "A verse says to rest in plowing and in harvesting. The text says there was no need to state this of the seventh year. So it is taken to mean the plowing of the year before, which runs into the seventh, and the harvest of the seventh, which runs into the year after. Rabbi Ishmael then reads the verse in another way.",
+   "quote": "It was unnecessary to state plowing and harvesting in the seventh year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-only-what-someone-could-gain-by": [
+  {
+   "find": "check-only-where-suspicion-has-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:1",
+   "account": "Rue, purslane, celery and others may be bought from anyone in the seventh year, since they are not usually stored. Rabbi Judah permits mustard aftergrowth, since offenders are not suspected over it. Rabbi Shimon permits all but cabbage. The sages forbid all aftergrowths.",
+   "quote": "aftergrowths of mustard are permitted, since transgressors are not suspected concerning them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "spread-not-number-earns-the-area": [
+  {
+   "find": "spread-not-number-earns-area",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:6",
+   "account": "Ten saplings scattered over the bet seah let the owner plow all of it, even until Rosh Hashanah. If they stand in a row or are ringed by a fence, he may plow only for their own needs.",
+   "quote": "But if they were arranged in a row or they were surrounded by a fence, they may plow them only for their own needs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "local-custom-says-what-the-act-is": [
+  {
+   "find": "local-custom-gives-the-act-its-meaning",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 2:5",
+   "account": "Rabbi Judah says of oiling figs that hang over the year line: where it is the custom to oil, it may not be done, since that would count as work. Where it is not the custom, it may.",
+   "quote": "In a place where it was the custom to oil, one may not oil them, since that would be considered work",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-decides-mending-or-clearing": [
+  {
+   "find": "count-decides-which-act-it-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:4",
+   "account": "The text asks what thinning out is and what leveling is. One or two plants is thinning. Three next to each other is leveling, and stricter limits then apply on one's own land.",
+   "quote": "One or two plants. And what is considered “leveling”? Three plants next to each other.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sign-of-new-growth": [
+  {
+   "find": "tell-new-growth-by-a-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 6:3",
+   "account": "Onions were rained on and sprouted. If their leaves turned black they are forbidden, if green allowed. Rabbi Hanina ben Antigonus tests by pull: if they can be plucked by the leaves they are forbidden. After the seventh year the like are allowed.",
+   "quote": "if they can be plucked out by their leaves, they are forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-tests-for-a-mixture": [
+  {
+   "find": "trace-in-like-kind-taste-in-unlike",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:7",
+   "account": "An old rose kept in new oil makes the oil subject to removal, while a new rose in old oil may be taken out. The rule: with a different kind it must be removed if it gives taste; with its own kind even the smallest amount binds the whole.",
+   "quote": "Sabbatical year produce renders similar kinds prohibited even [if it exists] in the smallest quantity. But if of different species only when it imparts taste.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "words-make-it-gift-or-payment": [
+  {
+   "find": "same-transfer-other-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:4",
+   "account": "'Take this issar and gather vegetables for me today' makes the payment allowed; 'in return for this issar, gather for me' makes it forbidden. A loaf may be bought with a promise to bring vegetables later. If nothing was said, the debt cannot be paid with seventh year value, for no debt can.",
+   "quote": "“In return for this [issar], gather vegetables for me today,” then his payment is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-transfer-other-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:5",
+   "account": "Seventh year proceeds may not pay a well-digger, bath attendant, barber or sailor. They may be given to the well-digger so that he gives water to drink, and to all of them as a gift.",
+   "quote": "To all of them he may give it as a gift.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "loose-time-word-with-one-meaning": [
+  {
+   "find": "loose-term-has-one-fixed-meaning",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:7",
+   "account": "A house is let 'until the rains', or a man vows off his friend's benefit 'until the rains': in both it means the second rainfall. The poor may enter orchards until then, and seventh year straw may be used or burnt from then.",
+   "quote": "if one rents a house to someone “until the rains,” he means until the second rainfall",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "received-or-reasoned": [
+  {
+   "find": "view-given-as-heard-or-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 6:5",
+   "account": "Against the plain ban on export, Rabbi Shimon gives no argument. He says he has heard it expressly stated that Syria is allowed.",
+   "quote": "Rabbi Shimon said: I have heard it expressly stated that they may be exported to Syria",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-mark-beside-what-can-be-enforced": [
+  {
+   "find": "not-owed-but-approved",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:9",
+   "account": "The sages are pleased with one who repays after the seventh year, and with one who returns a convert's loan to his sons, though he need not. Movables are acquired only by drawing them, but with whoever keeps his word the sages are well pleased.",
+   "quote": "but whoever fulfills his word, the sages are well pleased with him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "define-by-state-number-or-common-use": [
+  {
+   "find": "three-ways-to-define-a-term",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:8",
+   "account": "Until when is a tree called a sapling? Rabbi Elazar ben Azariah: until it is permitted for common use. Rabbi Joshua: until seven years old. Rabbi Akiba: the word goes by its name. For a felled tree that sprouts again, Rabbi Shimon goes by height: up to a handbreadth a sapling, above it a tree.",
+   "quote": "But Rabbi Joshua says: until they are seven years old. Rabbi Akiba says: [the word] sapling, [it goes] according to its name.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "three-ways-to-define-a-term",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:9",
+   "account": "Shoulder-stones may be taken from any place. Rabbi Meir defines them by a test: any stone that cannot be picked up with one hand. Rabbi Yose takes the name at its word: stones carried on the shoulder, two or three at a time.",
+   "quote": "But Rabbi Yose says: the name is to be taken literally; those that are carried on a man’s shoulder",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "derived-case-gets-no-more-than-its-source": [
+  {
+   "find": "derivative-not-bound-beyond-its-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:2",
+   "account": "For plants that can stay in the soil, the law of removal does not apply. Rabbi Meir says the money taken for them must still be removed by Rosh Hashanah. They answer that since the law does not touch the plants, all the more it does not touch their money.",
+   "quote": "since this law does not apply to the plants themselves, all the more so it does not apply to their money-substitute",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-label-under-many-disputes": [
+  {
+   "find": "one-classification-many-consequences",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:7",
+   "account": "Is a bee-hive like land? Rabbi Eliezer says yes: a prozbul can be written on it, it does not take uncleanness in its place, and taking honey on Shabbat is an offence. The sages say no, and reverse all three.",
+   "quote": "Behold, it is like land and a prozbul may be written",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "paired-words-limit-each-other",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 1:4",
+   "account": "Rabbi Ishmael reads the verse on resting in plowing and in harvesting. Plowing is an optional act, so the harvesting meant is optional too. That leaves out the harvest of the omer. His reading stands after another one, and no ruling between them is given.",
+   "quote": "just as plowing is an optional act, so harvesting [referred to in the verse] is optional",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-what-they-really-disputed": [
+  {
+   "find": "who-said-what-is-itself-disputed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:2",
+   "account": "Bet Shammai are said to forbid eating seventh year produce with an expression of thanks, and Bet Hillel to allow it with thanks or without. Rabbi Judah says the statements must be reversed, since this is one of the cases where Bet Shammai is lenient and Bet Hillel strict.",
+   "quote": "the statements must be reversed, for this is one of the instances where Bet Shammai is lenient and Bet Hillel is stringent",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "dispute-with-its-agreed-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:4",
+   "account": "For thinning olive trees Bet Shammai say cut to the ground, Bet Hillel allow uprooting. They agree that one who levels may only cut to the ground. One or two trees is thinning; three side by side is leveling.",
+   "quote": "They agree that if one levels his field, he can only cut them down to the ground.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "dispute-with-its-agreed-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:4",
+   "account": "Luf of the sixth year still in the ground in the seventh: Bet Shammai have it pulled with wooden rakes, Bet Hillel even with metal ones. They agree that puah with strong roots may be dug with metal spades.",
+   "quote": "They agree in the case of puah with strong roots, that they may be uprooted with metal spades.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "misspent-sum-spent-again-rightly": [
+  {
+   "find": "spend-the-same-sum-rightly",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:8",
+   "account": "Seventh year money may not buy slaves, land, unclean beasts or certain offerings, nor its oil anoint vessels. If a man did so, he must buy and eat food for the same worth.",
+   "quote": "If he did buy he must [buy and] eat [food] for their equivalent.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "spend-the-same-sum-rightly",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:9",
+   "account": "A hide was oiled with seventh year oil. Rabbi Eliezer is quoted that it must be burnt. The sages say the man must eat food for its worth. Rabbi Akiba, told of the quote, says he will not tell what Rabbi Eliezer really said.",
+   "quote": "But the sages say: he must [buy and] eat [food] for its equivalent.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "slow-items-meet-the-freeze-later": [
+  {
+   "find": "slow-items-feel-the-rule-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:1",
+   "account": "White figs have their sabbatical year in the second year of the cycle, since they take three years to ripen. Rabbi Judah says the same of Persian figs, in the year after the seventh, since they take two. They answer him that this was said only of white figs.",
+   "quote": "their “sheviit” is in the second year [of the sabbatical year], since they ripen once in three years",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-by-the-period-it-benefits": [
+  {
+   "find": "judge-by-when-the-benefit-lands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 3:8",
+   "account": "Steps to ravines may not be built in the sixth year after the rains stop, for this improves the field for the seventh. They may be built in the seventh year itself after the rains stop, for this improves it for the eighth. He may not block them with earth, but may make an embankment.",
+   "quote": "But he may build in the seventh year itself, after the rains have stopped, for this would be a improving the fields for the eighth year.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gain-of-the-breach-is-kept-from-him": [
+  {
+   "find": "gain-of-a-breach-is-withheld",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:2",
+   "account": "A field only cleared of thorns may be sown in the eighth year. If it was improved, or cattle were kept on it, it may not be sown in the eighth. On eating what such an improved field gives in the seventh, Bet Shammai forbid and Bet Hillel allow.",
+   "quote": "But if it had been improved upon, or cattle had been allowed to live upon it, it may not be sown in the eighth year.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gain-of-a-breach-is-withheld",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:9",
+   "account": "Seventh year produce comes to a man by inheritance or gift. Rabbi Eliezer says it must be given to those who will eat it. The sages say the sinner must not benefit: it is sold to those who eat it and the price divided among everyone.",
+   "quote": "the sinner must not benefit, rather it should be sold to anyone who eats it, and its price divided among everyone",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "surplus-yes-trade-no": [
+  {
+   "find": "sell-the-leftover-never-trade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:3",
+   "account": "A dyer may use seventh year peels and shells for himself but not dye for wages, since one may not do business with seventh year produce, first-born animals, terumah or unclean things. One should not buy field vegetables to sell in the market, but he may gather them and have his son sell them for him. If he gathered for his own use and some is left, he may sell it.",
+   "quote": "If he gathered them for his own use, and some remains over, he may sell them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sell-the-leftover-never-trade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 7:4",
+   "account": "One who bought a first-born animal for a feast and no longer needs it may sell it. Trappers who chance on unclean kinds may sell them. Rabbi Judah allows any man who came on one by accident, if he does not make it his regular profession. The sages prohibit.",
+   "quote": "provided that he does not make this into his regular profession",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "usual-use-first-then-stated-intent": [
+  {
+   "find": "set-use-fixes-status-intent-fills-the-gap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:1",
+   "account": "What is usually human food may not be made into a poultice, for man or beast. What is neither man's food nor beast's takes the strict rules of both if he thinks to use it as food. If he thought of it as firewood it is treated as wood, as with savory, hyssop or thyme.",
+   "quote": "If he thought to use it as wood [for a fire], behold it is treated as wood",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-only-from-each-others-ground": [
+  {
+   "find": "rule-tightened-when-abused",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:1",
+   "account": "At first a man could gather the large wood, stones and grasses from his own field, as he could from his fellow's. When transgressors increased it was decreed that each gathers from the other's field, but not as a favour in return. That no food may be set as a condition goes without saying.",
+   "quote": "When the transgressors increased, they decreed that this one may gather from this one’s field and this one may gather from this one’s field",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "allowed-in-a-form-nobody-takes-for-usual": [
+  {
+   "find": "limit-the-tool-or-place-not-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:4",
+   "account": "Sixth year luf, summer onions and madder in good soil must be lifted in the seventh year. Bet Shammai allow only wooden rakes, Bet Hillel also metal ones.",
+   "quote": "Bet Shammai says: they must be uprooted with wooden rakes. Bet Hillel says: [even] with metal rakes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "limit-the-tool-or-place-not-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 8:6",
+   "account": "Seventh year figs are not cut in the usual drying place but may be cut in an open place. Grapes are not trodden in the press but may be in a kneading-trough. Olives are not made in an olive-press or a small one, but may be crushed and brought into a small press in the field. Rabbi Shimon allows crushing in the large press and then the smaller.",
+   "quote": "Grapes may not be trodden in the wine-press, but they may be trodden in a kneading-trough.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "limit-the-tool-or-place-not-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 4:5",
+   "account": "A virgin sycamore may not be cut in the seventh year, as this is real labour. Rabbi Judah forbids only the usual manner: he cuts it ten handbreadths up, or down at ground level. Cut stumps may be covered with stones or straw, not with earth.",
+   "quote": "in its usual manner, it is forbidden. Rather he either cuts it ten handbreadths above [the soil], or he cuts it down to ground level",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "private-stock-kept-while-others-can-still-get-it": [
+  {
+   "find": "stock-lives-as-long-as-the-common-supply",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:3",
+   "account": "Why were three territories named for the law of removal? So that people may eat in each until the last of the seventh year produce in that territory is ended. Rabbi Shimon says three were named only for Judea; the others all go by the King's mountain. For olive and date all are the same.",
+   "quote": "So that they may eat in each country until the last of the seventh year produce in that country is ended.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stock-lives-as-long-as-the-common-supply",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:4",
+   "account": "One may go on eating because of ownerless produce of the kind still in the fields, but not because of what is stored; Rabbi Yose counts stored too. Poor grains and trees that bear twice a year count, winter grapes do not. Rabbi Judah counts them if they began to ripen before summer's end.",
+   "quote": "One may eat by virtue of similar produce regarded as ownerless [still found in the fields], but not when it was stored",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stock-lives-as-long-as-the-common-supply",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:6",
+   "account": "Herbs gathered moist may be eaten until the sweet herbs in the field dry up; gathered dry, until the second rainfall. Leaves go by when they fall from the stem. Rabbi Akiba sets the second rainfall for all of these.",
+   "quote": "If one gathered moist herbs, he may eat them until the sweet [herbs in the field] have dried up.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bundle-ends-with-first-last-or-each": [
+  {
+   "find": "mixed-jar-first-last-or-each",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:5",
+   "account": "Three kinds of vegetables are pickled in one jar. Rabbi Eliezer: eaten only while the first remains in the field. Rabbi Joshua: even while the last remains. Rabban Gamaliel: when a kind is gone from the field, that kind must leave the jar. Rabbi Shimon: all vegetables are one kind for removal. The translator's text notes the ruling follows Rabban Gamaliel.",
+   "quote": "when the like kind is no longer to be found in the field, the same kind in the jar must be removed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "at-the-end-given-out-in-small-equal-shares": [
+  {
+   "find": "clearing-day-hand-out-in-small-shares",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 9:8",
+   "account": "When the time of removal comes, one who has seventh year produce at home gives food for three meals to everyone. Rabbi Judah lets the poor eat after the removal, not the rich. Rabbi Yose lets both. No ruling is given.",
+   "quote": "he may give out food for three meals to every one",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wiped-out-by-kind-with-a-list-of-what-stays": [
+  {
+   "find": "wipe-out-by-kind-of-debt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:1",
+   "account": "The seventh year cancels a debt, written or not. A shop debt and a wage debt are not cancelled unless they were turned into loans. Rabbi Judah says the earlier shop debt is always cancelled. Rabbi Yose sorts wages by whether the work must stop in the seventh year.",
+   "quote": "A debt to a shop is not cancelled, but if it had been converted into the form of a loan, then it is cancelled.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wipe-out-by-kind-of-debt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 10:2",
+   "account": "Fines for rape, seduction and defamation, and all duties that come from a court, are not remitted. Nor is a loan with a pledge, nor debts whose papers were handed to a court.",
+   "quote": "One who loans and takes a pledge, and one who hands over his debt documents to a court, [these debts] are not remitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "after-the-window-still-owed-or-gone": [
+  {
+   "find": "unclaimed-share-owed-or-lapsed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sheviit 5:3",
+   "account": "Luf is still in the ground after the seventh year. If the poor gathered its leaves, they have gathered. If not, Rabbi Eliezer says an account must be made with the poor; Rabbi Joshua says they have no account with the owner.",
+   "quote": "If not, then an account must be made with the poor.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sheviit.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

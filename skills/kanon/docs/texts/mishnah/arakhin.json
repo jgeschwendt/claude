@@ -1,0 +1,831 @@
+{
+ "conflicting-authorities-checklist": [
+  {
+   "find": "two-texts-two-senses",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:7",
+   "account": "One verse says of the firstborn \"you shall sanctify\", another \"no man shall sanctify it\". Rabbi Ishmael says neither can stand alone. Resolve it so: you may consecrate its value, and may not consecrate it to the altar.",
+   "quote": "you may sanctify it by consecrating its value [to the owner], but you may not sanctify it by consecrating it to the altar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "canon-tables": [
+  {
+   "find": "three-accounts-of-who-served",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:4",
+   "account": "Straight after the flutes of the Temple comes a dispute over who \"they\" were. Rabbi Meir: slaves of the priests. Rabbi Yose: families from Bet Hapegarim, Bet-Zipparya and Emmaus, places from which priests would marry. Rabbi Hanina ben Antigonos: Levites. No ruling is given.",
+   "quote": "They were slaves of the priests, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That \"they\" are the players is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "holder-cannot-sell-what-is-not-his": [
+  {
+   "find": "you-cannot-give-what-is-not-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:5",
+   "account": "A man cannot proscribe his son or daughter, a Hebrew slave, or a field he bought. Rabbi Judah says priests and Levites cannot proscribe. Rabbi Shimon says priests cannot, because proscribed things belong to them; Levites can.",
+   "quote": "the priests cannot proscribe, because things proscribed belong to them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "you-cannot-give-what-is-not-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:5",
+   "account": "A bought field that was consecrated does not go to the priests in the Jubilee, for no man can consecrate what does not belong to him.",
+   "quote": "for no man can consecrate an object not belonging to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pledge-back-by-sundown": [
+  {
+   "find": "leave-him-his-tools",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 6:3",
+   "account": "They leave him food for thirty days, clothing for twelve months, bed, shoes and tefillin, for himself but not for wife and children. A craftsman keeps two tools of each kind. Rabbi Eliezer leaves the farmer his yoke and the driver his donkey.",
+   "quote": "If he was a craftsman, they leave him two tools of every kind.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leave-him-his-tools",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 6:4",
+   "account": "If he has many of one tool and few of another, they may not tell him to sell the many and buy some of the few. He keeps two of the many and all of the few. When he consecrates all he has, though, even his tefillin are counted.",
+   "quote": "they may not say to him to sell the many and buy some of the few",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-higher-than-a-bow": [
+  {
+   "find": "never-less-never-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:1",
+   "account": "No evaluation is under one sela or over fifty. A mistaken niddah count is not reopened before seven days or after seventeen. Signs of leprosy are shut up no less than one week and no more than three.",
+   "quote": "There is no evaluation less than one sela, nor more than fifty selas.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "never-less-never-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:2",
+   "account": "No less than four full months in a year, and it did not seem right to have more than eight. The two loaves are eaten on the second or third day, the shewbread between the ninth and eleventh. A child is circumcised between the eighth day and the twelfth.",
+   "quote": "An infant may never be circumcised earlier than the eighth nor later than the twelfth day.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "never-less-never-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:3",
+   "account": "In the Temple there are twenty-one to forty-eight blasts, two to six harps, two to twelve flutes.",
+   "quote": "There are never less than twenty-one blasts in the Temple and never more than forty-eight.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "never-less-never-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:5",
+   "account": "Never less than two trumpets or nine lyres, and they may be increased infinitely. But there was only one cymbal.",
+   "quote": "their number could be increased infinitely. But there was only one cymbal.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whole-list-first-then-each-line-opened": [
+  {
+   "find": "headline-then-unpack",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 3:1",
+   "account": "The chapter says of five laws that each is at times lenient and at times strict: evaluation, the field, the ox, the rapist and seducer, the defamer. Each is then taken up in turn with \"How so?\"",
+   "quote": "The law of evaluation is sometimes lenient, and at others times strict. How so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "headline-then-unpack",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:1",
+   "account": "Four rules are listed: means by the vower, age by the subject, evaluation by the subject, rate by the time. Each is then quoted again and shown by cases, with sacrifices as the contrast.",
+   "quote": "The sufficiency of means is according to the ability of the vower. How so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "big-enough-to-be-its-own-place": [
+  {
+   "find": "a-gap-of-a-set-size-is-not-counted-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:1",
+   "account": "A consecrated field is redeemed at fifty shekels for each piece that takes a homer of barley seed. Ravines ten handbreadths deep, or rocks ten handbreadths high, are not included as part of the field. If they are less than this, they are included.",
+   "quote": "If the field contained ravines ten handbreadths deep or rocks ten handbreadths high, they are not included as part of the field. But if less than this, they are included.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-heart-and-you-name-the-whole": [
+  {
+   "find": "the-part-that-is-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:2",
+   "account": "\"The value of my hand or foot is upon me\": he has said nothing. \"The value of my head\": he pays his whole value. The rule: anything on which his life depends.",
+   "quote": "Anything upon which his life depends, he must pay his full value.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-part-that-is-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:3",
+   "account": "\"Half my value is upon me\": he pays half. \"The value of one half of me\": he pays all. The same split holds for his worth.",
+   "quote": "“The value of one half of me he is upon me,” he must pay his full value",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whose-value-and-read-on-which-day": [
+  {
+   "find": "each-input-from-its-own-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:1",
+   "account": "A poor man who evaluated a rich man pays as a poor man. A rich man who evaluated a poor man pays as a rich man.",
+   "quote": "If a poor man evaluated a rich man, he pays only the valuation of a poor man.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-input-from-its-own-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:4",
+   "account": "A child who evaluates an old man pays an old man's value. A man who evaluates a woman pays a woman's. If the subject has since passed five or twenty years, the vower pays by the age at the time of the valuation.",
+   "quote": "he must pay [only] in accord with the age at the time of the valuation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-input-from-its-own-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:2",
+   "account": "With sacrifices it is otherwise. One who takes on a metzora's sacrifices brings what that metzora would, poor or rich. Rabbi says evaluation is the same: the poor man pays less only because the rich man was not obligated at all.",
+   "quote": "if the metzora was rich, he must bring the sacrifices of a rich man",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-two-events-other-order-other-verdict": [
+  {
+   "find": "which-came-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:5",
+   "account": "A man buys a field from his father. If the father dies and he then consecrates it, it is a field of possession. If he consecrates first and the father dies after, Rabbi Meir calls it a bought field. Rabbi Judah and Rabbi Shimon call it a field of possession even so, since it could become one.",
+   "quote": "If he consecrated it and afterwards his father died, then it is considered a field acquired by purchase, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wait-only-if-the-next-stage-has-begun": [
+  {
+   "find": "too-far-gone-to-wait",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 1:4",
+   "account": "A pregnant woman is to be executed. They do not wait for the birth. If she had already sat on the birthstool, they wait until she gives birth.",
+   "quote": "But if she had already sat on the birthstool, they wait for her until she gives birth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whoever-pays-extra-opens-and-wins-the-tie": [
+  {
+   "find": "owner-pays-more-and-goes-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:1",
+   "account": "Where the Jubilee is no longer kept, they say to the owner, \"You open.\" One man had given his field because it was bad. He opened with an issar; Rabbi Yose says it was an egg. The treasurer said, \"It's yours.\" He lost an issar and had his field again.",
+   "quote": "He [the Temple treasurer] said to him: It’s yours. It turns out he lost an issar and the field was his again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "owner-pays-more-and-goes-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:3",
+   "account": "If another bids twenty-one, the owner must pay twenty-six, and so on up to thirty against twenty-five: he adds no fifth on the other's increase. At twenty-six he comes first only if he will pay thirty-one and a denar. If not, it is the other man's.",
+   "quote": "For they need not add one fifth to what the other bids more.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "owner-pays-more-and-goes-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:2",
+   "account": "Owner or anyone may redeem the field at the same rate. The difference is that the owner adds one fifth and any other man does not.",
+   "quote": "The owner must add one fifth, whereas any other man need not add one fifth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trainees-beside-the-crew-not-in-the-count": [
+  {
+   "find": "learners-beside-not-counted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:6",
+   "account": "At least twelve Levites stand on the platform. A minor may enter the court for service only when the Levites stand to sing. They do not play, but add flavour with the mouth. Rabbi Eliezer ben Jacob says they were not in the count and stood on the ground, heads at the Levites' feet.",
+   "quote": "they did not count in the required number, nor did they stand on the platform. Rather they would stand on the ground",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-released-it-decides-where-it-goes": [
+  {
+   "find": "who-bought-it-back-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:3",
+   "account": "If the owner redeemed it, it does not leave him in the Jubilee. If his son did, it returns to the father. If another man or a relative did, and he redeemed it from that man, it goes out.",
+   "quote": "If his son redeemed it, it reverts to his father in the Jubilee.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-bidder-covers-his-own-step": [
+  {
+   "find": "each-bidder-covers-his-own-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:2",
+   "account": "Bids are ten, twenty, thirty, forty and fifty. If the fifty reneges they take pledges of up to ten selas from him, then the same from the forty, the thirty and the twenty. If the ten reneges, they sell the field for what it is worth and collect the rest from him.",
+   "quote": "they sell [the field] for what it is worth, and collect what remains from him who bid ten",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "i-owe-one-or-this-one-is-it": [
+  {
+   "find": "this-one-or-upon-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:5",
+   "account": "\"This ox shall be an olah\", and the ox died: he owes nothing. \"This ox is upon me as an olah\", and it died: he must pay its worth. The same goes for a house that fell.",
+   "quote": "“This ox is upon me as an olah” or “this house is upon me as an olah” and the ox died, or the house fell down, he is obligated to pay",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-do-it-and-may-have-it-done": [
+  {
+   "find": "may-act-may-be-acted-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 1:1",
+   "account": "All may evaluate, be evaluated, vow another's worth and have their worth vowed. The deaf-mute, the imbecile and the minor may be subjects but not doers, for they have no intelligence. One under a month may have his worth vowed but not his valuation.",
+   "quote": "but they are not fit to make either a vow [of another's worth] or to evaluate, because they have no intelligence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "may-act-may-be-acted-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 1:2",
+   "account": "On a non-Jew, Rabbi Meir says he can be evaluated but cannot evaluate. Rabbi Judah says the reverse. Both agree that he can vow another's worth and have his own vowed.",
+   "quote": "Both agree that he can vow another's worth and have his worth vowed by others.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pressed-until-he-says-i-want-to": [
+  {
+   "find": "press-until-he-says-i-agree",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:6",
+   "account": "A pledge is taken from one who owes a burnt or peace offering. He is not atoned for unless willing, as it says \"willingly\". Yet they coerce him until he says: I agree. The same with divorce documents.",
+   "quote": "they coerce him until he says: I agree",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "some-debts-are-not-chased": [
+  {
+   "find": "chase-only-some-debts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:6",
+   "account": "From those who made a vow of value a pledge is taken. From those who owe a hatat or asham none is taken. From those who owe an olah or shelamim it is.",
+   "quote": "With regard to those obligated to bring a hatat or asham: they do not take a pledge.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "parts-of-a-year-go-to-the-fund": [
+  {
+   "find": "round-toward-the-fund",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:1",
+   "account": "A field is redeemed at a rate by the years left to the Jubilee. Months are not reckoned to the loss of the Sanctuary, but it does reckon them to its gain. If he says, \"I shall pay for each year as it comes,\" they do not listen; he pays all together.",
+   "quote": "One does not reckon months to [the disadvantage of] the Sanctuary, but the Sanctuary does reckon months",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ours-as-a-class-is-not-mine": [
+  {
+   "find": "holding-it-does-not-make-it-his-share",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:3",
+   "account": "A priest redeemed the field and still holds it at the Jubilee. He cannot say, \"It goes out to the priests, it is now with me, so it is mine.\" It goes out to all his fellow priests.",
+   "quote": "Rather, it goes out of his possession to all his fellow priests.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "taking-over-a-promise-takes-its-size": [
+  {
+   "find": "take-on-what-he-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:2",
+   "account": "A rich man says \"my value is upon me\". A poor man hears it and says, \"What this man has said, I take upon myself.\" He must pay a rich man's evaluation.",
+   "quote": "“What this man has said, I take upon myself,” then he must pay the evaluation of a rich man",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-tied-to-a-past-date": [
+  {
+   "find": "status-by-the-founding-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:6",
+   "account": "A city whose roofs form its wall, or that had no wall in the days of Joshua ben Nun, does not count. To count it needs three courtyards of two houses each, walled since Joshua. Names follow: old Tzippori, Gush-Halav, Yodfat, Gamla, Jerusalem and others.",
+   "quote": "Or that was not encompassed by a wall in the days of Joshua ben Nun, is not considered like houses in a walled city.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "treat-the-stated-wording-as-the-spec": [
+  {
+   "find": "the-word-as-spoken-is-the-bill",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:1",
+   "account": "\"I vow my weight\" is paid in silver if he said silver, in gold if he said gold. The mother of Yirmatia said, \"I vow my daughter's weight.\" She went up to Jerusalem, weighed her, and paid her weight in gold.",
+   "quote": "She went up to Jerusalem and weighed her and then paid her weight in gold.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-on-which-side-the-edge-falls": [
+  {
+   "find": "which-side-the-edge-day-falls",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:4",
+   "account": "The thirtieth day, the fifth year and the twentieth year all count as under the age. This is learned from the sixtieth. Rabbi Elazar says it holds until they are a month and a day beyond the year.",
+   "quote": "The thirtieth day is considered to be under this age.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "closed-period-has-margins": [
+  {
+   "find": "close-the-window-near-the-reset",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:1",
+   "account": "One may not consecrate a field less than two years before the Jubilee, nor redeem it less than one year after.",
+   "quote": "One may not consecrate [a field of his possession] less than two years before the Jubilee, nor redeem it less than one year after the Jubilee.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-line-inside-the-doorway": [
+  {
+   "find": "the-one-that-is-the-border",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:5",
+   "account": "All within the city wall counts as a house of a walled city, except fields; Rabbi Meir includes fields. A house is built into the wall. Rabbi Judah says it is not a house within a walled city. Rabbi Shimon says its outer wall is regarded as the city's wall. No ruling is given.",
+   "quote": "A house built into the wall: Rabbi Judah says: it is not considered a house within a walled city. Rabbi Shimon says: its outer wall is regarded as its [city] wall.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-payout-until-the-way-back-is-shut": [
+  {
+   "find": "swear-off-the-gain-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 6:1",
+   "account": "A man dedicated his goods while owing his wife's ketubah. When he divorces her, Rabbi Eliezer says he must vow to have no benefit from her; Rabbi Joshua says he need not. Rabban Shimon ben Gamaliel asks the same vow where another man stood guarantor, lest the husband conspire against that man's property and take her back.",
+   "quote": "lest he make a conspiracy against the property of that man [the guarantor] and take his wife back again",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-is-in-hand-here-and-now": [
+  {
+   "find": "worth-here-and-now",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 6:5",
+   "account": "The Sanctuary has no claim on clothes and sandals bought for wife and children. A slave sells for more in a good garment, a cow on market-day, a pearl in a big city. Nevertheless the Sanctuary claims a thing's value only in its own place and time.",
+   "quote": "the Sanctuary can only claim the value of anything in its own place and at its own time",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-tariff-or-real-worth": [
+  {
+   "find": "set-tariff-or-real-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 1:3",
+   "account": "A man about to be put to death can be neither vowed for nor evaluated. Rabbi Hanina ben Akavia says he can be evaluated, because his value is fixed, but his worth cannot be vowed, because it is not. Rabbi Yose adds that he himself may vow, and pays for damage he does.",
+   "quote": "he can be evaluated because his value is fixed, but his worth cannot be vowed because his worth is not fixed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-tariff-or-real-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 3:1",
+   "account": "Whether one evaluated the fairest or the ugliest in Israel, he pays fifty selas. If he had said \"his monetary worth is upon me\", he pays only as much as the man is worth.",
+   "quote": "Whether one has evaluated the fairest in Israel, or the ugliest in Israel, he must pay fifty selas.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-tariff-or-real-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 3:3",
+   "account": "A warned ox kills a slave: thirty selas, fine-looking or ugly. If it kills a free man, the owner pays what he is worth. If it only wounds, he pays full damage in either case.",
+   "quote": "Whether it killed the fine looking slave or an ugly slave, he must pay thirty selas.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-tariff-or-real-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 3:4",
+   "account": "The rapist or seducer pays fifty selas, whether she is of the best priestly stock or the humblest. Payment for shame and blemish, though, follows the one who shames and the one shamed.",
+   "quote": "But compensation for shaming and for blemish is in accord with the [circumstances] of him who shames and of the one who suffers the shame.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-tariff-or-real-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:2",
+   "account": "A man says \"my value is upon me\" and dies: his heirs must pay. He says \"my worth is upon me\" and dies: they pay nothing, because dead persons have no worth.",
+   "quote": "his heirs need not pay anything because dead persons have no worth",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-tariff-or-real-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:4",
+   "account": "The vow is about another. For his value, the heirs pay even if vower and subject are both dead. For his worth, they pay if the vower died, but not if the subject did.",
+   "quote": "But if the subject of the vow died, the heirs need not pay anything because dead persons have no worth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "owner-pays-more-and-goes-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 3:2",
+   "account": "A field of possession is redeemed at fifty shekels a measure, poor sand or fine orchard; a bought field at its worth. Rabbi Eliezer treats the two alike. For the first the owner adds a fifth, for the bought one he does not.",
+   "quote": "A field of possession he must pay the [added] fifth, whereas for a field that he has bought he need not pay the added fifth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cry-the-sale-for-days": [
+  {
+   "find": "cry-the-sale-for-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 6:1",
+   "account": "Property of orphans that has been evaluated is proclaimed for thirty days, that of the Sanctuary for sixty. They proclaim in the morning and in the evening.",
+   "quote": "They must make the proclamation in the morning and in the evening.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That a sale follows the proclaiming is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "do-not-give-it-all": [
+  {
+   "find": "do-not-give-it-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:4",
+   "account": "A man may proscribe some of his flock, slaves or fields. If he proscribed all, Rabbi Eliezer says they are not proscribed. Rabbi Elazar ben Azaryah argues: if one may not proscribe all to the Highest One, how much more should one be careful with his property.",
+   "quote": "But if he proscribed all of them, they are not considered [validly] proscribed, the words of Rabbi Eliezer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "where-the-unlabelled-goes": [
+  {
+   "find": "where-the-unlabelled-goes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:6",
+   "account": "Rabbi Judah ben Batera sends unspecified proscribed things to Temple repairs. The sages send them to the priests, from the verse of the proscribed field. They then explain his verse, \"most holy\", as teaching that it applies to both grades of holy things.",
+   "quote": "But the sages say: things proscribed without specification go to the priests",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "buy-back-only-with-new-means": [
+  {
+   "find": "buy-back-only-with-new-means",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:2",
+   "account": "One may not sell a distant field to redeem a near one, or a poor field for a good one. One may not borrow to redeem or redeem in halves. For consecrated things all this is permitted, so the law on a person's goods is stricter here.",
+   "quote": "One may not borrow [money] in order to redeem, nor redeem it in halves.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "right-person-and-right-place": [
+  {
+   "find": "right-person-and-right-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:8",
+   "account": "An Israelite inherits from his mother's Levite father, or a Levite from an Israelite one. By Rabbi neither redeems by the Levites' order: he must be a Levite and in the cities of the Levites. The sages say it applies to the cities of the Levites.",
+   "quote": "[this order does not apply] unless he is a Levite and in the cities of the Levites, the words of Rabbi",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stand-in-that-assumes-what-nobody-can-check": [
+  {
+   "find": "measure-by-proxy-or-estimate",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 5:1",
+   "account": "A man vows the weight of his hand. Rabbi Judah: dip it to the elbow in a full barrel, then add donkey flesh, bones and sinews until the barrel is full again. Rabbi Yose: how can one match flesh to flesh and bone to bone? One estimates what the hand is likely to weigh.",
+   "quote": "But how is it possible to account exactly one kind of flesh against another kind of flesh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "priced-by-the-narrowest-buyer": [
+  {
+   "find": "price-it-by-a-stranger-who-would-pay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:7",
+   "account": "What is a freewill ox worth to its owner? They estimate what a man would pay to offer it as an olah he was not obliged to bring. And a firstborn? What a man would give for it in order to give it to his daughter's or his sister's son.",
+   "quote": "one estimates how much a man would pay for the ox to offer it as an olah, which he was not obliged [to offer]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-usable-time-counts": [
+  {
+   "find": "count-the-years-that-bore",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:1",
+   "account": "The seller of a field may not redeem it for two years. A year of blight or mildew, or a seventh year, is not counted. A year of only breaking the ground, or fallow, is. Rabbi Elazar: if it was sold full of fruit before the New Year, the buyer has three crops in two years.",
+   "quote": "If he only broke the ground [without planting] or left it fallow [for a year], that year is included in the count.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "false-word-costs-more-than-the-deed": [
+  {
+   "find": "word-priced-above-deed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 3:5",
+   "account": "The defamer pays a hundred selas, whoever the girl is. The rapist and seducer pay fifty. So he who speaks with his mouth suffers more than he who acts. So too the judgment on the fathers in the wilderness was sealed only for their evil tongue.",
+   "quote": "Thus it turns out that he who speaks with his mouth suffers more than he that commits an act.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hybrid-gets-the-kinder-rule-of-each": [
+  {
+   "find": "the-in-between-gets-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:7",
+   "account": "Houses in courtyards can be redeemed at once and through twelve months, like city houses. They also return in the Jubilee or at a reduced price, like fields. They are places with only two courtyards of two houses, even if walled since Joshua.",
+   "quote": "we accord to them the advantages of houses in a walled city and the advantages given to fields",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "find-the-fact-that-makes-each-right": [
+  {
+   "find": "each-view-right-in-its-own-field",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 8:5",
+   "account": "Rabbi Judah says neither priests nor Levites can proscribe. Rabbi Shimon says Levites can. Rabbi finds Judah's words acceptable for land, which is their perpetual possession, and Shimon's for movable goods, since proscribed things do not fall to them.",
+   "quote": "the words of Rabbi Judah seem acceptable in cases of immovable property",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "good-argument-and-the-rule-stands": [
+  {
+   "find": "scripture-stops-the-argument",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:4",
+   "account": "The sixtieth year counts as under sixty, which is the strict side. Should the fifth and twentieth years be placed the same way, where that is lenient? Scripture uses \"years\" in each, so the likeness holds both ways, lenient or strict.",
+   "quote": "Just because [the Torah] accounts the sixtieth year to be under this age, thereby being more stringent, shall we make the fifth or the twentieth year be considered under this age, in order to be lenient?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "checked-stock-for-the-longest-closure": [
+  {
+   "find": "stock-for-the-longest-closure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:5",
+   "account": "Never less than six inspected lambs are in the chamber of lambs. That is enough for Shabbat and the two festival days of the New Year. More may be added without limit.",
+   "quote": "There were never less than six inspected lambs in the chamber of lambs, enough for Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That new lambs could not be had or inspected in those days is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "token-price-clears-the-first-claim": [
+  {
+   "find": "one-dinar-to-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 6:2",
+   "account": "A man dedicates his goods while owing a ketubah or a debt. Neither wife nor creditor can collect from them. The redeemer redeems them in order to pay her or him. If the goods were worth ninety maneh and the debt was a hundred, the creditor adds one dinar and redeems them for that purpose.",
+   "quote": "must add one dinar more and he redeems the property for the purpose of paying the ketubah to the wife or the debt to the creditor",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "protected-party-pays-the-lowest-price-in-the-chain": [
+  {
+   "find": "pay-the-lower-of-the-chain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:2",
+   "account": "Sold for a hundred and resold for two hundred: he reckons with the first buyer. Sold for two hundred and resold for a hundred: he reckons with the second, the man who holds the field.",
+   "quote": "If he sold it to the first for one hundred [denars] and the first sold it to the second for two hundred, then he need reckon only with the first",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "step-that-locks-the-rate": [
+  {
+   "find": "later-fortune-does-it-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:2",
+   "account": "Poor who became rich, or rich who became poor, pays the evaluation of a rich man. Rabbi Judah says that even one who was poor, became rich and is poor again pays it.",
+   "quote": "even if he was poor and became rich and then again became poor he must pay the evaluation of a rich man",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "later-fortune-does-it-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 4:3",
+   "account": "Not so with sacrifices. Even if his father was dying and left him ten thousand, or his ship at sea brought him ten thousand, the sanctuary has no claim on them.",
+   "quote": "if he had a ship on the sea and it brought to him ten thousand, the sanctuary has no claim at all on them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "deposit-counts-when-the-other-side-hides": [
+  {
+   "find": "deposit-when-he-hides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:4",
+   "account": "If the last day of twelve months passes, the house is the buyer's for good. In earlier times the buyer would hide on that day. Hillel enacted that the seller could deposit his money in the chamber, break down the door and enter. The buyer could come and take his money whenever he wished.",
+   "quote": "Hillel enacted that he [the seller] could deposit his money in the chamber and break down the door and enter",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "conversion-that-ends-a-place-is-barred": [
+  {
+   "find": "do-not-convert-the-land",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:8",
+   "account": "One may not turn field into pasture, pasture into field, pasture into city or city into pasture. Rabbi Eliezer limits this to Levite cities. In cities of Israelites all are allowed but city into pasture, so that they should not destroy the cities of Israel.",
+   "quote": "but not a city into pasture land, in order that they should not destroy the cities of Israel",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "least-payment-that-truly-settles": [
+  {
+   "find": "below-the-floor-pays-nothing-off",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:1",
+   "account": "One who paid a sela and became rich gives no more. One who gave less than a sela and became rich pays fifty. If he has five selas in hand, Rabbi Meir says he gives only one; the sages say he gives them all.",
+   "quote": "But if he gave less than a sela and became rich, he must pay fifty selas.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "many-play-and-one-ends-it": [
+  {
+   "find": "end-on-one-voice",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 2:3",
+   "account": "Flutes play before the altar on twelve days of the year. They use reed and not bronze, because its tune is sweeter. Only a single pipe is used for closing a tune, because it makes a pleasant finale.",
+   "quote": "Nor was anything but a single pipe used for closing a tune, because it makes a pleasant finale.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unclaimed-and-the-rounds-are-counted": [
+  {
+   "find": "nobody-claimed-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 7:4",
+   "account": "The Jubilee arrives and the field is not redeemed. Rabbi Judah: the priests enter and pay its value. Rabbi Shimon: they enter and do not pay. Rabbi Eliezer: they do neither, and it is called abandoned until the second Jubilee and twice abandoned until the third.",
+   "quote": "If the second jubilee has arrived and it was not yet redeemed, it is called a ‘twice abandoned field’ until the third Jubilee.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-year-to-undo-it-and-then-never": [
+  {
+   "find": "a-year-to-undo-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 9:3",
+   "account": "A house in a walled city may be redeemed at once and through twelve months. The right passes to the seller's son and against the buyer's son. The year runs from the sale. This is a kind of interest, yet it is not interest. A leap month is in the year; Rabbi says he is allowed a year and its extra month.",
+   "quote": "If the seller died, his son may redeem it. If the purchaser died, it may be redeemed from his son.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-may-be-salvaged-from-the-condemned": [
+  {
+   "find": "what-is-left-of-the-condemned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Arakhin 1:4",
+   "account": "If a woman has been put to death, one may use her hair. If an animal has been put to death, no use of it is allowed.",
+   "quote": "If a woman has been put to death one may use her hair. If an animal has been put to death it is forbidden to make any use of it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Arakhin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

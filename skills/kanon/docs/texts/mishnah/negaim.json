@@ -1,0 +1,1541 @@
+{
+ "two-keys-one-door": [
+  {
+   "find": "expert-looks-priest-says",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 3:1",
+   "account": "Anyone qualified can inspect a mark, but only a priest's word makes it clean or unclean. He is told 'say unclean' or 'say clean', and he repeats it. Two marks may not be inspected at once: he deals with the first, then turns to the second.",
+   "take": "Keep finding and declaring as two roles with two records. The state changes only on the declaration, so there is one place to look for what is in force, and each case is declared on its own.",
+   "quote": "All are qualified to inspect negaim, but only a priest may declare them unclean or clean.",
+   "source": "https://www.sefaria.org/Mishnah_Negaim.3.1",
+   "scholar": "That the one who tells the priest what to say is an expert standing in for a priest without the skill is the usual reading; the Mishnah does not say who speaks.",
+   "checked": "opened"
+  }
+ ],
+ "replace-stones-then-tear-down": [
+  {
+   "find": "repair-grows-by-steps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:1",
+   "account": "A mark in a house that fades or goes in the first week is scraped and the house is clean. In the second week the owner also brings the birds. If it spreads in either week, or stays unchanged for both, the marked stones are taken out, the wall is scraped and plastered, and another week is allowed. If it then returns the whole house is pulled down; if not, the birds are brought. A new mark before the birds have made the house clean means it is pulled down. A new mark after that is inspected as a first one.",
+   "quote": "the stones must be taken out and the wall scraped and plastered, and another week must be allowed. If it then returned the entire house must be pulled down",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "repair-grows-by-steps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:5",
+   "account": "A garment's mark that is unchanged or dimmer after the first week is washed and isolated. If it dims in the second week the piece is torn out and burnt, and a patch is put on; Rabbi Nehemiah says no patch is needed. If it spreads in either week, or is unchanged after the second, it is burned.",
+   "quote": "If it became dimmer during the second week it must be torn out, and that which is torn out must be burnt, and it is necessary for a patch to be put on.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-but-his-own": [
+  {
+   "find": "all-but-his-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 2:5",
+   "account": "Anyone qualified may inspect skin marks, release vows and examine firstborn animals. The one exception is repeated in all three cases: not his own. Rabbi Meir widens it to his relatives.",
+   "quote": "All negaim may be examined by a person, except his own.",
+   "source": "https://www.sefaria.org/Mishnah_Negaim.2.5",
+   "checked": "opened",
+   "also": [
+    "Khandhaka 2, 27.3: monks who share an offence may not hear each other's confession of it"
+   ]
+  }
+ ],
+ "teiku": [
+  {
+   "find": "judge-says-it-cannot-be-solved",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:11",
+   "account": "If the bright spot came before the white hair he is unclean, and if the hair came first he is clean. If it is in doubt he is unclean. Rabbi Joshua regards this as unsolvable.",
+   "quote": "and if it is doubtful he is unclean. Rabbi Joshua regards this as unsolvable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The structure rests on the translator's word 'unsolvable'. The Hebrew word is rare, and others read it as saying that Rabbi Joshua declares him clean (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "the-one-letter-not-there": [
+  {
+   "find": "silence-read-against-the-pattern",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:2",
+   "account": "Rabbi Shimon argues that if white hair, against which other hair gives no protection, defiles only when it comes after the mark, yellow hair, against which it does, should be so limited all the more. Rabbi Judah says that wherever it was needed Scripture says 'it turns', and of the scall it does not. So yellow hair defiles whether it came before or after.",
+   "quote": "Whenever it was necessary to say, \"it turns\" Scripture says, \"it turns.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exit-rite": [
+  {
+   "find": "one-slain-one-set-free",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:1",
+   "account": "One of two wild birds is slaughtered over an earthen vessel with a quarter log of living water and buried in his presence. Cedar, hyssop and scarlet wool are tied together, with the wing and tail tips of the second bird near, and all are dipped. The back of the metzora's hand is sprinkled seven times; some say his forehead. For a house it is the lintel from outside.",
+   "quote": "One of these was slaughtered over the earthenware vessel and over the living water. A hole was dug and it was buried in his presence.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-slain-one-set-free",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:2",
+   "account": "The living bird is then set free. He does not face the sea, the city or the wilderness, for the verse says out of the city into the open field.",
+   "quote": "He does not turn his face towards the sea or towards the city or towards the wilderness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-over-is-clean": [
+  {
+   "find": "total-spread-is-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:1",
+   "account": "If a mark breaks out over the whole of one who was unclean he becomes clean. If the ends of his limbs reappear he is unclean until the spot shrinks below a split bean. If it breaks out over one who was clean he becomes unclean.",
+   "quote": "If a nega broke out completely upon one who was unclean, he becomes clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "total-spread-is-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:3-4",
+   "account": "White hair or a spreading does not matter once all the skin is covered. If the ends of limbs reappear he is unclean, and if they are covered again he is clean. This goes back and forth even a hundred times.",
+   "quote": "If it broke out covering a part of his skin he is unclean; If it broke out covering all his skin he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "total-spread-is-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:7-8",
+   "account": "One who comes to the priest already all white is isolated. White hair makes him unclean; if nothing arises he is clean. An outbreak over the whole skin at once is judged by where it began: from cleanness, unclean; from uncleanness, clean.",
+   "quote": "If this originated in a condition of cleanness, he is unclean; But if it originated in a condition of uncleanness, he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "total-spread-is-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:9",
+   "account": "A scall like a split bean that spread over all the head leaves him clean. Rabbi Judah says head and beard do not hold up one another; Rabbi Shimon says they do, and argues from the face and body, which do so with something between them.",
+   "quote": "If one had a scall the size of a split bean and it spread over all his head he becomes clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owner-says-it-seems": [
+  {
+   "find": "reporter-says-something-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:5",
+   "account": "The owner comes and tells the priest that something like a plague has appeared on his house. Even if he is a learned sage and knows it is definitely a mark, he may not say with certainty that a plague has appeared.",
+   "quote": "Even if he is a learned sage and knows that it is definitely a nega, he may not speak with certainty",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "strict-form-broken-only-where-it-differs": [
+  {
+   "find": "one-card-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 3:3-7",
+   "account": "Skin has two weeks and three signs; boils and burns one week and two signs; scalls, baldness and garments two weeks with their own signs. The first signs count from the start; spreading counts only from the end of the first week.",
+   "quote": "The skin of the flesh becomes unclean for two weeks and by one of three signs: by white hair or by quick flesh or by a spreading.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-card-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 3:8",
+   "account": "Houses have three weeks and three signs: greenish, reddish, or a spreading. The list ends with a limit that covers every kind: no sign takes less than one week or more than three.",
+   "quote": "None of the leprosy signs is for less than a week or for more than three weeks.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unit-defined-beside-the-figure": [
+  {
+   "find": "measure-names-its-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 6:1",
+   "account": "The smallest bright spot is a Cilician split bean, squared. A split bean covers nine lentils and a lentil covers four hairs. So the spot must be no smaller than thirty-six hairs.",
+   "quote": "It turns out that the size of a bright spot must be no less than that of thirty-six hairs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "empty-before-you-inspect": [
+  {
+   "find": "clear-out-before-the-judge-enters",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:5",
+   "account": "The priest orders the house cleared before he enters, so that nothing in it becomes unclean. Rabbi Judah includes even bundles of wood and reeds; Rabbi Shimon says clearing keeps him occupied. Rabbi Meir says wood, cloth and metal could be immersed, so what the Torah spared is earthenware, even his cruse and bucket. From this he argues up to dear goods, to children, and from a wicked man to a righteous one.",
+   "quote": "after that the priest shall enter to examine the house",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "return-in-steps": [
+  {
+   "find": "return-by-steps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:2",
+   "account": "He is shaved, washes his clothes and immerses. He no longer defiles by entering but still does as a sheretz does. He may come within the walls of Jerusalem but keeps from his house seven days and may not have intercourse.",
+   "quote": "He may enter within the walls [of Jerusalem], but must keep away from his house for seven days",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "return-by-steps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:3",
+   "account": "On the seventh day he shaves, washes and immerses again and may eat second tithe. After sunset he may eat terumah. After his offering he may eat sacred things. The text counts three grades, and three for a woman after childbirth.",
+   "quote": "Thus there are three grades in the purification of a metzora and three grades in the purification of a woman after child birth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grouped-by-likeness-and-later-ones-join": [
+  {
+   "find": "which-known-case-is-it-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:9",
+   "account": "A man comes all white with a lentil of quick flesh. The mark covers all his skin, and then the ends of his limbs reappear. Rabbi Ishmael says it is as when they reappear in a large bright spot; Rabbi Elazar ben Azariah says as in a small one.",
+   "quote": "this is the same as when the ends of the limbs reappear in that of a large bright spot",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "short-rule-then-how-so": [
+  {
+   "find": "heading-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 5:4-5",
+   "account": "The heading says that doubt is clean before uncleanness is established and unclean after. 'How is this so?' brings two men, one with a small spot and one with a large. A week later both spots are large and nobody knows which one spread: both men are clean. Rabbi Akiva says that if both spots are on one man he is unclean. The second half is then quoted and opened with 'How so?': both spots have grown past the large size, both men are unclean, and they stay so until the spots shrink to the small size. The case ends by saying that this is what they meant.",
+   "quote": "They is what they meant when they said, \"but after uncleanness has been established a doubt is regarded as unclean.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "heading-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:10",
+   "account": "The heading says that one man shows his mark and gains, and another shows it and loses. 'How so?' is answered with two cases. A man certified unclean loses the signs, and before he shows it the mark covers all his skin: he is clean, but had he shown it he would have been unclean. A man with a plain bright spot is covered before he shows it: he is unclean, but had he shown it he would have been clean.",
+   "quote": "There is one who shows his nega [to the priest] and thereby gains advantage, while there is one who shows and loses. How so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "compare-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:1-3",
+   "account": "The three signs of a skin mark are compared in pairs: white hair with spreading, quick flesh with spreading, white hair with quick flesh. White hair and quick flesh count from the first inspection; spreading counts however small, for every kind of mark, and even outside the mark. White hair counts in a boil and a burn, and quick flesh does not. Quick flesh counts in baldness, and white hair does not. No sign is said to be the strongest.",
+   "quote": "There are [laws] that apply to the white hair that do not apply to the spreading, while others apply to the spreading and do not apply to the white hair.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "core-fault-takes-the-extras-not-back": [
+  {
+   "find": "main-drags-fringe-not-reverse",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:10",
+   "account": "A mark on the standing warp leaves the woven cloth clean, and the reverse. A mark on a sheet means the fringes are burned too; a mark on the fringes leaves the sheet clean. A marked shirt protects its hems, even of purple wool.",
+   "quote": "If it appeared on a sheet, he must also burn the fringes. If it appeared on the fringes the sheet remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "main-drags-fringe-not-reverse",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:9",
+   "account": "Thread is wound from coil to coil, spool to spool or beam to beam. A mark on one leaves the other clean, and so with the two sides of a shirt.",
+   "quote": "if a nega appears on the one, the other remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-wide-an-opening-makes-two-one": [
+  {
+   "find": "thin-link-joins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:5",
+   "account": "A string runs out from a spot. At two hairs wide it is subject to white hair and spreading, but not to quick flesh. A streak between two spots joins them if it is two hairs wide, and if not it does not.",
+   "quote": "if it was two hairs in breadth, it combines them; but if not, it does not combine them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "thin-link-joins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:1",
+   "account": "Hides of sea animals do not contract marks. If anything that grows on land is joined to them, even a thread or a cord of a kind that is susceptible, they too become susceptible.",
+   "quote": "If one joined to them anything which grows on land, even if it is only a thread or a cord",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "boundary-anyone-can-check-on-the-spot": [
+  {
+   "find": "borders-drawn-between-landmarks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:9-10",
+   "account": "Head and beard do not combine, nor does a spreading from one to the other count, so the text asks what counts as the beard: from the joint of the jaw to the thyroid cartilage. Scalp baldness runs from the crown back to the protruding cartilage of the neck. Forehead baldness runs from the crown forward to the region facing the hair above. These two do not combine either. Rabbi Judah says that holds only if there is hair between them; if there is none they combine.",
+   "quote": "What exactly counts as the beard? From the joint of the jaw to the thyroid cartilage.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-threshold-used-by-many-rules": [
+  {
+   "find": "scope-borrowed-from-another-list",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:11",
+   "account": "Any object susceptible to corpse uncleanness, though not to midras uncleanness, is still susceptible to marks. A ship's sail, a curtain, scroll wrappings and shoe straps as wide as a split bean are among the examples. For a thick cloak Rabbi Eliezer ben Jacob asks for the mark on both the texture and the stuffing.",
+   "quote": "Any object that is susceptible to corpse uncleanness, though not susceptible to midras uncleanness, is still susceptible to negaim uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-goes-by-one-feature-of-the-build": [
+  {
+   "find": "must-be-complete-before-the-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:1",
+   "account": "A round or triangular house, or one built on a ship, a raft or four beams, is not susceptible. A four-sided one is, even on four pillars.",
+   "quote": "But if it was four-sided, even if it was built on four pillars, it is susceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fluttering-it-links-nothing-tied-down-it-does": [
+  {
+   "find": "only-the-fixed-can-carry",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:7",
+   "account": "An unclean person stands under a tree and a clean one passes: the passer becomes unclean. A clean person stands there and an unclean one passes: the standing one stays clean, unless the other stops. A leprous stone carried past leaves him clean; set down, it makes him unclean.",
+   "quote": "If the latter stood still, the former becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-few-grades-each-with-a-shade-below": [
+  {
+   "find": "two-that-are-four",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 1:1-2",
+   "account": "The signs are two which are four: the bright spot like snow with a second like Temple lime, and the rising with its second. Rabbi Meir puts egg-skin first and wool second; the sages put wool first. For the reddish mixtures Rabbi Ishmael and Rabbi Akiva give different samples, wine in snow, blood in milk, wine in water.",
+   "quote": "The signs of negaim are two which, in fact, are four.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-that-are-four",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 1:4",
+   "account": "Three teachers count the colours differently: Rabbi Hanina sixteen, Rabbi Dosa ben Harkinas thirty-six, Akaviah ben Mahalalel seventy-two. No ruling between them is given in this line.",
+   "quote": "Rabbi Dosa ben Harkinas says: the colors of negaim are thirty-six. Akaviah ben Mahalalel says: seventy-two.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-gap-means-spread-two-mean-merged": [
+  {
+   "find": "one-gap-or-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:6",
+   "account": "Two scalls lie side by side with a line of hair between. If a gap opens in one place he is unclean, in two he is clean. The gap must be two hairs. One gap, even as big as a split bean, leaves him unclean.",
+   "quote": "If a gap opened up in one place he is unclean, But if it opened up in two places he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-gap-or-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:7",
+   "account": "One scall lies within the other. A gap in one place makes the inner unclean, in two it is clean. But here one gap the size of a split bean makes him clean.",
+   "quote": "If there was a gap in one place of the size of a split bean he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-two-events-other-order-other-verdict": [
+  {
+   "find": "order-of-arrival-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:10-11",
+   "account": "Half a bean of spot with two hairs, joined later by another half with one hair, is only isolated. A full spot joined later by a half with two hairs is unclean. The rule given: if the spot came before the hair he is unclean; if the hair came first he is clean; if it is in doubt he is unclean. Rabbi Joshua regards this as unsolvable.",
+   "quote": "if the bright spot preceded the white hair he is unclean; if the white hair preceded the bright spot he is clean; and if it is doubtful he is unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "order-of-arrival-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:2",
+   "account": "For yellow hair in a scall, Rabbi Judah says it defiles whether it came before or after the scall. Rabbi Shimon says only when it came after.",
+   "quote": "Rabbi Shimon says: it causes uncleanness only when it came after the scall.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "edge-day-counts-for-both-terms": [
+  {
+   "find": "closing-day-opens-the-next",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 3:3-7",
+   "account": "The skin of the flesh becomes unclean for two weeks, and these are said to be thirteen days. The same total is given for scalls, baldness and garments. A boil or a burn has one week, which is seven days.",
+   "quote": "It becomes unclean for two weeks which are thirteen days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "closing-day-opens-the-next",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 3:8",
+   "account": "Houses become unclean for three weeks, and these are said to be nineteen days.",
+   "quote": "They become unclean for three weeks which are nineteen days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-day-picked-by-where-the-later-ones-fall": [
+  {
+   "find": "start-day-chosen-for-end-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 1:4",
+   "account": "Rabbi Hanina, the vice-chief of priests, bars a first inspection at the end of Shabbat, on Monday, or, for houses, on Tuesday, since a later inspection would fall on Shabbat. Rabbi Akiva says inspect at any time and postpone the second to after Shabbat. This procedure, it is added, leads sometimes to a leniency and sometimes to a stringency.",
+   "quote": "Rabbi Akiva says: they may be inspected at all times, and if the time for the second inspection falls on Shabbat it is postponed to after Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "late-check-can-help-or-hurt": [
+  {
+   "find": "delay-cuts-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 1:5",
+   "account": "Changes that make the delay a leniency are listed: white hairs that vanish, turn black or grow short, a boil that comes between them, undiscoloured flesh that goes, a spreading that disappears, or a mark that shrinks below a split bean.",
+   "quote": "If it had a spreading and then the spreading disappeared; Or the first sign itself disappeared or was so lessened that both are less than the size of a split bean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "delay-cuts-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 1:6",
+   "account": "The reverse list follows: white hairs appear, black ones turn white, short ones grow long, a boil that parted them goes, quick flesh or a spreading appears. All of these lead to a stringency.",
+   "quote": "If it had no spreading and then a spreading appeared",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-case-judged-to-its-end-before-the-next": [
+  {
+   "find": "one-case-at-a-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 3:1",
+   "account": "Two marks may not be inspected simultaneously, in one man or two. He inspects one and isolates, certifies or clears it, and then inspects the second. One who is isolated is not isolated again, and one certified is not certified again. But at the start or at the end of a week he may rule on two marks, each by its own verdict.",
+   "quote": "Two negaim may not be inspected simultaneously whether in one man or in two men; rather he inspects one first",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "examination-put-off-for-the-feast": [
+  {
+   "find": "check-waits-for-the-feast",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 3:2",
+   "account": "A bridegroom on whom a mark appears is given the seven days of the marriage feast, for himself, his house and his clothing. During a festival, one likewise has all its days.",
+   "quote": "A bridegroom on whom a nega has appeared is given the seven days of the marriage feast",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-facts-reported-on-another-day": [
+  {
+   "find": "when-you-show-it-matters",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:10",
+   "account": "One man was certified, his signs vanished, and before he showed this the mark covered all his skin: he is clean, but had he shown it he would be unclean. Another had a spot with nothing in it, and before he showed it the mark covered him: he is unclean, but had he shown it he would be clean.",
+   "quote": "There is one who shows his nega [to the priest] and thereby gains advantage, while there is one who shows and loses.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-use-has-a-short-grace-and-carried-has-none": [
+  {
+   "find": "worn-gets-a-short-grace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:9",
+   "account": "One enters a marked house with clothes on his shoulders and sandals and rings in his hands: he and they are unclean at once. If he wears them, only he is, until he has stayed the time of eating half a loaf. It is wheat and not barley, eaten reclining and with a condiment.",
+   "quote": "both he and they become unclean immediately",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "worn-gets-a-short-grace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:10",
+   "account": "He stands inside with his ringed hands out: after the half-loaf time they are unclean. He stands outside with hands in: Rabbi Judah says the rings are unclean at once, the sages only after that time.",
+   "quote": "But the sages say: only after he leaves them there as much time as is required for the eating of half a loaf.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-before-the-rest-and-out-after-them": [
+  {
+   "find": "first-in-last-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:12",
+   "account": "If a metzora enters a synagogue, a partition ten handbreadths high and four cubits wide is made for him. He should enter first and come out last.",
+   "quote": "He should enter first and come out last.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-pass-may-be-topped-up-the-first-not": [
+  {
+   "find": "top-up-or-start-again",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:10",
+   "account": "If oil was missing from the log, Rabbi Akiva says it may be filled up before it was poured out, and after that other oil is brought anew. Rabbi Shimon sets the point at its application.",
+   "quote": "If any oil was missing from the log before it was poured out it may be filled up again; if after it was poured out, other oil must be brought anew",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shut-it-from-the-doorway": [
+  {
+   "find": "seal-from-the-doorway",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:6",
+   "account": "The priest must not go into his own house to isolate it, nor stand within the marked house. He stands at its door and isolates it from there, as the verse says. He comes again at the end of the week to see if it spread.",
+   "quote": "Rather, he must stand at the door of the house in which is there is a nega, and isolate it from there",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "neighbour-works-on-the-shared-wall": [
+  {
+   "find": "neighbour-shares-the-shared-wall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:6",
+   "account": "From here they said: woe to the wicked, woe to his neighbour. Both take out the stones, both scrape the walls, both bring the new stones. The owner alone brings the earth, and the neighbour need not join in the plastering.",
+   "quote": "Both must take out the stones, both must scrape the walls, and both must bring the new stones.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "neighbour-shares-the-shared-wall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:2",
+   "account": "A corner stone is taken out whole. But when the house is torn down he tears his own part and leaves the neighbour's, so taking out is stricter than tearing down. Rabbi Elazar says a head stone in a wall of head stones and small ones is taken out whole; of small stones he takes out his own.",
+   "quote": "Thus it follows that there is a greater stringency for taking out than for tearing down.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "neighbour-shares-the-shared-wall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:3",
+   "account": "A house with an upper chamber: if the mark is in the house, the beams count with the chamber; if in the chamber, with the lower room. If there is no chamber, stones, wood and earth all come down. He may save frames and lattices; Rabbi Judah says a frame built over the house comes down with it.",
+   "quote": "the beams are considered part of the upper chamber. If the nega appeared in the upper chamber the beams are considered part of the lower room",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-carriers-at-the-source": [
+  {
+   "find": "two-carriers-two-ends",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:8",
+   "account": "The metzora lays both hands on the guilt-offering and it is slaughtered. One priest takes blood in a vessel and puts it on the altar wall; the other takes it in his hand and goes to the metzora. He has meanwhile immersed and stands at the Nikanor gate. Rabbi Judah says he needed no immersion.",
+   "quote": "Two priests receive its blood, one in a vessel and the other in his hand.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nothing-holds-until-it-is-pronounced": [
+  {
+   "find": "until-pronounced-nothing-holds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:4",
+   "account": "Plucking out signs or burning quick flesh breaks a prohibition. Done before he came to the priest he is clean; done after certification he stays unclean. Rabbi Akiva asked Rabban Gamaliel and Rabbi Joshua about plucking during isolation. They had heard nothing on it. He argued that he is clean unless the priest had pronounced him unclean.",
+   "quote": "whether the man stands before the priest or whether he is isolated, he is clean unless the priest had pronounced him unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-and-marked-reason-unknown": [
+  {
+   "find": "reason-found-for-a-held-ruling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 9:3",
+   "account": "Rabbi Eliezer rules isolation for a sela-sized spot covering a boil's scar inside the hand. They ask why, since no sign can arise there. He says it may shrink and spread again. And if it is only a split bean? He has not heard anything. Rabbi Judah ben Batera offers that another boil may arise outside it and the mark may spread into that. Rabbi Eliezer calls him a great scholar who has confirmed the words of the sages.",
+   "quote": "If you would thereby confirm the ruling of the sages, go ahead.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "reason-found-for-a-held-ruling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:7",
+   "account": "A screen has coloured and white stripes and a mark may spread from one to the other. They ask how, as the white stripe is separate. Rabbi Eliezer has heard no ruling. Rabbi Judah ben Batera asks to derive it and is told yes, if it confirms the sages. He says it might stay unchanged for two weeks, which is unclean on garments. He too is praised.",
+   "quote": "I have heard no ruling on this question.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "moved-part-links-both-places": [
+  {
+   "find": "moved-part-ties-two-wholes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:6",
+   "account": "If a mark returns on a patched garment the patch is saved; if on the patch, the garment is burned. If a patch was cut from a garment isolated and then cleared, and the mark returns on that garment, the patch is burned. If it returns on the patch, the first garment is burned and the patch serves the second while the signs are watched.",
+   "quote": "the first garment must be burned, and the patch serves the second garment while the two signs are under observation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "moved-part-ties-two-wholes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:5",
+   "account": "One builds stones from an isolated house into a clean house. If the mark returns to the first house, the stones are taken out. If it returns to the stones, the first house is torn down and the stones serve the second while the signs are watched.",
+   "quote": "If it returned to the stones, the first house must be torn down, and the stones serve the second house while the signs are under observation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "best-way-and-valid-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:5",
+   "account": "The commandment is that the two birds be alike in look, size and price, and bought at the same time. If they are not alike they are still valid. If one was bought one day and the other the next they are also valid.",
+   "quote": "But even if they are not alike they are valid; And if one was purchased on one day and the other the next they are also valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "best-way-and-valid-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:10",
+   "account": "The priest takes oil from the log and pours it into his colleague's hand. If he pours it into his own hand the obligation is fulfilled. He dips and sprinkles seven times toward the Holy of Holies, puts oil on the places where the blood was, and the rest on the metzora's head. On this last step they differ. Rabbi Akiva says that without it there is no atonement. Rabbi Yohanan ben Nuri says it is only the remainder of the commandment: atonement is made, yet it is accounted to him as if he had not made it.",
+   "quote": "And if he poured it into his own hand, the obligation is fulfilled.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "substitute-only-downward": [
+  {
+   "find": "more-counts-less-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:12",
+   "account": "A poor metzora who brought a rich man's sacrifice has done his duty; a rich one who brought a poor man's has not. A man may bring the poor sacrifice for his son, daughter or slave, so that they may eat of offerings. Rabbi Judah says for his wife he must bring the rich one, and so with any sacrifice she owes.",
+   "quote": "A poor metzora who brought the sacrifice of a rich man has fulfilled his duty; But a rich metzora that brought the sacrifice of a poor man has not fulfilled his duty.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "more-counts-less-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:7",
+   "account": "On the eighth day he brings three beasts, a sin-offering, a guilt-offering and a burnt-offering. A poor man brings a bird for the sin-offering and a bird for the burnt-offering.",
+   "quote": "And a poor man would bring a sin-offering of a bird and a burnt-offering of a bird.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "measured-by-the-least-that-does-a-job": [
+  {
+   "find": "least-amount-set-by-the-job",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:8",
+   "account": "The text asks how much a coil of thread must hold before it can contract the uncleanness of marks. It answers: enough to weave a piece three fingerbreadths square, warp or woof, even if it is all warp or all woof. A coil of broken threads does not contract it. Rabbi Judah says that even one break, knotted together again, is enough to keep it out.",
+   "quote": "Enough to weave from it a piece of three fingerbreadths square, either warp or woof, even if it is all warp or all woof.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "least-amount-set-by-the-job",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:4",
+   "account": "The wood a house must have is enough to be set under the lintel; Rabbi Judah says enough for the support at the back of the lintel. The earth is as much as would fill the space between one row of stones and another.",
+   "quote": "Such as would suffice to fill up the space between one row of stones and another.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-finding-read-by-stage": [
+  {
+   "find": "verdict-depends-on-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 1:3",
+   "account": "The four colours combine to release, certify or shut up. Shutting up is for one at the end of the first week, and release for one at the end of the second. Certifying is for one in which white hair or a spreading arose, at either point or after release.",
+   "quote": "\"To shut up\" one who is at the end of the first week; \"To declare free [from uncleanness]\", one who is at the end of the second week.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-depends-on-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:3",
+   "account": "A spot without signs is isolated at the start or after the first week, and is clean after the second. If signs appear while the priest is about to release or isolate him, he certifies. If they vanish while he is about to certify, he isolates him or releases him according to the week.",
+   "quote": "If while the priest was about to isolate him or to pronounce him clean, signs of uncleanness appeared in it, he certifies him as unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-depends-on-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:1",
+   "account": "For houses each path is worked out: faint or gone in week one or two, spread in week one, unchanged then spread, unchanged in both. The steps rise from scraping, to taking out stones and plastering with another week, to pulling the house down if the mark returns. If a new mark appears before the birds have been brought the house is pulled down; after them, it is treated as a first appearance.",
+   "quote": "If it then returned the entire house must be pulled down; If it did not return, the birds must be brought.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-depends-on-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:5",
+   "account": "A garment's mark unchanged after one week is washed and isolated; unchanged after two, burned. If it spread it is burned. If it dimmed in the second week, the piece is torn out and burnt and a patch put on; Rabbi Nehemiah says no patch is needed.",
+   "quote": "[A nega] that remained unchanged during the first week must be washed and isolated. One that remains unchanged during the second week must be burned.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-remnant-start-or-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:6",
+   "account": "After an outbreak over the whole skin, the ends of his limbs reappear at less than a lentil. Rabbi Meir says he is unclean. The sages say a piece of white scurf less than a lentil is a sign of uncleanness in the beginning but not at the end.",
+   "quote": "is a sign of uncleanness in the beginning, but it is not a sign of uncleanness at the end",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-remnant-start-or-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:2",
+   "account": "Quick flesh was in the spot and went, and the spot covered all his skin: he is clean. If quick flesh comes later he is unclean. If white hair comes later, Rabbi Joshua says unclean and the sages clean, though white hair counts at the start.",
+   "quote": "If white hair grew [subsequently]: Rabbi Joshua rules that he is unclean, But the sages rule that he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exempt-spots-exempt-in-every-way": [
+  {
+   "find": "exempt-spots-exempt-in-every-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 6:7-8",
+   "account": "Twenty-four tips of limbs do not become unclean through quick flesh. The inside of eye, ear, nose and mouth, wrinkles, nails, head and beard, and festering boils and burns, are exempt from bright spots, and five effects of this are listed. When a boil scars or a head goes bald, marks can count there and they do hold up whiteness, but they still do not combine or take a spread.",
+   "quote": "And they do not act to prevent a person from being considered to have turned completely white.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "exempt-spots-exempt-in-every-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:5",
+   "account": "Any part that can have a bright spot holds up the effect of a full outbreak, and any part that cannot does not. If all is covered except head, beard or a festering boil, he is clean even if these later change. If half a lentil near them was left uncovered, he is unclean until it covers all his body.",
+   "quote": "any part that cannot be subject to the uncleanness of a bright spot nega does not prevent the effectiveness of the breaking out abroad",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "must-be-complete-before-the-mark": [
+  {
+   "find": "must-be-complete-before-the-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:2",
+   "account": "A house must have stones, wood and earth. If a mark came when these were missing and they were brought in afterwards, it remains clean. So too a garment with no woven part three fingers square, into which such a piece was later woven.",
+   "quote": "a nega appeared in it and afterwards stones, wood and earth were brought into it, it remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "must-be-complete-before-the-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:3-4",
+   "account": "Rabbi Ishmael asks for four stones, Rabbi Akiva eight, each by his view of how the mark must lie on them; Rabbi Eliezer son of Rabbi Shimon wants it on two walls in a corner. Wood and earth have their least amounts too. A house in Jerusalem or outside the land is not susceptible.",
+   "quote": "unless it appears in the size of two split beans, on two stones, on two walls in a corner",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "must-be-complete-before-the-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:8",
+   "account": "Warp and woof contract the uncleanness at once; Rabbi Judah says the warp only once boiled. Flax does once bleached. A coil must have enough to weave a piece three fingers square, and broken threads do not count.",
+   "quote": "Rabbi Judah says: the warp, only after it has been boiled, but the woof immediately.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-much-must-cross-depends-on-the-way": [
+  {
+   "find": "how-much-of-you-is-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:8",
+   "account": "A clean person who puts head and most of his body in an unclean house is unclean, and an unclean man doing so in a clean house defiles it. Three fingers square of a clean cloak put in an unclean house defiles the cloak. An olive-size of an unclean cloak put in a clean house defiles the house.",
+   "quote": "if he put even the size of an olive of an unclean [cloak] into a clean house, the house becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-guard-one-step-looser": [
+  {
+   "find": "same-guard-one-step-looser",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:12",
+   "account": "Rabbi Meir says that what is safe with a tight cover in a corpse's tent is safe with a tight cover in a marked house, and what is safe covered there is safe covered here. Rabbi Yose says what needs a tight cover there needs only a cover here, and what needs a cover there is clean here even uncovered.",
+   "quote": "whatsoever affords protection when covered in the tent of a corpse remains clean even when uncovered in a leprous house",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "reach-in-by-parts": [
+  {
+   "find": "reach-in-by-parts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:9",
+   "account": "He puts in his head and the priest puts blood on his ear, then hand and thumb, then foot and big toe. Rabbi Judah says all three at the same time. If he lacks thumb, toe or right ear he can never be clean; Rabbi Eliezer says it is put on their place, and Rabbi Shimon says that the left side also fulfils it.",
+   "quote": "[He put in] his hand and [the priest] applied [the blood] to the thumb of his hand.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "at-the-floor-or-above-it": [
+  {
+   "find": "at-the-floor-or-above-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 6:2",
+   "account": "A spot is exactly a split bean and the quick flesh within it exactly a lentil. If either grows it is unclean; if either shrinks it is clean.",
+   "quote": "If the quick flesh grew larger it is unclean, and if it grew smaller it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "at-the-floor-or-above-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 6:4",
+   "account": "Both spot and quick flesh are larger than the minimum. Whether they grow or shrink they are unclean, as long as they do not fall below the prescribed least size.",
+   "quote": "provided that they do not decrease to less than the prescribed minimum",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "born-so-or-made-so": [
+  {
+   "find": "born-so-or-made-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:3",
+   "account": "Rabbi Meir says coloured hides and garments are not susceptible to marks, while houses are, coloured or not. Rabbi Judah says hides are like houses. Rabbi Shimon says the naturally coloured are susceptible and the dyed are not.",
+   "quote": "those that are naturally [colored] are susceptible to uncleanness but those that are artificially [dyed] are not susceptible to uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-ruling-but-the-nearest-one": [
+  {
+   "find": "known-ends-then-argue-the-middle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:4",
+   "account": "On the way to Narbata Rabbi Akiva asks Rabban Gamaliel and Rabbi Joshua about signs plucked out while a man is isolated. They have not heard of that case. They have heard that before he comes to the priest he is clean, and after he is certified he stays unclean. Rabbi Akiva then brings proofs that he is clean unless the priest has pronounced him unclean. Their reply is not told.",
+   "quote": "We did not hear anything [about this case], but we have heard that if they were plucked before he came to the priest he is clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-ground-for-all-readings": [
+  {
+   "find": "judge-colour-against-one-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 2:1",
+   "account": "A bright spot looks dull on a German, and a dull one bright on an Ethiopian. Rabbi Ishmael says the children of Israel are of a middle shade, like boxwood. Rabbi Akiva says to bring a paint of middle shade and put it around the mark. Rabbi Judah says colours are judged leniently: the German by his own skin and the Ethiopian by the middle shade. The sages say both are judged as if on the middle shade.",
+   "quote": "let, therefore a paint of an intermediate shade be brought and applied around the outside of the nega, and it will then appear as on skin of intermediate shade",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "light-place-and-posture-of-the-check": [
+  {
+   "find": "set-conditions-for-looking",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 2:2",
+   "account": "Marks are not inspected early, in the evening, in a house or on a cloudy day, because dull then looks bright; nor at noon, because bright then looks dull. Rabbi Meir allows the third, fourth, fifth, seventh, eighth and ninth hours; Rabbi Judah the fourth, fifth, eighth and ninth.",
+   "quote": "nor may they be inspected at noon, because then the bright white appears like dull white",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-conditions-for-looking",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 2:3-4",
+   "account": "In a dark house one may not open windows to inspect a man's mark. A man is inspected in the posture of hoeing or gathering olives, a woman as when arranging dough or nursing, and as when weaving at an upright loom if the mark is in the right armpit. Rabbi Judah adds the posture of spinning flax for the left armpit. The same postures hold for shaving the hair.",
+   "quote": "In a dark house one may not open up windows in order to inspect his nega.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-conditions-for-looking",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:11",
+   "account": "A skin bottle or a shepherd's wallet is inspected in the position in which it is used. A mark may spread from its inner side to its outer side and back.",
+   "quote": "are inspected in the position in which they are used",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "verdict-held-by-its-second-ground": [
+  {
+   "find": "second-ground-holds-the-verdict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:6-7",
+   "account": "A spot has quick flesh, and white hair within it. If the quick flesh goes it is unclean for the white hair, and the reverse. Rabbi Shimon says clean, since the spot did not turn the hair. The same is said of quick flesh with a spreading, and of white hair with a spreading.",
+   "quote": "if the quick flesh disappeared it is unclean on account of the spreading; if the spreading disappeared it is unclean on account of the quick flesh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "second-ground-holds-the-verdict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 5:2",
+   "account": "One was certified for white hair, it went, and other white hair, quick flesh or a spreading appeared. He is in the same position as before. The text runs this for each of the three grounds and for each stage.",
+   "quote": "he is regarded as being in the same position as before",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "second-ground-holds-the-verdict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:5",
+   "account": "The same is said for scalls: certified for yellow hair or for a spreading, the ground went and came back or the other came. He remains as he was.",
+   "quote": "the yellow hair disappeared and other yellow hair appeared",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "doubt-follows-established-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 5:4",
+   "account": "Two men come, one with a spot like a split bean and one like a sela. After a week both have a sela, and no one knows on whom it spread. Each is clean, whether this was one man or two. Rabbi Akiva says that if it is one man he is unclean, and if two, each is clean.",
+   "quote": "Any doubt in negaim in the beginning is regarded as clean before uncleanness has been established, but after uncleanness has been established a doubt is regarded as unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-follows-established-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 5:5",
+   "account": "Two men come, one with a spot like a split bean and one like a sela. At the end of the week each has a sela and a little more, so both are unclean. Even if both go back to a sela both stay unclean, until they are the size of a split bean.",
+   "quote": "And even though both returned to be the size of a sela both are unclean, and remain unclean until they return to the size of a split split bean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-follows-established-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 5:1",
+   "account": "Any doubtful mark is clean except this case and one other, which is not named here. A man was isolated for a spot of a split bean, and at the week's end there is one like a sela. It is in doubt whether it is the same or another in its place. He is unclean.",
+   "quote": "Any doubtful nega is regarded as clean, except this case and one other.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "suspect-lost-in-the-crowd-is-freed-the-proven-holds-all": [
+  {
+   "find": "mixed-up-settled-by-its-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:12",
+   "account": "An isolated garment mixed with others leaves all clean; cut to shreds it is clean and may be used. A garment certified unclean and mixed with others makes all unclean; cut to shreds it stays unclean and no benefit may be had from it.",
+   "quote": "But if a garment that had been certified unclean was mixed up with others, all are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "growth-counts-outward-only": [
+  {
+   "find": "cannot-spread-into-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 6:3",
+   "account": "A split-bean spot holds quick flesh smaller than a lentil. If the spot grows it is unclean, and if it shrinks it is clean. If the quick flesh grows it is unclean. If the quick flesh shrinks Rabbi Meir says unclean and the sages say clean, since a mark cannot spread within itself.",
+   "quote": "But the sages rule that it is clean, since a nega cannot spread within itself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cannot-spread-into-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 6:5-6",
+   "account": "A spot is ringed by quick flesh a lentil wide, and outside that is another spot. The inner is isolated and the outer certified; Rabbi Yose says the flesh is no sign for the outer, since the inner spot is within it. If the ring wears away on its inner side, Rabban Gamaliel says it is a spread of the inner spot and the outer is clean; if on its outer side, the outer is clean and the inner is isolated. Rabbi Akiva says clean in either case. Rabbi Shimon limits this to a ring exactly a lentil wide. He adds that a scurf smaller than a lentil is a sign of spreading for the inner spot and not for the outer.",
+   "quote": "if its destruction was on its inner side it is a sign of spreading of the inner bright spot while the outer one is clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "healthy-sign-outweighs-the-warnings": [
+  {
+   "find": "standing-good-sign-shields",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:3",
+   "account": "Black hair that sprouts protects against yellow hair and spreading however it stands. Hair left over protects too, but not at the side unless it is two hairs away from the standing hair. One yellow and one black hair, or one yellow and one white, give no protection.",
+   "quote": "it affords no protection where it is at the side unless it is distant from the standing hair by the place of two hairs",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "standing-good-sign-shields",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:4",
+   "account": "On yellow hair that came before the scall: it is clean; Rabbi Judah says unclean; Rabbi Eliezer ben Jacob says it neither defiles nor protects. Rabbi Shimon says anything in a scall that is not a sign of uncleanness is a sign of cleanness.",
+   "quote": "anything in a scall that is not a sign of uncleanness is a sign of cleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "standing-good-sign-shields",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:8",
+   "account": "A scall with yellow hair is unclean. If black hair then grows in it he is clean, and stays clean even if the black hair goes. In Rabbi Shimon's name it is said that a scall once pronounced clean can never be unclean again; Rabbi Shimon says this of yellow hair once pronounced clean.",
+   "quote": "any scall that has once been pronounced clean can never again be unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leave-a-gauge-at-the-edge": [
+  {
+   "find": "leave-a-gauge-at-the-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:5",
+   "account": "One who has a scall shaves outside it and leaves two hairs next to it. This is to tell whether it spreads.",
+   "quote": "He shaves outside it and leaves next to it two hairs in order to determine whether it spreads.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-the-larger-part-tie-set-first": [
+  {
+   "find": "mixture-by-majority-tie-strict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:2",
+   "account": "Camel's wool and sheep's wool are hackled together. Mostly camel's: not susceptible. Mostly sheep's: susceptible. Half and half: susceptible. The same law holds for linen and hemp.",
+   "quote": "If it is half and half they are susceptible to negaim.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "mixture-by-majority-tie-strict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:4",
+   "account": "A garment has a coloured warp and white woof, or the reverse. All depends on what is most visible.",
+   "quote": "all depends on what is most visible",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "beside-the-mark-any-size-elsewhere-a-minimum": [
+  {
+   "find": "far-spread-needs-size",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:7",
+   "account": "For garments, a spread close to the mark counts however small. A distant one counts at a split bean, and so does one that reappears.",
+   "quote": "A spreading that is close [to the original nega is effective] however small it may be. One that is distant [is effective only] if it is of the size of a split bean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "far-spread-needs-size",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:7",
+   "account": "For houses, an adjoining spread counts however small and a distant one at a split bean. A mark that returns must be the size of two split beans. When it returns the house is broken down and carried out of the city.",
+   "quote": "And a nega that returns in houses must be no less than the size of two split beans.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "plain-name-means-the-plain-one": [
+  {
+   "find": "plain-name-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:6",
+   "account": "The cedarwood is a cubit long and a quarter of a bed's leg thick, found by halving and halving again. The hyssop may not be ezovyon, blue, Roman or wild hyssop, nor any kind with an accompanying name.",
+   "quote": "nor any kind of hyssop that has an accompanying name",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-at-the-root": [
+  {
+   "find": "root-tells-the-direction",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:4",
+   "account": "Two hairs black at the root and white at the tip leave him clean; white at the root and black at the tip make him unclean. Rabbi Meir says any amount of white is enough; Rabbi Shimon says enough to cut with scissors. One hair split at the tip that looks like two leaves him clean.",
+   "quote": "If it was single at the root but split at the tip, and it looks like two hairs, he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trifle-that-is-not-subtracted": [
+  {
+   "find": "what-takes-no-room-is-not-subtracted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:4",
+   "account": "A bright spot has white hair in it and black hair too, and he is unclean. There is no concern that the place of the black hair made the spot smaller, since it is of no consequence.",
+   "quote": "for we are not concerned that the place of the black hair lessened the space of the bright spot, since the former is of no consequence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The translation has 'white hairs or black hair'; that both are there together is a reader's inference from the reason given.",
+   "checked": "opened"
+  }
+ ],
+ "guard-is-worth-what-he-sees": [
+  {
+   "find": "judge-must-have-sight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 2:3",
+   "account": "A priest who is blind in one eye or whose sight is dim should not inspect marks. The verse about wherever the priest's eyes can see is given as the ground.",
+   "quote": "A priest who is blind in one eye or the light of whose eyes is dim should not inspect negaim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "derived-case-gets-no-more-than-its-source": [
+  {
+   "find": "copy-not-stricter-than-model",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:10",
+   "account": "A man outside stretches his ringed hands into an afflicted house. Rabbi Judah says the rings are unclean at once. The sages say only after the time of eating half a loaf. They argue that when his whole body is unclean the rings have that delay, so when only part of him is in, they should have it too.",
+   "quote": "if when all his body is unclean he does not render that which is on him unclean unless he stayed there long enough to eat half a loaf, when all of his body is not unclean, is it not logical",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "both-agree-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:6",
+   "account": "Quick flesh and spot together make a split bean, with white hair within. The anonymous view calls it unclean even after the quick flesh goes. Rabbi Shimon says clean, since no spot of full size turned the hair. He agrees it is impure if the place of the hair was itself a full split bean.",
+   "quote": "He agrees that if where the white hair was, was the size of a split bean, that it is impure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ask-usage-of-the-nearest-thing": [
+  {
+   "find": "ask-usage-in-nearest-speech",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:1",
+   "account": "Rabbi Akiva says thin yellow hair means short; Rabbi Yohanan ben Nuri says even long. He asks whether people who call a stick or reed thin mean it is short. Rabbi Akiva replies that before learning from the reed one should learn from hair: people say a man's hair is thin and mean it is short. No ruling follows.",
+   "quote": "before we learn from the reed let us learn from hair",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "part-worse-than-the-whole": [
+  {
+   "find": "does-the-roof-carry-what-its-part-carries",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:6",
+   "account": "A house, or a tree, overshadows a marked house. Rabbi Elazar ben Azariah says one who enters the outer of the two stays clean. Rabbi Elazar asks: if one stone of it defiles by entering, should not the house itself?",
+   "quote": "if one stone of it causes uncleanness by entering, should not the house itself cause uncleanness by entering?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "duty-that-destroys-the-evidence": [
+  {
+   "find": "duty-goes-ahead-though-it-removes-the-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:5",
+   "account": "If a man's bright spot was cut off he becomes clean. If he cut it off on purpose he does not at once: Rabbi Eliezer says only after another mark arises in him and he becomes clean of that one, the sages say only after it has spread over his whole body. The line ends with a spot on the tip of the foreskin: he should be circumcised.",
+   "quote": "If it was on the tip of one's foreskin, he should be circumcised.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the one duty overrides the ban is a reader's inference; the text gives only the ruling.",
+   "checked": "opened"
+  }
+ ],
+ "refused-view-comes-back-narrower": [
+  {
+   "find": "restated-to-save-a-lost-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 5:3",
+   "account": "'Deposited hair' is white hair left when its spot vanished and came back. Akaviah ben Mahalalel holds it unclean and the sages clean. Rabbi Akiva agrees it is clean, but says the term means hair left when half the spot went and came back. They tell him that as they rejected Akaviah's ruling, his has no validity either.",
+   "quote": "just as they rejected the ruling of Akaviah so is there no validity in your ruling",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-paired-replace-the-pair": [
+  {
+   "find": "pair-broken-find-a-partner-or-end-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:5",
+   "account": "The birds should be alike in look, size and price and bought together, but are valid if not. If the slaughtered one proves not wild or terefah, a partner is bought for the second. If the blood spills, the bird to be freed is left to die. If the bird to be freed dies, the blood is spilled out.",
+   "quote": "If the blood had been spilled out, the bird that was to be let go must be left to die. If the one that was to be let go died, the blood must be spilled out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harder-way-out-for-removing-the-evidence": [
+  {
+   "find": "way-back-after-tampering",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:5",
+   "account": "A bright spot that was cut off leaves him clean. If he cut it off intentionally, Rabbi Eliezer says he is clean only after another mark arises and he is cleansed from it. The sages say only after it has spread over all his body. If the mark is on the tip of the foreskin, he should be circumcised.",
+   "quote": "If one had a bright spot and it was cut off, he becomes clean; If he cut it off intentionally",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "way-back-after-tampering",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:4",
+   "account": "One who plucked the signs after being certified stays unclean. Rabbi Eliezer says until another mark comes and he is cleansed after it. The sages say until a mark spreads over the whole body or his spot shrinks below a split bean.",
+   "quote": "only after another nega has spread over his whole body or after his bright spot has been reduced to less than the size of a split bean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "new-parts-only-and-no-reshaping": [
+  {
+   "find": "replace-with-new-in-kind-and-number",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:6",
+   "account": "He must not bring stones or earth from one side to the other, nor lime from anywhere. He must not bring one stone for two, nor two for one. He can bring two to replace two, three or four.",
+   "quote": "He must not take stones from the one side and bring them to the other",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "changes-his-class-to-one-with-an-open-way": [
+  {
+   "find": "change-your-standing-to-open-a-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:13",
+   "account": "The sacrifices of two metzoraim were mixed up. After one had been offered, one of the men died. The men of Alexandria asked Rabbi Joshua about this. He told them that the survivor should assign his possessions to another and bring the poor man's sacrifice.",
+   "quote": "let him assign his possessions to another person, and bring the poor man's sacrifice",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That he gives his goods away in order to count as poor is a reader's inference; the text gives only the answer.",
+   "checked": "opened"
+  }
+ ],
+ "alike-but-counted-apart": [
+  {
+   "find": "class-by-cause-and-no-crossing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 9:1-2",
+   "account": "A boil is an injury from wood, stone, peat, the waters of Tiberias, or anything whose heat is not from fire; a burn is from anything whose heat is from fire. They do not combine or spread to each other or to the skin. While festering they are clean; with a scale like garlic peel they are the scar the Torah speaks of; healed, they count as skin.",
+   "quote": "A boil and a burn do not combine, nor do they spread from one to the other, nor do they spread from there to the skin of the flesh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "class-by-cause-and-no-crossing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 10:9-10",
+   "account": "Head and beard do not combine and a spread from one to the other does not count; nor for scalp and forehead baldness. The limits of each are drawn on the body. For the baldness Rabbi Judah says they combine if there is no hair between them.",
+   "quote": "Scalp baldness and forehead baldness cannot be combined, nor is spreading from one to the other effective.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-seen-in-the-least-it-saves": [
+  {
+   "find": "purpose-read-from-the-least-thing-spared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:5",
+   "account": "The house is cleared before the priest enters, so that nothing in it becomes unclean. Rabbi Judah says even bundles of wood and reeds are taken out; Rabbi Shimon says the clearing keeps the owner occupied. Rabbi Meir asks which goods could become unclean: wood, cloth and metal could be immersed. So the Torah spared his earthenware, even his cruse and bucket. He argues up from humble goods to dear ones, from goods to the life of his children, and from a wicked man to a righteous one.",
+   "quote": "If the Torah thus spared a man's humble possessions, how much more so would it spare his cherished possessions!",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "entry-starts-the-clock-and-drops-the-past": [
+  {
+   "find": "purchase-starts-a-fresh-clock",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:1",
+   "account": "Some spots are clean: those one had before the Torah was given, a non-Jew's when he converted, a newborn's, those in a crease later uncovered. Spots on places that were exempt and later ceased to be are clean too. If they had been on skin before those places formed, Rabbi Eliezer ben Jacob says unclean, since the beginning and the end were unclean; the sages say clean.",
+   "quote": "Those that one had before the Torah was given, Those that a non-Jew had when he converted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "purchase-starts-a-fresh-clock",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:1",
+   "account": "Garments of non-Jews do not contract the uncleanness of marks. One who buys garments with marks from them must have them inspected as if the marks had first appeared then.",
+   "quote": "One who buys garments [with signs of negaim] from non-Jews they must be inspected as if the signs had then first appeared.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "purchase-starts-a-fresh-clock",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 12:1",
+   "account": "All houses may contract the uncleanness of marks except those of non-Jews. If one buys such a house, any mark in it is inspected as if it had first appeared then.",
+   "quote": "If one bought houses from non-Jews, any it must be inspected as if they had then first appeared.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "step-that-locks-the-rate": [
+  {
+   "find": "which-step-fixes-the-terms",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:11",
+   "account": "A metzora brought his sacrifice as a poor man and became rich, or the reverse. Rabbi Shimon says all depends on the sin-offering, Rabbi Judah on the guilt-offering. The rich and poor lists are given shortly before.",
+   "quote": "all depends on the sin-offering, the words of Rabbi Shimon. Rabbi Judah says: all depends on the guilt-offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-remnant-at-the-deciding-spot-voids-it": [
+  {
+   "find": "two-hairs-left-undo-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:4",
+   "account": "The nazirite, the metzora and the Levites must shave. If any of them cut the hair but not with a razor, or left even two hairs, the act has no validity.",
+   "quote": "if they left even two remaining hairs, their act is of no validity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "back-before-the-close-same-case-after-it-a-new-one": [
+  {
+   "find": "same-case-or-new-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:7",
+   "account": "If a spot disappeared and was back at the end of the week it is as though it had remained. If it reappeared after release it must be inspected as a new one. A change between bright and dull white counts as no change, within the four colours. If it shrank and then spread, or the reverse, Rabbi Akiva says unclean and the sages clean.",
+   "quote": "If it reappeared after it had been pronounced clean, it must be inspected as a new one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-case-or-new-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 4:8-10",
+   "account": "A spot spreads on one side and disappears on another. For equal halves Rabbi Akiva says treat it as new and the sages say clean. For a little more, or for a full bean of spread with the original gone, Rabbi Akiva says unclean; the sages say clean in the first and new in the second.",
+   "quote": "A bright spot the size of a split bean that spread to the extent of a split bean and a little more, while the original spot disappeared",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-case-or-new-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 7:2",
+   "account": "The colour of a spot that was clean changes, to a lighter or a graver shade. Rabbi Eliezer ben Azariah says clean. Rabbi Eliezer Hisma says clean if the change is lenient and new if stringent. Rabbi Akiva says new in either case.",
+   "quote": "whether the change was to be lenient or to be strict it must be inspected as if it were a new one",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-case-or-new-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 11:4",
+   "account": "A garment's mark changed colour, green to red or red to green. If it spread in the other colour it is unclean, and a change of colour is as if it had not changed. Rabbi Judah says it is inspected as a first appearance.",
+   "quote": "let it be inspected as if it then appeared for the first time",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "suspected-is-guarded-like-guilty-but-leaves-no-bill": [
+  {
+   "find": "held-is-not-condemned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 8:8",
+   "account": "One cleared after isolation is exempt from uncovering his head, rending his clothes, shaving and bringing the birds. One cleared after certification is liable to all of them. Both convey uncleanness by entering.",
+   "quote": "If he becomes clean after he had been certified unclean, he is liable to all these. Both convey uncleanness by entering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "held-is-not-condemned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:4",
+   "account": "A house under isolation conveys uncleanness from its inside. A certified one does so from inside and outside. Both do to one who enters.",
+   "quote": "A house that has been isolated conveys uncleanness from its inside; And one that has been certified unclean, both from its inside and from its outside.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "valid-but-marked-as-not-properly-done": [
+  {
+   "find": "done-but-marked-undone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:10",
+   "account": "The rest of the oil is put on the head of the one being cleansed. Rabbi Akiva says that if he did not put it there he made no atonement. Rabbi Yohanan ben Nuri says these are the remainders of the duty: atonement is made either way, only it is accounted to him as if he did not.",
+   "quote": "these are but the remainders of the mitzvah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-the-case-lacks-the-part-the-step-needs": [
+  {
+   "find": "when-the-place-the-rite-needs-is-missing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 14:9",
+   "account": "The priest puts blood on the metzora's ear, thumb and big toe. If he has no thumb, no big toe or no right ear he can never become clean. Rabbi Eliezer says it is put on the place where they were. Rabbi Shimon says that if it was put on the left side the duty is fulfilled.",
+   "quote": "If he had no thumb on his hand or no big toe on his foot or no right ear he could never become clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-far-and-how-soon-an-entrant-taints": [
+  {
+   "find": "worn-gets-a-short-grace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Negaim 13:11",
+   "account": "A metzora enters a house and all vessels in it, up to the beams, are unclean; Rabbi Shimon says up to four cubits. They are unclean at once. Rabbi Judah says only if he stayed as long as it takes to light a lamp.",
+   "quote": "only if the metzora stayed there as much time as is required for the lighting of a lamp",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Negaim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

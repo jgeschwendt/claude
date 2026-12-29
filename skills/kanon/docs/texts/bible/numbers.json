@@ -1044,6 +1044,7 @@
    "date": "about 6th to 5th century BC",
    "place": "Numbers 27:1-8 and 36:1-10; 9:6-13",
    "account": "Five sisters bring a case the law does not cover. The judge does not guess; he takes it up. They are found right, and the ruling is written as a general law. Later the wider clan shows a harm the new law causes, and it is amended, keeping the first gain and adding one limit.",
+   "take": "When a rule fails a real case, stop that case, rule on it, and write the ruling as a rule the same day. Expect a second visit from those the fix hurts, and amend by adding a limit, not by taking the first ruling back.",
    "quote": "Moses brought their cause before Yahweh.",
    "source": "https://ebible.org/eng-web/NUM27.htm",
    "checked": "opened",
@@ -1092,6 +1093,16 @@
    "quote": "They put him in custody, because it had not been declared what should be done to him.",
    "source": "https://ebible.org/eng-web/NUM15.htm",
    "scholar": "Some hold that the penalty was known and only its manner was not (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "the-shut-out-ask-and-a-way-in-is-made",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 9:6-11",
+   "account": "Men unclean by a dead body cannot keep the Passover. They come before Moses and Aaron that day and ask why they are kept back. Moses has them wait while he hears what Yahweh commands. The answer gives them, and anyone later who is so hindered or far away on a journey, a date in the second month.",
+   "quote": "Why are we kept back, that we may not offer the offering of Yahweh in its appointed season among the children of Israel?",
+   "source": "https://ebible.org/eng-web/NUM09.htm",
    "checked": "opened"
   }
  ],
@@ -1419,18 +1430,6 @@
    "account": "Korah and his company say that all the congregation are holy and ask why Moses and Aaron lift themselves up. Moses asks whether it is a small thing that the sons of Levi were brought near to serve the tabernacle, and whether they seek the priesthood also.",
    "quote": "You take too much on yourself, since all the congregation are holy, everyone of them, and Yahweh is among them!",
    "source": "https://ebible.org/eng-web/NUM16.htm",
-   "checked": "opened"
-  }
- ],
- "the-shut-out-ask-and-a-way-in-is-made": [
-  {
-   "find": "the-shut-out-ask-and-a-way-in-is-made",
-   "work": "Numbers",
-   "date": "about 6th to 5th century BC",
-   "place": "Numbers 9:6-11",
-   "account": "Men unclean by a dead body cannot keep the Passover. They come before Moses and Aaron that day and ask why they are kept back. Moses has them wait while he hears what Yahweh commands. The answer gives them, and anyone later who is so hindered or far away on a journey, a date in the second month.",
-   "quote": "Why are we kept back, that we may not offer the offering of Yahweh in its appointed season among the children of Israel?",
-   "source": "https://ebible.org/eng-web/NUM09.htm",
    "checked": "opened"
   }
  ],
@@ -1993,6 +1992,19 @@
    "account": "The Levites who serve are counted by Moses and Aaron together with the princes of the congregation.",
    "quote": "Moses and Aaron and the princes of the congregation counted the sons of the Kohathites by their families, and by their fathers’ houses,",
    "source": "https://ebible.org/eng-web/NUM04.htm",
+   "checked": "opened"
+  }
+ ],
+ "by-need-and-both-told": [
+  {
+   "find": "tools-shared-by-load",
+   "work": "Numbers",
+   "date": "about 6th to 5th century BC",
+   "place": "Numbers 7:2-9",
+   "account": "The princes give six wagons and twelve oxen. Moses, told to give them out by service, gives two wagons and four oxen to Gershon, four wagons and eight oxen to Merari, and none to Kohath, because they carry the holy things on their shoulders.",
+   "quote": "But to the sons of Kohath he gave none, because the service of the sanctuary belonged to them; they carried it on their shoulders.",
+   "source": "https://ebible.org/eng-web/NUM07.htm",
+   "scholar": "That Merari gets more because boards and sockets weigh more is a reader's inference; the text says only \"according to their service\".",
    "checked": "opened"
   }
  ],
@@ -3066,19 +3078,6 @@
    "account": "Yahweh tells Moses to take Aaron and Eleazar up Mount Hor. They go up in the sight of all the congregation. Moses strips Aaron of his garments and puts them on Eleazar; Aaron dies there, and Moses and Eleazar come down.",
    "quote": "Moses stripped Aaron of his garments, and put them on Eleazar his son. Aaron died there on the top of the mountain",
    "source": "https://ebible.org/eng-web/NUM20.htm",
-   "checked": "opened"
-  }
- ],
- "shares-by-load-not-equal": [
-  {
-   "find": "tools-shared-by-load",
-   "work": "Numbers",
-   "date": "about 6th to 5th century BC",
-   "place": "Numbers 7:2-9",
-   "account": "The princes give six wagons and twelve oxen. Moses, told to give them out by service, gives two wagons and four oxen to Gershon, four wagons and eight oxen to Merari, and none to Kohath, because they carry the holy things on their shoulders.",
-   "quote": "But to the sons of Kohath he gave none, because the service of the sanctuary belonged to them; they carried it on their shoulders.",
-   "source": "https://ebible.org/eng-web/NUM07.htm",
-   "scholar": "That Merari gets more because boards and sockets weigh more is a reader's inference; the text says only \"according to their service\".",
    "checked": "opened"
   }
  ],

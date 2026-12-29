@@ -1,0 +1,802 @@
+{
+ "door-locked-with-no-word": [
+  {
+   "find": "no-courier-comes",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 8-64",
+   "account": "The elders say their hearts presage disaster, for no courier or horseman has reached the city. They go through the leaders who left. Parents and wives count the days and shudder at the lengthening delay.",
+   "quote": "while parents and wives, as they count the days, shudder at the lengthening delay",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "no-courier-comes",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 140-149",
+   "account": "The elders take their places on the palace steps to take deep counsel on how Xerxes is faring. They ask whether the bow or the spear has won. The queen's arrival breaks in before they reach any view.",
+   "quote": "devise some wise and deeply-pondered counsel",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "no-courier-comes",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 245-255",
+   "account": "The queen says the elders' answers about Athens are dire food for thought to the parents of those on the march. The leader says she will soon learn the truth, for a Persian courier is coming with clear tidings, good or bad. The messenger enters and says the whole host is lost.",
+   "quote": "He bears clear tidings of some issue, be it good or bad.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "forecast-from-the-other-side": [
+  {
+   "find": "tip-from-the-greek-side",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Lines 353-383",
+   "account": "A man from the Athenian side tells Xerxes that the Greeks will flee by night in all directions. The king believes it. He orders his ships to guard the straits all night, and says that every captain will lose his head if they escape. Nobody comes out, and at dawn the Greeks attack in good order and win.",
+   "quote": "the Hellenes would not remain in place, but, springing upon the rowing benches of their ships, would seek, some here, some there, to preserve their lives by stealthy flight",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "scholar": "That it is what the king hoped to hear is a reading; the messenger says only that he did not see the trick.",
+   "checked": "opened"
+  }
+ ],
+ "wreck-built-into-the-barrier": [
+  {
+   "find": "wreck-left-as-the-record",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 807-831",
+   "account": "Darius says the Persians robbed images, burnt temples and threw down altars in Greece, and so suffer no less evil than they did. The heaps of dead at Plataea will show, to the third generation, that a mortal should not vaunt himself. He tells the elders to keep Athens and Hellas in memory, and that none should squander what he has through lust for more.",
+   "quote": "a voiceless record for the eyes of men",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-gap-leaves-it-half-known": [
+  {
+   "find": "ruler-asks-for-counsel-late",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 230-248",
+   "account": "Atossa asks where Athens is and whether her son really wanted it. The elders answer line by line: its army once did the Medes great harm, it has silver, it fights close with lances and shields, and its men are called no one's slaves. She asks how they can stand against an invader, and is told they destroyed Darius' great host. She says this is dire food for thought to the parents of those on the way, and the messenger then enters.",
+   "quote": "So well as to have destroyed Darius’ great and courageous host.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "quiet-helper-to-the-punished": [
+  {
+   "find": "soothe-first-then-correct",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 529-531",
+   "account": "Atossa, about to fetch offerings, tells the elders what to do if her son comes before she is back. They are to comfort him and escort him to the palace, so that he does no further harm to himself on top of what has happened. He does not come yet; she returns first.",
+   "quote": "comfort him and escort him to the palace, so that he will not inflict on himself some further ill",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "soothe-first-then-correct",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 829-851",
+   "account": "Darius tells the elders to bring his son by admonitions of reason to give up his rashness. He tells Atossa to fetch fit clothing, since his robes are in shreds, and to soothe him, because he will listen to her voice alone. She goes for the garments and says she will attempt to meet him.",
+   "quote": "Soothe him with words of kindness; for it is to your voice alone, I know, that he will listen.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "soothe-first-then-correct",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 909-1037",
+   "account": "Xerxes enters in tattered robes with a few men. Atossa is not on stage, and he still shows the rags of his robe. The elders greet him with an ill-omened cry of woe and ask him about man after man. They do not admonish him to be prudent as Darius asked; it turns into a shared lament.",
+   "quote": "As a greeting for your return home I will lift up an ill-omened cry of woe",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-hears-disputes-while-he-is-gone": [
+  {
+   "find": "caretakers-named-by-the-absent-king",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 1-15",
+   "account": "The elders open the play by saying who they are: the faithful council, chosen by Xerxes himself for their rank and years to guard his realm. They fear for his return, since the populace murmurs against its young king and no courier has come. Later they advise his mother and receive him home in rags.",
+   "quote": "himself selected, by virtue of our rank and years, to be the guardians of his realm",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-line-marked-seen-told-or-guessed": [
+  {
+   "find": "witness-marks-what-he-leaves-out",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 266-267",
+   "account": "The messenger has said that the host is lost and that he did not expect to see home again. He tells the elders he was present and did not merely hear it from others, so he can say exactly what kind of disaster it was. They cry out, and he goes on to the bodies at Salamis.",
+   "quote": "Since I myself was present and did not merely hear what happened from the report of others",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "witness-marks-what-he-leaves-out",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 425-446",
+   "account": "At the end of the sea battle the messenger says he could not describe the full extent in ten days on end. When the queen laments, he tells her that not even half has been told. A second disaster, he says, outweighs the first twice over, and he then tells of the picked troops.",
+   "quote": "not even half of the disaster has as yet been told",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "witness-marks-what-he-leaves-out",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 508-514",
+   "account": "The messenger ends with the few survivors who came home through Thrace. What he says is true, he tells them, yet much remains untold of the ills launched by Heaven. He then leaves.",
+   "quote": "What I say is true, yet much remains untold of the ills launched by Heaven upon the Persians.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "laments-in-turn-with-answer": [
+  {
+   "find": "lament-led-line-by-line",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 1038-1048",
+   "account": "Xerxes tells the elders to weep over the calamity and depart to their homes. Then he has them cry aloud in response to him and tune their strain to his. They answer line for line and say that they share in his sorrow.",
+   "quote": "Cry out, tuning your strain to mine.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "lament-led-line-by-line",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 1049-1076",
+   "account": "Xerxes calls for each act in turn: wail, beat the breast, tear the beard, tear the robe, pluck the hair, weep. The elders answer each. He tells them to go wailing to their homes, walking with soft steps. The last line is theirs: they will escort him with dismal sounds of woe.",
+   "quote": "I will escort you with dismal sounds of woe.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "kept-promises-vouch-for-the-threat": [
+  {
+   "find": "part-come-true-vouches-for-the-rest",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 798-818",
+   "account": "The elders ask whether the whole army will not come home over the Hellespont. Few out of many, Darius says, if one may trust the oracles in the light of what has just happened, since they are not fulfilled in part only. From this he concludes that the men left in Boeotia will fall. In the play it stays foretold.",
+   "quote": "for they are fulfilled, not just some, while others fail",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rescued-scraps-prove-the-loss": [
+  {
+   "find": "remnant-shown-for-the-whole",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 1016-1026",
+   "account": "The elders ask what of Persia has not been destroyed. Xerxes shows them the remnant of his royal robe and his quiver, the treasury for shafts. They say it is truly a small remnant from an ample store. He says that they have been deprived of defenders.",
+   "quote": "Truly a small remnant from an ample store.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-one-above-to-ask": [
+  {
+   "find": "ruler-who-owes-no-account",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 211-214",
+   "account": "Atossa ends the tale of her dream and of a falcon tearing an eagle by saying what is at stake for her son. If he succeeds he will be admired. If he fails he does not have to answer to the state, and if he returns safely he will rule as before.",
+   "quote": "if he fails, he does not have to answer to the state",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ruler-who-owes-no-account",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 909-1003",
+   "account": "Xerxes comes home in rags with few men and wishes he had died. The elders say the land mourns its youth slaughtered for Xerxes, who has crowded Hades with Persians. They press him for the missing men by name, and he admits he left them at Salamis. Yet they still call him king, and no one speaks of taking his rule.",
+   "quote": "slaughtered for Xerxes, who has crowded Hades with Persian slain",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ruler-who-owes-no-account",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 1038-1076",
+   "account": "In the last scene Xerxes orders each act of the mourning, and the elders do it. One of their answers is that this care, my lord, is theirs. They leave the stage as his escort.",
+   "quote": "This care, my lord, is mine.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "worry-turned-into-a-stated-request": [
+  {
+   "find": "ruler-asks-for-counsel-late",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 159-175",
+   "account": "Atossa leaves the palace because she fears that wealth grown great may overturn the prosperity Darius raised. She says all her hopes of good counsel depend on the elders and asks for their advice. They answer that she need not ask twice. Her son is by then already away with the army.",
+   "quote": "For all my hopes of good counsel depend on you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "they-say-themselves-that-it-got-worse": [
+  {
+   "find": "measured-against-the-line-of-holders",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 852-906",
+   "account": "When the ghost has gone, the elders praise life under Darius: armies that came home unhurt, firm institutions, cities taken without his leaving his hearth. They list the towns and islands he held. Now, they say, they are worsted at sea and bear the change from the hand of a god. Xerxes enters in rags right after.",
+   "quote": "our return from war brought back our men, unworn and unsuffering, to happy homes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-result-set-in-its-series": [
+  {
+   "find": "measured-against-the-line-of-holders",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 759-786",
+   "account": "Darius goes through the rulers of Asia since Medus: his son, Cyrus, the son of Cyrus, Mardus who disgraced the throne and was slain, two more, then himself. He says he brought no disaster so dire on the state. None of those who held this power, he says, did as much harm as his son.",
+   "quote": "all of us who have held this sovereign power cannot be shown to have wrought ruin as great as this",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-mark-followed-through-the-whole-record": [
+  {
+   "find": "one-mark-from-forecast-to-fact",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 197-200",
+   "account": "At the end of Atossa's dream Xerxes lies thrown from his car, with his father beside him in pity. When he sees his father he tears the garments on his body. Nothing has yet been heard of the army.",
+   "quote": "But Xerxes, when he caught sight of him, tore the garments covering his body.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-mark-from-forecast-to-fact",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 465-470",
+   "account": "The messenger tells how Xerxes watched from a headland and saw the picked men killed. He tore his robes, cried aloud and sent his land force off in flight.",
+   "quote": "Tearing his robes and uttering a loud cry",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-mark-from-forecast-to-fact",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 832-851",
+   "account": "Darius tells Atossa that their son's embroidered clothes have been torn to shreds in grief, and that she should bring him others. She says that of all her sorrows this wounds her most, and goes to fetch garments.",
+   "quote": "the embroidered apparel which he was wearing has been torn into tattered shreds",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-mark-from-forecast-to-fact",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 1017-1030",
+   "account": "Xerxes, home in rags, asks the elders whether they see this remnant of his royal robe. They say they do. A little later he says that he rent it himself at the disaster.",
+   "quote": "And I rent my robe at the disastrous event.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "too-many-for-the-narrow-place": [
+  {
+   "find": "too-many-for-the-space",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 412-432",
+   "account": "At first the Persian fleet holds its own. When the mass of its ships is crowded into the narrows, none can help another, and they ram one another with their bronze prows and break their own oars. The Greek ships use the chance and hem them in, and the fleet ends in disorderly flight.",
+   "quote": "When, however, the mass of our ships had been crowded in the narrows, and none could render another aid",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "too-many-for-the-space",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 790-797",
+   "account": "The ghost of Darius tells the elders never to march on Greece again, even with a larger army. The land itself is the Greeks' ally, he says, because it starves a force that is too large. The elders offer select and easily managed troops instead. He answers that not even the host still in Greece will come home safe.",
+   "quote": "It wastes with famine an enemy force which is too large.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "signs-witness-outside-judge-then-the-doer": [
+  {
+   "find": "one-disaster-told-four-times",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 176-1076",
+   "account": "Atossa dreams that her son is thrown from his car and tears his robe. The messenger tells the defeat at Salamis and that Xerxes tore his robes. The ghost of Darius judges the act and says the robes are in shreds. Only near the end does Xerxes himself enter, in tatters, and the elders question him and mourn with him.",
+   "quote": "Alas, wretched am I who have met this cruel doom",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-arm-beaten-sends-the-other-home": [
+  {
+   "find": "one-arm-lost-brings-down-the-other",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 728-732",
+   "account": "Darius asks how those who marched fared. Atossa answers that the disaster to the ships brought ruin to the force on land. He asks whether the whole army perished, and she says yes, and that all Susa groans for it.",
+   "quote": "Disaster to the naval force brought ruin to the force on land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-arm-lost-brings-down-the-other",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 465-511",
+   "account": "Xerxes sees the slaughter off Salamis and at once sends his force on land away in disorderly flight. The messenger, who was with them, tells how they went north short of food and water. Many died of thirst and hunger, and more in the river Strymon when the ice broke. Few came home.",
+   "quote": "There it was that many perished of thirst and hunger, for we were oppressed by both.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-short-question-until-the-answer-is-plain": [
+  {
+   "find": "short-questions-to-the-cause",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 715-738",
+   "account": "Darius asks Atossa whether plague or civil strife struck the state. She says neither; the host was ruined near Athens. He asks which son led it, by land or sea, and how so great an army got across, and hears of the yoked Hellespont. He remarks that some mighty power clouded his son's mind, and asks on. When she says Xerxes is alone with few men, he asks where he met his end, and learns that a proven report has him safe back on the continent. His long judgment follows.",
+   "quote": "Did some stroke of pestilence or factional strife come upon the State?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "crossing-that-holds-only-for-the-early": [
+  {
+   "find": "crossing-safe-only-before-the-sun",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 495-511",
+   "account": "On the retreat a night frost out of season freezes the river Strymon from bank to bank. Men who had held the gods in no esteem now pray to earth and heaven, and the army crosses once its prayers are done. Those who start before the sun is up reach safety. The sun then melts the middle, and the men sink in one after another.",
+   "quote": "each of us who started on his way before the sun god dispersed his beams, found himself in safety",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "told-what-his-win-gives-his-own-people": [
+  {
+   "find": "one-shout-names-the-stake",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 386-411",
+   "account": "The messenger tells what the Persians heard at dawn: a cheer, the echo from the crags, the battle hymn, then the trumpet. At the word of command the Greeks rowed with even stroke and came into view in good order. A loud shout called on them to free land, children, wives, temples and tombs. A Greek ship then made the first charge.",
+   "quote": "Now you are fighting for all you have.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-harness-for-two-who-fight": [
+  {
+   "find": "one-yoke-on-two-unlike",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 176-200",
+   "account": "Atossa tells the elders her dream. Two sisters, one in Persian and one in Dorian dress, are at feud, and Xerxes yokes both to his car to restrain them. One carries the harness proudly; the other tears it apart, drags the car and breaks the yoke. He is thrown, his father stands by with pity, and he tears his clothes at the sight of him.",
+   "quote": "she dragged it violently along with her and snapped the yoke in two",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "all-eyes-on-the-punished-failure": [
+  {
+   "find": "penalty-set-on-the-wrong-failure",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 361-394",
+   "account": "Xerxes warns his captains that if the Greeks find a way to escape by stealth, every one of them will lose his head. He gives the order in full confidence. The crews obey in good order, eat, board and cruise across the strait until morning. The Greeks do not flee but attack.",
+   "quote": "it had been decreed that every captain should lose his head",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sees-everything-and-orders-too-late": [
+  {
+   "find": "leader-who-sees-all-too-late",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 465-471",
+   "account": "The messenger says Xerxes sat on a headland by the sea with a clear view of his entire army. When he saw the slaughter on the island he groaned and tore his robes. At once he gave orders to his land force and sent it off in disorderly flight.",
+   "quote": "for he occupied a seat commanding a clear view of the entire army",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "all-that-fear-held-ends-at-once": [
+  {
+   "find": "fear-gone-tongues-loosed",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 584-597",
+   "account": "After the news the elders sing that the peoples of Asia will not long stay under Persian sway. They will not pay tribute under compulsion or fall to the ground before the king. Men will not curb their tongues, since the yoke is broken. It is the elders' forecast, and the play does not show it come about.",
+   "quote": "No longer will men keep a curb upon their tongues",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-the-one-who-is-not-afraid": [
+  {
+   "find": "awe-stops-the-report",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 694-714",
+   "account": "The elders tell the ghost of Darius that they shrink from looking at him and speaking to him because of their former dread. He asks them to lay it aside and be brief, and they say again that they fear to. He then asks his wife to stop weeping and speak with all frankness. She tells him that the power of Persia is ruined almost utterly.",
+   "quote": "Since dread long ingrained in your mind restrains you",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "safe-as-long-as-its-people-act": [
+  {
+   "find": "wall-is-its-people",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 348-349",
+   "account": "Atossa asks whether the city of Athens is then not yet despoiled. The messenger answers no: while her men still live, her ramparts cannot be taken.",
+   "quote": "while her men still live, her ramparts are impregnable",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wall-is-its-people",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 241-245",
+   "account": "Atossa asks who is master of the Athenian host. The elders say its men are called no man's slaves or vassals. She asks how they can then withstand an invader. Well enough, they say, to have destroyed Darius' great host.",
+   "quote": "Of no man are they called the slaves or vassals.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "first-the-one-they-fear-for": [
+  {
+   "find": "answer-the-question-not-asked",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 290-301",
+   "account": "Atossa, long silent, asks who is not dead and which leaders must be bewailed. She does not name her son. The messenger's first words are that Xerxes himself lives. She says this brings great light into her house, and he then lists dead leaders.",
+   "quote": "Xerxes himself lives and beholds the light.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "scholar": "That she means her son and does not dare to name him is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "warning-believed-and-dated-far-off": [
+  {
+   "find": "warning-filed-as-far-off",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 739-752",
+   "account": "On hearing that the army is lost, Darius says the oracles have come true swiftly and on his own son. He had been confident that the gods would bring them about only after a long time. When a man hastens to his own undoing, he adds, the god takes part with him. He fears for the wealth he amassed.",
+   "quote": "Yet I was confident that, only after long lapse of time, the gods would in some way bring them to accomplishment",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "list-at-the-start-called-again-at-the-end": [
+  {
+   "find": "roll-called-out-and-called-back",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 16-64",
+   "account": "The elders name the marshals who marched, with their peoples, weapons and commands, from Persia, Egypt, Lydia, Mysia and Babylon. They call them the flower of the Persian land. At this point nobody at home knows what has become of them.",
+   "quote": "Such are the warriors, the flower of the Persian land",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "roll-called-out-and-called-back",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 302-330",
+   "account": "The queen has asked which leaders must be bewailed. The messenger names some, many with their command or the place where the body lies or drifts. Artembares, Arsames, Arcteus, Ariomardus and Tharybis were also in the elders' list. He says he announces but few of many losses.",
+   "quote": "Such were the leaders about whom I was making my report.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "roll-called-out-and-called-back",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 955-1003",
+   "account": "The elders ask Xerxes where the men who stood by his side are, and give names in four rounds. He answers the first that he left them fallen from a Tyrian ship at Salamis, the second that they lie gasping on the shore, the third that his heart cries out for them. The elders name still others and marvel that they do not follow his wheeled tent. He says the leaders of the host are gone, and the elders answer: ingloriously.",
+   "quote": "Where is the rest of the multitude of your comrades? Where are those who stood by your side",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "result-then-course-then-what-to-do": [
+  {
+   "find": "outcome-first-then-detail",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 249-298",
+   "account": "The Persian messenger says at once that all the prosperity is shattered at a single stroke and that the whole host is lost. He says it is terrible to be first with such news, yet he must tell it all. The elders wail between his lines. Only when the queen, long silent, asks him to compose himself does he go on to who is dead and how.",
+   "quote": "it is a terrible task to be the first to deliver news of disaster",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "those-who-serve-her-read-it-kindly": [
+  {
+   "find": "reader-who-softens-the-sign",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 215-230",
+   "account": "The elders tell Atossa they wish neither to alarm her unduly nor to raise her hopes too high. They advise prayers to the gods and offerings to Earth and to Darius, and say that by their reading the outcome will be prosperous in all respects. She thanks them for reading it with goodwill toward her son and house, and says she will do the rites.",
+   "quote": "According to our interpretation of these portents, the issue will in all respects prove prosperous to you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "reader-who-softens-the-sign",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 517-528",
+   "account": "After the messenger's report Atossa says the dream had signified misfortune clearly, and that the elders interpreted it all too lightly. She will still make the offerings they advised. She knows they are for what cannot be undone, but hopes something better may come later.",
+   "quote": "And all too lightly did you in turn interpret it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "post-that-is-right-only-if-we-win": [
+  {
+   "find": "reserve-placed-for-a-win",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 441-471",
+   "account": "Xerxes sends his choicest men to a small island off Salamis, a poor anchorage. They are to kill Greeks who flee to it from wrecked ships and to rescue their own comrades. The Greeks win at sea, land the same day, ring the island and kill them all with stones, arrows and blades. The messenger says Xerxes grievously misjudged the issue.",
+   "quote": "Grievously did he misjudge the issue.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "last-holder-called-back-for-one-session": [
+  {
+   "find": "call-up-the-former-holder",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 598-680",
+   "account": "Atossa comes back on foot, without her former pomp, with milk, honey, water, wine, olives and flowers. She pours them while the elders ask Earth and Hermes to send up Darius. If he knows any further remedy, they say, he alone of mortals can tell how to bring it about.",
+   "quote": "if, beyond our prayers, he knows any further remedy for our distress, he alone of mortals can declare how to bring it to accomplishment",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "call-up-the-former-holder",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 681-699",
+   "account": "The ghost rises and says the way out is not easy, since the gods below are readier to seize than to release. He came because he has gained dominion among them. He tells the elders to make haste so that he is not blamed for the length of his stay, and asks what weighs on Persia. He wants a brief tale, told whole.",
+   "quote": "But make haste, so that I may not incur blame regarding the time of my sojourn.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "same-plan-with-better-troops": [
+  {
+   "find": "same-plan-only-smaller",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 787-820",
+   "account": "The elders ask Darius how Persia may best prosper from here. By not marching on Greece, he says, even with greater numbers, since the land starves too large an army. They answer that they will send select and easily managed troops. He tells them that the picked men Xerxes left behind on vain hopes will meet their crowning disaster at Plataea.",
+   "quote": "But we will dispatch a force of select and easily managed troops.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-loss-a-different-cause-from-each": [
+  {
+   "find": "many-causes-for-one-ruin",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 337-363",
+   "account": "The messenger says numbers alone would have given the Persians victory: more than a thousand ships against some three hundred. Some divine power tipped the scale, he says. An evil spirit began the rout, and Xerxes understood neither the Greek's cleverness nor that the gods grudged him success.",
+   "quote": "it was some divine power that tipped the scale of fortune with unequal weight and thus destroyed our host",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "many-causes-for-one-ruin",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 472-477",
+   "account": "Atossa blames a hateful divinity for foiling the Persians. In the next breath she says her son brought the vengeance on himself, trying to exact retribution for the dead of Marathon.",
+   "quote": "It was in an effort to exact retribution for them that my son has drawn upon himself so great a multitude of woes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "many-causes-for-one-ruin",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 532-564",
+   "account": "The elders first say that Zeus destroyed the army. Then they sing that Xerxes led them forth, laid them low and disposed all things imprudently, and ask why Darius was so unscathed in his time. In the next stanza the same words are used of the ships.",
+   "quote": "Xerxes disposed all things imprudently with his sea-going vessels",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "many-causes-for-one-ruin",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 739-758",
+   "account": "Darius says the oracles have come true on his son, and that when a man hastens to his undoing the god takes part too. He speaks of youthful recklessness and a disease of the soul. Atossa answers that evil men taught Xerxes this, taunting him that he played the warrior at home and added nothing to his father's wealth.",
+   "quote": "when man hastens to his own undoing, the god too participates with him",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "many-causes-for-one-ruin",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 909-943",
+   "account": "Xerxes enters saying his doom gave not the faintest sign of its coming, and that Fortune has trampled the Persian race. He also calls himself a source of ruin to his race and fatherland. Then he says again that Fortune has turned against him, and calls for lament.",
+   "quote": "For Fortune has now veered and turned against me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "venture-that-answers-a-taunt": [
+  {
+   "find": "taunted-into-outdoing-the-father",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 753-758",
+   "account": "Atossa tells the ghost of Darius that Xerxes learned this from evil men. They kept saying that Darius won treasure for his children by the spear, while Xerxes played the warrior at home and did not increase his father's wealth. Hearing this many times, she says, he planned the march on Hellas. Darius answers that a calamity without equal has come of it.",
+   "quote": "Hearing such taunts many a time from evil counsellors, he planned this expedition and army against Hellas.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "second-loss-to-win-back-the-first": [
+  {
+   "find": "second-loss-to-repay-the-first",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 472-477",
+   "account": "After the report of the island slaughter Atossa cries that the barbarians whom Marathon destroyed were not enough. Her son tried to exact retribution for them, she says, and has drawn so great a multitude of woes upon himself. She then asks about the ships that escaped.",
+   "quote": "the barbarians whom Marathon destroyed were not enough",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "clever-way-past-a-limit-that-was-not-his": [
+  {
+   "find": "feat-that-is-the-offence",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 65-72",
+   "account": "The elders sing of the army already over the Hellespont on a bridge of boats made fast with cables. They call it a roadway cast as a yoke on the neck of the sea. They go on to say that no man can withstand this host, and then ask what mortal can escape the guile of god. They do not blame the bridge.",
+   "quote": "thereby casting a tightly constructed roadway as a yoke upon the neck of the sea",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "feat-that-is-the-offence",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 721-751",
+   "account": "Darius asks how so great an army crossed, and is astonished that the strait was closed. Some mighty power, he says, took away his son's clear thought. He says Xerxes hoped to hold the sacred stream in shackles like a slave, and in his folly thought to master all the gods, even Poseidon. He calls it a disease of the soul.",
+   "quote": "Must this not have been a disease of the soul that possessed my son?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "safeguard-done-after-the-loss-for-what-may-come": [
+  {
+   "find": "rite-kept-for-what-can-still-change",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 521-528",
+   "account": "Before the news the elders had advised Atossa to pray and make offerings to Earth and the dead. After the news she says she will still do both. She knows it is for what cannot be undone, and hopes something better may come in the future. She comes back with the offerings, and they serve to call up Darius.",
+   "quote": "I know indeed that it is for what cannot be undone, yet I do this in the hope that something more auspicious may come to pass in the future.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "told-by-the-last-holder-forgotten-by-the-next": [
+  {
+   "find": "warning-filed-as-far-off",
+   "work": "Persians",
+   "author": "Aeschylus",
+   "date": "472 BC",
+   "place": "Persians 780-786",
+   "account": "Darius says he made many campaigns but never brought such a disaster on the state. Xerxes is young, thinks as the young do, and does not remember his injunctions. He tells the elders of his own age to be sure that none who held this power did harm as great as this.",
+   "quote": "has the mind of youth and does not remember my injunctions",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg002/tlg0085.tlg002.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

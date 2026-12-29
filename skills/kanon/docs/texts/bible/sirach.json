@@ -2167,18 +2167,6 @@
    "checked": "opened"
   }
  ],
- "asks-advice-of-what-he-made": [
-  {
-   "find": "a-dream-shows-you-your-own-face",
-   "work": "Sirach",
-   "author": "Ben Sira",
-   "place": "Sirach 34:1-8",
-   "account": "Dreams give wings to fools, the teacher says; to mind them is to grasp at a shadow. The vision of a dream is a reflection, a face near a face. From what is false, what can be true? Unless they are sent by the Most High, do not give your heart to them, for they have led many astray. The law, he adds, is fulfilled without lying.",
-   "quote": "The vision of dreams is a reflection, the likeness of a face near a face.",
-   "source": "https://ebible.org/eng-web/SIR34.htm",
-   "checked": "opened"
-  }
- ],
  "judge-measured-by-the-weak": [
   {
    "find": "no-lion-at-home",
@@ -2662,6 +2650,18 @@
    "account": "Terror and violence waste riches away, and the house of an arrogant man is laid waste. Later the speaker says that one who builds his house with other men's money is like one who gathers stones for his own tomb.",
    "quote": "He who builds his house with other men’s money is like one who gathers stones for his own tomb.",
    "source": "https://ebible.org/eng-web/SIR21.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-better-than-where-it-came-from": [
+  {
+   "find": "a-dream-shows-you-your-own-face",
+   "work": "Sirach",
+   "author": "Ben Sira",
+   "place": "Sirach 34:1-8",
+   "account": "Dreams give wings to fools, the teacher says; to mind them is to grasp at a shadow. The vision of a dream is a reflection, a face near a face. From what is false, what can be true? Unless they are sent by the Most High, do not give your heart to them, for they have led many astray. The law, he adds, is fulfilled without lying.",
+   "quote": "The vision of dreams is a reflection, the likeness of a face near a face.",
+   "source": "https://ebible.org/eng-web/SIR34.htm",
    "checked": "opened"
   }
  ],

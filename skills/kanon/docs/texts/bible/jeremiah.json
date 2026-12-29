@@ -3240,18 +3240,6 @@
    "checked": "opened"
   }
  ],
- "report-not-rounded-off-with-hope": [
-  {
-   "find": "turn-to-praise-then-back-to-curse",
-   "work": "Jeremiah",
-   "place": "Jeremiah 20:7-18",
-   "account": "Jeremiah accuses Yahweh of persuading him, says that Yahweh is with him as a mighty one, and calls for song because the needy are delivered. The next line curses the day he was born and the man who brought the news. He ends by asking why he came out of the womb.",
-   "quote": "Sing to Yahweh! Praise Yahweh, for he has delivered the soul of the needy from the hand of evildoers. Cursed is the day in which I was born.",
-   "source": "https://ebible.org/eng-web/JER20.htm",
-   "scholar": "That a lament commonly ends at praise is from memory, not checked; whether the two parts were first one is debated (from memory).",
-   "checked": "opened"
-  }
- ],
  "two-contrary-words-left-unjoined": [
   {
    "find": "two-wishes-that-cannot-both-be-had",
@@ -3472,6 +3460,18 @@
    "source": "https://ebible.org/eng-web/JER23.htm",
    "checked": "opened",
    "simile": true
+  }
+ ],
+ "complaint-kept-with-no-comfort-added": [
+  {
+   "find": "turn-to-praise-then-back-to-curse",
+   "work": "Jeremiah",
+   "place": "Jeremiah 20:7-18",
+   "account": "Jeremiah accuses Yahweh of persuading him, says that Yahweh is with him as a mighty one, and calls for song because the needy are delivered. The next line curses the day he was born and the man who brought the news. He ends by asking why he came out of the womb.",
+   "quote": "Sing to Yahweh! Praise Yahweh, for he has delivered the soul of the needy from the hand of evildoers. Cursed is the day in which I was born.",
+   "source": "https://ebible.org/eng-web/JER20.htm",
+   "scholar": "That a lament commonly ends at praise is from memory, not checked; whether the two parts were first one is debated (from memory).",
+   "checked": "opened"
   }
  ],
  "warnings-read-out-before-the-sentence": [

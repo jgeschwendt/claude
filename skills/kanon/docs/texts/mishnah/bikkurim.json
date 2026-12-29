@@ -1,0 +1,371 @@
+{
+ "prompt-everyone-alike": [
+  {
+   "find": "prompt-everyone-alike",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:7",
+   "account": "Each person bringing first fruits must recite a set text. At first those who knew it recited alone and those who did not were prompted. The second group stopped coming. So the rule became: prompt everyone, able or not.",
+   "quote": "they decreed that they should read the words to both those who could and those who could not",
+   "source": "https://www.sefaria.org/Mishnah_Bikkurim.3.7",
+   "checked": "opened"
+  }
+ ],
+ "false-ones-stay-listed-with-a-verdict": [
+  {
+   "find": "refused-at-the-door",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:3",
+   "account": "The rule says bikkurim are not brought before Shavuot. The same case is then told as its ground: the people of Mt. Zevoim brought theirs early and were not accepted, for the verse ties the first-fruits to the harvest festival.",
+   "quote": "The people from Mt. Zevoim brought bikkurim prior to Atzeret (Shavuot), but they did not accept from them,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sold-carried-as-money-bought-again": [
+  {
+   "find": "fresh-from-near-dried-from-far",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:3",
+   "account": "On the way up to Jerusalem those who live near bring fresh figs and grapes. Those who live far away bring dried figs and raisins. Both go in the same procession.",
+   "quote": "Those who lived near [Jerusalem] would bring fresh figs and grapes, while those who lived far away would bring dried figs and raisins.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "standing-request-that-daily-cases-point-to": [
+  {
+   "find": "said-once-for-all-kinds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:9",
+   "account": "A man brought bikkurim of one kind and recited. He then brings another kind. He does not recite a second time.",
+   "quote": "If he brought [bikkurim] of one kind and made the recital and then brought of another kind, he does not make a [second] recital.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "short-rule-then-how-so": [
+  {
+   "find": "short-rule-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:8-11",
+   "account": "The koy is said to be in some ways like a wild animal, in some like a tame one, in some like both and in some like neither. Three questions then follow, how is it like this one, how like that one, how like neither, each with its list of laws.",
+   "quote": "And how is [the koy] similar to a behemah (a domesticated beast)?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-questions-four-boxes": [
+  {
+   "find": "two-duties-crossed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:1-5",
+   "account": "Terumah, second tithe and bikkurim are compared by which laws they share. First come laws on terumah and bikkurim but not tithe, then tithe and bikkurim but not terumah, then terumah and tithe but not bikkurim, then bikkurim alone. Last, the terumah of tithe is shown to be like bikkurim in two ways and like terumah in two others. Rabbi Shimon dissents on several lines of the second list.",
+   "quote": "These [laws] apply only to terumah and bikkurim, but not to tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-portion-must-leave-a-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:4",
+   "account": "Among the laws that apply to bikkurim and not to terumah or second tithe is the opposite one: a man may make his entire field bikkurim. They can also be acquired while still attached to the soil.",
+   "quote": "And a man may make his entire field bikkurim; He is responsible for them;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "decide-it-rule-by-rule-not-by-kind": [
+  {
+   "find": "the-one-between-kinds-in-four-columns",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:8-11",
+   "account": "The koy is in some ways like a wild animal, in some like a tame one, in some like both and in some like neither. Its blood must be covered as a wild animal's is; its fat is forbidden as a tame one's is. It may be yoked with neither. In all other ways, such as needing slaughter, it is like both.",
+   "quote": "in some ways it is like both a behemah and a hayyah, and in some ways it is like neither a behemah nor a hayyah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-one-between-kinds-in-four-columns",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 4:1-5",
+   "account": "The hermaphrodite is set out the same way. He dresses and marries like men; he is barred from witness and from sharing with the sons like women; striking or killing him is judged as for either; he cannot be evaluated or sold as a slave, unlike both. Rabbi Yose says he is a unique creature and the sages could not decide about him, but a tumtum is sometimes a man and sometimes a woman.",
+   "quote": "the hermaphrodite is a unique creature, and the sages could not decide about him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-one-between-kinds-in-four-columns",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:7",
+   "account": "Human blood is placed between two others. It is like the blood of beasts in that it makes seeds able to take impurity. It is like the blood of a creeping thing in that one is not liable for eating it.",
+   "quote": "The blood of those who walk on two [legs] is like the blood of beasts in that it renders seeds susceptible [to impurity].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-one-between-kinds-in-four-columns",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:6",
+   "account": "The etrog is like a tree in three laws: orlah, fourth year and seventh year. In one it is like a vegetable: its tithe goes by when it is harvested. These are the words of Rabban Gamaliel; Rabbi Eliezer says it is like a tree in all ways.",
+   "quote": "And it is similar to a vegetable in one thing: that its tithing goes according to the time it is harvested, the words of Rabban Gamaliel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "core-supplement-and-ornament": [
+  {
+   "find": "the-core-the-addition-the-ornament",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:9-11",
+   "account": "Rabbi Shimon ben Nanas lets bikkurim be decorated with produce outside the seven species; Rabbi Akiva allows only the seven. Rabbi Shimon names three elements. Additions must be of a like kind, are eaten only in purity and are free of demai; ornaments may be of a different kind and are subject to demai. Additions count as bikkurim only when they come from the land.",
+   "quote": "there are three elements in bikkurim: the bikkurim, the additions to the bikkurim, and the ornamentations of the bikkurim.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "three-trees-are-a-piece-of-land": [
+  {
+   "find": "enough-of-them-carry-the-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:6",
+   "account": "One who buys two trees on his fellow's property brings bikkurim but does not recite. Rabbi Meir says he brings and recites.",
+   "quote": "One who buys two trees [that had grown] in property belonging to his fellow brings bikkurim but does not recite the declaration.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "enough-of-them-carry-the-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:11",
+   "account": "One who bought three trees in another's field brings and recites; Rabbi Meir says even two are enough. One who bought one tree with its land brings and recites. Rabbi Judah says that even sharecroppers and leasers do.",
+   "quote": "One who bought three trees in another’s field, he brings [bikkurim] and recites. Rabbi Meir says: even [if he bought] only two.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That three trees carry the ground with them is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "full-credit-until-one-date-plain-receipt-until-another": [
+  {
+   "find": "full-season-then-reduced-season",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:6",
+   "account": "From Atzeret until the Festival of Sukkot a man brings bikkurim and recites. From the Festival until Hannukah he brings but does not recite. Rabbi Judah ben Batera says he brings and recites then too.",
+   "quote": "From the Festival (of Sukkot) and until Hannukah he brings, but does not recite.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tagged-where-it-grows": [
+  {
+   "find": "tie-a-reed-at-first-sight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:1",
+   "account": "A man goes down into his field and sees a fig, a grape cluster or a pomegranate that has ripened. He ties a reed-rope round it and says: let these be bikkurim. Rabbi Shimon says he must designate them again after they are plucked.",
+   "quote": "he ties a reed-rope around it and says: “Let these be bikkurim.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gathered-the-night-before-then-one-call": [
+  {
+   "find": "gather-in-one-town-then-go-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:2",
+   "account": "All the cities of the maamad gather in the city of the maamad and sleep in the open street without entering any house. Early in the morning the officer says: let us arise and go up to Zion.",
+   "quote": "they would spend the night in the open street and they would not entering any of the houses.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "anyone-in-the-class-or-only-the-trusted": [
+  {
+   "find": "to-any-or-only-to-the-trusted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:12",
+   "account": "Bikkurim are the priest's property: he may buy slaves and land with them, and a creditor may take them. Rabbi Judah says they may be given only to a priest who is an associate, and as a favour. The sages say they go to the men of the mishmar, who divide them as they do other consecrated things.",
+   "quote": "they are given to the men of the mishmar, and they divide them among themselves as [they do] with all other consecrated objects.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-the-act-but-may-not-say-the-words": [
+  {
+   "find": "do-the-act-omit-the-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:4",
+   "account": "The convert brings bikkurim but does not recite, since he cannot say that the Lord swore to our fathers. If his mother was an Israelite, he brings and recites. In prayer too he changes the words: alone he says the God of the fathers of Israel, in the synagogue the God of your fathers.",
+   "quote": "since he cannot say: “Which the Lord has sworn to our fathers, to give to us” (Deuteronomy 26:3).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-the-act-omit-the-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:5",
+   "account": "A guardian, an agent, a slave, a woman, one of doubtful sex and a hermaphrodite bring the first-fruits but do not recite. The reason given is that they cannot say the words: which you, O Lord, have given to me.",
+   "quote": "bring the bikkurim, but do not recite, since they cannot say: “Which you, O Lord, have given to me” (Deuteronomy 26:10).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-the-act-omit-the-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:6-8",
+   "account": "The words also fall away when things change. If the well dried up, the tree was cut down or the field was sold, he brings but does not recite; Rabbi Judah says that with the dry well or felled tree he still recites. If his bikkurim were robbed, lost or made unclean, he brings others in their place without reciting.",
+   "quote": "If the well dried up, or the tree was cut down, he brings but does not recite. Rabbi Judah says: he brings and recites.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "last-stretch-carried-by-the-giver-whatever-his-rank": [
+  {
+   "find": "even-the-king-carries-his-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:4",
+   "account": "The flute plays until they reach the Temple Mount. There even King Agrippas takes the basket on his shoulder and walks as far as the Temple Court, where the Levites sing.",
+   "quote": "When they reached the Temple Mount even King Agrippas would take the basket and place it on his shoulder and walk as far as the Temple Court.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-aside-is-not-yet-handed-over": [
+  {
+   "find": "answerable-until-it-reaches-the-gate",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:8",
+   "account": "Bikkurim set aside and then robbed, rotted, stolen, lost or made unclean must be replaced, and the man does not recite over the new ones. If they become unclean in the Temple court, he scatters them and does not recite.",
+   "quote": "If one set aside his bikkurim and they were robbed, or rotted, were stolen or lost, or became unclean, he must bring others in their place,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "answerable-until-it-reaches-the-gate",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:9",
+   "account": "It is asked from where we know that one is responsible until he brings them to the Temple Mount. The answer is a verse that ties the first-fruits to being brought into the house of the Lord.",
+   "quote": "this teaches that he is responsible until he brings them to the Temple Mount.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "word-ahead-and-greeters-to-match": [
+  {
+   "find": "word-ahead-and-greeters-by-rank",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:3",
+   "account": "An ox with gilded horns and a flute go before the pilgrims. Close to Jerusalem they send messengers ahead and adorn their bikkurim. Governors, chiefs and treasurers go out according to the rank of the entrants, and the skilled artisans stand and greet them as brothers. Those who live near bring fresh fruit and those far away dried.",
+   "quote": "according to the rank of the entrants they would go forth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-hold-it-between-two-halves-of-the-words": [
+  {
+   "find": "both-hands-under-the-basket",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:6",
+   "account": "The first view has him recite the passage to its end with the basket still on his shoulder. Rabbi Judah says only as far as the words about the fugitive Aramean. There he takes it down and holds it by its edges, and the priest puts his hand beneath and waves it. He then recites the rest, sets the basket by the altar, bows and departs.",
+   "quote": "he takes the basket off his shoulder and holds it by its edges, and the priest places his hand beneath it and waves it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "content-fixed-wrapping-free": [
+  {
+   "find": "rich-and-poor-in-their-own-baskets",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 3:8",
+   "account": "The rich bring their bikkurim in baskets overlaid with silver or gold. The poor use wicker baskets of peeled willow. Baskets and bikkurim alike are given to the priest.",
+   "quote": "while the poor used wicker-baskets of peeled willow-branches, and the baskets and the bikkurim were given to the priest.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dues-already-met-pass-with-the-source": [
+  {
+   "find": "the-crop-has-already-given",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:7",
+   "account": "A man sets aside his bikkurim and then sells the field. He brings them but does not recite. The buyer does not bring of the same species, but of another species he brings and recites. Rabbi Judah says he may also bring of the same kind and recite.",
+   "quote": "The second one [who bought the field] does not bring [bikkurim] of the same species, but of another species he brings and recites.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "yours-only-if-all-of-it-grew-on-your-ground": [
+  {
+   "find": "all-of-its-growth-on-your-land",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 1:1-2",
+   "account": "A man who plants on his own land but roots a shoot in another's or in public land does not bring bikkurim, nor does the reverse. If both ends are his but a road runs between, the first view says he does not bring and Rabbi Judah says he does. The reason: the first-fruits of your land, until all their growth is on your land. Sharecroppers and robbers are shut out by the same verse.",
+   "quote": "“The first-fruits of your land” (Exodus 23:19) until all of their growth is on your land.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "holder-keeps-until-the-taker-proves": [
+  {
+   "find": "he-who-takes-must-prove",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:10",
+   "account": "The first ruling makes the koy, a doubtful animal, subject to the priest's share of shoulder, cheeks and maw. Rabbi Eliezer exempts it, because the burden of proof is upon the one who extracts from his neighbour.",
+   "quote": "Rabbi Eliezer exempts it because the burden of proof is upon the one who extracts from his neighbor.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-binds-the-caution-not-the-final-act": [
+  {
+   "find": "in-doubt-the-duty-holds-the-penalty-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:9-10",
+   "account": "The koy is an animal in some ways wild and in some ways tame. Its fat is prohibited like that of a tame beast, but one who eats it is not liable for karet. The fat is impure like that of a wild one, but the impurity is only of doubtful status.",
+   "quote": "Its fat (helev) is prohibited like the fat of a behemah, but one [who eats it] is not liable for karet.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "odd-item-falls-out-of-a-list-by-kinds": [
+  {
+   "find": "words-in-a-vow-or-deed-read-by-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bikkurim 2:11",
+   "account": "A man deeds his son his tame animals and his wild animals. He has not thereby given him the koy, which is neither.",
+   "quote": "One who deeds his son his behemah and his hayyah he has not [thereby] given him the koy.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bikkurim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

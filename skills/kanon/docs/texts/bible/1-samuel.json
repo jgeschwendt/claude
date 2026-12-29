@@ -390,6 +390,18 @@
    "checked": "opened"
   }
  ],
+ "test-that-names-no-end": [
+  {
+   "find": "prize-set-as-trap",
+   "work": "1 Samuel",
+   "date": "about 7th to 6th century BC",
+   "place": "1 Samuel 18:17-29",
+   "account": "Saul offers Merab, wishing the Philistines to do the killing, then gives her to another. He offers Michal for a hundred Philistine foreskins, thinking David will fall. David brings two hundred before the deadline; Saul gives him Michal and is still more afraid.",
+   "quote": "Don’t let my hand be on him, but let the hand of the Philistines be on him.",
+   "source": "https://ebible.org/eng-web/1SA18.htm",
+   "checked": "opened"
+  }
+ ],
  "guard-carries-the-message": [
   {
    "find": "message-in-an-errand",
@@ -927,18 +939,6 @@
    "quote": "She said, “An old man comes up. He is covered with a robe.” Saul perceived that it was Samuel",
    "source": "https://ebible.org/eng-web/1SA28.htm",
    "scholar": "In 28:12 the text says the woman saw Samuel; that Saul himself sees nothing is inferred from his questions.",
-   "checked": "opened"
-  }
- ],
- "tasks-meant-to-ruin-prove-him": [
-  {
-   "find": "prize-set-as-trap",
-   "work": "1 Samuel",
-   "date": "about 7th to 6th century BC",
-   "place": "1 Samuel 18:17-29",
-   "account": "Saul offers Merab, wishing the Philistines to do the killing, then gives her to another. He offers Michal for a hundred Philistine foreskins, thinking David will fall. David brings two hundred before the deadline; Saul gives him Michal and is still more afraid.",
-   "quote": "Don’t let my hand be on him, but let the hand of the Philistines be on him.",
-   "source": "https://ebible.org/eng-web/1SA18.htm",
    "checked": "opened"
   }
  ],

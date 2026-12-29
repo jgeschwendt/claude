@@ -1,0 +1,937 @@
+{
+ "table-of-counts": [
+  {
+   "find": "two-kinds-that-are-four",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:1",
+   "account": "The tractate opens with four fields: oaths, discovering that one was unclean, carrying on the Sabbath, and the symptoms of negas. Each is said to be of two kinds, subdivided into four.",
+   "quote": "Oaths are of two kinds, subdivided into four",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-kinds-that-are-four",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 2:1",
+   "account": "The chapter repeats the head about uncleanness and unfolds it. A man who knew he was impure may forget the impurity, forget that the food was holy, or forget both; then the same is laid out for entering the Temple.",
+   "quote": "The laws concerning the discovery of having contracted uncleanness are of two kinds, subdivided into four",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-kinds-that-are-four",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:1",
+   "account": "The chapter repeats the head about oaths and unfolds it: \"I shall eat\" and \"I shall not eat\", \"I have eaten\" and \"I have not eaten\". Two concern what is to come and two concern what is past.",
+   "quote": "Oaths are two, subdivided into four.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "jubilee-reset": [
+  {
+   "find": "duty-to-swear-expires",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:8",
+   "account": "After the rules on partners, tenants and others who can be made to swear without a definite claim, one line adds that the seventh year cancels the oath.",
+   "quote": "And the seventh year cancels the oath.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "everyone-knew-and-no-one-told-him": [
+  {
+   "find": "a-call-to-the-room-binds-no-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:10",
+   "account": "A man stands in the synagogue and says, \"I adjure you that if you know any testimony for me you should come\". They are exempt unless he directs himself to them.",
+   "quote": "they are exempt unless he directs himself to them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-call-to-the-room-binds-no-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:9",
+   "account": "A man adjures others that when they come to know any testimony for him, they should come and bear it. They are exempt, because the oath preceded the testimony.",
+   "quote": "they are exempt, because the oath preceded the testimony.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mice-ate-iron-so-a-hawk-took-the-boy": [
+  {
+   "find": "your-warrant-serves-me-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:5",
+   "account": "Rabbi Ishmael holds a man liable only for an oath about the future, from the verse \"to do bad or to do good\". Rabbi Akiva asks how, then, he knows cases with no good or evil in them. He says from the amplification of the verse. Akiva answers that if the verse amplifies for that, it amplifies for this also.",
+   "quote": "If the verse amplifies for that, it amplifies for this also.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "strict-form-broken-only-where-it-differs": [
+  {
+   "find": "same-questions-for-each-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:10",
+   "account": "The oath of utterance applies to men and women, relatives and others, those fit to testify and those not, before the court or not, with a man's own mouth. Wilful breach brings lashes and unwitting breach a sliding-scale sacrifice.",
+   "quote": "The oath of utterance applies to men and women, to relatives and non-relatives, to those qualified [to bear witness] and those not qualified",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-questions-for-each-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:1",
+   "account": "The oath of testimony applies to men and not women, non-relatives and not relatives, and only to those eligible to bear witness. The answers to the same questions are now nearly all restricted, and the place of the denial is in dispute between Rabbi Meir and the Sages.",
+   "quote": "The oath of testimony applies to men and not to women, to non-relatives and not to relatives",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-questions-for-each-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:1",
+   "account": "The oath of deposit has the wide answers: men and women, relatives and others, fit and unfit, before the court or not. He is liable for intentional breach, and for unintentional breach joined with an intentional denial of the deposit, but not for unintentional breach alone. For the intentional breach he brings a guilt offering of two shekels of silver.",
+   "quote": "The oath of deposit applies to men and women, to non-relatives and relatives",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keeper-owes-by-how-he-holds-it": [
+  {
+   "find": "four-keepers-by-benefit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 8:1",
+   "account": "An unpaid guardian may swear in every case. A borrower must make restitution in every case. A paid guardian or a hirer may swear if the beast was injured, captured or dead, but must pay if it was lost or stolen.",
+   "quote": "There are four kinds of guardians: an unpaid guardian, a borrower, a paid guardian and a hirer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "last-item-catches-the-rest": [
+  {
+   "find": "one-remedy-for-all-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:6",
+   "account": "Intentional impurity in the temple or with holy food is atoned for by the inner goat with the Day of Atonement. For all other transgressions, light and grave, intentional and not, known and unknown, positive and negative, those with kareth and those with death by the court, the scapegoat atones.",
+   "quote": "for all these the scapegoat [sent out on the Day of Atonement] brings atonement.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "cases-first-then-the-principle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:5",
+   "account": "Six denials on oath are gone through, some liable and some exempt: a theft, a killing by an ox, an injury, a slave's tooth. The principle comes last: whenever he pays on his own admission he is liable, and when not, exempt.",
+   "quote": "This is the principle: whenever he pays on his own admission, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cases-first-then-the-principle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 8:6",
+   "account": "After every kind of keeper has been matched with every kind of false answer, two principles close the chapter. The first lists the moves between liability and exemption. The second says it shorter: more lenient for himself, liable; more stringent, exempt.",
+   "quote": "This is the principle: he who takes an oath to make it more lenient for himself, is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whole-list-first-then-each-line-opened": [
+  {
+   "find": "list-then-open-each-head",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:1",
+   "account": "Five who swear and receive are listed: the hired laborer, the robbed, the wounded, he whose opponent is suspected, and the shopkeeper with his account book. The first is then taken up by name and shown in a short exchange.",
+   "quote": "“The hired laborer” How so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "list-then-open-each-head",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:5",
+   "account": "The last of the five is quoted from the list and opened. It begins by saying what the head does not mean, and then gives the case that it does.",
+   "quote": "“And the shopkeeper with his account book,” How so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-correction-for-both-classes-or-two": [
+  {
+   "find": "same-remedy-two-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:7",
+   "account": "The scapegoat atones for Israelites, priests and the anointed high priest alike; the only difference is that the bullock atones for the priests in matters of temple impurity. Rabbi Shimon pairs them: as the inner goat's blood and the scapegoat confession serve Israelites, so the bullock's blood and the confession over it serve priests.",
+   "quote": "What [then] is the difference between Israelites, priests, and the anointed high priest?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-to-refuse-broke-the-pair": [
+  {
+   "find": "the-one-who-broke-the-pair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:4",
+   "account": "If both witnesses denied together, both are liable. If one after another, the first is liable and the second exempt; if one denied and the other admitted, the denier is liable. With two sets that denied in turn, both are liable, because the testimony could be upheld by either.",
+   "quote": "If one after another, the first is liable, and the second exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the second man's word could no longer help once the first had denied is a reader's inference; the text gives a reason only for the two pairs.",
+   "checked": "opened"
+  }
+ ],
+ "no-receipt-so-the-one-who-ordered-pays-both": [
+  {
+   "find": "both-swear-both-are-paid",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:5",
+   "account": "It is not that a shopkeeper merely says his book shows a debt. The customer told him to give wheat to his son or change to his laborer; the shopkeeper says he gave it, they say they did not receive it. He swears and receives, and they swear and receive. Ben Nanas asks how both can be permitted to come to a vain oath; let each take without one.",
+   "quote": "How can both be permitted to come to a vain oath?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "zone-widened-only-by-all-and-in-public": [
+  {
+   "find": "extending-the-holy-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 2:2",
+   "account": "Additions to the city or the Temple courts are made only by king, prophet, Urim and Thummim and the Sanhedrin of seventy-one, with two loaves of thanksgiving and song. The court walks in procession, the loaves are carried after them, and all Israel follows; the inner loaf is eaten and the outer burnt. Whoever enters impure an addition made without all these is not liable.",
+   "quote": "as to any addition that was made without all these he who enters it [while impure] is not liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-promise-to-do-what-you-must": [
+  {
+   "find": "no-second-lock-on-a-standing-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:6",
+   "account": "One who swore to annul a commandment and did not, or to fulfil one and did not, is exempt. Rabbi Judah ben Bathyra would make the second liable, since he was already adjured from Sinai. They answer that optional matters are bound in both directions, and commandments are not.",
+   "quote": "[If he swore] to fulfill [a commandment], and did not fulfill it, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "manager-accounts-without-a-charge": [
+  {
+   "find": "stewards-swear-without-a-charge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:8",
+   "account": "These swear though there is no definite claim: partners, tenants, guardians, the wife who manages the house, and the son of the house. \"What do you claim of me?\" \"I want you to swear to me\", and he must. Once partners or tenants have divided, no oath can be imposed, and the seventh year cancels the oath.",
+   "quote": "And these take an oath though there is no [definite] claim: partners, tenants, guardians",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-do-it-and-may-have-it-done": [
+  {
+   "find": "who-can-call-for-an-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:4",
+   "account": "No oath is imposed in a claim by a deaf-mute, imbecile or minor, nor on a minor. But an oath is imposed when the claim is lodged against a minor or against the Temple's property.",
+   "quote": "But an oath is imposed when a claim is lodged against a minor, or against the Temple’s property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-word-of-assent-takes-on-the-whole-text": [
+  {
+   "find": "amen-makes-it-his-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:11",
+   "account": "A man says \"I have not eaten today\" or \"I have not put on tefillin today\". Another says \"I adjure thee\", and he says \"Amen!\" He is liable, for an utterance or a vain oath alike.",
+   "quote": "[and the another person said,] “I adjure thee,” and he said, “Amen!”, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "amen-makes-it-his-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:3",
+   "account": "Two men say that they know no testimony for the claimant. He says \"I adjure you\" and they say \"Amen!\" They are liable, just as if they had themselves sworn that they knew none.",
+   "quote": "[and he said:] “I adjure you” and they said, “Amen! “, they are liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "amen-makes-it-his-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:2",
+   "account": "A depositor asks for his deposit and the holder says there is nothing in his possession. The depositor says \"I adjure you\" and he responds \"Amen!\" He is liable, as if he had sworn it.",
+   "quote": "[and the depositor said:] “I adjure you”, and he responded, “Amen!”, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-word-or-a-list-sets-how-many-promises": [
+  {
+   "find": "wording-sets-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:2",
+   "account": "\"I shall not eat\", and he ate wheat, barley and spelt bread: liable once. \"I shall not eat wheat bread, barley bread, and spelt bread\", and he ate all three: liable for each one.",
+   "quote": "“I swear I shall not eat,” and he ate wheat bread, barley bread, and spelt bread, he is liable only once.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wording-sets-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:3",
+   "account": "The rule is repeated for drinks. \"I shall not drink\", and he drank many liquids: liable once. \"I shall not drink wine, oil, and honey\", and he drank all three: liable for each one.",
+   "quote": "“I swear I shall not drink wine, oil, and honey,” and he drank [all three], he is liable for each one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wording-sets-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:5",
+   "account": "A claimant adjures witnesses about a deposit, a loan, a stolen object and a lost object. If they swear \"we know no testimony for you\", they are liable once. If they repeat the list in their denial, they are liable for each one. The same holds for a deposit of wheat, barley and spelt.",
+   "quote": "We swear we know not that there are of yours in the possession of so-and-so a deposit, a loan, a stolen object, and a lost object”, they are liable for each one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the witnesses' wording and not the claimant's sets the number is a reader's inference from the pair of cases.",
+   "checked": "opened"
+  },
+  {
+   "find": "wording-sets-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:3",
+   "account": "Five men claim a deposit. \"You have nothing in my possession\" is one count; \"nor you, nor you\" is one for each. Rabbi Eliezer requires \"I swear\" at the end, Rabbi Shimon requires it to each one. Rabbi Meir counts each even when the kinds are named by the single grain.",
+   "quote": "“I swear that you have nothing in my possession, nor you, nor you,” he is liable for each one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-promise-again-adds-nothing": [
+  {
+   "find": "saying-it-again-adds-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:7",
+   "account": "A man swears three times that he will not eat this loaf, and then eats it. He is liable only once. This is called the oath of utterance: wilful breach brings flogging, and unwitting breach a sliding-scale sacrifice.",
+   "quote": "“I swear I shall not eat this loaf”; “I swear I shall not eat it”; “I swear I shall not eat it”; and he ate it, he is liable only once.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exact-order-or-nothing": [
+  {
+   "find": "which-words-bind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:13",
+   "account": "\"I adjure you\", \"I command you\", \"I bind you\" make them liable; \"By heaven and earth\" does not; the divine names and all their substitutes do. For blaspheming or cursing a parent by a substitute, Rabbi Meir makes liable and the Sages exempt. If he says \"may He bless you\" if you testify, Rabbi Meir makes them liable and the Sages exempt.",
+   "quote": "or by any of the substitutes [for the name], they are liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "vain-when-spoken": [
+  {
+   "find": "vain-when-spoken",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:8",
+   "account": "A vain oath: that a stone pillar is gold, that a man is a woman; that he saw a camel flying; witnesses who swear that they will not testify; or one who swears to annul a commandment, such as not to make a sukkah. For these one is liable to lashes if intentional and exempt if unintentional.",
+   "quote": "If he swore that which is contrary to the facts known to people, saying of a pillar of stone that it is of gold",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sworn-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:9",
+   "account": "He says \"I shall eat this loaf\" and then \"I shall not eat it\". The first is an oath of utterance and the second a vain oath. If he ate it he transgressed the vain oath; if he did not eat it he transgressed the oath of utterance.",
+   "quote": "If he ate it, he transgressed the vain oath; if he did not eat it, he transgressed the oath of utterance.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "denial-counts-before-the-court": [
+  {
+   "find": "denial-counts-before-the-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:1",
+   "account": "Rabbi Meir says that a witness who swears with his own mouth is liable whether in court or not, but if adjured by others only when he denies before the court. The Sages say that in either way he is not liable unless he denies it before the court.",
+   "quote": "he is not liable unless he denies it before the court.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "denial-counts-before-the-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:3",
+   "account": "If he adjured them five times outside the court, and they then came to court and admitted knowledge of testimony, they are exempt. If they denied it there, they are liable for each oath.",
+   "quote": "If he adjured them five times outside the court, and the they came to the court and admitted [knowledge of testimony], they are exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-while-he-can-still-turn-back": [
+  {
+   "find": "count-while-he-can-still-turn-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:3",
+   "account": "Witnesses adjured five times before the court who denied each time are liable only once. Rabbi Shimon gives the reason: they cannot afterwards admit knowledge. Adjured five times outside and then denying in court, they are liable for each.",
+   "quote": "What is the reason? Because they cannot afterwards admit [knowledge].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "count-while-he-can-still-turn-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:2",
+   "account": "A holder of a deposit is adjured five times, before the court or not, and denies. He is liable for each one. Rabbi Shimon gives the reason: because he can retract and admit.",
+   "quote": "What is the reason? Because he can retract and admit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "silence-charged-only-for-some-claims": [
+  {
+   "find": "silence-charged-only-for-some-claims",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:6",
+   "account": "Witnesses are adjured about damages, double payment, four or five payment, rape or seduction of the claimant's daughter, a blow from his son, an injury, or a haystack burnt on the Day of Atonement. If they deny knowledge, they are liable.",
+   "quote": "“I adjure you that you come and bear testimony for me that so-and-so owes me full damages, or half damages, or double payment, or four or five payment",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The list turns on small changes: the haystack burnt on the Day of Atonement is here, the one burnt on the Sabbath is among the exempt in 4:7. The text does not say why.",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-charged-only-for-some-claims",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:7",
+   "account": "The same adjuration about being a priest or a levite, or not the son of a divorced woman, or that a man violated his own daughter, or that a haystack was burnt on the Sabbath. If they deny knowledge, they are exempt.",
+   "quote": "That so-and-so is a priest, or, that so-and-so is a levite",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-charged-only-for-some-claims",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:8",
+   "account": "A man adjures them that someone promised to give him two hundred zuz and did not. They are exempt, for they are liable only for a money claim as in the case of a deposit.",
+   "quote": "they are exempt, for they are liable only for a money claim as [in the case of] deposit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "silence-charged-only-for-some-claims",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:11",
+   "account": "Two men swear that they know no testimony and did know some, but it was one witness from the mouth of another, or one of them was a relative or ineligible. They are exempt.",
+   "quote": "one witness from the mouth of another witness; or if one of them was a relative or [otherwise] ineligible [as a witness], they are exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "confession-costs-only-the-damage": [
+  {
+   "find": "confess-or-be-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 8:3",
+   "account": "A keeper swears the ox was stolen. If witnesses show that he stole it, he pays double; if he confesses, he pays the principal and a fifth and brings a guilt-offering. If he swore that it was lost and witnesses show that he consumed it, he pays the principal; if he confesses, the principal, a fifth and the offering.",
+   "quote": "witnesses testify against him that he himself stole it, he pays double; if he confessed himself, he pays the principal, fifth, and brings a guilt-offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "confess-or-be-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 8:4",
+   "account": "A man denies in the market that he stole an ox. Witnesses make him pay double, or four or five times if he killed or sold it. If he saw witnesses coming nearer and said \"I did steal it, but I did not kill or sell it\", he pays only the principal.",
+   "quote": "If he saw witnesses coming nearer and nearer, and he said, “I did steal it, but I did not kill or sell it,” he pays only the principal.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dented-claim-needs-one-more-step": [
+  {
+   "find": "weakened-claim-needs-an-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:7",
+   "account": "A woman who admits part of her kethubah was paid collects the rest only on oath. So too if one witness says it was paid, or she collects from assigned or orphans' property, or in his absence. Orphans swear that their father neither told them nor left written that the bond was paid; but if witnesses heard him say at his death that it was unpaid, Rabban Shimon ben Gamaliel says no oath is needed.",
+   "quote": "she who impairs her kethubah [by admitting that it had already been partially paid] cannot receive [the remainder of the] payment except on oath",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "answer-must-be-of-the-same-kind-as-the-claim": [
+  {
+   "find": "answer-in-the-same-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:3",
+   "account": "Gold claimed, silver admitted: exempt. A golden denar claimed, a perutah admitted: liable, for all are one kind of coinage. Grain claimed and beans admitted: exempt; produce claimed and beans admitted: liable. Wheat claimed and barley admitted: exempt, but Rabban Gamaliel makes him liable. Oil jars claimed and jars admitted: Admon requires an oath, the sages say it is not the same kind, and Rabban Gamaliel approves Admon's words.",
+   "quote": "he is liable, for beans are included in produce.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-examination-takes-in-the-neighbouring-questions": [
+  {
+   "find": "one-oath-draws-in-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:3",
+   "account": "A claim for vessels and lands. If he admits one and denies the other he is exempt, and so if he admits part of the lands. If he admits part of the vessels he is liable, because movable property binds the lands to an oath for them.",
+   "quote": "because properties for which there is no security bind properties for which there is security to take an oath for them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-oath-draws-in-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:8",
+   "account": "Partners or tenants who have already divided cannot be made to swear on a vague demand. But if an oath was imposed on one of them in another case, they impose upon him the whole.",
+   "quote": "If an oath was imposed upon him in another case, they impose upon him the whole.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-happened-in-front-of-you": [
+  {
+   "find": "heard-from-the-mouth-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:12",
+   "account": "A claimant sends his servant to adjure the witnesses, or the defendant himself adjures them to testify for the claimant. If they do not come forward they are exempt, until they hear the adjuration directly from the claimant.",
+   "quote": "they are exempt, until they hear [the adjuration] direct from the claimant.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-the-more-so-until-a-difference-is-named": [
+  {
+   "find": "reason-from-light-to-heavy",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:6",
+   "account": "Rabbi Judah ben Bathyra argues that if one is liable for an oath about an optional matter, to which Sinai does not bind him, he is surely liable for an oath to keep a commandment, to which Sinai does. They answer no: in optional matters Scripture makes negative equal to positive, but not in commandments, since one who swore to annul one and did not is exempt.",
+   "quote": "But how can you say that for an oath [to fulfill] a commandment [he is liable], since [Scripture] has not in that case made negative equal to positive",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "known-before-and-known-after": [
+  {
+   "find": "known-before-known-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:2",
+   "account": "With knowledge at the beginning and the end but forgetfulness between, he brings a sliding-scale sacrifice. With knowledge at the beginning but not at the end, the inner goat and the Day of Atonement hold the sin in suspense until he learns of it, and then he brings the sacrifice.",
+   "quote": "Where there is knowledge at the beginning and at the end but forgetfulness between, a “sliding scales” sacrifice is brought.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "known-before-known-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:3",
+   "account": "With no knowledge at the beginning but knowledge at the end, the goat on the outer altar and the Day of Atonement atone. The two goats are compared: as the inner one atones only where there was knowledge at the beginning, the outer one atones only where there was knowledge at the end.",
+   "quote": "Where there is no knowledge at the beginning but there is knowledge at the end",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "known-before-known-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:4",
+   "account": "With no knowledge at either end, Rabbi Judah says the goats of festivals and new months atone. Rabbi Shimon says the festival goats do and the new moon goats do not; those are for a pure man who ate impure holy food. Rabbi Meir says all the goats have equal powers of atonement.",
+   "quote": "Where there is no knowledge [of the impurity] either at the beginning or at the end",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-fact-was-forgotten": [
+  {
+   "find": "which-fact-was-forgotten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 2:1",
+   "account": "A man knew he was impure and then forgot it, or forgot that the food was holy, or both, and ate; on learning of it afterwards he brings a sliding-scale sacrifice. The same three are given for entering the Temple.",
+   "quote": "[If the fact that it was] holy food was unknown to him, though he remembered that he was impure",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "which-fact-was-forgotten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 2:5",
+   "account": "Rabbi Eliezer and Rabbi Akiba, each from a verse, hold him liable when the creeping thing or his impurity is unknown to him, but not when the Temple is. Rabbi Ishmael says the verse speaks twice of its being hidden, to make him liable for both kinds of forgetting. No ruling is given.",
+   "quote": "in order to make him liable both for the forgetfulness of the impurity and the forgetfulness of the Temple.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "part-admission-calls-for-a-check": [
+  {
+   "find": "part-admission-calls-for-an-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:1",
+   "account": "The oath comes when the claim is at least two silver coins and the admission at least a perutah of the same kind. \"A hundred denarii\", \"nothing of yours\": exempt. \"A hundred denarii\", \"only fifty\": liable. \"You have of my father's a hundred\", \"only fifty of his\": exempt, because it is as if he restores a lost object.",
+   "quote": "“You have of my father’s a hundred denarii”, [and the other replies], “I have of his only fifty denarii”, he is exempt, because it is as if he restores a lost object.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "part-admission-calls-for-an-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:7",
+   "account": "A pledge for a loan of a sela is lost, and the lender says it was worth only a shekel. If the borrower says that it was worth a sela, he grants nothing and is exempt. If he says three denarii, he is liable to swear; the same pair is given with the borrower as claimant.",
+   "quote": "“No! You lent me a sela on it, and it was worth three denarii,” he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "paid-only-in-the-agreed-way": [
+  {
+   "find": "agreed-way-to-repay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:2",
+   "account": "He says yes to a debt of a hundred denarii and next day says \"I have given them to you\": exempt. If he says \"nothing of yours is in my possession\": liable. If he was told \"do not give them to me except before witnesses\" and says he gave them, he is liable, because he should have done it before witnesses.",
+   "quote": "he is liable, because he should have given them to him before witnesses.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "swear-only-to-what-was-counted": [
+  {
+   "find": "swear-only-to-a-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:6",
+   "account": "\"A store room full I delivered to you\", and the other says \"I do not know; but what you left you may take\": exempt. \"Up to the moulding\", and the other says \"only up to the window\": liable. On vines laden with fruit, Rabbi Meir imposes an oath and the Sages say what is attached to land is like land.",
+   "quote": "An oath is imposed only for a thing [defined] by size, weight, or number.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "holder-of-the-evidence-speaks-first": [
+  {
+   "find": "the-holder-swears-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:7",
+   "account": "A lender and a borrower disagree about what the lost pledge was worth, in four versions, two exempt and two liable to an oath. Who takes the oath? He who had the deposit, lest the other swear and this one bring out the deposit.",
+   "quote": "He who had the deposit, lest, if the other take the oath, this one may bring out the deposit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "for-a-few-the-claimant-swears-and-is-paid": [
+  {
+   "find": "swear-and-collect",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:1",
+   "account": "All whom the Torah makes swear do so and do not pay. These swear and receive: the hired laborer, the robbed, the wounded, he whose opponent is suspected of false oaths, and the shopkeeper with his account book. The laborer says he was not paid, swears, and collects; Rabbi Judah requires partial admission.",
+   "quote": "But these take an oath, and receive [payment]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "seen-whole-before-and-hurt-after": [
+  {
+   "find": "seen-before-and-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:3",
+   "account": "Witnesses say that a man went onto another's property whole and came out wounded. He says \"you have wounded me\" and the other denies it; he takes an oath and receives damages. Rabbi Judah asks for partial admission: two wounds claimed, one admitted.",
+   "quote": "went onto his property whole, and came out wounded",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "seen-before-and-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:2",
+   "account": "Witnesses say that a man entered another's house to take a pledge without permission. The owner says \"you have taken my vessels\" and the man denies it; the owner takes an oath and takes back his vessels. Rabbi Judah again requires partial admission.",
+   "quote": "If they testified of a man that he entered into another’s house to take a pledge without permission",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "distrusted-party-loses-the-oath": [
+  {
+   "find": "distrusted-party-loses-the-oath",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:4",
+   "account": "The suspicion may come from an oath of testimony, of deposit or even a vain oath, or because one litigant is a dice-player, usurer, pigeon-flyer or dealer in seventh-year produce. His opponent swears and collects. If both are suspect, Rabbi Yose says the oath returns to its place and Rabbi Meir says they divide.",
+   "quote": "If both are suspect, the oath returns to its place, these are the words of Rabbi Yose. Rabbi Meir says: “They divide [the claim].”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "order-of-the-trade-fills-the-gap": [
+  {
+   "find": "custom-of-the-trade-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:6",
+   "account": "The shopkeeper gave fruit and asks for the denar; the customer says it is in the till, and the customer swears. The denar was given and he asks for the fruit; the shopkeeper says you took it home, and the shopkeeper swears. Rabbi Judah says that whoever has the fruit has the advantage, and that a money-changer does not give even an issar before he receives the denar.",
+   "quote": "It is not usual for a money-changer to give [even] an issar until he receives the denar.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "heirs-swear-to-what-they-did-not-find": [
+  {
+   "find": "heirs-swear-to-what-they-did-not-find",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:7",
+   "account": "Orphans cannot be paid except on this oath: that their father did not enjoin it in his will, did not say it to them, and that they did not find among his documents that this document is paid. Rabbi Yochanan ben Beroka lets even a son born after the father's death swear and collect.",
+   "quote": "nor did we find [written] among the documents of our father that this document is paid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "knew-it-was-false-not-what-it-costs": [
+  {
+   "find": "knew-the-lie-not-its-weight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 4:2",
+   "account": "Witnesses are liable for breaking the oath intentionally, and also unintentionally if joined with an intentional denial of their testimony. For an unintentional breach alone they are not liable. For the intentional breach they bring a sliding scale sacrifice.",
+   "quote": "for its unintentional transgression coupled with intentional [denial of knowledge of] testimony, but they are not liable for unintentional transgression.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "knew-the-lie-not-its-weight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:1",
+   "account": "The same division is made for one who denies a deposit. He is liable if he broke the oath intentionally, or unintentionally with an intentional denial of the deposit, and not if it was unintentional. His offering is a guilt offering of two shekels of silver.",
+   "quote": "for its unintentional transgression coupled with intentional [denial of having received the] deposit, but he is not liable for unintentional transgression.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-ledger-is-no-claim": [
+  {
+   "find": "own-ledger-is-no-proof",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 7:5",
+   "account": "The shopkeeper with his book does not mean one who says 'it is written in my account book that you owe me two hundred zuz'. It means one who was told by the customer to give wheat to his son or change to his laborer. He says that he gave it and they say that they did not receive it. He swears and receives, and they swear and receive. Ben Nanas objects that one of the oaths must be vain, and has both receive without an oath.",
+   "quote": "Not that he [the shopkeeper] says to him [the customer], “It is written in my account book that you owe me two hundred zuz”.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lie-charged-only-if-it-improved-his-position": [
+  {
+   "find": "a-lie-that-gains-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 8:6",
+   "account": "A paid keeper who says it died, was injured or captured, when it was stolen or lost, is liable. If he says lost or stolen when it died, he is exempt. A borrower who says \"I do not know what you are talking about\" is liable. The principle: from liability to liability, exemption to exemption, or exemption to liability is exempt; from liability to exemption is liable.",
+   "quote": "he who takes an oath to make it more lenient for himself, is liable; to make it more stringent for himself, is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-lie-that-gains-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 8:2",
+   "account": "An unpaid guardian says the ox died when it was injured, captured, stolen or lost, or names any one loss in place of another, and says Amen. He is exempt from an offering for a false oath.",
+   "quote": "whereas in reality it died or was injured or captured or stolen; [And the owner said,] “I adjure you,” and he said, “amen”, he is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-lie-that-gains-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 8:5",
+   "account": "A borrower does the same: he says it died when it was injured, or was stolen when it was lost, and so through the whole list, and says Amen. He too is exempt.",
+   "quote": "whereas in reality it died or was injured or captured or stolen; [And the owner said,] “I adjure you,” and he said, “Amen,” he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "liable-only-if-admission-would-cost",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:5",
+   "account": "Denying the theft of an ox: liable. Admitting the theft but denying having killed or sold it: exempt. Denying that his ox killed an ox: liable; that it killed a slave: exempt. Denying an injury to a man: liable; to his slave's tooth or eye: exempt. The principle: when he pays on his own admission he is liable, and when he does not he is exempt.",
+   "quote": "whenever he pays on his own admission, he is liable; and when he does not pay on his own admission, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "liable-only-if-admission-would-cost",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 5:4",
+   "account": "A man falsely denies raping or seducing a daughter and says Amen. He is liable. Rabbi Shimon exempts him, since one does not pay a fine on his own admission. They answer that he still pays for the shame and blemish on his own admission.",
+   "quote": "he does not pay a fine on his own admission, he still pays for the shame and blemish",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "paired-rules-lend-their-limits",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:3",
+   "account": "The verse names one goat beside another. So as the inner goat atones only where there was knowledge, at the beginning, the outer goat atones only where there was knowledge, at the end.",
+   "quote": "just as the ‘inner’ goat atones only for a sin where there was knowledge",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "list-the-members-beside-the-word": [
+  {
+   "find": "what-the-word-covers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:4",
+   "account": "One who swore not to eat and ate foods not fit to be eaten is exempt. If he ate carrion, trefot or reptiles, he is liable; Rabbi Shimon exempts him. One who vowed that his wife should not benefit from him if he had eaten today, and had eaten such things: his wife is prohibited from benefit.",
+   "quote": "he ate foods which are not fit to be eaten, and drank liquids which are not fit to be drunk, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-the-narrow-stand-in-for-the-wide": [
+  {
+   "find": "may-one-remedy-stand-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:4",
+   "account": "Rabbi Shimon gives new month goats, festival goats and the outer goat each a different fault. They ask whether the goat set apart for one day may be offered on another, and he says let it be offered. They ask how they can take each other's place since they are not equal. He replies that all at least atone for impurity connected with the temple and holy food.",
+   "quote": "Since they are not equal in the atonement they bring how can they take each other's place?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "may-one-remedy-stand-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:5",
+   "account": "Rabbi Shimon ben Judah reports him differently: each later goat atones for its own case and also for those of the lesser ones. They grant that the Day of Atonement goat may serve on the new month, but ask how the new month goat can atone for what is not within its scope. He gives the same reply.",
+   "quote": "how can the new month goat be offered up on the Day of Atonement to bring atonement for a sin that is not within its scope?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-field-with-no-precedent-of-its-own": [
+  {
+   "find": "the-whole-rule-has-no-precedent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 3:1",
+   "account": "A man swears not to eat and eats a minute quantity; Rabbi Akiva says he is liable. The Sages ask where we find that one who eats a minute quantity is liable. He asks them where we find that one who merely speaks brings a sacrifice, that this one should. No ruling is stated.",
+   "quote": "But where do we find that he who [merely] speaks brings a sacrifice, that this one should bring a sacrifice?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unknown-fault-held-until-it-is-known": [
+  {
+   "find": "held-in-suspense-until-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 1:2",
+   "account": "A man knew he was unclean, forgot, and still does not know. The inner goat and the Day of Atonement hold his sin in suspense until it becomes known to him, and then he brings the sliding-scale sacrifice.",
+   "quote": "hold the sin in suspense until it become known to the sinner, and he brings the “sliding scale” sacrifice.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-he-leaves-once-he-finds-he-is-unfit": [
+  {
+   "find": "leaving-counts-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 2:3",
+   "account": "A man becomes impure inside the Temple court and knows it, and then forgets the impurity, or the place, or both. If he prostrates himself, or waits as long as that takes, or goes out the long way, he is liable; if he goes out the shorter way, he is not.",
+   "quote": "Or went out the long way, he is liable; [If he went out] the shorter way, he is not liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leaving-counts-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 2:4",
+   "account": "A man is with a pure woman and she says to him, \"I have become impure\". If he withdraws immediately he is liable, because his withdrawal is as pleasant to him as his entry.",
+   "quote": "he withdrew immediately, he is liable, because his withdrawal is as pleasant to him as his entry.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kinds-the-whole-procedure-does-not-touch": [
+  {
+   "find": "swear-only-to-a-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shevuot 6:5",
+   "account": "No oath is imposed on slaves, bonds, lands and dedicated objects, nor is double or fourfold payment due for them; the unpaid guardian does not swear and the paid one does not pay. Rabbi Shimon divides dedicated objects: an oath where he is responsible for them, none where he is not.",
+   "quote": "And these are the things for which no oath is imposed: slaves, bonds, lands, and dedicated objects.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shevuot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

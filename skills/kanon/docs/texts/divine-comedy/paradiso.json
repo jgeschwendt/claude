@@ -3115,19 +3115,6 @@
    "checked": "opened"
   }
  ],
- "best-at-the-eye": [
-  {
-   "find": "dc5-best-at-the-eye",
-   "work": "Divine Comedy",
-   "author": "Dante Alighieri",
-   "date": "about 1308 to 1321",
-   "place": "Paradiso 20.31-45",
-   "account": "The eagle says to look at its eye. The fires that make it are the highest of all its ranks. One is the pupil and five make the brow.",
-   "quote": "Those whence the eye doth sparkle in my head Of all their orders the supremest are.",
-   "source": "https://www.gutenberg.org/ebooks/1004",
-   "checked": "opened"
-  }
- ],
  "intent-apart-from-result": [
   {
    "find": "dc5-intent-apart-from-result",
@@ -3996,6 +3983,7 @@
    "date": "about 1308 to 1321",
    "place": "Paradiso 32.76-84",
    "account": "In the early centuries innocence with the parents' faith was enough. When those ages were complete males needed circumcision. After the time of grace came, innocence without the full baptism of Christ was kept below.",
+   "take": "Version the entry rule with dates, and judge each case by the version in force when it arose.",
    "quote": "’Tis true that in the early centuries, With innocence, to work out their salvation Sufficient was the faith of parents only.",
    "source": "https://www.gutenberg.org/ebooks/1004",
    "checked": "opened"
@@ -4284,6 +4272,20 @@
    "source": "https://www.gutenberg.org/ebooks/1004",
    "checked": "opened",
    "simile": true
+  }
+ ],
+ "best-minds-on-finding-out": [
+  {
+   "find": "dc5-best-at-the-eye",
+   "work": "Divine Comedy",
+   "author": "Dante Alighieri",
+   "date": "about 1308 to 1321",
+   "place": "Paradiso 20.31-45",
+   "account": "The eagle says to look at its eye. The fires that make it are the highest of all its ranks. One is the pupil and five make the brow.",
+   "take": "Put the strongest people where the group takes in what is true, not where it speaks or strikes.",
+   "quote": "Those whence the eye doth sparkle in my head Of all their orders the supremest are.",
+   "source": "https://www.gutenberg.org/ebooks/1004",
+   "checked": "opened"
   }
  ]
 }

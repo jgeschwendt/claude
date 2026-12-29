@@ -1,0 +1,752 @@
+{
+ "table-of-counts": [
+  {
+   "find": "thirty-six-that-are-cut-off",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:1",
+   "account": "The tractate begins with a number: there are thirty-six offences for which one is cut off. Then they are listed one after another, down to two that are duties left undone.",
+   "take": "State the number before the list. Then a lost line shows.",
+   "quote": "There are thirty-six cases in the Torah",
+   "source": "https://www.sefaria.org/api/texts/Mishnah_Keritot.1?context=0&commentary=0",
+   "scholar": "The use of the number as a check is the Talmud's discussion, recalled.",
+   "checked": "opened"
+  },
+  {
+   "find": "say-the-number-then-the-list",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:1",
+   "account": "Four need a ceremony of atonement, and four bring a sacrifice for willful as for inadvertent acts. The names follow under each head.",
+   "quote": "There are four persons who require a ceremony of atonement, and there are four who bring a sacrifice for willful as well as for inadvertent transgression.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "say-the-number-then-the-list",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:3",
+   "account": "Five bring one sacrifice for many sins, and five bring one of higher or lesser value. The names follow.",
+   "quote": "There are five persons who bring one sacrifice for multiple transgressions, and five who bring a sacrifice of higher or lesser value.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "return-in-steps": [
+  {
+   "find": "healed-but-not-yet-through",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:1",
+   "account": "The zav, the zavah, the woman who gave birth and the metzora need a ceremony of atonement. Rabbi Eliezer ben Jacob adds the convert, until the blood has been sprinkled for him, and the nazirite as to wine, haircutting and uncleanness.",
+   "quote": "also a convert is regarded as a person who still requires a ceremony of atonement until the blood has been sprinkled for him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-case-then-one-fact-changed": [
+  {
+   "find": "change-one-thing-at-a-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:4",
+   "account": "Common meat and sacred meat: he ate one and does not know which. He is exempt; Akiva says an asham talui. He ate both: a certain asham. Another ate the second: Akiva says each brings an asham talui.",
+   "quote": "[If there was] a piece of hullin meat and a piece of sacred meat, and a person ate one of them and does not know which of them he ate, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "change-one-thing-at-a-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:6",
+   "account": "Forbidden fat and consecrated fat: one eaten, an asham talui; both, a hatat and a certain asham; two eaters, an asham talui each. Shimon has the two share a hatat and an asham, and Yose says two people cannot.",
+   "quote": "If he then ate the second piece, he is liable to a hatat and a certain asham.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "act-on-what-holds-either-way": [
+  {
+   "find": "charge-what-is-sure-either-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:7",
+   "account": "One piece is common forbidden fat and one is consecrated forbidden fat. A man ate one and does not know which. He owes a hatat. Rabbi Akiva adds an asham talui. If he then ate the second, he owes two hatats and one certain asham. If two men ate one each, each owes a hatat; whether they may share the one asham is disputed.",
+   "quote": "and a person ate one of them and does not know which, he is liable to a hatat. Rabbi Akiva says: also to an asham talui.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "charge-what-is-sure-either-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:8",
+   "account": "Both pieces are forbidden fat and one is also remnant. A man ate one and does not know which. He owes a hatat, and an asham talui besides. If he then ate the second, he owes three hatats.",
+   "quote": "he is liable to a hatat and to an asham talui. If he then ate the second piece, he is liable to three hatats.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-ruin-a-sentence-for-each-part-in-it": [
+  {
+   "find": "two-partners-two-penalties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:4",
+   "account": "In other forbidden unions man and woman are alike as to lashes and sacrifice. With a female slave the man is unlike the woman regarding the lashes, and the woman is unlike the man regarding the sacrifice. The text does not say here which of them bears which.",
+   "quote": "the man is unlike the woman regarding the lashes, and the woman is unlike the man regarding the sacrifice",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "compare-by-what-each-has-over-the-other",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:4",
+   "account": "The case of the female slave is set against all other forbidden unions, line by line: a guilt offering against a sin offering, a male animal against a female, man and woman unlike against alike, intent equal to error.",
+   "quote": "What is the difference between [intercourse] with a female slave and the other forbidden sexual relations?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "the-core-and-the-lesser-sort",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:1",
+   "account": "One who ate the blood by which life-force escapes is liable, in beast, wild animal or bird. The blood of spleen or heart, of eggs, fish or locusts, and secondary blood are free. Rabbi Judah says liable for secondary blood.",
+   "quote": "or of the blood of the arteries whereby life-force escapes, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-deed-that-breaks-the-most-rules": [
+  {
+   "find": "one-act-many-names",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:4",
+   "account": "An unclean person eats forbidden fat that is remnant of an offering, on Yom Kippur: four hatats and one asham. Rabbi Meir would add carrying it out on Shabbat. They answer: this is a different name.",
+   "quote": "It is possible that by one act of eating a person could become liable to four hatats and one asham",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-act-many-names",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:5",
+   "account": "By one union a man may be liable for six hatats, if she is his daughter, sister, brother's wife, uncle's wife, a married woman and a menstruant.",
+   "quote": "By one act of intercourse one may become liable for six hatats",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-act-many-names",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:6",
+   "account": "A union with a mother-in-law can bring guilt under seven heads: mother-in-law, daughter-in-law, brother's wife, uncle's wife, wife's sister, married woman and menstruant. Rabbi Yohanan ben Nuri would count mother-in-law, her mother and the father-in-law's mother as three. They answer: all these three are the same name.",
+   "quote": "They said to him: all these three are the same name.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sign-off-when-its-object-is-gone": [
+  {
+   "find": "unneeded-here-so-let-it-serve-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:1",
+   "account": "A man brought an asham talui and finds, before it is slaughtered, that he did not sin. Rabbi Meir sends it back to the flock. The sages let it graze until blemished and sell it for freewill-offerings. Rabbi Eliezer says that it shall be offered: if it does not atone for this sin, it will atone for another.",
+   "quote": "it shall be offered up, for if it does not expiate this sin, it will expiate another sin",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "order-turned-once-to-show-they-are-equal": [
+  {
+   "find": "listed-first-is-not-ranked-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:9",
+   "account": "Rabbi Shimon: lambs before goats, doves before pigeons, father before mother, yet each has one verse with the order turned, to teach that both are equal. The sages: the father does come first, because son and mother both must honour him. So with study, the teacher comes before the father, because both a man and his father must honour the teacher.",
+   "quote": "You might think that it is because they are choicer, therefore Scripture states",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-in-doubt-are-together-sure": [
+  {
+   "find": "two-doubts-make-one-sure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:4",
+   "account": "Two women miscarried and one is surely liable. Rabbi Yose says the uneaten offerings hold only if one went east and the other west. If both stayed together, they bring one offering, and it is eaten.",
+   "quote": "but if both remained together they bring [together] one offering which is eaten",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-doubts-make-one-sure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:5",
+   "account": "One of two pieces was forbidden fat. One man ate one and another ate the other. Each brings an asham talui. Rabbi Shimon says that they together bring one hatat. Rabbi Yose says two people cannot bring one hatat.",
+   "quote": "Rabbi Shimon says: they together bring one hatat. Rabbi Yose says: two people cannot bring one hatat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-doubts-make-one-sure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:8",
+   "account": "Both pieces were forbidden fat and one was also remnant. Two men ate one each. Each brings a hatat and an asham talui. Rabbi Shimon has them share one more hatat. Rabbi Yose gives the ground: a hatat for the expiation of sin cannot be offered by two.",
+   "quote": "any hatat that is brought for the expiation of sin cannot be offered by two people",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-one-he-must-honour-goes-first": [
+  {
+   "find": "ranked-by-who-honours-whom",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:9",
+   "account": "The father comes before the mother, because the son and his mother both must honour the father. If the son has been worthy before the teacher, the teacher comes before the father, because a man and his father both must honour the teacher.",
+   "quote": "because both a man and his father are obligated to honor the teacher",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "last-thread-is-left-for-him-to-break": [
+  {
+   "find": "leave-the-last-hair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:8",
+   "account": "The afflicted in Jerusalem went to the doctor on the eve of Pesah. He cut the limb until only a hairbreadth held it. The man stuck it on a thorn and tore himself away. So both he and the physician could make their Pesah offering.",
+   "quote": "he would cut the limb until only contact of a hairbreadth was left; he then stuck it on a thorn and then tore himself away from it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "restriction-passes-to-what-it-is-swapped-for": [
+  {
+   "find": "set-apart-money-keeps-its-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:6",
+   "account": "Two selas were set apart for an asham. He bought two rams for it: the one worth two selas is offered, and the other grazes and is sold for gifts. If he bought two for private use, one is offered for his asham and one for his sacrilege. If one of each, he also brings a sela and its fifth.",
+   "quote": "that which is worth two sela's should be offered for his asham and the other for his sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "faults-counted-by-spell-of-not-knowing": [
+  {
+   "find": "one-unawareness-one-charge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:2",
+   "account": "One who ate forbidden fat twice in one spell of unawareness brings one hatat. If he ate fat, blood, piggul and notar in one spell, he is liable for each.",
+   "quote": "If one twice ate forbidden fat in one spell of unawareness, he is liable to but one hatat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-unawareness-one-charge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 4:2",
+   "account": "It is the same for doubts: twice in one spell, one asham talui. If he became aware of the possible sin in between, he owes a separate one for each act.",
+   "quote": "If in the meantime he became aware [of the possible sin] he is liable to a separate asham talui for each act",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-in-doubt-so-not-eaten": [
+  {
+   "find": "done-in-doubt-so-not-eaten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:4",
+   "account": "A woman miscarried and does not know what it was. Or two miscarried, one with a liable kind and one not. They bring an offering that is not eaten.",
+   "quote": "A woman who miscarries but does not know what the miscarriage was",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-in-doubt-so-not-eaten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:3",
+   "account": "One group brings an offering that is eaten, one an offering that is not, one none at all. The first are those who miscarry a formed child; Rabbi Meir includes animal shapes, the sages only the human.",
+   "quote": "Some women [after childbirth] bring an offering which is eaten; some bring one which is not eaten, and some bring no offering at all.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-in-doubt-so-not-eaten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:5",
+   "account": "The third group: a sac of water or blood, a shape of fish or locust, the fortieth day, a caesarean birth. They bring nothing. Rabbi Shimon holds her liable for a caesarean.",
+   "quote": "Or if the miscarriage took place on the fortieth day [after the conception]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-offering-opens-the-door": [
+  {
+   "find": "one-offering-opens-the-door",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:7",
+   "account": "A woman had five doubtful births or discharges. She brings one offering, may eat sacrifices, and is not liable for the others. If the five were certain, she brings one, may eat, and is still liable for the others.",
+   "quote": "she brings one offering and may then eat sacrifices [immediately], and she is liable to bring the other offerings",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "due-scaled-to-means": [
+  {
+   "find": "due-scaled-to-means",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:8",
+   "account": "Money set apart for a lamb may buy a bird if he becomes poor, and flour if poorer still. Money for flour must buy a bird if he becomes richer, and then a lamb or goat. A blemished lamb's price may buy a bird, but a blemished bird's price may not buy flour.",
+   "quote": "If a man set apart [money] for the tenth of an ephah and he became richer, he must bring a bird-offering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "due-scaled-to-means",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:4",
+   "account": "Five bring an offering of higher or lesser value: one who heard the voice, one who broke his word, one who entered or ate holy things unclean, a woman after childbirth, and a metzora.",
+   "quote": "The following persons bring an offering of higher or lesser value",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wait-until-there-is-a-doubt": [
+  {
+   "find": "wait-until-there-is-a-doubt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:3",
+   "account": "Rabbi Eliezer: one may offer an asham talui any day, the asham of the pious. Bava ben Buti did so each day but the day after Yom Kippur. Had they allowed it, he said, he would have done it then too, but they told him to wait until he came to a state of doubt. The sages allow it only for a sin with karet when willful.",
+   "quote": "wait until you have come to a state of doubt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-for-this-one-only": [
+  {
+   "find": "for-that-very-sin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:7",
+   "account": "A man set aside his hatat and died: his son does not offer it. One may not offer for one sin what was set apart for another. Even if set apart for forbidden fat eaten yesterday, it may not serve for fat eaten today.",
+   "quote": "Even if he had set apart [the hatat] for forbidden fat that he had eaten yesterday, he may not offer it for forbidden fat that he has eaten today",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "received-or-reasoned": [
+  {
+   "find": "if-tradition-i-accept-if-deduction-i-answer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:9",
+   "account": "Rabbi Joshua infers separate liability from sacrilege with five dishes. Akiva draws the line between tradition and deduction. Joshua says, \"Rebut it.\" Akiva does: in sacrilege the giver is as guilty as the eater, and small amounts add up over long time; none of this holds for remnant. No reply is recorded.",
+   "quote": "if this is a received tradition we accept it; but if it is only a logical deduction, there is a rebuttal",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-act-declared-for-both-cases": [
+  {
+   "find": "one-act-that-fits-either-truth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:2",
+   "account": "For doubtful sacrilege Rabbi Akiva asks an asham talui, and later a certain asham when he learns. The sages exempt him. Rabbi Tarfon: why two? Let him bring the sum with a fifth and one asham, and say: if I did it, this is for that; if in doubt, the money is a gift and this is the offering for doubt.",
+   "quote": "since the same type of sacrifice he brings for a case where he doesn’t know, he brings for one where he does know",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-act-that-fits-either-truth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:3",
+   "account": "Akiva: plausible for a small sum. But with a doubtful hundred manehs, is it not better to bring an asham of two selas than to restore it all on a doubt? He agrees with Tarfon on small sums. So too a bird brought for a doubtful birth serves for a certain one, if she learns before its neck is pinched.",
+   "quote": "for that which she offers in the case of certainty is of the same kind as that which she offers in the case of doubt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "half-and-half-makes-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:2",
+   "account": "He ate half an olive's bulk and then half again in one spell. If of one kind he is liable; if of two, exempt. Just before, with full amounts, several kinds had been the stricter case.",
+   "quote": "if one ate half an olive-size and then again half an olive-size, both in one spell of unawareness, if of one kind he is liable, if of two kinds, he is exempted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dark-clause-read-by-what-is-left": [
+  {
+   "find": "the-one-left-unstated",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:5",
+   "account": "Which female slave is meant? Rabbi Akiva: one half slave and half free, from \"redeemed and not redeemed\". Rabbi Ishmael: a full slave. Rabbi Elazar ben Azaria: all other unions are stated explicitly, and of what remains only the half slave is left.",
+   "quote": "all other forbidden sexual relations are stated explicitly, and of the remainder there is only one who can be half a slave and half a free person",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "table-of-witnesses-and-his-own-word": [
+  {
+   "find": "one-witness-two-witnesses-and-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:1",
+   "account": "They told him that he ate forbidden fat: a hatat. One witness says he ate and one says not: an asham talui. One says he ate and he denies it: exempt. If two say it and he denies it, Rabbi Meir holds him liable: two can bring death, so surely an offering. They reply: had he said \"I did it on purpose\", would he not be exempt?",
+   "quote": "If one witness says, he ate, and he himself says, I did not eat, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-events-within-a-window": [
+  {
+   "find": "bits-count-within-the-time-of-a-half-loaf",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:3",
+   "account": "Rabbi Meir gives the time of eating as much parched grain. The rabbis: from beginning to end no more than the eating of a half loaf. The same holds for unclean food and for wine before entering the Temple. Rabbi Eliezer: if he paused or diluted the wine, he is exempt.",
+   "quote": "he must take from the beginning to the end [of his eating] no more time than is required for the eating of a peras",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-ruling-but-the-nearest-one": [
+  {
+   "find": "we-have-not-heard-but-we-have-heard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:7",
+   "account": "At the meat-market of Emmaus, Akiva asks Rabban Gamaliel and Rabbi Joshua about a man who lay with his sister, his father's sister and his mother's sister: one sacrifice, or one for each? They have heard nothing. They have heard that five menstruants in one spell bring a sacrifice for each, and it seems to them that his case follows from this.",
+   "quote": "we have heard nothing [about this], but we have heard that if one had intercourse with five menstruants in one spell of unawareness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "we-have-not-heard-but-we-have-heard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:8",
+   "account": "He asks about a limb hanging loose from a living beast. They have heard nothing, but they have heard of one hanging from a man, that it is clean. It seems to them that his case may be derived from this.",
+   "quote": "We have heard nothing about this, but we have heard about a limb hanging loose from the body of a man, that it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "size-of-the-sum-decides-whether-to-wait": [
+  {
+   "find": "do-not-repay-a-great-sum-on-a-doubt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 5:3",
+   "account": "In 5:2 Rabbi Tarfon would have a man in doubt over sacrilege set aside the sum and a fifth and bring one asham with a condition. Rabbi Akiva answers that this is plausible for a small amount. For a doubtful hundred manehs, is it not better to bring an asham of two selas than to restore so much on a doubt? He agrees with Tarfon where the amount is small.",
+   "quote": "would it not be more advantageous for him to bring an asham for two sela's rather than restore out of doubt the sum of a hundred manehs?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "he-could-undo-it-with-one-plea": [
+  {
+   "find": "witnesses-cannot-beat-a-plea-he-still-has",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:1",
+   "account": "Two witnesses say that a man ate forbidden fat, and he says he did not. Rabbi Meir holds him liable to the offering: two can bring on him the penalty of death, so surely this lighter one. They reply: suppose he said, I did it intentionally, would he not be exempted? The exchange ends there.",
+   "quote": "They replied: suppose he said, I did it intentionally, would he not be exempted?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That his denial is believed because this other plea was open to him is a reader's inference; the text has only the question.",
+   "checked": "opened"
+  }
+ ],
+ "slow-takings-are-never-reset": [
+  {
+   "find": "handing-it-on-is-as-bad-as-using-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:9",
+   "account": "As Rabbi Shimon tells it, Rabbi Joshua would learn the law of remnant from sacrilege. Rabbi Akiva rebuts it by what is special to sacrilege. There one who gives food to another is as guilty as the eater, one who causes another to benefit is as guilty as the user, and small amounts are reckoned together even after a long time. None of this holds for remnant.",
+   "quote": "one who gives food to another is as guilty as the one who eats it himself",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "i-may-have-done-it-has-its-own-remedy": [
+  {
+   "find": "remedy-by-what-he-knew",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:2",
+   "account": "For the thirty-six: karet if intentional, a hatat if unwitting, an asham talui if in doubt. Rabbi Meir excepts one who defiled the Temple, who brings a sliding-scale sacrifice. The sages except the blasphemer too, who performs no action.",
+   "quote": "For these [transgressions] one is liable to karet if committed intentionally, and if committed unwittingly to a hatat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "remedy-by-what-he-knew",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 4:1",
+   "account": "He is in doubt if he ate forbidden fat, or if it was enough. Or two pieces lay before him, or he worked and does not know if it was Shabbat. In all these he is liable for an asham talui.",
+   "quote": "Or if he did forbidden labor and does not know whether it was on Shabbat or on a weekday, He is liable for an asham talui.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "remedy-by-what-he-knew",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:6",
+   "account": "Two take part in one act and are judged apart. The minor is exempt, the sleeper is exempt. If one was inadvertent and the other intentional, the first owes a hatat and the second karet.",
+   "quote": "If one is an inadvertent and the other intentional, the former is liable to a hatat, the latter to karet.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "surely-one-of-two-but-not-which": [
+  {
+   "find": "surely-one-of-two-but-which",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 4:2",
+   "account": "Fat and remnant lay before him and he ate one. Or it was Shabbat or Yom Kippur and he does not know on which he worked. Rabbi Eliezer: liable to a hatat. Rabbi Joshua: exempt. Rabbi Judah says that Joshua exempts him even from the doubt offering.",
+   "quote": "did not know what manner of work he did: Rabbi Eliezer declares him liable to a hatat; But Rabbi Joshua exempts him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-what-they-really-disputed": [
+  {
+   "find": "restate-the-dispute",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:9",
+   "account": "A question of Rabbi Akiva's is handed down as being about five sacrifices slaughtered outside. Rabbi Shimon says he did not ask that, but about eating remnant from five sacrifices. The same answer is then told again under the new question.",
+   "quote": "Rabbi Akiba did not ask this, but rather concerning one who ate of notar (remnant) from five sacrifices",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "restate-the-dispute",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 4:2",
+   "account": "Eliezer and Joshua are said to differ on work done at twilight between Shabbat and Yom Kippur. Rabbi Yose says that there he is surely exempt, for part may have been done on each day. They differ on work done in the day, when he does not know which day.",
+   "quote": "they did not dispute about a person that did work at twilight, for he is certainly exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "restate-the-dispute",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 4:3",
+   "account": "Rabbi Shimon and Rabbi Shimon Shezuri say Eliezer and Joshua do not differ where both possible sins have one name: he is liable. They differ where the names differ. Rabbi Judah widens it to one who meant to pick figs and picked grapes.",
+   "quote": "They did not dispute regarding transgression of the same name, that in that case he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trade-cases-until-the-real-difference-is-left": [
+  {
+   "find": "argue-by-likeness-answer-by-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:6",
+   "account": "A woman miscarries on the eve of the eighty-first day. Bet Hillel hold her liable, as on the day itself. Bet Shammai: the day was fit for an offering, the eve is not. Hillel: a day that falls on Shabbat is not fit either. Shammai: it is fit for public offerings, the night for none. They also reject the likeness from blood uncleanness. Bet Shammai speak last, and no ruling is given.",
+   "quote": "Bet Shammai said to them: No; if you said this in the case where she miscarries on the eighty-first day where it occurred at a time when she was fit to bring an offering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "argue-by-likeness-answer-by-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 3:10",
+   "account": "Rabbi Akiva asks Rabbi Eliezer about many like acts of work on several Shabbats in one unawareness. Eliezer proves separate offerings from the menstruant; Akiva says that there both are warned. Eliezer brings minors; Akiva says a warning will apply later. Eliezer brings the beast. Akiva says this is indeed comparable to Shabbat.",
+   "quote": "the law concerning intercourse with an animal is indeed comparable to [that concerning] Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "put-to-pasture-until-time-settles-it": [
+  {
+   "find": "pasture-until-blemished",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:1",
+   "account": "A man brings a guilt offering for a doubt and then finds he did not sin. If it is not yet slaughtered, Rabbi Meir returns it to the flock. The sages have it graze until blemished, then sell it for freewill-offerings. Rabbi Eliezer says offer it anyway, for another sin.",
+   "quote": "it goes out to pasture until it becomes blemished and it is then sold, and the money goes for freewill-offerings",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "penalty-for-the-act-not-for-the-lapse": [
+  {
+   "find": "no-act-no-offering",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:2",
+   "account": "For the thirty-six grave sins an unwitting doer brings a hatat and a doubtful one an asham talui. Rabbi Meir excepts only the one who defiled the Temple or its holy things. The sages except the blasphemer too, from the verse on \"one that acts in error\": he performs no action.",
+   "quote": "this excludes the blasphemer who performs no action",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "aim-or-result-stated-for-each-penalty": [
+  {
+   "find": "aimed-at-one-hit-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 4:3",
+   "account": "He meant to pick figs and picked grapes, or white and picked black. Rabbi Eliezer: liable. Rabbi Joshua: exempt. Rabbi Judah wonders if Joshua truly said so, for then why is it written \"with which he has sinned\"? To exclude mindless action.",
+   "quote": "To exclude mindless action.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "it-counts-whoever-meant-it-or-not": [
+  {
+   "find": "same-remedy-meant-or-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:2",
+   "account": "Four bring a sacrifice for a willful as well as for an inadvertent act: one who lies with a female slave, a nazirite who became unclean, one who swore falsely about testimony, and one who swore falsely about a deposit.",
+   "quote": "The following bring a sacrifice for willful as well as for inadvertent transgressions",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The general rule they are taken from, a cutting off if willful and an offering if not, stands in Keritot 1:2.",
+   "checked": "opened"
+  },
+  {
+   "find": "same-remedy-meant-or-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:4",
+   "account": "The case of the female slave is set against all other forbidden unions. It ends with the point in which this one is stricter: in it the intentional act has the same status as the unwitting one.",
+   "quote": "intentional transgression is of the same status as unwitting transgression",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "price-falls-when-fewer-are-required": [
+  {
+   "find": "break-the-price-by-cutting-demand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 1:7",
+   "account": "A pair of doves in Jerusalem rose to a golden denar. Rabban Shimon ben Gamaliel swore he would not sleep until they cost a silver denar. He entered the court and taught that five certain births need only one offering, and the others are not owed. The price then stood at a quarter of a silver denar each.",
+   "quote": "Then he entered the court and taught: if a woman had five certain births or five certain genital discharges she needs to bring only one offering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-cancel-means-at-each-stage": [
+  {
+   "find": "undo-by-how-far-it-went",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:1",
+   "account": "He learns that he did not sin. Before slaughter, the animal goes out to pasture, with three views on how. After slaughter, the blood is spilled and the flesh burned. Once the blood was tossed, the flesh may be eaten. Rabbi Yose: even with the blood still in the vessel, toss it and eat.",
+   "quote": "If he learns of it after it was slaughtered, the blood shall be spilled out and the flesh is removed to the place of burning.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "undo-by-how-far-it-went",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:2",
+   "account": "A certain asham: before slaughter it returns to the flock, after it is buried, after the blood its flesh is burned. An ox to be stoned: before, to the flock; after, it is permitted for use.",
+   "quote": "If after it was slaughtered, it shall be buried; If after the blood was tossed, the flesh must be removed to the place of burning.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-for-the-doubt-and-not-wasted": [
+  {
+   "find": "it-atoned-for-the-doubt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:2",
+   "account": "A heifer's neck is to be broken. If the matter clears before, it returns to the flock. If after, it is buried on the spot. It was from the outset brought in a matter of doubt, it atoned for the doubt, and so has served its purpose.",
+   "quote": "for it was from the outset brought in a matter of doubt, it has atoned for the doubt, and so has served its purpose",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "yearly-clearing-wipes-only-the-doubtful": [
+  {
+   "find": "the-yearly-day-clears-only-doubts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:4",
+   "account": "Those who owe a hatat or a certain asham still owe it after Yom Kippur. Those who owe an asham talui are exempt. A doubtful sin on Yom Kippur itself, even at twilight, is exempt, because the whole of the day effects atonement.",
+   "quote": "Those that are liable to asham talui’s are exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-yearly-day-clears-only-doubts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 6:5",
+   "account": "A woman who owes a bird for a doubt still owes it after Yom Kippur, because it renders her fit to eat sacrifices. If after the pinching it becomes known that it was not needed, it is buried.",
+   "quote": "because it renders her fit to eat sacrifices",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "back-before-the-close-same-case-after-it-a-new-one": [
+  {
+   "find": "relapse-inside-an-open-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:3",
+   "account": "A metzora who relapsed several times brings one sacrifice. If he brought the birds and fell ill again, they do not count for him until he has offered his hatat. Rabbi Judah says until his asham. The nazirite made unclean several times is also in this group.",
+   "quote": "If he has offered the birds and then contracted the disease again, they do not count for him until he has offered his hatat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "relapse-inside-an-open-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Keritot 2:4",
+   "account": "A woman gives birth, miscarries within eighty days, and again within eighty of that: one offering. Rabbi Judah says she brings for the first and not the second, for the third and not the fourth.",
+   "quote": "Rabbi Judah says: she brings an offering for the first and not for the second, for the third again but not for the fourth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Keritot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

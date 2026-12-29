@@ -1066,17 +1066,6 @@
    "checked": "opened"
   }
  ],
- "all-keys-with-one-man": [
-  {
-   "find": "seal-accounts-and-cup-in-one-hand",
-   "work": "Tobit",
-   "place": "Tobit 1:21-22",
-   "account": "Sarchedonus sets Achiacharus over all the accounts and affairs of his kingdom. Tobit lists his offices: cupbearer, keeper of the signet, steward and overseer of the accounts, appointed next to the king.",
-   "quote": "Now Achiacharus was cupbearer, keeper of the signet, steward, and overseer of the accounts.",
-   "source": "https://ebible.org/eng-web/TOB01.htm",
-   "checked": "opened"
-  }
- ],
  "named-carrier-while-it-cannot-be-fixed": [
   {
    "find": "keeps-him-when-none-can-cure",
@@ -1345,6 +1334,17 @@
    "account": "Tobias asks to leave because his parents no longer look to see him. Raguel asks him to stay and offers to send to his father to say how things are. Tobias says: no, send me away to my father.",
    "quote": "Tobias said, “No. Send me away to my father.”",
    "source": "https://ebible.org/eng-web/TOB10.htm",
+   "checked": "opened"
+  }
+ ],
+ "roles-that-shut-each-other-out": [
+  {
+   "find": "seal-accounts-and-cup-in-one-hand",
+   "work": "Tobit",
+   "place": "Tobit 1:21-22",
+   "account": "Sarchedonus sets Achiacharus over all the accounts and affairs of his kingdom. Tobit lists his offices: cupbearer, keeper of the signet, steward and overseer of the accounts, appointed next to the king.",
+   "quote": "Now Achiacharus was cupbearer, keeper of the signet, steward, and overseer of the accounts.",
+   "source": "https://ebible.org/eng-web/TOB01.htm",
    "checked": "opened"
   }
  ]

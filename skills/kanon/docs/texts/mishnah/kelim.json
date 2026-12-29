@@ -1,0 +1,2965 @@
+{
+ "one-home-many-pointers": [
+  {
+   "find": "ruling-carried-over-by-pointer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:5",
+   "account": "Teachers dispute whether the lining of a sound vessel contracts impurity. The text then says that the same dispute applies to the hoop of a pumpkin shell.",
+   "quote": "And the same dispute applies to the hoop of a pumpkin shell.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "ruling-carried-over-by-pointer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 7:1",
+   "account": "A rule is given for a fire-basket that was lessened: it counts while a pot above would still boil. The text adds that this was Rabbi Judah's reply about the oven set over a cistern.",
+   "quote": "This was Rabbi Judah's reply in connection with the oven that was placed over the mouth of a cistern or over that of a cellar.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-difference-would-it-make": [
+  {
+   "find": "name-the-one-case-they-differ-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:1",
+   "account": "Rabbi Meir and Rabbi Judah each give a list and a default for large containers, one in, one out. The text closes by saying there is no difference between them except a householder's baking trough.",
+   "quote": "There is no difference between Rabbi Meir and Rabbi Judah except a baking trough which belongs to a householder.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "name-the-one-case-they-differ-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 23:3",
+   "account": "After sorting things into those for riding and those for sitting, the text asks what practical difference it makes. For riding things, contact and carrying have different effects. For sitting things they have the same.",
+   "quote": "What is the practical difference between [the uncleanness of an object used for] riding upon and [one used for] sitting upon?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "record-the-retraction": [
+  {
+   "find": "school-goes-over-to-its-rival",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:2",
+   "account": "A sealed jar with a siphon in it is in a tent with a corpse. Bet Shammai says jar and liquids are clean but the siphon is unclean, and Bet Hillel says the siphon is clean too. Bet Hillel then changed their mind and ruled as Bet Shammai. No reason is given.",
+   "quote": "Bet Hillel changed their mind and ruled in agreement with Bet Shammai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-is-a-bed-a-bed": [
+  {
+   "find": "when-is-a-bed-a-bed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 16:1; Maasrot 1:5",
+   "account": "A wooden vessel can only become impure once it is finished, so 'finished' must be exact. For a bed it is the rubbing with fishskin. If the owner decides not to rub it, it is finished at that decision. Another tractate asks when a crop is ready to be tithed, and gives a chain of fallbacks: when bundled, or if never bundled when the basket is full, or if never filled when he has gathered all he wants.",
+   "quote": "If the owner determined not to sand them over they are susceptible to impurity.",
+   "source": "https://www.sefaria.org/Mishnah_Kelim.16.1",
+   "checked": "opened",
+   "also": [
+    "Bava Metzia 84a, two sages dispute whether a sword is finished at the furnace or at the water"
+   ]
+  },
+  {
+   "find": "completion-moment-named-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:6",
+   "account": "A damaged jar is found in a furnace. If it was damaged before its manufacture was complete it is not susceptible, and if after, it is.",
+   "quote": "Before its manufacture was complete it is not susceptible to impurity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "completion-moment-named-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 4:4",
+   "account": "Earthenware vessels become susceptible as soon as they are baked in the furnace. That is called the completion of their manufacture.",
+   "quote": "As soon as they are baked in the furnace, that being the completion of their manufacture.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "completion-moment-named-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:1-2",
+   "account": "A baking oven is finished when heated enough to bake spongy cakes. Rabbi Judah says a new oven must be heated to the degree that sufficed for spongy cakes in an old one. A double stove is finished when hot enough to cook the lightest of eggs, scrambled, in a saucepan.",
+   "quote": "When it is heated to a degree that suffices for the baking of spongy cakes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "completion-moment-named-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:5",
+   "account": "A sword becomes susceptible when it has been polished, and a knife when it has been sharpened.",
+   "quote": "When it has been polished. And a knife? When it has been sharpened.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "completion-moment-named-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:7",
+   "account": "A mat becomes susceptible when its rough ends are trimmed, and this is called the completion of its manufacture.",
+   "quote": "When its rough ends are trimmed, this being the completion of its manufacture.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "completion-moment-named-per-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:10",
+   "account": "A hair-net may be started from either end. Begun at the upper hem, it stays pure until the bottom is finished; begun at the bottom, until the hem is finished. The far end always closes it.",
+   "quote": "If one began from its bottom section, it remains pure until its hem is finished.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-by-deciding-to-leave-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 16:2",
+   "account": "Wooden baskets wait until the rough ends are smoothed. Those of palm-branches do not wait for the inside ends, since they are allowed to remain so. The same is said of wicker baskets for flasks or cups.",
+   "quote": "even though their ends were not smoothed off on the inside, since they are allowed to remain in this condition.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "broken-by-its-own-use": [
+  {
+   "find": "broken-by-its-own-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:1",
+   "account": "A broken vessel stops being a vessel, and stops carrying impurity, once its hole passes a size. For household vessels the size is a pomegranate. Rabbi Eliezer says it depends on what the vessel is used for. Baskets get their own sizes: a bundle of greens for the gardener's, a bundle of straw for the householder's. Rabbi Joshua wants the pomegranate for all.",
+   "quote": "[the size of the hole depends] on what it is used for",
+   "source": "https://www.sefaria.org/Mishnah_Kelim.17.1",
+   "checked": "opened"
+  },
+  {
+   "find": "hole-measured-by-what-falls-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:1-2",
+   "account": "A vessel for food becomes clean when a hole lets olives through; one for liquids when it lets liquid through. A jar is disputed: dried figs by Rabbi Shimon, walnuts by Rabbi Judah, olives by Rabbi Meir. A bucket is measured by oil.",
+   "quote": "If it was used for liquids it suffices for the hole to be big enough for liquids",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-in-while-it-can-do-its-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 7:1",
+   "account": "A householder's fire-basket lessened by under three handbreadths is still susceptible, because heated from below a pot above would still boil. Lowered further it is not, and a stone or gravel put in does not bring it back; clay does.",
+   "quote": "because when it is heated from below a pot above would still boil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-in-while-it-can-do-its-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:2-5",
+   "account": "The minimum for a list of two-ended tools is that they can do their usual work. A needle with no eye or no point is clean. A rusty needle is clean if the rust hinders sewing. A hook straightened out is clean, and bent back it resumes its status.",
+   "quote": "The minimum size for all these instruments: so that they can perform their usual work.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-in-while-it-can-do-its-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:1",
+   "account": "Broken metal vessels are each given a trial: a bucket must still draw water, a kettle heat it, wine-measures measure wine. Rabbi Eliezer wants one size for all: such as can hold perutahs.",
+   "quote": "A bucket must be of such a size as to draw water with it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-in-while-it-can-do-its-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:6",
+   "account": "A broken mirror is clean if it does not reflect the greater part of the face.",
+   "quote": "A broken mirror, if it does not reflect the greater part of the face, is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-in-while-it-can-do-its-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:1-5",
+   "account": "A damaged or marble-covered table is still unclean if there is room for cups; Rabbi Judah asks for room for pieces of food. A chair that lost seat boards which did not project is still susceptible, for people usually turn it on its side and sit on it.",
+   "quote": "for it is usual to turn it on its side and to sit on it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-in-while-it-can-do-its-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:3",
+   "account": "A chest, box or cupboard lost one leg. It can still hold things, yet it is clean, since it cannot hold them in the usual manner. Rabbi Yose says it is susceptible.",
+   "quote": "it is clean, since it cannot hold [things] in the usual manner.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stays-in-while-it-can-do-its-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:12",
+   "account": "A torn three-handbreadth cloth is tried by use: he puts it on a chair, and if his skin touches the chair it is pure. If not, it remains impure.",
+   "quote": "if he put it on a chair, and his skin touches the chair, it is pure; And if not, it remains impure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rings-of-access": [
+  {
+   "find": "nested-zones-one-more-exclusion",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:6-9",
+   "account": "The land of Israel is holier than other lands, then walled cities, the area within the wall, the Temple Mount, the chel, and the courts in turn. Most steps name who may not enter: zavim, then non-Jews and the corpse-impure, then a tevul yom, and so on. Israelites enter the priests' court only when required for laying on hands, slaying or waving. Only the high priest enters the Holy of Holies, on Yom Kippur, at the time of the service.",
+   "quote": "The Holy of Holies is holier, for only the high priest, on Yom Kippur, at the time of the service, may enter it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-step-away-costs-less": [
+  {
+   "find": "counted-steps-from-the-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:5",
+   "account": "A dead creeping thing is found in an oven. Any bread in it contracts second degree impurity, since the oven itself is of the first degree.",
+   "quote": "any bread in it contracts second degree impurity since the oven is of the first degree.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-steps-from-the-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:8",
+   "account": "A tefillin box has four compartments. Once the fourth too has been unloosed, the box is unclean only from contact. He goes back and unlooses and mends the first and the second, and it stays so. When he does the third it becomes clean, since the fourth is unclean only from contact, and what is unclean from contact cannot convey it by contact.",
+   "quote": "what is unclean from contact cannot convey uncleanness by contact.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "counted-steps-from-the-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:4",
+   "account": "A zav is carried on a bed with its mattress. Rabbi Meir says the mattress causes two grades of uncleanness and one of unfitness. Rabbi Yose gives that only to the part under ten handbreadths, and one grade less to what is beyond.",
+   "quote": "the latter causes an uncleanness of two grades and an unfitness of one grade, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "return-in-steps": [
+  {
+   "find": "access-opens-by-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:5",
+   "account": "One who emitted semen may eat none of three kinds of food: holy things, terumah and second tithe. A tevul yom may eat second tithe only. One who has yet to bring his obligatory sacrifices may eat terumah and tithe but not holy things. The text lists these as grades, from the lightest up.",
+   "quote": "If he is a tevul yom he is forbidden to eat holy things and terumah but permitted to eat [second] tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the grades are also steps back in time for one person is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "access-opens-by-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:8",
+   "account": "The same stages apply to places. A tevul yom may not enter the court of women, though he owes no hatat for doing so. One who has not yet offered his obligatory sacrifices is stopped only at the next court, of the Israelites, and if he enters that he is liable for a hatat.",
+   "quote": "The court of women is holier, for a tevul yom may not enter it, though he is not obligated a hatat for doing so.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "precedent-as-claim": [
+  {
+   "find": "why-is-this-one-different",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:4",
+   "account": "A bed frame put on props is susceptible by Rabbi Meir and Rabbi Judah, and clean by Rabbi Yose and Rabbi Shimon. Rabbi Yose asks why it differs from the frames of the Levites, which are clean. No reply is given.",
+   "quote": "Why is this different from the rectangle frames of the Levites which are clean?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "why-is-this-one-different",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:14",
+   "account": "Nothing created on the fourth and fifth days can become unclean, except a vulture's wing and a plated ostrich-egg. Rabbi Yohanan ben Nuri asks why a vulture's wing should differ from all other wings. No reply is given.",
+   "quote": "why should the wing of a vulture be different from all other wings?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "killed-and-what-it-held-goes-free": [
+  {
+   "find": "sealed-only-while-alive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:5",
+   "account": "A rooster that swallowed a dead creeping thing falls into an oven's air-space. The oven remains clean. If the rooster dies, the oven becomes unclean.",
+   "quote": "If the rooster died, the oven becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "holds-or-only-covers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:4",
+   "account": "Rabbi Meir holds all hangers susceptible but two. The sages hold all clean but four, which aid while the tool is in use. The rule: a hanger that aids in use is susceptible, and one that only hangs is clean.",
+   "quote": "that is intended to aid when the instrument is in use is susceptible to impurity and one intended to serve only as a hanger is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "holds-or-only-covers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:5",
+   "account": "The grist-dealers' and wine-press shovels are susceptible; those of grain stores and threshing-floors are clean. The rule: one meant to hold is susceptible, and one meant only to heap stuff together is clean.",
+   "quote": "that is intended to hold anything is susceptible to impurity but one intended only to heap stuff together is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "holds-or-only-covers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 16:6",
+   "account": "Gloves of winnowers, travelers and flax workers are susceptible; those of dyers and blacksmiths are clean. The rule: what is made for holding is susceptible, and what only guards against sweat is clean.",
+   "quote": "but that which only affords protection against perspiration is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "holds-or-only-covers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:3",
+   "account": "Finger-coverings are all pure except the fig-pickers', since that one holds the sumac berries. If it is torn and cannot hold the greater part of a berry it is pure. The hand-coverings of thorn-pickers are pure.",
+   "quote": "All finger-coverings are pure except that of fig-pickers, since the latter holds the sumac berries.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "holds-or-only-covers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 16:8",
+   "account": "Sheaths and cases for swords, razors and tablets are susceptible, and the covering of a club, bow or spear is clean. A flute case counts if the flute goes in from above and not if from the side. The rule: a case is susceptible, a mere covering is clean.",
+   "quote": "that which serves as a case is susceptible to uncleanness, but that which is merely a covering is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "short-rule-then-how-so": [
+  {
+   "find": "rule-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:6",
+   "account": "Wood that serves metal is susceptible and metal that serves wood is clean. The text asks how so, and answers with a lock and then a ring, each made both ways.",
+   "quote": "How so? If a lock is of wood and its clutches are of metal, even if only one of them is so, it is susceptible to impurity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:7-8",
+   "account": "All vessels are said to have an outer side, an inner side and a part to hold them by. After the teachers' limits the text asks how so, and gives clean hands holding a cup that is unclean outside.",
+   "quote": "How so?If one's hands were clean and the outer side of a cup was unclean, one may hold it by its holding-place",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "when-is-this-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:8",
+   "account": "Hole sizes are given for the stoppers of jars. The question is asked twice. The sizes hold when the jars were made for wine, and when the holes were not made by a person. Otherwise the smallest hole makes them unclean.",
+   "quote": "When is this so? When the jars were made for wine, but if they were made for other liquids, if they have even the smallest hole, they are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "when-is-this-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:1",
+   "account": "A householder's chain is clean. Rabbi Yose asks when this is so. It holds when the chain attaches to one door. If it attaches to two, or has a snail-shaped piece at its end, it is susceptible.",
+   "quote": "Rabbi Yose said: When is this so? When it attaches to one door",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "when-is-this-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:9",
+   "account": "A box that opens at the side is susceptible to both midras and corpse uncleanness. Rabbi Yose asks when this applies: when it is under ten handbreadths high, or has no rim a handbreadth deep.",
+   "quote": "Rabbi Yose said: When does this apply? When it is less than ten handbreadths in height or when it does not have a rim one handbreadth deep.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-works-counts-and-what-adorns-does-not": [
+  {
+   "find": "working-parts-count-ornament-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:4-5",
+   "account": "The susceptible parts of a wagon are listed: the metal yoke, the cross-bar, the pole-pin and any nail that holds its parts together. The clean ones follow: a yoke only plated, side-pieces for ornament, tubes that give out a noise, and all other nails. The rim of the wheel, the lead at the necks of the cattle and the mountings are clean too, and no reason is given.",
+   "quote": "and any nail that holds any of its parts together.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "working-parts-count-ornament-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:2",
+   "account": "A staff with a nail like an axe at its end, or studded with nails, is susceptible; Rabbi Shimon asks for three rows. Wherever the nails were put in as ornament the staff is clean.",
+   "quote": "In all cases where he put them in as ornamentation the staff is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "working-parts-count-ornament-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:4-6",
+   "account": "A wooden door bolt only plated with metal is not susceptible. A metal spindle-knob is disputed between Rabbi Akiva and the sages, but if only plated it is clean. A spindle, a rod and a pipe are susceptible if they are of metal and clean if only plated.",
+   "quote": "if they are of metal, but if they are only plated [with metal] they are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "working-parts-count-ornament-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:4",
+   "account": "The teachers differ on whether ornament matters for scroll covers. Bet Shammai holds them susceptible whether decorated or not. Bet Hillel says the decorated are pure and the plain are susceptible. Rabban Gamaliel says both are pure.",
+   "quote": "those that are decorated are pure, but those that are not decorated are susceptible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "helper-takes-the-rank-of-what-it-serves": [
+  {
+   "find": "accessory-follows-what-it-serves",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:2",
+   "account": "Hooks are sorted: a couch's is susceptible and a bed pole's is clean, a chest's is and a fish trap's is not. The general rule is that a hook takes after the vessel it is attached to. By themselves all of them are clean.",
+   "quote": "any hook that is attached to a susceptible vessel is susceptible to impurity, but one that is attached to a vessel that is not susceptible to impurity is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "accessory-follows-what-it-serves",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:6",
+   "account": "Wood that serves a metal vessel is susceptible, and metal that serves a wooden one is clean. A wooden lock with metal clutches is susceptible even if only one clutch is metal. A metal lock with wooden clutches is clean. A ring goes by the ring and not by its seal.",
+   "quote": "Wood that serves a metal vessel is susceptible to impurity, but metal that serves a wooden vessel is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-means-fastened-not-touching": [
+  {
+   "find": "bonded-or-only-stacked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:8-9",
+   "account": "An oven cut into rings each under four handbreadths is clean. Plastered over, it can become unclean again once heated enough. If sand or gravel is kept between plaster and wall it remains clean whoever bakes in it. Hoops put back on a cut oven leave it clean, but clay makes it susceptible at once, since it was heated before.",
+   "quote": "If he plastered it with clay, it becomes susceptible to impurity and there is no need to heat it since it was once heated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bonded-or-only-stacked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:10",
+   "account": "He cuts the oven into rings and puts sand between each pair. Rabbi Eliezer says it is clean and the sages say it is unclean. The text names it the oven of Akhnai.",
+   "quote": "Rabbi Eliezer says: it is clean. But the sages say: it is unclean. This is the oven of Akhnai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bonded-or-only-stacked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 6:1",
+   "account": "Three props joined to the ground with clay so that a pot can sit on them are susceptible. Three nails set in the ground for the same use are not. Two stones joined with clay make a stove, though Rabbi Judah wants a third stone or a wall. If only one of the two is joined, it is no stove.",
+   "quote": "If one stone was joined with clay and the other was not joined with clay, [the structure] is not susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-by-two-opposite-sides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:7",
+   "account": "A patch sewn on by one side is not connected, and by two opposite sides it is. Sewn in the shape of a gamma, Rabbi Akiva says the cloth is unclean and the sages say clean. Rabbi Judah limits this to a cloak: on an undershirt a patch sewn by its upper side is connected and by its lower side is not.",
+   "quote": "If it was sewn on by two opposite sides, it is considered connected.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-by-two-opposite-sides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:3",
+   "account": "A fender round an oven under four handbreadths high is clean. But if it was joined to the oven, even by only three stones, it is unclean.",
+   "quote": "If it was joined to it, even if only by three stones, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrapper-that-carries-the-load-is-core": [
+  {
+   "find": "lining-counts-when-it-does-the-holding",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:5",
+   "account": "One lines a sound vessel. Rabbi Meir and Rabbi Shimon say the lining contracts impurity. The sages say it does so only over a cracked vessel. The same dispute applies to the hoop of a pumpkin shell.",
+   "quote": "a lining over a sound vessel is not susceptible to impurity, and only one over a cracked vessel is susceptible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "lining-counts-when-it-does-the-holding",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:6-7",
+   "account": "What touches the lining of an oven, or the mortar on a cauldron, is unclean; what touches potter's clay on the cauldron is clean. The pitch lining of copper vessels is clean, but if they are used for wine it is unclean.",
+   "quote": "Copper vessels which were lined with pitch the lining is clean, But if they are used for wine, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "lining-counts-when-it-does-the-holding",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:5",
+   "account": "A jar's outer layer has peeled off but its pitch lining is whole. Rabbi Judah says it does not protect its contents, and the sages say it does. They divide the same way over fish-brine pots sealed with gypsum level with the brim.",
+   "quote": "Rabbi Judah says: they do not protect. But the sages say: they do protect.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "lining-counts-when-it-does-the-holding",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:11",
+   "account": "An oven of stone or metal is clean, though the metal one is unclean as a metal vessel. If it was holed or cracked and he lined it with plaster or a rim of clay, it is unclean. A stove with a clay lining remains clean, inside or outside; Rabbi Judah says that a lining inside makes it unclean and one outside does not.",
+   "quote": "if [the lining was] inside it is unclean but if outside it remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exempt-alone-bound-while-attached": [
+  {
+   "find": "exempt-part-bound-while-joined",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:5",
+   "account": "The scorpion-shaped bit of a bridle is susceptible and the cheek-pieces are clean. Rabbi Eliezer holds the cheek-pieces susceptible too, and the sages hold to the bit alone. When they are joined together it is all susceptible.",
+   "quote": "When they are joined together it is all susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "exempt-part-bound-while-joined",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:7",
+   "account": "The branches of a candlestick are clean and its cups and base are susceptible. While they are joined together the whole is susceptible. A horn and its mouthpiece are ruled the same way.",
+   "quote": "the branches of a candlestick are clean. And the cups and the base are susceptible to impurity, But while they are joined together the whole is susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-parts-when-touched-count-as-the-whole": [
+  {
+   "find": "map-of-parts-that-carry-touch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 21:1-2",
+   "account": "On a loom the beams, harnesses and sley are clean to touch; the woof, the standing warp and a spool to be shot back are not. On a plough the yoke and thick ropes are clean to touch even in use; the tail piece, knee and handle are not. Rabbi Judah frees the guides, since they only serve to increase the soil.",
+   "quote": "Rabbi Judah says that he remains clean if he touched the guides since they only serve to increase the soil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.21?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "map-of-parts-that-carry-touch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 21:3",
+   "account": "One who touches the handle of a saw at either end becomes unclean. Its string, cord, cross-piece and side-pieces do not affect him. Rabbi Judah says the same of the frame of a large saw.",
+   "quote": "One who touches the handle of a saw at either end becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.21?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "map-of-parts-that-carry-touch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 23:1",
+   "account": "If a ball, mould, amulet or tefillin was torn, touching them makes one unclean but touching what is inside does not. With a torn saddle touching its contents does, because the stitching joins them.",
+   "quote": "If a saddle was torn, one that touches its contents unclean, because the stitching joins them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-goes-by-one-feature-of-the-build": [
+  {
+   "find": "only-what-has-an-inside-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:1",
+   "account": "Vessels of wood, leather, bone or glass that are simple are clean. If they form a receptacle they are unclean.",
+   "quote": "If they are simple they are clean If they form a receptacle they are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-has-an-inside-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:3",
+   "account": "A list of earthen things not susceptible to impurity runs from a rimless tray to a table, a ship and an earthen lamp. It is closed by a general rule: an earthen vessel with no inner part is not susceptible on its outer sides.",
+   "quote": "any among earthen vessels that has no inner part is not susceptible to impurity on its outer sides.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-has-an-inside-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:15-17",
+   "account": "A receptacle of any size makes a thing susceptible. So a whetting-board with a place for oil and a tablet with a place for wax are susceptible, and those without are clean. A reed-tube cut for holding stays clean until all its pith is removed.",
+   "quote": "If one made a receptacle whatever its size it is susceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-has-an-inside-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 23:5",
+   "account": "A fishing net is susceptible because of its bag. Nets, snares, bird-traps and slings are susceptible, while a fish-trap, a bird-basket and a bird-cage are not. For these last no reason is given.",
+   "quote": "A fishing net is susceptible to uncleanness on account of its bag.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-has-an-inside-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:1-2",
+   "account": "Flat glass is pure and glass with a receptacle is susceptible. A glass tray is pure, but with a rim it is susceptible. A large spoon placed on a table is susceptible if it can hold anything at all; if it cannot, Rabbi Akiva still holds it susceptible and Rabbi Yohanan ben Nuri holds it pure.",
+   "quote": "Glass vessels--those that are flat are pure and those that have receptacles are susceptible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-feature-marks-the-class",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:9",
+   "account": "A pit or a glass-blowers' oven is unclean if it has a place on which a pot may be set. The furnaces of lime-burners, glaziers and potters are clean. For a purna the first view asks for a frame, Rabbi Judah for coverings, and Rabban Gamaliel for edges.",
+   "quote": "if it has a place on which a pot may be set, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-feature-marks-the-class",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:1",
+   "account": "The question is which goods have separate laws for outer and inner sides. Rabbi Judah gives them to all vessels, such as cushions and sacks. Rabbi Meir goes by one feature: with loops they have them, without loops they do not.",
+   "quote": "any vessel that has loops has [different laws] for inner and outer sides but one that has no loops does not have different laws for outer and inner sides.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-label-over-unlike-cases": [
+  {
+   "find": "one-name-three-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 24:1-3",
+   "account": "A bent shield is susceptible to midras uncleanness, an arena shield to corpse uncleanness, and a toy shield to none. Wagons are sorted by build: like a cathedra, like a bed, for stones. Baking-troughs are sorted by state: split, whole, or holding the prescribed measure.",
+   "quote": "And the Arabian toy shield is pure from all uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-name-three-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 24:4-16",
+   "account": "Boxes, leather covers, bases, tablets, beds, baskets, mats, water skins, hides, sheets, napkins, boots and hair nets follow in the same three steps. Most are told apart by the user or the use: a sheet for lying on, as a curtain, or as a wall decoration.",
+   "quote": "One used for lying upon is susceptible to midras uncleanness; One used as a curtain is susceptible to corpse uncleanness; And one used as a mural decoration is free from all uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-rim-round-them-all-makes-one-space": [
+  {
+   "find": "compartments-separate-unless-common-rim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:7",
+   "account": "In a tray made up of dishes, one defiled dish does not make the rest unclean. If a rim projects above the dishes' rims and one is defiled, all are unclean. The same goes for a spice-box and a double ink-pot, of which Rabbi Yohanan ben Nuri says that the thickness of the wall is divided between the two sides.",
+   "quote": "But if it had a rim that projected above the rims of the dishes and one of them was defiled all are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "compartments-separate-unless-common-rim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 6:2",
+   "account": "The butchers' stove has stones placed side by side. If one of these stoves contracts impurity, the others do not become unclean.",
+   "quote": "if one of the stoves contracted impurity, the others do not become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "compartments-separate-unless-common-rim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:8",
+   "account": "Pans are nested with their rims level: a dead creeping thing in one makes only that one unclean. If they are holed enough to let liquid in and it is in the uppermost, all become unclean; if in the lowest, only that one. If the lowest projects above the uppermost, both are unclean.",
+   "quote": "that pan alone becomes unclean but all the others remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "compartments-separate-unless-common-rim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:2",
+   "account": "A bag is within another bag, and one of them becomes unclean from a liquid. The other does not become unclean.",
+   "quote": "If a bag was within another bag and one of them became unclean from a liquid, the other does not become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tallest-wall-is-the-real-border": [
+  {
+   "find": "tallest-rim-sets-the-border",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 4:4",
+   "account": "An earthen vessel has three rims. If the innermost is highest, all outside it is not susceptible; if the outermost, all within it is; if the middle one, what is within it is and what is outside it is not. If they are equal, Rabbi Judah deems the middle one divided, and the sages hold that none is susceptible.",
+   "quote": "If they were equal in height: Rabbi Judah says: the middle one is deemed to be divided.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "half-each-and-all-of-it-to-the-one-who-stays": [
+  {
+   "find": "shared-part-split-then-passes-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 6:3",
+   "account": "Two stoves are made of three stones and one outer stone is defiled. The half of the middle stone that serves it is unclean and the other half stays clean. If the clean outer stone is removed the middle one goes wholly to the unclean; if the unclean one is removed, wholly to the clean. If both outer ones are defiled and the middle is large, each is allotted enough to support a pot and the rest is clean.",
+   "quote": "If the clean one was removed, the middle one is regarded as completely transferred to the unclean one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-part-split-then-passes-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 6:4",
+   "account": "A two-stone stove is defiled, and a fresh stone is set by the outer side of each. The inner half of each old stone stays unclean while its outer half is clean. If the clean stones are removed, the others revert to their impurity.",
+   "quote": "If the clean stones are removed the others revert to their impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-part-split-then-passes-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:2",
+   "account": "If two ovens stand next to one another, one handbreadth of what is between is allotted to this one and one to the other. The remainder is clean.",
+   "quote": "they allot one handbreadth to this one and one to the other and the remainder is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-as-much-cord-as-the-work-needs": [
+  {
+   "find": "only-the-needed-length-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:8",
+   "account": "A holed jar was stopped with more pitch than was necessary. What touches the needed part is unclean, and what touches the unneeded part is clean. Pitch that merely dripped on the jar does not count.",
+   "quote": "But that which touches the unneeded portion is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-the-needed-length-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:1",
+   "account": "Bed rope counts with the bed once three rows of mesh are knotted. If another rope is tied on, from the knot inwards a toucher becomes unclean and from the knot outwards he stays clean. Of the loose ends only what the knot needs counts; Rabbi Judah says three fingerbreadths.",
+   "quote": "any one that touches that part which is needed for it becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-the-needed-length-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:3",
+   "account": "If a pole itself was made into a yarn winder, only the part needed for use is susceptible. If it was made into a seat, only the place of the seat is.",
+   "quote": "If the pole itself was turned into a seat, only the place of the seat is susceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-the-needed-length-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 29:1-8",
+   "account": "A table of lengths is given: a common plumb-line twelve cubits, the carpenters' eighteen, the builders' fifty, the plasterers' any length. Goldsmiths' scale cords count to three fingerbreadths and shopkeepers' to a handbreadth. Shafts run from three fingerbreadths to seven handbreadths and more, with the two schools a handbreadth apart on shovels. Extra plumb-line is pure even if he wanted to keep it; extra shaft, if he wanted it, is susceptible.",
+   "quote": "The parts that exceed these lengths, even if it was desired to retain them, are pure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.29?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-the-middle-length-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:3-4",
+   "account": "The overhang of a mattress is disputed. Rabbi Meir calls it unclean at any length. Rabbi Yose says only what is shorter than ten handbreadths. A remnant of a mattress stays unclean at seven handbreadths, enough for a donkey's covering.",
+   "quote": "Rabbi Yose says: only that which is shorter than ten handbreadths.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "near-side-closeness-far-side-touch": [
+  {
+   "find": "near-zone-both-ways-far-zone-touch-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:6",
+   "account": "An oven is half filled with earth. The part from the earth down contracts impurity by contact only. The part above it also contracts it from the air-space.",
+   "quote": "the part from the earth downwards contracts impurity by contact only",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "near-zone-both-ways-far-zone-touch-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 7:5",
+   "account": "Rabbi Meir says that props on a stove, up to three fingerbreadths high or within three of the rim, contract impurity by contact and air-space. The parts beyond that contract it by contact only. Rabbi Shimon says in each case that they are clean.",
+   "quote": "the parts which are within three fingerbreadths contract impurity by contact and through air-space",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "screen-in-the-room-is-no-separate-room": [
+  {
+   "find": "only-a-whole-container-isolates",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:1-2",
+   "account": "An oven partitioned with boards or hangings is wholly unclean if the creeping thing is in one compartment. A hive broken and stopped with straw does not isolate. If the hive is complete, the oven stays clean when the thing is in the hive, and the food in the hive stays clean when it is in the oven.",
+   "quote": "An oven which they partitioned with boards or hangings, and in it was found a sheretz in one compartment, the entire oven is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-a-whole-container-isolates",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:3",
+   "account": "Netting with no frame sinks a little into an oven's mouth. Impurity passes both ways through it, since only vessels protect in an earthen vessel. A full jar beneath the oven's bottom stays clean.",
+   "quote": "since only vessels afford protection against an impurity in an earthen vessel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "buried-in-it-is-not-shielded-by-it": [
+  {
+   "find": "sunk-in-shares-the-hosts-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:1",
+   "account": "A needle or ring shows in an oven's floor without sticking out. If baking dough of medium stiffness would touch it, the oven is unclean. In the plaster of an oven with a tight lid it is unclean if the oven is and clean if the oven is.",
+   "quote": "If the oven is unclean, they are unclean, If the oven is clean, they are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sunk-in-shares-the-hosts-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:6",
+   "account": "A hook sunk in a spindle, or a ring in a brick, was clean and is brought into a tent with a corpse. They become unclean. If they then fall into the air-space of a clean oven they make it unclean, yet terumah bread that touched them stays clean.",
+   "quote": "and all these were clean, and then they were brought into a tent in which was a corpse, they become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-plugs-make-one-more-seam": [
+  {
+   "find": "every-joint-sealed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:6",
+   "account": "A holed jar stopped with a vine shoot protects only when plastered at the sides. With two shoots he must also plaster between them. Boards on an oven are the same. If the boards are fastened with pegs or bamboo joints there is no need to plaster the middle.",
+   "quote": "unless he plastered it at the sides and also between the one shoot and the other.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "container-if-it-survives-being-opened": [
+  {
+   "find": "opened-without-tearing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 16:5",
+   "account": "The palm wrapping in which dates are left is susceptible if they can easily be put in and taken out. If this cannot be done without tearing or undoing it, it is clean.",
+   "quote": "but if this cannot be done without tearing it or undoing it, it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "known-sequence-used-as-an-index": [
+  {
+   "find": "sorted-by-day-of-making",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:14",
+   "account": "What was created on the first, third and sixth days can become unclean. What was created on the second, fourth and fifth cannot, except a vulture's wing or a plated ostrich-egg.",
+   "quote": "The laws of uncleanness can apply to what was created on the first day. There can be no uncleanness in what was created on the second day.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "can-it-be-slipped-off-settles-four-questions": [
+  {
+   "find": "one-coupling-test-four-answers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:2",
+   "account": "If a chest's carriage can be slipped off, it is not connected, not measured with it, gives no protection with it in a corpse's tent, and may not be drawn along on Shabbat if it holds money. If it cannot be slipped off, all four are reversed. An arched top is judged by whether it is fixed.",
+   "quote": "If it cannot be slipped off, it is regarded as connected, it is included in its measurement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-thing-only-while-in-use": [
+  {
+   "find": "joined-only-while-in-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:3",
+   "account": "A stick used as a handle for a hatchet is connected for uncleanness at the time of use. So is a yarn winder. Fixed to a pole, the winder is susceptible but is not connected to the pole.",
+   "quote": "it is regarded as connected for uncleanness at the time of use.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-only-while-in-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 21:3",
+   "account": "A mole-trap is clean. Rabbi Judah says that when it is stretched the separate parts are regarded as connected.",
+   "quote": "when it is stretched, the separate parts are [regarded as] connected.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.21?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-clean-place-to-hold-a-dirty-cup": [
+  {
+   "find": "a-safe-place-to-hold-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:7-8",
+   "account": "All vessels have outer and inner sides and a part by which they are held. The teachers limit this: Rabbi Tarfon to a large wooden trough, Rabbi Akiva to cups, Rabbi Meir to unclean and clean hands, Rabbi Yose to clean hands only. In the example clean hands hold an unclean cup by its holding-place without worry. One drinking from it need not worry for the liquid in his mouth.",
+   "quote": "one may hold it by its holding-place and need not be concerned lest his hands have contracted uncleanness from the outer side of the cup.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "begins-with-the-harm-and-ends-on-the-free": [
+  {
+   "find": "book-ends-on-the-clean-side",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:4",
+   "account": "The last ruling of the tractate is that a glass funnel is clean. Rabbi Yose then speaks to the tractate by name and calls it happy, for it began with uncleanness and ended with cleanness.",
+   "quote": "Happy are you Kelim; for you began with uncleanness, but you ended with cleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sorted-by-what-changes-the-answers": [
+  {
+   "find": "rules-filed-by-material",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:1",
+   "account": "After the chapters on earthen vessels and ovens the metal block opens. Flat or hollow, metal is susceptible; breaking cleans it; remaking brings the former impurity back.",
+   "quote": "On being broken they become clean. If they were re-made into vessels they revert to their former impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-filed-by-material",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:1",
+   "account": "The next block opens for wood, leather, bone and glass. Flat ones are clean and hollow ones susceptible, and breaking and remaking are answered in turn.",
+   "quote": "those that are flat are clean and those that form a receptacle are susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-filed-by-material",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:1",
+   "account": "The last block, on glass, opens with the same answers in the same order: flat, hollow, broken, made again.",
+   "quote": "After they are broken they become clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ladder-of-people-and-ladder-of-places": [
+  {
+   "find": "two-ladders-of-ten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:5",
+   "account": "Ten grades of impurity that come from a person are announced and then listed. They run from one who lacks only his sacrifices, through the tevul yom and the metzora, to a severed limb.",
+   "quote": "There are ten [grades of] impurity that emanate from a person",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-ladders-of-ten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:6-9",
+   "account": "Ten grades of holiness are announced next and listed from the land inward. The court of women bars a tevul yom, and the court of the Israelites bars one who has not yet offered his sacrifices.",
+   "quote": "There are ten grades of holiness: the land of Israel is holier than all other lands.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Ten are announced, but eleven places are named as the list stands, from the land of Israel to the Holy of Holies (counted for this check).",
+   "checked": "opened"
+  }
+ ],
+ "each-grade-named-by-one-thing-more-it-can-do": [
+  {
+   "find": "rank-by-one-added-power",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:1-4",
+   "account": "The sources of impurity are listed from the weakest up. The first group conveys by contact but not by being carried; those above them convey by carrying too; further up come one who affects what he lies on, one that conveys even from under a heavy stone, and the metzora, who conveys by entering a house. The corpse is last, for it conveys by a tent over it, which none of the others does.",
+   "quote": "More strict than all these is a corpse, for it conveys impurity by ohel (tent) whereby all the others convey no impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rank-by-one-added-power",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:1",
+   "account": "Five materials are ranked by how many kinds of uncleanness they can take: earthenware one, wood two, leather three, sack-cloth four, cloth five. Each step up is explained by the one kind it adds: wood as a seat, leather as a tent, sack-cloth as woven work, cloth at a size of only three by three fingerbreadths.",
+   "quote": "Cloth is susceptible to five categories of uncleanness; Sack-cloth is susceptible to four; Leather to three; Wood to two; And an earthenware vessel to one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rebuilding-does-not-shorten-the-wait": [
+  {
+   "find": "no-shortcut-through-the-timed-steps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:7",
+   "account": "Rabbi Eliezer holds that metal vessels can become clean even when broken; Rabbi Joshua says only when whole. The case is a vessel sprinkled, broken, recast and sprinkled again in one day. Rabbi Eliezer calls it clean. Rabbi Joshua says there is no effective sprinkling earlier than the third and seventh day.",
+   "quote": "there can be no effective sprinkling earlier than on the third and the seventh day.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "duties-grow-with-the-number-of-times": [
+  {
+   "find": "count-of-events-sets-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:5",
+   "account": "A zav who has seen two discharges conveys impurity to what he lies or sits on and must immerse in running water, but owes no sacrifice. If he saw three discharges he must bring the sacrifice.",
+   "quote": "If he saw three discharges he must bring the sacrifice.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-object-judged-by-who-works-with-it": [
+  {
+   "find": "same-object-by-whose-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:5",
+   "account": "The extra piece of a householder's oven is clean, but the bakers' is unclean because he rests the spit on it. The extra part of the olive cookers' boiler is susceptible, and that of the dyers' is not.",
+   "quote": "The additional piece of a householder's oven is clean, but that of bakers is unclean because he rests the roasting spit on it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-object-by-whose-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:1-4",
+   "account": "Pairs of verdicts run through the metal goods. A wholesalers' chain is susceptible and a householders' chain is clean; porters' hooks are clean and peddlers' susceptible; a physicians' cupboard door is susceptible and a householders' is clean. Rabbi Yose limits the chain rule to one that attaches to a single door.",
+   "quote": "The hooks of porters are clean but those of peddlers are susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-object-by-whose-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:2-3",
+   "account": "Bakers' boards are susceptible and householders' are clean, unless he dyed them red or saffron. The container of the flour-dealers' sifter is susceptible and a householder's is clean. Rabbi Judah adds a hairdresser's, since girls sit in it while their hair is dressed.",
+   "quote": "baking-boards are susceptible to impurity, but those used by householders are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-object-by-whose-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:17",
+   "account": "The base of the goldsmiths' anvil is susceptible, but the blacksmiths' is clean. No reason is given.",
+   "quote": "anvil is susceptible to uncleanness, but that of the blacksmiths is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-place-with-its-own-rule-beside-each": [
+  {
+   "find": "reserved-domain-has-its-own-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:6",
+   "account": "Ordinary harps are susceptible and the Levites' harps are clean. All liquids are, except those of the Temple slaughtering house. All scrolls convey impurity to the hands, except the scroll of the Temple courtyard.",
+   "quote": "All scrolls convey impurity to the hands, excepting the scroll of the Temple courtyard.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "reserved-domain-has-its-own-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:9",
+   "account": "Here the sacred side has fewer distinctions. Holy vessels have no separate outer and inner sides and no part to hold them by. For sacred use one may not immerse vessels one within another.",
+   "quote": "Holy vessels do not have outer and inner sides or a part by which they are held.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-only-if-the-crew-would-let-him": [
+  {
+   "find": "get-up-and-let-us-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:3",
+   "account": "A seat fixed to the beam of an olive-press is susceptible but not connected to the beam. If the end of a beam was itself turned into a seat it remains clean, because people would tell him to get up and let them do their work.",
+   "quote": "because people would tell him, \"Get up and let us do our work.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "their-deed-counts-their-word-does-not": [
+  {
+   "find": "whose-intention-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:8",
+   "account": "A householder's hides become susceptible by his intention, and a tanner's do not. A thief's do and a robber's do not. Rabbi Shimon reverses the last two, since after a theft the owner does not give up hope of recovery.",
+   "quote": "The hides of a householder become susceptible to uncleanness by intention, but those that belong to a tanner do not become susceptible by mere intention.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "whose-intention-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:15",
+   "account": "Children hollow out a pomegranate, an acorn or a nut to measure dust, or make them into scales. These are susceptible, since a child's act is valid though his intention is not.",
+   "quote": "since in the case of children an act is valid though an intention is not.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-and-marked-reason-unknown": [
+  {
+   "find": "rule-kept-with-no-reason-found",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:7",
+   "account": "Broken grappling-irons with their hooks left are still susceptible. A pitch-fork, rake or comb that lost a tooth and had it replaced in metal is susceptible. Of all these Rabbi Joshua says that the scribes brought in a new principle, and he has no explanation to offer.",
+   "quote": "the scribes have here introduced a new principle of law, and I have no explanation to offer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rulings-kept-per-judge-with-a-count": [
+  {
+   "find": "dissents-gathered-by-dissenter",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:5",
+   "account": "Rabbi Zadok's views on a money-changer's nail, a grist-dealer's chest and a sundial's nail are given singly. Then they are summed up as three things he holds susceptible and the sages hold clean. The sages' ruling stands beside each.",
+   "quote": "There are three things which Rabbi Zadok holds to be susceptible to impurity and the sages hold clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "dissents-gathered-by-dissenter",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:6",
+   "account": "Four things follow that Rabban Gamaliel holds susceptible and the sages do not, such as metal vessels still unshaped. The list ends with the point on which the sages agree with him: a plate split into a large and a small part.",
+   "quote": "And the sages agree with Rabban Gamaliel in the case of a plate that was divided into two parts",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "example-handed-down-without-its-rule": [
+  {
+   "find": "what-was-the-example-for",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:5",
+   "account": "The text asks why the pomegranates of Baddan were mentioned. Rabbi Meir says that they make others forbidden at any quantity. Rabbi Yohanan ben Nuri says as a measure for holes. Rabbi Akiva says for both. Rabbi Yose says they and the leeks of Geba were named only to show that they must be tithed everywhere with certain tithe.",
+   "quote": "And why did they mention the pomegranates of Baddan?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-was-the-example-for",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:2",
+   "account": "For an ox-goad two numbers are handed down, seven handbreadths and four. Rabbi Judah says they mark its outer part, which has laws of its own. Rabbi Meir says there is no such distinction, and the numbers were mentioned only for its remnants.",
+   "quote": "the four and the seven handbreadths were mentioned only in regard to its remnants.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-if-i-say-it-and-harm-if-i-do-not": [
+  {
+   "find": "harm-in-saying-harm-in-silence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:16",
+   "account": "A balance beam with a receptacle for metal, a carrying-stick for money, a beggar's cane for water, and a stick for a mezuzah and pearls are susceptible. Of all these Rabbi Yohanan ben Zakkai cries oy if he mentions them and oy if he does not. The text gives no reason.",
+   "quote": "Oy to me if I should mention them, Oy to me if I don't mention them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That such things serve for cheating, so that naming them teaches it, is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "both-steps-make-it-part-of-the-house",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:2",
+   "account": "Every metal vessel with a name of its own is susceptible. A door, a bolt, a lock, a hinge and the like are excepted, since they are intended to be attached to the ground.",
+   "quote": "since these are intended to be attached to the ground.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "measured-by-the-least-that-does-a-job": [
+  {
+   "find": "minimum-size-set-per-material",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:2",
+   "account": "Cloth counts for midras at three handbreadths square and for corpse uncleanness at three fingerbreadths. Sack-cloth needs four handbreadths, leather five, matting six, for both alike. Rabbi Meir says sack-cloth in its first condition waits until its manufacture is completed.",
+   "quote": "Sack-cloth when it is four handbreadths by four handbreadths. Leather, five handbreadths by five handbreadths. And matting, six handbreadths by six handbreadths.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "minimum-size-set-per-material",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:8",
+   "account": "Poor men's clothes count for midras though none of their pieces is three fingerbreadths square. Very thick or thin materials are not governed by that minimum.",
+   "quote": "though made up of pieces none of which is three [fingerbreadths] square are susceptible to midras uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-wall-than-gap": [
+  {
+   "find": "only-a-whole-container-isolates",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:6",
+   "account": "A tightly lidded pot in an oven holds leaven and a creeping thing with a partition between them. The oven is unclean but the leaven is clean. An opening of one handbreadth in the partition makes all unclean.",
+   "quote": "If in the partition there was an opening of one handbreadth, all become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "high-bar-to-start-low-bar-to-continue": [
+  {
+   "find": "one-line-to-enter-another-to-stay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:2",
+   "account": "Wicker vessels are not susceptible until their rim is finished. After that they are unclean even when their edges have fallen away and only the slightest trace is left.",
+   "quote": "after their rim has been finished, even though their edges fell away leaving only the slightest trace of them, they are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-line-inside-the-doorway": [
+  {
+   "find": "line-at-the-inner-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:7-8",
+   "account": "A creeping thing in an oven's eye-hole, outside the inner edge, leaves it clean. For the place where wood is put, Rabbi Judah says within the outer edge is unclean, the sages say outside the inner edge is clean, and Rabbi Yose draws the line under the spot where the pot is set. Where the bath-keeper, dyer or olive-boiler sits, the stove stays clean.",
+   "quote": "But the sages say: if it was outside the inner edge [the stove] remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "when-does-the-conversion-take",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:9",
+   "account": "A hide with midras uncleanness is to be cut into straps or sandals. Rabbi Judah says it is clean as soon as he puts the knife to it. The sages say not until it is reduced to under five handbreadths. Rabbi Elazar bar Zadok says even a napkin made from a hide stays unclean.",
+   "quote": "it does not become clean until he has reduced its size to less than five handbreadths.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "when-does-the-conversion-take",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:6",
+   "account": "A sheet is made into a curtain. Bet Shammai says its midras status ends when the loops have been tied to it, Bet Hillel when it has been attached, and Rabbi Akiva when it has been fixed.",
+   "quote": "Bet Hillel says: when it has been attached. Rabbi Akiva says: when it has been fixed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "when-absorbed-part-loses-its-own-name",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:2",
+   "account": "A tube attached to the end of a staff or to a door is clean. If it was once an independent vessel and then was fixed on, it remains susceptible. Bet Shammai says it becomes pure when it is damaged, and Bet Hillel says when it is joined on.",
+   "quote": "Bet Shammai says: when it is damaged; And Bet Hillel says: when it is joined on.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "both-steps-make-it-part-of-the-house",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:5",
+   "account": "A wood block on a wall that was fixed but not built on, or built on but not fixed, is susceptible; if both, it is clean. The same three cases are given for matting over roof-beams, with plasterwork.",
+   "quote": "If he fixed it and also built upon, it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-measure-differs-by-the-rule": [
+  {
+   "find": "the-measure-differs-by-the-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:11",
+   "account": "Some measures are small: liquid and dry goods go by the Italian standard. Some vary with the person: the handful of a minhah, both hands full of incense, the cheek full drunk on Yom Kippur, the two meals of an eruv.",
+   "quote": "Sometimes they stated a measure that varied according to the individual concerned",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-measure-differs-by-the-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:12",
+   "account": "Some measures are large: a ladleful of corpse mould is by the big ladle of physicians, a split bean is the Cilician kind, and a date on Yom Kippur is a large one with its pit. A light hole has two sizes, by whether it was made by hand.",
+   "quote": "A ladleful of corpse mould refers to the big ladle of physicians",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-measure-differs-by-the-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:10",
+   "account": "Rabbi Meir says all cubits were moderate except those for the golden altar, the horns, the surround and the base. Rabbi Judah says the building's cubit had six handbreadths and the vessels' cubit five.",
+   "quote": "the cubit used for the building was one of six handbreadths and that for the vessels one of five handbreadths.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-lot-goes-by-the-stricter": [
+  {
+   "find": "one-thread-of-the-stricter-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:13",
+   "account": "What grows in the sea is clean; Rabbi Akiba excepts the sea-dog, because it seeks refuge on dry land. If a vessel of sea stuff has anything from the land joined to it, even a thread or cord that is susceptible, it is unclean.",
+   "quote": "even if only a thread or a cord, if it is susceptible to uncleanness, they are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-thread-of-the-stricter-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:3",
+   "account": "A cloth is made up to size from two materials. Two parts cloth with one of sack-cloth is not susceptible; five of matting with one of leather is. The general rule: if the added material has greater restrictions it is susceptible, and if lesser it is not.",
+   "quote": "if the material added is subject to greater restrictions it is susceptible to uncleanness, but if the material added was subject to lesser restrictions it is not susceptible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-move-inside-may-not-come-back": [
+  {
+   "find": "may-move-inside-may-not-come-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:7",
+   "account": "Walled cities are holier than the rest of the land, for metzoras must be sent out of them. A corpse may be carried about within them as long as is desired, but may not be brought back once it has been taken out.",
+   "quote": "though it may be carried about within them as long as it is desired, may not be brought back once it has been taken out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "remnant-size-scaled-to-origin": [
+  {
+   "find": "remnant-size-scaled-to-origin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:2",
+   "account": "For bottoms and sides of broken earthen vessels Rabbi Ishmael sets bands by former capacity: up to a log, enough oil for a child's little finger; up to a se'ah, a quarter log; then half a log; then a log. Rabbi Akiva refuses to prescribe by the unbroken vessel's size and sets the bands by kinds of pot: small cooking-pots, Lydda jars, Bethlehem jars, large stone jars. Rabbi Yohanan ben Zakkai gives two logs for large stone jars. No ruling is given.",
+   "quote": "Rabbi Akiva says: I do not prescribe any size for the unbroken vessels",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "strict-points-both-ways": [
+  {
+   "find": "strict-side-flips-with-the-question",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:1",
+   "account": "The question is what hole renders an earthen vessel clean. Food vessels need a hole that lets olives through, and liquid vessels one that lets liquid through. For a vessel used for both the greater stringency is applied: olives must be able to fall through.",
+   "quote": "And if it was used for both, we apply the greater stringency, that olives must be able to fall through.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "strict-side-flips-with-the-question",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:2",
+   "account": "A whole hive, basket or skin-bottle shields what is in it from an oven's impurity. The question is what hole ends that. For a food vessel it is olives, for liquids it is liquid. For a vessel used for either, the greater restriction applies, and here the hole need only be large enough for liquids.",
+   "quote": "the hole need only be large enough for liquids to pass into it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "strict-side-flips-with-the-question",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:8",
+   "account": "At the end of the rules on holes the greater restriction is named again for a vessel used for either. The text then says that for a tightly fitting cover the hole need only be one that admits a liquid.",
+   "quote": "one that admits a liquid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-he-carries-enters-with-him": [
+  {
+   "find": "what-he-carries-enters-with-him",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:10",
+   "account": "A person who touched one with corpse impurity has food or liquids in his mouth and puts his head into a clean oven. They make the oven unclean. In the reverse case, a clean person's mouthful becomes unclean from an unclean oven.",
+   "quote": "If a person who was clean had food or liquids in his mouth and he put his head into the air-space of an oven that was unclean, they become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "covering-is-not-a-seal": [
+  {
+   "find": "covering-is-not-a-seal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:2",
+   "account": "Lime, pitch, mud, clay and any plastering stuff will do. Tin and lead will not, because though it is a covering it is not tightly fitting. Fig-cakes and dough made with fruit juice should not be used, since it might become unfit; but if he did so, it protects.",
+   "quote": "because though it is a covering, it is not tightly fitting.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "covering-is-not-a-seal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:3",
+   "account": "A jar's stopper is loose but does not fall out. Rabbi Judah says it protects, and the sages say it does not.",
+   "quote": "A stopper of a jar that is loose but does not fall out",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "every-joint-sealed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:4",
+   "account": "A ball or coil of reed grass over a jar's mouth, plastered only at its sides, does not protect. It must also be plastered above or below. Paper or leather bound with a cord protects if plastered from the sides.",
+   "quote": "and only its sides were plastered, it does not protect unless it was also plastered above or below.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shield-covers-only-some-contents": [
+  {
+   "find": "shield-covers-only-some-contents",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:1",
+   "account": "Vessels of dung, stone, clay, earthenware, fish bone and others protect their contents under a tight cover, standing or leaning. Turned mouth down they protect what is beneath them to the nethermost deep, though Rabbi Eliezer declares this unclean. They protect everything, but an earthen vessel protects only foods, liquids and earthen vessels.",
+   "quote": "These protect everything, except that an earthen vessel protects only foods, liquids and earthen vessels.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "too-big-to-be-moved": [
+  {
+   "find": "too-big-to-be-moved",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:1",
+   "account": "Rabbi Meir lists six flat-bottomed containers, such as a chest and a ship's tank, that are clean if they hold forty se'ah. All others are susceptible, large or small. Rabbi Judah lists five that are susceptible even at that size, since they are intended to be moved about with their contents. For all others he goes by the size.",
+   "quote": "since they are intended to be moved about with their contents.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guards-it-also-when-idle": [
+  {
+   "find": "guards-it-also-when-idle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 16:7",
+   "account": "A long list of covers, cases, posts and moulds is ruled clean, though the cover of a small box is susceptible. Rabbi Yose gives the rule: what protects an object a man uses, both in use and not in use, is susceptible. What protects it only in use is clean.",
+   "quote": "but those that serve them as a protection only when the latter are in use are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-middle-length-counts": [
+  {
+   "find": "only-the-middle-length-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:2",
+   "account": "A rope hanging from a bed is clean if shorter than five handbreadths and unclean from five to ten. From ten up it is clean, for with such rope paschal lambs were tied and beds were lowered.",
+   "quote": "For it is with [this rope] that paschal lambs were tied and beds were lowered down.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "missing-finish-that-matters": [
+  {
+   "find": "missing-finish-that-matters",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:1",
+   "account": "Rabbi Akiva says that a metal vessel lacking trimming is susceptible, but one lacking polishing is clean.",
+   "quote": "a vessel that lacks trimming is susceptible to impurity, but one that lacks polishing is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "missing-finish-that-matters",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:8",
+   "account": "Unfinished wooden vessels are susceptible, except those of boxwood. Rabbi Judah adds olive wood, unless it was first heated.",
+   "quote": "All unfinished wooden vessels also are susceptible to impurity, excepting those made of boxwood.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "smallest-user-sets-the-floor": [
+  {
+   "find": "smallest-user-sets-the-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:8",
+   "account": "The remnant of a necklace is susceptible as long as there is enough for the neck of a little girl. Rabbi Eliezer says that even one ring is enough, since it too is hung around the neck.",
+   "quote": "as long as there is enough for the neck of a little girl.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "smallest-user-sets-the-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:2",
+   "account": "For the smallest earthen vessels the size is a capacity to hold oil enough to anoint the little finger of a child.",
+   "quote": "The prescribed size is a capacity to hold oil sufficient for the anointing of a little finger of a child",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-exempt-support-frees-the-whole": [
+  {
+   "find": "one-exempt-support-frees-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:10",
+   "account": "A bath-house bench with two wooden legs is susceptible. If one leg is of wood and the other of stone, it is clean.",
+   "quote": "If one leg was of wood and the other of stone it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "size-by-purpose": [
+  {
+   "find": "made-hole-stricter-than-worn-hole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:8",
+   "account": "Sizes are set for holes in jar stoppers. They hold only when the holes were not made by a person. If a person made them, even the smallest hole makes the jar unclean. The sizes also hold only for wine jars and not for other liquids.",
+   "quote": "but if they were made by a person, if they have even the smallest hole, they are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "made-hole-stricter-than-worn-hole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:12",
+   "account": "A light hole not made by man's hands is measured by a large fist, that of Ben Batiah. One made by human hands is measured by the large drill in the Temple chamber, the size of a coin.",
+   "quote": "And in the case of one made by human hands the prescribed size is that of the large drill in the Temple chamber",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trusted-eyes-at-the-making": [
+  {
+   "find": "clean-in-the-making-stays-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:6",
+   "account": "Olive peat or grape skins were prepared in cleanness. Unclean persons trod on them, and afterwards liquid came out. They remain clean, since they were first prepared in conditions of cleanness.",
+   "quote": "they remain clean, since they had originally been prepared in conditions of cleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "vague-word-made-a-quick-trial": [
+  {
+   "find": "gap-tested-with-a-common-probe",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:7",
+   "account": "A split opens between an oven and the netting that seals it. The measure is the tip of an ox goad that cannot actually enter; Rabbi Judah says it must enter. For a split in the netting itself the two views are reversed.",
+   "quote": "Rabbi Judah says: it must be one into which the tip can actually enter.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gap-tested-with-a-common-probe",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:8",
+   "account": "A hole in an oven's eye is tried with a burning spindle staff that must go in and come out. At the side the staff is not burning; Rabbi Judah reverses both. Rabbi Shimon asks for entry in the middle but only matching size at the side. Jar stoppers are tried with a knot of an oat stalk, large stone jars with a reed.",
+   "quote": "Rabbi Shimon says: if the hole is in the middle its size must be such that a spindle staff can enter it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "measuring-rod-is-inside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 7:6",
+   "account": "Asked how the space between props is measured, Rabban Shimon ben Gamaliel says he puts the measuring-rod between them. What is outside the rod is clean, and what is inside, including the rod's own place, is unclean.",
+   "quote": "including the place of the measuring-rod itself, is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "measuring-rod-is-inside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 7:3",
+   "account": "For the air-space of a stove's extension Rabbi Ishmael puts a spit from above to below. What is opposite it contracts impurity through the air-space.",
+   "quote": "He puts a spit from above to below and opposite it contracts impurity through the air-space.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "enough-left-to-heal": [
+  {
+   "find": "threshold-is-what-could-heal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:5",
+   "account": "A severed limb without the proper quantity of flesh conveys impurity by contact and carriage, but not by tent; with it, by all three. The proper quantity is what is capable of healing. Rabbi Judah gives a measure for it: flesh in one place enough to surround the limb with the thickness of a thread of the woof.",
+   "quote": "A \"proper quantity of flesh\" is such as is capable of healing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "held-for-use-or-merely-there": [
+  {
+   "find": "kept-for-use-or-merely-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:10",
+   "account": "A man eating a pressed fig puts impure hands to his mouth to remove a small stone. Rabbi Meir holds the fig unclean and Rabbi Judah clean. Rabbi Yose says it is unclean if he turned it over in his mouth and clean if not. Of a coin in the mouth Rabbi Yose says it becomes unclean if he kept it there to relieve his thirst.",
+   "quote": "if he turned it over [in his mouth] the fig is unclean but if he did not turn it over the fig is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-innocent-story-or-drop-it": [
+  {
+   "find": "assume-clean-only-if-a-clean-story-exists",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:3",
+   "account": "A dead creeping thing is found beneath an oven's bottom. The oven stays clean, for one can assume it fell there alive and died only now. A needle or ring there may have been there before the oven arrived. If it is found in the wood ashes the oven is unclean, since there is no ground on which to base an assumption of cleanness.",
+   "quote": "for I can assume that it fell there while it was still alive and that it died only now.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-it-by-what-it-will-release": [
+  {
+   "find": "dry-outside-but-it-will-come-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:4",
+   "account": "A sponge that absorbed unclean liquids and is dry outside falls into an oven's air-space. The oven is unclean, for the liquid would come out in the end. Rabbi Shimon says it is clean.",
+   "quote": "the oven is unclean, for the liquid would eventually come out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "dry-outside-but-it-will-come-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 9:5",
+   "account": "Potsherds used for unclean liquids fall into an oven. If the oven was heated it becomes unclean. Fresh olive peat is the same but old peat is not. If it is known that liquid emerges, even after three years, the oven becomes unclean.",
+   "quote": "If it was known that liquid emerges, even after the lapse of three years, the oven becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-from-stock-known-to-be-bad": [
+  {
+   "find": "named-origin-of-reused-metal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:3",
+   "account": "Vessels made from ore, sheets, plating, rims, handles, chippings or filings are clean; Rabbi Yohanan ben Nuri adds those made of pieces of vessels. Those made from fragments of vessels, from pieces of old vessels, or from nails known to have been made from vessels, are unclean. For ordinary nails Bet Shammai says unclean and Bet Hillel clean.",
+   "quote": "or from nails that were known to have been made from vessels, are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "named-origin-of-reused-metal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:9",
+   "account": "A garment made of fishing net is not susceptible, but one made of the net's bag is. Rabbi Eliezer ben Jacob says that one made of the net is susceptible if it is made double.",
+   "quote": "A garment made of fishing net is not susceptible to uncleanness, but one made of its bag is susceptible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "longest-run-that-works-together": [
+  {
+   "find": "consecutive-run-not-total",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:4",
+   "account": "A saw with one tooth in every two missing is clean. If a hasit's length of consecutive teeth remained it is susceptible.",
+   "quote": "But if a hasit length of consecutive teeth remained it is susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "consecutive-run-not-total",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:8",
+   "account": "A wool-comb missing one tooth in every two is clean, and three consecutive teeth keep it in, unless the outermost is one of them. A flax-comb is still in with two teeth and out with one. Two teeth taken out and made into tweezers are a thing of their own.",
+   "quote": "If three consecutive teeth remained, it is susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "medium-one-and-who-can-tell": [
+  {
+   "find": "medium-unit-and-who-can-tell",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:6",
+   "account": "The egg of the measures is neither big nor small. Rabbi Judah says the largest and smallest are put in water and the displaced water is divided. Rabbi Yose asks who can tell him which is largest and which smallest, and says it depends on the observer's estimate.",
+   "quote": "but who can tell me which is the largest and which is the smallest? Rather, it all depends on the observer's estimate.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "medium-unit-and-who-can-tell",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:7-8",
+   "account": "The dried fig, olive, barleycorn and lentil are all of moderate size. For three of them a kind is named: the egori, the midbarit, the egyptian. An ox goad of moderate thickness is defined by number: a circumference of just a handbreadth.",
+   "quote": "The olive of which they spoke it is one that is neither big nor small but of moderate size the egori.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-grade-word-other-size-elsewhere",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:7",
+   "account": "The dried fig of the measures is neither big nor small. Rabbi Judah says that the biggest in the land of Israel is like one of medium size in other lands.",
+   "quote": "the biggest in the land of Israel is like one of medium size in other lands.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "measured-in-its-working-state": [
+  {
+   "find": "measured-as-it-is-worn",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:5-6",
+   "account": "A child's shirt counts at any size by Rabbi Eliezer; the sages want the prescribed size, measured doubled over. Socks, long stockings, pants, a cap and a money-belt are measured doubled. A patch on a hem is measured simple if simple and doubled if doubled.",
+   "quote": "if it was simple it is measured simple, but if it was doubled it is measured when doubled.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "found-in-the-bin-needs-both-signs": [
+  {
+   "find": "found-on-the-heap-must-prove-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:11",
+   "account": "A cloth three handbreadths square found in a rubbish heap must be both sound and able to wrap salt. In the house it need be only one or the other. Rabbi Shimon ranks the large cloth on the heap with the three-fingerbreadth cloth in the house.",
+   "quote": "in a rubbish heap it must be both sound and capable of wrapping up salt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-the-larger-part-tie-set-first": [
+  {
+   "find": "mixture-goes-by-the-greater-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:4",
+   "account": "Unclean iron is smelted with clean iron. If most was unclean the vessel is unclean, and if most was clean it is clean. Half and half is unclean. The same law applies to a mixture of cement and cattle dung.",
+   "quote": "If each was half, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-measures-leans-it-to-the-other": [
+  {
+   "find": "take-by-the-small-return-by-the-large",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:9",
+   "account": "Two standard cubits stood in Shushan Habirah, one half a fingerbreadth longer than that of Moses and the other a full fingerbreadth longer. The text asks why there were two. Craftsmen took their orders by the smaller and returned finished work by the larger, so as not to be guilty of trespass on Temple property.",
+   "quote": "so that craftsmen might take their orders according to the smaller cubit and return their finished work according to the larger cubit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-amount-or-all-of-it": [
+  {
+   "find": "fallback-when-the-unit-does-not-fit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:4",
+   "account": "Holes are measured by pomegranates. Vessels that cannot hold a pomegranate, such as a quarter-kav measure or a small basket, need another size. Rabbi Meir says a hole over the greater part of them; Rabbi Shimon says one that lets olives through.",
+   "quote": "all other vessels which cannot hold pomegranates",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "thing-with-two-roles-gets-two-verdicts": [
+  {
+   "find": "one-thing-judged-under-each-role",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 7:2",
+   "account": "A hob with a receptacle for pots is clean as a stove but unclean as a receptacle. What touches its sides does not become unclean as if it were a stove. Over its wide side Rabbi Meir says clean and Rabbi Judah unclean.",
+   "quote": "A hob that has a receptacle for pots is clean as a stove but unclean as a receptacle.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-thing-judged-under-each-role",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:6",
+   "account": "A sheet susceptible to midras uncleanness is made into a curtain. It is freed from midras uncleanness but is still susceptible to corpse uncleanness.",
+   "quote": "it becomes clean from midras uncleanness but it is still susceptible to corpse uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-thing-judged-under-each-role",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:5",
+   "account": "A head-wrap with midras uncleanness is wrapped around a scroll. It is released from midras uncleanness but remains susceptible to corpse uncleanness.",
+   "quote": "it is released from midras uncleanness but it remains susceptible to corpse uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-of-two-joined-things-governs": [
+  {
+   "find": "patched-pair-ordered-tests",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 24:17",
+   "account": "A worn-out basket patched on a sound one goes by the sound one, a small on a large by the large, and equals by the inner. Rabbi Shimon adds the cup of a balance patched on a boiler: on the bottom inside it makes the boiler unclean, on the outside not, and on the side never.",
+   "quote": "If they are equal all is determined by the inner one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "find-the-fact-that-makes-each-right": [
+  {
+   "find": "kept-in-readiness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:2",
+   "account": "A cloth under three handbreadths is adapted to stop a hole in a bath house, empty a pot or wipe mill stones. Rabbi Eliezer says it is susceptible, ready or not. Rabbi Joshua says it is pure, ready or not. Rabbi Akiba says it is susceptible if it was kept in readiness, and pure if not.",
+   "quote": "if it was kept in readiness it is susceptible, and if it was not kept in readiness it is pure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-what-they-really-disputed": [
+  {
+   "find": "agreement-itself-disputed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:1",
+   "account": "Bet Shammai measures a wooden chest on the inside and Bet Hillel on the outside. The text says both agree that the thickness of legs and rim is left out. Rabbi Yose says both agree that it is counted, and that only the space between is not.",
+   "quote": "Rabbi Yose says: both agree that the thickness of the legs and the thickness of the rim are included in the measurement, but the space between them is not included.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-reason-that-fits-every-case-sorts-nothing": [
+  {
+   "find": "rule-true-of-all-is-restated",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:1",
+   "account": "A few laced goods are said to become susceptible and again insusceptible without a craftsman. Rabbi Yose asks if that is not true of all vessels. He says what is special: these are susceptible even when unlaced, since a layman can restore them.",
+   "quote": "But can't all vessels be made susceptible to uncleanness and again insusceptible without the aid of a craftsman?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-verdict-two-reasons-kept": [
+  {
+   "find": "same-ruling-two-reasons-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:4",
+   "account": "A merchants' funnel is susceptible and a home one is not. Rabbi Judah ben Batera says it is because the merchants' funnel also serves as a measure. Rabbi Akiva says it is because the merchant puts it on its side to let the buyer smell it.",
+   "quote": "Rabbi Akiva says: because he puts it on its side to let the buyer smell it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-ruling-two-reasons-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:5",
+   "account": "A pot cover with no hole or point is susceptible because she drains the vegetables into it. Rabbi Eliezer bar Zadok says it is because she turns out the pot's contents on to it.",
+   "quote": "because she turns out the contents [of the pot] on to it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-ruling-two-reasons-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:5",
+   "account": "The added piece of a bakers' oven is unclean because the baker rests the roasting spit on it. Rabbi Yohanan Hasandlar says it is because one bakes on it when pressed.",
+   "quote": "Rabbi Yohanan Hasandlar said: because one bakes on it when pressed [for space].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "opposite-settings-one-aim": [
+  {
+   "find": "opposite-numbers-one-aim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:11",
+   "account": "For the two meals of an eruv Rabbi Meir takes the food one eats on weekdays and Rabbi Judah that of Shabbat. The text says both intended the more lenient ruling. Two more teachers then give the amount in loaves.",
+   "quote": "And both intended to give the more lenient ruling.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "opposite-numbers-one-aim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:11",
+   "account": "A cloth must be able to wrap a quarter kav of salt. Rabbi Judah says fine salt and the sages say coarse. The text says both intended to be lenient.",
+   "quote": "But the sages stated: it refers to coarse salt. Both intended to be lenient.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "swap-the-labels-and-see": [
+  {
+   "find": "which-side-is-the-inside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:4",
+   "account": "A measure has a quarter log on one side and a half-quarter on the other, and neither taints the other. They argue before Rabbi Akiva that the half-quarter is the outside of the quarter and should follow it. He asks if they are sure the vessel belongs to that class, and says that perhaps the quarter is the outside of the half-quarter, and an outside does not taint an inside.",
+   "quote": "Perhaps the quarter is to be regarded as the outer side of the half quarter",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-tied-to-its-setting": [
+  {
+   "find": "guards-the-greater-so-surely-the-lesser",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:1",
+   "account": "A broken hive patched with straw hangs in an oven that has a dead creeping thing in it. The food in the hive is ruled unclean. Rabbi Eliezer says clean: it protects from a corpse, which is graver, so it should protect in an earthen vessel. They answer that it protects from a corpse because tents are divided, while an earthen vessel is not divided.",
+   "quote": "this is because tents are divided, should it also afford protection in the case of an earthenware vessel which is not divided?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "founders-own-view-beside-his-schools": [
+  {
+   "find": "founder-stricter-than-his-school",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:4",
+   "account": "A bride's stool lost its seatboard coverings: Bet Shammai rules it still susceptible and Bet Hillel clean. Shammai rules that even the frame of the stool is susceptible. For a stool fixed to a kneading-trough the schools divide again, and Shammai rules that even one made out of the trough is susceptible.",
+   "quote": "Shammai rules: even the frame of the stool is susceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mark-stays-only-if-something-touched-it": [
+  {
+   "find": "what-has-it-touched",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:9",
+   "account": "A sheet with midras uncleanness is made into a curtain. It is pure of midras but still unclean from contact with midras. Rabbi Yose asks what midras this has touched. Only if a zav had touched it is it unclean, from contact with a zav.",
+   "quote": "but what midras uncleanness has this touched! Only if a zav had touched it is it unclean from contact with a zav.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-has-it-touched",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:10",
+   "account": "The same ruling and the same objection are set on a cloth three handbreadths square that was divided. It is pure of midras and unclean from contact, and Rabbi Yose answers again that only a zav's touch would do that.",
+   "quote": "was divided, it is pure from midras uncleanness but is still unclean from contact with midras uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-for-it-altered-for-it-or-only-held-it": [
+  {
+   "find": "can-it-be-shaken-off",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:3",
+   "account": "A poultice on cloth is pure and on leather is susceptible. Rabban Shimon ben Gamaliel says that even on cloth it remains susceptible, because it can be shaken off. The text does not say why the first view frees the cloth.",
+   "quote": "even if it was on cloth it remains susceptible to uncleanness because it can be shaken off.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the first view frees the cloth because it is spoiled for use is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "breaking-ends-the-record-unless-the-stuff-carries-it": [
+  {
+   "find": "breaking-clears-remaking-starts-fresh",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 2:1",
+   "account": "Vessels of wood, leather, bone or glass become clean again when broken. If they are remade into vessels they are susceptible to impurity from then on.",
+   "quote": "If one remade them into vessels they are susceptible to impurity henceforth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "breaking-clears-remaking-starts-fresh",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:1",
+   "account": "Metal vessels also become clean on being broken. But if they are remade into vessels they revert to their former impurity. Rabban Shimon ben Gamaliel limits this to impurity contracted from a corpse.",
+   "quote": "If they were re-made into vessels they revert to their former impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "breaking-clears-remaking-starts-fresh",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 15:1",
+   "account": "Wood, leather, bone and glass vessels are ruled on a second time, at the head of the chapter on large containers. Broken, they become clean again; remade, they are susceptible from then on.",
+   "quote": "If they are broken they become clean again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "breaking-clears-remaking-starts-fresh",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:9",
+   "account": "A bed half of which was stolen or lost, or which brothers or joint owners divided between them, becomes clean. If it is restored it is susceptible from then on. Rabbi Eliezer says a bed contracts uncleanness and is cleansed when all its parts are bound together; the sages say it can do both in single parts.",
+   "quote": "If it was restored it is susceptible to uncleanness henceforth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "breaking-clears-remaking-starts-fresh",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:1",
+   "account": "Broken glass vessels become clean. If he makes vessels of them again they are susceptible only from that point onward.",
+   "quote": "If he again made vessels of them they become susceptible to uncleanness from that point and onward.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fault-on-one-side-cleaned-as-a-whole": [
+  {
+   "find": "tainted-in-part-washed-as-a-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:5",
+   "account": "A double measure keeps the taint of each inside to its own half. For the outer side Rabbi Meir says one half's outer side does not taint the other's, and the sages say that the outer side cannot be divided. When he immerses the vessel he must immerse the whole of it.",
+   "quote": "When he immerses the vessel, he must immerse the whole thing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tainted-in-part-washed-as-a-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:3",
+   "account": "Rabbi Meir says measures, a ladle, a strainer and a filter have an outer and an inner side, and Rabbi Judah says they do not. Rabbi Shimon says they do: if the outer parts are unclean what is inside stays clean, and immersion is required.",
+   "quote": "if their outer parts contracted uncleanness that which is inside remains clean, and immersion is required.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "as-a-whole-or-part-by-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:9",
+   "account": "Rabbi Eliezer says a bed contracts uncleanness and is rendered clean when all its parts are bound together. The sages say it can do both in single parts.",
+   "quote": "But the sages say: it can contract uncleanness and is rendered clean in single parts.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "batch-limit-for-the-cure-is-smaller": [
+  {
+   "find": "one-bundle-for-harm-not-for-cure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 29:2",
+   "account": "Three woolen pillow-covers, six linen ones, three sheets, twelve handkerchiefs or one cloak can be regarded as connected for both uncleanness and sprinkling. Above the number they are connected for uncleanness but not for sprinkling. Rabbi Yose says not even for uncleanness.",
+   "quote": "If they exceed this number they are regarded as connected in respect of uncleanness but not in respect of sprinkling.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.29?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mend-tried-under-the-real-load": [
+  {
+   "find": "repair-must-stand-the-working-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:7",
+   "account": "A kettle was punctured and the hole stopped with pitch. Rabbi Yose rules it clean, since it cannot hold hot water as it holds cold. He ruled the same for vessels made of pitch.",
+   "quote": "Rabbi Yose rules that it is clean since it cannot hold hot water as cold.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "repair-must-stand-the-working-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:3",
+   "account": "A holed glass cup mended with tin or pitch is pure. Rabbi Yose says that with tin it is susceptible, but with pitch it is pure.",
+   "quote": "Rabbi Yose says: if with tin it is susceptible to uncleanness, but if with pitch it is pure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "repair-must-stand-the-working-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:8",
+   "account": "A funnel was stopped up with pitch. Rabbi Elazar ben Azariah says it is unclean. Rabbi Akiva says unclean if of wood and clean if of earthenware. Rabbi Yose says both are clean.",
+   "quote": "Rabbi Akiva says that it is unclean when it is of wood and clean when it is of earthenware.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-takes-it-apart-to-clean-it-stays-clean": [
+  {
+   "find": "taken-apart-to-be-cleansed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:1",
+   "account": "One dismantles a bed in order to immerse it and touches the ropes while doing so. He remains clean.",
+   "quote": "One who dismantles a bed in order that he might immerse it and [while doing so] touches the ropes remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason. That the purpose of cleansing keeps him clean is a reader's inference; the next line asks when the rope counts as joined to the bed.",
+   "checked": "opened"
+  }
+ ],
+ "it-counts-whoever-meant-it-or-not": [
+  {
+   "find": "it-counts-however-it-came-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:4",
+   "account": "An oven heated from its outside, or without the owner's knowledge, or while still in the craftsman's house, is susceptible. A fire once broke out among the ovens of Kefar Signah. The case came to Yavneh and Rabban Gamaliel ruled that they were unclean.",
+   "quote": "It once happened that a fire broke out among the ovens of Kefar Signah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-however-it-came-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:6",
+   "account": "An oven is set over the mouth of a cistern with a stone at its side. Rabbi Judah asks whether heating it below also heats it above. The sages say that since it was heated, no matter how, it is susceptible.",
+   "quote": "since it was heated, no matter how, it is susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-however-it-came-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:11",
+   "account": "Milk of an impure woman drips into an oven's air-space and the oven becomes unclean, since a liquid conveys impurity whether or not one wanted it there. The same follows if she is pricked by a thorn while sweeping it out and bleeds, or burns her finger and puts it in her mouth.",
+   "quote": "since a liquid conveys impurity regardless of whether one wanted it there or not.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "spreads-one-way-draw-the-arrow": [
+  {
+   "find": "spreads-one-way-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:3",
+   "account": "A zav stands above the thing he lies on. He conveys impurity to it, but it cannot convey the same impurity to what it lies on.",
+   "quote": "while the object on which he lies cannot convey the same impurity to that upon which it lies.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "spreads-one-way-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 7:3",
+   "account": "Rabbi Eliezer ben Jacob says of a stove and its extension: if the stove contracted impurity the extension is unclean too, but if the fender contracts it the stove does not.",
+   "quote": "if the stove contracted impurity the extension is also unclean, but if the fender contracts impurity the stove does not become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "spreads-one-way-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:6",
+   "account": "If a vessel's outer side contracts uncleanness from a liquid, only that side is unclean, and the inner side, rim, hanger and handles stay clean. If the inner side contracts it, the whole is unclean.",
+   "quote": "If its inner side contracted uncleanness the whole is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-when-hit-or-joined-later": [
+  {
+   "find": "joined-takes-the-taint-parted-keeps-one-less",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:7",
+   "account": "A bed leg with midras uncleanness is joined to a bed and all the bed contracts it. Taken off, the leg keeps it and the bed is unclean from contact only. A leg with seven-day uncleanness leaves the bed with evening uncleanness. A leg with evening uncleanness leaves the bed clean.",
+   "quote": "If it was subsequently taken off, it retains its midras uncleanness while the bed is unclean from contact with midras.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-takes-the-taint-parted-keeps-one-less",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:5",
+   "account": "The same three grades are run with a clean mattress wrapped round an unclean bed. While it is wrapped the whole has the bed's grade. Removed, the bed keeps its grade and the mattress falls one lower.",
+   "quote": "If it was removed, the bed remains subject to seven-day uncleanness but the mattress is unclean until the evening.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-takes-the-taint-parted-keeps-one-less",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:6",
+   "account": "Here bed and mattress are already together when a corpse touches them. Both have seven-day uncleanness, and taken apart they both still have it. A creeping thing's evening uncleanness stays with both in the same way.",
+   "quote": "If they are taken apart they are still subject to a seven-day uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-takes-the-taint-parted-keeps-one-less",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:6",
+   "account": "A patch is sewn on a basket and then separated. The basket still conveys its grades but the patch becomes clean. From cloth, the patch keeps the higher grade and the cloth keeps less. For sacking and leather Rabbi Meir says the same as cloth, Rabbi Shimon says clean, and Rabbi Yose says clean on leather and unclean on sacking, since that is woven.",
+   "quote": "If it was separated from the basket, it conveys one grade of uncleanness and one of unfitness, but the patch becomes clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-by-the-one-in-between": [
+  {
+   "find": "immune-to-the-source-not-the-carrier",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 8:4",
+   "account": "A pot is in an unclean oven and stays clean, since an earthen vessel does not impart impurity to vessels. If it contained dripping liquid, the liquid contracts impurity and the pot becomes unclean from it. The text gives the pot a speech to the liquid.",
+   "quote": "That which made you unclean did not make me unclean, but you have made me unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-one-away-and-see-what-falls": [
+  {
+   "find": "take-it-away-and-see-what-drops",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 10:7",
+   "account": "An old oven is inside a new one with netting over the mouth. If the netting would drop were the old one removed, all is unclean. If it would not drop, all is clean. In the reverse case, a new oven inside an old one, what is in the new one is clean if there is less than a handbreadth between it and the netting.",
+   "quote": "the netting would drop, all [the contents of both ovens] are unclean; But if it would not drop, all are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-that-way-or-damaged-into-it": [
+  {
+   "find": "how-it-was-first-made-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 4:1",
+   "account": "A potsherd that cannot stand because of its handle, or because a point tips it over, is clean. If the handle or point is then removed it is still clean; Rabbi Judah says it is unclean.",
+   "quote": "If the handle was removed or the point was broken off it is still clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-it-was-first-made-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 4:3",
+   "account": "Bowls with Korfian bottoms and cups with Zidonian bottoms cannot stand unsupported either. They are susceptible, because they were fashioned that way from the start.",
+   "quote": "although they cannot stand unsupported, are susceptible to impurity, because they were originally fashioned in this manner.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-it-was-first-made-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:2",
+   "account": "A glass mirror is pure. A tray that was made into a mirror remains susceptible, but if it was made as a mirror from the start it is pure.",
+   "quote": "A tray that was made into a mirror remains susceptible, but if it was originally made to serve as a mirror it is pure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mended-one-at-a-time-it-stays-itself": [
+  {
+   "find": "second-break-before-first-repair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:6",
+   "account": "A bed with midras impurity has a long side broken and repaired: it keeps the impurity. The second side breaks and is repaired: it is free of midras but unclean from contact with it. If the second breaks before the first is repaired, the bed is clean.",
+   "quote": "If before one could manage to repair the first side the second one broke, the bed becomes clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "second-break-before-first-repair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:4",
+   "account": "The same runs for the strap-holes of a sandal. One broken and fixed keeps midras; the second broken and fixed leaves contact only. If the second is broken before the first is mended, it is clean.",
+   "quote": "If the second hole was broken before the first could be mended, it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "second-break-before-first-repair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:6",
+   "account": "A bed's two long sides are replaced but the old sockets are left. If the new sides break it keeps its uncleanness. If the old ones break it becomes clean, since all depends on the old ones.",
+   "quote": "But if the old ones were broken it becomes clean, since all depends on the old ones.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "mended-before-it-fell-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:3",
+   "account": "A jar was holed, mended with pitch, then broken. If the mended fragment holds a quarter log it is unclean, since the name of vessel never ceased to apply. A potsherd that was holed and mended is clean though it holds as much, because the name had ceased.",
+   "quote": "because the designation of a vessel has ceased to be applied to it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "mended-before-it-fell-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 3:4",
+   "account": "A jar about to crack is strengthened with cattle dung. It is unclean though it would fall apart without the dung. A jar that broke and was stuck together and lined is clean, though it holds even when the dung is removed.",
+   "quote": "although the potsherds would fall apart were the dung to be removed, it is unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "second-break-before-first-repair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:7-8",
+   "account": "A cloth is woven to three handbreadths and contracts midras; then he completes it and removes one thread from the first part. It is freed from midras but unclean from contact. With three fingerbreadths and corpse uncleanness the order matters: if the thread goes before the cloth is finished it remains clean, for a lessened piece of that size is clean.",
+   "quote": "If a thread was removed from the original part and then all the cloth was finished it remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "use-alone-or-a-visible-change": [
+  {
+   "find": "new-use-needs-work-or-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:5",
+   "account": "A nail is adapted to open a jar. Rabbi Akiva says it is susceptible. The sages say it is clean unless he forges it.",
+   "quote": "But the sages say that it is clean unless he forges it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "new-use-needs-work-or-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:4",
+   "account": "A large damaged trough is fixed as a seat. Rabbi Akiva says it is susceptible. The sages say it is clean unless its rough parts were smoothed. Turned into a feeding bowl for cattle, it is susceptible even if fixed to a wall.",
+   "quote": "But the sages say that it remains clean unless its rough parts have been smoothed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "new-use-needs-work-or-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:9",
+   "account": "A wooden block is painted or polished. Rabbi Akiva says it is susceptible, and the sages want a seat carved out. A basket filled with straw as a seat stays clean, but if it is plaited over it becomes susceptible.",
+   "quote": "But the sages say that it remains clean unless [a seat] was carved out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "new-use-needs-work-or-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:5",
+   "account": "Worn pieces of a sifter or sieve are adapted as a seat. Rabbi Akiva rules them susceptible. The sages rule that they are not unless their rough ends were cut off.",
+   "quote": "But the sages rule that they are not susceptible unless their rough ends were cut off.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-by-a-thought-out-by-a-deed": [
+  {
+   "find": "in-by-intention-out-only-by-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 25:9",
+   "account": "All vessels become susceptible by intention, but are made insusceptible only by a change-effecting act. The reason follows: an act annuls an earlier act and an earlier intention, but an intention annuls neither.",
+   "quote": "for an act annuls an earlier act as well as an earlier intention, but an intention annuls neither an earlier act nor an earlier intention.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.25?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "in-by-intention-out-only-by-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:7",
+   "account": "The entry side has a limit. Intention alone makes a vessel susceptible only when no act is still lacking to it. When an act is lacking intention does nothing, except for a fur cover.",
+   "quote": "But whenever an act is lacking, intention alone does not render it susceptible to uncleanness, except for a fur cover.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-broken-and-back-under-the-rule": [
+  {
+   "find": "further-damage-brings-it-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:2",
+   "account": "A table missing one leg is clean, and missing two is still clean. When the third is removed it becomes unclean, where the owner intends to use it. Rabbi Yose needs no intention. The same applies to a side-board.",
+   "quote": "A table one of whose legs was removed is clean. If a second leg was removed it is still clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "further-damage-brings-it-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:3",
+   "account": "A bench without one leg, or without two, is clean. If what is left is a handbreadth high it is unclean. A footstool that lost one leg is unclean at once.",
+   "quote": "If its second leg also was removed it is still clean. If it was one handbreadth high it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "remnant-held-stricter-than-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:2",
+   "account": "A trough of two log to nine kav that splits becomes susceptible to midras uncleanness. If rain swells it, it is susceptible to corpse uncleanness alone, and if the east wind splits it, to midras. The text says that here the law is stricter with remnants than with the original.",
+   "quote": "In this respect the law is stricter in the case of remnants of wooden vessels than in [that of such vessels] in their original condition.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "undone-in-a-minute-is-no-change": [
+  {
+   "find": "easily-undone-does-not-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:1",
+   "account": "A sandal and a laced-up bag are said to pass in and out of susceptibility without a craftsman. Rabbi Yose objects that this is true of all vessels. He restates it: these are susceptible even when unlaced, since a layman is able to restore them. The Egyptian basket is the one that even a craftsman cannot easily restore.",
+   "quote": "even when they are unlaced are susceptible to uncleanness since a layman is able to restore them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "easily-undone-does-not-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 26:4",
+   "account": "Water skins whose holes have been tied up are not susceptible, except Arabian ones. Rabbi Meir says that tied for a while they are clean, but tied with a permanent knot they are unclean. Rabbi Yose says all tied ones are clean.",
+   "quote": "if they are tied up for a while, they are clean; but if they are tied with a permanent knot they are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.26?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-class-keeps-the-record": [
+  {
+   "find": "changed-within-its-class",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:5",
+   "account": "A skin made into a rug, or a rug into a skin, becomes clean. A skin made into a wallet, or a cushion cover into a sheet, and the reverse of each, remains unclean. The general rule: changed into one of the same class it remains unclean, into another class it becomes clean.",
+   "quote": "any object that has been changed into one of the same class remains unclean, but if into one of another class it becomes clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-seams-took-it-below-the-minimum": [
+  {
+   "find": "working-up-shrinks-it-below-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:1",
+   "account": "A cloth of three fingerbreadths stuffed into a ball or made into one is clean. A cloth of three handbreadths stuffed into a ball remains unclean. If he made it into a ball itself it is clean, because the sewing reduces its size.",
+   "quote": "If he made it into a ball itself, it is clean because the sewing reduces its size.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "without-the-middle-the-outer-two-are-one": [
+  {
+   "find": "take-out-the-middle-and-the-outer-two-join",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 6:3",
+   "account": "Two stoves stand on three stones and the outer ones are defiled. If the middle stone is removed and a big kettle can be set on the two outer ones, they are unclean. If the middle stone is returned, they all become clean again.",
+   "quote": "Should the middle stone be removed, if a big kettle can be set on the two outer stones they are unclean. If the middle stone is returned they all become clean again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-part-is-lost-not-how-many": [
+  {
+   "find": "which-parts-went-matters",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 18:5",
+   "account": "A bed with midras uncleanness that loses a short side but keeps its two legs is unclean. Losing a long side and two legs it is clean, though Rabbi Nehemiah says unclean. If two props or two legs at opposite corners are cut off, or it is lowered under a handbreadth, it is clean.",
+   "quote": "or if two legs at opposite corners were cut off, or if the bed was reduced to a level of less than a handbreadth, it becomes clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-than-half-counts-as-all": [
+  {
+   "find": "greater-part-ends-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:3",
+   "account": "A damaged harhur is still susceptible until its greater part is removed. But if its shaft-socket is broken it is clean.",
+   "quote": "A harhur that is damaged is still susceptible to impurity until its greater part is removed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "greater-part-ends-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 28:8",
+   "account": "A cloak begins to tear. As soon as its greater part is torn, the pieces are not regarded as connected.",
+   "quote": "as soon as its greater part is torn [the pieces] are not regarded as connected.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.28?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "greater-part-ends-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:3",
+   "account": "A cup with its greater part broken off is pure, and so is one broken in three places over its greater part. Rabbi Shimon says it is pure if it lets the greater part of the water leak out.",
+   "quote": "A cup the greater part of which is broken off is pure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-to-enter-another-to-stay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:1",
+   "account": "Rabbi Meir asks four handbreadths of a baking oven at first and four of what is left of it. The sages keep that for a large oven. A small one may be of any height at first, and what is left must be the greater part of it.",
+   "quote": "in the case of a small one it originally can be [any height] and what is left is the greater part of it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "damaged-but-still-kept-for-a-lesser-job": [
+  {
+   "find": "lesser-use-keeps-it-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 17:2",
+   "account": "A skin bottle that cannot hold warp-stoppers but still holds woof-stoppers stays unclean, as does a dish holder that can hold only trays. A chamber-pot that cannot hold liquids but holds excrement stays unclean. Rabban Gamaliel rules it clean, since people do not usually keep one in such a condition.",
+   "quote": "Rabban Gamaliel rules that it is clean since people do not usually keep one that is in such a condition.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "lesser-use-keeps-it-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 30:4",
+   "account": "A small flask without its neck stays susceptible, and a large one becomes pure. A small flask of spikenard oil without its neck becomes pure, since it scratches the hand. Large flagons without necks stay susceptible, since they are adapted for holding pickled foods.",
+   "quote": "since they are adapted for the use of holding pickled foods.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.30?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-second-lowering-of-the-bar": [
+  {
+   "find": "no-second-discount",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 4:2",
+   "account": "A jar cracked so that it cannot be moved with half a kav of dried figs in it is clean. A vessel already damaged that cracks and can hold no liquid is clean even though it can hold food. The reason given is that remnants do not have remnants.",
+   "quote": "even though it can hold foodstuffs, it is clean, since remnants do not have remnants.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "split-so-that-no-piece-is-the-larger": [
+  {
+   "find": "break-it-so-no-piece-is-the-larger",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 5:7",
+   "account": "To cleanse an unclean oven he divides it into three and scrapes off the plaster so that it touches the ground. Rabbi Meir says he need only lower it within to under four handbreadths; Rabbi Shimon says he must move it. Split into one large and one small part, the larger remains unclean. Split into three with one as big as the other two, the big one remains unclean and the small ones become clean.",
+   "quote": "If it was divided into two parts, one large and the other small, the larger remains unclean and the smaller becomes clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "break-it-so-no-piece-is-the-larger",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:6",
+   "account": "Rabban Gamaliel holds that a plate divided into two equal parts is still susceptible, and the sages hold that it is not. On a plate split into a large and a small part they agree: the large one is susceptible and the small one is not.",
+   "quote": "that the large one is susceptible to impurity and the small one is not susceptible to impurity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-equal-uses-each-keeps-it-alive": [
+  {
+   "find": "either-end-keeps-it-alive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:2-3",
+   "account": "A stylus without its writing point still counts on account of its eraser, and the other way round. So too a hatchet with a cutting and a splitting edge. If the hatchet's shaft-socket is broken it is clean.",
+   "quote": "A stylus whose writing point is missing is still susceptible to impurity on account of its eraser",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "either-end-keeps-it-alive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 14:8",
+   "account": "A gamma-shaped key without teeth is unclean on account of its gaps, and with its gaps blocked on account of its teeth. If the teeth are missing and the gaps blocked, or they are merged into one another, it is clean.",
+   "quote": "If the teeth were missing it is still unclean on account of the gaps; if the gaps were blocked up it is unclean on account of the teeth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "either-end-keeps-it-alive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:6-8",
+   "account": "A chair keeps its status with only its outer seat boards, or with only the middle one; Rabbi Shimon asks for a handbreadth of width. A chest without its top counts for its bottom, and the reverse. With both gone, Rabbi Judah still counts the sides, and the sages rule it clean.",
+   "quote": "A chest whose top part was removed is still susceptible to uncleanness on account of its bottom",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "side-use-does-not-keep-it-alive": [
+  {
+   "find": "main-use-gone-side-use-goes-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:9-10",
+   "account": "A box that opens at the side and is damaged below, and a dung-basket that no longer holds pomegranates, are still susceptible by Rabbi Meir. The sages rule them clean, because if the primary function ceases the secondary one also ceases.",
+   "quote": "because if the primary function ceases the secondary one also ceases.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "main-use-gone-side-use-goes-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 20:1",
+   "account": "A fodder-bag, a shepherd's bag, a traveling bag and others of a stated capacity are susceptible to midras uncleanness. If any was damaged it becomes clean, for the same reason. Pillows, sacks and packing cases are ruled the other way: damaged, they are still susceptible.",
+   "quote": "If any of them was damaged it becomes clean, since if the primary function ceases the secondary function also ceases.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "main-use-gone-side-use-goes-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:7",
+   "account": "Two adjoining seat boards of a chair are gone: Rabbi Akiva holds it susceptible and the sages clean. Rabbi Judah adds that a bride's chair that lost its seat boards is clean though the receptacle under them remains, by the same rule.",
+   "quote": "though the receptacle under remained, it is clean, since where the primary function has ceased, the secondary one also ceases.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-broken-up-each-part-asked-if-it-stands-alone": [
+  {
+   "find": "does-the-part-stand-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 11:8-9",
+   "account": "A necklace of metal beads on thread breaks. The beads are still susceptible, since each one is a vessel in itself. If the thread was metal and the gems broke, the thread alone still counts. An earring's pot-shaped and lentil-shaped sections count when apart, but its hooklet is clean, and pieces of a grape-cluster earring are clean.",
+   "quote": "the beads are still susceptible to impurity, since each one is a vessel in itself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "does-the-part-stand-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:1",
+   "account": "Swords, knives and sickles whose parts were separated are susceptible. Rabbi Yose says only the part near the hand is. The two halves of shears are still susceptible by Rabbi Judah and clean by the sages.",
+   "quote": "Rabbi Yose says: the part that is near the hand is susceptible to impurity, but that which is near the top is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "does-the-part-stand-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 19:7-8",
+   "account": "A box that opens at the top becomes clean when it is damaged below. Its inner compartments remain unclean and are not regarded as connected to it. A shepherd's bag whose inner pocket was damaged keeps its uncleanness, for the same reason.",
+   "quote": "The compartments within it remain unclean and are not regarded as a connected to it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "does-the-part-stand-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 22:10",
+   "account": "A toilet is subject to both midras and corpse uncleanness. Separated, the leather seat is subject to midras and the iron only to corpse uncleanness. When a leather folding stool is taken apart, the leather is subject to midras and the stool is altogether clean.",
+   "quote": "If the leather seat was separated, the leather is subject to midras uncleanness and the iron is subject only to corpse uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "voided-token-turned-to-other-use-or-cut-up": [
+  {
+   "find": "voided-coin-reused-or-cut-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 12:7",
+   "account": "An invalidated dinar adapted to hang round a girl's neck is susceptible, and so is a sela adapted as a weight. The text then asks how far it may depreciate while one may still keep it. The answer is as much as two denars; less than that and it must be cut up.",
+   "quote": "How much may it depreciate while one is still permitted to keep it?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "thrown-out-and-taken-back-starts-anew": [
+  {
+   "find": "thrown-out-and-taken-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 27:12",
+   "account": "A three-fingerbreadth cloth thrown on the rubbish heap becomes pure, and brought back it becomes susceptible. This always holds except for purple or fine crimson. Rabbi Eliezer says a patch of new cloth is subject to the same law; whether he means the rule or the exception is not said. Rabbi Shimon says all of them become pure, and they were mentioned only in connection with returning lost property.",
+   "quote": "Throwing it away always renders it pure and taking it back renders it susceptible to uncleanness, except when it is of purple or fine crimson.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.27?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "few-things-that-survive-being-split": [
+  {
+   "find": "survives-being-split-in-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 16:1",
+   "account": "A wooden vessel broken into two parts becomes clean. A folding table, a dish with compartments and a householder's footstool are excepted. Rabbi Judah adds a double dish and a Babylonian drinking vessel.",
+   "quote": "A wooden vessel that was broken into two parts becomes clean, except for a folding table",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "survives-being-split-in-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 13:4",
+   "account": "For an adze, scalpel, plane or drill it runs the other way. Split into two parts, both remain susceptible, and only the drill is excepted. The general rule for metal vessels, in Kelim 11:1, is that they become clean on being broken.",
+   "quote": "In all these cases if it was split into two parts both remain susceptible to impurity, except for the drill.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "suspected-is-guarded-like-guilty-but-leaves-no-bill": [
+  {
+   "find": "suspect-spreads-but-owes-no-rites",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:5",
+   "account": "A metzora who was only enclosed conveys impurity by entry. But he is exempt from loosening his hair, tearing his clothes, shaving and the bird offering. A confirmed metzora is liable for all of these.",
+   "quote": "But if he was a confirmed metzora, he is liable for all these.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the enclosed one is a suspect kept under watch comes from Leviticus 13, not from this passage. (from memory, not checked)",
+   "checked": "opened"
+  }
+ ],
+ "step-that-shuts-nobody-new-out": [
+  {
+   "find": "nested-zones-one-more-exclusion",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kelim 1:9",
+   "account": "Rabbi Yose disputes one border in the ladder. He says that in five respects the area between the porch and the altar is equal to the Hekhal, the next zone in: blemishes, wild hair, wine and unwashed hands or feet bar a man from it, and people keep away from it while the incense burns.",
+   "quote": "Rabbi Yose said: in five respects the area between the porch and the altar is equal to the Hekhal",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kelim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

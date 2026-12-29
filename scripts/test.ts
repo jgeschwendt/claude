@@ -6,6 +6,7 @@
 // declarations the engine writes into the mod's `.claude-plugin/types/` when an interactive session loads it (no command
 // writes them), so a checkout no session has loaded, CI's among them, skips it and says so. validate is not `--strict`:
 // its warnings (no icon) do not fail the gate.
+import { pick } from './pick';
 import type { Machine } from './slow';
 import { run } from './step';
 
@@ -15,6 +16,32 @@ if (GATE !== undefined && GATE !== '') {
   console.error('gate: refusing to run inside itself: `bun --cwd <dir> test` is `bun run test`');
   process.exit(1);
 }
+
+// `--quick <path>...`, the loop between edits: the steps pick.ts takes for the folders those paths are or lie in
+const fs = process.getBuiltinModule('node:fs');
+const paths = process.getBuiltinModule('node:path');
+const [mode, ...given] = Bun.argv.slice(2);
+const isQuick = mode === '--quick';
+const bad = given.find((path) => {
+  const inside = paths.relative('.', path);
+  return inside === '' || inside.startsWith('..') || !fs.existsSync(path);
+});
+if (bad !== undefined || (!isQuick && mode !== undefined)) {
+  console.error(
+    `gate: ${bad ?? mode} is not a path inside this repo: mise run quick [path]..., or mise run check for all of it`,
+  );
+  process.exit(2);
+}
+const folders = given.map((path) =>
+  // a file at the root is in `.`
+  paths.normalize(
+    paths.relative('.', fs.statSync(path).isDirectory() ? path : paths.dirname(path)),
+  ),
+);
+const TESTS = new Bun.Glob('**/*.test.ts');
+const hasTests = (folder: string): boolean =>
+  /^(?:\.mise\/tasks|scripts|skills)(?:\/|$)/u.test(folder) &&
+  [...TESTS.scanSync({ cwd: folder })].length > 0;
 
 const cores = navigator.hardwareConcurrency;
 // line-walk's test files are shared by a quarter of the cores, two at least, as on CI's three, and four at most: more gain nothing, since every core waits on macOS starting the tests' processes ⁅measured 2026-12-25 · 16 cores: 86 s in two, 47 s in four, 46 s in eight⁆
@@ -95,7 +122,9 @@ if (!hasTypes) {
 }
 const steps = Object.entries(STEPS).filter(([name]) => hasTypes || name !== 'tsc:mod');
 // as many steps at once as the machine has cores, each core taking the next step as it frees: CI's three, given every step at once, starved tests that take a second here past their 5 s ⁅measured 2026-12-23⁆
-const queue = steps.values();
+const queue = (
+  isQuick ? pick([...steps, ['line-walk', LINE_WALK]], folders, hasTests) : steps
+).values();
 const areRestGreen = async (): Promise<boolean> => {
   const { done, value } = queue.next();
   if (done === true) {
@@ -111,8 +140,6 @@ const isLineWalkGreen = async (): Promise<boolean> => {
   return rest.every(Boolean) && isOk;
 };
 const others = Math.max(1, cores - shared);
-const results = await Promise.all([
-  isLineWalkGreen(),
-  ...Array.from({ length: others }, areRestGreen),
-]);
+const first = isQuick ? areRestGreen : isLineWalkGreen;
+const results = await Promise.all([first(), ...Array.from({ length: others }, areRestGreen)]);
 process.exitCode = results.every(Boolean) ? 0 : 1;

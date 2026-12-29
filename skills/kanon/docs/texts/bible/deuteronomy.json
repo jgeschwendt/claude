@@ -2113,6 +2113,17 @@
    "checked": "opened"
   }
  ],
+ "by-need-and-both-told": [
+  {
+   "find": "lend-to-the-size-of-the-need",
+   "work": "Deuteronomy",
+   "place": "Deuteronomy 15:7-8",
+   "account": "The people may not harden the heart or shut the hand to a poor brother. They must lend him enough for what he lacks.",
+   "quote": "shall surely lend him sufficient for his need, which he lacks",
+   "source": "https://ebible.org/eng-web/DEU15.htm",
+   "checked": "opened"
+  }
+ ],
  "test-the-rule-on-every-later-case": [
   {
    "find": "the-survivors-are-the-proof",
@@ -3174,17 +3185,6 @@
    "account": "Brothers live together and one dies without a son. His widow does not marry outside; her husband's brother marries her. Her firstborn succeeds in the dead brother's name, that it not be blotted out.",
    "quote": "the firstborn whom she bears shall succeed in the name of his brother who is dead, that his name not be blotted out of Israel.",
    "source": "https://ebible.org/eng-web/DEU25.htm",
-   "checked": "opened"
-  }
- ],
- "shares-by-load-not-equal": [
-  {
-   "find": "lend-to-the-size-of-the-need",
-   "work": "Deuteronomy",
-   "place": "Deuteronomy 15:7-8",
-   "account": "The people may not harden the heart or shut the hand to a poor brother. They must lend him enough for what he lacks.",
-   "quote": "shall surely lend him sufficient for his need, which he lacks",
-   "source": "https://ebible.org/eng-web/DEU15.htm",
    "checked": "opened"
   }
  ],

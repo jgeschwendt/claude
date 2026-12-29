@@ -472,6 +472,17 @@
    "checked": "opened"
   }
  ],
+ "undecided-until-the-date-decides": [
+  {
+   "find": "unclaimed-is-sold",
+   "work": "Leviticus",
+   "place": "Leviticus 27:27",
+   "account": "The firstborn of an unclean animal is bought back at its valuation and a fifth. If it is not redeemed, it is sold at the valuation.",
+   "quote": "if it isn’t redeemed, then it shall be sold according to your valuation",
+   "source": "https://ebible.org/eng-web/LEV27.htm",
+   "checked": "opened"
+  }
+ ],
  "ten-short-rules-then-the-cases": [
   {
    "find": "general-ban-then-each-case",
@@ -2407,17 +2418,6 @@
    "account": "A silent witness, one who touched an unclean carcass, one who touched a man's uncleanness and one who swore rashly are listed. Whoever is guilty of one of these confesses and brings a lamb or goat.",
    "quote": "It shall be, when he is guilty of one of these, he shall confess that in which he has sinned;",
    "source": "https://ebible.org/eng-web/LEV05.htm",
-   "checked": "opened"
-  }
- ],
- "unclaimed-goes-by-default": [
-  {
-   "find": "unclaimed-is-sold",
-   "work": "Leviticus",
-   "place": "Leviticus 27:27",
-   "account": "The firstborn of an unclean animal is bought back at its valuation and a fifth. If it is not redeemed, it is sold at the valuation.",
-   "quote": "if it isn’t redeemed, then it shall be sold according to your valuation",
-   "source": "https://ebible.org/eng-web/LEV27.htm",
    "checked": "opened"
   }
  ],

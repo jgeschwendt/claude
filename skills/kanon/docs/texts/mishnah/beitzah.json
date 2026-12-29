@@ -1,0 +1,493 @@
+{
+ "count-the-cost": [
+  {
+   "find": "begin-only-with-time-to-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:3",
+   "account": "A dying animal may not be slaughtered on a feast day unless there is time to eat an olive's bulk of it roasted. Rabbi Akiva says even raw flesh from the place of slaughter is enough.",
+   "quote": "unless there is time enough on that day to eat from it as much as an olive of roasted flesh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wash-before-the-first-officer": [
+  {
+   "find": "cleanse-again-for-a-new-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:3",
+   "account": "Both schools agree that on a feast day unclean water in a stone vessel may be made clean by surface contact, but not by immersing the vessel. One may also immerse to go from one intention to another, or from one company to another.",
+   "quote": "And one may immerse [to change] from one intention to another or from one company to another.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the person is already clean and immerses a second time is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "cite-and-state-the-difference": [
+  {
+   "find": "no-difference-except",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:2",
+   "account": "After the list of barred acts: between a feast day and Shabbat there is no difference except the preparing of food.",
+   "quote": "There is no difference between Yom Tov and Shabbat except for the preparation of food alone.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "split-the-job-at-the-freeze": [
+  {
+   "find": "put-in-place-the-day-before",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:2",
+   "account": "When a feast falls right after Shabbat, Bet Shammai have everything unclean immersed before Shabbat. Bet Hillel ask this of vessels only; people may immerse on Shabbat.",
+   "quote": "vessels [must be immersed] before Shabbat but people [may immerse] on Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "saying-you-will-is-already-the-breach": [
+  {
+   "find": "three-grades-of-forbidden-acts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:2",
+   "account": "For rest one may not climb a tree, ride, swim, clap or dance. As optional acts, one may not judge or betroth. Even as religious acts, one may not dedicate, vow a valuation or set aside tithes. All this is on a feast day; how much more on Shabbat.",
+   "quote": "And for the following acts one is liable even though it is a religious act",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "case-list-then-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 1:10",
+   "account": "After clothes, sandals and shoes that may or may not be sent on a feast day comes the rule: whatever may be used that day may be sent.",
+   "quote": "This is the general rule: whatever may be used on Yom Tov may [also] be sent [on Yom Tov].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "decide-it-rule-by-rule-not-by-kind": [
+  {
+   "find": "one-tool-three-grounds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:9",
+   "account": "A pepper mill can become unclean on three counts: as a receptacle, as metal, and as a sifting tool.",
+   "quote": "on account of a receptacle, on account of a metal utensil and on account of a sifting utensil",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-tool-three-grounds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:10",
+   "account": "A child's cart can become unclean as a seat, may be handled on Shabbat, and is dragged only over matting. Rabbi Judah says no vessel may be dragged but a wagon, since it only presses the earth down.",
+   "quote": "A child’s cart is susceptible to the impurity of midras, and it may be handled on Shabbat, and it is dragged along only on matting.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finish-what-runs-start-nothing-new": [
+  {
+   "find": "begun-runs-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 1:2",
+   "account": "Bet Hillel says one may not slaughter a bird on a feast day unless earth was made ready to cover the blood. Both schools agree that if he did slaughter, he should dig and cover it.",
+   "quote": "But they agree that if he did slaughter he should dig with a pronged tool and cover up",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-true-piece-begun-before-the-stop": [
+  {
+   "find": "token-start-opens-the-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:1",
+   "account": "When a feast falls on the eve of Shabbat, one may not begin to cook on it for Shabbat. He prepares a dish the day before and relies on it: two dishes for Bet Shammai, one for Bet Hillel. If it is eaten or lost he may not begin; if any portion is left he may rely on it.",
+   "quote": "But if he left over any [small] portion of it, he may rely on it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "thing-goes-as-far-as-its-owner": [
+  {
+   "find": "goods-go-as-far-as-the-owner",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:3-4",
+   "account": "Beasts and vessels have the limits of their owner's feet, even when a son or herdsman tends them. A vessel borrowed before the feast follows the borrower, and one borrowed on it the lender. If a woman borrows spices or salt for her dough, it has the limits of both; Rabbi Judah exempts water.",
+   "quote": "A beast and utensils are [restricted to the same limits] as the feet of the owners.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "goods-go-as-far-as-the-owner",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:5",
+   "account": "Water of a private well follows its owner, of a town well the people of the town. Water of a well for those who came up from Babylonia follows whoever draws it.",
+   "quote": "is [restricted to the same limits] as he who draws",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "goods-go-as-far-as-the-owner",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:6",
+   "account": "A man has produce in another town, whose people made an eruv to bring it to him. They may not. If he himself made an eruv, his produce is like himself.",
+   "quote": "But if he himself made an eruv, his produce is like himself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-coal-is-his-the-flame-is-anyones": [
+  {
+   "find": "coal-and-flame",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:5",
+   "account": "A live coal has its owner's limits, but a flame may be taken anywhere. A coal of holy property brings trespass; its flame may not be enjoyed, but no trespass is charged. Carrying out a coal on Shabbat is liable, a flame is exempt.",
+   "quote": "but a flame can be taken anywhere",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-it-now-and-settle-after": [
+  {
+   "find": "share-without-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:6-7",
+   "account": "People may not be signed up for a share in an animal on the feast day, but may be on its eve, and then divide it on the day. A man may not ask the butcher for a dinar's worth. Rabbi Judah lets meat be weighed against a tool; the sages say to pay no heed to scales at all.",
+   "quote": "but they may be counted [as having a share in an animal] on the eve of Yom Tov",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "share-without-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:8",
+   "account": "A man may say 'Fill me this vessel' but not name a measure. Abba Shaul ben Batnit filled his measures on the eve and gave them out on the day; two further reasons are given for why he did so at other times. A known customer may ask his shopkeeper for so many eggs, as a man counts at home.",
+   "quote": "used to fill up his measures on the eve of Yom Tov and give them to his customers on Yom Tov",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "send-only-what-he-can-use-today": [
+  {
+   "find": "send-only-what-can-be-used-now",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 1:9-10",
+   "account": "Bet Shammai allow only portions of food to be sent; Bet Hillel allow live or slaughtered animals, wine, oil, flour and pulse, but not grain, which Rabbi Shimon permits. Clothes may be sent if they are of use for the feast. Nailed sandals and unfinished shoes may not; Rabbi Judah bars white shoes, which still need an artisan.",
+   "quote": "not even white shoes because they [still] require an artisan",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-stricter-practice-marked-as-not-the-rule": [
+  {
+   "find": "stricter-than-the-rule-for-oneself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:2",
+   "account": "A non-Jew brought fish to Rabban Gamaliel on a feast day. He said that they are permitted, but that he has no wish to accept them.",
+   "quote": "they are permitted, but I have no wish to accept [them] from him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rulings-kept-per-judge-with-a-count": [
+  {
+   "find": "one-mans-odd-rulings-by-number",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:6-7",
+   "account": "In three cases Rabban Gamaliel is strict with Bet Shammai. He also gives three lenient rulings: sweeping between couches, putting spices on coals, roasting a whole kid on Passover night. The sages forbid these three.",
+   "quote": "Also he declared three decisions of a lenient character",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-mans-odd-rulings-by-number",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:8",
+   "account": "Rabbi Eleazar ben Azariah allows three things and the sages forbid them: his cow's strap, currying cattle, and grinding pepper in its mill. On currying Rabbi Judah stands between, and allows combing only.",
+   "quote": "Rabbi Eleazar ben Azariah allows three things and the Sages forbid them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "named-beforehand": [
+  {
+   "find": "named-beforehand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 1:3-4",
+   "account": "Bet Shammai says one may not take doves unless he shook them the day before; Bet Hillel says he stands and declares which he takes. If he named black and finds white, or named two and finds three, all are forbidden. If he named three and finds two, they are permitted.",
+   "quote": "[If he designated] three but found two, they are permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "named-beforehand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 4:7",
+   "account": "Rabbi Eliezer says a man may stand by his stored fruit on the eve of Shabbat in the sabbatical year and say 'From here I will eat tomorrow'. The sages say it does not work unless he marks it out, from here to there.",
+   "quote": "unless he marks it out and says, “From here to there.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "named-beforehand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:7",
+   "account": "Guests may not take portions home unless the host assigned them their portions on the eve of the feast.",
+   "quote": "unless he [the host] had assigned for them their portions on the eve of Yom Tov",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "named-beforehand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:4",
+   "account": "A first-born beast falls into a pit on a feast day. Rabbi Judah lets an expert go down and look for a blemish. Rabbi Shimon says that if its blemish was not observed the day before, it is not prepared. No ruling is given.",
+   "quote": "any animals whose blemish was not observed on the day before the Yom Tov, it is not prepared",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-the-yard-counts-as-ready": [
+  {
+   "find": "in-the-yard-counts-as-ready",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 4:6",
+   "account": "Rabbi Eliezer lets a man collect chips from the court for a fire, for everything in a court is prepared. The sages let him collect only from what is before him.",
+   "quote": "for everything in a court is prepared",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "in-the-yard-counts-as-ready",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 4:2",
+   "account": "Wood may be brought from the field if gathered together, and from a karpef even if scattered. Rabbi Judah says a karpef is any enclosure next to the town; Rabbi Yose says any that one enters with a key.",
+   "quote": "Any [enclosure] which one enters with a key",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "graded-acts-against-graded-days": [
+  {
+   "find": "guard-the-goods-from-loss",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:1",
+   "account": "On a feast day, not on Shabbat, one may let fruit down through a trap-door. One may cover fruit and jars against the rain. A vessel may be put under the drips even on Shabbat.",
+   "quote": "One may let down fruit through a trap-door on Yom Tov but not on Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "precedent-answered-by-what-was-left-out": [
+  {
+   "find": "precedent-with-a-missing-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:6",
+   "account": "Rabban Gamaliel forbids large loaves on a feast day and cites his father's house. They answer that his father's house was strict with itself and lenient toward Israel.",
+   "quote": "for they were strict in respect to themselves but were lenient towards Israel to let them bake both large loaves and even charcoal-roasted loaves",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-known-in-time-counts-as-late": [
+  {
+   "find": "not-unless-known-in-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:2",
+   "account": "Traps were set on the eve of the feast. One may not take from them on the day unless he knows the animals were already caught on the eve.",
+   "quote": "unless he knows that they were [already] caught on the eve of Yom Tov",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-goes-to-it-before-it-is-moved": [
+  {
+   "find": "expert-goes-down-to-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:4",
+   "account": "A first-born beast falls into a pit on a feast day. Rabbi Judah has an expert go down and look: if it has a blemish it is brought up and slaughtered, and if not it is not. Rabbi Shimon says that a blemish not seen before the feast does not help.",
+   "quote": "let an expert go down and inspect [it]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-one-asked-fetches-the-answer": [
+  {
+   "find": "took-it-to-the-study-house",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:5",
+   "account": "A beast that died on the feast may not be moved. Rabbi Tarfon was once asked about this and about defiled hallah. He went into the study house and inquired, and they answered that they may not be moved.",
+   "quote": "He went into the bet midrash and inquired",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-change-that-makes-a-new-thing": [
+  {
+   "find": "small-touch-that-makes-a-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 4:4",
+   "account": "One may not press a hole in a lump of clay for a lamp, because that is making a vessel. Nor may one make charcoal or cut a wick in two. Rabbi Judah allows the wick to be parted by fire for two lamps.",
+   "quote": "One may not make a hole in a [lump of clay for use as a] lamp because that is making a vessel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "classed-by-where-it-returns": [
+  {
+   "find": "known-by-where-it-sleeps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 5:7",
+   "account": "Household animals may be watered and slaughtered on the feast, pasture animals may not. Household ones are those that spend the night in town; pasture ones spend it in the pasture ground.",
+   "quote": "they that spend the night in town",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "differences-in-paired-lines": [
+  {
+   "find": "two-schools-in-a-row",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 1:1-9",
+   "account": "Bet Shammai and Bet Hillel are set side by side on the egg laid that day, the measure of leaven, ladders, shutters, gifts, spices and sorting beans. On most of these Bet Hillel is the lighter. On the egg, the leavened bread, and slaughter without ready earth it is the stricter. On that slaughter it is also said where both agree. No ruling is spoken.",
+   "quote": "Bet Shammai say: it may be eaten [on the same day]; But Bet Hillel say: it may not be eaten",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trade-cases-until-the-real-difference-is-left": [
+  {
+   "find": "likeness-broken-by-one-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 1:6",
+   "account": "Bet Shammai forbid taking hallah and priestly gifts to the priest on the feast day. They argue that terumah also goes to the priest and may not be taken. Bet Hillel answer: No. Terumah he has no right to separate; the priestly gifts he may separate.",
+   "quote": "If you say in the case of terumah which he has not the right to separate, will you say [the same] with respect to priestly gifts which he is permitted to separate?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "surplus-yes-trade-no": [
+  {
+   "find": "cook-for-today-keep-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:1",
+   "account": "On a feast day before Shabbat he may cook for the feast. If any is left over, it is left over for Shabbat.",
+   "quote": "But he may cook for Yom Tov, and if any is left over it is left over for Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "opening-that-came-by-itself": [
+  {
+   "find": "burst-open-is-open",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 4:3",
+   "account": "A closed room of produce bursts open on a feast day. He may take produce out through the breach. Rabbi Meir says he may make a hole at the outset.",
+   "quote": "which was burst open [on Yom Tov] he may take [produce] out through the breach",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "allowed-in-a-form-nobody-takes-for-usual": [
+  {
+   "find": "done-in-another-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 1:7-8",
+   "account": "Bet Shammai have spices crushed with a wooden pestle; Bet Hillel allow the usual stone one, but wood for salt. With beans Bet Shammai have him pick out the edible parts and eat them. Bet Hillel let him sort in the lap, a basket or a dish, not with a board, sifter or sieve.",
+   "quote": "he may sort as usual in his lap or in a basket or in a dish; but not with a board or in a sifter or in a sieve",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-in-another-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:3",
+   "account": "An animal slaughtered in the field may not be brought in on a pole or barrow. He may bring it in by hand, piece by piece.",
+   "quote": "he may not bring it in on a pole or a barrow, but he may bring it in piece by piece in his hand",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-in-another-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:7",
+   "account": "A knife may not be sharpened on a feast day, but it may be drawn over another knife.",
+   "quote": "One may not sharpen a knife on a festival, but one may draw it over another knife.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-in-another-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 2:3",
+   "account": "Both schools agree that unclean water in a stone vessel may be made clean by surface contact, but may not be immersed.",
+   "quote": "one may effect surface contact for [unclean] water in a stone vessel in order to purify it, but one may not immerse",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-in-another-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 4:1",
+   "account": "Wine jars are not carried in a basket but on the shoulder or in front of him. Straw is not hung in a basket over his back but carried in the hand.",
+   "quote": "he may not carry them in a basket or in a large basket, but he may carry [them] on his shoulder or in front of him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-in-hand-while-it-must-still-be-caught": [
+  {
+   "find": "still-to-be-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Beitzah 3:1",
+   "account": "Fish may not be taken from a pond on a feast day, but game and fowl may be taken from enclosures. Rabban Shimon ben Gamaliel says not all enclosures are alike. The rule: what still needs trapping is forbidden, what does not is permitted.",
+   "quote": "anything that still needs to be trapped is forbidden but anything that need not be trapped is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Beitzah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

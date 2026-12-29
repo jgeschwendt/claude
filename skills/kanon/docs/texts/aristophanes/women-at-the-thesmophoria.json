@@ -1,0 +1,779 @@
+{
+ "shibboleth": [
+  {
+   "find": "what-was-done-first-last-year",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Lines 623-648",
+   "account": "A man dressed as a woman has slipped into a rite that is closed to men. A woman examines him alone about last year's rites: what was done first, and after that? He guesses 'we drank', which is right, and is told that anyone could have said it. The third answer gives him away.",
+   "take": "Ask for the order of things, and go on after a lucky hit.",
+   "quote": "You will have heard that from someone. And then?",
+   "source": "https://classics.mit.edu/Aristophanes/thesmoph.pl.txt",
+   "checked": "opened"
+  }
+ ],
+ "refute-from-own-admissions": [
+  {
+   "find": "own-line-turned-back",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Agathon refuses",
+   "account": "Euripides asks Agathon to go among the women and plead for him. Agathon asks if he did not write in one of his pieces: you love to see the light, and don't you believe your father loves it too. Euripides says yes. Agathon says then he must not think another will expose himself in his place, and that he should bear his own fate.",
+   "quote": "Have you not said in one of your pieces, \"You love to see the light, and don't you believe your father loves it too?\"",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The line is from the Alcestis, where a father refuses to die for his son (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "not-a-third-time": [
+  {
+   "find": "tries-until-no-trick-is-left",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Euripides hides from the magistrate",
+   "account": "When the magistrate comes, Euripides says it grows awkward and hides. Mnesilochus asks what will become of him. Euripides says he will never abandon him while he breathes and one of his artifices remains untried. After the Helen he comes as Echo and Perseus, then as an old woman, and with that he frees him.",
+   "quote": "I shall never abandon you, as long as I draw breath and one of my numberless artifices remains untried.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "votive-tablets": [
+  {
+   "find": "chosen-sample-charge",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Penelope is left out",
+   "account": "The third woman says Euripides puts on stage all the vile women that ever were, such as Phaedra. He has never said a word of Penelope, because she was held chaste and good. Mnesilochus answers that no Penelope exists among the women of today and all are Phaedras. The third woman calls the others to witness that he insults them all.",
+   "quote": "But of Penelopé he has never said a word, because she was reputed chaste and good.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "leader-varies-crowd-holds": [
+  {
+   "find": "call-and-answer-hymn",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Agathon sings",
+   "account": "Agathon bids the maidens dance for the nether goddesses. His chorus asks which divinity he honours, so as to join in. He names Phoebus, then Artemis, then Latona with the lyre, and after each the chorus sings its own praise. The song ends with a hail to Latona's son.",
+   "quote": "To what divinity is your homage addressed? I wish to mingle mine with it.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "call-by-what-moves-them": [
+  {
+   "find": "call-him-by-the-work-he-loves",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the choice of Helen",
+   "account": "Mnesilochus asks what will attract Euripides, and by which of his pieces he sets most store. He decides to imitate Helen, his latest, since he already has a full woman's outfit. He begins to recite as Helen on the Nile. Euripides then enters as Menelaus and answers in verse.",
+   "quote": "What will attract him? Let us see! By which of his pieces does he set most store?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "exit-rite": [
+  {
+   "find": "sent-off-with-a-farewell",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the last words",
+   "account": "The tricked archer runs off after the old woman. The chorus wishes him a pleasant journey, then says the sports have lasted long enough and each should go home. It asks the two goddesses to reward its labours.",
+   "quote": "But our sports have lasted long enough; it is time for each of us to be off home",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "pair-shown-one-against-one": [
+  {
+   "find": "compare-by-named-pairs",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the chorus speaks to the audience",
+   "account": "The chorus says each sex calls the other worse, so let them be compared one by one. It sets Charminus below Nausimache and Cleophon below Salabaccho, and finds no senator equal to Eubule. It adds that women steal a measure of corn and return it, while men rob the State. It concludes that men are greatly inferior; no man answers.",
+   "quote": "Come, let us compare them in detail, each individual man with a woman.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "terms-for-when-none-can-see": [
+  {
+   "find": "curse-on-what-cannot-be-policed",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the herald's curse",
+   "account": "The herald tells the women to pray against any man who plots against them, proposes peace to Euripides and the Medes, or aims at tyranny. The list goes on to a slave who betrays a wife's secrets, a false lover, and a host who sells short measure. The gods are to overwhelm them and their families. Then the chorus adds women who break oaths or tell the group's secrets to the foe; Mnesilochus is standing among them.",
+   "quote": "pray the gods that they will overwhelm them with their wrath, both them and their families",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "one-body-sorted-by-destination": [
+  {
+   "find": "shares-kept-in-a-mock-sacrifice",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the stolen child",
+   "account": "Mnesilochus tears open the wineskin that the sixth woman calls her daughter. She asks for the sacred cup to catch the blood of her child, and he grants her that one favour. He says the robe belongs to the priestess and throws it to her. Another woman then pities her for the loss of her daughter.",
+   "quote": "This robe belongs to the priestess.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "That this follows the rule of a real sacrifice, the hide to the priestess, is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "peace-terms-before-the-fight": [
+  {
+   "find": "peace-by-promise-and-threat",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, terms with the women",
+   "account": "Euripides comes to the women with proposals for peace: he will never say anything ill of them in future. Asked why, he says the man at the post is his father-in-law. If he is restored they will have no more cause to complain; if not, he will reveal their pranks to their husbands when they return from the war. The chorus accepts, but says the barbarian is his to buy over.",
+   "quote": "We accept peace, but there is this barbarian whom you must buy over.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "one-line-opens-every-part": [
+  {
+   "find": "gods-called-one-by-one",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the round dance",
+   "account": "While the prisoner is taken to the post the women turn to their sports. They tell themselves to step lightly and join hands, then sing to Apollo and Artemis, to Hera, to Hermes, Pan and the Graces. They begin anew with doubled zeal and call on Bacchus to direct the chorus. Then the archer is seen with his prisoner.",
+   "quote": "Start off while you sing to the god of the lyre and to the chaste goddess armed with the bow.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The gods are named here by the usual names where the text gives only their signs.",
+   "checked": "opened"
+  }
+ ],
+ "doubter-words-the-oath": [
+  {
+   "find": "oath-with-the-gap-closed",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the oath before leaving",
+   "account": "Dressed and ready, Mnesilochus refuses to go unless Euripides swears to leave nothing undone to save him if things go wrong. Euripides swears by the Ether, and when that is mocked, by all the gods great and small. Mnesilochus adds that the heart has sworn and not the tongue; Euripides only tells him to hurry. He does come back for him, and at the end frees him.",
+   "quote": "Remember, 'tis the heart, and not the tongue, that has sworn; for the oaths of the tongue concern me but little.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The gap is a line of Euripides' own Hippolytus, on a tongue that swore and a mind that did not (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "usual-signs-of-something-else": [
+  {
+   "find": "sign-laid-for-the-checker",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Mnesilochus speaks as a woman",
+   "account": "Speaking as a woman, Mnesilochus asks if Euripides ever told of this: after a night of wantonness the wife eats garlic early in the morning. The husband comes from guard on the city wall, is reassured by the smell and suspects nothing. It is one of the tricks he counts against his hearers.",
+   "quote": "may be reassured by the smell and suspect nothing",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "door-unwatched-while-all-look-at-one-thing": [
+  {
+   "find": "noise-that-covers-the-swap",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the child in the pot",
+   "account": "In his speech Mnesilochus tells of a wife who feigned labour for ten days until she had secured a child. While the husband ran for drugs, an old woman brought the baby in a pot, its mouth stopped with honey. The husband was sent off, the honey taken out and the child cried. The old woman told the father it was his very image.",
+   "quote": "to prevent its crying she had stopped up its mouth with honey",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "show-one-thing-to-hide-another",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Mnesilochus speaks as a woman",
+   "account": "Among the faults that Euripides never told, Mnesilochus names the woman who spreads a large cloak before her husband's eyes and has him admire it in full daylight. It conceals her lover and gives him the means of escape. The tale does not say what the husband notices.",
+   "quote": "spreads open a large cloak before her husband's eyes to make him admire it in full daylight to conceal her lover",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "all-blame-on-the-one-who-is-gone": [
+  {
+   "find": "blame-the-cat",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the dissenter is threatened",
+   "account": "Told that he has emptied his bag, Mnesilochus goes on with more tales against women. One is that they give meats to their lovers at the feast of the Apaturia and then accuse the cat. The third woman calls the speaker mad, and soon they come to blows.",
+   "quote": "how we give meats to our lovers at the feast of the Apaturia and then accuse the cat",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "equipped-by-those-who-stay": [
+  {
+   "find": "refuses-to-go-lends-the-kit",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the dressing",
+   "account": "Agathon will not risk himself for Euripides. Euripides first borrows a razor from him, then says that at least he can lend a tunic and belt, and cannot say he has none. Agathon consents and gives also a night-cap, a mantle and his slippers. Then he asks to be taken inside.",
+   "quote": "Agathon, you refuse to devote yourself to helping me; but at any rate lend me a tunic and a belt.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "led-by-a-guide-they-cannot-check": [
+  {
+   "find": "way-asked-of-the-other-side",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the chorus directs the archer",
+   "account": "After the escape the archer asks the chorus for the old woman. It says she went that way with an old man and that he will overtake them if he runs. It tells him to go straight on, then calls him back because he is going exactly the wrong way. He runs off lamenting that she is escaping all this while.",
+   "quote": "But, hi! where are you running to now? Come back, you are going exactly the wrong way.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "admission-that-changes-with-each-answer": [
+  {
+   "find": "new-excuse-breaks-the-last",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the disguise is stripped",
+   "account": "About to be undressed, Mnesilochus asks if they will strip a mother of nine children. The fifth woman sees that he has no breasts, and he says that is because he is barren and never had any children. She says that just now he was the mother of nine. Then the body itself settles it.",
+   "quote": "Oh! indeed! just now you were the mother of nine.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "no-better-than-where-it-came-from": [
+  {
+   "find": "echo-that-draws-the-guard",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Echo and the archer",
+   "account": "Euripides comes as Echo, who repeats all she hears, and tells Mnesilochus to go on with his lament. He repeats the end of each line until Mnesilochus curses him, and repeats the curses. The Scythian asks who is jabbering and gets his own words back. Mnesilochus tells him it is a woman standing near, and he shouts to stop her as each shout is given back to him. Then Euripides speaks as Perseus.",
+   "quote": "I am Echo, the nymph who repeats all she hears.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "stop-when-a-pass-finds-nothing": [
+  {
+   "find": "one-found-search-for-more",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the search with lamps",
+   "account": "Clisthenes tells the women to watch the man closely and says he goes to report to the Prytanes. The chorus lights lamps to search whether some other man has come in, through the Pnyx, the tents and the passages. It threatens any it may seize. It then says it has searched everywhere and no other man is hidden. At once the man they hold breaks away with a woman's child.",
+   "quote": "let us take off our cloaks and search whether some other man has not come here too",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "your-own-practice-takes-it-for-granted": [
+  {
+   "find": "deeds-against-the-complaint",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the chorus speaks to the audience",
+   "account": "The chorus turns to the spectators to sing its own praises. Men say that all troubles come from women. Then why marry them, forbid them to go out, and rage when one is found outside? If the pest has gone they should give thanks, yet each man wants to see it at the window.",
+   "quote": "But if we are truly such a pest, why marry us?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "representative-made-like-those-he-serves": [
+  {
+   "find": "maker-takes-on-the-part",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Agathon explains his dress",
+   "account": "Mnesilochus asks how a lyre goes with a hair-net and whether Agathon is a man. Agathon says his dress suits his thoughts: a poet who puts women on stage must take on their habits. For heroes everything in him will be manly. He adds that a poet's works are copied from himself, which is why he takes such care of his person.",
+   "quote": "What we don't possess by nature, we must acquire by imitation.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-people-are-his-result": [
+  {
+   "find": "honour-by-what-one-raised",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the chorus on mothers",
+   "account": "The chorus proposes a place of honour at the festivals for the mother of a useful citizen, such as a commander. The mother of a coward or a bad pilot should sit behind her with shaven head. It is unjust, they say, that Hyperbolus' mother sits in white beside that of Lamachus and lends at interest. It remains a proposal.",
+   "quote": "the woman, who has given birth to a useful citizen, whether taxiarch or strategus should receive some distinction",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "keep-it-now-hear-why-on-the-way": [
+  {
+   "find": "led-without-being-told",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, on the road",
+   "account": "Mnesilochus has been kept on the run since early morning and asks where he is being led. Euripides says he need not hear what he is going to see, and lectures on eyes and ears. At Agathon's door he starts groaning. Mnesilochus says he must hide nothing from his father-in-law, and then hears of the women's plot.",
+   "quote": "What need for you to hear what you are going to see?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "each-gives-the-reason-the-others-left-out": [
+  {
+   "find": "each-accuser-adds-her-own-loss",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the chaplet seller",
+   "account": "The second woman says the last speaker has covered the charge. She is a widow with five children who lived by weaving chaplets. Since Euripides persuaded the spectators that there are no gods, she says, her sales are down by half. She asks for his punishment and leaves, because she has twenty chaplets to deliver. The chorus finds this more trenchant than the first speech.",
+   "quote": "since then I have not sold as many chaplets by half",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "two-releases-of-one-record": [
+  {
+   "find": "public-motion-private-minutes",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the first woman's charge",
+   "account": "At the end of her speech the first woman proposes to be rid of Euripides by poison or any other means. That is what she announces in public. Certain points she wishes to keep secret, and she proposes to record them on the secretary's minutes. The chorus praises her and the next woman speaks.",
+   "quote": "as to certain points, which I wish to keep secret, I propose to record them on the secretary's minutes",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "takes-the-role-his-chains-already-fit": [
+  {
+   "find": "play-the-part-you-are-dressed-for",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the choice of Helen",
+   "account": "Mnesilochus wants to draw Euripides by one of his own pieces. He chooses the Helen, his latest, and says he happens to have a complete woman's outfit. Euripides comes as Menelaus, but the rescue fails when the guard sees that they are in league.",
+   "quote": "I just happen to have a complete woman's outfit.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "play-the-part-you-are-dressed-for",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the sign from Perseus",
+   "account": "Bound to the post, Mnesilochus catches sight of Euripides as Perseus, who signs to him to turn himself into Andromeda. He asks himself if he is not really bound, and is sure that rescue is coming. He laments as Andromeda in his fetters. This rescue fails too; a later trick frees him.",
+   "quote": "he told me with a mysterious sign to turn myself into Andromeda. And in truth am I not really bound?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "shaped-in-wax-before-cast-in-bronze": [
+  {
+   "find": "soft-first-then-bronze",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Agathon's servant",
+   "account": "The servant says Agathon is going to construct the framework of a drama. He rounds and polishes new forms on the lathe, welds them and hammers out sentences. He works his subject like soft wax, models it and then casts it in bronze. The servant adds that in winter he must come out into the sun to round off his strophes.",
+   "quote": "he is working up his subject like soft wax. First he models it and then he casts it in bronze",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "meeting-opened-by-the-same-steps-each-time": [
+  {
+   "find": "meeting-opened-in-fixed-steps",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the herald opens",
+   "account": "Mnesilochus sends his slave away, because slaves have no right to be present. The herald calls for silence and prayer to Demeter and Cora and other gods, and asks that the award go to her who most deserves it. The chorus prays that wisdom may preside.",
+   "quote": "Be off, Thratta, be off; slaves have no right to be present at this gathering.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "meeting-opened-in-fixed-steps",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the decree is read",
+   "account": "The herald reads the decree of the women's senate, passed under Timoclea at Sostrata's suggestion and signed by the secretary Lysilla. It sets the day and the business. The herald asks who will speak. The first woman must put on the garland before she begins.",
+   "quote": "First put on this garland, and then speak.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "told-what-to-do-before-he-is-untied": [
+  {
+   "find": "orders-before-the-bonds-are-cut",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the escape",
+   "account": "The archer has gone off with the dancing-girl. Euripides tells Mnesilochus that as soon as he is released he must run at full tilt to his home, wife and children. Mnesilochus says he shall not fail once he is free. Euripides unties him and says to fly before the archer lays hands on him again, and both go.",
+   "quote": "directly I have released you, take to your legs and run off full tilt to your home",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "hidden-advocate-defends-client-and-disguise": [
+  {
+   "find": "stand-in-who-can-pass",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Euripides' plan",
+   "account": "The women meet in Demeter's temple to carry out their decision against Euripides, on a day when no court sits. He plans to ask Agathon to mix with them secretly in woman's clothes and stand up for him if needful. Mnesilochus calls it a clever notion. When Agathon is asked, he refuses.",
+   "quote": "He would mingle with the women, and stand up for me, if needful.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "stand-in-who-can-pass",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Mnesilochus offers himself",
+   "account": "Euripides tells Agathon he cannot go himself: he is known and has white hair and a long beard. Agathon says he would run even more risk and refuses. Mnesilochus tells Euripides to do with him as he likes. He is shaved, singed and dressed, and told to give his voice a woman's tone; at the meeting he is unmasked.",
+   "quote": "Send him to the devil and do with me as you like.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "best-likeness-worst-excuse": [
+  {
+   "find": "best-fit-most-suspect",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Agathon refuses",
+   "account": "Euripides asks Agathon to go because he is fair, close-shaven and has a woman's voice. Agathon says he would run more risk than Euripides. He would look as if he wanted to trespass on the women's secret nightly pleasures. Mnesilochus jeers that it is a fine excuse, and Agathon still refuses.",
+   "quote": "I should run more risk than you would.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "threatens-to-destroy-what-they-do-not-want": [
+  {
+   "find": "hostage-worth-something-to-one",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the stolen child",
+   "account": "Mnesilochus snatches the sixth woman's child and says he will cut its veins over the altar if he is not let go at once. The women call for wood to burn him. Its robe comes off, and the child is a skin of wine in Persian slippers; the woman still swears that she bore it and begs for it, and still calls for faggots. He rips it open, she catches the wine in a cup, and he stays a prisoner under watch.",
+   "quote": "The little girl is nothing but a skin filled with wine and shod with Persian slippers.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "This text prints the unwrapping speech under CHORUS; by its words (\"roast me\") it is the captor's, a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "asks-his-guard-for-ease-and-gets-the-opposite": [
+  {
+   "find": "asked-to-loosen-tightens",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the wedge",
+   "account": "Mnesilochus begs the archer to loosen the wedge a little. The Scythian says certainly, and Mnesilochus cries out that he is driving it in tighter. The Scythian asks if that is enough, tells him to be silent, and goes to get a mat so that he can watch him close at hand.",
+   "quote": "Oh! by the gods! why, you are driving it in tighter.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "they-decide-on-the-day-the-courts-are-shut": [
+  {
+   "find": "court-that-sits-when-courts-are-shut",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Euripides' plan",
+   "account": "Euripides says this day will decide if it is all over with him. Mnesilochus asks how, since neither the tribunals nor the Senate are sitting on the third day of Demeter's feast. Euripides says that is just what makes him tremble: the women have plotted his ruin and gather today in the temple. Later the herald reads that the day was set by decree of the women's own senate, as a day of rest for them.",
+   "quote": "Neither the tribunals nor the Senate are sitting, for it is the third of the five days consecrated to Demeter.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "sent-word-and-silence-means-two-things": [
+  {
+   "find": "message-scattered-with-no-reply",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the wooden tablets",
+   "account": "Mnesilochus remembers the Palamedes, where misfortune is written on oars and thrown in the sea. He has no oars, so he writes on wooden statues and throws them to all sides. After the chorus's speech he has a squint from looking for Euripides, who has not come. He supposes the poet is ashamed of his cold Palamedes and looks for another way.",
+   "quote": "But there are no oars here. Where might I find some?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "unchecked-name-is-all-he-has-left": [
+  {
+   "find": "pursuit-by-a-false-name",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the quiver in pledge",
+   "account": "The archer tells the old woman to guard his prisoner and asks her name. She, who is Euripides, says Artemisia and asks if he can remember it. He repeats it wrongly as Artemuxia and calls it good. When he comes back to find both gone, he can only shout that name, and runs off still calling it.",
+   "quote": "Artemisia. Can you remember that name?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "left-as-he-was-caught": [
+  {
+   "find": "shown-in-what-convicts-him",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the magistrate's order",
+   "account": "The Prytanis has the man fastened to a post under an archer, whom he tells to let none approach. Mnesilochus asks as a last favour to be stripped, lest the crows laugh at his robe. The Prytanis says he must be exposed in that gear by order of the Senate. Mnesilochus curses the robe as the cause of his misfortune.",
+   "quote": "'Tis in that gear that you must be exposed by order of the Senate, so that your crime may be patent to the passers-by.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "small-leaves-add-up-to-the-whole": [
+  {
+   "find": "one-small-leave-after-another",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the dancing-girl",
+   "account": "Euripides, as an old woman, says that the girl must practise a dance. The archer says he won't hinder her. She sits on his knee, then dresses to go; he asks for a kiss and gets it, and asks if she might not stay. Asked for a drachma, he leaves his quiver in pledge and goes off with her, and the prisoner is untied.",
+   "quote": "Very well! let her dance and practise; I won't hinder her.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "mark-made-by-chance-is-hard-to-copy": [
+  {
+   "find": "seal-that-is-hard-to-copy",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the first woman's charge",
+   "account": "The first woman complains that wives once fetched flour, oil and wine themselves. Husbands now carry little Spartan keys with three notches. A ring with the same sign, bought for three obols, once opened the best-sealed door. Now, she says, Euripides has taught men to hang seals of worm-eaten wood about their necks.",
+   "quote": "now this pestilent Euripides has taught men to hang seals of worm-eaten wood about their necks",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "vouch-for-all-and-see-who-is-left": [
+  {
+   "find": "vouched-for-one-by-one",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the scrutiny",
+   "account": "Clisthenes says a kinsman of Euripides is there in disguise, and all must pass the scrutiny. The wife of Cleonymus is known and passed. Mnesilochus tries to slip off and is kept in view, since he is the only one they do not know. Asked for his husband and his tent companion, he talks of a certain individual and cannot give a name.",
+   "quote": "Wait for her and examine her closely; 'tis the only one we do not know.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "trusted-helper-steps-aside-for-one-subject": [
+  {
+   "find": "ally-kept-from-the-secret",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Clisthenes steps aside",
+   "account": "Clisthenes calls himself the women's champion, brings them the news and starts the scrutiny. The fifth woman then takes over to ask about last year's mysteries. She tells him to move away, since no man may hear it. After three answers she calls him back to deal with the man.",
+   "quote": "But move away, Clisthenes, for no man may hear what is going to be said.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "guard-answers-the-story-with-plain-facts": [
+  {
+   "find": "rescue-played-as-a-scene",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Helen and Menelaus",
+   "account": "Mnesilochus speaks as Helen at a tomb in Egypt and Euripides as shipwrecked Menelaus. The woman on guard corrects each line: this is Demeter's temple, that is an altar, she is Critylla. When the pair recognise each other and he wants to take his wife away, she sees that they are in collusion. The magistrate comes with an archer and Euripides hides.",
+   "quote": "you are in collusion with this man, and 'twas not for nothing that you kept babbling about Egypt",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "rescue-played-as-a-scene",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Perseus and Andromeda",
+   "account": "Mnesilochus, bound to the post, laments as Andromeda. Euripides comes first as Echo, then as Perseus, who falls in love with the chained maiden. The Scythian takes the Gorgon for a scribe named Gorgos, and says this is no virgin but an old rogue. When Perseus says he will break the bonds, the archer threatens to cut off his head. Euripides says this savage will understand nothing and looks for another trick.",
+   "quote": "But this is no virgin; 'tis an old rogue, a cheat and a thief.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "trick-made-of-the-guards-own-wish": [
+  {
+   "find": "trick-cut-to-the-guard",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the dancing-girl",
+   "account": "As Perseus, Euripides sees that fine inventions are lost on this savage and that he needs one to fit his coarse nature. After making peace with the women he returns as an old woman with a flute-girl and a dancer, who is said to be practising for a feast. The archer is charmed and lets her dance in front of him. He kisses her and asks if she might not stay with him.",
+   "quote": "The newest and most cunning fancies are a dead letter to the ignorant. Let us invent some artifice to fit in with his coarse nature.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "trick-cut-to-the-guard",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the quiver in pledge",
+   "account": "The old woman asks a drachma for the girl. The archer has no money and leaves his quiver in pledge. He asks the old woman, who calls herself Artemisia, to keep guard over the prisoner, and goes off with the girl. Euripides unties Mnesilochus and both run; the archer comes back to find them gone and throws the quiver down.",
+   "quote": "And you, old woman, just keep guard over this man.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "asks-for-the-next-step-in-order": [
+  {
+   "find": "question-only-members-can-answer",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the fifth woman's questions",
+   "account": "The fifth woman sends the others back and asks Mnesilochus what was done first at last year's mysteries. He says they drank; then that they drank healths. She says he will have heard that from someone, and asks what came next. His third answer is trifling and she declares him the man; he is stripped, contradicts himself about his children, and is found out.",
+   "quote": "You will have heard that from someone. And then?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "once-suspected-everything-confirms-it": [
+  {
+   "find": "every-sign-confirms-it",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the first woman's charge",
+   "account": "The first woman says the plays have filled husbands with false ideas. If a woman weaves a garland, it is because she is in love. If she drops a vase, it is for that Corinthian stranger. If a girl is unwell, her brother says he does not like her colour. She asks that Euripides die for it.",
+   "quote": "Is a woman weaving a garland for herself? 'Tis because she is in love.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The next speaker but one says that many of the suspicions are true.",
+   "checked": "opened"
+  }
+ ],
+ "the-hidden-one-is-first-to-call-it-absurd": [
+  {
+   "find": "suspect-argues-the-warning-is-absurd",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Clisthenes brings the news",
+   "account": "Clisthenes tells the women that Euripides has sent an old man among them, singed and dressed as a woman. Mnesilochus, who is that man, calls it pure invention and asks what man is fool enough to be depilated. Clisthenes says he would not have come without indisputable authority. The chorus calls for a search at once, and the man is found.",
+   "quote": "What man is fool enough to let himself be depilated? As for myself, I don't believe a word of it.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "agenda-already-says-guilty": [
+  {
+   "find": "agenda-that-holds-the-verdict",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the decree is read",
+   "account": "The decree says the principal business is the punishment that it is meet to inflict on Euripides for his insults. He is not present or summoned. The first speaker asks for his death and the second for his punishment, and the chorus praises both. When a third voice defends him, she is threatened.",
+   "quote": "the principal business there shall be the punishment that it is meet to inflict upon Euripides for the insults with which he has loaded us",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "defends-him-by-telling-something-worse": [
+  {
+   "find": "defence-by-the-worse-untold",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Mnesilochus speaks as a woman",
+   "account": "Disguised, Mnesilochus says he hates Euripides, but they are alone and can reflect. The poet showed two or three of their faults out of a thousand. He tells of a wife who slips out to a lover, a cloak held up to hide one, and a child brought in by stealth, and says Euripides treats them no worse than they deserve. The chorus is shocked at such impudence and the third woman calls for punishment.",
+   "quote": "Because he has known and shown up two or three of our faults, when we have a thousand?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "open-floor-until-the-first-objection": [
+  {
+   "find": "free-speech-until-it-is-used",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the dissenter is threatened",
+   "account": "The third woman says the women must be bewitched to suffer such insults and calls for coals to singe the speaker. Mnesilochus asks if they have not the right to speak frankly here. She answers that he alone has dared to defend the man who harmed them. He tells more stories and they exchange blows. The chorus tells them to stop when it sees Clisthenes come running, so as to hear the news.",
+   "quote": "Have we not the right to speak frankly at this gathering?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "what-is-shown-teaches-both-sides": [
+  {
+   "find": "stage-teaches-its-watchers",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the first woman's charge",
+   "account": "The first woman tells the meeting that Euripides' plays have taught husbands to suspect. They come home from the theatre and search every corner for a lover; a dropped vase or a garland is read as a sign. Neighbours insist on being at births, and husbands now carry the store-room keys. She proposes that he die by poison or any other means.",
+   "quote": "directly they come back from the theatre, they look at us doubtfully and go searching every nook, fearing there may be some hidden lover",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "halfway-is-the-one-state-to-avoid": [
+  {
+   "find": "half-done-is-worse",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, the dressing",
+   "account": "Mnesilochus has offered himself and is being shaved to pass as a woman. After one cheek he cries out, jumps up and runs for the temple of the Eumenides. Euripides says he will be laughed at with his face half-shaven. Mnesilochus says he cares little, but when begged not to leave him in the lurch he sits down again and the shaving is finished.",
+   "quote": "But you will get laughed at, with your face half-shaven like that.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The warning alone does not bring him back; the plea does.",
+   "checked": "opened"
+  }
+ ],
+ "listener-ends-his-grand-sentences-for-him": [
+  {
+   "find": "solemn-call-heckled",
+   "work": "Women at the Thesmophoria",
+   "author": "Aristophanes",
+   "date": "411 BC",
+   "place": "Women at the Thesmophoria, Agathon's servant",
+   "account": "Agathon's servant bids the people, winds and waves be still because his master is composing. Mnesilochus buzzes like a fly and ends his sentences for him. The servant asks whose voice that is and is told it is the silent Ether. In the end Euripides asks the servant to let the old man be and fetch Agathon.",
+   "quote": "Whose voice is that?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ]
+}

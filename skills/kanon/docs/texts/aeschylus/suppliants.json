@@ -1,0 +1,720 @@
+{
+ "do-not-appoint-in-haste": [
+  {
+   "find": "newcomer-proved-by-time",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 991-1017",
+   "account": "Danaus tells his daughters to write one more order beside the rest: an unknown company is proved by time. Against an alien everyone has an evil tongue ready. He asks them to bring no shame on him and to prize their chastity above life. They answer that they will not swerve from their former path unless Heaven has devised some evil.",
+   "quote": "inscribe this too—that an unknown company is proved by time",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "everyone-knew-and-no-one-told-him": [
+  {
+   "find": "penalty-for-the-bystander",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "lines 605-614",
+   "account": "The city votes that the refugees may live there and that nobody may seize them. The same decree then turns to the citizens: if someone uses force, any landholder who does not come to help loses his rights and is banished. The protection is carried by a cost on the people nearest, not by a promise.",
+   "take": "When you write a protection, name who must act when it is broken and what they lose if they do nothing. A rule with no named helper protects nobody.",
+   "quote": "should both forfeit his rights and suffer public banishment",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "brief-before-the-interview": [
+  {
+   "find": "coach-the-weak-party",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 176-206",
+   "account": "Danaus asks his daughters to write his orders on the tablets of their minds. They are to answer the strangers in plaintive words, without arrogance, neither interrupting nor hesitating, since they are aliens, fugitives and in need. They reply that they will hold his words in memory. Later, to the king, they go as far as a threat to hang themselves.",
+   "quote": "In your speech neither interrupt, nor hesitate—for this would offend these people.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "coach-the-weak-party",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 222-233",
+   "account": "After the round of prayers Danaus tells his daughters to sit on the holy ground and argues their case: no man can be pure who seizes an unwilling bride from an unwilling father. He ends by telling them to reply in this manner so that victory may attend their cause. The king enters straight after.",
+   "quote": "Take heed and reply in this manner, that victory may attend your cause.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "escort-lent-by-the-local-chief": [
+  {
+   "find": "escort-for-the-stranger",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 490-503",
+   "account": "Danaus asks the king for guides so that he may find the altars and pass safely through the town. His shape is unlike theirs, he says, and through ignorance men have slain those they love. The king agrees that he speaks well and orders men to guide him. He comes back with the decree.",
+   "quote": "through ignorance men have slain those they love",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "escort-for-the-stranger",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 980-990",
+   "account": "Danaus returns with spearmen the Argives have assigned him. They are to give him rank and honour and to keep him from being ambushed and killed. Such a death, he says, would lay an ever-living burden on the land. He tells his daughters to hold gratitude in still higher honour.",
+   "quote": "to me they assigned this escort of spearmen, that I might have rank and honor",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "debt-paid-somewhere": [
+  {
+   "find": "court-behind-the-court",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 222-233",
+   "account": "Danaus tells his daughters that whoever seizes an unwilling bride will not escape arraignment even in Hades. There, so men tell, another Zeus holds a last judgment on misdeeds. He gives it as report, and then tells them to reply in this manner to the strangers.",
+   "quote": "There also among the dead, so men tell, another Zeus holds a last judgment upon misdeeds.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "court-behind-the-court",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 407-416",
+   "account": "The king says the case needs deep counsel, like a diver's clear eye. Strife must not seize the women as its prize, nor must he surrender them from the sanctuary and bring on his land the vengeance of a god. That god, he says, does not set his victim free even in the realm of Death.",
+   "quote": "who, even in the realm of Death, does not set his victim free",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "one-line-against-one-line",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 333-347",
+   "account": "The king asks why the women have come and whether hatred or unlawfulness is the reason. They answer each line with one of their own: who would buy a lord from among her kin? When he says the request means war, they say Justice protects her champions, and he answers only if she had a share from the start. The lines stop at the wrath of Zeus, and longer speeches follow.",
+   "quote": "True, if she had a share in the matter from the beginning.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-against-one-line",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 911-929",
+   "account": "The herald asks what right he has broken, and the king answers that he does not know how to act as a stranger. The herald says he takes only his own, that he honours the gods of the Nile, and that he will carry the women off unless someone tears them away. The king says he will regret touching them. The herald says he will report it, and the king refuses to ponder the threat.",
+   "quote": "I shall carry off these maids unless someone tears them away.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-that-tells-what-happened": [
+  {
+   "find": "name-keeps-the-event",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 40-48",
+   "account": "The chorus calls on its ancestor, the son of Zeus and Io, born of the caress of Zeus' breath. The time fulfilled itself, they sing, in a name suited to the event: Epaphus.",
+   "quote": "The appointed period confirmed itself in a name suited to the event—Epaphus",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "name-keeps-the-event",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 312-315",
+   "account": "The chorus tells the king that Zeus begot a son by the touching of his hand. He asks who claims to be that son. Epaphus, they say, truly named from the laying on of hands. The king accepts it and asks who came after.",
+   "quote": "Epaphus, and truly named from laying on of hands.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "precedent-pleaded-to-the-one-who-made-it",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 524-599",
+   "account": "While the assembly meets, the daughters ask Zeus to show that he remembers Io. They sing her flight from the gadfly across Asia to the Nile, where the touch of his hand and his breath gave her rest. They ask which god has done deeds that more justly warrant their appeal. Danaus then returns with news of the decree.",
+   "quote": "Show that you remember all, you who laid your hand upon Io.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "precedent-pleaded-to-the-one-who-made-it",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 1062-1067",
+   "account": "In the last prayer the daughters and their handmaidens together ask Zeus to spare them marriage with a man they hate. They name him as the one who freed Io from pain with a healing hand. The play ends without an answer to the prayer.",
+   "quote": "mercifully freed Io from pain, restoring her with healing hand by kindly force",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sort-by-what-can-be-got-back": [
+  {
+   "find": "two-harms-one-without-limit",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 438-454",
+   "account": "The king says he must take on a great war against one side or the other, and that no way out is without hurt. Plundered goods can be replaced and a bad word healed by another word, he says, but to avoid the shedding of kindred blood many sacrifices are needed. He ends hoping that his own judgment proves wrong.",
+   "quote": "There is no result without grievous hurt.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "two-harms-one-without-limit",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 468-479",
+   "account": "After the threat of hanging, the king sets the two sides out again. If he does not pay what is due to the women, the pollution is beyond all range of speech; if he fights, men's blood will stain the ground for women's sake. He says the wrath of Zeus compels his reverence, since the fear of him is supreme. He then sends the father to the city.",
+   "quote": "should I not pay the debt due to you, the pollution you name is beyond all range of speech",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "act-on-what-holds-either-way": [
+  {
+   "find": "same-move-whichever-way-the-sign-turns-out",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 176-191",
+   "account": "Danaus sees dust and armed men with chariots. Perhaps they are the princes of the land come to look. Whether a harmless man or one in savage wrath leads them, he says, it is better in any case for his daughters to sit at the mound of the gods, and quickly. It is the king, who asks who they are.",
+   "quote": "But whether a harmless man or one driven by savage wrath rouses this expedition, it is better, damsels, in any case, to seat yourselves at that mound",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refuge-holds-only-who-honours-it": [
+  {
+   "find": "sit-where-harm-stains-the-host",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 176-203",
+   "account": "Danaus sees dust, chariots and armed men, and does not know whether they mean harm. He says it is better in any case for his daughters to sit at the mound of the assembled gods with their white-wreathed boughs in their left hands. He tells them an altar is stronger than a castle.",
+   "quote": "Stronger than a castle is an altar—an impenetrable shield.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sit-where-harm-stains-the-host",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 734-775",
+   "account": "With the Egyptian ships near, the daughters tell their father that their cousins think no more of altars than carrion birds do. He answers that it would serve them well if the pursuers brought Heaven's hate on themselves. They say no fear of tridents or sacred things will keep off their hands. He tells them not to neglect the gods, and goes for aid.",
+   "quote": "no fear of tridents or of things held sacred in the sight of Heaven will ever keep their hands from us",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sit-where-harm-stains-the-host",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 836-953",
+   "account": "The Egyptian herald orders the women off the sanctuary to the ship. They cry that the help of the sacred images deludes them. He says he does not fear the native gods, since they did not rear him, and is about to drag them by the hair. What stops him is the king, who comes with his men and warns him not to touch them. The herald leaves speaking of war.",
+   "quote": "I do not fear the native gods, be assured. They did not rear me, nor by their nurture did they bring me to old age.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "deeds-retold-at-the-well": [
+  {
+   "find": "helper-paid-in-remembrance",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 260-270",
+   "account": "King Pelasgus explains why the ground is called Apian. Apis, a seer and healer from across the water, freed it of deadly serpents that the Earth had sent up after old deeds of blood. He did it by spells, to the content of the land, and earned remembrance in its prayers.",
+   "quote": "for reward thereafter earned for himself remembrance in prayers",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "paid-back-in-what-he-has": [
+  {
+   "find": "thanks-paid-in-blessings",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 625-714",
+   "account": "The chorus calls for blessings on the Argives in return for blessings, because they had compassion and cast their vote for the women. It asks for no plague, no civil strife, no war, good harvests, safe births, prudent government, and just covenants for the stranger. Danaus commends the prayers, then tells them he has seen the enemy ship.",
+   "quote": "let us invoke blessings upon the Argives in return for blessings",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "thanks-paid-in-blessings",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 980-990",
+   "account": "Danaus, back with his guard, tells his daughters to pray, sacrifice and pour libations to the Argives as they would to Olympian gods. They are saviours in no doubtful manner. For such favours, he says, gratitude must be held in yet higher honour.",
+   "quote": "it is right to offer prayers to the Argives and to sacrifice and pour libations to them as to Olympian gods",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "states-a-clean-record-then-asks": [
+  {
+   "find": "clear-the-disqualifying-charge-first",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 1-39",
+   "account": "The chorus of Danaus' daughters opens the play by praying to Zeus of suppliants. They say they are fugitives not by a public decree for blood crime but by their own act, to escape marriage with the sons of Aegyptus. Then they name their father as adviser, claim descent from Argos, and ask to be received.",
+   "quote": "not because of some public decree pronounced against blood crime, but because of our own act to escape the suit of man",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "scholar": "That a blood crime would have barred them from shelter is a reader's inference; the text only says that this is not their case.",
+   "checked": "opened"
+  },
+  {
+   "find": "clear-the-disqualifying-charge-first",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 176-203",
+   "account": "Danaus sees armed men coming and tells his daughters what to say to them. They are to tell clearly of their flight and that no deed of blood stained it. When the king asks why they left home, they name the marriage and say nothing about blood.",
+   "quote": "telling them clearly of your flight, how it was unstained by deed of blood",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "scholar": "That a blood crime would have barred them from shelter is a reader's inference; the text does not say it.",
+   "checked": "opened"
+  }
+ ],
+ "called-by-the-names-that-fit-the-need": [
+  {
+   "find": "pray-round-the-altar",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 204-223",
+   "account": "Danaus prompts and his daughters answer: Zeus, the sun, Apollo, the god of the trident, Hermes. Apollo may pity them because he too was once exiled from heaven; Hermes is asked to announce good tidings to the free. When the daughters ask whom else they must invoke, Danaus points to a trident, the token of its god. He then has them honour the common altar and sit.",
+   "quote": "Knowing our lot, he may well have pity on mortals.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "newcomers-ask-for-their-own-adviser": [
+  {
+   "find": "lodging-left-to-the-adviser",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 954-1013",
+   "account": "The king offers the women lodging shared with others or dwellings of their own, and tells them to select what pleases them. They ask him to send their father, since it befits him to say where they should live and all the world is ready to reproach foreigners. Danaus comes and first speaks of gratitude and of their conduct. Then he names the two kinds of housing, the king's and the city's, both free of cost. No choice is stated.",
+   "quote": "For it befits him, rather than ourselves, to advise us where we should establish our home",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helper-and-helped-paired-before-the-move": [
+  {
+   "find": "one-attendant-to-each",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 975-979",
+   "account": "As they are about to go to the city, the daughters tell their handmaidens to keep their good name and give the people of the land no cause for angry words. They are to take their stations as Danaus has allotted one to each daughter as her attendant. At the close the handmaidens speak as a chorus of their own.",
+   "quote": "take up your stations even as Danaus has allotted her duty of attendance unto each",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "harm-to-self-at-his-door": [
+  {
+   "find": "own-death-as-leverage",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 154-175",
+   "account": "In their opening song the daughters say what they will do if the Olympian gods do not hear them. They will turn with their boughs to the Zeus of the dead, and hang themselves. Zeus would then be open to a charge of injustice for hating the child he himself begot. It is said in prayer, and they do not do it.",
+   "quote": "for if the gods of Olympus hear us not, we will hang ourselves",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "own-death-as-leverage",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 455-489",
+   "account": "The king has said there is no way out without grievous hurt. The chorus asks what its sashes are for and leads him, line by line, to the answer: they will hang themselves from the statues of the gods. He calls it a lash upon his heart. He weighs the pollution against war, says the wrath of Zeus compels him, and sends their father to set boughs on the city's altars.",
+   "quote": "To hang ourselves from the statues of these gods.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asker-says-his-rank-first": [
+  {
+   "find": "declare-yourself-before-you-ask",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 234-273",
+   "account": "The king's first words ask where this band comes from. The chorus asks in turn whether to address him as commoner, spokesman or ruler. He says he is Pelasgus, lord of the land, gives its borders and tells how the ground got its name. Now that they have his testimony, he says, they are to declare their lineage, and his people do not like long speech.",
+   "quote": "Now that you have my testimony, declare your lineage and speak further—yet our people do not take pleasure in long discourse.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guard-removed-and-another-means-sent": [
+  {
+   "find": "watcher-then-goad",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 291-310",
+   "account": "In the exchange on Io, the king tells what Hera did. She set the all-seeing Argus to stand watch over the cow; Hermes slew him. Asked what else she contrived, he says a sting that drove the cow on and out of the land.",
+   "quote": "She placed the all-seeing one to stand watch over the cow.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "watcher-then-goad",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 538-594",
+   "account": "The chorus sings of the pasture where Io was watched as she browsed, and from which she fled, driven by the gadfly. She runs through Asia as far as the Nile, where the people shake with terror at her shape. The song asks who calmed her, and answers Zeus, by the harmless force of his hand and his breath. She rests, weeps and bears a son.",
+   "quote": "by the unharming might of his hand, and by his divine breath, she gained rest",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sent-to-those-who-bear-the-cost": [
+  {
+   "find": "ruler-will-not-decide-alone",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 365-401",
+   "account": "The king tells the women they do not sit at his own hearth: if the state is stained in common, the people must find the cure in common. The chorus answers that he is the state and rules without a judge. He repeats that he will not act without his people's consent, though he is ruler, so that if evil comes they cannot say he ruined the land for aliens. Later the people vote and take the women in.",
+   "quote": "I will pledge no promise before I have communicated these events to all the citizens",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "right-with-a-duty-on-bystanders": [
+  {
+   "find": "decree-that-binds-the-bystander",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 600-614",
+   "account": "Danaus reports the resolution the Argives passed. The women are free settlers, and no one, native or alien, may lead them captive. If force is used, any landholder who refuses to rescue them loses his rights and is publicly banished. The vote was by raised hands, and not doubtful.",
+   "quote": "any landholder who refuses to rescue us, should both forfeit his rights and suffer public banishment",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "decree-that-binds-the-bystander",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 938-965",
+   "account": "When the herald claims the women, the king cites the people's unanimous resolve never to give them up under compulsion. He says the rivet has been driven home. The herald says a new war is near and leaves. The king then tells the women that their protectors are himself and all the inhabitants, whose resolve this is that now takes effect, and asks why they should wait for any higher authority.",
+   "quote": "A protector you have in me and in all the inhabitants, whose resolve this is that now takes effect.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "free-to-go-if-they-agree-themselves": [
+  {
+   "find": "only-by-their-own-consent",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 938-953",
+   "account": "The king tells the herald that he may take the women if god-fearing argument convinces them and they consent of their own free will and heartily. The people have decreed that they are never to be surrendered under compulsion. The herald does not try to persuade them; he speaks of a new war and goes.",
+   "quote": "if, convinced by god-fearing argument, they consent of their own free will and heartily, you may take them",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refusing-is-an-act-too": [
+  {
+   "find": "refusal-makes-the-host-guilty",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 359-385",
+   "account": "The king says that if the state is stained by pollution in common, the people must work out the cure in common. The chorus answers that he is the state, and tells him to beware pollution. He says he cannot help them without harm, yet it is not well advised to slight their plea, and he does not know whether to act or not. The chorus says that the wrath of Zeus, the suppliant's god, remains.",
+   "quote": "it is not well advised to slight these supplications",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "refusal-makes-the-host-guilty",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 418-437",
+   "account": "The chorus asks the king not to see them dragged from the images of the gods. Whichever end he brings about, they say, his children and house must make full payment for it. He says he has considered this and is driven to a cruel predicament.",
+   "quote": "whichever end you bring to pass, to your children and house",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "refusal-makes-the-host-guilty",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 615-624",
+   "account": "Danaus reports what the king told the assembly. The city must never feed the wrath of Zeus, protector of the suppliant. A twofold defilement, from strangers and from natives at once, would bring distress past all relief. On hearing this the people voted to take the women in.",
+   "quote": "should a twofold defilement—from strangers and from natives at once—arise before the city",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "whose-it-is-and-may-he-take-it-here": [
+  {
+   "find": "notice-before-you-seize",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 911-929",
+   "account": "The king stops the herald and says he does not know how to act as a stranger. The herald says he only finds and takes his own that he had lost. Asked to what patrons his notice was given, he names Hermes the Searcher. The king answers that for all his notice to the gods he does them no reverence, and forbids him to touch the women.",
+   "quote": "To what patrons of your land was your notice given?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "scholar": "This translation says 'patrons of your land'. That the king means a local citizen who answers for strangers is a common reading (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "new-safeguard-in-force-before-the-old-goes": [
+  {
+   "find": "refuge-moved-from-place-to-promise",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 504-523",
+   "account": "The king tells the women to leave their boughs and go to the level space about the sanctuary. They obey, then ask how ground that is not holy can keep them safe. He says they will not be surrendered, and that excessive fear is always uncontrolled. They ask him to cheer them by deeds as well as words, and he goes to call the people together.",
+   "quote": "But it is not holy ground. How can it keep me safe?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refusal-names-the-body-not-the-person": [
+  {
+   "find": "herald-asks-for-a-name-to-report",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 930-953",
+   "account": "The herald says a herald should report exactly on each detail, and asks who he is to say has taken the women. He adds that war, not witnesses or silver, will settle such a case. The king asks why he should give his name, since they will learn it in time. He states the people's unanimous decree and orders him out of his sight.",
+   "quote": "for it is fitting that a herald make exact report on each detail",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "final-no-by-living-voice": [
+  {
+   "find": "resolve-spoken-not-sealed",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 942-949",
+   "account": "The king tells the herald that the people's resolve is driven home like a rivet and will stay fast. It is not inscribed on tablets nor sealed in folds of books; he hears the truth from free-spoken lips. He is then ordered to leave.",
+   "quote": "Not on tablets is this inscribed, nor has it been sealed in folds of books: you hear the truth from free-spoken lips.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "result-then-course-then-what-to-do": [
+  {
+   "find": "outcome-first-then-detail",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 600-624",
+   "account": "Danaus comes back from the assembly and says at once that all is well and decrees with full authority have been passed. His daughters ask to what end and by what majority. He then gives the vote, the terms of the decree, and the speech that moved the people.",
+   "quote": "Be of good cheer, my children, all goes well on the part of the citizens.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-mark-both-sides-can-read": [
+  {
+   "find": "one-sign-both-sides-can-read",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 234-245",
+   "account": "The king of Argos sees foreign robes and wonders how the women dared come with no herald, friend or guide. He sees that suppliants' branches lie beside them before the gods. On this alone, he says, can Hellas guess with confidence. The rest he would have to conjecture if they were not there to tell him.",
+   "quote": "as to this alone can Hellas guess with confidence",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-halves-of-an-old-story-meet": [
+  {
+   "find": "claim-matched-against-the-hosts-own-story",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 274-327",
+   "account": "The chorus claims to be Argive. The king says the women look more like Libyans and asks how it can be. The chorus asks what he has heard of Io. He confirms that she was Hera's ward and that Zeus loved her, and himself supplies the cow, the watcher and the gadfly. They say his account agrees with theirs. He then asks for the line from Epaphus to Danaus, and says he thinks they do have some share in the land from of old.",
+   "quote": "Your account agrees with mine in all respects.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "precedent-pleaded-to-the-one-who-made-it",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 40-57",
+   "account": "The daughters call on Epaphus, the calf-child of Zeus and Io, as champion. They say they stand where Io once pastured, and that telling her old distress will give the people of the land reliable proofs. They add that men will know the truth as the tale goes on.",
+   "quote": "by recounting the story of her distress of long ago, I shall now set forth reliable proofs to the inhabitants of the land",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "voters-meet-the-case-before-the-meeting": [
+  {
+   "find": "ready-the-crowd-before-the-vote",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 480-489",
+   "account": "The king tells Danaus to take the boughs and lay them on other altars of the country's gods, so that all the natives see the sign. No random word is to fall against the king, for the people could complain against authority. Some may be stirred by the sight and hate the pursuers' wantonness, he says, since all men are well disposed to the weaker cause.",
+   "quote": "that all the natives may see the sign that you have come in suppliance",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ready-the-crowd-before-the-vote",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 500-523",
+   "account": "The king gives Danaus guides and orders them not to talk at length with anyone they meet. He says he will call the people together, make the masses friendly, and instruct the father in what to say. He leaves with a wish that persuasion go with him.",
+   "quote": "I will instruct your father in what things he should say",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ready-the-crowd-before-the-vote",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 615-624",
+   "account": "Danaus reports how the vote was won. The king warned the people never to feed the great wrath of Zeus, and said a twofold defilement, from strangers and natives at once, would bring distress past relief. The people heard the subtle windings of his speech and voted yes. Danaus gives the final credit to Zeus.",
+   "quote": "It was the Pelasgian people, won readily to assent, who heard the subtle windings of his speech",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hands-up-before-the-question": [
+  {
+   "find": "hands-up-before-the-crier",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 605-624",
+   "account": "Danaus tells his daughters that the air bristled with right hands as the Argives ratified the resolution. On hearing the king's warning of Zeus' wrath, they did not wait for the crier's proclamation but voted with uplifted hand. The resolution was carried.",
+   "quote": "waiting for no proclamation of crier, voted by uplifted hand that this should be so",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "judge-tied-equally-to-both": [
+  {
+   "find": "judge-kin-to-both-sides",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 402-406",
+   "account": "The king has asked not to be made the judge. The chorus answers that Zeus is kin by blood to both sides and surveys the dispute with an even scale, giving the wicked and the godly their due. Why then, they ask, does he fear to act justly? He answers that there is need of deep counsel.",
+   "quote": "Kindred to both in blood, Zeus surveys both sides alike in this dispute with an impartial scale",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "whose-rules-apply-asked-and-left-open": [
+  {
+   "find": "which-law-governs-the-claim",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 387-406",
+   "account": "The king asks who would contest the sons of Aegyptus if their country's law gives them authority as nearest of kin. The women must plead by those laws that no such authority exists. The chorus answers that it will never be subject to these men, and asks him to take Justice as his ally. He says the judgment is not easy and asks not to be made the judge.",
+   "quote": "You must plead in accordance with the laws of the land you have fled, that they have no authority over you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "closing-voice-for-the-rejected-side": [
+  {
+   "find": "second-voice-at-the-close",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 1018-1070",
+   "account": "The daughters sing that marriage must never come to them by Cytherea's compulsion. The handmaidens answer that they do not disdain the goddess of love, that they fear bloody wars, and that marriage has been the destiny of many women. A handmaiden grants that escape from this marriage would be best, but tells the daughter to pray in moderate words and not ask too much of the gods. The daughter asks what sense of proportion she would teach. All then pray for victory for the women, and the play ends with the war undecided.",
+   "quote": "Let the words of your prayer be moderate.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "count-the-steps-the-threat-still-needs": [
+  {
+   "find": "lookout-reckons-the-window",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 710-775",
+   "account": "Danaus sees the ship from the sanctuary and knows it by its sail, side-guards and crew. He tells his daughters to stay calm and, if help is slow, not to forget the help they have at hand in the gods. When they beg him not to leave, he says that anchoring takes long, night is coming and an army cannot land until its ship is sure of her moorings. He goes to fetch aid.",
+   "quote": "A fleet in getting under way is not so speedy",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "lookout-reckons-the-window",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 776-835",
+   "account": "Alone, the daughters sing that they can no longer escape and wish to be smoke or dust, or to die before such a marriage. Then they see the pirate from the ship on land with his men, before their father is back. They fly for protection and call on the lord of the land. It is the king who comes in time, while the herald is threatening to seize them.",
+   "quote": "I see in this the prelude of suffering wrought by violence.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "threat-in-hints-until-he-asks-for-it-plain": [
+  {
+   "find": "hint-until-he-asks-for-it",
+   "work": "The Suppliants",
+   "author": "Aeschylus",
+   "date": "about 463 BC",
+   "place": "The Suppliants 455-467",
+   "account": "The chorus tells the king it has breast-bands and girdles. He finds that proper for women. A beautiful instrument, they say, if he will give no pledge, to adorn the images with strange tablets. He calls it a riddle and asks for simple speech. They say they will hang themselves from the statues, and he calls it a lash upon his heart.",
+   "quote": "Your words are riddling; come, explain in simple speech.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg001/tlg0085.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

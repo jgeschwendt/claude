@@ -189,13 +189,34 @@ test('a root that is gone: a log line, asked again from /, and held', async ($, 
   expect(runs.at(-1)).toEqual([ARGV, { cwd: '/', timeoutMs: LIST }]);
 });
 
-test('a nociceptor that does not start: a log line each try, and it stops', async ($, on) => {
-  const { logs } = engine(on, { gone: ['/', '/w'] });
+test('a root that is gone, none open from /: it stops', async ($, on) => {
+  engine(on, { gone: ['/w'], stdout: 'open 0\n' });
   expect(await stop($, false)).toEqual({});
+});
+
+test('a nociceptor that does not start: a log line each try, held once until it has answered', async ($, on) => {
+  const ledger = { gone: ['/', '/w'], rest: {}, stdout: 'open 0\n' };
+  const { logs } = engine(on, ledger);
+  const block = `nociceptor did not answer, so whether this session has errors open is not known. Tell the person that, and that \`~/.local/bin/nociceptor\` alone shows what is wrong with it.\n\n${AGAIN}`;
+  // held this turn by another hook: not yet
+  expect(await stop($, true)).toEqual({});
   expect(logs).toEqual([
     expect.stringContaining('nociceptor open failed in /w: '),
     expect.stringContaining('nociceptor open failed in /: '),
   ]);
+  expect(await stop($, false)).toEqual({ block });
+  expect(await stop($, false)).toEqual({});
+  const gone = ledger.gone.splice(0);
+  expect(await stop($, false)).toEqual({});
+  ledger.gone.push(...gone);
+  expect(await stop($, false)).toEqual({ block });
+});
+
+test("a nociceptor that does not start: another hook's block first", async ($, on) => {
+  engine(on, { gone: ['/', '/w'], rest: { block: 'theirs' } });
+  expect(await stop($, false)).toMatchObject({
+    block: expect.stringMatching(/^theirs\n\nnociceptor did not answer/u),
+  });
 });
 
 /**

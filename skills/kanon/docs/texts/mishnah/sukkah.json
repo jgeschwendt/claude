@@ -1,0 +1,715 @@
+{
+ "exit-rite": [
+  {
+   "find": "blast-at-each-station",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:4",
+   "account": "At the cock's crow two priests with trumpets sound teki'ah, teru'ah, teki'ah. They sound again at the tenth step and again at the court, and go on to the eastern gate.",
+   "quote": "When they reached the tenth step they sounded a teki'ah, a teru'ah and again a teki'ah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "blast-at-each-station",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:9",
+   "account": "The golden flask is filled at the Shiloah. When they reach the water gate they sound the same three notes.",
+   "quote": "When they arrived at the water gate, they sounded a teki'ah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-for-one-end-saves-at-another": [
+  {
+   "find": "old-vestments-into-wicks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:3",
+   "account": "Wicks are made from the worn-out trousers and belts of the priests, and the lamps are lit with them. No courtyard in Jerusalem is without the light.",
+   "quote": "From the worn-out pants and belts of the priests they made wicks",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "old-vestments-into-wicks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:7",
+   "account": "The willows, or palm branches, are beaten. Right after this the children undo their lulavs and eat their etrogs.",
+   "quote": "the children undo their lulavs and eat their etrogim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-that-can-be-added-up": [
+  {
+   "find": "signals-that-add-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:5",
+   "account": "There are never fewer than twenty-one blasts in the Temple and never more than forty-eight. A plain day has three, nine and nine. The eve of Shabbat within Sukkot is added up to forty-eight. On a Shabbat eve three tell people to stop work and three divide holy from common.",
+   "quote": "They never have less than twenty-one blasts in the Temple, and never more than forty-eight.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "source-taints-what-is-saved-from-it": [
+  {
+   "find": "tainted-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:1-3",
+   "account": "Lulav, myrtle and willow each open with the same two lines. A stolen or withered one is invalid; one from an asherah or a condemned city is invalid. Then come the flaws of form, where some are borne.",
+   "quote": "A stolen or a dried up lulav is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tainted-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:5",
+   "account": "The etrog has the same lines, and adds orlah and unclean terumah as invalid. On doubtfully tithed fruit the schools split: Bet Shammai invalidates and Bet Hillel validates.",
+   "quote": "An etrog which is stolen or withered is invalid. One from an asherah or a condemned city is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-higher-than-a-bow": [
+  {
+   "find": "bounds-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:1",
+   "account": "A sukkah over twenty cubits is not valid, though Rabbi Judah validates it. Under ten handbreadths, with fewer than three walls, or with more sun than shade, it is not valid.",
+   "quote": "One which is not ten handbreadths high, or which does not have three walls, or which has more sun than shade, is not valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bounds-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:9-10",
+   "account": "Walls hung from above fail if they are more than three handbreadths off the ground; Rabbi Yose says ten handbreadths of wall are enough either way. Roofing set three handbreadths away from the walls fails. In an opened house roof the limit is four cubits from the wall.",
+   "quote": "If he distances the skhakh three handbreadths from the walls, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bounds-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:7",
+   "account": "For the least etrog Rabbi Meir says a nut and Rabbi Judah an egg. For the greatest, Judah says two must fit in one hand; Rabbi Yose allows one that needs both hands. No ruling is given.",
+   "quote": "The maximum [size] is such that two can be held in one hand, the words of Rabbi Judah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-small-round-then-one-long-day": [
+  {
+   "find": "one-round-daily-seven-at-the-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:5",
+   "account": "Each day they go round the altar once, saying a verse. On that day they go round seven times. As they leave they praise the altar; Rabbi Eliezer gives other parting words.",
+   "quote": "Every day they went round the altar once",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text says only \"on that day\". That this is the seventh and last day of the rite is the plain reading, not stated.",
+   "checked": "opened"
+  }
+ ],
+ "split-the-job-at-the-freeze": [
+  {
+   "find": "put-in-place-the-day-before",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:13",
+   "account": "If the first day falls on Shabbat, all bring their lulavs to the synagogue beforehand. The next day they come early and each finds his own, since on the first day one cannot use a friend's. On other days one can.",
+   "quote": "each one recognizes his own [lulav] and takes it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "put-in-place-the-day-before",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:6",
+   "account": "The willow branches are gathered on the eve of Shabbat and put in golden basins so that they do not wilt. In all else Shabbat runs as a weekday.",
+   "quote": "they would gather them on the eve of Shabbat and place them in golden basins so that they would not become wilted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "put-in-place-the-day-before",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:10",
+   "account": "On the eve of Shabbat a golden barrel is filled from the Shiloah and kept in the chamber.",
+   "quote": "on the eve of Shabbat he would fill a non-sanctified golden barrel from the Shiloah, and place it in the chamber",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "case-list-then-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:4",
+   "account": "After the trained vine, gourd and ivy comes the rule. What can become unclean and does not grow from the ground may not roof; what cannot become unclean and does grow from the ground may.",
+   "quote": "This is the general rule: whatever is susceptible to [ritual] impurity and does not grow from the ground may not be used for skhakh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whole-list-first-then-each-line-opened": [
+  {
+   "find": "headline-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:1-3",
+   "account": "Lulav and willow are for six or seven days, Hallel and rejoicing for eight, sukkah and libation for seven, the flute for five or six. Then each is quoted and asked: how so? The lulav has seven days when the first day falls on Shabbat, and six otherwise.",
+   "quote": "“The lulav for seven.” How so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "headline-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:1",
+   "account": "The flute's line is taken up last, in the next chapter. It is the flute of the water-drawing, which does not override Shabbat or the festival day.",
+   "quote": "The flute was for five or six days. This refers to the flute at the Bet Hashoevah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-under-a-guard-does-nothing": [
+  {
+   "find": "cover-under-a-cover",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:2",
+   "account": "A sukkah under a tree is as if made in the house. Of two sukkahs one above the other, the upper is valid and the lower is not. Rabbi Judah says that if nobody lives in the upper one the lower is valid.",
+   "quote": "the upper one is valid but the lower is invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-many-broken-ones-the-set-can-bear": [
+  {
+   "find": "how-many-of-each-in-the-set",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:4",
+   "account": "Rabbi Ishmael asks for three myrtles, two willows, one lulav and one etrog, and allows two of the myrtles to be broken. Rabbi Tarfon allows all three broken. Rabbi Akiva asks for one of each. No ruling is given.",
+   "quote": "even if two [of the hadasim] have their tips broken off and [only] one is whole",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unequal-openings-so-both-end-together": [
+  {
+   "find": "sized-to-finish-together",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:9",
+   "account": "Two bowls stand on the altar, the west for water and the east for wine. Each has a hole like a thin snout, one wide and the other narrow, so that both empty at the same time.",
+   "quote": "one being wide and the other narrow so that both emptied at the same time",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "window-with-an-end-and-a-best-hour": [
+  {
+   "find": "the-whole-day-is-open",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:9",
+   "account": "A traveller with no lulav takes it when he comes home, even at his table. If he did not take it in the morning, he takes it at any time before dusk.",
+   "quote": "since the whole day is valid for [taking] the lulav",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "freed-because-the-work-needs-him": [
+  {
+   "find": "busy-with-one-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:4",
+   "account": "Agents on the way to perform a commandment are exempt from the sukkah. So are sick people and those who attend them. All may eat and drink casually outside it.",
+   "quote": "Those who are agents to perform a mitzvah are exempt from [the obligations of] sukkah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sell-the-one-give-the-other": [
+  {
+   "find": "sell-one-give-the-other",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:11",
+   "account": "One buys a lulav from his fellow in the sabbatical year. The seller gives him the etrog as a gift, since it may not be bought that year.",
+   "quote": "should give him the etrog as a gift, since one is not permitted to purchase it in the sabbatical year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-a-gift-to-whoever-ends-up-with-it": [
+  {
+   "find": "gift-to-whoever-gets-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:4",
+   "account": "The lulavs are brought to the Temple Mount and stored overnight, the elders' in a chamber apart. The people are taught to say that whoever gets my lulav, let it be his as a gift. In the morning they are thrown down and people snatch and fight, until the court has each man take his own at home.",
+   "quote": "Whoever gets my lulav in his hand, let it be his as a gift.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "uneven-shares-turn": [
+  {
+   "find": "uneven-shares-made-even-by-turns",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:6",
+   "account": "On the first day of Sukkot there are thirteen bulls, two rams and a goat, and the other eight watches share fourteen lambs. The number of watches with two lambs falls by one each day until the seventh, when all are equal. The watch that offered bulls one day should not offer them on the next.",
+   "quote": "the [watch] that offered bulls on one day should not offer them on the next, but that they should take their turns in rotation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "extra-is-shared-routine-stays-with-the-shift": [
+  {
+   "find": "extra-shared-routine-owned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:7",
+   "account": "Three times a year all the watches share equally in the festival sacrifices and the showbread. The watch whose week it is offers the daily offering, the vows, the freewill offerings and all other public offerings.",
+   "quote": "At three periods in the year all the priestly watches shared equally",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-bound-can-discharge-for-others": [
+  {
+   "find": "only-the-bound-can-act-for-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:10",
+   "account": "One who has a slave, a woman or a minor read the Hallel to him must repeat every word after them, and a curse is put on him. If an adult reads it, he answers only Halleluyah.",
+   "quote": "he must repeat after them what they say",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "local-custom-fills-the-gap": [
+  {
+   "find": "local-custom-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:11",
+   "account": "In a place where they repeat verses he repeats, where they say them once he says them once, and the same for the blessing after. Everything depends on local custom.",
+   "quote": "Everything is dependent on local custom.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-shifts-share-in-different-places": [
+  {
+   "find": "split-at-the-shift-change",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:8",
+   "account": "On most weeks the incoming watch takes six loaves and the outgoing six; Rabbi Judah says seven and five. When one day lies between Shabbat and the feast, the fixed watch takes ten and those detained take two. The incoming divide in the north and the outgoing in the south.",
+   "quote": "the incoming watch took six loaves and the outgoing watch six",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-stricter-practice-marked-as-not-the-rule": [
+  {
+   "find": "stricter-than-the-rule-for-oneself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:4-5",
+   "account": "One may eat casually outside the sukkah. Still, when a taste of food was brought to Rabbi Yohanan ben Zakkai, and two dates and water to Rabban Gamaliel, they said to bring it up to the sukkah. Rabbi Zadok, given less than an egg's bulk, ate it outside in a napkin and said no blessing after.",
+   "quote": "Bring them up to the sukkah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That they held themselves to more than the rule is a reader’s inference: the text puts the story next to the leave to eat casually outside, and gives no reason. Rabbi Zadok shows the plain rule, not the stricter way.",
+   "checked": "opened"
+  }
+ ],
+ "opposite-act-at-the-place-of-the-old-fault": [
+  {
+   "find": "turn-round-where-they-went-wrong",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:4",
+   "account": "At the gate that leads east they turn their faces west. They say that their fathers in this place turned their backs to the Temple and worshipped the sun, but 'our eyes are turned to the Lord'. Rabbi Judah says they repeated the last words.",
+   "quote": "Our fathers who were in this place",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-group-fixed-while-the-rest-rotate": [
+  {
+   "find": "one-group-marked-for-good",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 5:8",
+   "account": "The incoming watch divides in the north and the outgoing in the south. The watch of Bilgah always divides in the south, its ring fixed and its alcove blocked. No cause is told.",
+   "quote": "[The watch of] Bilgah always divided it in the south; their ring was fixed and their alcove was blocked up.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "made-for-this",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:1",
+   "account": "The schools split on an old sukkah: Bet Shammai invalidates and Bet Hillel validates. 'Old' means made thirty days before the feast. If it was made for the feast it is valid even from the start of the year.",
+   "quote": "but if he made it for the purpose of the festival, even at the beginning of the year, it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "made-for-this",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:11",
+   "account": "A large reed mat made to lie on can become unclean and is unfit as roofing. Made for roofing, it is fit and cannot become unclean. Rabbi Eliezer applies this to small and large alike.",
+   "quote": "If made for a skhakh, it may be used for skhakh and is not susceptible to uncleanliness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "ought-but-still-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:5",
+   "account": "An etrog that is clean terumah should not be taken, but if he took it, it is valid. The same is said of second tithe, even in Jerusalem. An unclean one is invalid outright.",
+   "quote": "Of clean terumah, he should not take it, but if he did take it, it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "ought-but-still-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:9",
+   "account": "At the libation there is a bowl for water in the west and one for wine in the east. If he pours each into the other's bowl, he has still done his duty.",
+   "quote": "If he poured the flask of water into the bowl for wine, or that of wine into that for water, he has fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-method-may-not-turn-into-another": [
+  {
+   "find": "same-sheet-by-what-it-is-for",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:3",
+   "account": "He spreads a sheet over the booth because of the sun, or beneath it because of falling leaves, or over the frame of a four-post bed. The sukkah is invalid. Over the frame of a two-post bed he may spread it.",
+   "quote": "If he spread a sheet over it because of the sun or beneath it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-away-the-prop": [
+  {
+   "find": "take-away-the-prop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:3",
+   "account": "A sukkah in a tree is valid but may not be entered on the festival. With three man-made walls and one from the tree, it may. The rule: if it could stand with the tree removed, it is valid and may be entered.",
+   "quote": "in any case in which if the tree was removed the [sukkah] could stand on its own, it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "take-away-the-prop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:2",
+   "account": "A sukkah propped on bedposts is valid. Rabbi Judah says that if it cannot stand on its own it is invalid.",
+   "quote": "if it cannot stand on its own, it is invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "valid-if-you-keep-off-that-part": [
+  {
+   "find": "valid-if-you-keep-off-that-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:6",
+   "account": "Rabbi Judah allows roofing with planks and Rabbi Meir forbids it. If one puts a plank four handbreadths wide on the sukkah it is valid, provided he does not sleep under it.",
+   "quote": "it is valid provided that he does not sleep under it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "strict-for-one-part-only": [
+  {
+   "find": "strict-for-one-part-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:5",
+   "account": "Bundles of straw, wood and brushwood are not used as roofing for the sukkah, unless they are untied. All of them are valid for the walls.",
+   "quote": "And they are all valid for the walls.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bound-to-it-once-he-can-do-it": [
+  {
+   "find": "bound-when-able",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:8",
+   "account": "Women, slaves and minors are exempt from the sukkah. A minor who no longer relies on his mother is bound. When Shammai's daughter-in-law gave birth, he opened the ceiling over the bed and roofed it for the child.",
+   "quote": "A minor who no longer relies on his mother is obligated in the [commandment] of the sukkah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bound-when-able",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:15",
+   "account": "A minor who knows how to shake the lulav is bound to take it.",
+   "quote": "A minor who knows how to shake [the lulav] is obligated [to take] the lulav.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-here-barred-there": [
+  {
+   "find": "valid-but-closed-today",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:3",
+   "account": "A sukkah on a wagon or a ship is valid and may be entered on the festival. One on a tree or on a camel’s back is valid, but may not be entered on the festival.",
+   "quote": "If he made it on the top of a tree, or on the back of a camel, it is valid, but one may not go up into it on the festival.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wanted-in-passing-not-as-testimony": [
+  {
+   "find": "learned-from-a-side-remark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:1",
+   "account": "The rule is that sleeping under a bed in the sukkah does not fulfil the duty. Rabbi Judah says they slept so before the elders, who said nothing. Rabbi Shimon tells how Rabban Gamaliel said his slave Tabi is a scholar, knows slaves are exempt, and so sleeps under the bed; from this they learned the rule.",
+   "quote": "And incidentally we learned that he who sleeps under a bed has not fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "precedent-answered-by-what-was-left-out": [
+  {
+   "find": "precedent-with-a-missing-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:7",
+   "account": "Bet Hillel say a man whose head and most of his body are in the sukkah and his table in the house is valid, and cite a visit by elders of both schools who said nothing. Bet Shammai answer that they did speak: they told him that if this was his custom he had never kept the commandment.",
+   "quote": "Indeed they said to him, “If this is your custom, then you have never in your whole life fulfilled the commandment of the sukkah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "precedent-with-a-missing-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:8",
+   "account": "Rabbi Judah says the lulav is bound only with its own kind; Rabbi Meir allows cord and cites the men of Jerusalem, who used gold. They answer that under the gold it was bound with its own kind.",
+   "quote": "They answered him: but they bound it with [strands of] its own species underneath",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "watch-the-masters-not-the-crowd": [
+  {
+   "find": "watch-the-masters-not-the-crowd",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:9",
+   "account": "Bet Hillel say the lulav is waved at 'Give thanks' and at 'O Lord, deliver us'; Bet Shammai add 'let us prosper'. Rabbi Akiva says he watched Rabban Gamaliel and Rabbi Joshua: all the people waved, but they waved only at 'O Lord deliver us'.",
+   "quote": "Rabbi Akiva says: I was watching Rabban Gamaliel and Rabbi Joshua",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hold-it-up-so-that-all-can-see": [
+  {
+   "find": "raise-your-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:9",
+   "account": "To the priest who pours the water they say 'Raise your hand'. Once a man poured it over his feet, and all the people pelted him with their etrogs.",
+   "quote": "for one time, a certain man poured out the water over his feet, and all the people pelted him with their etrogs",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-the-larger-part-tie-set-first": [
+  {
+   "find": "greater-part-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:4",
+   "account": "A vine trained over the booth with fit roofing put on it is not valid. If the fit roofing is more than the vine, or if he cuts the vine, it is valid.",
+   "quote": "But if the skhakh is more than them, or if he cut them, it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "greater-part-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:8",
+   "account": "One who roofs with iron spits or bedposts: if the space between them equals them, it is valid.",
+   "quote": "if the space between them equals them, it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "greater-part-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:6",
+   "account": "A rash over most of the etrog makes it invalid, over the lesser part it is valid. But a removed pitom, or any part missing, makes it invalid.",
+   "quote": "If a rash spread out on a majority of it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "greater-part-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:2",
+   "account": "A myrtle with more berries than leaves is invalid. If he picks berries off it is valid, but he may not do so on the festival.",
+   "quote": "its berries were more numerous than its leaves, it is invalid. But if he diminished them it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-due-item-says-until-when-or-gone": [
+  {
+   "find": "missed-and-not-made-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:6",
+   "account": "Rabbi Eliezer requires fourteen meals in the sukkah, and lets a missed first night be made up on the last. The sages set no number except the first night, and say there is no compensation for it. They cite: 'That which is crooked cannot be made straight'.",
+   "quote": "But the sages say: there is no compensation for this",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "spare-set-ready-and-what-spoils-the-first": [
+  {
+   "find": "fallback-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:10",
+   "account": "The barrel is filled before Shabbat and put in a chamber. If it is poured out or uncovered, it is refilled from the laver, for uncovered water or wine is invalid for the altar.",
+   "quote": "If it was poured away or uncovered, he would refill it from the laver",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "slip-made-while-busy-with-a-duty": [
+  {
+   "find": "slip-made-while-doing-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:14",
+   "account": "The first day of the feast falls on Shabbat, and a man forgets and carries his lulav out. Rabbi Yose says he is not liable, since he brought it out while under the influence of the act.",
+   "quote": "he is not liable, since he brought it out while under the influence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text says \"under the influence\"; the words \"of a religious act\" are the translator’s, in brackets.",
+   "checked": "opened"
+  }
+ ],
+ "scramble-ended-after-someone-is-hurt": [
+  {
+   "find": "harm-ends-the-race",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:4",
+   "account": "The attendants throw the people's lulavs down before them in the morning, and the people snatch at them and come to blows. When the court sees that they have reached a state of danger, it rules that each man take his lulav at home.",
+   "quote": "When the court saw that they reached a state of danger, they instituted that each man should take [his lulav] in his own home.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "practice-moves-out-when-the-centre-is-gone": [
+  {
+   "find": "center-lost-practice-spread",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 3:12",
+   "account": "The lulav was taken seven days in the Temple and one day in the provinces. When the Temple was destroyed, Rabbi Yohanan ben Zakkai decreed seven days in the provinces, in memory of the Temple.",
+   "quote": "the lulav should be taken in the provinces for seven days in memory of the Temple",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "use-alone-or-a-visible-change": [
+  {
+   "find": "open-it-up-to-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:5",
+   "account": "Bundles of straw, wood or brushwood are not used as roofing. Untied, they are all valid.",
+   "quote": "But all of them, if he untied them, are valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "open-it-up-to-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 1:7",
+   "account": "For a plank roof without plaster, Rabbi Judah says Bet Shammai ask that he loosen the planks and remove one between each two, and Bet Hillel ask for one of the two. Rabbi Meir says he removes one but does not loosen.",
+   "quote": "And Bet Hillel say he should either loosen [the planks] or remove one from between two.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "give-up-when-the-common-dish-would-spoil": [
+  {
+   "find": "leave-when-the-porridge-spoils",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 2:9",
+   "account": "For seven days the sukkah is the fixed home and the house the passing one. If rain falls, one may leave when the porridge becomes spoiled. A parable compares it to a slave who comes to fill his master's cup and has a pitcher poured over his face.",
+   "quote": "If rain fell, when may one be permitted to leave it? When the porridge becomes spoiled.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "emptied-now-taken-down-later": [
+  {
+   "find": "clear-it-do-not-undo-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Sukkah 4:8",
+   "account": "After his last meal on the seventh day he should not untie his sukkah. From minhah onward he takes out its contents, in honor of the last day of the festival.",
+   "quote": "he should not untie his sukkah, but he removes its contents from the time of minhah and onwards",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Sukkah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

@@ -23,14 +23,13 @@ No line: ask nothing. Any: show him the list and ask which to delete: all, none,
 
 Before the erasure, since the close can cut off anything written after it, tell the owner:
 
-- The conversation is about to be erased for good. Most of it goes now and the rest once the session has exited; a macOS notification appears if that does not finish, and says what is left to do. Silence is no proof: a process killed midway says nothing.
+- The conversation is about to be erased for good. Most of it goes now and the rest once the session has exited, its lines in agent-tap's ledger last; a macOS notification appears if that does not finish, and says what is left to do. Silence is no proof: a process killed midway says nothing.
 - **What survives can quote what he is erasing, a secret included:**
   - a large paste that another session pasted too, in `~/.claude/paste-cache`; and a plan he chose to keep, or that this session wrote other than by creating it with Write, in `~/.claude/plans`;
   - every error in nociceptor that it logged, raised or resolved, whoever owns it, a damaged copy too: its `source`, `input` and `why`, up to 4,096 bytes each, and what the session wrote to raise or resolve it. A resolved one stays for a year at least;
   - the git history of `~/.sandman`, pushed to its private GitHub repository about every 15 minutes: a memory, knowledge page or ledger line of this session that was synced before now can be read there still;
-  - agent-tap's `~/.local/state/agent-tap/events.jsonl`: the first 200 characters of each prompt, message, report and error;
   - a memory a consolidate already merged, which keeps that text in its body, and a deferred intention, which stays without its link to the session;
-  - whatever this session wrote or sent outside its own record, and another session's lines that mention it;
+  - whatever this session wrote or sent outside its own record, and another session's lines that mention it, or an agent-tap line cut short as it was written;
   - this reply, on his screen or in his terminal's scrollback.
 
 ## 3. Erase and close

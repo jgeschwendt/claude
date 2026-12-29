@@ -260,6 +260,7 @@
    "work": "Ezekiel",
    "place": "Ezekiel 33:1-9",
    "account": "The people choose a man to watch. If he sees danger and blows the horn, whoever ignores it bears his own loss. If he sees it and is silent, the loss is charged to him. The act that moves the blame is the warning itself, not whether it was heeded.",
+   "take": "Define a monitor's or reviewer's duty as seeing and saying so clearly to the right person, with proof that it was said. From then on the receiver owns it. It must not keep quiet because it expects to be ignored, and it need not nag.",
    "quote": "his blood I will require at the watchman’s hand",
    "source": "https://ebible.org/eng-web/EZK33.htm",
    "checked": "opened",
@@ -2617,6 +2618,15 @@
    "source": "https://ebible.org/eng-web/EZK27.htm",
    "scholar": "That the list is meant to correct the boast is a reader's inference; the text only sets them side by side.",
    "checked": "opened"
+  },
+  {
+   "find": "claims-to-have-made-his-source",
+   "work": "Ezekiel",
+   "place": "Ezekiel 29:3-12",
+   "account": "Pharaoh lies among his rivers and says that he made the river for himself. God declares himself against him and against his rivers, and the land is to be waste.",
+   "quote": "Because he has said, ‘The river is mine, and I have made it,’",
+   "source": "https://ebible.org/eng-web/EZK29.htm",
+   "checked": "opened"
   }
  ],
  "not-understood-or-not-wanted": [
@@ -3147,17 +3157,6 @@
    "quote": "Moreover also I gave them statutes that were not good, and ordinances in which they couldn’t live.",
    "source": "https://ebible.org/eng-web/EZK20.htm",
    "scholar": "The text does not say which statutes are meant, and readers have long disputed it (from memory, not checked).",
-   "checked": "opened"
-  }
- ],
- "claims-to-have-made-his-source": [
-  {
-   "find": "claims-to-have-made-his-source",
-   "work": "Ezekiel",
-   "place": "Ezekiel 29:3-12",
-   "account": "Pharaoh lies among his rivers and says that he made the river for himself. God declares himself against him and against his rivers, and the land is to be waste.",
-   "quote": "Because he has said, ‘The river is mine, and I have made it,’",
-   "source": "https://ebible.org/eng-web/EZK29.htm",
    "checked": "opened"
   }
  ],

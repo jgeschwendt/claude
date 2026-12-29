@@ -142,17 +142,6 @@
    "simile": true
   }
  ],
- "asks-advice-of-what-he-made": [
-  {
-   "find": "maker-asks-his-own-work-for-counsel",
-   "work": "Habakkuk",
-   "place": "Habakkuk 2:18-19",
-   "account": "It is asked what value an image has when its maker trusts in it. Woe to him who tells wood to awake. Shall this teach? It is covered with gold and silver, and no breath is in it.",
-   "quote": "Woe to him who says to the wood, ‘Awake!’ or to the mute stone, ‘Arise!’ Shall this teach?",
-   "source": "https://ebible.org/eng-web/HAB02.htm",
-   "checked": "opened"
-  }
- ],
  "song-put-in-the-victims-mouths": [
   {
    "find": "song-put-in-the-victims-mouths",
@@ -205,6 +194,17 @@
    "place": "Habakkuk 2:20",
    "account": "After five woes, the last on a mute idol, Yahweh is said to be in his temple, and all the earth is to be silent before him.",
    "quote": "But Yahweh is in his holy temple. Let all the earth be silent before him!",
+   "source": "https://ebible.org/eng-web/HAB02.htm",
+   "checked": "opened"
+  }
+ ],
+ "no-better-than-where-it-came-from": [
+  {
+   "find": "maker-asks-his-own-work-for-counsel",
+   "work": "Habakkuk",
+   "place": "Habakkuk 2:18-19",
+   "account": "It is asked what value an image has when its maker trusts in it. Woe to him who tells wood to awake. Shall this teach? It is covered with gold and silver, and no breath is in it.",
+   "quote": "Woe to him who says to the wood, ‘Awake!’ or to the mute stone, ‘Arise!’ Shall this teach?",
    "source": "https://ebible.org/eng-web/HAB02.htm",
    "checked": "opened"
   }

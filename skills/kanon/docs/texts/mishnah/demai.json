@@ -1,0 +1,647 @@
+{
+ "terms-given-as-what-a-member-does": [
+  {
+   "find": "grades-of-trust-taken-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 2:2",
+   "account": "One who takes on being trustworthy tithes what he eats, sells and buys, and is not the guest of an am haaretz. Rabbi Judah would allow such visits. They answer that one not trustworthy about himself cannot be so about others.",
+   "quote": "One who accepts upon himself to be trustworthy (ne’eman), must tithe whatever he eats and whatever he sells and whatever he buys",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "grades-of-trust-taken-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 2:3",
+   "account": "One who becomes a chaver sells an am haaretz nothing moist or dry and buys nothing moist from him. He is not his guest, and does not host him while he wears his own garment. Rabbi Judah adds rules on small animals, vows, merriment and contact with the dead, and would have him attend at the house of study. They tell him that these are not within the general rule.",
+   "quote": "They said to him: these [requirements] do not come within the general rule [of being a chaver].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-lump-divided-in-words": [
+  {
+   "find": "one-lump-split-by-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:1",
+   "account": "A buyer of bread takes enough for terumat maaser and hallah. He names a hundredth part on this side as tithe, what is next to it as the rest of the tithe, the first as terumat maaser, the remainder as hallah, and second tithe to the north or south, exchanged for money.",
+   "quote": "“A hundredth part of what is here shall be tithe on this side, and what is nearest to it shall be the rest of the tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-lump-split-by-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:2",
+   "account": "One who wants to separate terumah and terumat maaser together takes one thirty-third. He names the parts in the same way, starting with a hundredth part that is non-sacred.",
+   "quote": "He should take one thirty third and say: One hundredth part of what is here, on this side is non-sacred produce (hullin), and the rest shall be terumah for the whole.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bind-now-what-can-only-be-done-later": [
+  {
+   "find": "declared-now-separated-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:1",
+   "account": "One invited for Shabbat by a friend he does not trust says on the eve of Shabbat that what he will set apart tomorrow shall be tithe, and names the other parts by place. The second tithe is to be exchanged for money.",
+   "quote": "“What I will set apart tomorrow, behold it shall be tithe, and what is nearest to it shall be the rest of the tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "declared-now-separated-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:2",
+   "account": "A cup is poured for him on Shabbat. He says that what he will leave at the bottom shall be tithe, and that second tithe is at the mouth of the cup.",
+   "quote": "“What I will leave at the bottom of the cup shall be tithe, and what is nearest to it shall be the rest of the tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "declared-now-separated-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:4",
+   "account": "One who buys wine among Samaritans names two logs that he will set apart as terumah, ten as tithe and nine as second tithe. He may then pour the wine and drink.",
+   "quote": "He may then pour the wine and drink it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "declared-now-separated-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:5",
+   "account": "A man in the house of study or in the field has untithed figs at home. He may name the figs that he shall set apart by number. If they are demai he says it of what he will separate tomorrow.",
+   "quote": "He had figs of tevel in his house, and he is in the house of study or in the field: he may say: “The two figs which I shall set apart shall be terumah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cross-cover-holds-only-in-one-statement": [
+  {
+   "find": "mutual-cover-only-if-said-at-once",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:6",
+   "account": "Two baskets of untithed produce stand before a man. \"The tithes of this in that\" clears the first; adding \"and of that in this\" still leaves only the first tithed. \"Let the tithes of each basket be in the other\" designates them.",
+   "quote": "“Let the tithes be so that the tithes of each basket be in the other,” he has designated [the tithes of either basket].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-much-to-check-depends-on-place-in-the-chain": [
+  {
+   "find": "duty-set-by-place-in-the-trade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 2:4",
+   "account": "Bakers were obligated to separate only the terumat maaser and hallah. Grocers may not sell demai. Those who supply in large quantities, such as wholesalers and grain-sellers, may.",
+   "quote": "Grocers may not sell demai [produce]. All [merchants] who supply in large quantities may sell demai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "duty-set-by-place-in-the-trade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 2:5",
+   "account": "Rabbi Meir says that what is usually sold in large measure is treated as large even if measured small, and the other way round. Large is three kavs dry or a dinar's worth of liquid. Rabbi Yose exempts baskets and bushels sold in lumps.",
+   "quote": "the small quantity is treated as if it was a large [quantity]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "send-the-unchecked-to-those-who-will-check": [
+  {
+   "find": "route-to-those-who-will-fix-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:1",
+   "account": "Bet Shammai would have charity collectors give tithed produce to those who do not tithe and untithed to those who do, so that everyone eats what has been put right. The sages let them collect and distribute without distinction, and whoever wishes to put his right may do so.",
+   "quote": "they should give tithed [produce] to one who doesn’t tithe, and untithed [produce] to one who does tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "give-him-the-name-not-the-standard": [
+  {
+   "find": "agent-given-a-name-not-a-standard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 4:5",
+   "account": "A man who is not trustworthy about tithes is asked to buy. If told to buy from one who is trustworthy or who gives tithes, he is not to be trusted. If told to buy from so-and-so, he is. If he comes back and says that he did not find him and bought from another who is trustworthy, he is not.",
+   "quote": "“I did not find him, so I bought for you from another man who is trustworthy,” he may not be trusted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "share-carries-its-dues-fixed-fee-is-net": [
+  {
+   "find": "share-or-fixed-rent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:1",
+   "account": "One who takes a field for a share divides the produce before the owner as it is. One who hires it for a fixed amount from a Jew first gives terumah. Rabbi Judah says that if he pays from another field or kind he must also tithe.",
+   "quote": "he divvies up the produce in front of them [without first separating tithes].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "share-or-fixed-rent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:2",
+   "account": "One who hires a field from a Gentile first gives tithes and then pays. Rabbi Judah says it of a share too, if the field once belonged to his fathers.",
+   "quote": "even if one rented from a Gentile a field which had formerly belonged to his fathers [for a share in the produce], he first gives tithes and then gives it to him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "share-or-fixed-rent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:3",
+   "account": "A priest or Levite who rents from an Israelite shares the terumah as they share the rest. Rabbi Eliezer says the tithes are the tenants', for they entered the field with this expectation.",
+   "quote": "the tithes belong to them (the tenants), for they entered the field with this expectation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "share-or-fixed-rent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:4-5",
+   "account": "When an Israelite rents from a priest or Levite, the tithes are the owner's. For olive trees rented for oil they divide the terumah as the rest, while Rabbi Judah gives the owner the tithes. Of a Jerusalem owner Rabbi Ishmael gives him the second tithe; the sages say that the city dweller may go up and eat it there.",
+   "quote": "But the sages say: the city dweller may go up and eat the second tithe in Jerusalem.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "choose-among-like-things-not-between-kinds": [
+  {
+   "find": "split-like-for-like-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:8",
+   "account": "Two rent, inherit or become partners in a field. The one who tithes may say, \"take the wheat in this place and I will take the wheat in that place\". He may not say, \"you take the wheat and I the barley\".",
+   "quote": "But he may not say to him: “You take the wheat and I will take the barley,” or, “You take the wine and I will take the oil.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "split-like-for-like-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:9",
+   "account": "A chaver and an am haaretz inherit from their father. The same split is allowed and the same barred, with one more bar: moist produce against dry.",
+   "quote": "“You take the moist produce and I will take the dry produce.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "split-like-for-like-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:10",
+   "account": "A convert and a gentile inherit from their gentile father. The convert may say, \"take the idols and I the money\", though these are unlike kinds. Once any of it has come into his possession he may no longer say so.",
+   "quote": "But from the time [that any part of the inheritance] came into the possession of the convert, he is forbidden [to say so].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mixed-lots-take-the-strictest-duty": [
+  {
+   "find": "whose-errand-it-was",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:12",
+   "account": "An am haaretz asks a chaver to buy him a bundle or a loaf. He may buy without checking and is exempt. If he said that this is for me and that for my friend and they got mixed up, he tithes both, even if a hundred are the friend's.",
+   "quote": "“This one I am buying for myself and this one for my friend,” and they got mixed up, he must tithe [them both], even if there were one hundred",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-pays-for-the-workers-stricter-check": [
+  {
+   "find": "who-bears-the-workers-scruple",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:3",
+   "account": "A worker who does not trust his employer takes one dried fig, names it and the next nine as tithe for ninety, and puts one aside. Rabban Shimon ben Gamaliel says he puts none aside, because this reduces the work for the employer. Rabbi Yose says none, because it is a court stipulation.",
+   "quote": "Rabban Shimon ben Gamaliel says: he does not put one aside, because this reduces the work for his employer. Rabbi Yose says: he does not put one aside, because this is a court stipulation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-answerable-for-what-a-cheat-does-to-himself": [
+  {
+   "find": "no-duty-to-guard-the-cheat",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:5",
+   "account": "One gives produce to an innkeeper to prepare. The first view has him tithe what he gives and what he takes back, since she is suspected of exchanging it. Rabbi Yose says that we are not responsible for deceivers, and that he tithes only what he takes from her.",
+   "quote": "Rabbi Yose said: we are not responsible for deceivers. Rather, he must tithe only that which he takes from her.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "settle-it-before-you-let-it-go": [
+  {
+   "find": "clear-it-before-you-let-it-go",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:2",
+   "account": "One who trims leaves may not throw them down untithed. One who took vegetables in the market and decides to put them back tithes them first, for only their quantity is lessened. If he was still choosing and saw a better load he may put them back, since he had not drawn them into his possession.",
+   "quote": "he may put them back [untithed], since he had not yet drawn them into his possession.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "clear-it-before-you-let-it-go",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:3",
+   "account": "One who picked up produce to eat may not hide it until tithed. What one may not sell as demai one may not send to a friend as demai. Rabbi Yose permits sending what is surely untithed, if he tells the receiver.",
+   "quote": "Rabbi Yose permits [one to send as a gift produce] that is certainly untithed, on condition that he makes the matter known to the recipient.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "would-he-have-a-reason-to-swap-it": [
+  {
+   "find": "suspect-the-swap-by-motive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:4",
+   "account": "Wheat given to a Samaritan or am haaretz miller keeps its former status; from a Gentile miller it is demai. Deposits work the same way, though produce left with a Gentile is as the Gentile's, and Rabbi Shimon says demai.",
+   "quote": "One who takes his wheat to a Samaritan miller or to an am haaretz miller, [the wheat when ground] retains its former status in respect of tithes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "suspect-the-swap-by-motive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:5",
+   "account": "One tithes what one gives an innkeeper and what one takes back, because she is suspected of exchanging it. Rabbi Yose says that we are not responsible for deceivers, so he tithes only what he takes back.",
+   "quote": "Rabbi Yose said: we are not responsible for deceivers. Rather, he must tithe only that which he takes from her.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "suspect-the-swap-by-motive",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:6",
+   "account": "The same is said of a mother-in-law, since she may change what has spoiled. Rabbi Judah gives her motive: she wants her daughter's good and is ashamed before her son-in-law. But he agrees that she is not suspected of changing seventh year produce and feeding that to her daughter.",
+   "quote": "she desires the welfare of her daughter and is ashamed [of serving spoiled food] to her son-in-law.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tell-the-user-but-do-not-give-it-to-a-reseller": [
+  {
+   "find": "may-pass-it-on-if-the-flaw-is-told",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:3",
+   "account": "What one may not sell as demai one may not send to a friend as demai. Rabbi Yose permits sending what is certainly untithed, if he makes the matter known to the one who receives it. No ruling is given between them.",
+   "quote": "Rabbi Yose permits [one to send as a gift produce] that is certainly untithed, on condition that he makes the matter known to the recipient.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owed-is-recorded-before-it-is-paid-over": [
+  {
+   "find": "named-but-not-handed-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 4:3",
+   "account": "Rabbi Eliezer says one need not even designate the poor man's tithe of demai. The sages say he must designate it but need not separate it.",
+   "quote": "But the sages say: he must designate it, but he need not separate.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "named-but-not-handed-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 4:4",
+   "account": "Shares already designated are not to be separated on Shabbat. If the priest or poor man regularly ate with him they may come and eat, provided he informs them.",
+   "quote": "But if the priest or the poor man regularly ate with him, they may come and eat provided that he informs them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-stricter-practice-marked-as-not-the-rule": [
+  {
+   "find": "stricter-view-kept-by-choice",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:6",
+   "account": "Bet Shammai say a man may sell his olives only to a chaver, an associate. Bet Hillel say he may sell them also to one who only tithes. The pious among Bet Hillel used to act as Bet Shammai say.",
+   "quote": "And the pious among Bet Hillel used to act in accordance with the words of Bet Shammai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "forgot-which-so-cover-all-it-could-be": [
+  {
+   "find": "sample-that-hits-every-reading",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:8",
+   "account": "Ten rows hold ten jugs each, and it is not known which part he named as tithe. If it was one exterior row he takes two jugs at the ends of a diagonal; if half of one, the four corner jugs. If it was any one row he takes a diagonal line; if half of a row, two diagonals. If it was one jug, he must take from every jug.",
+   "quote": "“One row shall be tithe,” and it is not known which row [he meant], he must take one [whole] row in a diagonal line.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "purpose-sorts-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:3",
+   "account": "One who picks up produce on the road to eat it and then wants to hide it must first tithe it. If he picked it up from the outset only to guard it from being destroyed, he is exempt.",
+   "quote": "But if from the outset he picked it up only in order to guard it against being destroyed, he is exempt [from tithing it].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "purpose-sorts-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 1:3-4",
+   "account": "Grain bought for seed or feed, flour for hides and oil for a lamp or for greasing are exempt from demai. Yet the oil the weaver puts on his fingers is liable, and what the wool-comber puts on the wool is exempt.",
+   "quote": "The oil with which the weaver greases his fingers is liable to [the rules of] demai, but [the oil] which the wool-comber puts on the wool is exempt from [the rules of] demai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-carries-a-lighter-load": [
+  {
+   "find": "doubt-carries-a-lighter-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 1:2",
+   "account": "Second tithe of demai carries no added fifth and no set time of removal. An onen, one kind of mourner, may eat it, it may enter Jerusalem and leave again, and a small loss on the road is allowed. How its money may be changed is disputed: Rabbi Meir allows many exchanges, the sages say the produce itself must be eaten in Jerusalem.",
+   "quote": "It has no mandated time of removal. It may be eaten by an onen. It may be brought into Jerusalem and taken out again. They may allow a small amount to be lost on the road.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Demai is produce bought from someone who may not have tithed it; an onen is a mourner before the burial (from memory, not checked). The text itself sets demai against what is \"certainly untithed\" in Demai 5:11.",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-carries-a-lighter-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 1:4",
+   "account": "Demai may be used for an eruv and a partnership, and blessings are said over it. Tithes may be separated from it even when one is naked or at twilight. If the second tithe was taken before the first, it does not matter.",
+   "quote": "And if he took out second tithe from it before the first tithe, it doesn’t matter.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-carries-a-lighter-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 3:1",
+   "account": "Demai may be fed to the poor and to guests. Rabban Gamaliel used to feed it to his workmen.",
+   "quote": "They may feed demai to the poor and to guests (alt. passing troops). Rabban Gamaliel used to feed demai to his workmen.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "where-the-suspicion-runs": [
+  {
+   "find": "where-the-suspicion-runs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 1:3",
+   "account": "Produce grown beyond Cheziv and north is exempt from the rules of demai. So are some goods of a special status, such as produce mixed with terumah.",
+   "quote": "[Produce grown] beyond Cheziv and north is exempt from [the rules of] demai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "where-the-suspicion-runs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 2:1",
+   "account": "Pressed figs, dates, carobs, rice and cumin must be tithed as demai in all places. Whoever uses rice from outside the land is exempt from tithing it.",
+   "quote": "The following things must be tithed as demai in all places: pressed figs, dates, carobs, rice, and cumin.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-carries-a-lighter-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 1:1",
+   "account": "A list of fruits is treated leniently under demai, with more added for Judea. Rabbi Judah exempts some kinds and takes back a few from the exemption, such as figs of a tree that bears twice a year.",
+   "quote": "Rabbi Judah says: all unripe figs are exempt, except for those from a tree that bears fruit twice a year.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "batch-only-what-has-one-source": [
+  {
+   "find": "batch-only-what-has-one-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:3",
+   "account": "Rabbi Meir lets one tithe a baker's hot bread for cold, even of various moulds. Rabbi Judah forbids it, since yesterday's wheat may be from one man and today's from another. Rabbi Shimon splits it by the kind of due.",
+   "quote": "Rabbi Judah prohibits it, because I say that yesterday’s wheat was bought from one man and today’s wheat from another man.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "batch-only-what-has-one-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:4",
+   "account": "From a bread seller Rabbi Meir has each mould tithed; Rabbi Judah lets one stand for all. But he agrees that from a monopolist each mould is tithed.",
+   "quote": "But Rabbi Judah agrees that one who bought from a monopolist he must tithe every mould [separately].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason here. That a bread seller or a monopolist draws on one baker or on many is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "batch-only-what-has-one-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:5",
+   "account": "Slices of bread or pieces of fig-cake from a poor man are tithed piece by piece. Dates and dried figs may be mixed and tithed as one; Rabbi Judah says only when he was given large amounts.",
+   "quote": "One who buys from a poor man, and similarly a poor man to whom they given slices of bread or pieces of fig-cake, he must tithe every piece.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the poor man's pieces come from many givers is a reader's inference; the text only says that they were given to him.",
+   "checked": "opened"
+  },
+  {
+   "find": "batch-only-what-has-one-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:6",
+   "account": "Two purchases from one wholesaler may not be tithed for each other, even from one basket and one kind. But the wholesaler may be trusted if he says both came from the same one.",
+   "quote": "But the wholesale merchant may be trusted if he says that both came from the same one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "batch-only-what-has-one-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:7",
+   "account": "Two purchases from a field owner may be tithed one for the other, even from two baskets or two towns. If he sells vegetables brought from other gardens, each lot is tithed separately.",
+   "quote": "when he brings them from his garden, he may tithe from one for all; But [if he brings them] from other gardens, he must tithe each lot separately.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "word-good-until-nightfall": [
+  {
+   "find": "word-good-until-nightfall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 4:1",
+   "account": "A man forgot to tithe what he bought from someone not trusted. If he asks him on Shabbat he may eat on his word, or on the word of another untrusted person if the seller cannot be found. At nightfall of Shabbat he may not eat until he tithes. For terumat maaser that fell back into the produce, Rabbi Shimon Shezuri lets him ask even on a weekday.",
+   "quote": "he may eat based on his word. At nightfall of Shabbat, he may not eat of it unless he had first tithed it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "word-good-until-nightfall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 4:2",
+   "account": "A friend has vowed so as to make him eat with him, and he does not trust the friend's tithing. On the first Shabbat he may eat if the friend says that the food is tithed. On the second week, vow or no vow, he must tithe first.",
+   "quote": "But on the second week, even though he had vowed that he would not benefit from him, he may not eat with him unless he first tithed [the produce].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nobody-vouches-for-himself": [
+  {
+   "find": "word-for-another-not-for-oneself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 4:6",
+   "account": "One who enters a city asks who is trustworthy. A man who says \"I am\" is not trusted; one who says \"so-and-so is\" may be. Though the man he names then sends him back for aged produce, and they appear to be repaying each other, they may be trusted.",
+   "quote": "though they appear to be repaying each other, they may be trusted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "word-for-another-not-for-oneself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 4:7",
+   "account": "Donkey-drivers enter a city. One says his own produce is new, or untithed, and his friend's is old, or tithed. They may not be trusted. Rabbi Judah says that they may.",
+   "quote": "“My produce has not been tithed but my friend’s produce has been tithed,” they may not be trusted. Rabbi Judah says: they may be trusted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mouth-that-bound-may-loose": [
+  {
+   "find": "mouth-that-bound-may-loose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:11",
+   "account": "A seller in Syria says that his produce was grown in the land of Israel: the buyer must tithe. If he adds that it is tithed, he is trusted, and so if he says it is from his own field and tithed. If it was known that he had a field in Syria, the buyer must tithe it.",
+   "quote": "he may be trusted, because the mouth that forbade is the same mouth that permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-one-sample-clear-another-batch": [
+  {
+   "find": "batch-only-what-has-one-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:8-9",
+   "account": "Two lots of surely untithed produce may be tithed one for the other, though such produce may be sold only in necessity. Produce of a Jew and of a Gentile or Samaritan may stand for each other; Rabbi Eliezer forbids it between one Samaritan and another.",
+   "quote": "Rabbi Eliezer prohibits [tithing] from produce [bought] from Samaritans for produce [bought] from [other] Samaritans.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "find-the-fact-that-makes-each-right": [
+  {
+   "find": "dispute-turned-into-a-condition",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:3",
+   "account": "Rabbi Meir lets a buyer tithe hot bread for cold bread from one baker; Rabbi Judah forbids it. Rabbi Shimon forbids it for the terumat maaser and permits it for hallah. No ruling is given.",
+   "quote": "Rabbi Shimon prohibits it in the case of terumat maaser, but permits it in the case of hallah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "it-counts-and-is-still-owed-again": [
+  {
+   "find": "it-stands-but-do-it-again",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:10",
+   "account": "A perforated pot counts as land, so the two may stand for each other. From an unperforated pot for a perforated one it is terumah but he gives again. The other way it is terumah but may not be eaten until dues are paid for it.",
+   "quote": "[it is] terumah, but he must go back and give terumah again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-stands-but-do-it-again",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 5:11",
+   "account": "From demai for demai, or from demai for surely untithed, it becomes terumah and he gives over again. From surely untithed for demai it is terumah, but is not eaten until terumah and tithes are given for it.",
+   "quote": "[this becomes] terumah, but it may not be eaten until he first gives terumah and tithes for it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-out-a-like-amount-not-the-very-one": [
+  {
+   "find": "take-out-the-mixed-part-and-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 7:7",
+   "account": "A hundred parts of tevel in a hundred of common produce or of tithe need a hundred and one taken out. A hundred of cleared common produce in a hundred of tithe need a hundred and ten. The general rule: when the tevel is the greater part he has not lost anything.",
+   "quote": "whenever the tevel is the greater [portion of the mixture] he has not lost anything.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fails-himself-so-not-trusted-for-others": [
+  {
+   "find": "how-much-more-met-by-a-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 2:2",
+   "account": "Rabbi Judah says that one who is the guest of an am haaretz can still be trustworthy. They answer that he is not trustworthy about himself, so how can he be about others. No reply of his is recorded.",
+   "quote": "He is not trustworthy in respect of himself! How can he be considered trustworthy in respect of others?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clears-his-share-of-an-undivided-mass": [
+  {
+   "find": "split-like-for-like-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Demai 6:7",
+   "account": "Two press grapes in one winepress and only one of them tithes. He tithes his own share and his share wherever it may be.",
+   "quote": "the one who tithes may tithe his own share and his share wherever it may be.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Demai.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

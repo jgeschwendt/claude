@@ -1,8 +1,8 @@
-// text.ts's way from a source to its passage, against a server here that stands in for every host: `fetch` is led to it,
-// so no test reaches the network. run is called in-process, its argv and io, so coverage reaches it; text.ts, the entry,
-// runs as a user runs it.
+// `kanon text`, the way from a source to its passage, against a server here that stands in for every host: `fetch` is led
+// to it, so no test reaches the network. run is called in-process, its argv and io, so coverage reaches it.
 import { afterAll, expect, spyOn, test } from 'bun:test';
-import { type Io, run } from './passage';
+import type { Io } from './passage';
+import { run } from './run';
 
 const fs = process.getBuiltinModule('node:fs');
 const os = process.getBuiltinModule('node:os');
@@ -89,9 +89,8 @@ const source = (find: string, address: string, quote?: string): Record<string, u
   source: address,
   work: 'A Work',
 });
-const corpus = `${root}/texts`;
 await Bun.write(
-  `${corpus}/long-work/one.json`,
+  `${root}/texts/long-work/one.json`,
   JSON.stringify({
     one: [
       {
@@ -111,7 +110,7 @@ await Bun.write(
   }),
 );
 await Bun.write(
-  `${corpus}/searched.json`,
+  `${root}/texts/searched.json`,
   JSON.stringify({
     two: [
       source('big', 'https://far.test/big', 'x'),
@@ -135,9 +134,10 @@ type Ran = { code: number; stderr: string; stdout: string };
 const cached = { XDG_CACHE_HOME: `${root}/cache` };
 const text = async (argv: string[], more: Partial<Io> = {}): Promise<Ran> => {
   const ran = { code: 0, stderr: '', stdout: '' };
-  ran.code = await run(argv, {
-    corpus,
+  ran.code = await run(['text', ...argv], {
+    docs: root,
     env: cached,
+    now: 0,
     stderr: (each) => {
       ran.stderr += each;
     },
@@ -149,11 +149,12 @@ const text = async (argv: string[], more: Partial<Io> = {}): Promise<Ran> => {
   return ran;
 };
 /**
-the lines of a passage below its address, which ends at the first empty line
+the lines of a passage between its address, which ends at the first empty line, and the next command
 */
 const shown = async (argv: string[]): Promise<string> => {
   const { stderr, stdout } = await text(argv);
-  return stderr + stdout.split('\n\n').slice(1).join('\n\n');
+  const below = stdout.split('\n\n').slice(1).join('\n\n');
+  return stderr + below.replace(/next: kanon \w+, the structure this shows\n$/u, '');
 };
 
 test('the passage, its quote marked, with the lines asked for about it and where they are', async () => {
@@ -162,7 +163,7 @@ test('the passage, its quote marked, with the lines asked for about it and where
   expect({ code, stderr, stdout }).toEqual({
     code: 0,
     stderr: '',
-    stdout: `A Work, An Author, 1900 · Book 1\nhttps://www.gutenberg.org/cache/epub/7/pg7.txt\n${path}:2-6\n\ntwo\n  three >>>four,\n\n  'five' six<<<\nseven\n`,
+    stdout: `A Work, An Author, 1900 · Book 1\nhttps://www.gutenberg.org/cache/epub/7/pg7.txt\n${path}:2-6\n\ntwo\n  three >>>four,\n\n  'five' six<<<\nseven\nnext: kanon one, the structure this shows\n`,
   });
   expect(path).toStartWith(`${root}/cache/kanon/www.gutenberg.org-`);
   expect(await shown(['book'])).toStartWith('one\ntwo\n');
@@ -209,20 +210,18 @@ test('no line is wide', async () => {
 });
 
 test('a source with several places is asked for by one', async () => {
-  const several = 'text: many has several places, --place names one: Book 1 | Book 12 | Book 2\n';
+  const several = 'kanon: many has several places, --place names one: Book 1 | Book 12 | Book 2\n';
   expect(await shown(['many'])).toBe(several);
   expect(await shown(['many', '--place', '1'])).toBe(several);
   expect(await shown(['many', '--place', 'Book 1'])).toBe('>>>nothing<<< of it\n');
   expect(await shown(['many', '--place', '12'])).toBe('nothing >>>of it<<<\n');
   expect(await shown(['many', '--place', '3'])).toBe(
-    'text: many has no place 3: Book 1 | Book 12 | Book 2\n',
+    'kanon: many has no place 3: Book 1 | Book 12 | Book 2\n',
   );
 });
 
 test.each([
   [['none'], 'no source none'],
-  [[], 'usage: text.ts <find id> [--place <text>] [--around <lines>] [--whole]'],
-  [['book', '--around', 'x'], 'usage: '],
   [['book', '--wide'], "Unknown option '--wide'"],
   [['hearsay'], 'hearsay was only read about, not read: it has no text to open'],
   [['homeless', '--whole'], 'homeless was only read about'],
@@ -239,7 +238,7 @@ test.each([
   const cache = `${root}/none-${argv.join('')}`;
   const { code, stderr, stdout } = await text(argv, { env: { XDG_CACHE_HOME: cache }, limits });
   expect({ code, stdout }).toEqual({ code: 1, stdout: '' });
-  expect(stderr).toStartWith(`text: ${why}`);
+  expect(stderr).toStartWith(`kanon: ${why}`);
   expect(stderr.trim().split('\n')).toHaveLength(1);
   expect(fs.existsSync(`${cache}/kanon`) && argv[0] !== 'lost').toBe(false);
 });
@@ -249,11 +248,11 @@ test('without XDG_CACHE_HOME the cache is in HOME', async () => {
   expect(stdout).toStartWith(`${root}/.cache/kanon/far.test-`);
 });
 
-test('text.ts reads the corpus beside it', async () => {
-  const entry = Bun.spawn([process.execPath, `${import.meta.dir}/text.ts`, 'no-such-find'], {
-    env: { HOME: root },
-    stderr: 'pipe',
-  });
-  expect(await entry.stderr.text()).toBe('text: no source no-such-find\n');
-  expect(await entry.exited).toBe(1);
-});
+test.each([[[]], [['book', 'scan']], [['book', '--around', 'x']]])(
+  '%j is no call: it fails with the usage',
+  async (argv) => {
+    const { code, stderr } = await text(argv);
+    expect(code).toBe(1);
+    expect(stderr).toStartWith('kanon: usage: ');
+  },
+);

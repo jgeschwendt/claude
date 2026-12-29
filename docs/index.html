@@ -177,6 +177,9 @@
     <code class="code">claude plugin test</code> — printing a step's output only when it fails. The mod's tsc
     needs the types the engine writes when a session loads the mod, so a checkout no session has loaded
     skips it and says so.</p>
+  <p>Between edits, <code class="code">mise run quick [path]...</code> runs tsc, fmt check and oxlint on the
+    folders of those paths, and only the test steps that read them
+    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/pick.ts">scripts/pick.ts</a>).</p>
   <ul class="stack claims" role="list">
     <li><strong>hk</strong>
       (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/hk.pkl">hk.pkl</a>) —

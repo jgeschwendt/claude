@@ -1,0 +1,661 @@
+{
+ "city-of-refuge": [
+  {
+   "find": "refuge-first-trial-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:6",
+   "account": "Rabbi Yose bar Judah says a slayer is first sent to a city of refuge whether he killed in error or with intent, and then the court sends and brings him out. Those guilty of a capital crime are executed, those not guilty are acquitted, and those liable to banishment are restored to the city of refuge.",
+   "quote": "Initially a slayer is sent in advance to [one of] the cities of refuge, whether he had slain in error or with intent",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "margin-before-the-line": [
+  {
+   "find": "one-short-of-the-limit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:10",
+   "account": "How many lashes is he given? Forty save one, since the verse means a number close to forty. Rabbi Judah says he is given forty in full, the additional one between his shoulders.",
+   "quote": "Forty save one, as it says, “By number forty” (Deuteronomy 25:2-3) which means, a number close to forty.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shelter-holds-only-inside-the-line": [
+  {
+   "find": "protection-ends-at-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:7",
+   "account": "The city's Sabbath boundary gives asylum as the city does. If the avenger finds the manslayer beyond it, Rabbi Yose the Galilean says killing him is an obligation for the avenger and optional for all others; Rabbi Akiba says it is optional for the avenger, and anyone else is not liable. A tree on the boundary wholly follows the position of its boughs.",
+   "quote": "Just as the city affords asylum so does its Sabbath boundary afford asylum.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sort-the-act-by-signs-anyone-can-see": [
+  {
+   "find": "blame-by-direction-of-motion",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:1",
+   "account": "If a roller, a cask or the man himself falls while he is pushing the roller, lowering the cask or coming down the ladder, he goes into banishment. If it falls while he is pulling up, raising or going up, he does not. When iron slips from its heft, Rabbi says no banishment and the Sages say banishment; when it flies from the log being split, each says the reverse.",
+   "quote": "[whenever the death was caused] in the course of a downward movement, he goes into banishment",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-quotes-the-coming-excuse": [
+  {
+   "find": "no-exception-for-need",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:7",
+   "account": "The manslayer may not leave to testify in a religious, a monetary or a capital case. Even if all Israel needs him, and even if he is a general like Yoav son of Zeruiah, he may never go out. The verse \"to there he fled\" makes that place his abode, his death and his burial.",
+   "quote": "Even should [all] Israel need him, and even a general like Yoav the son of Zeruiah, he may never go out",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "obeyed-or-disobeyed-choose-one": [
+  {
+   "find": "officer-safe-up-to-the-number",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:14",
+   "account": "If the offender dies under the officer's hand, the officer is exempt. If he gave him one more lash and the offender died, he goes into banishment.",
+   "quote": "If he gave him one more lash and the offender died, he goes into banishment.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "cases-first-then-the-principle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:1",
+   "account": "Three deaths in a downward movement bring banishment and three in an upward movement do not. Then the general principle is stated: in the course of a downward movement, yes; otherwise no. Two disputed cases follow it.",
+   "quote": "This is the general principle: [whenever the death was caused] in the course of a downward movement, he goes into banishment",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-combination-gets-its-line": [
+  {
+   "find": "who-answers-for-whom",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:3",
+   "account": "A father goes into banishment for killing his son in error, and a son for his father. All go for an Israelite and Israelites go for all, except for a resident alien; he goes only for another resident alien. Rabbi Judah says that a blind person does not go, and Rabbi Meir says that he does.",
+   "quote": "And a resident alien does not go into banishment except for [the death of another] resident alien.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "many-rules-as-many-chances": [
+  {
+   "find": "many-rules-many-chances",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:16",
+   "account": "Rabbi Hananiah ben Akashia says that God desired to make Israel worthy and therefore gave them much Torah and many commandments, and cites a verse from Isaiah. The tractate on lashes ends on this saying.",
+   "quote": "desired to make Israel worthy, therefore He gave them much Torah [to study] and many commandments [to perform]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-is-one-breach-counted-by": [
+  {
+   "find": "count-by-the-unit-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:5",
+   "account": "One who makes one cutting for five dead, or five cuttings for one, is liable for each one. Rounding the head has two corners, one on each side; marring the beard has two on one side, two on the other and one lower down. Rabbi Eliezer says that if they were all taken off at the same time he is liable on one count only.",
+   "quote": "If he makes one cutting for five dead, or five cuttings for one, he is liable for each one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "there-are-two-kinds-of-them": [
+  {
+   "find": "split-the-blanket-ruling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:3",
+   "account": "The first ruling says that an enemy does not go into banishment, and Rabbi Yose bar Judah that he is executed. Rabbi Shimon says that there are two kinds: where it can be said that he killed knowingly he does not go, and where he killed unknowingly he does.",
+   "quote": "There is an enemy that goes into banishment and there is an enemy that does not go into banishment",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-deed-that-breaks-the-most-rules": [
+  {
+   "find": "count-the-names-not-the-acts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:9",
+   "account": "A man ploughing one furrow may be liable for eight prohibitions: ox and donkey together, both sanctified, mixed seed in a vineyard, the sabbatical year, a festival, and himself a priest and a nazirite on defiled ground. Hanania ben Hakinai adds that he may wear wool and linen. They answer that this is not of the same category; he says that neither is the nazirite.",
+   "quote": "It is possible for one to plough one furrow and become liable for eight prohibited acts",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "count-the-names-not-the-acts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:1",
+   "account": "Among those liable to be flogged: a high priest who marries a woman both widowed and divorced is liable on two counts. An ordinary priest who marries a woman both a divorcee and a halutzah is liable on only one.",
+   "quote": "[a high priest] is liable on two counts.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-door-opens-until-all-can": [
+  {
+   "find": "not-open-until-all-are-open",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:4",
+   "account": "There are three cities of refuge beyond the Jordan and three in Canaan. The first three did not receive fugitives until three had been selected in the land of Israel, because Scripture says \"six cities of refuge in all\": all six had to be able to receive at the same time.",
+   "quote": "until all six could simultaneously receive fugitives.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harsh-act-leaves-its-doer-nothing-to-choose": [
+  {
+   "find": "punishment-by-fixed-procedure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:12",
+   "account": "The offender's hands are tied to a pillar on either side. The minister of the synagogue seizes his clothing, whether it tears or not, until the chest is exposed. He stands on a stone behind him with a doubled and redoubled strap of cowhide in his hands.",
+   "quote": "His two hands are tied to a pillar on either side of it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "punishment-by-fixed-procedure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:13",
+   "account": "The handle is a handbreadth long and wide, and its tip reaches the edge of the abdomen. A third of the lashes are given in front and two-thirds behind, with the man stooping, neither standing nor sitting. The striker uses one hand and his whole force.",
+   "quote": "He administers one-third [of the lashes] in front and two-thirds behind.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "punishment-by-fixed-procedure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:14",
+   "account": "One who recites says the verses of warning, and then returns to the beginning of the section. If the offender befouls himself he is exempt; Rabbi Judah says by feces for a man and even by urine for a woman.",
+   "quote": "And the one who recites, says: “If you fail to observe faithfully all the terms of this Teaching",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shared-sum-unshared-consequence": [
+  {
+   "find": "shared-money-unshared-lashes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:3",
+   "account": "If witnesses falsely testified to a debt of two hundred zuz, they divide the damages among them. If they falsely testified that a man was liable to forty lashes, each one of them receives forty.",
+   "quote": "Monetary impositions are shared among the offenders, but the lashes are not shared among the offenders.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-unneeded-joiner-answers-like-the-rest": [
+  {
+   "find": "joiner-counts-as-doer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:7",
+   "account": "Two witnesses were enough, so why mention a third? Rabbi Akiba says it is to be stringent upon him and make his judgement the same as the other two. He then argues that if one who consorts with transgressors is punished as one of them, one who consorts with those who perform commandments will all the more be rewarded as one of them.",
+   "quote": "The third witness was only mentioned in order to be stringent upon him and make his judgement the same as the other two.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "free-act-or-appointed-act": [
+  {
+   "find": "optional-act-or-appointed-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:2",
+   "account": "Abba Shaul reads the verse about hewing wood: hewing is an optional act. It therefore excludes a father beating his son, a master disciplining his pupil, and an agent of the court administering lashes.",
+   "quote": "Hewing of wood is an optional act",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-pays-for-those-sent-to-shelter": [
+  {
+   "find": "refuge-rent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:8",
+   "account": "Rabbi Judah says that they used to pay rent to the Levites. Rabbi Meir says that they did not pay them rent. No ruling is given.",
+   "quote": "They used to pay rent to the Levites, according to the words of Rabbi Judah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the towns belonged to the Levites is a reader's inference from the rent; it is not said here.",
+   "checked": "opened"
+  }
+ ],
+ "say-first-what-ends-your-claim": [
+  {
+   "find": "say-the-mark-once-then-accept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:8",
+   "account": "The men of the city of refuge wish to honour the manslayer. He should say to them, \"I am a manslayer!\" If they say \"Nevertheless\", he should accept the honour from them.",
+   "quote": "If they say to him, “Nevertheless” he should accept from them [the proffered honor]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "way-to-safety-is-built-and-escorted": [
+  {
+   "find": "roads-and-escorts-to-refuge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:5",
+   "account": "Direct roads are made from one city to the other. Two disciples of the Sages are sent with the slayer, in case anyone tries to kill him on the way, and that they might speak to him. Rabbi Meir says that he may even plead his own cause.",
+   "quote": "they delegate to him two disciples of the Sages [as escorts] in case anyone attempted to slay him on the way",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Kulp's words are that the disciples \"might speak to him\"; whom they speak to is not said. That they plead for the slayer with the avenger is a reader's inference, helped by Rabbi Meir's \"plead his cause himself\".",
+   "checked": "opened"
+  }
+ ],
+ "verdict-holds-elsewhere-on-proof-that-it-was-given": [
+  {
+   "find": "verdict-survives-flight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:10",
+   "account": "One who fled after conviction and comes again before the same court does not have the judgment set aside. Wherever two witnesses testify that he was tried and convicted at a certain court, and that so and so were the witnesses, he is executed.",
+   "quote": "We testify that so and so was tried and convicted at a certain court and that so and so were the witnesses",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-if-every-part-is-there": [
+  {
+   "find": "liable-only-when-both-halves-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:6",
+   "account": "One who writes on his flesh without incising, or incises without writing, is not liable until he writes and incises with ink, eye-paint or anything that lasts. Rabbi Shimon ben Judah, in Rabbi Shimon's name, says that he is not liable until he has written the name of a god.",
+   "quote": "If he writes [on his flesh] without incising, or incises without writing, he is not liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-heavy-penalty-without-a-warning-first": [
+  {
+   "find": "warned-before-charged",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:9",
+   "account": "Two see the transgressor from one window, two from another, and one standing in the middle warns him. If some on each side can see one another they are one body of evidence, and if not, two. Rabbi Yose says that he is never put to death unless two witnesses had warned him, from the verse 'by the mouth of two witnesses'.",
+   "quote": "He is never put to death unless two witnesses had warned him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "warned-before-charged",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:3",
+   "account": "An enemy who kills does not go into banishment. Rabbi Yose bar Judah says that he is executed, for it is as if he has been warned. Rabbi Shimon divides: where it can be said that he killed knowingly he does not go into banishment, and where he killed unknowingly he does.",
+   "quote": "An enemy is executed, for it is as if he has been warned.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "false-witness-window": [
+  {
+   "find": "false-witness-window",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:6",
+   "account": "The Sadducees say perjurers are put to death only after the accused has actually been executed, from \"a life for a life\". The Sages answer from \"as he schemed to do to his fellow\", which implies the fellow is still alive. \"A life for a life\" is there to show that they are not killed as soon as their testimony is taken, but only after the trial has ended.",
+   "quote": "Perjuring witnesses are not to be put to death until [after] the end of the trial.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-warning-starts-a-new-count": [
+  {
+   "find": "each-warning-starts-a-new-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:7",
+   "account": "A nazirite who drinks wine all day is liable for one lashing. If they said to him \"Don't drink wine\", \"Don't drink wine\", and he kept drinking, he is liable for each instance.",
+   "quote": "If they said to him, “Don’t drink wine”, “Don’t drink wine”, and he kept drinking, he is liable for each instance.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-warning-starts-a-new-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:8",
+   "account": "The same is laid out for one who defiles himself for the dead, shaves, or wears mixed linen and wool all day: one set of lashes. If they warned him each time and he went on, he is liable on each instance. For the garment, he must take it off and put it on again after the warning.",
+   "quote": "If they said to him, “Do not put it on! Do not put it on!” and he takes it off and puts it on, he is liable on each instance.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "estimate-revised-only-downward": [
+  {
+   "find": "estimate-revised-only-downward",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:11",
+   "account": "The estimate must be divisible by three. If they estimated forty and then said he cannot take it, he is exempt from the rest; if they estimated eighteen and after the lashing said he could take forty, he is also exempt. For two prohibitions under one estimate he is lashed and then exempt; without one estimate he is lashed, recovers, and is lashed again.",
+   "quote": "If they estimated him fit to receive eighteen, and after he was lashed they said he could receive forty, he is exempt [from the rest].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "breach-needs-a-sound-object": [
+  {
+   "find": "breach-needs-a-sound-object",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:3",
+   "account": "One who breaks a bone of a clean Passover offering receives forty lashes. One who leaves over a clean one, or breaks a bone of an unclean one, does not. No reason is given.",
+   "quote": "or breaks a bone of an unclean [Passover offering], is not given forty [lashes].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the unclean offering is out because it had lost its status, and leaving over because it is no act, are a reader's inferences.",
+   "checked": "opened"
+  }
+ ],
+ "only-what-happened-in-front-of-you": [
+  {
+   "find": "heard-from-the-mouth-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:9",
+   "account": "The verse \"by the mouth of two witnesses\" is given another interpretation: the Sanhedrin shall not hear evidence from the mouth of an interpreter.",
+   "quote": "the Sanhedrin shall not hear the evidence from the mouth of an interpreter.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "you-were-not-there": [
+  {
+   "find": "impeach-the-presence-not-the-story",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:4",
+   "account": "Witnesses say that so and so killed a person. If others say that the victim or the killer was with us that day at such a place, the first are not condemned as perjurers. If the others say that you yourselves were with us that day at such a place, the first are condemned and are executed by the others' word.",
+   "quote": "Witnesses are not condemned as perjurers until they themselves are incriminated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "chain-of-impeachments": [
+  {
+   "find": "chain-of-impeachments",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:5",
+   "account": "Other witnesses come and are charged with perjury, then others again, even a hundred. The first opinion says they are all to be executed. Rabbi Judah says this is a conspiracy and only the first set is executed. No ruling between them is stated.",
+   "quote": "Rabbi Judah says: “This is a conspiracy and the first set alone is [to be] executed.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-equal-a-hundred": [
+  {
+   "find": "two-equal-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:7",
+   "account": "Scripture says \"two witnesses or three\" though two suffice. This is to compare them: as three can incriminate two as perjurers, so two can incriminate three, and even a hundred. Rabbi Shimon learns that three are not put to death until all three are incriminated; Rabbi Akiba learns that the third is judged as strictly as the other two.",
+   "quote": "just as three are competent to incriminate two as perjurers, so are two competent to incriminate three as perjurers.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-equal-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:8",
+   "account": "If one of two witnesses is a relative or otherwise disqualified, the whole evidence is void, and so with three and even a hundred. Rabbi Yose limits this to capital cases and lets the rest stand in money suits; Rabbi says it is one rule for both. It applies when the disqualified ones warned the transgressor; if they did not, what could two brothers do who saw a killing?",
+   "quote": "if one of them was found to be a relative or [otherwise] disqualified, the whole evidence is void.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sight-line-makes-one-group": [
+  {
+   "find": "sight-line-makes-one-group",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:9",
+   "account": "Two people see the transgressor from one window and two from another, and one in the middle warns him. If some on each side see one another they are one body of evidence, otherwise two. So if one body proves perjured, the transgressor and those two witnesses are put to death, and the other group is exempt. Rabbi Yose says he is never put to death unless two witnesses had warned him.",
+   "quote": "if some on one side and some on the other side can see one another, they constitute together one body of evidence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "known-enemy-and-the-accident": [
+  {
+   "find": "enemy-and-the-accident",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:3",
+   "account": "An enemy does not go into banishment. Rabbi Yose bar Judah says he is executed, for it is as if he had been warned. Rabbi Shimon says that where it can be said he killed wittingly he does not go into banishment, and where unwittingly he does.",
+   "quote": "An enemy is executed, for it is as if he has been warned.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-the-more-so-until-a-difference-is-named": [
+  {
+   "find": "reason-from-light-to-heavy",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:15",
+   "account": "Rabbi Shimon bar Rabbi argues that a person's soul loathes blood, and yet whoever refrains from it receives reward. How much more, then, will one who refrains from robbery and sexual sin, for which the soul longs, acquire merit for himself and for generations to come.",
+   "quote": "how much more so in regard to robbery and sexual sin for which a person’s soul craves and longs shall one who refrains from them acquire merit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stand-in-where-the-penalty-cannot-be-mirrored": [
+  {
+   "find": "false-witness-penalty-substitute",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:1",
+   "account": "Witnesses falsely testify that a priest is the son of a divorcee or a haluzah, or that a man is liable to exile. It is not said that each witness becomes as if born of a divorcee, or is himself exiled. He receives forty lashes.",
+   "quote": "it is not said that each witness should himself be exiled; rather he receives forty [lashes].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-of-timing-priced-by-what-one-would-pay": [
+  {
+   "find": "price-the-risk-not-the-sum",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:1",
+   "account": "Witnesses falsely say a man divorced his wife and has not paid her kethubah. Since he may have to pay it today or tomorrow anyway, the assessment is what a man would pay now for ownership of it: he takes it over if she is widowed or divorced, and the husband inherits if she dies. Where they falsely say a loan of a thousand zuz is due in thirty days and the debtor says ten years, the assessment is what a man would pay for the use of the money, thirty days against ten years.",
+   "quote": "the assessment should be made how much a man is willing to pay for the use of a thousand zuz, whether he pays them in thirty days or ten years.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-rated-by-how-seldom-he-uses-the-worst": [
+  {
+   "find": "how-often-is-too-often",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:10",
+   "account": "A sanhedrin that executes once in seven years is called murderous; Rabbi Eliezer ben Azariah says once in seventy. Rabbi Tarfon and Rabbi Akiva say that had they been members, no person would ever be put to death. Rabban Shimon ben Gamaliel remarks that they would also multiply murderers in Israel.",
+   "quote": "A sanhedrin that executes once in seven years, is called murderous.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "had-he-a-right-to-be-there": [
+  {
+   "find": "did-the-victim-have-right-of-entry",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:2",
+   "account": "A man throws a stone into his own court and kills. If the victim had a right of entry there he goes into banishment, and if not he does not. The verse speaks of a forest, open to the victim and the slayer, and so excludes a householder's court where the victim has no right to enter.",
+   "quote": "the forest is a domain accessible to the victim and to the slayer",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "declining-to-act-is-credited": [
+  {
+   "find": "refraining-is-credited",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:15",
+   "account": "Rabbi Shimon sets two verses side by side: those who do the abhorrent things are cut off, and a man shall live by the statutes if he does them. From this he learns that one who desists from transgressing is granted reward like one who performs a precept. Rabbi Shimon bar Rabbi adds that if refraining from blood, which people loathe, is rewarded, refraining from robbery and sexual sin, which they crave, is rewarded far more.",
+   "quote": "one who desists from transgressing is granted reward like one who performs a precept.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-amount-or-all-of-it": [
+  {
+   "find": "smallest-amount-that-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:2",
+   "account": "Rabbi Shimon says one is liable for eating any amount of untithed produce; the Sages say an olive's size. He asks whether they admit liability for eating the minutest ant. They say only because it is a whole creature. He answers that even a grain of wheat is a whole entity, and the exchange ends there.",
+   "quote": "He said to them: “Even a grain of wheat is a whole entity.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "paired-rules-lend-their-limits",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:7",
+   "account": "Scripture says two witnesses or three, though two suffice. It is to compare the two numbers: as three can incriminate two as perjurers, so two can incriminate three. Rabbi Shimon carries over another limit: as two are not put to death until both are incriminated, so three are not until all three are. Rabbi Akiba says the third is named so that he is judged as strictly as the other two.",
+   "quote": "This is to compare two to three",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-penalties-stack": [
+  {
+   "find": "one-lie-two-penalties-or-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:2",
+   "account": "Witnesses falsely say a man owes two hundred zuz. Rabbi Meir says they are flogged and also pay, since the count that brings the flogging is not the count that brings the payment. The Sages say that whoever pays is not flogged.",
+   "quote": "the count which brings upon them the flogging is not the count that brings upon them the necessity to make restitution",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-lie-two-penalties-or-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 1:3",
+   "account": "Witnesses falsely say a man is liable to forty lashes. Rabbi Meir gives them eighty, forty for each of two verses: not to bear false witness, and to do to him as he schemed. The Sages say they receive only forty.",
+   "quote": "they receive eighty lashes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "last-stage-has-a-step-inside-it": [
+  {
+   "find": "exile-inside-the-exile",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:7",
+   "account": "If the manslayer kills someone in the city of refuge, he is banished from one neighbourhood to another. A Levite is banished from one city to another.",
+   "quote": "If he slew [someone] in that city [of refuge] he is banished from one neighborhood to another neighborhood.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "term-served-does-the-office-come-back": [
+  {
+   "find": "office-back-after-the-term",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:8",
+   "account": "On his return home, Rabbi Meir says that he returns to the office he formerly held. Rabbi Judah says that he does not. They also differ on whether the exiles paid the Levites rent: Rabbi Judah says they did, Rabbi Meir that they did not.",
+   "quote": "[on his return home] he returns to the office he formerly held, according to the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "repair-ordered-instead-of-the-penalty": [
+  {
+   "find": "repair-takes-the-place-of-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:4",
+   "account": "A man takes the mother bird with the young. Rabbi Judah says he is flogged and need not send the mother free. The Sages say he lets the mother go and is not flogged, and state the general principle: a negative commandment that involves a positive deed brings no liability.",
+   "quote": "He lets the mother go and is not flogged.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lesser-penalty-closes-the-graver-charge": [
+  {
+   "find": "served-penalty-restores",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 3:15",
+   "account": "All who have incurred kareth are exempt from it once they are flogged, in the words of Rabbi Hananiah ben Gamaliel. The verse says \"lest your brother shall be dishonored\": once he has been lashed he is your brother.",
+   "quote": "once he has been lashed he is [considered] “your brother”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-as-things-stood-at-release": [
+  {
+   "find": "hazard-judged-at-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:2",
+   "account": "A man who throws a stone into the public domain and kills goes into banishment. Rabbi Eliezer ben Jacob says that if, after the stone had left his hand, another person put out his head and caught it, the thrower is exempt.",
+   "quote": "If after the stone had left his hand another person put out his head and caught it, the thrower is exempt [from banishment].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "term-that-ends-with-anothers-death": [
+  {
+   "find": "term-tied-to-an-officeholder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:6",
+   "account": "The death of the high priest, whether anointed, wearing many garments or retired, lets the manslayer return; Rabbi Judah adds the priest anointed for war. Therefore the mothers of high priests gave the exiles food and clothing, that they might not pray for their sons' death. If the high priest dies at the conclusion of the trial, there is no exile; if he dies before and another is appointed, the return waits on the second one's death.",
+   "quote": "mothers of high priests would provide food and clothing for them [who had been exiled] that they might not pray for their son’s death.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "term-tied-to-an-officeholder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makkot 2:7",
+   "account": "If the trial ended when there was no high priest, or if someone kills a high priest, or a high priest kills, the manslayer can never come away from the place of refuge. No reason is given.",
+   "quote": "If the trial was concluded when there was no high priest [in office], or if one kills a high priest, or a high priest that kills",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makkot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

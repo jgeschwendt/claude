@@ -1,0 +1,699 @@
+{
+ "cases-under-fixed-heads": [
+  {
+   "find": "a-short-list-and-what-derives-from-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:4-5",
+   "account": "There are seven liquids: dew, water, wine, oil, blood, milk and bees' honey. Hornets' honey is left out. Under water come liquids of eye, ear, nose, mouth and urine; under blood that of slaughter of clean beasts and of bloodletting for drinking. Whey is as milk, and olive sap as oil; there Rabbi Shimon and Rabbi Meir differ on the reason.",
+   "quote": "There are seven liquids: dew, water, wine, oil, blood, milk and bees",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-short-list-and-what-derives-from-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:2",
+   "account": "Jars of produce are put in liquids, or liquids in produce, and it absorbs. The text asks which liquids were meant and answers water, wine and vinegar, and no others. Rabbi Nehemiah leaves out pulse, since it does not absorb.",
+   "quote": "Water, wine and vinegar; but all the other liquids do not cause susceptibility to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "later-pieces-after-the-close-with-their-own-headings": [
+  {
+   "find": "the-record-shows-where-the-argument-stopped",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:8",
+   "account": "After the exchange between Rabbi Akiva and the others the text says the argument went thus far. Rabbi Shimon then says that from here on they used to argue before him from rain water, and gives his answer.",
+   "quote": "Thus far was the argument. Rabbi Shimon said: from here on in we used to argue before him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-questions-four-boxes": [
+  {
+   "find": "two-questions-four-boxes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:5-7",
+   "account": "Of body liquids it is asked if they cause uncleanness and if they cause susceptibility. Some do both, some neither; the blood of a sheretz does only the first, and nothing else is like it. Single sages move single items to other boxes.",
+   "quote": "it causes uncleanness but does not cause susceptibility to uncleanness, and there is nothing else like it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-it-run-back-up-the-stream": [
+  {
+   "find": "does-it-run-back-up-the-stream",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:9",
+   "account": "A flow poured from vessel to vessel is clean, except honey of ziphim bees and honey batter. Bet Shammai adds thick pottage of split beans, because it thickens up backwards.",
+   "quote": "also [the flow of] thick pottage of split beans, because it thickens up backwards.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "does-it-run-back-up-the-stream",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:10",
+   "account": "Hot into hot, cold into cold and hot into cold leave the poured water clean. Cold into hot makes it unclean. Rabbi Shimon says even hot into hot does, if the lower heat is stronger than the upper.",
+   "quote": "it becomes unclean if the strength of the heat of the lower [water] is greater than that of the upper [water].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-the-filling-not-the-full": [
+  {
+   "find": "which-came-first-decides-the-mix",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:3",
+   "account": "Rain falls into waste-water and the greater part decides. That is said when the waste-water came first. If the rain water was there first it is unclean whatever the quantity.",
+   "quote": "When the waste-water came first; but if the rain water came before [the waste-water], it is unclean whatever the quantity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "which-came-first-decides-the-mix",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:10",
+   "account": "Unclean liquid falls on wood and more rain falls on it: clean. If he took the wood out so that rain would fall on it, it is unclean even though the rain is more. If the wood had absorbed the liquid it is clean even if he took it out, but it may be lit only with clean hands. Rabbi Shimon says that if moist wood is lit and more liquid comes out than it had absorbed, the liquids are clean.",
+   "quote": "If he took [the wood out] so that rain would come down upon it, they are unclean even though [the rain water] exceeded in quantity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "their-deed-counts-their-word-does-not": [
+  {
+   "find": "for-some-only-the-act-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:8",
+   "account": "If a deaf-mute, an imbecile or a minor takes a beast down to the water, meaning its feet to be washed, that does not bring the water under the law. With them the act alone counts.",
+   "quote": "because with these the act alone counts, but not the intention.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "for-some-only-the-act-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:1",
+   "account": "If one of these carries produce to the roof expecting dew to fall on it, it does not come under the law, for the same reason.",
+   "quote": "although he expected that dew should come down upon it, it does not come under the law",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "from-which-act-does-it-become-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:11",
+   "account": "One weighs grapes in a balance. The wine in the scale is clean until it is poured into a vessel. It is likened to baskets of olives and grapes that drip.",
+   "quote": "One who weighs grapes with a balance, the wine in the scale is clean until it is poured into a vessel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wait-as-long-as-it-would-have-taken": [
+  {
+   "find": "wait-as-long-as-it-would-have-taken",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:5",
+   "account": "In a mixed city a bathhouse was working on Shabbat. If most are non-Jews one may bathe at once when it ends; if most are Israelites, or half, one waits until the water could be heated. Rabbi Judah says if it is small and a non-Jewish authority is there, one may bathe at once.",
+   "quote": "If the majority were Israelites, one must wait until the water can be heated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wait-as-long-as-it-would-have-taken",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:6",
+   "account": "Vegetables were sold there on Shabbat. With a non-Jewish majority one may buy at once afterwards; otherwise one waits until they could arrive from the nearest place. If there is a non-Jewish authority one may buy at once.",
+   "quote": "If the majority were Israelites, one must wait until [vegetables] can arrive from the nearest place",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "work-on-it-before-you-lift-it-out": [
+  {
+   "find": "work-on-it-before-you-lift-it-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:6",
+   "account": "Lupines in a basket in a mikveh may be taken out by hand and stay clean. If he lifts them out of the water, those touching the basket are unclean and the rest are clean. A niddah may rinse a radish in a cavern and leave it clean, but if she lifts it out, however little, it is unclean.",
+   "quote": "But if she lifted it, however little, out of the water, it becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-owner-and-a-rule-for-ties": [
+  {
+   "find": "nearest-source-and-the-midpoint",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:3",
+   "account": "A house has a clean and an unclean pool. The sweat near the unclean one is unclean, near the clean one clean. At equal distance it is unclean.",
+   "quote": "And what is at equal distance [from both pools] is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-the-larger-part-tie-set-first": [
+  {
+   "find": "follow-the-majority-tie-goes-strict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:3",
+   "account": "Iron smelted from clean and unclean, mixed urine in pots, and rain in waste-water all go by the greater part. Half and half is unclean.",
+   "quote": "If the greater part [came] from the clean iron, it is clean; But if there was half of each, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "follow-the-majority-tie-goes-strict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:4",
+   "account": "Rain falls on a roof being flattened or a garment being washed. The greater part decides, and half of each is unclean. Rabbi Judah says it is clean if the dripping increased.",
+   "quote": "Rabbi Judah says: if the dripping increased, [it is clean].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "follow-the-majority-tie-goes-strict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:7-8",
+   "account": "In a mixed city an abandoned child, or lost property, goes by the majority of the inhabitants. At half and half the child is held an Israelite, and the finder must proclaim the property.",
+   "quote": "If the majority were Israelites, he must proclaim it; If they were half and half, he must [also] proclaim it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "follow-the-majority-tie-goes-strict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:11",
+   "account": "Produce of two neighbouring years, from the second and third up to the seventh and the year after it, is found in unequal amounts: they follow the larger. At half and half the rule is stringent.",
+   "quote": "we follow the majority. If half and half, the rule is stringent.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the produce of the two years is mixed is implied, not said.",
+   "checked": "opened"
+  }
+ ],
+ "one-bad-one-in-town": [
+  {
+   "find": "one-honest-share-turns-certain-to-doubtful",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:10",
+   "account": "Israelites and non-Jews fill one granary. Rabbi Meir: a non-Jewish majority, or half, makes it certainly untithed; an Israelite majority makes it demai. The sages: even if all were non-Jews but one Israelite, it is demai. Produce found on the road is exempt if most gather it for home, liable if most gather it for market, and demai at half and half.",
+   "quote": "even if they were all non-Jews, and only one Israelite put his produce into the granary, [it must be considered] demai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trust-by-topic-not-by-person": [
+  {
+   "find": "believed-except-where-suspected",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:3",
+   "account": "All fish and brines are presumed unclean. An am ha-aretz who says they are clean is trusted, except about small fish, since those are usually stored with any am ha-aretz.",
+   "quote": "Concerning all these an am ha-aretz may be trusted when he declares them to be clean, except in the case of small fish",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "being-glad-of-it-is-not-consent": [
+  {
+   "find": "gladness-is-not-consent-until-he-acts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:6",
+   "account": "Rain falls on olives on a roof and the owner is glad: it counts. Rabbi Judah says one cannot help being glad; it counts only if he plugged the gutter or shook the water onto them.",
+   "quote": "one cannot help being glad of it. Rather, [it comes under the law] only if he plugged up the gutter or if he shook the water [onto the olives].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gladness-is-not-consent-until-he-acts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:7",
+   "account": "Donkey-drivers' sacks fall in a river and they are happy about it: it counts. Rabbi Judah says only if they turned the sacks over. So too with muddy feet, his own or his beast's, in a crossing: only if he stopped and rinsed them. With an unclean beast it always counts.",
+   "quote": "one cannot help being happy about it. Rather, [it comes under the law] only if they turned over [the sacks].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gladness-is-not-consent-until-he-acts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:5",
+   "account": "Rain falls on wheat being carried to the mill and he is glad: it counts. Rabbi Judah says only if he stopped on his way.",
+   "quote": "one cannot help being glad of it. Rather, [it comes under the law] only if he stopped [on his way].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "majority-of-which-crowd": [
+  {
+   "find": "count-the-right-crowd",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:7",
+   "account": "A foundling goes by the majority of the city. Rabbi Judah says one must consider the majority of those who abandon their children.",
+   "quote": "Rabbi Judah says: we must consider the majority of those who abandon their children.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "count-the-right-crowd",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:8-9",
+   "account": "Found bread goes by the majority of the bakers, and if of clean flour, of those who eat such bread. Rabbi Judah adds coarse bread, by those who eat it. Raw meat goes by the butchers, cooked meat by those who eat cooked meat.",
+   "quote": "If one found bread there we must consider who form the majority of the bakers.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "asking-whether-is-free-measuring-is-use": [
+  {
+   "find": "asking-whether-is-not-asking-how-much",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:5",
+   "account": "One puts a hand, foot or reed in a cistern to see if it has any water: it does not count. To find how much it has, it counts. Water splashed up by a stone thrown to see if there is any does not count either.",
+   "quote": "But if to ascertain how much water it had, it comes under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "asking-whether-is-not-asking-how-much",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:4",
+   "account": "One measures a cistern. Rabbi Tarfon says it counts for depth and for breadth. Rabbi Akiva says it counts for depth but not for breadth.",
+   "quote": "One who measures a cistern whether for its depth of for its breadth",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "default-trust-by-how-the-trade-handles-it": [
+  {
+   "find": "market-goods-presumed-by-how-they-are-handled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:2",
+   "account": "All bundles of vegetables in markets are unclean; Rabbi Judah says the fresh are clean. Rabbi Meir says they were declared unclean only because of liquid from the mouth. Flours of the market are unclean; crushed wheat and groats are unclean everywhere.",
+   "quote": "Why did they declare them unclean? Only because of liquid from the mouth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "market-goods-presumed-by-how-they-are-handled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:3",
+   "account": "Eggs are presumed clean except from sellers of liquids; if those also sell dry produce, clean. Fish and all brines are presumed unclean, though Rabbi Judah excepts pieces of aylatit, Egyptian fish that comes in a basket and Spanish tunny. Rabbi Eliezer ben Jacob says clean brine with any water fallen in it is held unclean.",
+   "quote": "All eggs are presumed to be clean except those of sellers of liquids. But if they sold with them dry produce, they are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trade-cases-until-the-real-difference-is-left": [
+  {
+   "find": "argue-by-case-till-the-difference-shows",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 1:4",
+   "account": "Someone shakes a bundle of vegetables and water drips from its upper side to its lower. Bet Shammai says it counts, Bet Hillel not. Bet Hillel asks about a single stalk; Bet Shammai says a stalk is one and a bundle many. Bet Hillel answers with one sack full of produce put beside a river, and grants that of two sacks, one on the other, the lower counts. Rabbi Yose says even the lower sack does not.",
+   "quote": "Bet Shammai said to them: a stalk is only one, but a bundle has many stalks.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "argue-by-case-till-the-difference-shows",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:8",
+   "account": "Rabbi Akiva argues that if a woman's milk, meant for infants, counts even when its flow is not wanted, cattle's milk should all the more. They answer from wound blood, he from milking for healing, they from olive baskets, he that olives start solid, and his students with rain, which he says is mostly not meant for people. The text gives no ruling here beyond the opening rule he disputes.",
+   "quote": "let baskets of olives and grapes prove it; for liquids flowing from them are unclean only when [the flow is] desired",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "the-case-both-sides-grant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:5",
+   "account": "A tub stands under a leak. On moving it to pour out the water, and on placing it to catch the leak, Bet Shammai says the water counts and Bet Hillel says not. The text then says again: if one moved the tub to pour out the water, both agree that it counts.",
+   "quote": "If one moved the tub in order to pour out the water, both agree that it comes under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The agreed case has the same words as the first disputed one. Reading it as a tub first set to catch the leak and then moved is an inference from the order.",
+   "checked": "opened"
+  },
+  {
+   "find": "work-on-it-before-you-lift-it-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:4",
+   "account": "A leak from a roof falls into a jar. Bet Shammai says break it, Bet Hillel says it may be emptied. Both agree one may put in a hand and take produce from it, and the produce is not susceptible.",
+   "quote": "But they agree that one may put out his hand and take produce from it and they are insusceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "standing-cover-names-the-fault-it-covers": [
+  {
+   "find": "the-bath-clears-only-its-own-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:8",
+   "account": "A pot full of water stands in a mikveh. If one unclean by a father of impurity puts his hand in, it becomes unclean; if he is unclean only by a touch of defilement, it stays clean. Any other liquid in the pot becomes unclean, for water cannot purify other liquids.",
+   "quote": "But any of the other liquids [contained in the pot] becomes unclean, for water cannot purify the other liquids.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the lesser taint is undone as it comes is a reader's inference; the text only says the pot remains clean.",
+   "checked": "opened"
+  }
+ ],
+ "clear-when-more-has-left-than-went-in": [
+  {
+   "find": "clean-when-more-came-out-than-went-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:10",
+   "account": "Of wood that had absorbed unclean liquids, Rabbi Shimon says: if the wood was moist and he then lit it, and the liquids that came out were more than those it had absorbed, they become clean. The view before his asks that such wood be lit only with clean hands.",
+   "quote": "the liquids that came out of it exceeded in quantity the liquids which it had absorbed, they become clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "later-neutral-pass-replaces-the-first": [
+  {
+   "find": "a-second-crossing-replaces-the-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:1",
+   "account": "One immersed in a river and then crossed another: the second water purifies the first. So too if a companion pushed him in during exercise, or his beast did. If he did it in playfulness, it comes under the law.",
+   "quote": "One who immersed himself in a river and then there was in front of him another river and he crossed it, the second [water] purifies the first [water].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "came-from-it-or-only-inside-it": [
+  {
+   "find": "what-it-gives-off-is-as-its-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:2",
+   "account": "The sweat of an unclean bath is unclean, and that of a clean bath comes under the law of water put. If a pool makes a whole house sweat and the pool is unclean, all the sweat it caused is unclean.",
+   "quote": "the sweat of all the house which was caused by the pool is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-binds-the-parts-carries-it-through": [
+  {
+   "find": "does-it-run-back-up-the-stream",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:11",
+   "account": "A woman with clean hands stirs an unclean pot and her hands sweat: they become unclean. With unclean hands over a clean pot, the pot does. Rabbi Yose says only if her hands dripped.",
+   "quote": "If a woman whose hands were clean stirred an unclean pot and her hands perspired, they become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "contact-counts-only-if-wanted": [
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 1:1",
+   "account": "A liquid desired at the beginning though not at the end, or at the end though not at the beginning, makes food open to uncleanness. Unclean liquids act whether wanted or not.",
+   "quote": "Any liquid which was desired at the beginning though it was not desired at the end, or which was desired at the end though it was not desired at the beginning",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 1:3",
+   "account": "A shaken tree or branch falls on another and wets plants still in the ground: Bet Shammai says it counts, Bet Hillel not. Rabbi Joshua, in the name of Abba Yose Holikofri, would be surprised if any liquid counts by the Torah unless one put it on with intention, from the verse's word put.",
+   "quote": "Be surprised if there is any liquid that according to the Torah causes susceptibility to uncleanness except one put it on with intention",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:2",
+   "account": "Water splashed out by a swimmer does not count. If he meant to splash his friend, it does. Of one who makes a bird in the water, neither what splashes out nor what stays counts.",
+   "quote": "But if it was his intention to splash his friend, this comes under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:3",
+   "account": "A leak fell on produce and the owner mixed it up so that it might dry. Rabbi Shimon says the water counts; the sages say it does not.",
+   "quote": "Produce onto which a leak [from a roof] fell and he mixed it up in order that it might become dry [quickly]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 1:6",
+   "account": "Fruit hidden in water from thieves, or put in a river to float along, is not made susceptible. The men of Jerusalem once hid fig cakes in water from robbers, and the sages declared them not susceptible.",
+   "quote": "Once it happened that the men of Jerusalem hid their fig cakes in water from the robbers, and the sages declared that they were not susceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:3",
+   "account": "A dish leaned against a wall so that rain rinses it brings the water under the law. If it was leaned there so that the wall is not damaged, it does not.",
+   "quote": "But if in order that the wall might not be damaged, it does not come under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:7",
+   "account": "One with unclean hands takes produce out of a water channel: his hands become clean and the produce stays clean. If he meant his hands to be rinsed, they become clean but the produce comes under the law.",
+   "quote": "If produce fell into a channel of water, and one whose hands were unclean put out his hands and took it, his hands become clean and the produce [also] remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-only-if-someone-wanted-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 6:1-2",
+   "account": "Produce carried to the roof because of maggots is wetted by dew: it does not count. If he meant it to be, it does. Vegetables, fig cakes or garlic taken up to keep fresh do not count either.",
+   "quote": "One who carries his produce up to the roof because of maggots, and dew came down upon it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-stayed-behind-was-not-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:6",
+   "account": "One beats a hide. Outside the water it counts, in the water not. Rabbi Yose says even in the water, since he meant the water to come off along with the filth.",
+   "quote": "because his intention was that the water should come off together with the filth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "residue-is-a-miss-not-an-output": [
+  {
+   "find": "what-stayed-behind-was-not-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 1:2",
+   "account": "One shakes a tree to bring liquid down. Bet Shammai says what falls and what stays both count. Bet Hillel says what falls counts and what stays does not, because he meant it to drop from all the tree. If he shook it for food or for something unclean, the water does not count.",
+   "quote": "because his intention was that [the liquids] should drop down from all the tree.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-stayed-behind-was-not-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 1:5",
+   "account": "One rubs a leek or presses his hair or garment. Rabbi Yose says the liquid that came out counts and what stayed does not, because he meant it to come out of all of it.",
+   "quote": "because his intention was that the liquid should come out of all of it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "aimed-for-needed-and-incidental": [
+  {
+   "find": "by-product-counts-if-unavoidable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:1",
+   "account": "One bends to drink: water on his mouth or moustache counts, on nose, head or beard not. When he draws with a jar, water on its outside and on the rope it needs counts. Rabbi Shimon ben Eleazar sets the needed rope at a handbreadth.",
+   "quote": "How much rope is needed for its use? Rabbi Shimon ben Eleazar says: a handbreadth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-product-counts-if-unavoidable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:5",
+   "account": "One washes in a cavern: water on his hands counts, on his feet not. Rabbi Elazar says if he could not go down without soiling his feet, what is on his feet counts too.",
+   "quote": "if it was not possible for him to go down into the cavern without soiling his feet, what came up on his feet also comes under the law",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-product-counts-if-unavoidable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:8",
+   "account": "A beast is taken down to drink: water on its mouth counts, on its feet not, unless he meant them to be washed. At the time of sore feet or threshing it always counts.",
+   "quote": "At the time of footsoreness or of threshing it always causes susceptibility to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-in-between-so-it-is-new": [
+  {
+   "find": "dry-off-and-the-link-is-cut",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 2:1",
+   "account": "Sweat does not make food susceptible, even of a man who drank unclean water. If he entered drawn water and sweated, it does. If he dried himself and then sweated, it does not.",
+   "quote": "If he dried himself and then perspired, his perspiration does not cause susceptibility to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "dry-off-and-the-link-is-cut",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:9",
+   "account": "Water drawn through a pump-beam makes things susceptible for three days. Rabbi Akiva says if dried it stops at once, and if not dried it goes on even for thirty days.",
+   "quote": "if it was dried, it at once does not cause susceptibility to uncleanness; but if it was not dried, it causes susceptibility even for thirty days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "near-it-or-took-it-in": [
+  {
+   "find": "by-which-path-did-it-get-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:4",
+   "account": "A floor is sprinkled and wheat laid there grows moist. If the moisture is from the water it counts; if from the stones it does not. Wheat in a tub where a garment was washed goes the same way: from the water it counts, of itself it does not.",
+   "quote": "But if [the moisture came] from the stones [on the floor], it does not come under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-which-path-did-it-get-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:1",
+   "account": "A sack stands by a river and the produce in it takes up water. All that absorbed counts. Rabbi Judah says only what faced the water does.",
+   "quote": "all [the produce] which faced the water comes under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-which-path-did-it-get-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:3",
+   "account": "Hot bread is laid on the mouth of a wine jar. Rabbi Meir calls it susceptible, Rabbi Judah not. Rabbi Yose splits it: wheat bread no, barley bread yes, because barley absorbs.",
+   "quote": "Rabbi Yose declares it insusceptible in the case of wheat bread and susceptible in the case of barley bread, because barley absorbs [liquids].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-method-voids-all-it-ever-made": [
+  {
+   "find": "a-bad-habit-voids-all-past-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:4",
+   "account": "The men of Mahoz used to moisten their produce with sand. The sages told them that if they had always done so, they had never prepared their food in purity.",
+   "quote": "if you have always acted in this manner, you have never prepared your food in purity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "need-not-foresee-every-later-use": [
+  {
+   "find": "no-duty-to-foresee-every-later-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 3:5",
+   "account": "One who sprinkles his threshing-floor with water need not be concerned lest wheat be put there and become moist.",
+   "quote": "If one sprinkled his threshing-floor with water, he need not be concerned lest wheat be put there and it become moist.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "inert-until-someone-moves-it": [
+  {
+   "find": "left-alone-it-is-nothing-shaken-it-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:7",
+   "account": "Water that comes up into a ship, its bilge, its oars, or into nets does not count. If he shook the nets out, it does.",
+   "quote": "The water that comes up into a ship or into the bilge or on the oars does not come under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "left-alone-it-is-nothing-shaken-it-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 4:2",
+   "account": "Rain falling on a person does not count, even if he is unclean with a father of impurity. If he shook it off, it does.",
+   "quote": "If rain came down upon a person, even if he was unclean with a father of impurity, it does not come under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "left-alone-it-is-nothing-shaken-it-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Makhshirin 5:8",
+   "account": "Water on the covers of tables or the matting of bricks does not count. If they were shaken, it does.",
+   "quote": "[Water on] the covering of tables or on the matting of bricks does not come under the law of",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Makhshirin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

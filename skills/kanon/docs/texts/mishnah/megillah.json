@@ -1,0 +1,479 @@
+{
+ "cite-and-state-the-difference": [
+  {
+   "find": "no-difference-except",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:5",
+   "account": "Again Yom Tov and Shabbat differ only by food. Shabbat and Yom Kippur differ only in that a human court punishes willful breach of the one, and karet that of the other.",
+   "quote": "the deliberate violation of the one is punished by a human court and the deliberate violation of the other by karet",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-one-case-he-cannot-bear": [
+  {
+   "find": "if-so-objection",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:1",
+   "account": "Rabbi Judah says a community may not sell its holy thing to an individual, because this lowers its sanctity. They say to him that if so, a larger town should not be allowed to sell to a smaller one. The passage ends there.",
+   "quote": "They said to him: if so, it should not be allowed to sell from a larger town to a smaller one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "case-list-then-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:10",
+   "account": "Between a great and a small altar the only difference is the pesach offering. Then a principle: what can be a vow or freewill offering may go on a small altar, and what cannot may not.",
+   "quote": "This is the general principle: any animal which can be brought as a vow-offering or a freewill offering may be brought on a [small] altar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-opens-and-last-closes-for-all": [
+  {
+   "find": "first-and-last-carry-the-frame",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:1",
+   "account": "Several read from the Torah in turn. The one who begins and the one who ends say the blessing, before it and after it.",
+   "quote": "The one who begins the Torah reading and the one who concludes the Torah reading blesses before it and after it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "window-with-an-end-and-a-best-hour": [
+  {
+   "find": "the-whole-day-is-open",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:5-6",
+   "account": "A long list of day acts, from reading the Megillah to purifying the metzora, is valid all day. Reaping the Omer and burning the fat are valid all night. A principle closes it: day matters all day, night matters all night.",
+   "quote": "any matter whose commandment is during the day, is valid all day and any matter whose commandment is at night is valid all night",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "blocked-date-has-its-direction-set": [
+  {
+   "find": "earlier-or-later-by-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:3",
+   "account": "The Megillah readings are moved up and not postponed. The wood for the priests, the fast of Av, the hagigah and the assembly of the people are postponed and not moved up.",
+   "quote": "they postpone [until after Shabbat] and they do not move them up",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "duty-moved-to-the-day-people-meet-anyway": [
+  {
+   "find": "moved-to-the-day-they-meet",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:1-2",
+   "account": "The Megillah is read on the eleventh to the fifteenth of Adar, never earlier or later. Cities walled since Joshua's time read on the fifteenth, villages and large towns on the fourteenth, but villages move it up to the day of gathering. The text works through each day of the week.",
+   "quote": "Except that villages move the reading up to the day of gathering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "moved-to-the-day-they-meet",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:3",
+   "account": "Rabbi Judah says this holds only where people gather on Mondays and Thursdays. Elsewhere it is read only on its proper day.",
+   "quote": "in places where people do not gather on Mondays and Thursdays, the Megillah is read only on its proper day",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-day-has-its-own-short-text": [
+  {
+   "find": "each-day-its-own-text",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:5-6",
+   "account": "Passages are named for Pesah, Shavuot, Rosh Hashanah, Yom Kippur and Sukkot, then for Hanukkah, Purim, the new month, ma’amadot and fasts. A verse closes the list: it is their duty that each be read in its time.",
+   "quote": "it is their mitzvah that each should be read in its appropriate time",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "order-must-hold-breaks-do-not-matter": [
+  {
+   "find": "order-binds-gaps-do-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:1",
+   "account": "One who reads the Megillah out of order has not done his duty. Nor has one who reads it by heart.",
+   "quote": "If one reads the Megillah out of order, he has not fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "order-binds-gaps-do-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:2",
+   "account": "If he reads it with breaks, or naps in between, he has done his duty.",
+   "quote": "If one reads it with breaks, or naps [in between readings], he has fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "main-series-keeps-its-place": [
+  {
+   "find": "break-off-and-come-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:4",
+   "account": "Around Adar four special portions are read on set Shabbats, with a break in one week. On the fifth the regular order is resumed. The order is broken for the new month, Hanukkah, Purim, fasts, ma'amadot and Yom Kippur.",
+   "quote": "On the fifth the regular order is resumed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "break-off-and-come-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:6",
+   "account": "On Monday, Thursday and Shabbat afternoon they read by the regular order. This does not count as part of the reading for the coming Shabbat.",
+   "quote": "they read according to the regular order and this does not count as part of the reading",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "act-moved-without-the-rules-of-its-day": [
+  {
+   "find": "main-act-moves-the-rest-stays",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:3",
+   "account": "The readings of the Megillah may be moved up and not postponed. Although they are moved up, it is permitted to mourn, to fast and to give gifts to the poor. That this speaks of the earlier days is in the translator’s brackets.",
+   "quote": "Although they said that they should be moved up but not postponed, it is permissible to mourn, to fast, and to distribute gifts to the poor",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That mourning and fasting are barred on the true day is not said here; it is implied by the permission.",
+   "checked": "opened"
+  }
+ ],
+ "crew-is-a-base-plus-named-extras": [
+  {
+   "find": "readers-by-the-rank-of-the-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:1-2",
+   "account": "Three read on Monday, Thursday and Shabbat afternoon, four on the new month and the middle days, with none added or taken away. A festival has five, Yom Kippur six, Shabbat seven, where they may add but not take away.",
+   "quote": "On a festival five. On Yom Hakippurim six. On Shabbat seven",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bad-news-is-not-shared-out": [
+  {
+   "find": "the-hard-part-is-not-broken",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:6",
+   "account": "On fast days they read the blessings and curses. They do not interrupt while reading the curses; one reads them all.",
+   "quote": "They do not interrupt while reading the curses, but rather one reads them all.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-closing-part-tied-to-the-leading": [
+  {
+   "find": "who-does-the-small-part-gets-the-leading",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:5",
+   "account": "The one who ends with the haftarah also leads the Shema, passes before the ark and lifts up his hands. If he is a child, his father or his teacher passes before the ark in his place.",
+   "quote": "If he is a child, his father or his teacher passes before the ark in his place.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "roles-listed-per-kind-of-person": [
+  {
+   "find": "which-roles-for-whom",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:6",
+   "account": "A child may read and translate but not pass before the ark or lift his hands. A person in rags may lead the Shema and translate but not read, lead or bless. A blind man may lead the Shema and translate; Rabbi Judah bars one who has never seen light.",
+   "quote": "A child may read in the Torah and translate, but he may not pass before the ark or lift up his hands.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "i-owe-one-or-this-one-is-it": [
+  {
+   "find": "who-bears-the-loss",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:6",
+   "account": "Between vowed offerings and freewill offerings there is only one difference. He is responsible for the vowed one and not for the freewill one. The text does not say for what case.",
+   "quote": "he is responsible for vowed offering but not responsible for freewill-offerings",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That it means replacing an animal that is lost or dies is from memory, not checked.",
+   "checked": "opened"
+  }
+ ],
+ "where-he-will-be-decides-his-rule": [
+  {
+   "find": "whose-rule-for-the-traveller",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:3",
+   "account": "A townsman goes to a walled city, or the other way round. If he will return to his own place he reads by its rule. If not, he reads with them.",
+   "quote": "if he is to return to his own place he reads according to the rule of his own place, and if not reads with them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "proceeds-go-only-upward": [
+  {
+   "find": "trade-up-never-down",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:1",
+   "account": "Townspeople who sell the square may buy a synagogue; from that an ark, then covers, then scrolls, then a Torah. If they sell a Torah they may not buy scrolls, and so on down. The same goes for money left over.",
+   "quote": "The same applies to any money left over.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sold-with-strings-or-without": [
+  {
+   "find": "sold-with-what-bars",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:2",
+   "account": "Rabbi Meir says a synagogue is sold only on the term that it can be bought back when they want. The sages say it may be sold for ever, except as a bathhouse, tannery, ritual bath or urinal. Rabbi Judah says it is sold as a courtyard, and the buyer does what he likes.",
+   "quote": "they may sell it in perpetuity, except for four purposes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "local-custom-fills-the-gap": [
+  {
+   "find": "local-custom-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:1",
+   "account": "At the Megillah reading, where it is the custom to say a blessing they say it, and where it is not they do not.",
+   "quote": "In places where it is the custom to say a blessing, they say the blessing, and where it is not the custom they do not say the blessing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-piece-at-a-time-to-the-next-in-line": [
+  {
+   "find": "small-pieces-to-the-translator",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:4",
+   "account": "A Torah reader reads no fewer than three verses, and gives the translator only one at a time. In a prophet he may give three, unless each is its own paragraph. One may skip in a prophet and not in the Torah, and only so far that the translator will not have stopped.",
+   "quote": "[Only] so far that the translator will not have stopped",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ruin-keeps-its-protections": [
+  {
+   "find": "ruin-keeps-its-rank",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 3:3",
+   "account": "Rabbi Judah says that in a synagogue fallen to ruin they may not eulogize, twist ropes, spread nets, dry produce on the roof or take a short cut. Its holiness remains even when desolate. If grass comes up it is not plucked, for sadness' sake.",
+   "quote": "If grass comes up in it, it should not be plucked",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "read-aloud-but-not-explained": [
+  {
+   "find": "read-but-not-explained",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:10",
+   "account": "Reuven's deed is read and not translated. Tamar's story is both. The first part of the golden calf is both, the second only read. The priests' blessing and the stories of David and Amnon are neither. The chariot is not used as a haftarah, though Rabbi Judah permits it.",
+   "quote": "The first part of the incident of the golden calf is both read and translated, but the second is read but not translated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-tied-to-a-past-date": [
+  {
+   "find": "class-fixed-by-a-past-date",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:1",
+   "account": "The Megillah is read on different days by kind of place. Cities walled since the days of Joshua ben Nun read on the fifteenth. Villages and large towns read on the fourteenth, and villages may move it up to the day of gathering.",
+   "quote": "Cities which have been walled since the days of Joshua ben Nun read on the fifteenth",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "right-words-in-the-wrong-form": [
+  {
+   "find": "right-words-wrong-medium",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:2",
+   "account": "If the Megillah was written with arsenic, red chalk, gum or sulfate of copper, or on paper or scratch paper, the reader has not done his duty. It must be in Assyrian script, on parchment and in ink.",
+   "quote": "he has not fulfilled his obligation, unless it is written in Assyrian on parchment and in ink",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "ought-but-still-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:4",
+   "account": "The Megillah is not read, and circumcision, immersion and sprinkling are not done, until the sun has risen. If any is done after dawn, it is valid.",
+   "quote": "But if any of these things is done after dawn, it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "read-it-in-their-tongue": [
+  {
+   "find": "read-it-in-their-tongue",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:1",
+   "account": "Reading it in translation or in another language does not fulfil the duty. They may read it so to those who do not understand Hebrew. If such a one hears it in Hebrew he has fulfilled it.",
+   "quote": "But they may read it to those who do not understand Hebrew in a language other than Hebrew.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-much-is-enough": [
+  {
+   "find": "how-much-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:3",
+   "account": "From where must one read? Rabbi Meir says all of it. Rabbi Judah says from 'There was a Jew', and Rabbi Yose from 'After these things'. No ruling is given.",
+   "quote": "Rabbi Meir says: all of it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-not-draw-their-eyes": [
+  {
+   "find": "do-not-draw-their-eyes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:7",
+   "account": "A priest whose hands are deformed does not lift them for the blessing. Rabbi Judah says the same of hands stained with woad or madder, because the people look at him.",
+   "quote": "because [this makes] the congregation look at him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-phrases-stop-him-on-the-spot": [
+  {
+   "find": "stopped-in-the-middle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:9",
+   "account": "If one says 'Your mercy reach the nest of a bird', 'Your name be mentioned for the good', or 'We give thanks' twice, they silence him. One who uses euphemisms in the forbidden marriages is silenced. One who turns the Moloch verse into another meaning is silenced with a rebuke.",
+   "quote": "“We give thanks, we give thanks,” they silence him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grades-of-wrong-form": [
+  {
+   "find": "grades-of-wrong-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:8",
+   "account": "Round tefillin are dangerous and have no religious value. To put them on the forehead or the palm is the way of heresy. To overlay them with gold or wear the one for the hand on the sleeve is the manner of the outsiders.",
+   "quote": "One who makes his tefillin [for the head] round, it is dangerous and has no religious value.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-only-if-he-meant-it": [
+  {
+   "find": "same-act-counts-by-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 2:2",
+   "account": "A man copies, explains or corrects a scroll of Esther. If he directed his heart, this counts as the reading; if not, it does not.",
+   "quote": "If he was copying it, explaining it or correcting [a scroll of Esther], if he directed his heart, he has fulfilled his obligation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "refusal-to-do-it-one-way-is-the-sign": [
+  {
+   "find": "the-refusal-is-the-evidence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:8",
+   "account": "If one says he will not pass before the ark in colored clothes, he may not pass before it even in white. If he says not in shoes, he may not even barefoot. The verse goes on to forms of tefillin that are the way of heresy or of the outsiders.",
+   "quote": "even in white clothes he may not pass before it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sized-by-who-is-free": [
+  {
+   "find": "ten-idle-men-make-a-town",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:3",
+   "account": "A large town is one that has ten idle men. One with fewer counts as a village.",
+   "quote": "One which has in it ten idle men.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-required-even-if-they-know-nothing": [
+  {
+   "find": "not-without-ten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 4:3",
+   "account": "The Shema is not said responsively, nor the priests' blessing given, nor the Torah read in public, nor mourners' and bridegrooms' blessings said, except with ten. For redeeming holy land nine and a priest are enough.",
+   "quote": "Except in the presence of ten.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "valid-then-and-done-again-in-the-new-frame": [
+  {
+   "find": "read-again-when-the-year-grows",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:4",
+   "account": "They read the Megillah in the first Adar, and then a month was added to the year. It is read again in the second Adar.",
+   "quote": "it is read again in the second Adar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "opened-and-shut-with-the-centre-then-shut-for-good": [
+  {
+   "find": "a-choice-with-no-way-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Megillah 1:11",
+   "account": "Shiloh and Jerusalem are compared by their one difference, in where the lesser offerings may be eaten. The text then adds another: after the sanctification of Shiloh there is permission, and after that of Jerusalem there is none. That it is permission for altars is in the translator’s brackets.",
+   "quote": "but after the sanctification of Jerusalem there is no such permission",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Megillah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That scattered altars were barred while each center stood, and allowed between them, is from memory, not checked.",
+   "checked": "opened"
+  }
+ ]
+}

@@ -4,9 +4,9 @@
 import { afterAll, expect, spyOn, test } from 'bun:test';
 import { list, object, parse, string } from 'verax';
 import type { Io } from './clone';
-import { cut, keyOf, link, patched, patchesOf, twinsOf } from './cut';
+import { cut, keyOf, link, meets, patched, patchesOf, twinsOf } from './cut';
 import { run } from './run';
-import { viewOf } from './view';
+import { readAll, viewOf } from './view';
 
 const fs = process.getBuiltinModule('node:fs');
 const ENTRY = `${import.meta.dir}/gigawalk.ts`;
@@ -197,7 +197,8 @@ test('every tracked file is cut into parts that own each character once, and an 
       return { bytes: isFile ? await at.bytes() : new Uint8Array(), file, mode };
     }),
   );
-  const view = viewOf('.', tracked, {});
+  // read and not linked: linking takes each plain word of megabytes of data for a use of the code that declares it
+  const view = readAll(tracked);
   expect(view.texts.size + view.skipped.length).toBe(tracked.length);
   for (const [file, text] of view.texts) {
     const parts = cut(file, text);
@@ -273,6 +274,23 @@ test('parts are linked by the names they declare, their own file first, and like
     'a.ts b.ts',
     'a.ts c.ts',
     'b.ts c.ts',
+  ]);
+});
+test('a data file uses what it names as code does, never by a plain word of its prose', () => {
+  const parts = [
+    ...cut('a.ts', twin('take')),
+    ...cut('b.ts', twin('takeAll')),
+    ...cut('c.json', '{ "take": "They take it.",\n  "run": "takeAll" }\n'),
+    // a script with no extension is code past its first part too
+    ...cut('d', `#!/bin/sh\n${'echo\n'.repeat(LARGE)}\ntake\n`),
+  ];
+  const links = link(parts);
+  expect(links.get('c.json#(whole)')?.uses.map(({ id }) => id)).toEqual(['b.ts#takeAll']);
+  const users = links.get('a.ts#take')?.usedBy ?? [];
+  expect(users.map(({ file }) => file)).toEqual(['d']);
+  const all = parts.find(({ id }) => id === 'b.ts#takeAll');
+  expect(all && meets(all, links.get(all.id)).map(({ text }) => text)).toEqual([
+    '  "run": "takeAll" }',
   ]);
 });
 /**

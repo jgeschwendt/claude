@@ -223,17 +223,6 @@
    "checked": "opened"
   }
  ],
- "report-not-rounded-off-with-hope": [
-  {
-   "find": "complaint-left-open-at-the-end",
-   "work": "Joel",
-   "place": "Joel 1:15-20",
-   "account": "Food is cut off, seeds rot and barns are broken down. The animals groan because they have no pasture. The speaker cries to Yahweh, and even the animals of the field pant to him, for the brooks have dried up.",
-   "quote": "Yahweh, I cry to you, for the fire has devoured the pastures of the wilderness",
-   "source": "https://ebible.org/eng-web/JOL01.htm",
-   "checked": "opened"
-  }
- ],
  "alarm-and-assembly-on-one-horn": [
   {
    "find": "same-horn-for-alarm-and-assembly",
@@ -254,6 +243,17 @@
    "quote": "One doesn’t jostle another. They each march in their own path. They burst through the defenses and don’t break ranks.",
    "source": "https://ebible.org/eng-web/JOL02.htm",
    "scholar": "Whether locusts or soldiers are meant is disputed (from memory, not checked). 2:11 says Yahweh thunders before his army, so there is a command over the whole.",
+   "checked": "opened"
+  }
+ ],
+ "complaint-kept-with-no-comfort-added": [
+  {
+   "find": "complaint-left-open-at-the-end",
+   "work": "Joel",
+   "place": "Joel 1:15-20",
+   "account": "Food is cut off, seeds rot and barns are broken down. The animals groan because they have no pasture. The speaker cries to Yahweh, and even the animals of the field pant to him, for the brooks have dried up.",
+   "quote": "Yahweh, I cry to you, for the fire has devoured the pastures of the wilderness",
+   "source": "https://ebible.org/eng-web/JOL01.htm",
    "checked": "opened"
   }
  ],

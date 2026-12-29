@@ -1,0 +1,960 @@
+{
+ "the-corrected-newspaper": [
+  {
+   "find": "first-they-said-then-they-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:6",
+   "account": "Earlier they said a woman in her days of clean blood may pour water for washing the pesah. They changed their minds: toward consecrated food she is like one who touched a person with corpse uncleanness, says Bet Hillel. Bet Shammai says she is like that person himself.",
+   "quote": "In earlier times they used to say: a woman who is dwelling in clean blood may pour out water for [washing] the pesah sacrifice. They changed their minds",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "back-to-the-last-good-check": [
+  {
+   "find": "back-to-the-last-good-check",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:1",
+   "account": "A woman with no fixed cycle finds blood, and what she touched before may be impure. Three rules compete for how far back that reaches. Shammai: only from the moment of finding. Hillel: back to the last time she checked and was clean. The sages: back to the last check or twenty-four hours, whichever is shorter. A woman with a fixed cycle who finds it on time counts only from then.",
+   "take": "Record the time of every passing check, because it sets the size of the clean-up. When a check fails, invalidate all output since the last pass; if that cost is too high, check more often instead of arguing about the window.",
+   "quote": "A twenty-four-hour period reduces the time from examination to examination.",
+   "source": "https://www.sefaria.org/Mishnah_Niddah.1.1",
+   "checked": "opened",
+   "also": [
+    "Mikvaot 2:2, a pool measured and found short spoils retroactively everything cleaned in it"
+   ]
+  },
+  {
+   "find": "how-far-back-a-found-fault-reaches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 7:2",
+   "account": "A dead creeping thing found in an alley makes things unclean back to the time someone can say he examined the alley and it was not there, or to the last sweeping. A stain on a garment reaches back to the last examination or the last washing. This holds whether it is wet or dry. Rabbi Shimon says a dry one reaches back so, but a wet one only to a time when it could still have been wet.",
+   "quote": "or to such time as it was last swept. So also a bloodstain found on a garment causes uncleanness retrospectively",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-it-in-figures-then-name-it": [
+  {
+   "find": "a-figure-with-its-key",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:5",
+   "account": "The text says that the sages spoke of a woman through a metaphor: a chamber, a vestibule and an upper chamber. It then rules in these terms. The blood of the chamber is unclean. Blood found in the vestibule, if in doubt, is deemed unclean, because it is presumed to have come from the source. What the rooms stand for is not explained here.",
+   "quote": "The sages spoke of a woman through a metaphor: A chamber, a vestibule and an upper chamber.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-figure-with-its-key",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:7",
+   "account": "The sages spoke of a woman's growth in a parable of an unripe fig, an early ripening fig and a ripe fig. The text then takes each up. The first is the child, the second the girl in her youth: in both ages her father has what she finds, her handiwork and the right to annul her vows. The third is when she comes of age: he has no longer any right over her.",
+   "quote": "\"An unripe fig\": while she is yet a child; \"A fig in its early ripening stage\": when she is in her youth (naarut).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-figure-with-its-key",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 6:11",
+   "account": "A boy can become a wayward and rebellious son until his beard forms a circle. The text says that this means the lower one and not the upper, and that the sages used a euphemism.",
+   "quote": "This refers to the lower, and not to the upper one, but the sages spoke using a euphemism.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "waiver-written-as-a-list": [
+  {
+   "find": "exempt-class-with-an-exit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:3-5",
+   "account": "Rabbi Eliezer names four women for whom the time of finding suffices: virgin, pregnant, nursing, old. Rabbi Joshua has heard it only of the virgin but grants the ruling. Each is then defined: the old woman by three periods passed near her old age, the nursing woman until she weans. If she gives the child to a nurse, weans it or it dies, Rabbi Meir says the twenty-four hours apply; the sages say the time of finding suffices.",
+   "quote": "\"A nursing woman\"? Until she has weaned her child.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "exempt-class-with-an-exit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:6",
+   "account": "The relief is said only of the first observation. After a second, she defiles back over twenty-four hours. If the first was by accident, the relief covers the later observation as well.",
+   "quote": "[This refers to] the first observation, but after a second observation she defiles retroactively for a period of twenty-four hours.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "short-rule-then-how-so": [
+  {
+   "find": "state-the-rule-then-ask-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:4",
+   "account": "After the list of four women, each term is taken up in turn as a question and defined: who is a virgin here, who is pregnant, who is nursing.",
+   "quote": "Who is regarded as \"virgin\"? Any woman who has never yet observed a blood flow, even if she is married.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-a-are-b-now-ask-it-backwards": [
+  {
+   "find": "one-way-implications",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 6:4",
+   "account": "Anyone fit to try capital cases is fit to try monetary ones, but not the reverse. Anyone fit to judge is fit to be a witness, but some may witness and not judge.",
+   "quote": "Anyone who is eligible to act as judge is eligible to serve as a witness. But there may be one who is eligible to act as witness and not as judge.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "must-it-look-like-one-to-count-as-one": [
+  {
+   "find": "it-must-have-our-shape-to-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:2",
+   "account": "A woman miscarries something in the shape of a beast, a wild animal or a bird. Rabbi Meir says she sits the days for a male or a female by its sex, and for both if that is unknown. The sages say that what has not the shape of a human being cannot be regarded as a human child.",
+   "quote": "anything that has not the shape of a human being cannot be regarded as a human child.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-that-binds-is-given-last": [
+  {
+   "find": "set-apart-bring-near-name-last",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:7",
+   "account": "A woman in her days of clean blood may set aside her hallah, bring it near the dough and call it by its name. Both houses agree on this.",
+   "quote": "And she may set aside her hallah, bring it near to the dough and call it by its name.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "used-early-while-it-could-still-be-undone": [
+  {
+   "find": "acted-before-the-outcome-was-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:8",
+   "account": "A woman sees blood on the eleventh day, immerses that evening and has relations. Bet Shammai says they defile couch and seat and owe a sacrifice; Bet Hillel exempts them from the sacrifice. If she immersed the next day and saw blood after relations, Bet Shammai says they defile but owe no sacrifice; Bet Hillel calls such a person a glutton. For blood seen during the eleven days they agree: relations that same evening defile and owe a sacrifice; after immersion the next day the act is improper and its effects are in suspense.",
+   "quote": "such an act is improper conduct, but the uncleanness of their contact and their liability to a sacrifice on account of their intercourse are in suspense.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "others-check-for-one-who-cannot": [
+  {
+   "find": "others-check-for-one-who-cannot",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:1",
+   "account": "If a woman is deaf, not of sound senses, blind or insane, and women of sound senses are available, they attend to her. They may then eat terumah.",
+   "quote": "if other women of sound senses are available they attend to her, and they may eat terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "merit-for-one-and-fault-for-another": [
+  {
+   "find": "same-check-praised-here-barred-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:1",
+   "account": "Every hand that examines often is praiseworthy in women; in men, the text says, it ought to be cut off. It gives no reason in this line.",
+   "quote": "Every hand that makes frequent examination: In the case of women is praiseworthy, But in the case of men it ought to be cut off.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "outside-until-they-leave-or-inside-until-they-leave": [
+  {
+   "find": "which-way-the-group-default-falls",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:2",
+   "account": "Daughters of Sadducees are as Samaritan women so long as they walk in their fathers' paths, and as Israelites if they leave them. Rabbi Yose says they are always as Israelites unless they leave the paths of Israel for their fathers'.",
+   "quote": "they are always regarded as Israelite women unless they leave the paths of Israel to walk in the paths of their fathers.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-power-has-its-own-first-day": [
+  {
+   "find": "each-power-starts-at-its-own-age",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:3",
+   "account": "A girl can contract the uncleanness of menstruation at one day old and that of zivah at ten. A boy one day old can contract several uncleannesses, bind or free a widow in levirate law, inherit and pass on inheritance. Who kills him is guilty of murder. To his kin he counts as a full person.",
+   "quote": "He inherits and transmits inheritance; He who kills him is guilty of murder, And he counts to his father, to his mother and to all his relatives as a fully grown man.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-power-starts-at-its-own-age",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:6-9",
+   "account": "A girl's vows are examined from eleven years and a day and stand from twelve and a day; a boy's a year later each. A father has a daughter's finds, her handiwork and the voiding of her vows until she is of majority age, and nothing after. One who reaches twenty without two hairs, or eighteen for Bet Shammai, does not perform halitzah or yibbum.",
+   "quote": "A girl of the age of twelve years and one day, her vows are valid; And they examine them throughout the whole twelfth year.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-power-starts-at-its-own-age",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:5",
+   "account": "From nine years and a day a boy's act can acquire his brother's widow, but he cannot divorce her until he is of majority age. He can disqualify a woman from the priesthood but not give her the right to eat terumah. For a forbidden union she is to be executed on his account and he is exempt.",
+   "quote": "he acquires her thereby; But he cannot divorce her until he is of majority age.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-liability-with-a-start-and-an-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 6:11",
+   "account": "With two hairs a girl or boy owes all the commandments. A boy can be a wayward and rebellious son from then until his beard forms a circle, by which, the text says, the sages meant the lower one in euphemism. A girl with two hairs may no longer refuse the marriage; Rabbi Judah says until the black hairs predominate.",
+   "quote": "He is fit to become a wayward and rebellious son from the time he has grown two hairs until the time when his beard forms a circle.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "year-in-which-each-word-is-examined": [
+  {
+   "find": "a-year-of-examined-vows",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:6",
+   "account": "A girl's vows are examined from eleven years and a day and valid from twelve and a day; a boy's a year later each. Before that age the vow is void even if they say they know to whom they vowed. After it the vow stands even if they say they do not know.",
+   "quote": "Prior to this age, even though they said, \"We know to whom we have made our vow\" or \"to whom we have made our dedication,\" their vow is not a valid vow",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "oversight-ends-whole-at-a-named-stage": [
+  {
+   "find": "guardian-rights-end-at-the-third-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:7",
+   "account": "The sages speak of a woman as an unripe fig, an early ripening fig and a ripe fig. In the first two stages her father has what she finds, her handiwork and the voiding of her vows. Once she is of majority age he has no right over her.",
+   "quote": "\"A ripe fig\" as soon as she becomes of majority age (bogeret), her father has no longer any right over her.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-dated-back-waiting-time-not": [
+  {
+   "find": "backdate-the-damage-not-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:2",
+   "account": "The text shows by a case how the time of finding suffices: a woman handles clean things on a bed, leaves it and then sees a flow; she is unclean but the things are clean. Even where she is said to convey uncleanness back over twenty-four hours, she counts her seven days only from when she observed the flow.",
+   "quote": "Even though they have said that she conveys uncleanness for a period of twenty-four hours [retroactively] she counts [the seven days of her menstruation] only from the time she observed the flow.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "event-on-the-line-between-two-periods": [
+  {
+   "find": "an-event-on-the-seam-spoils-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 6:14",
+   "account": "A woman sees blood at twilight at the edge of a menstrual or zivah period, or on the last of the days after a birth. Such women are said to have erred in their reckoning. Rabbi Joshua says: before you fix things for the women who lack intelligence, fix them for the wise.",
+   "quote": "before you fix the situation for the women who lack intelligence, come and fix the situation for the wise ones.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-line-inside-the-doorway": [
+  {
+   "find": "at-which-door-it-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:1",
+   "account": "A birth from the mother's side brings no days and no sacrifice; Rabbi Shimon says it is a regular birth. A woman's blood counts once in the outer chamber, by a verse. A zav and one who emits semen are unclean only once it has left the body.",
+   "quote": "But a zav and one who emitted semen convey no uncleanness unless the discharge came out of the body.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "checked-again-just-before-use": [
+  {
+   "find": "checks-at-the-turns-and-before-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:7",
+   "account": "She examines herself in the morning, at twilight, and before sexual relations. Priestly women must also do so when they are going to eat terumah. Rabbi Judah adds: also after they have finished eating it.",
+   "quote": "And twice [daily] she should examine herself: in the morning and at the [evening] twilight, and also when she is about to have sexual relations.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "checks-at-the-turns-and-before-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:4",
+   "account": "The houses differ on how many tests a night needs. Bet Shammai asks two testing-rags for every act, or lamplight. Bet Hillel says two rags suffice for the whole night.",
+   "quote": "Bet Hillel says: two testing-rags suffice her for the whole night.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-day-line-between-nothing-and-something": [
+  {
+   "find": "a-day-line-between-nothing-and-something",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:7",
+   "account": "A miscarriage on the fortieth day is no concern as a birth. On the forty-first she sits for male, female and menstruant. Rabbi Ishmael says male and menstruant from the forty-first, and female too only from the eighty-first. The sages say both are fashioned in forty-one days.",
+   "quote": "the fashioning of the male and the fashioning of the female both take forty-one days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-place-time-and-form": [
+  {
+   "find": "judged-by-where-it-comes-from",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 7:3",
+   "account": "Stains from Rekem are clean; Rabbi Judah says unclean, since proselytes who are misguided live there. Those from non-Jews are clean. Those from Israelites or Samaritans Rabbi Meir calls unclean, the sages clean, as they are not suspected about their stains.",
+   "quote": "the sages declare them clean because they are not suspected in regard to their stains.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-where-it-comes-from",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 7:4",
+   "account": "All stains are clean wherever found, save in rooms or a house for unclean women. Such a Samaritan house also conveys uncleanness as a tent because they bury miscarriages there. Rabbi Judah says they threw them away and wild beasts dragged them off.",
+   "quote": "All bloodstains, wherever they are found are clean except those that are found in rooms or in a house for unclean women.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unknown-class-bears-both-limits": [
+  {
+   "find": "unknown-kind-carries-both-duties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:5-6",
+   "account": "A child of unclear or double sex: she sits the days for a male and for a female. With a male twin, both again; with a female twin, only for a female. If it is unknown what she miscarried, both; if unknown whether it was a child at all, both and as a menstruant.",
+   "quote": "If it is unknown whether it was a child or not, she sits for both a male and a female and as a menstruant.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "an-event-on-the-seam-spoils-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 6:13",
+   "account": "A woman who finds a stain has, says Rabbi Meir, a spoiled count, and must reckon with the chance that it was zivah. The sages say stains raise no concern of zivah.",
+   "quote": "A woman who found a blood-stain is in a spoiled condition and must take into consideration the possibility that it was due to zivah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dig-down-to-ground-nobody-touched": [
+  {
+   "find": "dig-to-bedrock-and-then-stop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:5",
+   "account": "Rabbi Meir says anything presumed unclean stays so until you know where the uncleanness is. The sages say one goes on examining the heap until bedrock or virgin soil is reached. The line does not say more about what then holds.",
+   "quote": "But the sages say: one continues the examination of the heap until one reaches bedrock or virgin soil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "presumed-fit-unless-shown",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:4",
+   "account": "All women are presumed pure for their husbands. For men who return from a journey, their wives are still presumed pure.",
+   "quote": "For those who return from a journey, their wives are in the presumption of being pure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "could-it-have-got-there": [
+  {
+   "find": "position-and-shape-tell-the-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 8:1",
+   "account": "A stain on the body is unclean opposite the source, on the heel, the tip of the big toe or the inner side of the leg, and clean on the outer, front or back. On a garment it is unclean below the belt and clean above it. On a sleeve, it depends on whether the sleeve can reach so low.",
+   "quote": "If it can reach as low as her genital area, she is unclean, But if it cannot, she remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "position-and-shape-tell-the-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 8:4",
+   "account": "Blood is found on a testing rag that lay under a pillow. If round it is clean, if elongated unclean, in the words of Rabbi Elazar bar Zadok.",
+   "quote": "If it is round it is clean If it is elongated it is unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "position-and-shape-tell-the-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:1",
+   "account": "A woman relieving herself sees blood. Rabbi Meir says standing she is unclean, sitting she is clean. Rabbi Yose says she is clean in both. No ruling is given.",
+   "quote": "if she was standing she is unclean but if she was sitting she remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trust-by-topic-not-by-person": [
+  {
+   "find": "believed-except-where-suspected",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 7:5",
+   "account": "Speaking of Samaritans, the text says they are believed on whether they buried miscarriages, on a beast's firstling and on marking graves. They are not believed on overhanging branches, protruding stones or a grave-field. A general rule follows: where they are suspected they are not believed.",
+   "quote": "This is the general rule: in any matter in which they are under suspicion they are not believed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "known-rhythm-spares-the-look-back": [
+  {
+   "find": "known-rhythm-spares-the-look-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:7",
+   "account": "Though it suffices for a woman with a regular period to reckon from when she sees the flow, she should still examine herself regularly. Those already menstruating or sitting over pure blood are excepted.",
+   "quote": "she should nevertheless examine herself [regularly], except for a menstruant or one who is sitting over pure blood.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "known-rhythm-spares-the-look-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:8",
+   "account": "For any woman with a regular period it suffices to reckon from the time she finds the flow. The text lists the signs that make a period regular: yawning, sneezing, pains, mucus, shivering and the like. A sign established three times is a regular period.",
+   "quote": "And these are the signs of a regular period: [if the woman] yawns, sneezes, feels pain at the top of her stomach or the bottom of her bowels",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "evidence-fades-with-the-delay": [
+  {
+   "find": "late-evidence-gives-doubt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:2-3",
+   "account": "Blood on his rag, or on hers at once, makes both unclean and liable to a sacrifice. On hers after a time, they are unclean by doubt and exempt. A time is as long as getting down from the bed and washing. Later than that she is unclean back over twenty-four hours but he is not; Rabbi Akiva says he is too, and the sages agree with him about a bloodstain.",
+   "quote": "If [blood] is found on her rag after a time, they are unclean due to doubt but they are exempt from a sacrifice.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-binds-the-caution-not-the-final-act": [
+  {
+   "find": "doubt-binds-caution-not-the-offering",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:1",
+   "account": "Samaritan women are treated as unclean from the cradle and the men as conveying uncleanness to couches. Yet no guilt is incurred on their account for entering the Temple and terumah is not burned for them, since the uncleanness is only doubtful.",
+   "quote": "no obligation is incurred for entrance into the Temple nor is terumah burned on their account, since their uncleanness is only of a doubtful nature.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "charge-it-to-the-usual-source": [
+  {
+   "find": "doubt-goes-to-the-usual-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:5",
+   "account": "The sages speak of three rooms: chamber, vestibule, upper chamber. Blood of the chamber is unclean. Blood found in the vestibule whose character is in doubt is held unclean, as presumed to come from the source.",
+   "quote": "it is deemed unclean, because it is presumed to have come from the source.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-goes-to-the-usual-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:2",
+   "account": "A man and a woman use the same bowl and blood is found on the water. Rabbi Yose says it is clean. Rabbi Shimon says it is unclean, since a man does not usually discharge blood and the presumption is that it is the woman's. No ruling is given.",
+   "quote": "it is not usual for a man to discharge blood, but nevertheless the presumption is that blood is from the woman.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trial-with-its-outcomes-named-first": [
+  {
+   "find": "soak-it-and-see",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:2",
+   "account": "A woman miscarries something like a rind, hair, earth or red flies. She puts it in water: if it dissolves she is unclean, if not she is clean.",
+   "quote": "let her put it in water: If it dissolves she is unclean, But if it does not she is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "soak-it-and-see",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 7:1",
+   "account": "Menstrual blood and corpse flesh convey uncleanness wet and dry; a zav's discharge, a dead creeping thing, carrion and semen only when wet. If the dried thing can be soaked and return to what it was, it counts wet and dry. The soak is twenty-four hours in lukewarm water. Rabbi Yose says dry corpse flesh that cannot be brought back is clean.",
+   "quote": "If they can be soaked and then revert to their original condition they convey uncleanness when wet and when dry.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-by-what-came-with-it": [
+  {
+   "find": "judged-by-what-came-with-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:1",
+   "account": "A woman aborts a shapeless object. If there was blood with it she is unclean, if not she is clean. Rabbi Judah says she is unclean either way.",
+   "quote": "A woman who aborted a shapeless object: If there was blood with it, she is unclean, If not, she is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-what-came-with-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:3",
+   "account": "She aborts a sac full of water, blood or pieces of flesh: she need not be concerned that it was a birth. If its limbs were fashioned, she sits the days for both male and female.",
+   "quote": "But if its limbs were fashioned she must sit for both male and female.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-never-comes-without-it": [
+  {
+   "find": "the-companion-proves-the-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:4",
+   "account": "A placenta in a house makes the house unclean. The reason given is that a placenta is not a fetus, but generally there is none without one. Rabbi Shimon answers that the child might have been mashed before it came out.",
+   "quote": "not because a placenta is a fetus but because generally there can be no placenta without a fetus.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-late-sign-vouches-for-the-early",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 6:1",
+   "account": "If the upper sign is seen before the lower, though that is said to be impossible, Rabbi Meir says she may not perform halitzah or yibbum. The sages say she may, for the lower can come before the upper but the upper cannot come before the lower.",
+   "quote": "it is possible for the lower sign to appear before the upper sign, but it is impossible for the upper sign to appear before the lower sign.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "missed-check-counts-when-trouble-was-due": [
+  {
+   "find": "a-missed-check-counts-only-when-due",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:7",
+   "account": "Through the eleven days a woman is presumed clean, even if she failed to examine herself by error, duress or intent. If her regular time came and she did not, she is unclean. Rabbi Meir says if she was in hiding then she is clean, as fear suspends the flow. In the days of a zav or zavah the presumption is unclean.",
+   "quote": "If the time of her regular period arrived and she did not examine herself she is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "position-proves-nothing-if-it-could-move": [
+  {
+   "find": "what-may-have-shifted-counts-everywhere",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 8:1",
+   "account": "A stain above the belt is normally clean. But if she takes the garment off and covers herself with it at night, she is unclean wherever the stain is, since it can turn about. The same goes for a pallium.",
+   "quote": "she is unclean wherever the stain is found, since it can turn about.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-any-harmless-cause-up-to-its-size": [
+  {
+   "find": "charge-it-to-any-outside-cause",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 8:2",
+   "account": "A woman may charge a stain to anything she can: a beast she slaughtered, stains she handled or sat near, a louse, her son or husband, her own wound. Rabbi Hanina ben Antigonus sets the louse's limit at a split bean, even if she did not kill one.",
+   "quote": "[A woman] may attribute [a bloodstain] to any [external] cause to which she can possibly attribute it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "charge-it-to-any-outside-cause",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 8:3",
+   "account": "A woman tells Rabbi Akiva she saw a stain. He asks if she had a wound; yes, but healed. He asks if it could have reopened and bled; yes. He declares her clean. To his astonished disciples he says the sages made this rule to be lenient, citing the verse: blood, not a bloodstain.",
+   "quote": "Why do you find this difficult, for the sages did not say this rule in order to be stringent but rather to be lenient",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "charge-it-to-any-outside-cause",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:3",
+   "account": "If she lent her shirt to a non-Jewish woman or to a menstruant, she may charge the stain to that woman.",
+   "quote": "If she lent her shirt to a non-Jewish woman or to a menstruant she may attribute a stain to either.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-suspect-passes-so-doubt-the-tests": [
+  {
+   "find": "the-shared-fault-must-land-somewhere",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:4",
+   "account": "Three women sleep in one bed and blood is found under one: all are unclean. If one examines herself and is found unclean, she alone is, and the others may charge it to her. If none was likely to see blood, they are treated as though they were likely to.",
+   "quote": "If one of them examined herself and was found to be unclean, she alone is unclean while the two others are clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-shared-fault-must-land-somewhere",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:5",
+   "account": "Blood under the middle one makes all unclean; under an end one, the two nearest, if they came in by the foot of the bed, says Rabbi Judah. If one or two check clean, the rest are unclean; if all three do, all are unclean. It is compared to one unclean heap among three: Rabbi Meir holds all unclean until the place is known.",
+   "quote": "If the three examined themselves and were found to be clean, they are all unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finding-where-no-finding-can-count": [
+  {
+   "find": "out-of-scope-surface-holds-no-evidence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:3",
+   "account": "Three women shared a shirt or a wooden bench and blood is found on it: all are unclean. If it was a stone bench or the ledge of a bath house, Rabbi Nehemiah says they are clean, since what cannot become unclean cannot be stained in law.",
+   "quote": "anything that is not susceptible to uncleanness is not susceptible to stains.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "diagnosis-in-its-fixed-order": [
+  {
+   "find": "seven-washes-in-order",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:6-7",
+   "account": "Seven substances from tasteless spittle to potash are put on a stain. If it does not fade it is dye and the clean things handled stay clean. If it fades or grows fainter it is blood, they are unclean, and immersion is repeated. Each is scoured three times; wrong order or all together is as if nothing was done.",
+   "quote": "If he applied them out of the prescribed order, or if he applied the seven substances simultaneously, he has done nothing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "where-in-the-warning-does-it-strike": [
+  {
+   "find": "fault-at-the-start-or-end-of-the-warning",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:9",
+   "account": "If she usually sees blood at the onset of her symptoms, clean things handled during them are unclean. If at their end, they stay clean. Rabbi Yose says days and hours count too, so one who sees at sunrise is barred at sunrise only. Rabbi Judah says the whole of that day is hers.",
+   "quote": "But if she regularly observed them at the end of the symptoms, all clean things that she handled while the symptoms lasted remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-end-checks-and-the-middle": [
+  {
+   "find": "what-do-the-end-checks-prove",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:3",
+   "account": "A zav or zavah checks clean on the first and seventh days and not between. Rabbi Eliezer presumes them clean throughout. Rabbi Joshua grants only the first and the seventh. Rabbi Akiva grants the seventh alone. No ruling is given.",
+   "quote": "Rabbi Joshua says: they are entitled [to count as clean] only the first day and the seventh day. Rabbi Akiva says: they are entitled to reckon as clean the seventh day alone.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That Rabbi Akiva drops the first day for want of an unbroken run is a reader's inference; the text gives no reasons.",
+   "checked": "opened"
+  },
+  {
+   "find": "what-do-the-end-checks-prove",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:2",
+   "account": "A menstruant finds herself clean on the seventh morning, skips the twilight check, and days later finds herself unclean: she is in a presumed state of cleanness. If the morning check was unclean, she is presumed unclean though she later finds herself clean, and conveys uncleanness back to the last check or twenty-four hours. Rabbi Judah says without the closing check she is presumed unclean; the sages say even a clean check on the second day holds.",
+   "quote": "Any woman who did not ascertain her separation [from impurity] is regarded as being in a presumptive state of uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "state-of-the-source-when-it-left": [
+  {
+   "find": "when-it-left-decides-what-it-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:5",
+   "account": "A quarter log of blood comes from a dead woman: it conveys both as a stain and in a tent. Rabbi Judah says not as a stain, since it was detached after death, but he agrees if she died on the birthing stool. Rabbi Yose says: therefore it does not convey in a tent.",
+   "quote": "it does not convey uncleanness as a stain, since it was detached after she had died.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "three-missed-terms-lower-the-guard": [
+  {
+   "find": "three-quiet-periods-lower-the-guard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:5",
+   "account": "An old woman is one over whom three onot have passed near her old age. Rabbi Eliezer says that for any woman over whom three have passed it suffices to reckon from the time she finds the flow. Rabbi Yose says it of a pregnant and a nursing woman over whom three have passed. No ruling is given. The next line (1:6) limits all such leniency to the first sighting; after a second she is again unclean for twenty-four hours back.",
+   "quote": "for any woman over whom have passed three onot it suffices",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That an onah is one expected term, passed without a flow, is not explained in the text.",
+   "checked": "opened"
+  }
+ ],
+ "wide-normal-but-zero-is-a-sign": [
+  {
+   "find": "wide-range-of-normal-but-none-is-a-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:11",
+   "account": "Women in regard to their virginity are likened to vines: one has red wine and another black, one yields much and another little. Rabbi Judah says every vine yields wine, and one that yields none is a dorketi.",
+   "quote": "every vine yields wine, and one that yields no wine is but a dorketi.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "What a dorketi is the text does not say. That differences in colour and amount are no fault is a reader's inference from the likeness.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "named-sample-for-each-grade": [
+  {
+   "find": "a-named-sample-for-each-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 2:6-7",
+   "account": "Five colours of blood are unclean; Bet Shammai adds two that Bet Hillel declares clean, and yellow is disputed. Each is then tied to a sample: red to a wound, black to ink-sediment, earthy water to water over earth of Bet Kerem, diluted wine to two parts water and one of Sharon wine. Darker than the ink is impure, lighter is pure.",
+   "quote": "Black: Like ink-sediment. Darker than this is impure. Lighter than this is pure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-line-and-each-has-another-test-for-it": [
+  {
+   "find": "one-line-several-tests-for-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:8",
+   "account": "Asked for the signs of majority, four sages name four different bodily signs: Rabbi Yose the Galilean, Rabbi Akiva, Ben Azzai and Rabbi Yose. No choice between them is made.",
+   "quote": "What are the signs [of a bogeret]?Rabbi Yose the Galilean says: the appearance of the wrinkle beneath the breast.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-line-several-tests-for-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 6:12",
+   "account": "The two hairs that count in several laws must have a length. Rabbi Ishmael says their tips must bend to their roots, Rabbi Elazar that a finger-nail can grasp them, Rabbi Akiva that scissors can take them off.",
+   "quote": "Rabbi Elazar says: long enough to be grasped by a finger-nail. Rabbi Akiva says: long enough to be taken off with scissors.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "find-the-fact-that-makes-each-right": [
+  {
+   "find": "split-the-rival-rules-by-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:9",
+   "account": "Bet Hillel says twenty for both sexes and Bet Shammai eighteen for both. Rabbi Eliezer follows Bet Hillel for the male and Bet Shammai for the female, because a woman matures earlier.",
+   "quote": "In the case of the male, according to the words of Bet Hillel, while in that of the female, in accordance with the words of Bet Shammai",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "derived-case-gets-no-more-than-its-source": [
+  {
+   "find": "the-inference-may-not-outrun-its-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:6",
+   "account": "The sages hold that blood seen in hard labour in the eighty days after a female birth is clean; Rabbi Eliezer holds it unclean. They argue that if labour brings relief in the stricter case it must in the milder. He replies that the inferred case may only be treated like its source: there the relief was from zivah, and she still has the uncleanness of niddah.",
+   "quote": "it is enough for the case inferred to be treated in the same manner as the one from which it is inferred.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "the-case-both-sides-grant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:3",
+   "account": "On blood of a woman after childbirth who has not immersed, Bet Shammai says it is like her spittle or urine; Bet Hillel says it conveys both wet and dry. They agree that if she gave birth in zivah it conveys both wet and dry.",
+   "quote": "They agree that if she gave birth while in zivah, it conveys uncleanness both when wet and when dry.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-case-both-sides-grant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:7",
+   "account": "The houses differ on what a woman in her clean days is like toward consecrated food. But they agree she may eat second tithe and set aside her hallah, and that her spit or pure blood leaves a terumah loaf clean. They then differ again on whether she needs immersion at the end.",
+   "quote": "But they agree that she may eat second tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "accepts-the-ruling-and-notes-where-he-stands": [
+  {
+   "find": "i-heard-less-but-the-ruling-is-his",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 1:3",
+   "account": "Rabbi Eliezer lists four types of women who get the relief. Rabbi Joshua says he has heard it only of a virgin, but that the halakhah agrees with Rabbi Eliezer.",
+   "quote": "Rabbi Joshua says: I have only heard [the ruling applied to] a virgin, but the halakhah is in agreement with Rabbi Eliezer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-answers-the-look-on-their-faces": [
+  {
+   "find": "the-judge-answers-the-look",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 8:3",
+   "account": "Rabbi Akiva declares a woman with a stain clean after asking about an old wound. He sees his disciples look at each other in astonishment and asks why they find it difficult. He says the sages made the rule to be lenient, not stringent, and cites the verse: blood, not a bloodstain. No reply of theirs is told.",
+   "quote": "He saw his disciples looked at each other in astonishment. He said to them: Why do you find this difficult",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "excuse-ends-when-its-cause-is-quiet": [
+  {
+   "find": "excuse-lasts-while-its-cause-lasts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:4",
+   "account": "A woman bleeds in hard labour for three of the eleven days, then her pains cease for twenty-four hours before she gives birth. She is then taken to have given birth in zivah. Rabbi Eliezer says so of twenty-four hours; Rabbi Joshua says a night and a day, as of Shabbat. She must have ceased from pain, not from bleeding.",
+   "quote": "That she ceased from having pain, but not from bleeding.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "excuse-lasts-while-its-cause-lasts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:5",
+   "account": "How long can hard labour be claimed? Rabbi Meir says even forty or fifty days, Rabbi Judah the ninth month, Rabbi Yose and Rabbi Shimon no more than two weeks. No ruling is given.",
+   "quote": "protracted labor is not for more than two weeks [before birth].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harmless-reading-for-a-set-term": [
+  {
+   "find": "a-harmless-cause-is-good-for-a-term",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:1",
+   "account": "A bride too young for menstruation has four nights, says Bet Shammai; until the wound heals, says Bet Hillel. If of age, the first night against four nights, until after Shabbat. If she had already seen blood in her father's house, only the obligatory act against all that night.",
+   "quote": "Bet Shammai says: she is allowed four nights; And Bet Hillel says: until the wound is healed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the blood is put down to the wound, and so excused, is a reader's inference; the text names only the nights and the wound.",
+   "checked": "opened"
+  }
+ ],
+ "too-strict-a-count-breaks-the-rule": [
+  {
+   "find": "an-over-strict-count-makes-its-own-fault",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 4:1",
+   "account": "Samaritan men are said to convey uncleanness to a couch since they have relations with menstruants. The reason given is that their wives sit unclean for seven days on account of any blood. The uncleanness is still held only doubtful, so terumah is not burned for it.",
+   "quote": "since they have intercourse with menstruants, because [their wives] sit [unclean for seven days] on account of any blood.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "How counting any blood leads to the fault is not explained; that a wrong start spoils the later count is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "three-to-set-and-three-to-clear": [
+  {
+   "find": "three-times-to-set-three-to-clear",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 9:10",
+   "account": "A woman who regularly saw on the fifteenth sees once on the twentieth: both days are prohibited. Twice, still both. After three times the fifteenth is permitted and the twentieth is her set day. A cycle is set by three and lost only by three.",
+   "quote": "for a woman does not establish a regular cycle until she sets it three times, and she doesn't lose her regular cycle until she is free from it three times.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "open-flag-when-its-holder-is-gone": [
+  {
+   "find": "status-outlives-its-holder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 10:4",
+   "account": "A zav, zavah, menstruant, woman after childbirth or metzora who dies conveys uncleanness by being carried until the flesh has decayed; a non-Jew does not. Bet Shammai says all women die as menstruants. Bet Hillel says only one who died while menstruating.",
+   "quote": "Bet Shammai says: all women die as niddot. But Bet Hillel says: a woman is not regarded as a niddah unless she died while she was in menstruation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-than-half-counts-as-all": [
+  {
+   "find": "done-when-the-greater-part-is-through",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 3:5",
+   "account": "An embryo that comes in pieces or reversed is born once its greater part is out. In the normal way it is born when the greater part of the head is out. That is explained as once the forehead comes out.",
+   "quote": "And what is meant by the \"greater part of its head\"? Once the forehead comes out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "held-back-just-long-enough-to-finish-the-piece-in-hand": [
+  {
+   "find": "hold-the-fault-and-finish",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:2",
+   "account": "A man eating terumah feels his limbs shake. He should take hold of his member and swallow the terumah. The emission conveys uncleanness however small, even the size of a mustard seed or less.",
+   "quote": "he should take hold of his member and swallow the terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-sign-by-the-date-is-a-finding": [
+  {
+   "find": "no-sign-by-the-date-settles-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Niddah 5:9",
+   "account": "A woman or man of twenty without two hairs must bring evidence of the age, is then set down as an aylonit or a saris, and does not perform halitzah or yibbum. That is Bet Hillel; Bet Shammai says eighteen for both. Rabbi Eliezer takes twenty for the man and eighteen for the woman, since she matures earlier.",
+   "quote": "he must bring evidence that he is twenty years old and he becomes confirmed as a saris",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Niddah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

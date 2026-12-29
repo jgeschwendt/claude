@@ -1,0 +1,1717 @@
+{
+ "table-of-counts": [
+  {
+   "find": "forty-less-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 7:2",
+   "account": "The primary labours are forty less one. The list runs from sowing and plowing to baking, from shearing to sewing, from capturing a deer to cutting up its hide, then writing, building, fire, the hammer and carrying out. It ends by stating the number again.",
+   "quote": "[and] carrying out from one domain to another, These are the forty primary labors less one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ranks-of-proof": [
+  {
+   "find": "no-proof-but-a-hint",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 8:7",
+   "account": "Rabbi Meir measures a shard by enough to scoop out coals, Rabbi Yose by enough to hold a revi'it. Rabbi Meir says there is no proof but there is a hint, and cites a verse about scooping coals. Rabbi Yose answers that the proof of his view is from there, from the words about ladling water. No ruling is given.",
+   "quote": "even though there is no proof of the matter, there is a hint:",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-proof-but-a-hint",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 9:4",
+   "account": "It is asked how we know that anointing is the same as drinking on Yom Kippur. The answer admits there is no proof, yet there is a suggestion, in a verse that sets water and oil side by side.",
+   "quote": "Though there is no proof of this, yet there is a suggestion of it,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "broken-by-its-own-use": [
+  {
+   "find": "a-broken-piece-keeps-its-standing-while-useful",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 17:5",
+   "account": "Pieces of vessels may be carried as long as they can do something like work: a piece of a trough covers a barrel, a piece of glass a flask. Rabbi Judah wants something like their own work: the trough piece to hold thick mixture, the glass piece oil.",
+   "quote": "their broken pieces may be carried with them, as long as they can perform something in the nature of work.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "layman-repair-in-the-holiday": [
+  {
+   "find": "hold-it-from-getting-worse",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:5",
+   "account": "The jaw of a dead man may be tied, not so that it closes but so that it does not open further. A broken beam may be held up with a bench or bed posts in the same way, not to close the break but so that it goes no further.",
+   "quote": "if a beam is broken, one may support it with a bench or bed posts, not in order that it [the break] should close up, but that it should go [open] no further.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-under-fixed-heads": [
+  {
+   "find": "forty-less-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 7:1-2",
+   "account": "The Mishnah first settles how many offerings someone owes who worked on the Sabbath without knowing. For many acts of one kind he owes one. Then it lists the main kinds of work, forty less one, in the order in which bread, cloth, a hide and a house are made.",
+   "take": "Follow the course of a real job when you make the list; then you notice what is missing.",
+   "quote": "One who performs numerous prohibited labors subsumed under a single category of labor is liable to bring only one sin-offering.",
+   "source": "https://www.sefaria.org/api/texts/Mishnah_Shabbat.7?context=0&commentary=0",
+   "checked": "opened"
+  }
+ ],
+ "margin-before-the-line": [
+  {
+   "find": "stop-early-lest-he-forget",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:3",
+   "account": "A tailor must not go out with his needle near nightfall, lest he forget and go out; nor a scribe with his quill. One may not read by lamplight, but the hazzan may see where the children are reading, though he himself must not read. A zav must not eat with a zavah, because it may lead to sin.",
+   "quote": "A tailor must not go out with his needle near nightfall, lest he forget and go out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "size-by-count-place-by-lot": [
+  {
+   "find": "lots-only-between-equal-shares",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:2",
+   "account": "A man may cast lots with his sons and household at the table, provided he does not set a large portion against a small one, because of gambling. Lots may be cast for sacrifices on festivals, but not for the portions.",
+   "quote": "provided that he does not make a large portion against a small one, because of gambling.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "next-best-named-beside-the-ideal": [
+  {
+   "find": "the-unprepared-get-a-makeshift",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:2",
+   "account": "If the cumin was not ground on the eve, he chews it with his teeth. If the wine and oil were not beaten together, he applies each apart. If no rag was made ready, he winds one on his finger and brings it so, even from another courtyard.",
+   "quote": "If one did not grind [the cumin] on the eve of Shabbat, he may chew [it] with his teeth and apply [it to the wound].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "written-down-by-what-he-did": [
+  {
+   "find": "learned-from-what-they-did",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 24:5",
+   "account": "In the days of Rabbi Zadok's father and Abba Shaul ben Botnit they closed a window with a small clay vessel and tied a pot to a string to see if there was a handbreadth's opening in the barrel. From their words, the text says, we learn that one may close, measure and tie on Shabbat.",
+   "quote": "And from their words we learn that we may close [a skylight] and measure and tie on Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "command-with-two-ways-to-obey": [
+  {
+   "find": "a-near-method-allowed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 20:3",
+   "account": "Hiltith may not be soaked in warm water but may be put into vinegar. Leeks may not be soaked or rubbed but may be put in a sieve. Straw may not be sifted, but may be taken up in a sieve and put in the trough.",
+   "quote": "One may not soak hiltith in warm water, but he may put it into vinegar.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stricter-rule-for-what-lasts": [
+  {
+   "find": "only-what-lasts-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:1",
+   "account": "One who builds, chisels, strikes with a hammer or bores a hole is liable for any amount. The general rule: whoever does work and his work endures is liable. Rabban Shimon ben Gamaliel adds one who strikes the anvil at the completion of his work, as one who improves it.",
+   "quote": "whoever does work and his work endures on Shabbat, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-lasts-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:4-5",
+   "account": "Writing with ink, chalk or anything that leaves a mark makes one liable. Writing with liquids, fruit juice, in road dust or with anything that cannot endure leaves him exempt.",
+   "quote": "If he wrote with liquids, or with fruit juice, on the dust of the road, or on writer’s powder, or with anything that cannot endure, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-lasts-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 15:1-2",
+   "account": "Camel-drivers' and sailors' knots make a man liable, for tying and for untying alike. Laces, belts and wineskins may be tied. Rabbi Meir frees any knot that can be undone with one hand; Rabbi Judah frees any knot that is not permanent.",
+   "quote": "any knot that is not permanent one is not liable for it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-in-the-use-not-in-the-thing": [
+  {
+   "find": "a-heavy-tool-for-a-small-need",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 17:2",
+   "account": "A man may take a hammer to split nuts, an axe for a cake of figs, a saw for cheese, a pitchfork to hold food for a child, a needle to draw a thorn.",
+   "quote": "A man may take a hammer to split nuts, an axe to cut a cake of pressed figs, a saw for sawing cheese,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-heavy-tool-for-a-small-need",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 17:4",
+   "account": "Rabbi Yose says all vessels may be carried except a large saw and the pin of a plough. All may be carried whether required or not. Rabbi Nehemiah says only for what is required.",
+   "quote": "all vessels may be carried, except a large saw and the pin of a plough.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "vote-won-by-filling-the-room": [
+  {
+   "find": "counted-in-the-upper-chamber",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:4",
+   "account": "They had gone up to visit Hananiah ben Hezekiah ben Gurion in his upper chamber. They took a count, and Bet Shammai outnumbered Bet Hillel. On that day they enacted eighteen measures.",
+   "quote": "They took a count, and Bet Shammai outnumbered Beth Hillel and on that day they enacted eighteen measures.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "cases-then-the-one-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 13:5",
+   "account": "Rabbi Judah, the sages and Rabban Shimon ben Gamaliel differ on which traps, houses and corrals count as catching. Then comes the general principle: if more hunting is still needed he is exempt, if not he is liable.",
+   "quote": "This is the general principle: if it lacks further work of hunting, he is exempt. If it does not lack further work of hunting, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cases-then-the-one-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:1",
+   "account": "It is asked how much one must build to be liable. Building, chiselling, hammering and boring count in any amount. The general principle follows: whoever does work that endures is liable. Rabban Shimon ben Gamaliel then adds one more case after it.",
+   "quote": "This is the general principle: whoever does work and his work endures on Shabbat, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cases-then-the-one-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 7:1-3",
+   "account": "Here the principle leads. A great principle is announced, and four cases of forgetting or knowing follow it. After the list of labours another general principle is announced, on what is fit to store.",
+   "quote": "They also stated another general principle: whatever is fit to store and people generally store things like it,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "short-rule-then-how-so": [
+  {
+   "find": "short-rule-then-how-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:1",
+   "account": "The carryings out are said to be two that are four from inside and two that are four from outside. It is asked how this is so. The answer sets a poor man outside and a householder inside, and goes through who reaches, who gives and who takes.",
+   "quote": "The carryings out of Shabbat are two which are four from the inside, and two which are four from the outside. How is this so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-but-one-with-opposite-defaults": [
+  {
+   "find": "with-what-may-and-with-what-may-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 2:1-3",
+   "account": "It is asked with what one may kindle the Shabbat light and with what not. Cedar fibre, raw silk, pitch, wax, tallow and more are barred; Nahum the Mede allows melted tallow and the sages refuse it. The sages permit all oils, while Rabbi Tarfon says nothing but olive oil may be used.",
+   "quote": "But the sages permit with all oils: with sesame oil, nut oil, radish oil, fish oil, gourd oil, tar and naphtha. Rabbi Tarfon says: they don’t light with anything but olive oil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "helper-takes-the-rank-of-what-it-serves": [
+  {
+   "find": "goes-along-with-the-main-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 10:5",
+   "account": "One who carries out less than the standard of food in a vessel is not liable even for the vessel, because it is secondary to the food. For a living person on a bed he is not liable even for the bed. For a corpse in a bed he is liable; Rabbi Shimon exempts him.",
+   "quote": "he is not liable for the utensil, because the utensil is secondary to the [food].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "goes-along-with-the-main-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:1",
+   "account": "In a fire one may save the case of a scroll together with the scroll, and the case of tefillin with the tefillin, even if it also holds money.",
+   "quote": "One may save the container of a scroll together with the scroll, and the container of tefillin together with the tefillin, even if it [also] contains money.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "goes-along-with-the-main-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 21:1",
+   "account": "A man may pick up his son while a stone is in the hand, or a basket with a stone in it. Impure terumah may be carried together with pure terumah or with ordinary produce. Rabbi Judah also lets one remove the mixed-in part when it is one in a hundred.",
+   "quote": "A man may pick up his son while he has a stone in his hand or a basket with a stone in it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.21?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-broken-piece-keeps-its-standing-while-useful",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 17:1",
+   "account": "Utensils may be carried and their doors with them, even if the doors came off on Shabbat. They are not like the doors of a house, which are not set aside for use.",
+   "quote": "even if they became detached on Shabbat, for they are not like the doors of a house, which are not set aside for use.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-means-fastened-not-touching": [
+  {
+   "find": "touching-does-not-join",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 11:5",
+   "account": "If ships are tied together one may carry from one to another. If they are not tied, one may not, even though they lie close to each other.",
+   "quote": "If they are not tied together, even though they lie close [to each other], one may not carry from one to another.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "big-enough-to-be-its-own-place": [
+  {
+   "find": "a-height-decides-air-or-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 11:3",
+   "account": "A man throws a thing four cubits on to a wall. If it is above ten handbreadths, it is as if he threw it into the air; if below, as if he threw it on the ground. One who throws four cubits on the ground is liable.",
+   "quote": "if [the wall] is above ten handbreadths, it is as if he throws it into the air; if below, it is as if it he throws it on to the ground.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-height-decides-air-or-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 11:2",
+   "account": "The borders of a cistern and a rock are ten handbreadths high and four broad. One who takes something from them or puts something on them is liable. If they are less than this, he is exempt.",
+   "quote": "[As for] the borders of a cistern, and a rock, which are ten [handbreadths] high and four in breath, if one removes [something] from them or places [something] upon them, his is liable;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the height and width make the rock a place of its own is a reader's inference; the text only says he is liable.",
+   "checked": "opened"
+  }
+ ],
+ "built-in-beforehand-or-added-now": [
+  {
+   "find": "joined-beforehand-is-one-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 2:4",
+   "account": "One may not set a pierced egg shell filled with oil over a lamp to drip, though Rabbi Judah permits it. But if the potter connected such a piece beforehand it is permitted, because it is one utensil.",
+   "quote": "But if the potter connects it beforehand it is permitted, because it is one utensil.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-beforehand-is-one-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 17:6-7",
+   "account": "A stone set in a dried-out pumpkin may be used to draw water if it does not fall out; if it does, not. Rabbi Eliezer says a window-shutter may be closed if it is connected and hanging, and otherwise not. The sages say it may be closed in both cases.",
+   "quote": "when it is connected and suspended, one may close [the window] with it; if not, one may not close [the window] with it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-if-read-in-one-look": [
+  {
+   "find": "must-be-read-together",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:4-5",
+   "account": "Two letters written on the angle of two walls, or on two leaves of a ledger that are read together, make a man liable. On two walls of the house, or on leaves not read together, or one on the ground and one on a beam, he is exempt.",
+   "quote": "on the angle of two walls, or on the two leaves of a ledger, and they [the two letters] are read together, is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-reverse-act-is-on-the-list-too": [
+  {
+   "find": "the-undoing-is-on-the-list-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 7:2",
+   "account": "The list of primary labours holds tying and untying, building and tearing down, extinguishing and kindling. Two items carry an aim: tearing in order to sew two stitches, and erasing in order to write two letters.",
+   "quote": "writing two letters, erasing in order to write two letters [over the erasure], building, tearing down, extinguishing, kindling,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-undoing-is-on-the-list-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 15:1",
+   "account": "It is asked for which knots a person is liable: camel-drivers' knots and sailors' knots. As one is guilty for tying them, so one is guilty for untying them. Rabbi Meir says that one is not liable for a knot that can be undone with one hand.",
+   "quote": "And just as one is guilty for tying them, so one is guilty for untying them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "broken-by-a-rest-it-is-not-one-act": [
+  {
+   "find": "one-unbroken-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 10:2",
+   "account": "A man carries food out and sets it on the threshold. Whether he or another then takes it into the street, he is not liable, because the act was not performed at once. A full basket set on the outer threshold, with most of its produce outside, does not make him liable until the whole basket is out.",
+   "quote": "whether he [himself] subsequently carries it out [into the street] or another does so, he is not liable, because the [whole] act was not performed at once.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-is-one-breach-counted-by": [
+  {
+   "find": "one-load-one-charge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 9:7",
+   "account": "A man carries out a peddler's basket on Shabbat. Though it holds many kinds of things, he owes only one sin-offering.",
+   "quote": "If one carries out a peddler’s basket, even though it contains many types of things, he is liable for only one sin-offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-clean-place-to-hold-a-dirty-cup": [
+  {
+   "find": "a-handle-makes-it-usable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 21:3",
+   "account": "If a sponge has a handle, one may wipe the table with it on Shabbat; if not, one may not. The sages say that in either case it may be handled.",
+   "quote": "A sponge, if it has a handle, one may wipe [the board] with it; If not, one may not wipe [the board] with it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.21?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-handle-makes-it-usable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 17:8",
+   "account": "Lids of utensils that have a handle may be carried on Shabbat. Rabbi Yose limits this: it is said of lids that cover the ground, while lids of vessels may be carried in any case.",
+   "quote": "All lids of utensils which have a handle may be carried on Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.17?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finish-what-runs-start-nothing-new": [
+  {
+   "find": "do-not-start-near-the-hour",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:2",
+   "account": "Near Minhah one may not sit down before a barber, enter the baths or a tannery, begin a meal or begin a court case until he has prayed. If they began, they need not break off. They must break off for the reading of the Shema, but not for prayer.",
+   "quote": "But if they began, they need not break off. One must break off for the reading of the Shema, but not for prayer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "blocked-date-has-its-direction-set": [
+  {
+   "find": "the-day-slides-by-a-known-table",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:5",
+   "account": "An infant is circumcised on the eighth day to the twelfth, neither before nor later. Normally it is the eighth; if born at twilight, the ninth; at twilight on the eve of Shabbat, the tenth; if a festival follows, the eleventh; if the two days of Rosh Hashanah, the twelfth. A sick infant is not circumcised until he recovers.",
+   "quote": "An infant is circumcised on the eighth, ninth, tenth, eleventh, and twelfth [days], neither before nor later.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "must-end-before-or-only-begin-before": [
+  {
+   "find": "set-going-before-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:5-8",
+   "account": "Bet Shammai says that ink may not be soaked, flax put in an oven, traps spread, or clothes given to a non-Jewish launderer on Friday unless each can be done, or reach its stage, by day. Bet Hillel permits all of these as long as the sun is still shining.",
+   "quote": "But in all these [cases] Bet Hillel, permits as long as the sun is still shining.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-going-before-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:9",
+   "account": "Both schools agree on one case: the beams of the olive press and the rollers of the wine press may be laid down.",
+   "quote": "And these and these agree that they lay down an olive press beams and wine press rollers.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "set-going-before-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:10-11",
+   "account": "Meat may not be put to roast unless it can be fully roasted by day, nor bread put in the oven unless its surface can form a crust; Rabbi Eliezer wants the bottom to crust. The passover sacrifice may go in just before nightfall. A fire may be lit late in the Chamber of the Hearth, but in the provinces it must first take hold of the greater part; Rabbi Judah lets charcoal pass with a little.",
+   "quote": "But in the provinces there must be time for the fire to take hold of its greater part.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-questions-and-one-order-at-the-last-moment": [
+  {
+   "find": "three-things-said-before-dark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 2:7",
+   "account": "On the eve of Shabbat, just before night, a person must say three things in his house. Have you separated tithes? Have you prepared the eruv? Kindle the lamp.",
+   "quote": "A person must say three things in his house on the eve of Shabbat just before night:",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "poured-out-first-then-altered": [
+  {
+   "find": "into-the-cup-not-the-kettle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 3:5",
+   "account": "Cold water may not be poured into a kettle taken off the fire to warm it, but may be to temper it. Spices may not go into a pan taken off boiling, but may go into a dish or a tureen. Rabbi Judah allows them into anything except what holds vinegar or brine.",
+   "quote": "one must not put spices into it, but one may put [spices] into a dish or a tureen.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "put-where-the-place-does-the-work": [
+  {
+   "find": "let-the-place-do-the-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:4",
+   "account": "On Shabbat a cooked dish may be put in a pit to be guarded, good water into foul water to be cooled, and cold water in the sun to be heated.",
+   "quote": "And good water into foul water for it to be cooled; or cold water in the sun for it to be heated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "let-the-place-do-the-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 4:2",
+   "account": "After the rules on covering food to keep it hot comes the reverse. A jug may be filled with cold water and put under a pillow or blanket to keep it cool.",
+   "quote": "One may fill a jug with [cold water] and place it under a pillow or blanket [to keep it cool].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the water is cold and that the pillow keeps it cool are the translator's brackets.",
+   "checked": "opened"
+  }
+ ],
+ "half-each-and-neither-is-liable": [
+  {
+   "find": "act-split-between-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:1",
+   "account": "A poor man stands outside and a householder inside. If one reaches across and puts a thing into the other's hand, or takes it from there and brings it back over, he is liable and the other exempt. If one only reaches across, and the other takes from his hand or puts into it, both are exempt. The text counts these as two that are four, from inside and from outside.",
+   "quote": "If the poor man reaches his hand inside and the master takes [an object] from it, or places [an object] in it and he carries it out, both are exempt;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "act-split-between-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 10:5",
+   "account": "One who carries a loaf out is liable. If two carry it, both are exempt. If one could not carry it alone and two do, they are liable, but Rabbi Shimon exempts them.",
+   "quote": "If two carry it out, both are exempt. If one could not carry it out and two carry it out, they are liable; But Rabbi Shimon exempts [them].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "act-split-between-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 13:6",
+   "account": "A deer enters a house. One person who shuts the door before it is liable; if two shut it, they are exempt. If one could not shut it and both do, they are liable; Rabbi Shimon exempts them.",
+   "quote": "If two shut it, they are exempt. If one could not shut it, and both shut it, they are liable. Rabbi Shimon exempts them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-to-one-alone-allowed-to-ten": [
+  {
+   "find": "one-with-ten-towels-ten-with-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:5",
+   "account": "One who bathed in a pit or in the waters of Tiberias and dried himself, even with ten towels, must not bring them back in his hand. But ten men may dry face, hands and feet on one towel and bring it back in their hands.",
+   "quote": "But ten men may dry their faces, hands, and feet on one towel and they may bring it [back] in their hands.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hold-the-water-not-the-hand": [
+  {
+   "find": "help-it-to-go-by-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 18:2",
+   "account": "A basket may be turned over before young birds so that they get up and down on it. A runaway hen may be pushed until she goes in. A woman may make her son walk; Rabbi Judah says only if he lifts one foot and sets down another, for if she drags him it is forbidden.",
+   "quote": "One may overturn a basket before young birds, so that they will get up and then get down. A chicken which has run away, they may push her until she re-enters.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "help-it-to-go-by-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 24:3",
+   "account": "One may not stuff a camel or cram its food, nor force feed calves, but may put food in their mouths. Water may be set before geese, chickens and Rhodesian doves, but not before bees or doves in a dove-cote.",
+   "quote": "One may not stuff a camel [with food] nor cram [food into its mouth], but one may put food into its mouth.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "help-it-to-go-by-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 18:3",
+   "account": "On a festival an animal giving birth may be assisted but not delivered. A woman may be delivered even on Shabbat: a midwife is called from place to place, Shabbat is broken for her and the cord is tied. Rabbi Yose says it may be cut too.",
+   "quote": "One may not deliver an animal [in giving birth] on a festival, but one may assist it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tilt-what-you-may-touch": [
+  {
+   "find": "tilt-and-let-it-fall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 4:2",
+   "account": "Food is packed in wool shearings, which may not be handled. The lid is lifted and the shearings fall off by themselves. Rabbi Elazar ben Azariah has the basket tipped on its side, lest one lift the lid and be unable to replace it. The sages say one may take the pot out and put it back.",
+   "quote": "The lid [of the pot] is lifted, and they [the shearings] fall off of their own accord.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tilt-and-let-it-fall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 21:2",
+   "account": "A stone lies on the mouth of a cask: one tilts the cask and it falls. If the cask stands among others, he lifts it up first and then tilts it. If money lies on a cushion, one shakes the cushion and it falls.",
+   "quote": "If it [the cask] is [standing] among [other] casks, he lifts it up, tilts it on its side, and it falls off.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.21?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tilt-and-let-it-fall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 21:3",
+   "account": "Bet Shammai lets one remove bones and nutshells from the table. Bet Hillel says one must take off the whole board and shake it.",
+   "quote": "But Beth Hillel says: one must remove the whole board and shake it off.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.21?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tilt-and-let-it-fall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 24:1",
+   "account": "A traveller caught by dark reaches the outermost courtyard. He takes off what may be handled. For the rest he unties the cords, and the sacks fall by themselves.",
+   "quote": "As for those which may not be handled on Shabbat, he unties the cords and the sacks fall off automatically.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-asked-and-not-stopped": [
+  {
+   "find": "neither-ask-him-nor-stop-him",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:6",
+   "account": "A non-Jew comes to put out a fire. They do not tell him to put it out or not to, because his resting is not their obligation. If a minor comes to put it out, they must not listen to him, because his resting is their obligation.",
+   "quote": "they do not say to him, “extinguish it” or “do not extinguish,” because his resting is not their obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "benefit-only-from-what-he-did-for-himself": [
+  {
+   "find": "he-did-it-for-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:8",
+   "account": "A Gentile lights a lamp, draws water for his animal or makes a plank to leave a ship. An Israelite may use it after him, but if it was done for the Israelite's sake it is forbidden. Once Rabban Gamaliel and the elders were on a ship when a Gentile made such a plank, and they went down by it.",
+   "quote": "If a Gentile lights a lamp, an Israelite may make use of its light. But if [he does it] for the sake of the Israelite, it is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "he-did-it-for-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:4",
+   "account": "If a non-Jew made a coffin or dug a grave for himself, an Israelite may be buried in it. If he made it for the sake of an Israelite, it may never be used for the burial. Reed-pipes he brought on Shabbat may not be used for mourning an Israelite unless they came from near by.",
+   "quote": "But if [he made it] for the sake of an Israelite, [the Israelite] may never be buried in it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "give-everyone-the-rank": [
+  {
+   "find": "all-are-given-the-rank",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 14:4",
+   "account": "One whose hips hurt may be anointed with oil but not with rose oil. Children of royalty may put rose oil on their wounds, since that is what they do on weekdays. Rabbi Shimon says that all Israel are royal children.",
+   "quote": "The children of royalty may anoint their wounds with rose oil, since it is their practice to anoint themselves thus on weekdays. Rabbi Shimon said: all Israel are royal children.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-it-now-and-settle-after": [
+  {
+   "find": "take-now-square-up-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:1",
+   "account": "A man may borrow pitchers of wine or oil from a neighbour, provided he does not say lend them to me. If he is not trusted he leaves his cloak and squares up after Shabbat. On a Passover eve that falls on Shabbat one may leave a cloak and take his lamb the same way.",
+   "quote": "If he does not trust him he may leave his cloak with him [as a pledge] and squares up with him after Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "take-now-square-up-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:3",
+   "account": "In a fire the owner calls to others: come and save for yourselves. If they are clever, they make an account with him after Shabbat.",
+   "quote": "“Come and save for yourselves.” And if they are clever, they make an account with him after Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "named-order-of-carriers-when-the-stop-falls": [
+  {
+   "find": "caught-by-dark-hand-it-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 24:1",
+   "account": "One for whom it grows dark on the road may give his purse to a non-Jew. If none is with him, he puts it on a donkey. At the outermost courtyard he unloads what may be handled, and unties the rest so that it falls.",
+   "quote": "One for whom it becomes dark while on the road, he may give his purse to a non-Jew; And if there is no non-Jew with him, he places it on a donkey.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "respected-persons-breach-beside-the-rule": [
+  {
+   "find": "a-masters-own-breach-is-noted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 5:4",
+   "account": "A cow may not go out with a strap between its horns. Rabbi Elazar ben Azariah's cow used to go out with one, not with the approval of the rabbis. Nothing further is told.",
+   "quote": "Rabbi Elazar ben Azariah’s cow used to go out with a strap between its horns, not with the approval of the rabbis.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-stricter-practice-marked-as-not-the-rule": [
+  {
+   "find": "a-house-stricter-than-the-ruling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 1:9",
+   "account": "After the schools differ on giving clothes to a non-Jewish launderer near Shabbat, Rabban Shimon ben Gamaliel tells what his father's house did. They gave him the white clothing three days before Shabbat.",
+   "quote": "My father’s house was accustomed to giving white clothing to a non-Jewish launderer three days before Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-part-marked-with-its-neighbour": [
+  {
+   "find": "marks-that-tell-which-boards-pair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:3",
+   "account": "Rabbi Jose explains the measure of two letters. It is because of a mark, for so they would write on each board of the tabernacle to know which was its companion.",
+   "quote": "to know which its companion was.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "by-word-of-mouth-but-not-from-the-list": [
+  {
+   "find": "count-aloud-not-from-the-list",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:2",
+   "account": "On Shabbat a man may count his guests and his dishes by word, but not from writing. No reason is given.",
+   "quote": "A man may count his guests and his appetizers/desserts by word, but not from writing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "the-same-act-sorted-by-why",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 2:5",
+   "account": "One who puts out a lamp because he fears non-Jews, robbers or an evil spirit, or so that a sick person may sleep, is exempt. If he does it to spare the lamp, the oil or the wick, he is liable. Rabbi Yose exempts all of these except the wick, because he makes charcoal.",
+   "quote": "If [he does so because] he wants to spare the lamp, the oil, or the wick, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-same-act-sorted-by-why",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 13:3",
+   "account": "One who tears in anger or for his dead is exempt, as are all who damage. One who damages in order to repair is measured as for repairing.",
+   "quote": "But he who damages in order to repair, his measure [for liability] is as for repairing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-same-act-sorted-by-why",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 14:1",
+   "account": "The eight creeping things of the Torah make a man liable whether he hunts or wounds them. For other creeping things wounding is exempt, and hunting is liable only when done for need. A beast or chicken in one's own domain is the reverse: hunting it is exempt, wounding it liable.",
+   "quote": "He who hunts them for need is liable; Not for need, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-same-act-sorted-by-why",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:3",
+   "account": "A man may break open a cask to eat dried figs from it, provided he does not intend to make it into a vessel. The breaking is the same; the intent decides. The text does not say what he owes if he did intend it.",
+   "quote": "A man may break open a cask in order to eat dried figs from it, provided that he does not intend to make the cask into a vessel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-the-usual-way-and-if-it-heals-it-heals": [
+  {
+   "find": "in-the-usual-way-and-if-it-heals-it-heals",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 14:3-4",
+   "account": "One whose teeth hurt may not sip vinegar through them, but may dip his bread in it as usual, and if he is cured, he is cured. A man may eat any food as medicine, but not water of palm trees, because it is for jaundice. For his thirst he may drink even that.",
+   "quote": "but he may dip [his bread in vinegar] in the usual manner, and if he is cured, he is cured.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "in-the-usual-way-and-if-it-heals-it-heals",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:6",
+   "account": "One may not set a broken bone. One whose hand or foot is dislocated may not agitate it hard in cold water. He may bathe it in the usual way, and if it heals, it heals.",
+   "quote": "he must not agitate it violently in cold water but he may bathe it in the usual way, and if it heals, it heals.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-may-still-be-done-at-twilight": [
+  {
+   "find": "what-may-still-be-done-at-twilight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 2:7",
+   "account": "It is doubtful whether it is night. They do not tithe what is certainly untithed, do not immerse utensils and do not kindle lights. They may tithe doubtfully tithed produce, set up an eruv and store hot food.",
+   "quote": "But they can tithe doubtfully tithed produce, and they can set up an eruv, and they can store hot food.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sweep-the-fire-before-using-its-heat": [
+  {
+   "find": "sweep-the-fire-before-using-its-heat",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 3:1",
+   "account": "A stove heated with stubble or straw may take a cooked dish. If heated with peat or wood, it must first be swept out or covered with ashes. Bet Shammai allows hot water but not a dish, and taking off but not putting back; Bet Hillel allows both.",
+   "quote": "If it was heated with peat or wood, one may not place [a dish on it] until he sweeps it out or covers it with ashes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sweep-the-fire-before-using-its-heat",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 3:2",
+   "account": "An oven heated even with stubble or straw may not take a dish inside or on top. A single stove is placed between the two: with stubble or straw it is like a double stove, with peat or wood like an oven.",
+   "quote": "If a single stove was heated with stubble or straws, it is like a double stove; With peat or wood, it is like an oven.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-roundabout-means-is-still-the-act": [
+  {
+   "find": "a-roundabout-means-is-still-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 3:4",
+   "account": "The people of Tiberias ran a pipe of cold water through an arm of the hot springs. The sages told them that on Shabbat it is like water heated on Shabbat, forbidden for washing and drinking. On a festival it is like water heated on a festival, forbidden for washing but permitted for drinking.",
+   "quote": "if this happened on the Shabbat, it is like hot water heated on the Shabbat, and is forbidden both for washing and for drinking;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-roundabout-means-is-still-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 3:3",
+   "account": "One may not place an egg beside a boiler to roast lightly, nor break it into a hot cloth, though Rabbi Yose permits this. Nor may one put it away in hot sand or road dust to be roasted.",
+   "quote": "And one may not put it away in hot sand or road dust for it to be roasted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "worn-or-carried": [
+  {
+   "find": "worn-or-carried",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 5:2-4",
+   "account": "A donkey may go out with its saddle-cloth if it is tied on, and not if it is loose. Goats may go out with tied udders; Rabbi Yose forbids it, and Rabbi Judah allows it to dry them up but not to save the milk.",
+   "quote": "A donkey may go out with its saddle-cloth if it is tied to it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "worn-or-carried",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:2",
+   "account": "A man may not go out with a single sandal if he has no wound on his foot, nor with an amulet that is not from an expert, nor with armour. If he does, he is not liable for a sin-offering.",
+   "quote": "Nor with a single [sandal] if he has no wound on his foot; Nor with tefillin, Nor with an amulet, if it is not from an expert;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "worn-or-carried",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:4",
+   "account": "A man who goes out with a sword, bow or spear owes a sin-offering. Rabbi Eliezer says they are ornaments for him. The sages say they are nothing but a disgrace and cite the verse of swords beaten into plowshares.",
+   "quote": "Rabbi Eliezer says: they are ornaments for him. But the sages say, they are nothing but a disgrace,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "worn-or-carried",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:8",
+   "account": "A cripple may go out with his wooden stump, says Rabbi Meir; Rabbi Yose forbids it. His supports may go out and even enter the Temple court. His chair and its supports may do neither, and an artificial arm is clean but may not go out.",
+   "quote": "A crippled person [lacking a leg] may go out with his wooden stump, the words of Rabbi Meir. Rabbi Yose forbids it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "measured-by-the-least-that-does-a-job": [
+  {
+   "find": "measured-by-the-least-useful-amount",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 8:1-7",
+   "account": "Wine is measured by enough to mix a cup, milk by a swallow, honey by enough for a scab, paper by a tax-collector's receipt, ink by two letters, a pebble by enough to throw at a bird. Rabbi Shimon says all the liquids are a revi'it, and the other measures were stated only for those who put them away.",
+   "quote": "milk, as much as is swallowed at a time; honey, as much as is placed on a scab; oil, as much as is required to rub on a small limb;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "measured-by-the-least-useful-amount",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 9:5",
+   "account": "Wood is measured by what boils a light egg, and spices by what seasons one; spices combine with each other. Dye stuffs are measured by a cloth the size of a hairnet, and cleaning stuffs by washing such a cloth. Rabbi Judah measures these last by what removes the stain.",
+   "quote": "Nutshells, pomegranate peel, woad and madder, as much as is required for dyeing a small piece of cloth the size of a hairnet.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "measured-by-the-least-useful-amount",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:2",
+   "account": "One act has two measures by its aim. Gathering wood or grass to improve the ground counts in any amount. Gathered for fire, wood counts from enough to boil a light egg; grass for an animal, from as much as fits a kid's mouth.",
+   "quote": "if in order to effect an improvement, [he is liable] for any amount; if for lighting a fire, as much as is required for boiling a light egg.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "size-by-day-or-by-guests": [
+  {
+   "find": "size-by-day-or-by-guests",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 20:2",
+   "account": "One may make anumlin on Shabbat. Rabbi Judah says on Shabbat in a cup, on festivals in a jug, on the middle days in a barrel. Rabbi Zadok says it all depends on the guests.",
+   "quote": "on Shabbat [it may only be made] in a cup; on festivals, in a jug; and on the intermediate days of festivals in a barrel. Rabbi Zadok says: it all depends on the [number of] guests.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-for-guests-not-for-the-store": [
+  {
+   "find": "cleared-for-guests-not-for-the-store",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 18:1",
+   "account": "One may clear away four or five baskets of straw or produce for guests or so the study hall is not neglected, but not the storehouse. Pure terumah and doubtfully tithed produce may be moved, untithed produce may not. Lupinus may because goats eat it, and Rabban Shimon ben Gamaliel permits luf because ravens do.",
+   "quote": "One may clear away even four or five baskets of straw or produce to make room for guests or on account of the neglect of the study hall, but not the storehouse.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-even-when-it-comes-by-itself": [
+  {
+   "find": "barred-even-when-it-comes-by-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:1",
+   "account": "Fruit may not be squeezed for its juice, and juice that comes out by itself is prohibited. Rabbi Judah permits it if the fruit was meant for food and prohibits it if meant for juice. Honey that oozes from combs crushed on the eve is forbidden too, but Rabbi Eleazar permits it.",
+   "quote": "One may not squeeze fruit in order to get out their juices, and if they exude of their own accord they are prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "but-not-in-sight-of-the-people": [
+  {
+   "find": "but-not-in-sight-of-the-people",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:4",
+   "account": "A man's clothes fall into water on the road. He may walk on in them without concern. At the outer courtyard he may spread them in the sun, but not in sight of the people.",
+   "quote": "When he reaches the outer courtyard he may spread them out in the sun, but not in sight of the people.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "override-covers-the-whole-chain": [
+  {
+   "find": "life-opens-the-whole-stop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 18:3",
+   "account": "On a festival an animal may be assisted in birth but not delivered. A woman may be delivered on Shabbat, a midwife is called for her from place to place, Shabbat is desecrated on her account, and the cord is tied. Rabbi Yose says it may be cut too.",
+   "quote": "One may deliver a woman [in giving birth] on Shabbat, summon a midwife for her from place to place, desecrate Shabbat on her account, and tie up the umbilical cord.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "any-amount-of-what-is-kept": [
+  {
+   "find": "any-amount-of-what-is-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 9:6",
+   "account": "Pepper, spices, metals, stones or earth of the altar, and worn-out scrolls and their covers count in any amount. A reason stands only at the end of the list: they are stored away in order to hide them. Rabbi Judah adds the service vessels of idols and cites a verse that nothing doomed may stick to your hand.",
+   "quote": "worn-out pieces of scrolls or their worn-out covers, in whatever quantity, because they are stored away in order to hide them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Whether the reason covers the altar pieces as well as the scrolls is not said; it does not fit pepper or metals.",
+   "checked": "opened"
+  },
+  {
+   "find": "any-amount-of-what-is-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 9:7",
+   "account": "A clean locust counts at any size when alive, and from the size of a dried fig when dead. The bird of the vineyards counts at any size, alive or dead, because it is stored for a medicine. Rabbi Judah adds a live unclean locust, stored for a child to play with.",
+   "quote": "The bird of the vineyards, whether live or dead, whatever its size, because they store it for a medicine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-for-him-who-kept-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 9:6-7",
+   "account": "Some things count in any amount because of why they are kept: worn-out scrolls are stored away to hide them, the bird of the vineyards is kept for a medicine. Rabbi Judah adds a live unclean locust, since it is kept for a child to play with.",
+   "quote": "because they are stored away in order to hide them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "loosen-but-do-not-tighten": [
+  {
+   "find": "loosen-but-do-not-tighten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 20:5",
+   "account": "A householder's clothes press may be undone on Shabbat but not forced down. A launderer's press may not be touched. Rabbi Judah says that if it was undone before Shabbat, one may unfasten the whole and remove it.",
+   "quote": "A householder’s clothes press one may undo it, but not force it down. But a launderer’s [press] one may not touch it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "high-bar-to-start-low-bar-to-continue": [
+  {
+   "find": "starting-takes-more-than-adding",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 13:1",
+   "account": "Rabbi Eliezer makes a weaver liable for three threads at the beginning, or one thread added to woven stuff. The sages say that at the beginning or the end the standard is two.",
+   "quote": "whether at the beginning or at the end, the standard [for liability] is two threads.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-could-not-be-done-before": [
+  {
+   "find": "only-what-could-not-be-done-before",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:1",
+   "account": "If the circumcision knife was not brought on the eve of Shabbat, Rabbi Eliezer says it must be brought on Shabbat, and one may even cut wood for charcoal to make an iron tool. Rabbi Akiva's principle is that work which could be done on the eve does not supersede Shabbat, and what could not be done on the eve does.",
+   "quote": "any [manner of] work which could be performed on the eve of Shabbat does not supersede Shabbat; but that which could not be performed on the eve of Shabbat does supersede Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-what-could-not-be-done-before",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:2",
+   "account": "The acts of the circumcision itself may all be done on Shabbat: cutting, uncovering, sucking, the compress and cumin. What serves it and was left undone gets no such pass: cumin not ground before must be chewed, and a cloak may not be made in the first place.",
+   "quote": "They may not make a cloak for it in the first place, but he may wrap a rag about it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "named-beforehand": [
+  {
+   "find": "made-ready-before-or-left-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 3:6",
+   "account": "A vessel may not be placed under a lamp to catch oil, but it may stay if put there before sunset. Even so one may not benefit from the oil, because it is not prepared.",
+   "quote": "But if it was placed there before sunset it is permitted. Yet one may not benefit from it because it is not prepared (mukhan).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "made-ready-before-or-left-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 18:2",
+   "account": "Bundles of straw, twigs or young shoots may be carried if they were prepared as animal food. If they were not, they may not be carried.",
+   "quote": "if they were prepared as animal food, they may be carried; if not, they may not be carried.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.18?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "made-ready-before-or-left-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 24:4",
+   "account": "One may cut up gourds before beasts and a carcass before dogs. Rabbi Judah says that if it was not a carcass by the eve of Shabbat it is forbidden, because it was not prepared.",
+   "quote": "if it was not carcass by the eve of Shabbat it is forbidden, because it was not prepared.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-the-window-needs": [
+  {
+   "find": "release-only-what-the-day-needs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 24:5",
+   "account": "Vows may be annulled on Shabbat, and people may ask to be released from vows when this is necessary for Shabbat.",
+   "quote": "and they may be asked [to release vows] when these are necessary for Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-staging-tomorrow-from-today",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 15:3",
+   "account": "One may fold clothes and spread beds on Shabbat evening for use on Shabbat, but not on Shabbat for the day after. Rabbi Yishmael lets one do so on Yom Kippur for Shabbat. Rabbi Akiva says the Shabbat fat is not offered on Yom Kippur, nor that of Yom Kippur on Shabbat.",
+   "quote": "but not on Shabbat for [use on] the day after Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.15?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-staging-tomorrow-from-today",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:3",
+   "account": "One may not go to the Shabbat border to wait for nightfall in order to hire workers or bring in produce. He may go to watch his field, and then bring produce back with him. Abba Shaul's rule: whatever I have a right to ask to be done, I may go to wait for.",
+   "quote": "One may not go to the Shabbat border to await nightfall in order to hire laborers or bring in produce;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-staging-tomorrow-from-today",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:4",
+   "account": "One may go to the border before nightfall for the affairs of a bride or of a corpse, to bring a coffin and shrouds.",
+   "quote": "One may go to the Shabbat border before nightfall in order to attend to the affairs of a bride or of a corpse to bring him a coffin and shrouds.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "save-only-what-this-day-needs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:2",
+   "account": "If fire breaks out on the eve of Shabbat, food for three meals may be saved; in the morning, two; at minhah, one. What fits a person is saved for a person and what fits a beast for a beast. Rabbi Yose says three meals at all times.",
+   "quote": "If in the morning, food for two meals may be saved. If at [the time of] minhah, food for one meal. Rabbi Yose says: at all times we may save food for three meals.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "save-only-what-this-day-needs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:3-4",
+   "account": "One may save a whole basket of loaves though it holds a hundred meals. A man may put on all the clothes he can wear, carry them out, and go back for more; Rabbi Yose says only eighteen pieces. He may call others to come and save with him.",
+   "quote": "One may save a basket full of loaves, even if it contains [enough for] a hundred meals,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "save-only-what-this-day-needs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:1",
+   "account": "A cask of wine breaks. The owner may save from it enough for three meals, and may tell others to come and save for themselves, provided it is not sponged up.",
+   "quote": "A cask [of wine] which was broken, one may save from it the requirements for three meals.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "graded-acts-against-graded-days": [
+  {
+   "find": "set-it-up-or-only-use-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 20:1",
+   "account": "Rabbi Eliezer lets one hang a strainer on a festival and pour wine through a hung one on Shabbat. The sages forbid both, and allow only pouring through a hung one on a festival.",
+   "quote": "one may not suspend a strainer on festivals, nor pour [wine] through a suspended [strainer] on Shabbat, but one may pour [it] through a suspended [strainer] on festivals.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-sure-case-overrides": [
+  {
+   "find": "a-doubtful-case-gets-no-override",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:3",
+   "account": "The infant is bathed and circumcised on Shabbat. For one about whom there is doubt, and for a hermaphrodite, they may not desecrate Shabbat. Rabbi Judah permits it for a hermaphrodite.",
+   "quote": "For one who about whom it is doubtful, and a hermaphrodite, they may not desecrate Shabbat But Rabbi Judah permits [it] in the case of a hermaphrodite.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-do-we-know-asked-of-every-rule": [
+  {
+   "find": "how-do-we-know",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 9:1-3",
+   "account": "Rabbi Akiva asks from where we know that an idol defiles by being carried, and cites a verse that likens it to a menstruant. The same question is then put to a ship's cleanness, five kinds of seed in one furrow, bathing on the third day and the crimson strap on the goat. Each gets one verse.",
+   "quote": "How do we know that a ship is clean? Because it is said, “The way of a ship is in the midst of the sea” (Proverbs 30:19).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "definition-by-one-founding-work": [
+  {
+   "find": "the-old-service-fixes-the-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 11:1-2",
+   "account": "For throwing from one private domain to another across public ground, Rabbi Akiva makes a man liable and the sages exempt him. Then a finer case: two balconies stand in one row over public ground. One who hands a thing across is liable, one who throws it is exempt, for such was the service of the Levites. They had two wagons one behind the other, and handed the boards across but did not throw them.",
+   "quote": "[and] they reached over the boards from one to another, but they did not throw.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-old-service-fixes-the-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:3",
+   "account": "Why two letters make a man liable is explained by Rabbi Jose from the tabernacle. They made one liable because of the mark, since this is how they wrote on each board.",
+   "quote": "they made one liable for writing two letters only because [he makes] a mark, since this is how they would write on each board of the tabernacle,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "override-in-the-open-or-before-witnesses": [
+  {
+   "find": "openly-or-hidden-before-witnesses",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:1",
+   "account": "Rabbi Eliezer says that one who did not bring the instrument on the eve must bring it on Shabbat uncovered. In times of danger he hides it on the testimony of witnesses.",
+   "quote": "he must bring it on Shabbat uncovered; but in [times of] danger he hides it on the testimony of witnesses.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "only-equal-measures-add-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 7:4",
+   "account": "Straw is measured by a cow's mouthful, clover by a lamb's, grasses by a goat's. They do not combine, because they are not alike in their standards. Human foods are all measured by a dried fig, and they do combine, except for shells, stalks and the like.",
+   "quote": "And they do not combine with each other, because they are not alike in their standards.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "intent-read-at-start-and-at-finish": [
+  {
+   "find": "judged-at-both-ends",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 11:6",
+   "account": "A man throws something and remembers it is Shabbat after it leaves his hand; if another person or a dog catches it, or it is burnt, he is not liable. The general rule follows: a sin-offering is owed only if both the beginning and the end of the act are unwitting. If one end is unwitting and the other intentional, he is not liable, whichever way round it is. (This English then adds an exception for when both ends are intentional, which does not sit with the rule as first stated.)",
+   "quote": "all who are liable to sin-offerings are liable only if the beginning and the end [of the forbidden action] are unwitting.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-that-blocks-and-no-that-also-charges": [
+  {
+   "find": "forbidden-but-no-offering-owed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:1",
+   "account": "A woman may not go out with ribbons, unsewn frontlets, a necklace, a ring without a signet or an unpierced needle. If she does go out with these, she is not liable to a sin-offering.",
+   "quote": "But if she goes out with these, she is not liable to a sin-offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "forbidden-but-no-offering-owed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:3",
+   "account": "With a pierced needle, a signet ring, a brooch, a spice tie or a perfume vial she is liable, says Rabbi Meir. The sages say she is not liable for the spice tie and the vial.",
+   "quote": "But the sages say that she is not liable in the case of a spice tie and a perfume vial.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "forbidden-but-no-offering-owed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 10:6",
+   "account": "One pares his nails with each other or his teeth, or a woman braids her hair or paints her eyelids. Rabbi Eliezer makes them liable. The rabbis only forbid it, because of shevuth.",
+   "quote": "Rabbi Eliezer makes them liable, But the rabbis forbid [these actions] because of “shevuth.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "it-counts-for-the-one-who-kept-it": [
+  {
+   "find": "it-counts-for-him-who-kept-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 7:3",
+   "account": "One who carries out what is fit to store and what people generally store is liable. For what is not fit and people do not store, only he who stores it is liable.",
+   "quote": "But whatever is not fit to store and people do not [generally] store things like it, and one carries it out on Shabbat, only he that stores it is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "it-counts-for-him-who-kept-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 10:1",
+   "account": "One who stored something for planting, as a sample or for medicine is liable for carrying out any amount; all others only for the standard measure. If he carries it back again, he too is liable only for the standard measure.",
+   "quote": "If one stores something for planting, for a sample, or for medicine, and [then] carries it out on Shabbat, he is liable no matter the size.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "defined-by-the-usual-way-so-the-odd-way-escapes": [
+  {
+   "find": "only-the-way-people-do-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 10:3",
+   "account": "One who carries with right or left hand, in his lap or on his shoulder is liable, since this is how the children of Kohat carried. With his foot, mouth, elbow, hair or shoe he is not liable, because he has not carried as people generally do.",
+   "quote": "he is not liable, because he has not carried [it] out as people [generally] carry out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-the-way-people-do-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:3-5",
+   "account": "Writing two letters with either hand makes a man liable. Writing with the back of the hand, the foot, the mouth or the elbow leaves him exempt.",
+   "quote": "[If he wrote] with the back of his hand, with his foot, with his mouth, or with his elbow;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tilt-and-let-it-fall",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 20:5",
+   "account": "Straw on a bed may not be moved with the hand, but may be moved with the body. If it is animal feed, or a pillow or sheet was on it, it may be moved with the hand.",
+   "quote": "The straw [lying] upon a bed one may not move it with his hand, but he may move it with his body.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.20?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fear-recorded-as-a-fear": [
+  {
+   "find": "i-fear-he-may-be-liable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:7",
+   "account": "The text allows a dish to be turned over a lamp so the beams do not catch, over an infant's excrement, and over a scorpion so that it does not bite. Rabbi Judah then tells that an incident came before Rabban Yohanan ben Zakkai in Arabia, and he said he feared the man may be liable for a sin-offering. The permission stands beside it.",
+   "quote": "an incident came before Rabban Yohanan ben Zakkai in Arabia and he said, “I fear that he may be liable for a sin-offering.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "i-fear-he-may-be-liable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:3",
+   "account": "One may not put wax on a hole in a cask, because he smooths it. Rabbi Judah says a case came before Rabbi Yohanan ben Zakkai in Arav, and he too answered only with a fear about a sin-offering.",
+   "quote": "a case came before Rabbi Yohanan ben Zakkai in Arav and he said, “I fear [that he may be liable] to a sin-offering.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-item-done-was-it-too-soon-or-overdue": [
+  {
+   "find": "the-wrong-one-by-mistake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:4",
+   "account": "A man has one infant due on Shabbat and another due after it, and by mistake circumcises the later one on Shabbat: he is liable. If the other was due on the eve, and he did that one on Shabbat, Rabbi Eliezer holds him liable to a sin-offering and Rabbi Joshua exempts him.",
+   "quote": "Rabbi Eliezer holds [him] liable to a sin-offering, but Rabbi Joshua exempts [him].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-amount-or-all-of-it": [
+  {
+   "find": "a-part-that-is-already-a-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:3",
+   "account": "After the rule that writing two letters makes one liable, Rabbi Judah says that we find a short name as part of a long one. Shem is in Shimon or Shmuel, Noah in Nahor, Dan in Daniel, Gad in Gaddiel.",
+   "quote": "we find a short name [forming part] of a long name: “Shem” as part of “Shimon” or “Shmuel”,",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "the-example-is-not-the-limit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:6",
+   "account": "Arabian women may go out veiled and Medean women with cloaks thrown over their shoulders. Then: indeed all people may, but the sages spoke of prevailing custom.",
+   "quote": "Indeed, all people [may do likewise] but that the sages spoke of prevailing custom.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-example-is-not-the-limit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:9",
+   "account": "Boys may go out with garlands and royal children with bells. All people may do so, but the sages spoke of the usual practice.",
+   "quote": "and all people [may do likewise], but the sages spoke of the usual practice.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-for-its-origin-not-its-working": [
+  {
+   "find": "a-remedy-barred-for-whose-way-it-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:10",
+   "account": "Rabbi Meir lets one go out with a locust's egg, a fox's tooth or a nail from a crucified convict for healing. The sages say it is forbidden even on weekdays on account of the ways of the Amorite.",
+   "quote": "even on weekdays this is forbidden on account of “the ways of the Amorite”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "less-of-it-is-still-it": [
+  {
+   "find": "the-small-version-is-the-same-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 14:2",
+   "account": "One may not prepare brine on Shabbat, but may prepare salt water and dip his bread in it. Rabbi Yose objects that this is brine, whether much or little. The salt water allowed, he says, is that where oil is first put into the water or the salt.",
+   "quote": "but that is brine, whether [one prepares] much or little?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.14?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "past-use-or-only-present-use": [
+  {
+   "find": "barred-for-past-use-or-only-while-in-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 3:6",
+   "account": "On Shabbat a new lamp may be handled but not an old one. Rabbi Shimon says that all lamps may be handled, except one that is burning on Shabbat. No ruling between them is given.",
+   "quote": "They may handle a new lamp but not an old one. Rabbi Shimon says: all lamps may be handled, except a lamp [actually] burning on Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the old lamp is barred because it has been used is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "one-sign-counted-for-what-it-means": [
+  {
+   "find": "one-sign-that-stands-for-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:5",
+   "account": "Two letters are the measure for writing. A man writes one letter as an abbreviation. Rabbi Joshua ben Bathyra declares him liable, and the sages exempt him.",
+   "quote": "If he wrote one letter as an abbreviation: Rabbi Joshua ben Bathyra declares him liable, But the sages exempt him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hem-it-in-where-you-may-not-end-it": [
+  {
+   "find": "wall-off-the-fire",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:5",
+   "account": "Rabbi Shimon ben Nannas lets one spread a goat skin over a chest that has caught fire, because it singes. One may make a barrier of vessels, full or empty, so the fire does not travel. Rabbi Yose forbids new earthen vessels full of water, because they will burst and put the fire out.",
+   "quote": "And one may make a barrier with all vessels, whether full [of water] or empty, that the fire should not travel onward.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-one-who-closed-the-last-gap": [
+  {
+   "find": "the-one-who-closed-the-gap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 13:7",
+   "account": "One man sits in a doorway without filling it and a second sits down and fills it: the second is liable. If the first fills it and a second sits beside him, the first is liable and the second exempt, even if the first then gets up and leaves. It is likened to one who shuts his house to guard it and a deer is found guarded inside.",
+   "quote": "even if the first [then] rises and goes away, the first is liable and the second is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-the-errors-behind-not-the-acts": [
+  {
+   "find": "one-error-or-many-breaches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 7:1",
+   "account": "One who forgets the basic law of Shabbat and does many labours on many Shabbatot owes one sin-offering. One who knows the law owes one for each Shabbat. One who knows it is Shabbat owes one for every primary labour. Many labours of the same category make only one.",
+   "quote": "anyone who forgets the fundamental law of Shabbat and performs many labors on many Shabbatot, is liable for only one sin-offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-error-or-many-breaches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:6",
+   "account": "The unit of error is argued over in a small case. A man writes two letters in two states of unawareness, one in the morning and one in the evening. Rabban Gamaliel holds him liable; the sages exempt him.",
+   "quote": "He who writes two letters in two states of unawareness, one in the morning and one in the evening: Rabban Gamaliel declares him liable; But the sages exempt him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "aim-or-result-stated-for-each-penalty": [
+  {
+   "find": "what-was-aimed-at-against-what-came",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 10:4",
+   "account": "A man means to carry a thing before him and it slips behind: he is not liable. He means it behind and it comes round to the front: he is liable. A woman with an apron is liable either way, because it is normal for it to turn. Rabbi Judah adds those who receive notes.",
+   "quote": "If one intends to carry out [an object] in front of him, but it comes around behind him, he is not liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-was-aimed-at-against-what-came",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 11:3",
+   "account": "One who throws a thing within four cubits is exempt even if it rolls beyond them. One who throws it beyond four cubits is liable even if it rolls back within.",
+   "quote": "If one threw [something] within four cubits and it rolled beyond four cubits, he is exempt;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-was-aimed-at-against-what-came",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 12:5",
+   "account": "In a list of those who write and are exempt stands a man who intends to write one letter, a cheth, but writes two zayyinin. Two letters stand there, which is the measure for liability, yet he is exempt. No reason is given.",
+   "quote": "If he intended to write a cheth but wrote two zayyinin;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "freeze-as-two-lists-mend-and-make": [
+  {
+   "find": "may-go-on-may-not-begin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 4:2",
+   "account": "If a pot was not covered while it was still day, it may not be covered after nightfall. If it was covered and became uncovered, it may be covered again.",
+   "quote": "If he did not cover it [a pot] while it was yet day, it may not be covered after nightfall. If it was covered but became uncovered, it may be recovered.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "may-go-on-may-not-begin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:5",
+   "account": "A woman may go out with a peppercorn or lump of salt in her mouth, provided she does not first put it there on Shabbat. If it falls out, she may not put it back.",
+   "quote": "providing that she does not put it in her mouth in the first place on Shabbat, And if it falls out, she may not put it back.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "may-go-on-may-not-begin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 6:7",
+   "account": "A woman may weight her cloak with a stone, nut or coin, provided she does not attach the weight in the first place on Shabbat.",
+   "quote": "providing that she does not attach the weight in the first place on Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-near-method-allowed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 24:2",
+   "account": "Before cattle one may untie bundles of hay and spread out large sheaves, but not hardened twigs. One may not chop unripe grain or carobs for them. Rabbi Judah permits carobs for small beasts.",
+   "quote": "One may untie bundles of hay in front of cattle and one may spread out large sheaves, but not small hardened twigs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.24?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-when-no-more-of-that-work-is-needed": [
+  {
+   "find": "done-when-no-further-step-is-needed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 13:5",
+   "account": "Rabbi Judah makes one liable for driving a bird into a tower trap or a deer into a house. The sages add courtyard and corral for the deer, and Rabban Shimon ben Gamaliel says not all corrals are the same. The general rule: if it lacks further work of hunting he is exempt, and if it does not, he is liable.",
+   "quote": "if it lacks further work of hunting, he is exempt. If it does not lack further work of hunting, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.13?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "done-when-no-further-step-is-needed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 22:2",
+   "account": "What was not put in hot water before Shabbat may still be rinsed with hot water. Old salted fish, small salted fish and Spanish colius may not, because rinsing completes their preparation.",
+   "quote": "because their rinsing completes their preparation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.22?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-remnant-at-the-deciding-spot-voids-it": [
+  {
+   "find": "left-undone-at-the-core-is-not-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 19:6",
+   "account": "Flesh covering the greater part of the corona invalidates the circumcision, and the man may not eat terumah. If he is chubby it must be repaired for appearance' sake. One who circumcises but does not uncover it is as though he had not circumcised.",
+   "quote": "If one circumcises but does not uncover the circumcision, it is as though he has not circumcised.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.19?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dying-is-not-yet-dead": [
+  {
+   "find": "the-last-service-given-too-soon",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 23:5",
+   "account": "The needs of the dead may be done on Shabbat, but the eyes may not be closed then. Nor may they be closed on a weekday when he is about to die. He who closes the eyes of a dying person at the point of death is a murderer.",
+   "quote": "he who closes the eyes [of a dying person] at the point of death is a murderer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.23?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "asked-both-ways-and-answered-with-two-lists": [
+  {
+   "find": "with-what-may-and-with-what-may-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 4:1",
+   "account": "The same double question is asked about covering food. Peat, compost, salt, lime and sand are barred moist or dry; straw, grape-skins, rags and grasses only when moist. Garments, produce, doves' wings and sawdust are allowed. Rabbi Judah forbids fine flax and permits coarse.",
+   "quote": "In what things may they cover up [food], and in what things may they not cover it up?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "with-what-may-and-with-what-may-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 5:1",
+   "account": "It is asked with what an animal may go out and with what it may not. The camel has its bit, the female camel its nose-ring, the Libyan donkey its iron bridle, the horse its chain. The barred list follows two mishnahs later under the second half of the question.",
+   "quote": "With what may an animal go out [on Shabbat], and with what may it not go out?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unread-and-still-saved-from-the-fire": [
+  {
+   "find": "saved-though-we-do-not-read-them",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shabbat 16:1",
+   "account": "All sacred writings may be saved from a fire, whether read from or not, and in whatever language they must be stored. They are not read because of the neglect of the study house. They may be taken into a closed alley; Ben Batera says even an open one.",
+   "quote": "And why do we not read them? Because of the neglect of the study house.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shabbat.16?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

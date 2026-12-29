@@ -3729,9 +3729,7 @@
    "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
    "scholar": "The ruling never speaks of the foul.",
    "checked": "opened"
-  }
- ],
- "honour-beside-the-ranking": [
+  },
   {
    "find": "rank-overridden-by-a-sign",
    "work": "Aeneid",
@@ -4620,6 +4618,19 @@
    "place": "Aeneid 2, the postern Andromache used",
    "account": "Behind Priam's halls is a hidden doorway by which Andromache used to bring her boy to his grandfather. Aeneas comes that way up to the roof while the Greeks press the front.",
    "quote": "There was a blind doorway giving passage through the range of Priam's halls by a solitary postern",
+   "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
+   "checked": "opened"
+  }
+ ],
+ "same-result-whoever-does-it": [
+  {
+   "find": "two-ways-out-one-end",
+   "work": "Aeneid",
+   "author": "Virgil",
+   "date": "19 BC",
+   "place": "Aeneid 9, Helenor and Lycus",
+   "account": "Only Helenor and Lycus struggle out of the fallen tower. Helenor sees that he is surrounded and rushes to his death where the weapons are thickest. Lycus, the faster, runs to the wall and reaches for his comrades' hands, and Turnus tears him down with a piece of the wall.",
+   "quote": "Scarcely do Helenor alone and Lycus struggle out",
    "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
    "checked": "opened"
   }
@@ -6341,6 +6352,17 @@
    "quote": "whosoever hath sullied thy body with a wound shall pay death for due",
    "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
    "checked": "opened"
+  },
+  {
+   "find": "what-marks-him-out-draws-the-blow",
+   "work": "Aeneid",
+   "author": "Virgil",
+   "date": "19 BC",
+   "place": "Aeneid 11, Opis sees Arruns shine",
+   "account": "From the mound Opis marks Arruns, glittering in his arms and idly glad. She calls him to his doom and shoots.",
+   "quote": "As she saw him glittering in arms and idly exultant",
+   "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
+   "checked": "opened"
   }
  ],
  "help-on-one-side-is-matched-on-the-other": [
@@ -6682,6 +6704,18 @@
    "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
    "scholar": "That the son was never told the reason is not said either way.",
    "checked": "opened"
+  },
+  {
+   "find": "works-stop-with-the-ruler",
+   "work": "Aeneid",
+   "author": "Virgil",
+   "date": "19 BC",
+   "place": "Aeneid 4, the unfinished towers of Carthage",
+   "account": "While Dido leads Aeneas about and sits late to hear his story, the towers stop rising. The people no longer train in arms, nor does anyone work on harbour or bastion. Walls and engines hang broken off.",
+   "quote": "the works hang broken off, vast looming walls and engines towering into the sky",
+   "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
+   "scholar": "The poem sets her love and the stopped works side by side; that the one causes the other is a reader's inference.",
+   "checked": "opened"
   }
  ],
  "judge-stops-it-once-it-is-decided": [
@@ -6924,20 +6958,6 @@
    "account": "Aeneas says that lately no weapons or crowds of Greeks moved him. Now every breath and noise frightens him, for his companion and his burden. Soon after, a scare sends him off the known streets and Creusa is lost.",
    "quote": "am now terrified at every breath, startled by every noise, thrilling with fear alike for my companion and my burden.",
    "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
-   "checked": "opened"
-  }
- ],
- "stops-when-its-driver-looks-away": [
-  {
-   "find": "works-stop-with-the-ruler",
-   "work": "Aeneid",
-   "author": "Virgil",
-   "date": "19 BC",
-   "place": "Aeneid 4, the unfinished towers of Carthage",
-   "account": "While Dido leads Aeneas about and sits late to hear his story, the towers stop rising. The people no longer train in arms, nor does anyone work on harbour or bastion. Walls and engines hang broken off.",
-   "quote": "the works hang broken off, vast looming walls and engines towering into the sky",
-   "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
-   "scholar": "The poem sets her love and the stopped works side by side; that the one causes the other is a reader's inference.",
    "checked": "opened"
   }
  ],
@@ -7221,19 +7241,6 @@
    "place": "Aeneid 7, Latinus' palace",
    "account": "In the old palace of Picus the kings receive the sceptre and the fasces. It is their senate-house and their sacred dining-hall. Cedar images of the forefathers stand in the entry in a row, and captured arms hang on the doors. Latinus receives the envoys there.",
    "quote": "Here their kings receive the inaugural sceptre, and have the fasces first raised before them; this temple was their senate-house; this their sacred banqueting-hall",
-   "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
-   "checked": "opened"
-  }
- ],
- "opposite-responses-same-end": [
-  {
-   "find": "two-ways-out-one-end",
-   "work": "Aeneid",
-   "author": "Virgil",
-   "date": "19 BC",
-   "place": "Aeneid 9, Helenor and Lycus",
-   "account": "Only Helenor and Lycus struggle out of the fallen tower. Helenor sees that he is surrounded and rushes to his death where the weapons are thickest. Lycus, the faster, runs to the wall and reaches for his comrades' hands, and Turnus tears him down with a piece of the wall.",
-   "quote": "Scarcely do Helenor alone and Lycus struggle out",
    "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
    "checked": "opened"
   }
@@ -7701,19 +7708,6 @@
    "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
    "checked": "opened",
    "simile": true
-  }
- ],
- "avenger-named-before-the-deed": [
-  {
-   "find": "what-marks-him-out-draws-the-blow",
-   "work": "Aeneid",
-   "author": "Virgil",
-   "date": "19 BC",
-   "place": "Aeneid 11, Opis sees Arruns shine",
-   "account": "From the mound Opis marks Arruns, glittering in his arms and idly glad. She calls him to his doom and shoots.",
-   "quote": "As she saw him glittering in arms and idly exultant",
-   "source": "https://www.gutenberg.org/cache/epub/22456/pg22456-images.html",
-   "checked": "opened"
   }
  ]
 }

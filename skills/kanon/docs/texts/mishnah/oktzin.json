@@ -1,0 +1,303 @@
+{
+ "handle-and-husk": [
+  {
+   "find": "handle-and-husk",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 1:1",
+   "account": "A stalk or shell is sorted by two tests: do you hold the fruit by it, and does it protect the fruit? A handle that does not protect passes impurity but is not counted in the size. A husk that protects passes it and is counted. A part that does neither is outside altogether.",
+   "take": "For any attachment ask separately 'can harm pass through it?' and 'does it count toward the size?'. A client library may be a handle: in the security scope, outside the feature count.",
+   "quote": "That which serves as a handle but does not protect, both contracts uncleanness and conveys uncleanness; but it is not included.",
+   "source": "https://www.sefaria.org/Mishnah_Oktzin.1.1",
+   "checked": "opened"
+  }
+ ],
+ "two-questions-four-boxes": [
+  {
+   "find": "two-questions-four-boxes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:1-3",
+   "account": "Of each food it is asked if it must be made susceptible and if it needs intention. Some need one, some the other, some both, some neither. Lists then fill the boxes, with sages naming exceptions; food meant for people needs to be made susceptible but needs no intention.",
+   "quote": "Some things need to be rendered susceptible [to uncleanness] but they do not need intention, [Other things need] intention and to be rendered susceptible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-questions-four-boxes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 1:1",
+   "account": "Of each part of a plant it is asked if it is a handle and if it protects. A handle alone passes uncleanness but is not counted in. A protector passes it and is counted in. One that is neither does not pass it.",
+   "quote": "If it protects but is not a handle, it contracts and conveys uncleanness and is included.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "decide-it-rule-by-rule-not-by-kind": [
+  {
+   "find": "food-for-one-law-wood-for-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:5",
+   "account": "Rabbi Akiva says pepper, saffron and like spices may be bought with tithe money but do not pass food uncleanness. Rabbi Yohanan ben Nuri asks why not the one if the other, and turns it round as well. No answer is recorded.",
+   "quote": "if they may be bought with [second] tithe money, then why should they not impart food uncleanness?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "food-for-one-law-wood-for-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:7",
+   "account": "The heart of a palm is like wood in every respect, except that it may be bought with tithe money. Unripe dates are food but are exempt from tithes.",
+   "quote": "The heart of a palm is like wood in every respect, except that it may be bought for [second] tithe money.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-works-counts-and-what-adorns-does-not": [
+  {
+   "find": "kept-only-for-looks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:1",
+   "account": "Olive leaves pickled with the olives stay clean, as they were pickled only for appearance. The down and flower on a zucchini are clean; Rabbi Judah says that before the merchant they are unclean.",
+   "quote": "for their pickling was only for the sake of appearances.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-bundle-until-he-begins-to-untie-it": [
+  {
+   "find": "joined-until-he-begins-to-take-it-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:5",
+   "account": "Fruit chopped for cooking is not connected even if the chopping is unfinished; if meant to pickle, boil or serve, it is. If he began to take pieces apart, only that part is parted. Strung nuts and piled onions are connected until he begins to take them apart.",
+   "quote": "If he began to take [the pieces] apart, [only] that part of the food which he began to take apart is not considered connected.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-until-he-begins-to-take-it-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:6",
+   "account": "The shell of a roasted egg is connected until cracked, of a hard-boiled one until wholly broken, a marrow-bone until wholly crushed. Launderers' loose stitches and a garment sewn with forbidden thread are connected until one begins to loosen them.",
+   "quote": "are connected until one begins to loosen them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "from-which-act-does-it-become-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:11",
+   "account": "When do honeycombs count as liquid? Bet Shammai says when he begins to smoke the bees out. Bet Hillel says once he breaks up the comb.",
+   "quote": "Bet Shammai says: from the moment he begins to smoke the bees out. But Bet Hillel says: once he breaks up the honeycomb.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "from-which-act-does-it-become-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:8",
+   "account": "When do fish become open to uncleanness? Bet Shammai says when caught, Bet Hillel only when dead. Rabbi Akiva says it turns on whether they can still live.",
+   "quote": "Bet Shammai say: after they have been caught. Bet Hillel say: only after they are dead. Rabbi Akiva says: if they can still live.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "still-rooted-not-yet-subject": [
+  {
+   "find": "still-rooted-not-yet-subject",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:8",
+   "account": "A fig branch breaks off but holds by its bark: Rabbi Judah says its fruit is not yet susceptible, the sages say it depends on whether it could still live. Grain uprooted but held by even the smallest root is not susceptible.",
+   "quote": "Grain that had been uprooted, but is still attached to the soil even by the smallest of roots, is not susceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "still-rooted-not-yet-subject",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:10",
+   "account": "Pots of dung or earth that roots can pierce do not make seeds susceptible, nor does a pot with a hole; one with no hole does. The hole must be such that a small root can push through.",
+   "quote": "What should be the hole's dimension? Such that a small root can push its way through.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "what-is-added-in-to-reach-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:2-3",
+   "account": "Pits pass uncleanness but do not add in, save those of fresh dates. Of a part-detached pit, or a bone with flesh on one side, only the portion near the food adds in; Rabbi Ishmael sees the flesh as a ring around the bone. The rotten part of a fruit does not add in.",
+   "quote": "If only part of a pit is detached, then only that part near the edible portion joins together.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-is-added-in-to-reach-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:4",
+   "account": "All peels add in. Rabbi Judah gives an onion three skins: the innermost adds in whole or pierced, the middle only when whole, the outermost is never susceptible.",
+   "quote": "the middle one when it is in a whole state joins together, but when it is pierced with holes does not join together",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-is-added-in-to-reach-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:7",
+   "account": "Green outer leaves add in, whitened ones do not. Rabbi Elazar bar Zadok says white cabbage leaves do because they are edible, and those of lettuce because they preserve the edible part.",
+   "quote": "the white leaves of cabbage join together because they are edible. So also those of lettuces, because they preserve the edible part.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-is-added-in-to-reach-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 1:2",
+   "account": "Moist roots of garlic, onions and leeks, their tops moist or dry, their inner stalk, and roots of lettuce, radish and turnip are counted in, says Rabbi Meir. Rabbi Judah counts only the radish's large roots. Herbs pulled up to be planted elsewhere keep their roots in the count, as an ear of grain its spine and husk. Rabbi Elazar adds the earth on roots.",
+   "quote": "The roots of the mint, rue, wild herbs and garden herbs that have been uprooted in order to be planted elsewhere",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "measured-in-its-working-state": [
+  {
+   "find": "measure-as-it-is-but-press-out-the-air",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:8",
+   "account": "Onion leaves with moisture in them are measured as they are; with empty space they must be squeezed tight. So with spongy bread. Calf's flesh that has swollen, or old flesh that has shrunk, is measured as it is.",
+   "quote": "Spongy bread is measured as it is, but if there is empty space within it, it must be pressed firmly.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-label-under-many-disputes": [
+  {
+   "find": "one-label-settles-three-questions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:10",
+   "account": "Rabbi Eliezer treats a bee-hive as land: a prozbul may be written on it, it is not susceptible in its place, and scraping honey from it on Shabbat brings a sin-offering. The sages say it is not as land and reverse all three.",
+   "quote": "it is treated as if it were land; and one can write a prozbul on it security, it is also not susceptible to uncleanness as long as it remains in its own place",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "new-growth-is-clean-the-old-part-is-not": [
+  {
+   "find": "new-growth-does-not-clean-the-old",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 2:9",
+   "account": "A cucumber planted in a pot grew until it was out of the pot: it is pure. Rabbi Shimon asks what in its nature makes it clean. What was already unclean stays so, and only what is pure may be eaten.",
+   "quote": "what is its nature to make it clean? Rather, that which has already become unclean remains unclean, and only that which is pure can be eaten.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "usual-use-first-then-stated-intent": [
+  {
+   "find": "here-it-needs-a-purpose-there-none",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:3",
+   "account": "Carrion of a clean bird in villages needs intention; in market places that and fat need none. Carrion of an unclean beast needs it everywhere. Rabbi Shimon says that of camel, rabbit, hare and pig does not. The text does not give the reason.",
+   "quote": "The carrion of a clean beast in all places, and that of a clean bird and also fat in the market places, require neither intention nor to be rendered susceptible.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "here-it-needs-a-purpose-there-none",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:9",
+   "account": "Unclean fish and unclean locusts need intention in villages. The fat of a clean beast's carcass is not carrion and must first be made susceptible, while that of an unclean beast need not.",
+   "quote": "As for unclean fish and unclean locusts, intention is required in villages.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "carrier-counts-while-one-item-is-left-on-it": [
+  {
+   "find": "a-handle-while-one-grape-hangs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 1:5",
+   "account": "A vine sprig stripped of grapes is clean, with one grape left it is unclean. So with a date twig and one date, and a bean stem and one pod. Rabbi Elazar ben Azariah clears the broad bean's stalk but not other beans', since it is of use in handling.",
+   "quote": "A sprig of a vine when stripped of its grapes is clean, but if one grape alone is left on it, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-handle-while-one-grape-hangs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 1:3",
+   "account": "Stalks pass uncleanness both ways but are not counted in. Their length is given by kind: a handbreadth of vine twig on either side, four of palm broom, three of an ear or of what is cut, and any length where the plant is not usually cut.",
+   "quote": "the stem of the cluster whatsoever be its length, the tail of the cluster bereft of grapes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-handle-while-one-grape-hangs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 1:6",
+   "account": "Stems of figs and carobs pass uncleanness and are counted in. Stems of pears and quinces to a handbreadth pass it but are not counted; Rabbi Elazar bar Zadok says two. Other stems do neither.",
+   "quote": "As for other stems, they are neither defiled nor do they defile.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "under-the-rule-only-while-it-is-of-use": [
+  {
+   "find": "in-the-law-only-while-it-is-of-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:4",
+   "account": "An aneth stalk that has given its taste to a dish is no longer subject to terumah and no longer passes food uncleanness. Young hawthorn sprouts and arum leaves do not pass it until they are sweetened. Rabbi Shimon adds the leaves of the colocynth.",
+   "quote": "The aneth stalk after having given its taste to a dish is no longer subject to the laws of terumah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "in-the-law-only-while-it-is-of-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:6",
+   "account": "Unripe figs and grapes pass food uncleanness, says Rabbi Akiva; Rabbi Yohanan ben Nuri says only from the season they are liable to tithes. Hardened olives and grapes are susceptible for Bet Shammai and not for Bet Hillel; with black cumin the houses change sides.",
+   "quote": "[this is only] when they have reached the season when they are liable to tithes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "disputes-end-and-the-last-word-is-peace": [
+  {
+   "find": "close-on-the-vessel-of-peace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Oktzin 3:12",
+   "account": "Rabbi Yehoshua ben Levi says God will give each righteous person three hundred and ten worlds, by the number value of a word. Rabbi Shimon ben Halafta says God found no vessel to hold blessing for Israel save peace, and cites a psalm. The tractate ends there.",
+   "quote": "the Holy One, Blessed be He, found no vessel that could contain blessing for Israel save that of peace",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Oktzin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

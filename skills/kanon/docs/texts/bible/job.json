@@ -1134,6 +1134,26 @@
    "checked": "opened"
   }
  ],
+ "same-result-whoever-does-it": [
+  {
+   "find": "no-gain-from-speech-or-silence",
+   "work": "Job",
+   "place": "Job 16:6-7",
+   "account": "Job says that if he speaks his grief is not less, and if he holds back he is not eased. Then he says that God has worn him out.",
+   "quote": "Though I speak, my grief is not subsided. Though I forbear, what am I eased?",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "no-gain-from-speech-or-silence",
+   "work": "Job",
+   "place": "Job 9:27-28",
+   "account": "Job says that if he decided to forget his complaint and cheer up, he would still fear his sorrows, for he will not be held innocent.",
+   "quote": "If I say, ‘I will forget my complaint, I will put off my sad face, and cheer up,’",
+   "source": "https://ebible.org/eng-web/JOB09.htm",
+   "checked": "opened"
+  }
+ ],
  "yield-one-point-draw-the-line": [
   {
    "find": "withdraws-the-reach-keeps-the-case",
@@ -1196,26 +1216,6 @@
    "account": "They come again and the same question gets the same answer, word for word. Then Yahweh asks about Job again, and now adds what has happened since.",
    "quote": "Again, on the day when God’s sons came to present themselves before Yahweh, Satan came also among them",
    "source": "https://ebible.org/eng-web/JOB02.htm",
-   "checked": "opened"
-  }
- ],
- "opposite-responses-same-end": [
-  {
-   "find": "no-gain-from-speech-or-silence",
-   "work": "Job",
-   "place": "Job 16:6-7",
-   "account": "Job says that if he speaks his grief is not less, and if he holds back he is not eased. Then he says that God has worn him out.",
-   "quote": "Though I speak, my grief is not subsided. Though I forbear, what am I eased?",
-   "source": "https://ebible.org/eng-web/JOB16.htm",
-   "checked": "opened"
-  },
-  {
-   "find": "no-gain-from-speech-or-silence",
-   "work": "Job",
-   "place": "Job 9:27-28",
-   "account": "Job says that if he decided to forget his complaint and cheer up, he would still fear his sorrows, for he will not be held innocent.",
-   "quote": "If I say, ‘I will forget my complaint, I will put off my sad face, and cheer up,’",
-   "source": "https://ebible.org/eng-web/JOB09.htm",
    "checked": "opened"
   }
  ],
@@ -2562,6 +2562,26 @@
    "checked": "opened"
   }
  ],
+ "closing-windows-first": [
+  {
+   "find": "remedy-after-he-is-gone",
+   "work": "Job",
+   "place": "Job 7:21",
+   "account": "Job asks why God does not pardon him now. He will lie down in the dust, and God will seek him and he will not be.",
+   "quote": "For now will I lie down in the dust. You will seek me diligently, but I will not be.",
+   "source": "https://ebible.org/eng-web/JOB07.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "remedy-after-he-is-gone",
+   "work": "Job",
+   "place": "Job 16:22",
+   "account": "Having called on a witness in heaven, Job gives the reason for haste: in a few years he goes the way of no return.",
+   "quote": "For when a few years have come, I will go the way of no return.",
+   "source": "https://ebible.org/eng-web/JOB16.htm",
+   "checked": "opened"
+  }
+ ],
  "why-not-stopped-here-either": [
   {
    "find": "why-moved-forward-step-by-step",
@@ -2823,26 +2843,6 @@
    "account": "Eliphaz asks whether Job will be grieved if someone speaks. He says Job has taught many and held up the falling, but now it touches him and he is troubled. He asks whether his piety is not his confidence.",
    "quote": "But now it has come to you, and you faint. It touches you, and you are troubled.",
    "source": "https://ebible.org/eng-web/JOB04.htm",
-   "checked": "opened"
-  }
- ],
- "claims-sorted-by-when-the-answer-is-too-late": [
-  {
-   "find": "remedy-after-he-is-gone",
-   "work": "Job",
-   "place": "Job 7:21",
-   "account": "Job asks why God does not pardon him now. He will lie down in the dust, and God will seek him and he will not be.",
-   "quote": "For now will I lie down in the dust. You will seek me diligently, but I will not be.",
-   "source": "https://ebible.org/eng-web/JOB07.htm",
-   "checked": "opened"
-  },
-  {
-   "find": "remedy-after-he-is-gone",
-   "work": "Job",
-   "place": "Job 16:22",
-   "account": "Having called on a witness in heaven, Job gives the reason for haste: in a few years he goes the way of no return.",
-   "quote": "For when a few years have come, I will go the way of no return.",
-   "source": "https://ebible.org/eng-web/JOB16.htm",
    "checked": "opened"
   }
  ],

@@ -1,0 +1,291 @@
+{
+ "made-for-one-end-saves-at-another": [
+  {
+   "find": "one-voice-alive-seven-dead",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:6",
+   "account": "After the count of make-up birds Rabbi Joshua says that this is what was meant by the saying: alive the beast has one sound, dead it has seven. Horns become trumpets, leg-bones flutes, hide a drum, entrails and intestines strings; some add the wool. Then Rabbi Shimon ben Akashiah closes the book: old men without learning grow confused with age, aged scholars grow more composed.",
+   "quote": "\"When [the beast] is alive it possesses one sound, but when it is dead its sound is sevenfold.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the seven sounds stand for the grown number of birds owed is a reader's inference; the text says only 'this is what it meant when they said'.",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "mixed-past-telling-count-the-sure-ones": [
+  {
+   "find": "half-valid-half-invalid",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 1:2-3 and 3:1-2",
+   "account": "Women have brought pairs of birds. One bird of each pair is offered above the red line and one below, and the priest has mixed up the birds of two women. If he offered them all in one way, half are valid. If he did half above and half below and the women brought unequal numbers, as many are valid as the larger share. But if a bird already named as a sin offering gets in among burnt offerings, or the other way round, all are left to die, even one in ten thousand.",
+   "take": "Say which of the two rules holds before you start counting.",
+   "quote": "and he offered all of them above [the red line], then half are valid and half are invalid",
+   "source": "https://www.sefaria.org/api/texts/Mishnah_Kinnim.3?context=0&commentary=0",
+   "checked": "opened"
+  },
+  {
+   "find": "safe-number-in-a-mixture",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:5",
+   "account": "Hatats were mixed with unassigned obligatory birds, and only the number of hatats among the obligatory ones is valid. If the obligatory are twice as many, half are valid and half not; if the hatats are twice as many, only the number among the obligatory. Olot follow the same count.",
+   "quote": "If the [unassigned] obligatory offerings are twice as many as the hataot, then half are valid and half invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the priest has already offered them is a reader's inference from the opening of the chapter (3:1); this mishnah does not say so.",
+   "checked": "opened"
+  },
+  {
+   "find": "because-it-can-be-argued",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:3",
+   "account": "The hatats are one woman's and the olot another's. If the priest offered all above, or all below, half are valid. If he offered half above and half below, all are disqualified, because one can argue that the hatats were above and the olot below.",
+   "quote": "then all of them are disqualified, because I can argue that the hatats were offered above and the olot below",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "because-it-can-be-argued",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:4",
+   "account": "A hatat, an olah, an unassigned pair and an assigned pair are mixed. All above or all below: half are valid. Half and half: none is valid except the unassigned pair, and that must be divided between them.",
+   "quote": "If he offered half of them above and half below, none is valid except the unassigned pair, and that must be divided between them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-much-bad-spoils-the-whole": [
+  {
+   "find": "one-in-ten-thousand-spoils-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 1:2",
+   "account": "A hatat bird is mixed up with olah birds, or an olah with hatat birds. Even if it is one in ten thousand, all must be left to die.",
+   "quote": "If a hatat becomes mixed up with an olah, or an olah with a hatat, were it even one in ten thousand, they all must be left to die",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-in-ten-thousand-spoils-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:3",
+   "account": "After the long count of birds flying between seven women's pairs, one more case is added. If a bird from those that are left to die gets into any of the groups, then all must be left to die.",
+   "quote": "If [a bird] from those that are left to die escaped to any of all the groups, then all must be left to die",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-case-then-one-fact-changed": [
+  {
+   "find": "case-built-by-one-change-at-a-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:3",
+   "account": "The mishnah before has two women with two pairs each and one bird that flies over and back. Here seven women have one to seven pairs, and a bird flies down the whole line and back. The count of what is left is given after each of three rounds. At the end a doomed bird is let in, and all are lost.",
+   "quote": "If again [one from each group] flew away and returned [in the same order as above], it disqualifies at each flight and return",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "case-built-by-one-change-at-a-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:6",
+   "account": "A woman vows a pair if she bears a son. The priest offers two above and two below without asking, and she brings one more bird. Then the case is changed step by step: two kinds of bird, a defined vow, a vow fixed closer, and at last nobody knows what was given or done. For each step the number to be brought is given, and for all but the last also the number for two kinds. Ben Azzai differs on the last.",
+   "quote": "This is so if the birds were of the same kind. If they were of two kinds, then must she bring two others",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-combination-gets-its-line": [
+  {
+   "find": "rule-by-every-combination",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 1:4",
+   "account": "The mishnah before says that the count is the same for one 'name' or two and for one woman or two. This one defines the words: birth and birth is one name, birth and zivah is two. Then it sets two women against both: each for a birth, or each for a zivah, is one name; one for a birth and one for a zivah is two.",
+   "quote": "\"two names\"? For a birth, [and the other] for a zivah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "twins-with-one-step-that-parts-them": [
+  {
+   "find": "mirror-rules-for-two-kinds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 1:1",
+   "account": "A bird hatat is done below the red line and a beast hatat above it. A bird olah is done above and a beast olah below. If he changed this with either, the offering is disqualified.",
+   "quote": "A bird olah is performed above, but a beast olah below. If he changed this procedure with either, then the offering is disqualified",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The line itself stands only in the translator's brackets here; Middot 3:1 tells of the red line that divides upper from lower blood.",
+   "checked": "opened"
+  }
+ ],
+ "why-it-came-decides-how-it-is-used": [
+  {
+   "find": "owed-is-split-given-is-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 1:1",
+   "account": "The text gives the order for bird pairs. In obligatory offerings one bird is a hatat and one an olah. In vows and freewill offerings all are olot. Then it tells vow and freewill offering apart by the words that were said.",
+   "quote": "In the case of obligatory offerings, one [bird] is a hatat and one an olah. In the case of vows and freewill offerings, however, all are olot",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-a-gift-to-whoever-ends-up-with-it": [
+  {
+   "find": "bought-together-so-any-will-do",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 1:4",
+   "account": "Rabbi Yose says: when two women bought their bird pairs in partnership, or gave the price to the priest, the priest can offer whichever he wants as a hatat or as an olah. It does not matter whether they are of one name or two.",
+   "quote": "then the priest can offer whichever one he wants as a hatat or as an olah, whether they are of one name or of two names",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "i-owe-one-or-this-one-is-it": [
+  {
+   "find": "i-owe-one-or-this-is-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 1:1",
+   "account": "A vow is when one says: it is incumbent upon me to bring an olah. A freewill offering is when one says: this shall be an olah. If birds of a vow die or are stolen, he must replace them; if birds of a freewill offering do, he need not.",
+   "quote": "In the case of vows, if they die or are stolen, one is responsible for their replacement; But in the case of freewill offerings, if they die or are stolen, one is not responsible for their replacement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-half-calls-for-the-other-but-not-in-reverse": [
+  {
+   "find": "heirs-finish-one-order-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:5",
+   "account": "If a woman brought her hatat and then died, her heirs must bring her olah. If she first brought her olah and then died, her heirs need not bring her hatat. The text gives no reason.",
+   "quote": "If a woman brought her hatat and then died, her heirs must bring her olah; [But if she first brought] her olah and then died, her heirs need not bring her hatat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-half-must-be-changed": [
+  {
+   "find": "second-half-must-match",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:5",
+   "account": "Turtle-doves cannot be paired with pigeons. If her hatat was a turtle-dove and her olah a pigeon, she must bring a turtle-dove as her olah; in the reverse case a pigeon as her olah. In both cases it is the olah that is brought again. Ben Azzai says: we go after the first.",
+   "quote": "If a woman has brought a turtle-dove as her hatat and a pigeon as her olah, she must then bring another turtle-dove as her olah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lost-for-sure-costs-less-than-slipped-in": [
+  {
+   "find": "gone-is-cheaper-than-mixed-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:1",
+   "account": "From an unassigned pair one pigeon flies into the open air, or among birds left to die, or dies: he takes a mate for the second. If it flew among birds that are to be offered, it is invalid and invalidates another bird as its counterpart.",
+   "quote": "If it flew among birds that are to be offered up, it becomes invalid and it invalidates another bird as its counterpart [in the pair]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "moving-it-back-is-a-second-mix-up": [
+  {
+   "find": "each-crossing-costs-until-the-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:2",
+   "account": "Two women have two pairs each. One bird flies from one to the other and disqualifies one; its return disqualifies one more. If it goes and comes again and again, nothing further is lost, since even if all had been mixed not less than two would be valid.",
+   "quote": "no further loss is incurred, since even if they had all become mixed together, not less than two [pairs would still be valid]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-crossing-costs-until-the-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:3",
+   "account": "Seven women have one to seven pairs. A bird flies from each to the next and then back in the same order, with a loss at each flight. After one round the first two women have none left and the seventh has six pairs; after the second the third and fourth have none; after the third only the seventh has any, four pairs. Some say that the seventh lost nothing.",
+   "quote": "it disqualifies at each flight and at each return. The first and second [women] have none left, the third has one pair, the fourth two, the fifth three, the sixth four, and the seventh six pairs",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unassigned-ones-take-the-name-of-where-they-land": [
+  {
+   "find": "named-by-where-it-flew",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:5",
+   "account": "Hatats are on one side, olot on the other, an unassigned pair between. If one flies to each side he has lost nothing: the priest says that the one with the hatats is a hatat and the one with the olot an olah. If one from each side returns, those in the middle must die and the sides can be offered. If birds fly out to the sides again, all must die.",
+   "quote": "he [the priest] says that the bird that flew [from the middle] towards the hataot is a hatat and the bird that flew towards the olot is a olah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gone-is-cheaper-than-mixed-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 2:4",
+   "account": "One bird from an unassigned pair flies to an assigned pair: a mate is taken for the one that stayed. But if a bird flies back, or if from the start a bird of the assigned pair flew to the other, all must be left to die.",
+   "quote": "If one bird flew back, or if in the first place a bird from the assigned pair flew [to the other pair], then all must be left to die",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-page-for-before-another-for-already-done": [
+  {
+   "find": "one-rule-if-asked-another-if-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:1",
+   "account": "The earlier words hold when the priest asks advice. If he did not, and two women had equal numbers, then whether he offered all above, all below or half and half, half are valid and half are not.",
+   "quote": "When are these words said? When the priest asks advice. But in the case of a priest who does not seek advice",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-rule-if-asked-another-if-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:2",
+   "account": "The numbers differ, one pair against two, ten or a hundred, and the priest did not ask. If he offered all above or all below, half are valid. If he offered half above and half below, the number in the larger part is valid. The principle: if the pairs can be divided so that no woman's birds are partly above and partly below, half are valid; if they cannot, the larger part is.",
+   "quote": "whenever you cannot divide the pairs [of birds] without some of those belonging to one woman being [offered] above and some below, then [the number as there is in] the larger part are valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-thing-not-recorded-makes-it-dearer": [
+  {
+   "find": "each-unknown-adds-to-the-bill",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:6",
+   "account": "A woman vowed a pair if she bore a son, so she owes two pairs. The priest offers two above and two below, where he ought to do three and one, and does not ask. She must bring one more bird; two if there were two kinds; three or four if she had defined her vow; five or six if she had fixed it. If it is not known what she gave or how he did it, she brings four for the vow, two for the duty and one hatat; Ben Azzai says two hatats.",
+   "quote": "If she gave them to the priest and it is not known what she gave, and the priest performed the sacrifice, but it is not known how he performed it, then she must bring four other birds for her vow",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "age-adds-to-what-was-there": [
+  {
+   "find": "age-adds-to-what-was-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kinnim 3:6",
+   "account": "After the count of birds and the saying about the beast, Rabbi Shimon ben Akashiah speaks. Ignorant old people grow more befuddled the older they become, and he quotes a verse on the sense of the elders being taken away. With aged scholars it is not so: their mind grows more composed, and he quotes a verse that wisdom is with aged men. With this the book ends.",
+   "quote": "But when it comes to aged scholars, it is not so. On the contrary, the older they get, the more their mind becomes composed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kinnim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

@@ -1,0 +1,792 @@
+{
+ "count-the-cost": [
+  {
+   "find": "start-only-if-you-can-finish",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 3:2",
+   "account": "Those who come back from a burial start the Shema only if they can begin and finish before they reach the row. Otherwise they should not begin.",
+   "quote": "if they have time to begin and finish [the Shema] before they get to the row, they should begin, but if not they should not begin.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "start-only-if-you-can-finish",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 3:5",
+   "account": "A man has gone down to immerse near sunrise. If he can come up, cover himself and recite before the sun rises, he does so. If not, he covers himself with the water and recites there, though not with foul or steeping water.",
+   "quote": "before the rising of the sun, he should go up and cover himself and recite, but if not he should cover himself with the water and recite.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-to-cut-first": [
+  {
+   "find": "fall-back-ladder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:5",
+   "account": "One riding a donkey gets down to pray. If he cannot, he turns his face; if he cannot do that, he directs his heart to the Holy of Holies.",
+   "quote": "If he is unable to get down he should turn his face [towards Jerusalem], and if he cannot turn his face, he should direct his heart to the Holy of Holies.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fall-back-ladder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:6",
+   "account": "One in a ship, on a wagon or on a raft is sent straight to the last rung. He directs his heart toward the Holy of Holies.",
+   "quote": "If he is traveling in a ship, on a wagon or on a raft, he should direct his heart toward the Holy of Holies.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fall-back-ladder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:4",
+   "account": "Rabbi Joshua says that one travelling in a dangerous place says a short prayer, and its words are given. It asks that the needs of the people be before God in every time of crisis.",
+   "quote": "Rabbi Joshua says: if one is traveling in a dangerous place, he says a short prayer",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fall-back-ladder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 3:4-5",
+   "account": "One who has had a seminal emission says the Shema in his heart and leaves out the blessings around it; Rabbi Judah has him bless before and after. If he remembers his state while standing in the tefillah, he does not stop but abbreviates.",
+   "quote": "he should not stop but he should abbreviate [the blessings].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sky-sign-starts-the-task": [
+  {
+   "find": "time-by-sight-or-by-others-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:1",
+   "account": "The evening Shema begins when the priests go in to eat their terumah. Rabbi Eliezer ends it at the end of the first watch, the sages at midnight, Rabban Gamaliel at dawn. The start is thus told by what another group does.",
+   "quote": "From the time that the priests enter [their houses] in order to eat their terumah until the end of the first watch, the words of Rabbi Eliezer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "time-by-sight-or-by-others-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:2",
+   "account": "The morning Shema begins when one can tell blue from white; Rabbi Eliezer says blue from green. It must be finished by sunrise. Rabbi Joshua allows until the third hour, because the children of kings rise then.",
+   "quote": "From the time that one can distinguish between blue and white. Rabbi Eliezer says: between blue and green. And he must finish it by sunrise.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "margin-before-the-line": [
+  {
+   "find": "early-published-deadline",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:1",
+   "account": "The sages say the evening Shema may be recited until midnight; Rabban Gamaliel says until dawn. His sons come home late from a wedding feast and say they have not recited it; he tells them that if it is not yet dawn they are still obligated. The text adds that wherever the sages say \"until midnight\" the duty runs until dawn, and that they said midnight to keep a man far from transgression.",
+   "quote": "Why then did the sages say “until midnight”? In order to keep a man far from transgression.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-ready-before-each-entry": [
+  {
+   "find": "settle-before-starting",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:1",
+   "account": "One should not stand up for the Tefillah except in a reverent state of mind. The pious men of old waited an hour before praying so that they might direct their thoughts to God.",
+   "quote": "The pious men of old used to wait an hour before praying in order that they might direct their thoughts to God.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "role-appears-at-a-set-size": [
+  {
+   "find": "formula-steps-up-with-number",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 7:3",
+   "account": "Three are called with \"Let us bless\"; three and him with \"Bless\". Ten, a hundred, a thousand and ten thousand each add a title, and the others answer to match. Rabbi Yose the Galilean goes by the number; Rabbi Akiva points to the synagogue, where many or few are called in one way. But the text also says ten or ten myriads are the same, and no ruling is given.",
+   "quote": "If there are three, he [the one saying Birkat Hamazon] says, “Let us bless [Him of whose food we have eaten].” If there are three and him he says, “Bless",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-ground-and-the-move-follows": [
+  {
+   "find": "set-words-per-event",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:1-3",
+   "account": "A place of miracles, a place where idolatry was uprooted, comets and storms, mountains and seas, rain and good news, bad news, a new house: each has its own blessing. Rabbi Judah gives the Great Sea its own, if he sees it at intervals.",
+   "quote": "Rabbi Judah says: one who sees the Great Sea should say, “Blessed be He who made the Great Sea,” if he sees it at intervals.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sent-is-closed-when-it-has-worked": [
+  {
+   "find": "no-acknowledgement-before-benefit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 8:6",
+   "account": "No blessing is said over the candles or spices of non-Jews, of the dead or of idolatry. A blessing is not said over the light until they benefit from it.",
+   "quote": "And a blessing is not said over the light until they benefit from its light.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "always-learning-and-never-arriving": [
+  {
+   "find": "routine-empties-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:4",
+   "account": "Right after the views on praying the eighteen each day, Rabbi Eliezer says that if a man makes his prayers fixed it is not supplication. No answer to him is recorded.",
+   "quote": "Rabbi Eliezer says: if a man makes his prayers fixed, it is not [true] supplication.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "new-shown-from-the-old-text": [
+  {
+   "find": "new-custom-backed-by-a-row-of-precedents",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:5",
+   "account": "It is decreed that a person should greet his fellow in God's name. Boaz and his reapers, the greeting \"The Lord is with you\", a proverb and a psalm are quoted for it. Rabbi Natan reads the psalm with its halves turned round: they have violated your teaching, it is time to act for the Lord. The text does not say what follows from his reading.",
+   "quote": "Rabbi Natan says: [this means] “They have violated your teaching It is time to act on behalf of the Lord.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Later readers take Rabbi Natan to mean that a law may be set aside in order to save it (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "helper-takes-the-rank-of-what-it-serves": [
+  {
+   "find": "main-item-clears-the-side-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:7",
+   "account": "Salted food is brought at the start of a meal and bread with it. He blesses over the salted food and so exempts the bread, since the bread is ancillary to it. The general principle follows: bless over the main and exempt the ancillary.",
+   "quote": "whenever there is one kind of food that is the main [food] and another that is ancillary, he blesses over the main food and thereby exempts the ancillary.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "main-item-clears-the-side-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:5",
+   "account": "Wine blessed before the meal exempts wine after it, and so with the appetizer and the dessert. The blessing over bread exempts the appetizer, but one over the appetizer does not exempt the bread. Bet Shammai add that it does not even exempt a cooked dish.",
+   "quote": "If he blessed over the bread he has exempted the appetizer/dessert (parperet), but if he blessed over the appetizer/dessert (parperet) he has not exempted the bread.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "split-only-if-each-part-is-still-one": [
+  {
+   "find": "split-only-into-valid-groups",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 7:4",
+   "account": "Three who ate together may not separate, nor four, nor five. Six may separate, up until ten. Ten may not separate until there are twenty.",
+   "quote": "Six may separate, up until ten. And ten may not separate until there are twenty.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "put-the-extra-inside-a-step-that-fits": [
+  {
+   "find": "rider-in-a-host-slot",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:2",
+   "account": "God's power to bring rain is mentioned in the blessing for the resurrection of the dead, and rain is asked for in the blessing for years. Havdalah goes in \"Who grant knowledge\"; Rabbi Akiva says it is a fourth blessing by itself, Rabbi Eliezer puts it in the thanksgiving. No ruling is given.",
+   "quote": "And havdalah in “Who grant knowledge.” Rabbi Akiva says: he says it as a fourth blessing by itself. Rabbi Eliezer says: in the thanksgiving blessing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "too-wide-a-label-holds-too-narrow-fails": [
+  {
+   "find": "wider-label-covers-narrower",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:2",
+   "account": "Fruit of the tree blessed as \"fruit of the ground\" is covered. Produce of the ground blessed as \"fruit of the tree\" is not. \"By Whose word all things exist\" fulfils the obligation over anything.",
+   "quote": "If over anything he says “By Whose word all things exist”, he has fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wider-label-covers-narrower",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:1",
+   "account": "Each class has its blessing: tree, ground. Wine is taken out of the first and bread out of the second and given their own. Rabbi Judah gives vegetables a separate one.",
+   "quote": "Over fruit of the tree one says, “Who creates the fruit of the tree,” except for wine, over which one says, “Who creates the fruit of the vine.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wider-label-covers-narrower",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:3",
+   "account": "What does not grow from the earth, and also vinegar, fallen unripe fruit, locusts, milk, cheese and eggs, take the general blessing. Rabbi Judah says that over anything cursed no blessing is said at all.",
+   "quote": "Over anything which does not grow from the earth one says: “By Whose word all things exist.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "seeing-each-other-makes-them-one-group": [
+  {
+   "find": "sight-joins-groups",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 7:5",
+   "account": "Two companies eat in the same room. When some of one can see some of the other they combine for the invitation. If not, each group makes its own.",
+   "quote": "When some of them can see some of the other they combine [for a zimun], but if not each group makes a zimun for itself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "window-with-an-end-and-a-best-hour": [
+  {
+   "find": "window-per-task",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:1",
+   "account": "The morning Tefillah runs until midday and the afternoon one until evening; the additional prayers have the whole day. Rabbi Judah ends them at the fourth hour, the middle of the afternoon and the seventh hour. The evening prayer has no fixed time. No ruling is given.",
+   "quote": "The evening prayer has no fixed time. The time for the additional prayers (musaf) is the whole day. Rabbi Judah says: until the seventh hour.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "longer-is-as-wrong-as-shorter": [
+  {
+   "find": "fixed-form-no-swap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:4",
+   "account": "Two blessings come before the morning Shema and one after; in the evening two before and two after, one long and one short. Where the sages set a long one, a short one may not be said, and the other way round. Where they set a closing blessing it may not be left out, and where they set none it may not be added.",
+   "quote": "Where they [the sages] said that a long one should be said, he may not say a short one; where they said a short one he may not say a long one",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-may-interrupt-is-set-for-each-zone": [
+  {
+   "find": "interrupt-tiers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:1",
+   "account": "Rabbi Meir: in the breaks one may greet out of respect and return a greeting; in the middle one may greet out of fear and return it. Rabbi Judah: in the middle greet out of fear and return out of respect; in the breaks greet out of respect and return a greeting to anyone. No ruling is given.",
+   "quote": "in the middle one may give greeting out of fear and return it out of respect, in the breaks one may give greeting out of respect and return greeting to anyone.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "interrupt-tiers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:2",
+   "account": "The breaks are listed one by one, between each blessing and section. Rabbi Judah takes one off the list: between \"And the Lord said\" and \"Emet veYatziv\" one should not interrupt.",
+   "quote": "These are the breaks between the sections: between the first blessing and the second, between the second and “Shema,”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "interrupt-tiers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:1",
+   "account": "For the Tefillah there is no such allowance. A king's greeting is not answered, and even a snake wound round the heel is no cause to stop.",
+   "quote": "Even if a king greets him [while praying] he should not answer him: even if a snake is wound round his heel he should not stop.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "authority-then-rules-then-the-widest-first": [
+  {
+   "find": "allegiance-then-rules-widest-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:2",
+   "account": "Rabbi Joshua ben Korhah asks why \"Shema\" comes before \"if you listen\": so that one first accepts the yoke of the Kingdom of Heaven and then the yoke of the commandments. \"If you listen\" precedes \"And the Lord said\" because the first is customary day and night and the second only by day.",
+   "quote": "So that one should first accept upon himself the yoke of the Kingdom of Heaven and then take upon himself the yoke of the commandments.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "look-ahead-going-in-thanks-going-out": [
+  {
+   "find": "entry-and-exit-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:2",
+   "account": "Rabbi Nehunia ben Hakaneh said a short prayer on entering the Bet Hamidrash and on leaving. Asked why, he said that on entering he prays that no mishap occur through him, and on leaving he gives thanks for his portion.",
+   "quote": "When I enter I pray that that no mishap should occur through me, and when I leave I express thanks for my portion.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "entry-and-exit-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:4",
+   "account": "One who enters a large city says two prayers, one on entering and one on leaving. Ben Azzai says four, two and two: he gives thanks for the past and cries out for the future.",
+   "quote": "he gives thanks for the past and cries out for the future.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "full-credit-until-one-date-plain-receipt-until-another": [
+  {
+   "find": "late-act-keeps-lesser-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:2",
+   "account": "After giving the end of the morning time (sunrise, or the third hour according to Rabbi Joshua), the text says that one who recites the Shema later loses nothing. He is like one who reads in the Torah.",
+   "quote": "If one recites the Shema later he loses nothing, like one who reads in the Torah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "side-duty-done-without-leaving-the-post": [
+  {
+   "find": "task-fits-the-work-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:4",
+   "account": "Workers may recite the Shema on top of a tree or a scaffolding. They are not allowed to do so with the Tefillah.",
+   "quote": "Workers may recite [the Shema] on the top of a tree or the top of a scaffolding, that which they are not allowed to do in the case of the Tefillah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the second duty is the graver one is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "freed-but-may-still-choose-it": [
+  {
+   "find": "exempt-may-opt-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:5",
+   "account": "A bridegroom is exempt from the Shema on the first night, until the end of the Shabbat if he has not performed the act. Rabban Gamaliel recited it on his first night. His students remind him of his own teaching; he answers that he will not remove the Kingship of Heaven from himself even for a moment.",
+   "quote": "I will not listen to you to remove from myself the Kingship of Heaven even for a moment.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "exempt-may-opt-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:8",
+   "account": "If a bridegroom wants to recite the Shema on the first night, he may. Rabban Shimon ben Gamaliel says not everyone who wants to take up the name of God may do so. No ruling is given.",
+   "quote": "If a bridegroom wants to recite the Shema on the first night [of his marriage], he may do so. Rabban Shimon ben Gamaliel says: not everyone who desires to take up the name of God may do so.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "freed-because-the-work-needs-him": [
+  {
+   "find": "exempt-by-function",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 3:1",
+   "account": "The bearers of the bier, their replacements and the replacements of those, before and behind the bier, are exempt from the Shema if needed to carry it. Those not needed are obligated. Both groups are exempt from the tefillah.",
+   "quote": "those needed to carry the bier, are exempt; but those not needed to carry the bier are obligated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "exempt-by-function",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 3:2",
+   "account": "After the burial people stand in a row. Those on the inside of the row are exempt and those on the outside are obligated.",
+   "quote": "Those who stand in the row, those on the inside are exempt, but those on the outside are obligated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason for the split. That the inner row is the one that comforts the mourners is from memory, not checked.",
+   "checked": "opened"
+  }
+ ],
+ "one-acts-for-all-if-they-are-one-group": [
+  {
+   "find": "one-acts-for-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:6",
+   "account": "If people sit upright each blesses for himself; if they recline one blesses for all. Wine during the meal is blessed by each, wine after it by one for all. The same one also blesses over the incense.",
+   "quote": "If [those at the table] are sitting upright, each one blesses for himself. If they are reclining, one blesses for them all.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-acts-for-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:7",
+   "account": "Rabbi Elazar ben Azaryah says musaf is said only with the local congregation; the sages say with or without it. Rabbi Judah reports in his name that where there is a congregation the individual is exempt.",
+   "quote": "wherever there is a congregation, an individual is exempt from saying the musaf prayer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leader-takes-no-side-part": [
+  {
+   "find": "no-second-role-while-leading",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:4",
+   "account": "The one before the ark should not answer Amen after the priests because this might confuse him. If he is the only priest he should not raise his hands. If he is confident he can do so and go back to his place in the prayer, he is permitted.",
+   "quote": "if he is confident that he can raise his hands and go back to his place in his prayer, he is permitted to do so.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "errand-errors-count-against-the-sender": [
+  {
+   "find": "agents-error-falls-on-senders",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:5",
+   "account": "If one who prays errs it is a bad sign for him. If he is the messenger of the congregation it is a bad sign for those who sent him, because one's messenger is equivalent to oneself.",
+   "quote": "it is a bad sign for those who have sent him, because one’s messenger is equivalent to one’s self.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "roles-listed-per-kind-of-person": [
+  {
+   "find": "exemption-per-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 3:3",
+   "account": "Women, slaves and minors are exempt from the Shema and from putting on tefillin. The same people are obligated in the tefillah, the mezuzah and the blessing after meals.",
+   "quote": "are exempt from reciting the Shema and putting on tefillin, but are obligated for tefillah, mezuzah, and Birkat Hamazon",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "juniors-quote-his-own-rule-back": [
+  {
+   "find": "pupils-quote-the-master-to-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:6",
+   "account": "Rabban Gamaliel bathed on the first night after his wife died. His disciples ask whether he had not taught that a mourner may not bathe. He says he is not like other men, he is very delicate.",
+   "quote": "Master, have you not taught us, that a mourner is forbidden to bathe. He replied to them: I am not like other men, I am very delicate.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "pupils-quote-the-master-to-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:7",
+   "account": "When his slave Tabi died he accepted condolences. The disciples recall his teaching that one does not accept condolences for slaves. He answers that Tabi was not like other slaves; he was a fit man.",
+   "quote": "He replied to them: My slave Tabi was not like other slaves: he was a fit man.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-and-marked-reason-unknown": [
+  {
+   "find": "practice-before-its-reason",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:5",
+   "account": "The Exodus is mentioned at night. Rabbi Elazar ben Azaryah says he is almost seventy and had not succeeded in this until Ben Zoma explained it from a verse: \"the days\" means days, \"all the days\" means nights. The sages read the same extra word as adding the days of the Messiah.",
+   "quote": "I have not succeeded in [understanding why] the Exodus from Egypt should be mentioned at night, until Ben Zoma explained it from a verse",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-counts-toward-the-quorum": [
+  {
+   "find": "who-counts-toward-the-quorum",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 7:1",
+   "account": "One who ate demai, or tithe whose terumah was separated, or an attendant who ate an olive's worth, or a Samaritan counts in the three. One who ate untithed produce, or an attendant who ate less than an olive, or a Gentile does not.",
+   "quote": "But one who ate untithed produce, or first tithe whose terumah has not been separated, or second tithe or sanctified property which have not been redeemed, or an attendant who has eaten less than the quantity of an olive",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "who-counts-toward-the-quorum",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 7:2",
+   "account": "Women, children and slaves are not counted for the invitation. The least amount eaten is an olive's bulk; Rabbi Judah says an egg's.",
+   "quote": "How much [must one have eaten] in order for them to recite an invitation? As much as an olive. Rabbi Judah says: as much as an egg.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "assent-after-hearing-it-all": [
+  {
+   "find": "assent-after-hearing-it-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 8:8",
+   "account": "They answer amen after a blessing said by an Israelite. They do not answer after one said by a Samaritan until he hears the whole blessing.",
+   "quote": "but they do not answer amen after a blessing said by a Samaritan, until he hears the whole blessing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-shortcut-through-the-core": [
+  {
+   "find": "no-shortcut-through-the-core",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:5",
+   "account": "One should not be disrespectful at the Eastern Gate, because it is in a direct line with the Holy of Holies. One should not enter the Temple Mount with a staff, shoes, a wallet or dusty feet. It may not be made a short cut, and spitting is all the more forbidden.",
+   "quote": "nor should one make it a short cut, all the more spitting [is forbidden].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "below-standard-still-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:3",
+   "account": "One who recites without his own ear hearing has fulfilled the duty; Rabbi Yose says he has not. If he did not sound the letters carefully, Rabbi Yose says he has and Rabbi Judah says he has not. Out of order, he has not.",
+   "quote": "One who recites the Shema without causing it to be heard by his own ear, he has fulfilled his obligation. Rabbi Yose says: he has not fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "which-of-several-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:4",
+   "account": "Several kinds of food are before a man. Rabbi Judah says that if one of the seven species is among them he blesses over that. The sages say he may bless over whichever he wants.",
+   "quote": "But the sages say: he may bless over which ever one he wants.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-phrases-stop-him-on-the-spot": [
+  {
+   "find": "silence-the-set-phrases",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:3",
+   "account": "One who says \"On a bird's nest may Your mercy be extended,\" or \"For good may Your name be blessed,\" or doubles \"We give thanks\" is silenced. The next line treats a leader who merely errs in another way: he is replaced.",
+   "quote": "“We give thanks, we give thanks,” they silence him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-repeat-has-work-to-do": [
+  {
+   "find": "every-word-carries-a-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:5",
+   "account": "Ben Zoma reads \"the days of your life\" as the days and \"all the days\" as adding the nights. The sages read the first as this world and \"all\" as adding the days of the Messiah. Both views stand in the text with no ruling between them.",
+   "quote": "‘The days of your life’ refers to the days. ‘All the days of your life’ refers to the nights.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "every-word-carries-a-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:5",
+   "account": "\"With all your heart, soul and might\" is split in three: with both impulses, even if he takes your life, with all your money. A second explanation of \"might\" is then given: whatever treatment he metes out to you.",
+   "quote": "“With all your heart,” with your two impulses, the evil impulse as well as the good impulse. “With all your soul” even though he takes your soul [life] away from you.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-only-if-he-meant-it": [
+  {
+   "find": "counts-only-if-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:1",
+   "account": "A man is reading the passage of the Shema in the Torah when the time to recite it comes. If he directed his heart he has fulfilled his obligation. If not, he has not.",
+   "quote": "if he directed his heart [to fulfill the mitzvah] he has fulfilled his obligation, but if not he has not fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-smoothly-it-ran": [
+  {
+   "find": "ease-of-doing-as-a-reading",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:5",
+   "account": "Rabbi Hanina ben Dosa prayed for the sick and said who would live and who would die. Asked how he knew, he said that if his prayer comes out fluently he knows that he is accepted, and if not that he is rejected. The text does not say how the cases turned out.",
+   "quote": "“If my prayer comes out fluently, I know that he is accepted, but if not, then I know that he is rejected.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "find-the-fact-that-makes-each-right": [
+  {
+   "find": "dispute-turned-into-a-condition",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 4:3",
+   "account": "Rabban Gamaliel says to pray the eighteen every day; Rabbi Joshua says an abstract of them. Rabbi Akiva says the eighteen if he knows it fluently, and if not an abstract. No ruling is given.",
+   "quote": "Rabbi Akiva says: if he knows it fluently he prays the eighteen, and if not an abstract of the eighteen.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "differences-in-paired-lines": [
+  {
+   "find": "differences-listed-as-pairs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 8:1-5",
+   "account": "The chapter opens by naming its subject: the points between Bet Shammai and Bet Hillel on a meal. Then come pairs: day or wine first, hands or cup first, towel on the table or the cushion, sweep or wash first, the order of candle, spices, meal blessing and Havdalah. No ruling is given in the list.",
+   "quote": "These are the points [of difference] between Bet Shammai and Bet Hillel in regard to a meal.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "differences-listed-as-pairs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 8:8",
+   "account": "Wine comes after the food and there is only that cup. Bet Shammai have him bless over the wine and then the food; Bet Hillel over the food and then the wine.",
+   "quote": "Bet Shammai says: he blesses over the wine and then he blesses over the food; But Bet Hillel says: he blesses over the food and then he blesses over the wine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harmed-while-following-the-view-that-lost": [
+  {
+   "find": "acting-on-the-rejected-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 1:3",
+   "account": "Bet Shammai say one reclines for the evening Shema and stands for the morning one; Bet Hillel say each recites in his own way, and that the verse speaks of the time when people lie down and rise. Rabbi Tarfon tells that on a journey he reclined as Bet Shammai say and came into danger from robbers. They answer that he deserved harm because he acted against the words of Bet Hillel.",
+   "quote": "They said to him: you deserved to come to harm, because you acted against the words of Bet Hillel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stand-in-starts-the-unit-again": [
+  {
+   "find": "resume-at-the-unit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 2:3",
+   "account": "If one recites the Shema out of order he has not fulfilled his obligation. If he recites it and errs, he goes back to the place where he erred.",
+   "quote": "If he recites it and makes a mistake he goes back to the place where he made the mistake.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "resume-at-the-unit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 5:3",
+   "account": "One who passes before the ark errs, and another should pass in his place. The replacement should not act as one who refuses at that moment. He begins at the beginning of the blessing in which the other erred.",
+   "quote": "Where does he begin? At the beginning of the blessing in which the other made a mistake.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "new-fault-on-an-old-one-needs-its-own-cure": [
+  {
+   "find": "second-status-own-remedy",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 3:6",
+   "account": "A zav who has had a seminal emission, a niddah from whom semen escapes, and a woman who becomes niddah during intercourse require a mikveh. Rabbi Judah exempts them.",
+   "quote": "require a mikveh. Rabbi Judah exempts them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "forgotten-close-while-it-still-works": [
+  {
+   "find": "forgotten-closing-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 8:7",
+   "account": "One ate and forgot to bless. Bet Shammai say he must return to the place where he ate; Bet Hillel say he blesses where he remembered. He can bless until the food in his stomach is digested. No ruling is given.",
+   "quote": "Until when can he bless? Until sufficient time has passed for the food in his stomach to be digested.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-asking-about-what-is-already-settled": [
+  {
+   "find": "no-request-about-what-is-settled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:3",
+   "account": "One who cries over the past says a vain prayer. A man whose wife is pregnant asks that the child be male; one nearing home hears a cry in the town and asks that it not be from his house. Both are vain prayers.",
+   "quote": "If he is coming home from a journey and he hears a cry of distress in the town and says, “May it be his will that this is not be those of my house,” this is a vain prayer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "line-reworded-against-the-claim-it-allowed": [
+  {
+   "find": "wording-changed-to-shut-out-a-misreading",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:5",
+   "account": "Temple blessings used to end \"forever\", literally as long as the world is. When sectarians said that there was only one world, it was decreed to say \"for ever and ever\", from the end of the world to the end of the world. A further decree had people greet each other in God's name, with verses given for it.",
+   "quote": "When the sectarians perverted their ways and said that there was only one world, they decreed that they should say, “for ever and ever",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the sectarians used the old formula as support for their claim is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "closing-step-sized-by-what-it-was-to-the-user": [
+  {
+   "find": "closing-weight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 6:8",
+   "account": "After grapes, figs or pomegranates Rabban Gamaliel requires three blessings and the sages one that includes three. Rabbi Akiva says that even boiled vegetables, if that is his meal, take the three.",
+   "quote": "Rabbi Akiva says: even if one ate only boiled vegetables and that is his meal, he says after it the three blessings.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bad-news-gets-its-set-words-too": [
+  {
+   "find": "bad-news-gets-its-word-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:5",
+   "account": "One must bless for the evil in the same way as for the good. A verse is brought and opened word by word to support it.",
+   "quote": "One must bless [God] for the evil in the same way as one blesses for the good",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bad-news-gets-its-word-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Berakhot 9:2",
+   "account": "For rain and good news one says \"Blessed be he that is good and grants good\". For bad news one says \"Blessed be the true judge\". Both have set words.",
+   "quote": "For bad news one says, “Blessed be the true judge.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Berakhot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

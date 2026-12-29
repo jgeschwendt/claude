@@ -4,6 +4,10 @@
 // characters (0: ctrl+r opens none) that refuses a name already listed.
 import { CTRL_R, CTRL_U, CTRL_X, DOWN, ESC, UP } from './keys';
 
+/**
+How long each key keeps it from reading: keys sent within it arrive as one, which is no key it knows
+*/
+const BUSY_MS = 100;
 const CLEAR_SCREEN = `${ESC}[H${ESC}[2J`;
 const NAME_WIDTH = 30;
 const [lapse = '', max = '', ...names] = Bun.argv.slice(2);
@@ -72,5 +76,6 @@ await Array.fromAsync(process.stdin, (chunk: Buffer) => {
   };
   (keys[key] ?? type)();
   draw();
+  Bun.sleepSync(BUSY_MS);
   return key;
 });

@@ -1,0 +1,1183 @@
+{
+ "one-lie-among-true-details": [
+  {
+   "find": "lie-built-on-a-true-frame",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 54-69",
+   "account": "Odysseus tells Neoptolemus to say who he is, the son of Achilles, since that is no part of the cheat. He is to say that he sails home in hatred of the Greeks because they gave his father's arms to Odysseus. He may say the vilest things about Odysseus, who will not be hurt by it.",
+   "quote": "it is not in that detail that you will cheat him",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "lie-built-on-a-true-frame",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 343-409",
+   "account": "Neoptolemus tells Philoctetes how he was fetched to Troy, saw his father's body, asked for the arms and was refused by the Atreids and mocked by Odysseus. He says that he now sails home. Philoctetes finds the story in tune with his own and accepts it. How much of it is true is not told in the play.",
+   "quote": "I sail for home, deprived of what is my own by that worst offspring of a wicked line, Odysseus",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rescue-order-left-behind": [
+  {
+   "find": "timed-second-messenger",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 123-131",
+   "account": "Odysseus goes to the ship and sends the lookout back there too. If Neoptolemus lingers beyond the due time, he will send the same man back dressed as a ship's captain. The young man is to take from his artful story whatever is helpful.",
+   "quote": "I will send that same man back again, after disguising him as the captain of a merchant-ship",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "timed-second-messenger",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 542-641",
+   "account": "A man who calls himself a merchant from Troy comes as Neoptolemus and Philoctetes are about to go into the cave. He says that Phoenix pursues the one and Odysseus the other, and leaves. Philoctetes now wants to sail at once, so as to put the sea between himself and Odysseus.",
+   "quote": "let us be moving, so that a wide sea may part us from the ship of Odysseus",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "That the merchant is the lookout in disguise follows from Odysseus's words at 123-131; the text does not say it outright here, nor that the time had run out.",
+   "checked": "opened"
+  }
+ ],
+ "hand-in-the-mouth": [
+  {
+   "find": "life-staked-on-the-word",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 614-619",
+   "account": "The false merchant tells that Odysseus promised the Achaeans to bring Philoctetes, willing or by force. If he failed, anyone who wished might cut off his head. We have only the merchant's word for it.",
+   "quote": "were he to fail in this, whoever wished it might sever his head",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "life-staked-on-the-word",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1336-1343",
+   "account": "Neoptolemus tells Philoctetes how he knows what is ordained. The captive Trojan seer Helenus says plainly that it must be so and that Troy must fall this very summer. He gives himself over to be executed if this proves false. Philoctetes is moved but still refuses.",
+   "quote": "Otherwise he willingly gives himself over for execution, if these prophecies of his prove false.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shibboleth": [
+  {
+   "find": "greek-by-dress-friend-by-voice",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 219-241",
+   "account": "Philoctetes finds strangers at his cave and asks their country. Their equipment looks Greek, which is welcome to him, but he wants to hear their voices. He begs them to speak if they come as friends. Neoptolemus says that they are Greeks, and Philoctetes is overjoyed at the sound. The young man then gives his true name and a false voyage.",
+   "quote": "it would please me to hear your voices",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "give-it-back-then-ask": [
+  {
+   "find": "give-it-back-then-ask",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "lines 839-842, 1054-1062, 1222-1292 and the new request from about 1314",
+   "account": "Neoptolemus gets the bow by a lie. Early on he says that the bow is worth nothing if they sail without the man; Odysseus later says that other hands will do. Neoptolemus comes back, says that he will undo his mistake, and puts the bow in the owner's hands although Odysseus forbids it. Only after that does he ask him to come. The man refuses, until a god tells him to go.",
+   "quote": "I come to undo the mistake that I made earlier",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "deceiver-tells-before-the-door-shuts",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 893-935",
+   "account": "As he helps Philoctetes up, Neoptolemus cries out that he does not know what to do. Questioned, he says that he will hide nothing: Philoctetes must sail to Troy. Philoctetes asks for the bow; Neoptolemus refuses because he must obey those in power. Philoctetes then calls him a monster, and he looks away in silence.",
+   "quote": "I will conceal nothing. You must sail to Troy, back to the Achaeans",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "wait-for-the-wings-to-open": [
+  {
+   "find": "the-moment-gives-the-order",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 833-864",
+   "account": "Philoctetes sleeps and Neoptolemus holds the bow. The chorus asks why they should hesitate, since opportunity is the umpire of contests and wins by one swift stroke, and a fair wind blows. Neoptolemus refuses, because the bow without the man is no use. The sleeper then wakes.",
+   "quote": "Opportunity, the umpire of all contests, often wins a great victory by one swift stroke.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "waiting-or-idle": [
+  {
+   "find": "held-back-until-the-time",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 191-200",
+   "account": "The chorus pities Philoctetes, and Neoptolemus says none of it surprises him. As he judges, the suffering from Chryse was sent by a god, and so is his lonely toil now, so that he may not aim the invincible arrows at Troy until the fated time. This is his reading; he says nothing of the men who left him there.",
+   "quote": "so that he may not bend against Troy the invincible arrows divine, until the time be fulfilled",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "roll-of-the-absent": [
+  {
+   "find": "roll-call-of-the-living-and-the-dead",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 410-452",
+   "account": "Philoctetes asks Neoptolemus about Ajax, Nestor and Patroclus, whom he values, and about Diomedes, Odysseus and Thersites, whom he does not. The good are dead or bereft; the others are said to live. He concludes that the gods take care of the wicked, and asks how he can praise them.",
+   "quote": "no evil thing has ever been known to perish",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-how-far-will-you-come": [
+  {
+   "find": "agree-while-far-refuse-when-near",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 507-529",
+   "account": "The chorus asks Neoptolemus to take Philoctetes home. He warns the sailors that they are willing as onlookers, but may be different when his disease is with them all the time. They say that he will never have cause to rebuke them for that. He then says it would shame him to be less ready than they, and agrees to sail.",
+   "quote": "Though now as a casual spectator you are compliant",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "line-for-line-quarrel",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 100-122",
+   "account": "Neoptolemus asks short questions about the order to deceive: why not persuasion, is it no shame, what gain is it to him. Odysseus answers each in a line. Told that the bow and he need each other to take Troy, he grants that they must go after it. Told that he will be called both clever and noble, he says he will do it and cast off all shame.",
+   "quote": "And why by deceit rather than by persuasion?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "line-for-line-quarrel",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1222-1260",
+   "account": "Odysseus follows Neoptolemus and draws out line by line that he means to give the bow back. The dispute runs over wise against just and then to hands on swords. Odysseus breaks off, says he will report it to the army, and goes, though he hides nearby.",
+   "quote": "And yet if they are just, they are better than wise.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guest-protected-by-public-order": [
+  {
+   "find": "hides-the-illness-until-it-breaks",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 730-757",
+   "account": "On the way to the ship Philoctetes stops and is silent. Asked, he says it is nothing serious and that he thinks it is better. Neoptolemus says it is plain that he suffers. Then Philoctetes says he can never hide it when the young man is close, cries out, asks to have his foot cut off, and begs not to be betrayed out of fear.",
+   "quote": "Nothing serious—go on, son.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-price-but-an-order": [
+  {
+   "find": "same-terms-another-voice",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1408-1451",
+   "account": "As the two leave for home, Heracles appears above and says he has come to tell the purposes of Zeus and halt their journey. He sets his own toils beside those of Philoctetes, and orders him to go to Troy, be healed, kill Paris and sack the city. Most of this Neoptolemus had said already in vain. Philoctetes says that he will not disobey, and Neoptolemus consents.",
+   "quote": "to reveal to you the purposes of Zeus, and to halt the journey on which you are departing",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "decided-while-the-objector-is-away": [
+  {
+   "find": "acted-on-while-he-sleeps",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 268-284",
+   "account": "Philoctetes tells how the Greeks put him ashore. They were glad when they saw him asleep in a cave after the rough sea, left a few rags and a little food, and went. He woke to find all the ships gone and nobody on the island to help him.",
+   "quote": "Delighted they were then, when they saw me asleep after much tossing on the waves",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "acted-on-while-he-sleeps",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 827-872",
+   "account": "Philoctetes sleeps after his attack and Neoptolemus holds the bow. The sailors urge him to act now: the wind is fair and the man lies without command of hands or feet. Neoptolemus says that the bow is no use without the man, whom the god told them to bring, and that it would be a disgrace to boast of a failure won by fraud. Philoctetes wakes, finds him still there, and thanks him for a patience that the Atreids did not have.",
+   "quote": "Now, son, a fair wind blows you on your way: sightless and helpless, the man lies stretched in darkness",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "standing-order-to-hold-until-the-nod": [
+  {
+   "find": "helpers-act-on-a-sign",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 135-149",
+   "account": "The sailors of the chorus ask Neoptolemus what they must hide and what reveal to a man quick to suspect. He lets them look at the cave without fear for now. When Philoctetes returns, they are to step forward at his signal and help as the moment requires.",
+   "quote": "What must I hide, what must I reveal to a man who will be swift to suspicion?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "helpers-act-on-a-sign",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 391-402",
+   "account": "After Neoptolemus's tale of the stolen arms, the chorus calls on the Earth goddess. It says that it called on her at Troy too, when the Atreids insulted him and gave the armour to Odysseus. Philoctetes then accepts the visitors as men with a grief that matches his own.",
+   "quote": "I called upon your name, when all the insults of the Atreids landed upon this man",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "cover-before-testimony": [
+  {
+   "find": "informer-asks-for-cover-and-pay",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 549-556",
+   "account": "The false merchant tells Neoptolemus that he resolved not to sail on in silence. He wanted first to give him his news and get the due reward. The news is that the Greeks have new designs on him that are already in motion. Neoptolemus promises his gratitude and asks for more.",
+   "quote": "without first giving you my news and getting the due reward",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "informer-asks-for-cover-and-pay",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 582-591",
+   "account": "Pressed to speak openly, the merchant asks not to be set at odds with the army, since as a poor man he gets many benefits for his services to it. Neoptolemus insists. The merchant tells him to beware and that he will hold him accountable, and then tells all. He is acting a part.",
+   "quote": "I receive many benefits for what services I do them, as a poor man may.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "That he is acting follows from 123-131.",
+   "checked": "opened"
+  }
+ ],
+ "claims-called-before-the-share-out": [
+  {
+   "find": "arms-to-the-heir-or-to-the-rescuer",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 360-384",
+   "account": "In his tale to Philoctetes, Neoptolemus asks the Atreids for his father's arms and is told that Odysseus has them. He asks how they dared without asking him. Odysseus says the award was just, since he saved the arms and their master by being there, while the boy was absent. Neoptolemus says he sails home without them.",
+   "quote": "since it was I who saved the arms and their master by my presence at the crucial moment",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "damaging-truth-first-then-they-ask": [
+  {
+   "find": "whisper-meant-to-be-asked-about",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 573-627",
+   "account": "The false merchant asks who the other man is, and to speak quietly, and tells Neoptolemus to sail at once. Philoctetes asks what dark whispers are traded about him. Neoptolemus says all must be said openly; the merchant warns that he will hold him to account, then tells that Odysseus is sworn to fetch Philoctetes. Philoctetes believes it.",
+   "quote": "Why does the sailor traffic with you about me in these dark whispers?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "That the whisper is meant to be overheard is a reader's inference; the text shows only that it is, and that it works.",
+   "checked": "opened"
+  }
+ ],
+ "predecessor-held-up-as-the-mark": [
+  {
+   "find": "held-to-his-fathers-measure",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 86-95",
+   "account": "Ordered to deceive, Neoptolemus says that it is not in his nature to gain anything by evil cunning, nor was it, as he hears, in his father's. He would rather fail with honour. Odysseus calls him the son of a noble father and says that he too was so in his youth. Soon after, the young man agrees.",
+   "quote": "It is not in my nature to achieve anything by means of evil cunning, nor was it, as I hear, in my father’s.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "held-to-his-fathers-measure",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 902-911",
+   "account": "Neoptolemus says that all is offence when a man leaves his true nature. Philoctetes, who does not yet know what troubles him, says that he does not depart from his father's example when he helps a noble man. The praise makes it worse, and the young man says that he will be found to have no honour. Then he tells the truth.",
+   "quote": "But you, at least, are not departing from your begetter’s example either in word or deed, when you help a man who is noble.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "That the praise makes it worse is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "held-to-his-fathers-measure",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1308-1315",
+   "account": "Neoptolemus has given the bow back. Philoctetes says that he has shown the stock he springs from: he is no child of Sisyphus but of Achilles. Sisyphus is his slur on Odysseus's birth. Neoptolemus is glad at the praise of his father and himself, and then makes his honest request.",
+   "quote": "You are no child of Sisyphus, but of Achilles",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "promise-only-one-side-thinks-was-made": [
+  {
+   "find": "hand-given-instead-of-an-oath",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 809-813",
+   "account": "In pain, Philoctetes begs Neoptolemus not to leave him, and says it would not be right to put him under oath. The young man says it is not lawful for him to leave without him. Philoctetes asks for his hand in pledge, and he gives it, to stay. He does not say where they will sail.",
+   "quote": "Indeed, I do not think it right to put you under oath.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hand-given-instead-of-an-oath",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 940-944",
+   "account": "After the truth is out, Philoctetes tells the cliffs that Neoptolemus swore to take him home and takes him to Troy, and that he gave his right hand in pledge and keeps the bow. At the time the young man had been excused from an oath and gave his hand only to stay (811-813). He does not answer the charge here.",
+   "quote": "Although he swore to take me to my home, it is to Troy that he takes me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hand-given-instead-of-an-oath",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1397-1408",
+   "account": "When all argument has failed, Philoctetes holds Neoptolemus to what he promised with his right hand: to bring him home. Neoptolemus says that if it is his will they shall go. They are leaving when Heracles stops them.",
+   "quote": "what you promised me with your right hand in mine—to bring me home",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-only-covers": [
+  {
+   "find": "lookout-posted",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 45-49",
+   "account": "Odysseus asks Neoptolemus to send his attendant to keep watch, so that Philoctetes does not come on him unawares. He says that the man would rather take him than all the other Greeks. Neoptolemus sends the man, and only then does Odysseus explain the plan.",
+   "quote": "Send your attendant, therefore, to keep watch, lest he come upon me unawares",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ban-before-the-rush": [
+  {
+   "find": "victory-with-a-limit-attached",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1428-1444",
+   "account": "Heracles tells Philoctetes that he will bring home the prize of valour, and that from the spoils he must carry a thank-offering to Heracles' pyre for the bow. To both he says to remember reverence for the gods when they plunder the land, since Zeus counts all else as less. Whether they keep to it is not told.",
+   "quote": "that you show reverence towards the gods",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "Other tales have Neoptolemus kill Priam at an altar when Troy falls (from memory, not checked); this play does not tell it.",
+   "checked": "opened"
+  }
+ ],
+ "kept-after-it-became-costly": [
+  {
+   "find": "keep-the-promise-when-argument-fails",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1393-1408",
+   "account": "Neoptolemus says that it is easiest to stop talking and let Philoctetes live as he does. Philoctetes asks him to keep his promise and take him home, and he agrees. He asks how he will escape the blame of the Achaeans and what if they ravage his land. Philoctetes will keep them off with the arrows of Heracles. They set out, and Heracles then stops them.",
+   "quote": "What can I do, then if my pleading fails to persuade you of anything that I recommend?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "confession-that-names-those-above": [
+  {
+   "find": "blame-passed-to-the-teacher",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 385-388",
+   "account": "Neoptolemus ends his tale of how Odysseus kept Achilles' arms from him. He says he blames those in power more than Odysseus, since a city and an army hang on their leaders and men who break order were corrupted by their teachers. The tale is part of the deceit he was told to use on Philoctetes.",
+   "quote": "when men shatter law and order, it is the lessons of their teachers that corrupt them",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-passed-to-the-teacher",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 971-973",
+   "account": "Philoctetes, robbed of his bow, tells Neoptolemus that he is not wicked in himself but seems to have learned from wicked masters. He asks him to leave such conduct to others and give back the weapons. Neoptolemus wavers, and then Odysseus steps in.",
+   "quote": "you seem to have come to me after learning the shameless lessons of wicked masters",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-passed-to-the-teacher",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1007-1015",
+   "account": "Philoctetes turns on Odysseus, who used the boy as a screen because he was unknown to him. He says the boy only carried out his orders and already shows remorse, while Odysseus trained him, unsuited and unwilling, to be cunning. Neoptolemus says nothing here, and later brings the bow back.",
+   "quote": "he had no thought but to execute his orders, and he already shows remorse for his own errors",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-is-still-there-and-how-it-lies": [
+  {
+   "find": "signs-of-the-absent-man",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 26-47",
+   "account": "Neoptolemus reports an empty cave, and Odysseus asks from below what is in it. There is a bed of leaves, a rough wooden cup, kindling and stained rags drying in the sun. Odysseus concludes that Philoctetes lives there and cannot be far, because of his foot, and has gone for food or a herb.",
+   "quote": "How could he go far afield when his foot is maimed by that old plague?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "if-you-need-his-yes-his-no-beats-you": [
+  {
+   "find": "counts-only-if-he-comes-willingly",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 610-619",
+   "account": "The false merchant tells what the captured seer Helenus foretold: the Greeks would never sack Troy unless they brought Philoctetes from the island by winning words. Odysseus promised at once to bring him, willingly if he could and by force if not. So he takes up the task and leaves out its condition. The merchant is part of the deceit; later Neoptolemus, now honest, names the same seer and says that he must come of his own free will.",
+   "quote": "they would never sack its towers, unless by winning words they should bring Philoctetes here from the island where he now dwells",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "counts-only-if-he-comes-willingly",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1326-1343",
+   "account": "Neoptolemus, now honest, tells Philoctetes that he will have no relief from his sickness until he comes to Troy of his own free will. There he will be healed and will take the city with the bow and with Neoptolemus. He names the seer Helenus as his source. Philoctetes refuses all the same, and gives way only when Heracles commands it.",
+   "quote": "until of your own free will you come to the plains of Troy",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "talks-to-the-rocks": [
+  {
+   "find": "speaks-to-the-place",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 934-953",
+   "account": "Neoptolemus looks away and does not answer. Philoctetes turns to the inlets, beasts and cliffs, because they alone hear him, and tells them how he was tricked. He then says that he will go back into the cave to die without his bow. Neoptolemus hears it too, and speaks soon after of his pity.",
+   "quote": "for you alone hear me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "speaks-to-the-place",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1081-1162",
+   "account": "Left by both men, Philoctetes speaks to the cave that will see his death, to his lost bow, and to the birds and beasts, which may now feed on him. The sailors stand by and answer with blame and advice. For most of this he goes on without taking up what they say.",
+   "quote": "Hollow in the caverned rock, now hot, now frosty",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "speaks-to-the-place",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1452-1468",
+   "account": "About to sail for Troy by order of Heracles, Philoctetes says farewell to the cave, the nymphs, the sea and the springs. He says he had never hoped to leave them. He asks the island to send him off with good sailing.",
+   "quote": "Farewell, chamber that shared my watches.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plan-told-first-then-the-run": [
+  {
+   "find": "audience-told-the-plan-first",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 54-134",
+   "account": "Odysseus gives Neoptolemus the story he is to tell and says that a man may come later, dressed as a ship's captain. Then he goes. Only after that does Philoctetes appear. The audience hears both the tale of the arms and the merchant's news knowing where they come from, while Philoctetes does not.",
+   "quote": "You must cheat the mind of Philoctetes by means of a story",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "What the audience compares is a reader's inference from the order of the scenes.",
+   "checked": "opened"
+  }
+ ],
+ "trick-first-spoils-the-honest-request": [
+  {
+   "find": "three-means-words-force-deceit",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 86-107",
+   "account": "Neoptolemus would rather take the man by force than by cunning, and asks why not persuasion. Odysseus answers that Philoctetes will never listen and that his arrows make force impossible. So deceit is the only way. He offers no proof that persuasion fails, and does not say that it was tried.",
+   "quote": "He will never listen; and by force you cannot take him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "three-means-words-force-deceit",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 610-630",
+   "account": "The false merchant tells of the seer Helenus: the Greeks would never take Troy unless they brought Philoctetes by winning words. Odysseus, he says, promised to fetch him, willing if possible and by force if not. Philoctetes answers that no soft words of Odysseus would ever move him.",
+   "quote": "unless by winning words they should bring Philoctetes here from the island where he now dwells",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "three-means-words-force-deceit",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1267-1285",
+   "account": "Neoptolemus comes back and asks Philoctetes to listen. Philoctetes says that fine words harmed him once and that whatever is said now is in vain. He gives the reason: first the young man took his livelihood by fraud, and then he came to give advice.",
+   "quote": "Beautiful words did me evil once before, when I believed your promises.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "counts-on-the-enemy-to-wait-too": [
+  {
+   "find": "same-weather-holds-the-pursuer",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 635-646",
+   "account": "Philoctetes has heard that Odysseus is coming for him and wants to sail at once. Neoptolemus says that the wind is against them, and that it is against the others also. Philoctetes answers that no wind stands in the way of pirates with a chance to rob. Neoptolemus gives way and tells him to fetch what he needs from the cave.",
+   "quote": "Not so; this weather is against them also.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-moment-gives-the-order",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 637-646",
+   "account": "After the false merchant's news, Philoctetes wants to sail at once. Neoptolemus says they will sail when the wind is no longer against them. Philoctetes says the sailing is always fair when one flees trouble, and that no wind stops pirates. Neoptolemus gives way and tells him to fetch what he needs from the cave.",
+   "quote": "The sailing is always fair, when you flee trouble.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sends-one-who-had-no-part-in-the-quarrel": [
+  {
+   "find": "sent-because-he-is-clean",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 70-78",
+   "account": "Odysseus explains why Neoptolemus can meet Philoctetes without danger and he cannot. The young man sailed under no oath or constraint and was not in the first expedition; Odysseus can deny none of these. If Philoctetes sees him while he still has the bow, he is dead, and Neoptolemus with him.",
+   "quote": "You have sailed to Troy under no oath to any man, nor under any constraint.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sent-because-he-is-clean",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1004-1009",
+   "account": "Caught, Philoctetes tells Odysseus how he was trapped: Odysseus used the boy as a screen, because he was a stranger to him. He calls the boy too good for that company. The plan is now seen through, but Odysseus's side still holds the bow.",
+   "quote": "taking this boy for your screen, because he was a stranger to me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "small-kindness-in-place-of-the-one-need": [
+  {
+   "find": "small-pity-instead-of-the-one-need",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 300-313",
+   "account": "Philoctetes tells of ships that sometimes put in against their will. The men have kind words for him and may give a little food or clothing. No one will take him home when he asks for it. It is now the tenth year.",
+   "quote": "there is one thing that no one will do, whenever I mention it: take me home in safety",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "tool-won-without-its-user": [
+  {
+   "find": "tool-without-its-man",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 833-842",
+   "account": "The chorus urges Neoptolemus to go off with the bow while Philoctetes sleeps. He says the bow is won to no end if they sail without the man: the crown must be his, and he is the one whom the god ordered them to bring. It would be a disgrace to boast of a deed that is both failed and false.",
+   "quote": "we have made this bow our quarry to no end, if we sail without him",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "tool-without-its-man",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1054-1062",
+   "account": "Philoctetes refuses to go. Odysseus orders him released and says that he is no longer needed: they have the weapons, and Teucer or he himself can use them. He leaves with the bow. It is not said whether he means it.",
+   "quote": "We have no further need of you, now that we have these weapons.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "tool-without-its-man",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1433-1437",
+   "account": "Heracles tells Neoptolemus that he cannot take Troy without Philoctetes, nor Philoctetes without him. Each must guard the other's life, like two lions after one prey. Both obey.",
+   "quote": "for you have not the might to subdue the Trojan realm without him, nor he without you",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hidden-planner-steps-in-when-his-agent-wavers": [
+  {
+   "find": "planner-hides-and-steps-in",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 974-983",
+   "account": "Philoctetes begs for his weapons and Neoptolemus asks his men what they should do. Odysseus comes in with armed attendants, calls him a traitor and demands the bow. He avows the whole plan to Philoctetes and says that the young man shall not give the bow back even if he wishes to. This time he prevails.",
+   "quote": "Traitor, what are you doing? Come back here and surrender that bow to me!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "planner-hides-and-steps-in",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1257-1302",
+   "account": "Odysseus says that he will leave and report to the army, but hides near by. As Neoptolemus hands the bow over, he steps out and forbids it in the name of the Atreids and the whole army. Philoctetes now has the bow and is ready to shoot him. Odysseus flees. Neoptolemus holds Philoctetes back from shooting, and the return stands.",
+   "quote": "But I forbid it, as the gods are my witnesses, in the name of the Atreids and the entire army!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "That he hides and flees is in the stage directions of this translation.",
+   "checked": "opened"
+  }
+ ],
+ "spares-his-helpers-for-the-long-stretch": [
+  {
+   "find": "spare-the-helpers-until-needed",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 886-894",
+   "account": "After the attack Neoptolemus offers to have his men carry Philoctetes. Philoctetes asks him not to trouble them, so that they need not suffer the stench before it is necessary, since living on board with him will be trial enough. He takes the young man's help and gets up in his usual way.",
+   "quote": "so that they may not suffer from the foul stench before it is necessary",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "names-his-own-burden-and-its-end": [
+  {
+   "find": "the-ask-made-small",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 468-506",
+   "account": "Neoptolemus says farewell and Philoctetes begs him by father, mother and the god of suppliants to take him along. He grants that he is a foul cargo. The trouble will last less than a day; he may be put in the hold, the prow or the stern. The chorus asks for pity, and Neoptolemus agrees, though he is still deceiving him.",
+   "quote": "Come, the trouble will not last one full day.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-one-points-to-the-one-above": [
+  {
+   "find": "each-points-to-a-higher-order",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 925-926",
+   "account": "Philoctetes demands his bow. Neoptolemus says that it is not possible, because his duty and his interest alike make him obey those in power. Later he calls this obedience to Odysseus and the army the mistake he must undo.",
+   "quote": "My duty and my interest alike constrain me to obey those in power.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "each-points-to-a-higher-order",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 989-994",
+   "account": "Philoctetes protests at being taken by force. Odysseus says that Zeus rules the land and has decreed this, and that he is his servant. Philoctetes answers that by hiding behind the gods he makes them liars. Odysseus says they are true prophets and orders the march.",
+   "quote": "By sheltering yourself behind the gods, you make the gods liars.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "each-points-to-a-higher-order",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1070-1080",
+   "account": "Philoctetes asks the sailors whether they too will leave him. They say the boy commands the ship, and his answer is theirs. Neoptolemus lets them stay with him for a while, if Odysseus agrees.",
+   "quote": "The boy commands our ship. Whatever he says to you, that is our answer also.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "free-to-refuse-but-they-keep-what-he-lives-on": [
+  {
+   "find": "walk-away-with-the-goods",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 999-1069",
+   "account": "Philoctetes says he will throw himself from the rock, and Odysseus has him seized. After his long accusation Odysseus says he will give way to him in this case, has him released and tells him to enjoy his walks on Lemnos. He goes with the bow and tells Neoptolemus not to look at him, so as not to spoil their good fortune.",
+   "quote": "Yes, release him, and lay not another finger upon him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "is-whatever-the-day-asks": [
+  {
+   "find": "man-for-the-occasion",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1047-1053",
+   "account": "Odysseus says he could answer much if time allowed and will say one thing. He is the kind of man the occasion demands. Where just and good men are judged, none is more pious; but his inborn wish is to win everywhere, except now against Philoctetes, to whom he will give way.",
+   "quote": "What kind of man the occasion demands, that kind of man am I.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-tool-gone-and-the-order-turns": [
+  {
+   "find": "hunter-becomes-prey-without-the-tool",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 952-960",
+   "account": "Neoptolemus will not give the bow back. Philoctetes says that he will wither in the cave without it and bring down no more birds or beasts. He will die, feed those who fed him, and become the prey of those on whom he preyed. He sees this ahead; it does not come about, since the bow is returned.",
+   "quote": "becoming the prey of those on whom I preyed",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hunter-becomes-prey-without-the-tool",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1146-1162",
+   "account": "Alone with the sailors, Philoctetes calls to the birds and beasts of the island. They need no longer flee, since he has lost his arrows and the place holds no terror for them. Now is the time to take blood for blood and to eat their fill of him. The sailors answer that he can still escape.",
+   "quote": "Roam at will now; the place has no more terrors—for you!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "too-dangerous-to-keep-against-his-will": [
+  {
+   "find": "captive-threatens-himself",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 999-1055",
+   "account": "Told that he must go to Troy, Philoctetes says never, as long as he has the steep cliffs under him. He will throw himself down and shatter his head. Odysseus has him seized at once so that he cannot. After Philoctetes' accusation he has him released, and says that they have no further need of him, since they hold the bow.",
+   "quote": "Throw myself now from the rock and shatter my head on the rocks below!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sent-word-and-silence-means-two-things": [
+  {
+   "find": "message-with-no-answer",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 492-502",
+   "account": "Philoctetes says he often sent prayers to his father by those who came, asking for a ship. Either his father is dead, or the messengers thought little of it and hurried home. Now he asks Neoptolemus to be both escort and messenger. By the end Heracles speaks of his father as alive to receive the spoils.",
+   "quote": "my messengers thought my concerns of little account and hurried on their homeward voyage",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-defence-in-a-friends-hands": [
+  {
+   "find": "the-one-thing-held-in-trust",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 654-673",
+   "account": "Neoptolemus asks whether he may see and hold the famous bow, if it is lawful. Philoctetes grants it to him alone, because he has given him hope of home. He may touch it and must give it back to the hand that gave it. Philoctetes says that he himself won it by a good deed.",
+   "quote": "The bow shall be yours to handle and to return to the hand that gave it",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-one-thing-held-in-trust",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 762-778",
+   "account": "Feeling the attack come, Philoctetes gives Neoptolemus the bow to keep until it is past, since he will then sleep. He forbids him to give it up to Odysseus's men, willingly, unwillingly or by trickery. Neoptolemus answers that it shall pass into no hands but theirs.",
+   "quote": "or by any skilled trickery, to give up this bow to them",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-one-thing-held-in-trust",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 921-935",
+   "account": "Told that he must go to Troy, Philoctetes asks for the bow back at once. Neoptolemus says that he cannot, because duty and interest make him obey those in power. Philoctetes says that with the bow he has taken his life. Neoptolemus looks away and does not answer. Later he brings the bow back of his own accord.",
+   "quote": "In taking my bow, you have robbed me of my life.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "access-given-as-thanks-for-a-service": [
+  {
+   "find": "tool-passes-by-a-good-deed",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 662-673",
+   "account": "Neoptolemus asks to handle the bow. Philoctetes says that he alone of mortals shall have touched it, as a reward for his goodness, since he has given him the hope of seeing home. He adds that he won it himself by a good deed. Neoptolemus praises a friend who returns a benefit. He has at this point only promised a voyage home, and means another.",
+   "quote": "Yes, it was by a good deed that I myself won it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "tool-passes-by-a-good-deed",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 799-805",
+   "account": "In his pain Philoctetes asks Neoptolemus to burn him in the fire of Lemnos. He says that he once did this very service for the son of Zeus, and received in return the arms that Neoptolemus now keeps. Neoptolemus is silent, then says only that he has long ached for him.",
+   "quote": "in return for which I received these same arms, which are now in your keeping",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "That he offers the bow as pay for the act is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "leaves-nothing-behind-that-others-could-use": [
+  {
+   "find": "nothing-left-that-others-could-use",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 645-653",
+   "account": "Neoptolemus tells Philoctetes to fetch from the cave what he needs most, and asks what the ship would not have. Philoctetes names a herb that lulls his wound. He also wants any arrow that may have slipped away from him, so as not to leave it for another to take. The talk of arrows leads Neoptolemus to ask about the bow.",
+   "quote": "so that I not leave it for another to take",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "just-this-once-does-not-close": [
+  {
+   "find": "one-dishonest-day",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 79-120",
+   "account": "Odysseus knows that Neoptolemus is not made for treachery. He asks for one brief, shameless day, after which he may be called the most righteous of men. Neoptolemus would rather fail with honour. After learning that he will be called clever and noble for it, he agrees and casts off shame.",
+   "quote": "give yourself to me for one brief, shameless day, and then for the rest of time",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-dishonest-day",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 895-909",
+   "account": "With the bow in his hands and Philoctetes ready to sail, Neoptolemus cannot go on. He says that all is offence when a man leaves his true nature. He sees himself twice base, by silence as well as by shameful speech, and then tells the truth about Troy.",
+   "quote": "All is offense when a man has abandoned his true nature and does what does not suit him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-shared-enemy-as-a-passport": [
+  {
+   "find": "shared-enemy-as-passport",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 319-409",
+   "account": "Neoptolemus says he can confirm the wickedness of the Atreids and Odysseus from his own case. Philoctetes asks at once if he too has a grievance, and hears the tale of the arms. He says the visitors come well commended by a grief that matches his own. They were sent by Odysseus.",
+   "quote": "It seems that you have come to me, friends, well commended by a grief that matches my own.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-enemy-as-passport",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 585-588",
+   "account": "Before the false merchant, Neoptolemus says that he is an enemy of the Atreids and that Philoctetes is his closest friend because he hates them. On this ground he asks the merchant to hide nothing. Philoctetes hears it. Shortly afterwards he grants him leave to handle the bow, and later gives it to him to keep.",
+   "quote": "this man is my closest friend precisely because he hates them",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "judges-the-whole-system-by-the-latest-case": [
+  {
+   "find": "gods-judged-by-the-latest-case",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 446-452",
+   "account": "Philoctetes hears that Thersites is alive while better men are dead. He says that the gods take care of the wicked and send the just out of life. He asks how he can praise them when he finds that they are evil. Neoptolemus does not answer the question.",
+   "quote": "How can I praise them, when in the very act of praising the ways of the gods, I find that the gods are evil?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "gods-judged-by-the-latest-case",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1035-1044",
+   "account": "Philoctetes tells Odysseus that he will die for his injustice if the gods care for justice. Then he says that he knows they do: Odysseus would never have sailed for so wretched a man unless a goad sent by a god had driven him. He calls on the gods for vengeance on them all.",
+   "quote": "you would never have made this voyage for one so miserable, unless some god-sent goad had driven you after me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-the-way-he-already-knows": [
+  {
+   "find": "message-with-no-answer",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 251-259",
+   "account": "Philoctetes learns that this visitor has never heard his name or his story. He concludes that no word of him has reached his home or any Greek land, and that those who cast him out keep their secret and laugh. Neoptolemus's ignorance is feigned.",
+   "quote": "if not a word of my miserable condition has reached my homeland, or any Greek land at all",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sent-pain-and-kept-pain": [
+  {
+   "find": "no-pity-for-chosen-pain",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1095-1100",
+   "account": "Philoctetes, left without his bow, laments that he will starve. The sailors answer that he chose this fate himself and that no stronger man forced it on him. He could have shown sense and took the worse instead of the better. Soon after, they say that a doom sent by the gods brought it on him, and not their treachery (1115-1120).",
+   "quote": "you chose to reject the better fate, and to accept the worse",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "no-pity-for-chosen-pain",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1314-1323",
+   "account": "Having given the bow back, Neoptolemus speaks as a friend. He says that men must bear what the gods send, but that nobody can justly excuse or pity those who cling to miseries of their own making. He tells Philoctetes that he has become savage and takes every adviser for an enemy. Philoctetes owns the good will and still refuses.",
+   "quote": "when they cling to self-inflicted miseries, as you do, no one can justly excuse or pity them",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-penalty-shows-the-harm": [
+  {
+   "find": "wishes-them-the-same-pain",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 311-315",
+   "account": "Philoctetes ends his story with the tenth year of his hunger and sickness. He names the Atreids and Odysseus as the cause, and asks the Olympians to give them agonies as strong in return for his. The visitor he tells it to is working for Odysseus.",
+   "quote": "May the gods on Olympus someday give them agonies as strong in requital for mine!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wishes-them-the-same-pain",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 791-796",
+   "account": "In the attack Philoctetes wishes that this anguish would fasten on Odysseus. He asks that the flesh of Agamemnon and Menelaus feed the plague in place of his own, and for as long. Then he calls on Death. None of it happens in the play.",
+   "quote": "nourish this plague, and for as long!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wishes-them-the-same-pain",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1110-1115",
+   "account": "Robbed of the bow, Philoctetes wishes that he could see the contriver of the plot doomed to his own anguish for as long a time. The sailors ask him to aim his curse elsewhere than at them.",
+   "quote": "doomed to endure my anguish for as long a time!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sent-away-in-distress-and-called-back": [
+  {
+   "find": "told-to-go-then-called-back",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1177-1202",
+   "account": "The sailors admit that they too think he should go to Troy, and Philoctetes tells them to leave at once. They are glad to obey and call each other to the ship. He begs them in the name of Zeus to stay, and says that one crazed by pain should not be blamed for senseless words. They ask him again to come with them; he says never.",
+   "quote": "By Zeus who hears men’s curses, do not go, I implore you!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "others-stay-with-him-until-a-set-hour": [
+  {
+   "find": "left-with-others-to-think",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1074-1217",
+   "account": "Neoptolemus lets the sailors stay with Philoctetes until the ship is ready and prayers are made; perhaps he will think better of them. They tell him that he chose this fate and that it is in his power to escape the plague. He asks them for a weapon to kill himself and goes into the cave. The time has changed nothing in him; it is Neoptolemus who comes back changed.",
+   "quote": "In the interval, perhaps, he will obtain a better attitude towards us.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "threat-taken-back-shows-the-limit": [
+  {
+   "find": "threat-steps-down-to-a-report",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1241-1262",
+   "account": "Odysseus says that the whole army will stop Neoptolemus, and he for one. He shows his hand on the hilt; Neoptolemus says he will see him do the same. Odysseus then lets him be and will tell the army, who will punish him. Neoptolemus calls this good sense. Odysseus hides nearby, comes out once more to forbid the return, and flees from the bow.",
+   "quote": "However, I will let you be. But I will go report this to all the army",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "it-is-what-they-will-do-next": [
+  {
+   "find": "fears-the-next-wrong-not-the-last",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1348-1372",
+   "account": "Philoctetes admits that Neoptolemus means well and asks how he could bear to be with the Atreids and Odysseus. He says it is not resentment for what was done that stings him, but the many troubles he foresees from them. He adds that they robbed Neoptolemus of his father's arms, as he was told in the false tale, and asks him to keep his promise and bring him home. Neoptolemus calls this reasonable but asks him to trust the gods and himself. Philoctetes does not give way.",
+   "quote": "It is not my resentment for what has already been done that stings me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "uncorrected-lie-comes-back-as-a-reason": [
+  {
+   "find": "old-lie-returns-as-his-argument",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1362-1374",
+   "account": "Philoctetes wonders that Neoptolemus would go back to Troy, since the Atreids stripped him of his father's arms. He asks how he can fight at their side and make him do the same. This is the tale with which Neoptolemus had won his trust (343-390), on the orders of Odysseus. Neoptolemus calls the advice reasonable and does not say that the tale served the deceit.",
+   "quote": "After that, will you go to fight at their side, and compel me to do the same?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "scholar": "How far the tale of the arms is false the play does not say; that he owes a correction here is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "reason-for-the-removal-is-asked-back": [
+  {
+   "find": "cast-out-then-needed",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1-11",
+   "account": "Odysseus tells how he left Philoctetes on Lemnos at the order of the two chiefs. The man's foot ran with disease and his cries filled the camp, so that no libation or sacrifice could be made in peace. Now Odysseus is back on the island to get him.",
+   "quote": "Neither libation nor burnt sacrifice could be attempted by us in peace",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "cast-out-then-needed",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 598-617",
+   "account": "Neoptolemus asks the false merchant why the Atreids now want a man they long kept an outcast. The merchant says that the captured seer Helenus foretold that Troy would not fall unless they brought him. Odysseus promised at once to do so.",
+   "quote": "whom they were long since keeping an outcast",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "cast-out-then-needed",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1024-1039",
+   "account": "Philoctetes asks Odysseus why he wants him now. He was nothing to them and long dead; how is it that he is no longer lame and foul-smelling, and how will they sacrifice with him on board? That was their pretext for casting him out. Odysseus says that he could say much if there were time, and gives no answer to it.",
+   "quote": "That was your pretext for casting me away in the first place.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "real-task-told-once-he-is-on-the-spot": [
+  {
+   "find": "plan-told-after-the-man-is-committed",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 15-54",
+   "account": "Odysseus has Neoptolemus look for the cave and signal, and says the rest will be explained after. When the place is found and a watch set, he tells him to be loyal to the mission and to serve even a plan he had not known. Neoptolemus then asks for the orders and hears that he must cheat Philoctetes. He says that he abhors such advice (86), but in the end gives in (120).",
+   "quote": "Should you hear some new plan unknown to you till now, you must serve it, since it is to serve that you are here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-gave-the-weapon-back-holds-the-arm": [
+  {
+   "find": "friend-stops-the-revenge-shot",
+   "work": "Philoctetes",
+   "author": "Sophocles",
+   "date": "409 BC",
+   "place": "Philoctetes 1293-1307",
+   "account": "Odysseus steps out to forbid the return of the bow. Philoctetes, who now has it, aims at him, and Odysseus flees. Neoptolemus holds Philoctetes back and will not let go. Asked why he took away the chance to kill an enemy, he says that it would have been honourable for neither of them.",
+   "quote": "It would have been honorable neither for me, nor for you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg006/tlg0011.tlg006.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

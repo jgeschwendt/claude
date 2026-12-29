@@ -133,4 +133,4 @@ const unneeded = ({ parts }: View, needs: State['needs']): Part[][] => {
   );
 };
 
-export { type Target, type Tracked, type View, openIn, unneeded, viewOf };
+export { type Target, type Tracked, type View, openIn, readAll, unneeded, viewOf };

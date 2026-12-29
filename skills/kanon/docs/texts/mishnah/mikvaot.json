@@ -1,0 +1,1001 @@
+{
+ "back-to-the-last-good-check": [
+  {
+   "find": "found-short-undoes-the-past",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:2",
+   "account": "A mikveh was measured and found lacking. All things purified in it, in a private or a public domain, are accounted unclean retroactively. This is for a serious uncleanness. For a lesser one, the doubts whether he immersed or whether there was enough water are clean, though Rabbi Yose says unclean.",
+   "quote": "If a mikveh was measured and was found lacking [in its prescribed quantity], all things which had been purified in it, whether in private domain or in a public domain, are accounted unclean retroactively.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "handle-and-husk": [
+  {
+   "find": "fills-it-or-spoils-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:1",
+   "account": "Snow, hail, frost, ice, salt and thin mud raise the mikveh to its quantity and do not make it invalid. The rule is shown by the last se'ah: a mikveh one short is completed by them. Rabbi Yohanan ben Nuri says hailstones are like drawn water.",
+   "quote": "Some make it invalid and do not raise it up [to the required quantity]; And some neither raise it up [to the required quantity] nor make it invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fills-it-or-spoils-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:2",
+   "account": "Drawn water, pickling water and grape-skin wine before it is vinegar spoil and do not fill: a kortov does not complete the measure, but three logs would invalidate. Other liquids and juices sometimes raise it and sometimes do not.",
+   "quote": "it does not raise it up [the required quantity]; And if there were three logs of any of these, they would invalidate the mikveh.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-bent-in-the-quoting": [
+  {
+   "find": "they-only-said-if-it-fell-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 3:3",
+   "account": "Two men each pour a log and a half into a mikveh, or one man pours from several places. Rabbi Akiva says valid, the sages invalid. He says the rule was not 'if they poured' but 'if one poured'. They answer that it was neither, but 'if there fell in three logs'.",
+   "quote": "they said neither thus nor thus, but rather \"if there fell in three logs [of drawn water].\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "they-only-said-if-it-fell-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:4",
+   "account": "A sponge or bucket holding three logs of water falls into a mikveh. It does not make it invalid, because they only said 'if three logs fell in'.",
+   "quote": "they do not make it invalid, because they have only said: \"if three logs fell in.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "they-only-said-if-it-fell-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:11",
+   "account": "In a bathhouse the lower part held drawn water and the upper valid. Rabbi Yose makes it invalid if the space before the hole can hold three logs, and gives the size of the hole. Rabbi Elazar says it is valid even when valid and drawn change places and three logs were by the hole, and quotes the same words.",
+   "quote": "and by the hole's side were three logs, [the bath is] valid, for they have only said: \"if three logs fell in.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rejected-here-and-used-there": [
+  {
+   "find": "lesser-pool-for-the-lesser-need",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:1",
+   "account": "The mikvaot of the nations outside the land are valid for those who had a seminal emission, even if filled by a pump-beam. In the land of Israel, those within the entrance of the city are valid for the same people but invalid for all others who are unclean.",
+   "quote": "are valid for those who had a seminal emission but invalid for all [others] who are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "rule-first-then-when-it-applies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:2",
+   "account": "A mikveh is measured and found lacking: all things purified in it are unclean retroactively. The text asks to what this rule applies, and answers: to a serious uncleanness. For a lesser one, a doubt whether he immersed or whether the pool held the measure is accounted clean. Rabbi Yose says unclean: what is presumed unclean stays unfit until it is known to have become clean.",
+   "quote": "To what does this rule apply? To a serious uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-first-then-when-it-applies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 3:4",
+   "account": "Three logs of drawn water that fall from up to three vessels combine; from four they do not. The text asks in what case each statement applies: the first when the second pour began before the first finished, the other when there was no intention to increase it. If there was such an intention, even a kortov in a whole year combines to make up the three logs.",
+   "quote": "In what case does this apply? When the second began before the first finished. And in what case does [the other statement] apply? When there was no intention to increase it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exempt-alone-bound-while-attached": [
+  {
+   "find": "joined-to-it-is-like-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:1",
+   "account": "Anything joined with the water of a mikveh is like a mikveh, and one may immerse in the holes and crevices of a cavern as they are. The pit of a cavern needs a hole like the tube of a water-skin; Rabbi Judah says only when it stands by itself.",
+   "quote": "Anything which is joined with [the water of] a mikveh is like a mikveh.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-to-it-is-like-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:2",
+   "account": "A bucket full of utensils is immersed and they become clean. If the bucket itself was not immersed, its water is not joined to the mikveh unless by a hole as big as the tube of a water-skin.",
+   "quote": "But if [the bucket] was not immersed, the water in the bucket is not considered as joined [with the water of the mikveh]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-wide-an-opening-makes-two-one": [
+  {
+   "find": "wide-enough-to-be-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:7",
+   "account": "Mikvaot join by an opening as wide as the tube of a water-skin, in which two fingers can be fully turned round. Anything that remains in the opening lessens its measure, though Rabban Shimon ben Gamaliel makes an exception for any water creature.",
+   "quote": "Mikvaot can be joined together [if their connection is as big] as the tube of a water-skin in thickness and in space, in which two fingers can be fully turned round.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wide-enough-to-be-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:9",
+   "account": "A perpendicular crack in the wall between two mikvaot lets their waters be reckoned together; a horizontal one does not, unless at one place there is a hole as big as the tube. Rabbi Judah says the rule is reversed. A breach joins them at a garlic skin's height and a tube's breadth.",
+   "quote": "Rabbi Judah says: the rule is reversed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wide-enough-to-be-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:5",
+   "account": "One may not immerse in a chest or box in the sea unless it has a hole like the tube of a water-skin; Rabbi Judah asks for four handbreadths in a large one and the greater part in a small one. In a sack or basket one may immerse as they are, since the water is mixed together.",
+   "quote": "If there was a sack or a basket [in the sea], one may immerse in them as they are, since the water is mixed together.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "paired-cases-then-the-general-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:2",
+   "account": "Water must enter a bolster and a leather cushion, and need not enter a round cushion, a ball, a last, an amulet or a phylactery. The general rule follows: what is filled and not usually emptied may be immersed unopened.",
+   "quote": "This is the general rule: any article the filling of which is not usually taken out and put in may be immersed unopened.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pipe-that-cannot-catch-it": [
+  {
+   "find": "channel-that-cannot-catch-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:5",
+   "account": "Rabbi Judah says dripping water that has begun to flow may be blocked with a stick, a reed or even a zav or zavah, and then one may immerse in it. Rabbi Yose says the flow may not be stopped with anything that is liable to uncleanness.",
+   "quote": "one may not stop the flow of water with anything which is liable to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-grade-named-by-one-thing-more-it-can-do": [
+  {
+   "find": "six-grades-each-above-the-last",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 1:1-3",
+   "account": "The lowest rung is the water of pools. It is tested by turns: an unclean person drank, an unclean vessel drew, unclean water fell in; and then a clean person drinks, a clean vessel draws or a loaf falls in. The drinker and the vessel become unclean, the loaf only if he washed his hands in it. Rabbi Shimon says, of the last case, whether he washed or not.",
+   "quote": "There are six degrees of mikvaot, each superior to the other.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "six-grades-each-above-the-last",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 1:6",
+   "account": "Rain flows that have not stopped stand above it. The same tests are run again and every answer is now clean. This water is valid for terumah and for washing the hands.",
+   "quote": "Superior to such [water] is the water of rain flows which have not stopped. If an unclean person drank of it and then a clean person drank of it, he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "six-grades-each-above-the-last",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 1:7-8",
+   "account": "Above these comes the mikveh of forty seahs, where people and things may be immersed; then a small spring swelled by drawn water; then 'smitten waters', which purify even when flowing; and at the top 'living waters', valid for zavim, metzoraim and the hatat.",
+   "quote": "Superior to them are \"living waters\" for in them there is immersion for zavim and sprinkling for metzoraim, and they are valid for the preparation of the hatat waters.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-bad-one-at-the-end-not-in-the-middle": [
+  {
+   "find": "bad-pool-at-the-side-or-in-the-middle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:3",
+   "account": "Two pools hold twenty seahs of valid water each, the third twenty of drawn water. Three people go down and the waters join. With the drawn one at the side, the mikvehs are clean and the people become clean. With the drawn one in the middle, the mikvehs and the people are as they were before.",
+   "quote": "If the one holding the drawn water was in the middle and three persons went down and immersed themselves in them and [the water of the three mikvehs] joined, the mikvehs continue as they were before",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-to-it-is-like-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:10",
+   "account": "A bath-basin has an outlet. Rabbi Meir says it spoils the bath if it is in the centre and not if at the side, since it is then like one mikveh beside another. The sages ask whether the basin holds a quarter-log before the water reaches the outlet; Rabbi Elazar bar Zadok, whether the outlet can hold any at all.",
+   "quote": "but if it is at the side, it does not render it invalid, because then it is like one mikveh adjoining another mikveh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "press-bundles-in-and-the-water-rises": [
+  {
+   "find": "raise-the-level-not-the-amount",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:7",
+   "account": "The water of a mikveh is shallow. One may press down bundles of sticks or of reeds so that the level rises, and then go down and immerse.",
+   "quote": "one may press down even bundles of sticks, even bundles of reeds, so that the level of the water may rise, and then go down and immerse oneself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-is-shut-in-stays-as-it-went-in": [
+  {
+   "find": "swallowed-things-keep-their-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:8",
+   "account": "Unclean food eaten before immersion and vomited after it is still unclean, but unclean water is clean, for it became clean in the body. A clean ring swallowed before entering the tent of a corpse remains as it was. With an unclean ring in him a man may immerse and eat terumah; if he vomits it up, it is unclean and makes him unclean. An arrow stuck in a man blocks as long as it is visible; if not, he may immerse and eat terumah.",
+   "quote": "If one swallowed an unclean ring, he may immerse himself and eat terumah. If he vomited it up, it is unclean and it renders him unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-the-filling-not-the-full": [
+  {
+   "find": "once-full-it-cannot-be-spoiled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:5",
+   "account": "A mikveh has three cavities, each holding a log of drawn water. If it is known that forty seahs of valid water came in before reaching the third cavity, it is valid; otherwise it is invalid. Rabbi Shimon says valid, since it is like one mikveh beside another.",
+   "quote": "if it is known that forty seahs of valid water fell in before reaching the third cavity, [such a mikveh is] valid; otherwise it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "once-full-it-cannot-be-spoiled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 4:4",
+   "account": "Drawn water flowed into rain water. If it was known that forty seahs of valid water fell in before three logs of drawn water came, it is valid; otherwise it is invalid.",
+   "quote": "it was known that there fell in forty seahs of valid water before there came in three logs of drawn water, [the mikveh is] valid; otherwise it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "once-full-it-cannot-be-spoiled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:4",
+   "account": "Rabbi Eliezer says a quarter-log of drawn water at the beginning makes the mikveh invalid, and three logs on the surface of the water. The sages set three logs both at the beginning and at the end.",
+   "quote": "a quarter-log of drawn water in the beginning makes the mikveh invalid, and three logs on the surface of the water.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "once-full-it-cannot-be-spoiled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:2",
+   "account": "Fruit juice, brine and the like do not complete a mikveh that is a se'ah short. If it already had forty seahs, a se'ah of these was put in and a se'ah was taken out, it is still valid.",
+   "quote": "But if the mikveh contained forty seahs and a se'ah of any of these was put in and one seah was removed, the mikveh is still valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "drawn-out-so-that-it-lifts-nothing-with-it": [
+  {
+   "find": "draw-it-out-by-the-closed-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:6",
+   "account": "When a leather pillow or cushion is lifted from the water by its open ends, the water left in it is drawn water. The text asks how to do it, and answers that one immerses them and draws them up by their lower edges.",
+   "quote": "How should one do it? One should immerse them and draw them up by their lower edges.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "reached-once-on-the-way-is-enough": [
+  {
+   "find": "the-water-touched-it-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:7",
+   "account": "A bed is immersed and its legs sink into thick mud. It becomes clean, because the water touched them before the mud. An unclean needle on the step of a cavern becomes clean when the water is put in motion and a wave has passed over it.",
+   "quote": "even though its legs sink into the thick mud, it still becomes clean because the water touched them before [the mud].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-holds-the-flow-is-not-washed-by-it": [
+  {
+   "find": "the-dam-is-not-itself-cleaned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:6",
+   "account": "Bet Shammai say one may immerse in a rain torrent, Bet Hillel say not. They agree that one may block its flow with vessels and immerse oneself in it, but that those vessels are not validly immersed by it. The same mishnah counts a wave of forty seahs that broke away from the sea and fell on a man as cleansing him.",
+   "quote": "They agree that one may block its flow with vessels and immerse oneself in it, but the vessels with which the flow is blocked are not thereby [validly] immersed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "added-guard-gives-way-first": [
+  {
+   "find": "lesser-law-lighter-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:7",
+   "account": "If it is in doubt whether a joining hole is as big as the tube of a water-skin, it is invalid, because this measure is from the Torah. The same applies to the olive's bulk and the lentil's bulk of the named uncleannesses.",
+   "quote": "If there is a doubt [whether it is as big] as the tube of a water skin or not, it is invalid, because [this is a mitzvah] from the Torah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rank-lost-by-a-stop-on-the-way": [
+  {
+   "find": "source-loses-rank-on-the-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:1",
+   "account": "Spring water made to pass into a trough becomes invalid, but whatever passes over the edge outside it is valid. If it runs into a pool and is stopped, the pool counts as a mikveh. When it flows again it is invalid for the higher uses until it is known that the former water is gone.",
+   "quote": "If it is made to flow again, it is invalid for zavim and for those with skin disease and for the preparation of the hatat waters until it is known that the former [water] is gone.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "source-loses-rank-on-the-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:2",
+   "account": "The water is made to pass over the outside of vessels or over a bench. Rabbi Judah says it remains as it was; Rabbi Yose says it is like a mikveh, except that one may not immerse anything above the bench.",
+   "quote": "behold it is like a mikveh, except that one may not immerse anything above the bench.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "next-one-enters-before-the-last-has-left": [
+  {
+   "find": "second-goes-in-before-the-first-is-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:6",
+   "account": "A mikveh has exactly forty seahs and two persons immerse one after the other: the first becomes clean and the second does not. Rabbi Judah says that if the feet of the first were still touching the water, the second becomes clean too. A thick cloak still partly in the water serves the next person likewise.",
+   "quote": "the first becomes clean but the second remains unclean. Rabbi Judah says: if the feet of the first were still touching the water, the second also becomes clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-over-the-limit-splitting-does-not-help": [
+  {
+   "find": "never-called-invalid",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 3:1",
+   "account": "Rabbi Yose says: two mikvehs under forty seahs each get a log and a half of drawn water and are then mixed. They are valid, since they had never been called invalid. If three logs fell into one such mikveh and it was then divided in two, it is invalid, since it had already been called so. Rabbi Joshua declares it valid.",
+   "quote": "they remain valid, since they had never been called as invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-flaw-only-if-its-owner-minds-it": [
+  {
+   "find": "blocks-only-if-one-minds-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 9:7",
+   "account": "Stains on the aprons of pitch workers, potters and tree trimmers do not block, and Rabbi Judah adds summer fruit-driers. The general rule is then given.",
+   "quote": "if it is something which one cares enough [to remove], it blocks; but if it is something which one does not care enough [to remove], it does not block.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "blocks-only-if-one-minds-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 9:3",
+   "account": "Matted hair of the head and armpits does not block. Rabbi Eliezer says it is the same for man and woman: what one finds annoying blocks, what one does not find annoying does not.",
+   "quote": "if it is something which one finds annoying, it blocks; but if it is something which one does not find annoying, it does not interpose.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "blocks-only-if-one-minds-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 9:5",
+   "account": "On things usually kept clean pitch and myrrh block; on things allowed to stay dirty they do not. They block on a householder's bed and saddle, not on a poor person's bed or the saddle of a dealer in water-skins. Rabban Shimon ben Gamaliel asks for a stain the size of an Italian issar.",
+   "quote": "They block in the case of beds belonging to householders, but they do not block on beds belonging to a poor person.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "blocks-only-if-one-minds-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 9:6",
+   "account": "On clothing a stain on one side does not block, on two sides it does. Rabbi Judah, in Rabbi Ishmael's name, says one side also. Rabbi Yose goes by the trade: for builders one side blocks, for the ditch-digger only both.",
+   "quote": "in the case of builders they block if on one side, but in the case of the ditch-digger only if on both sides.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-toward-the-light-minimum-only": [
+  {
+   "find": "counts-toward-the-light-minimum-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:7",
+   "account": "All foods combine to make the amount that makes the body unfit, and all liquids combine to a quarter-log. The text notes that this is stricter than the mikveh, for here all other liquids were made like water.",
+   "quote": "All liquids combine together to make up the quarter-log which makes the body unfit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "split-pours-added-up": [
+  {
+   "find": "split-pours-added-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 3:4",
+   "account": "Three logs from one, two or three vessels combine, and from four do not. The same is said of water that falls on a sick man or a clean person. The first applies when the second began before the first finished, the other when there was no intention to increase it. If there was, even a kortov in a whole year adds up to the three logs.",
+   "quote": "But if there was an intention to increase it, if only a kortov in a whole year, they combine together to add up to the three logs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "water-must-reach-every-face": [
+  {
+   "find": "water-must-reach-every-face",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:5",
+   "account": "If a menstruant put her hair in her mouth, closed her hand or pressed her lips tightly, it is as though she had not immersed. One who holds a man or vessels while immersing them leaves them unclean, unless he had washed his hand in the water before. Rabbi Shimon says to hold them loosely. The hidden or wrinkled parts of the body need no water.",
+   "quote": "he should hold them loosely that water may enter into them. The hidden or wrinkled parts of the body do not need that water should enter into them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "water-must-reach-every-face",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:1",
+   "account": "A vessel immersed mouth downwards is as though not immersed. One narrow at the ends and broad in the centre must be turned on its side. A flask with its mouth turned inwards, or a layman's inkpot, needs a hole at the side; the inkpot of Joseph the priest had one.",
+   "quote": "If a vessel is narrow at each end and broad in the center, it becomes clean only if turned on its side.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-stuff-inside-or-outside-dry-or-moist",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 9:1",
+   "account": "Threads of wool or flax and the ribbons on the heads of girls block. Rabbi Judah says those of wool or hair do not, because water enters through them.",
+   "quote": "those of wool or of hair do not interpose, because water enters through them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-stuff-inside-or-outside-dry-or-moist": [
+  {
+   "find": "same-stuff-inside-or-outside-dry-or-moist",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 9:2",
+   "account": "These block: pus outside the eye, hardened pus outside a wound, dried-up juice, dough under the nails and three kinds of clay, each explained. In all other clay one may immerse when it is wet. A kettle with soot must be scraped first.",
+   "quote": "pus outside the eye, hardened pus outside a wound and the plaster over it, dried-up juice",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-stuff-inside-or-outside-dry-or-moist",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 9:4",
+   "account": "These do not block: pus within the eye, hardened pus within a wound, moist juice, moist excrement, a dangling nail. They are neither liable to uncleanness nor cause it, while the membrane that forms over a wound does both.",
+   "quote": "Pus within the eye, hardened pus within a wound, juice that is moist, moist excrement on the body",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-is-not-normally-opened-stays-closed": [
+  {
+   "find": "what-is-not-normally-opened-stays-closed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:2",
+   "account": "The water must enter a bolster and a leather cushion. It need not enter a round cushion, a ball, a bootmaker's last, an amulet or a phylactery. A general rule covers them.",
+   "quote": "any article the filling of which is not usually taken out and put in may be immersed unopened.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-is-not-normally-opened-stays-closed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:3",
+   "account": "The water need not enter the knots of a poor man's clothes, tassels, a sandal's thong, a head-tefillin fastened tightly or an arm-tefillin that does not move up or down.",
+   "quote": "or in a head-tefillin if it is fastened tightly, or in an arm-tefillin if it does not move up or down",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-is-not-normally-opened-stays-closed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:4",
+   "account": "It must enter the knot of an undergarment tied to the shoulder, a head-tefillin's knot that is not tight, an arm-tefillin that moves, and the laces of a sandal. A sheet's hem must be stretched out.",
+   "quote": "And the knot of head tefillin if it is not fastened tightly, Or of the arm-tefillin if it moves up and down.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-unlike-mix-to-one": [
+  {
+   "find": "does-unlike-mix-to-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:6",
+   "account": "Bet Shammai do not allow hot water to be immersed in cold or cold in hot, foul in fresh or fresh in foul. Bet Hillel allow it. A vessel full of liquids is as if it had not been immersed, but urine is reckoned as water.",
+   "quote": "hot water may not be immersed in cold, or cold in hot, foul in fresh or fresh in foul. But Bet Hillel say: it may be immersed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "any-place-with-the-measure-serves": [
+  {
+   "find": "any-place-with-the-measure-serves",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:6",
+   "account": "A wave of forty seahs that parted from the sea and fell on a man or on vessels makes them clean. Any place containing forty seahs is valid for immersing oneself and other things. One may immerse in trenches, in ditches or even in a donkey-track whose water is connected in a valley. Bet Shammai allow a rain torrent too, Bet Hillel do not. They agree that one may block its flow with vessels and immerse in it.",
+   "quote": "Any place containing forty seahs is valid for immersing oneself and for immersing other things. One may immerse in trenches or in ditches or even in a donkey-track whose water is connected in a valley.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "vague-word-made-a-quick-trial": [
+  {
+   "find": "how-soft-is-soft",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:10",
+   "account": "A mikveh has forty seahs of water and mud together. Rabbi Eliezer allows immersing in the water only, Rabbi Joshua in the mud too, if water floats over it. What kind of mud? Six sages answer in turn: a reed sinks of itself, a rod will not stand, a plummet sinks, it goes into a jar's mouth, into a water-skin's tube, it can be measured in a log measure.",
+   "quote": "Mud into which a reed will sink of itself, the words of Rabbi Meir. Rabbi Judah says: [mud] in which a measuring-rod will not stand upright.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-innocent-story-or-drop-it": [
+  {
+   "find": "one-innocent-story-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:3",
+   "account": "Drawn water fell into one of two mikvehs, it is not known which. If one of them held forty seahs the doubt is clean, because there is a possibility on which one may depend. If both held less, it is unclean, because there is none.",
+   "quote": "because there exists no [possibility] on which we may depend [in declaring it clean].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "known-state-holds-until-known-change",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:2",
+   "account": "Rabbi Yose dissents from a lenient ruling and gives his rule. What is presumed unclean stays so until it is known that it became clean; but a doubt whether someone became unclean or passed it on is clean.",
+   "quote": "anything which is presumed to be unclean always remains in a condition of unfitness until it is known that it has become clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "known-state-holds-until-known-change",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:1",
+   "account": "An unclean man went to immerse. It is in doubt whether he did, whether the mikveh held forty seahs, or which of two mikvehs he used. In all these doubts he is unclean.",
+   "quote": "and he immersed himself in one of them but he does not know in which of them he immersed himself, In such a doubt he is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-the-larger-part-tie-set-first": [
+  {
+   "find": "how-a-blend-is-ranked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 4:4",
+   "account": "Drawn water and rain water mix in a courtyard or on the steps of a cave. If the greater part is valid the whole is valid, if the greater part is invalid the whole is invalid, and equal shares are invalid. This is so only when they mingle before they arrive at the mikveh.",
+   "quote": "If they were equal in quantity, the whole is invalid. When [does this apply]? When they were mingled together before they arrived at the mikveh.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-a-blend-is-ranked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:5",
+   "account": "Flowing water counts as a spring and dripping water as a mikveh. Rabbi Zadok testified that where flowing water exceeded the dripping water, it was valid as flowing water.",
+   "quote": "Rabbi Zadok testified that if flowing water exceeded dripping water [with which it was mixed] it was valid [as flowing water].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "presumed-used-by-how-near-the-road": [
+  {
+   "find": "near-the-road-is-presumed-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 1:4",
+   "account": "Pools, cisterns, ditches and small mikvehs are all clean while it rains. When the rain has stopped, those near a city or road are unclean; the distant ones stay clean until the majority of people pass that way.",
+   "quote": "When the rain has stopped those near to a city or to a road are unclean, and those distant remain clean until the majority of people pass [that way].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "near-the-road-is-presumed-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:1",
+   "account": "In the land of Israel, mikvaot outside the entrance of the city are valid even for menstruants, and those inside only for those who had a seminal emission. Rabbi Eliezer says those near a city or road are unclean because of laundering, and those at a distance are clean.",
+   "quote": "those which are near to a city or to a road are unclean because of laundering; but those at a distance are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-he-told-those-who-had-to-act": [
+  {
+   "find": "his-own-earlier-ruling-against-him",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:1",
+   "account": "Rabbi Akiva says that Rabbi Ishmael once argued against him that snow does not raise the mikveh to its quantity. But the men of Madeba testified in Rabbi Ishmael's name that he had once told them to go and bring snow and prepare a mikveh with it from the outset.",
+   "quote": "But the men of Madeba testified in his name that he had once told them: go and bring snow and with it prepare a mikveh from the outset.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "by-amount-or-by-look": [
+  {
+   "find": "by-colour-or-by-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:3",
+   "account": "Rinsing baskets of olives or grapes changes the colour, and the mikveh stays valid. Wine or olive sap that falls in and changes it makes it invalid. One waits until rain falls and the colour returns; if it has forty seahs, one may carry water and add it until it does.",
+   "quote": "One should wait until the rain falls and the color reverts to the color of water.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-colour-or-by-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:5",
+   "account": "Three logs of water coloured by a kortov of wine do not invalidate a mikveh. Nor do three logs less a kortov, completed by a kortov of milk that leaves the colour of water. Rabbi Yohanan ben Nuri says everything goes by the colour.",
+   "quote": "Rabbi Yohanan ben Nuri says: everything goes by the color.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-colour-or-by-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 7:4",
+   "account": "Wine or sap coloured only part of the water. If no portion of forty seahs still has the colour of water, one may not immerse there.",
+   "quote": "if there is not a portion [of the mikveh] that has forty seahs with the color of water, one may not immerse in there.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-sign-early-late-or-throughout": [
+  {
+   "find": "at-the-start-the-middle-the-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:2",
+   "account": "A man notices that his urine issues in drops or is murky. At the beginning he is clean; in the middle and at the end, unclean; from the beginning to the end, clean. If it was white and viscous he is unclean. Rabbi Yose counts white like murky.",
+   "quote": "At the beginning he is clean; In the middle and at the end, he is unclean; From the beginning to the end, he is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-never-comes-without-it": [
+  {
+   "find": "a-trace-stands-for-the-event",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:3",
+   "account": "A man has sexual dreams in the night and on rising finds his flesh heated. He is unclean.",
+   "quote": "If one had sexual dreams in the night and arose and found his flesh heated, he is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the heat stands for an unseen emission is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "lay-the-positions-on-a-grid": [
+  {
+   "find": "one-word-three-reaches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:4",
+   "account": "The same three views stand again, with the same verse, among the rules of springs and pools. No ruling is given in either place.",
+   "quote": "all seas afford cleanness when running, and yet they are unfit for zavim and metzoraim and for the preparation of the hatat waters.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "say-what-the-quarrel-was-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:6",
+   "account": "Bet Shammai say one may immerse in a rain torrent and Bet Hillel say not. The text then states what they agree on: one may block the flow with vessels and immerse in it, and those vessels are not themselves immersed by it.",
+   "quote": "They agree that one may block its flow with vessels and immerse oneself in it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-says-settled-one-says-open": [
+  {
+   "find": "vote-told-and-doubted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 4:1",
+   "account": "Vessels under a water-spout make the mikveh invalid. Bet Shammai say it is all one whether they were put there or forgotten; Bet Hillel clear the forgotten ones. Rabbi Meir says they voted and Bet Shammai had the majority, yet they agree on vessels forgotten in a courtyard. Rabbi Yose says the controversy remains as it was.",
+   "quote": "Rabbi Meir said: they voted and Bet Shammai had a majority over Bet Hillel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "dissenters-break-what-all-rely-on": [
+  {
+   "find": "they-sent-and-broke-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 4:5",
+   "account": "Rabbi Yehudah ben Batera tells of the trough of Yehu in Jerusalem. It had a hole like the tube of a water-skin, and all the pure things in Jerusalem were made using it. Bet Shammai sent and broke it down, for they say it remains a vessel unless the greater part is broken down.",
+   "quote": "all the pure things in Jerusalem were made using it. But Bet Shammai sent and broke it down",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clear-when-more-has-left-than-went-in": [
+  {
+   "find": "flush-out-more-than-was-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 1:5",
+   "account": "When do unclean pools become clean? Bet Shammai say when they have grown by more than the original quantity and overflow. Bet Hillel say when they have so grown, even without overflow. Rabbi Shimon says when they overflow, even without having so grown.",
+   "quote": "when their contents have been increased [by more than their original quantity] even if they do not overflow.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flush-out-more-than-was-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 3:1",
+   "account": "Three logs of drawn water fell into a mikveh of less than forty seahs. Rabbi Joshua says that taking out a kortov makes it valid, since the three logs are diminished too. The sages say it stays invalid until its former contents and a little more are removed.",
+   "quote": "it always remains invalid until the amount of its former contents and a little more are removed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flush-out-more-than-was-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 3:3",
+   "account": "A cistern full of drawn water has a channel in and a channel out. It stays invalid until it can be reckoned that three logs of the former water are no longer in it.",
+   "quote": "it continues to be invalid until it can be reckoned that there does not remain in it three logs of the former [water].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "flush-out-more-than-was-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:6",
+   "account": "A vessel with hatat waters in it is immersed. It counts only if the water of the mikveh that enters exceeds the hatat waters. Rabbi Yose is stricter: even a very large vessel with only a quarter-log in it is as if not immersed.",
+   "quote": "If it contained hatat waters, [it is unclean] unless the water [of the mikveh which enters the vessel] exceeds the hatat waters.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleaned-and-soiled-again-on-the-way-out": [
+  {
+   "find": "cleaned-and-soiled-in-one-go",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:6",
+   "account": "Utensils immersed in a broken earthenware vessel inside the mikveh are cleaned of their former uncleanness and made unclean again by the vessel. If water flowed above it in any quantity, they are clean. A man who immerses in a spring coming from an oven is clean but his hands are unclean, unless the water is as high above the oven as his hands.",
+   "quote": "they become clean from their [former] uncleanness but are again rendered unclean because of the earthenware vessel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cleaned-and-soiled-in-one-go",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:5",
+   "account": "A menstruant put coins in her mouth and immersed. She becomes clean of her former uncleanness but unclean on account of her spittle.",
+   "quote": "she becomes clean from her [former] uncleanness, but she becomes unclean on account of her spittle.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unproven-supply-through-a-full-approved-one": [
+  {
+   "find": "through-the-full-good-pool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 6:8",
+   "account": "A pipe is filled from beneath with the hand and drawn along till the two waters touch, even by a hair's breadth. If the higher mikveh has forty seahs and the lower nothing, one draws water, carries it on the shoulder and puts it into the higher until forty seahs have flowed down into the lower.",
+   "quote": "one may draw water and carry it on the shoulder and place it in the higher [mikveh] till forty seahs have flowed down into the lower [mikveh].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "washed-before-the-source-was-out": [
+  {
+   "find": "washed-while-the-source-is-still-inside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:4",
+   "account": "A woman who immerses without first sweeping out the house is as though she had not immersed. A man who immersed but did not first pass urine becomes unclean again when he passes it. Rabbi Yose says this holds if he was sick or old, but a young and healthy man stays clean.",
+   "quote": "immersed himself but did not first pass urine, he again becomes unclean when he passes urine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "came-from-it-or-only-inside-it": [
+  {
+   "find": "who-made-it-unclean-sets-the-verdict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:4",
+   "account": "Semen from an Israelite discharged by a non-Jewish woman is unclean. From a non-Jewish man, discharged by an Israelite woman, it is clean.",
+   "quote": "If a non-Jewish woman discharged semen from an Israelite, it is unclean. If an Israelite woman discharged semen from a non-Jewish man, it is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "let-it-through-without-handling-it": [
+  {
+   "find": "break-the-jar-do-not-pour-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:7",
+   "account": "Wine-jars were left on a roof to dry and filled with water. Rabbi Eliezer allows breaking them only in the rainy season with a little water in the cistern. Rabbi Joshua says that in either case one may break them or tilt them over, but not empty them into the cistern.",
+   "quote": "in either case one may break them or tilt them over, but one may not empty [them into the cistern].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "break-the-jar-do-not-pour-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:8-9",
+   "account": "A plasterer forgot his lime-tub in a cistern and it filled. Rabbi Eliezer allows breaking it if water flowed a little above it; Rabbi Joshua in either case. Jars arranged in a cistern may be broken even if the cistern's own water was all soaked up.",
+   "quote": "if water flowed above it a little, it may be broken; and if not, it may not be broken, the words of Rabbi Eliezer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "break-the-jar-do-not-pour-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 2:6",
+   "account": "One scraped mud to the sides and three logs of water came out of it: still valid. If he removed the mud and three logs came from it into the mikveh, invalid. Rabbi Shimon says valid, since there was no intention to draw.",
+   "quote": "Rabbi Shimon pronounces it valid, since there was no intention to draw [the water].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "break-the-jar-do-not-pour-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 4:2-3",
+   "account": "A board under the spout disqualifies if it has a rim, not if it has none, and not if it was stood up to be rinsed. A hollow made in the spout to collect pebbles disqualifies. A spout narrow at the ends and wide in the middle does not, because it was not made to gather anything.",
+   "quote": "it does not disqualify [the mikveh] invalid, because it had not been made to gather anything in it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-that-way-or-damaged-into-it": [
+  {
+   "find": "was-it-ever-a-vessel",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 4:5",
+   "account": "The same pair of troughs and the same list stand here for the mikveh. If the attached vessel has a hole below or at the side so that it cannot hold water, it no longer invalidates; the hole must be like the tube of a water-skin.",
+   "quote": "If it was a vessel and had been joined to the ground with lime: One may fill up the hatat waters from it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-now-by-what-is-planned-for-it": [
+  {
+   "find": "the-part-that-will-be-cut-off",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:5",
+   "account": "Handles that are too long and will be cut short are immersed up to their proper measure. Rabbi Judah says until the whole is immersed. A large bucket's chain counts for four handbreadths and a small one's for ten; Rabbi Tarfon asks for the whole of the chain-ring. A rope bound to a basket is no connection unless it is sewn on.",
+   "quote": "Any handles of vessels which are too long and which will be cut short, need only be immersed up to the point of their proper measure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "boosted-into-a-mixed-class": [
+  {
+   "find": "gets-the-powers-of-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 5:3",
+   "account": "A spring flowing into many channels was increased and flows in abundance: it remains as it was. If it stood still and was increased so that it flowed, it is like a mikveh in that it purifies standing, and like a spring in that one may immerse in it however small the quantity.",
+   "quote": "it becomes equal to a mikveh in that it can purify in standing water, and to a spring in that one may immerse [objects] therein however small its quantity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gets-the-powers-of-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 1:7",
+   "account": "A spring with little water of its own, increased by a greater quantity of drawn water, stands above the mikveh. It is like a mikveh in purifying by standing water, and like a spring in serving whatever the quantity.",
+   "quote": "a spring whose own water is little but has been increased by a greater quantity of drawn water.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-day-until-midnight-or-a-full-day-of-hours": [
+  {
+   "find": "fixed-count-or-count-that-varies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 8:3",
+   "account": "The time after which a woman's discharge of semen is clean is counted by a number of periods. Rabbi Elazar ben Azariah clears her on the third day. Rabbi Ishmael says there are four, five or six periods; Rabbi Akiva says there are always five.",
+   "quote": "sometimes there are four time periods, and sometimes five, and sometimes six. Rabbi Akiva says: there are always five.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sign-the-process-gives-off-read-by-how-it-began": [
+  {
+   "find": "until-the-bubbles-stop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 10:4",
+   "account": "Clothes immersed when just washed are kept under until they bubble up. If they are immersed when already dry, they are kept under until they throw up bubbles and then cease.",
+   "quote": "But if they are immersed when already dry, they must be kept immersed until they throw up bubbles and then cease to bubble up.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-to-a-full-good-one-it-is-good": [
+  {
+   "find": "through-the-full-good-pool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Mikvaot 3:2",
+   "account": "A cistern in a courtyard got three logs of drawn water. It stays invalid until all of it and a little more is removed, or until another mikveh of forty seahs is placed in the courtyard, so that the higher is made valid by the lower. Rabbi Elazar ben Azariah says it is still invalid unless the new one is stopped up.",
+   "quote": "so that the higher mikveh is rendered valid by the lower.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Mikvaot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

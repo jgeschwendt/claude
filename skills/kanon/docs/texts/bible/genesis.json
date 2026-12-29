@@ -2090,6 +2090,18 @@
    "checked": "opened"
   }
  ],
+ "by-need-and-both-told": [
+  {
+   "find": "bread-by-number-of-mouths",
+   "work": "Genesis",
+   "place": "Genesis 47:12",
+   "account": "Joseph provides his father, his brothers and the whole household with bread according to the sizes of their families.",
+   "quote": "with bread, according to the sizes of their families.",
+   "source": "https://ebible.org/eng-web/GEN47.htm",
+   "scholar": "This is for Joseph's own family; the next verses have the Egyptians pay for theirs.",
+   "checked": "opened"
+  }
+ ],
  "whole-checked-after-the-parts": [
   {
    "find": "parts-good-whole-very-good",
@@ -3929,18 +3941,6 @@
    "account": "When Benjamin is to be kept as a slave, Judah tells the governor of his pledge and asks to stay in his place.",
    "quote": "please let your servant stay instead of the boy, my lord’s slave; and let the boy go up with his brothers.",
    "source": "https://ebible.org/eng-web/GEN44.htm",
-   "checked": "opened"
-  }
- ],
- "shares-by-load-not-equal": [
-  {
-   "find": "bread-by-number-of-mouths",
-   "work": "Genesis",
-   "place": "Genesis 47:12",
-   "account": "Joseph provides his father, his brothers and the whole household with bread according to the sizes of their families.",
-   "quote": "with bread, according to the sizes of their families.",
-   "source": "https://ebible.org/eng-web/GEN47.htm",
-   "scholar": "This is for Joseph's own family; the next verses have the Egyptians pay for theirs.",
    "checked": "opened"
   }
  ],

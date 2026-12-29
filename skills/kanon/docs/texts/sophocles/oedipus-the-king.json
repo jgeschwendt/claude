@@ -1,0 +1,1856 @@
+{
+ "praise-the-day-at-evening": [
+  {
+   "find": "no-verdict-before-the-end",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1186-1203",
+   "account": "When the truth is out, the elders ask what mortal has a happiness that is more than apparent. The fate of Oedipus, who won all by beating the singing maiden and was honored above all, warns them. They will call no earthly creature blessed.",
+   "quote": "attains a happiness which is more than apparent and doomed to fall away to nothing?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "no-verdict-before-the-end",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1524-1530",
+   "account": "The elders close the play. They point to Oedipus, who knew the riddle and was envied by all, and to the sea of troubles he has come to. While they wait to see the last day, they must call no mortal happy until he has crossed life's border free from pain.",
+   "quote": "we must call no mortal happy until",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "write-only-what-you-saw": [
+  {
+   "find": "messenger-marks-what-he-did-not-see",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1234-1285",
+   "account": "The second messenger says at once that Iocasta is dead, by her own hand. Then he tells what his memory serves: she ran to her chamber and shut the doors. How she died he does not know, for Oedipus burst in and all eyes went to him. They saw her hanging when he broke the doors, and saw him strike his eyes with her brooches.",
+   "quote": "And how she perished is more than I know.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "counter-forgets-himself": [
+  {
+   "find": "seeker-is-the-sought",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 216-226",
+   "account": "Oedipus speaks to the people as one who was a stranger to the report and to the deed. He was counted a Theban only after the event, and could not go far on the trail alone. So he calls on all who know. It later comes out that he killed Laius.",
+   "quote": "a stranger to the deed. I would not go far on the trail if I were tracing it alone, without a clue.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seeker-is-the-sought",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 359-365",
+   "account": "Teiresias says that Oedipus is the killer of the man whose slayer he seeks. Oedipus says he will regret having said it twice, and that further words will be in vain. He goes on leading the inquiry.",
+   "quote": "I say that you are the killer of the man whose slayer you seek.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-it-before-the-box-opens": [
+  {
+   "find": "judge-me-by-the-outcome",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 435-462",
+   "account": "Oedipus calls the seer's words foolish and dark. Teiresias says that this day will reveal his birth. He then sets out what will be found, and tells him to go in and weigh it. If it proves wrong, Oedipus may say he has no wit in prophecy. The birth, the killing and the blindness prove true; the journey abroad is not shown.",
+   "quote": "if you find that I am wrong, say then that I have no wit in prophecy",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "say-what-would-break-it": [
+  {
+   "find": "one-or-many",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "lines 836-862 (one or many) and 1121-1181 (the herdsman questioned)",
+   "account": "Oedipus boils the case down to one point: the witness said robbers, he was alone, and one cannot be many. He sends for the man to settle exactly that. By the time the man comes a bigger question has come up; he is asked about a baby, and the number of robbers is never raised again.",
+   "take": "Name the single fact that would overturn the finding and write it down as an open question. Do not close the case until it is answered or marked 'dropped, because'. A witness called for one question and asked another leaves the first still open.",
+   "quote": "“one” with “many” cannot square.",
+   "source": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+   "scholar": "A few critics (Goodhart, Ahl) use the gap to argue his guilt is never proved; most do not accept that",
+   "checked": "opened"
+  }
+ ],
+ "finding-buried-in-talk": [
+  {
+   "find": "gloss-before-the-words",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 85-98",
+   "account": "Oedipus asks Creon what news he brings. Creon says good news, since even hard troubles end in peace if they find the right issue. Oedipus says these words neither encourage nor frighten him, and asks for the oracle. Creon then says what the god commands: drive out the defilement.",
+   "quote": "Good news. I tell you that even troubles hard to bear will end in perfect peace if they find the right issue.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "gloss-before-the-words",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 934-944",
+   "account": "The Corinthian tells Iocasta he has good tidings for her house, at which they will rejoice though they may grieve too. She asks what it is and why it has double power. He first says Oedipus will be made king there; only when she asks after Polybus does he say that Polybus is dead.",
+   "quote": "at the message I will give now you will doubtless rejoice, though you may perhaps grieve too",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-name-comes-from-the-bystander": [
+  {
+   "find": "who-is-this-man",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1110-1122",
+   "account": "Oedipus has never met the herdsman. He guesses it is he from his age and from the servants who bring him, and says the elders may know better. They do: he was a trusty shepherd of Laius. Then Oedipus asks the Corinthian if this is the man he means. He is. Last he asks the man himself about his service.",
+   "quote": "I ask you first, Corinthian stranger, if this is the man you mean.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guilt-stops-at-the-doer": [
+  {
+   "find": "harm-passes-to-the-children",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1486-1507",
+   "account": "Oedipus weeps for his two daughters because of the life men will make them live. They will come home from festivals in tears, and no man will risk taking on the reproaches by marrying them. He names the taunts they will hear. He asks Creon not to bring them down to the level of his woes; Creon gives no spoken promise.",
+   "quote": "Such are the taunts that will be cast at you. And who then will wed you?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "scholar": "This is what Oedipus foretells; the play does not show it happen.",
+   "checked": "opened"
+  }
+ ],
+ "say-you-are-a-stranger-too": [
+  {
+   "find": "i-did-not-i-do-not-know-ask-there",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 276-286",
+   "account": "After the curse, the leader of the elders speaks as one put on oath. He is not the slayer and cannot reveal him, and the god who set the inquiry should say who did it. Oedipus says gods cannot be forced. The elder then offers the seer as the next source.",
+   "quote": "I am not the slayer, nor can I reveal him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "say-only-what-you-know",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 568-573",
+   "account": "Oedipus asks why the seer did not tell his story in the days of the murder. Creon says he does not know, and that he keeps silent where he lacks insight. Oedipus says there is one thing he does know: without him the seer would not have named Oedipus.",
+   "quote": "I do not know: where I lack insight it is my custom to be silent.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-sign-spoiled-another-tells": [
+  {
+   "find": "known-by-the-voice",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1321-1326",
+   "account": "Oedipus, now blind, hears the elders say that he bears a double pain. He calls the speaker friend, still steadfast in his care. His presence is not hidden, he says: blind though he is, he knows the voice full well.",
+   "quote": "blind though I am, nevertheless I know your voice full well",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "known-by-the-voice",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1471-1477",
+   "account": "Oedipus has asked to touch his daughters. He hears sobbing and asks if it can be his loved ones, sent by Creon out of pity. He asks if he is right. Creon says that he is, and that he had them brought because he knew the joy they gave him.",
+   "quote": "can it be my loved ones that I hear sobbing",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "flight-that-leads-there": [
+  {
+   "find": "away-from-corinth",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Lines 771-813",
+   "account": "Oedipus grew up as the son of the king of Corinth. A drunk man calls him a false son, and he goes to Delphi. The god does not answer that question, and says that he will kill his father and marry his mother. He keeps away from Corinth for good, and on that road he kills an old man who strikes him.",
+   "take": "He had asked one question and got the answer to another. Go back and settle the first.",
+   "quote": "Apollo sent me back Baulked of the knowledge that I came to seek.",
+   "source": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "the-flight-leads-there",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 994-1016",
+   "account": "Oedipus tells the Corinthian that he stayed away from Corinth because of the oracle, with a happy outcome though it is sweet to see one's parents. He will still not go near them. The man tells him that he does not know what he is doing: he had no blood in common with Polybus.",
+   "quote": "For which reasons I long shirked my home in Corinth",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "line-against-line",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 622-633",
+   "account": "Creon asks what Oedipus wants, and hears: his death. From there the turns shrink: sane or not, false or not, must rule or not if one rules badly. Each claims the city. Neither gives way; the elders tell the lords to cease, as Iocasta comes out of the house.",
+   "quote": "The city is mine too, not yours alone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "line-against-line",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1164-1181",
+   "account": "Oedipus questions the herdsman about the child by single short questions: from whom, from what home, slave or kin. Toward the end question and answer share a verse. The last question, why he gave the child away, gets a longer answer, and with it all is known.",
+   "quote": "And I of hearing: I must hear nevertheless.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "a-threat-they-do-not-fear": [
+  {
+   "find": "threat-works-on-the-timid",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 294-299",
+   "account": "The elders think the killer will come forward when he hears the curses. Oedipus says a man who does not shrink from a deed is not scared by a word. The elders answer that there is one to convict him, and point to the seer being led in.",
+   "quote": "When a man does not shrink from a deed, he is not scared by a word.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "lawgiver-pays-under-his-own-law": [
+  {
+   "find": "caught-by-his-own-rule",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 246-254",
+   "account": "Oedipus prays that the slayer wear out his life in misery. Then he adds himself: if the man should live in his house with his knowledge, he is to suffer the same. He orders the people to make these words good for his sake, the god's and the land's.",
+   "quote": "I may suffer the same things which I have just called down on others",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "caught-by-his-own-rule",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 350-353",
+   "account": "Accused of plotting the murder, Teiresias turns the proclamation on its maker. He orders Oedipus to keep to his own decree and from this day not to speak to him or the elders, for he is the defiler. Oedipus calls it a brazen taunt and does not obey.",
+   "quote": "I order you to abide by you own decree, and from this day forth not to speak to these men or to me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "caught-by-his-own-rule",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 744-820",
+   "account": "After Iocasta describes Laius, Oedipus fears that he has cursed himself without knowing it. He tells of the killing at the three roads. If the stranger was tied to Laius, he says, then no one may receive or address him, and no one but he himself laid that curse. He still waits for the survivor.",
+   "quote": "was laid on me by no other mouth than my own",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "caught-by-his-own-rule",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1378-1390",
+   "account": "Blind, Oedipus explains why he wants no sight of the town or the gods' statues. By his own command that all reject the impious one, he has shut himself out from them. If he could stop his hearing too, he would.",
+   "quote": "have doomed myself to know them no more by commanding that all should reject the impious one",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sure-man-sets-his-own-penalty": [
+  {
+   "find": "accused-adds-his-own-vote",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 605-609",
+   "account": "Creon says that if Oedipus finds he planned anything with the soothsayer, he should take and slay him. The sentence would then come from two mouths, his own as well as the king's. The condition is never tested, and Oedipus still wants his death at once.",
+   "quote": "by the sentence not of one mouth, but of two—by my own no less than yours",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "answer-equal-to-the-harm": [
+  {
+   "find": "repaid-with-interest",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 800-813",
+   "account": "By Oedipus' own account the leader and the old man tried to thrust him from the path. He struck the driver. The old man waited until he was passing and brought his goad down on his head. Oedipus struck him out of the carriage with one blow and slew every one of them, as he believed; one had in fact escaped.",
+   "quote": "Yet he was paid back with interest: with one swift blow from the staff in this hand",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "next-best-named-beside-the-ideal": [
+  {
+   "find": "next-best-in-order",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 280-289",
+   "account": "The god cannot be made to name the killer. The elders ask to say what seems the next best course, and Oedipus asks for a third too, if there is one. They name Teiresias, the seer most like Apollo. Oedipus has already sent for him.",
+   "quote": "And if there is a third course, do not hesitate to reveal it too.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "rule-is-worth-its-people",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 54-57",
+   "account": "The priest ends his plea with an argument. If Oedipus is to go on ruling this land, it is better to be lord of men than of a wasteland. Neither a walled town nor a ship is anything if no men live in it. Oedipus answers that he has already sent to Apollo.",
+   "quote": "Neither walled town nor ship is anything, if it is empty and no men dwell within.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "granted-though-not-believed": [
+  {
+   "find": "let-go-for-their-sake",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 669-677",
+   "account": "Oedipus lets Creon go, though he says it surely means his own death or exile. The elders' words moved him, not Creon's, whom he will hate wherever he is. Creon says he yields sullenly. He leaves saying that Oedipus has misjudged him but that he is just in these men's eyes.",
+   "quote": "Your words, not his, move me to compassion; but he, wherever he be, shall be hated.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-outcomes-set-side-by-side": [
+  {
+   "find": "bound-before-the-answer",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 69-77",
+   "account": "Oedipus says he has sent Creon to Apollo's house to learn what to do or say to protect the city. Creon is not back yet. Oedipus declares before the suppliants that he would be no true man if he did not do all the god reveals. The god's order turns out to be the driving out of the killer of Laius, and that is Oedipus.",
+   "quote": "But when he arrives, I would be no true man if did not perform all that the god reveals.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-or-many",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 834-847",
+   "account": "The elders tell Oedipus to hope until he has heard the one who saw the deed. He explains to Iocasta what hangs on the man: he spoke of robbers. If he still says several, Oedipus was not the slayer, since one cannot be the same as many. If he names one lone wayfarer, the guilt is his.",
+   "quote": "But if he names one lonely wayfarer, then beyond doubt this guilt rests upon me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-order-that-expired": [
+  {
+   "find": "back-to-the-appointed-place",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1449-1458",
+   "account": "Oedipus asks that the city of his father never have him live in it. Let him live on Cithaeron, which his mother and father fixed as his tomb, and die by the decree of those who sought to slay him. Yet he knows that no sickness will destroy him, as he was saved for some strange doom. Creon does not grant it here.",
+   "quote": "so that I may die according to the decree of those who sought to slay me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-line-marked-seen-told-or-guessed": [
+  {
+   "find": "knowledge-or-hearsay",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 702-709",
+   "account": "Oedipus tells Iocasta that Creon says he is guilty of Laius' blood. She asks if this is Creon's own knowledge or hearsay. Oedipus says Creon uses a rascal seer as mouthpiece and keeps his own lips pure. On stage only the seer has said it. She then argues against seers, not about Creon.",
+   "quote": "On his own knowledge or on hearsay from another?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "test-that-can-change-nothing": [
+  {
+   "find": "fallback-before-the-test",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 848-862",
+   "account": "Iocasta is sure that the survivor's story will stand. Even if he should change it somewhat, she adds, he can never make the murder fit the prophecy, since Laius was to die by her child and that child perished first. So she will not look right or left for divination. Oedipus says she is right, but wants the man fetched.",
+   "quote": "But even if he should diverge somewhat from his former story",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "silence-pressed-into-yes-or-no": [
+  {
+   "find": "unclear-answer-taken-as-yes",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1517-1523",
+   "account": "Oedipus will go in on the term that Creon send him to live outside the land. Creon says the god must give that, then that Oedipus will quickly get his wish. Asked if he consents, he says that it is not his way to say idly what he does not mean. Oedipus says it is then time to lead him away. The play ends without the exile being ordered.",
+   "quote": "It is not my way to say idly what I do not mean.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "scholar": "Whether Creon's line is a yes or an evasion is open in this translation; that it is unclear is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "say-only-what-you-know",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1518-1521",
+   "account": "Oedipus asks to be sent out of the land; Creon says the god must give that. Oedipus says the gods hate him, and Creon says he will then soon get his wish. Asked if this is consent, Creon says only that he does not say idly what he does not mean. Oedipus takes it as enough and asks to be led away.",
+   "quote": "It is not my way to say idly what I do not mean.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "tool-blamed-for-the-result": [
+  {
+   "find": "penalty-on-the-failed-instrument",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1268-1279",
+   "account": "The messenger tells how Oedipus tore the golden brooches from Iocasta's robe and struck his eyes many times. He told them they had looked too long on those they ought not to have seen and had failed to know those he yearned to know; henceforth they should be dark.",
+   "quote": "having failed in the knowledge of those whom I yearned to know—henceforth you shall be dark!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "penalty-on-the-failed-instrument",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1367-1390",
+   "account": "The elders say that he would be better dead than living and blind. Oedipus tells them to counsel him no more. With sight he could not have faced his father and mother in Hades, nor his children, nor the town. If he could stop his hearing too, he would.",
+   "quote": "Do not tell me that things have not been best done in this way:",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "urgent-now-dispute-later": [
+  {
+   "find": "back-to-the-task",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 404-407",
+   "account": "Oedipus has threatened the seer, and the seer has called him the killer. The elders say that both men's words were spoken in anger. What is needed is to see how best to carry out the god's orders. The seer goes on all the same, and claims his right of reply.",
+   "quote": "We have no need of this, but rather we must seek how we shall best discharge the mandates of the god.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "back-to-the-task",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 631-638",
+   "account": "Creon and Oedipus shout over who owns the city. The elders tell them to cease and point to Iocasta. She asks if they are not ashamed to stir up private troubles while the land is sick, and sends each to his house. Both start to plead to her instead.",
+   "quote": "Are you not ashamed, while the land is so sick, to stir up troubles of your own?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-for-many-argued-both-ways": [
+  {
+   "find": "one-premise-two-ends",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 341-344",
+   "account": "Teiresias says the future will come of itself even if he shrouds it in silence. Oedipus answers that since it must come anyway, it is right to tell him. Teiresias does not argue the point; he says he will speak no further, however great the rage.",
+   "quote": "Since it must come anyway, it is right that you tell it to me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "passed-to-a-named-person-who-says-yes": [
+  {
+   "find": "care-for-those-who-cannot",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1459-1514",
+   "account": "Oedipus asks Creon to take no care of his sons, who as men will find a living. The two girls he begs him to look after. Creon has brought them. Oedipus tells them what taunts they will meet and that no one will wed them. Creon is the only father left; let him promise and touch them with his hand. Creon answers that he has grieved enough. No promise is heard in the text.",
+   "quote": "Promise, noble man, and touch them with your hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "warning-goes-to-one-who-can-act": [
+  {
+   "find": "when-counsel-fails-go-higher",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 911-923",
+   "account": "Iocasta comes out with a branch and incense. Oedipus, she says, does not judge the new things from the old but is ruled by whoever speaks of terrors. As her counsel does no good, she asks Apollo, the nearest, for an escape, for all are afraid like people who see fear in their helmsman. Just then the messenger from Corinth enters.",
+   "quote": "Since, then, I can do no good by counsel, to you, Lycean Apollo—for you are nearest—",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "why-it-matters-told-after-the-answer": [
+  {
+   "find": "match-point-by-point",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 726-756",
+   "account": "Shaken by the three roads, Oedipus asks Iocasta where it was and how long ago: Phocis, just before his rule. When she asks why, he says not to ask him yet, and asks what Laius looked like: tall, greying, not unlike himself. He says that he may have cursed himself and that the seer may see. Then he asks with how many men he went: five in all. Now all is clear, he says, and asks who told her.",
+   "quote": "Do not ask me yet. Tell me rather what stature Laius had, and how ripe his manhood was.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "second-hearer-asks-the-source-himself": [
+  {
+   "find": "hear-it-first-hand",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1-13",
+   "account": "Suppliants sit at the palace altars. Oedipus tells them he thought it wrong to hear of this from others, so he has come out himself. He asks the old priest in what mood they sit there and promises all his help. The priest then lays out the plague and the plea.",
+   "quote": "I thought it unbefitting, my children, to hear these things from the mouths of others, and have come here myself",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hear-it-first-hand",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 950-963",
+   "account": "Iocasta calls Oedipus out and tells him the Corinthian brings word that Polybus is dead. Oedipus turns to the stranger and wants it from him. The man repeats it, and Oedipus asks whether it was treachery or illness; he hears it was sickness and age.",
+   "quote": "How, stranger? Let me have it from your own mouth.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "was-it-meant",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 513-531",
+   "account": "Creon comes in anger because he hears that Oedipus lays dire charges on him. The elders say it may have come from anger rather than purpose. He asks if it was really said that his counsel moved the seer, and if with steady eyes and mind. They say such things were said, but they do not see what their masters do. Oedipus then comes out and accuses him to his face.",
+   "quote": "And was this charge laid against me with steady eyes and steady mind?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-hidden-breach-fails-all": [
+  {
+   "find": "one-hidden-guilt-harms-all",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 95-101",
+   "account": "Creon reports the god's command: drive out the defilement harbored in this land, and do not nourish it until it cannot be healed. The means are to banish the man or to pay back bloodshed with bloodshed. It is this blood, he says, which brings the tempest on the city.",
+   "quote": "since it is this blood which brings the tempest on our city",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-hidden-guilt-harms-all",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 236-245",
+   "account": "Oedipus forbids everyone in the land to shelter the murderer, speak to him, or share prayer, sacrifice or water with him. All are to ban him from their houses, since he is the defilement, as the oracle has shown. By this Oedipus holds that he is an ally to the god and to the dead man. The man turns out to be himself.",
+   "quote": "Ban him from your houses, all of you, knowing that this is the defilement",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-hidden-guilt-harms-all",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1446-1451",
+   "account": "Oedipus, now known as the killer, charges Creon never to let the city of his father be condemned to have him living in it. He asks to live in the hills, on Cithaeron. Creon has said that he will first ask the god. Whether the plague ends is not told.",
+   "quote": "But never let this city of my father be condemned to have me dwelling within, as long as I live.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "moved-by-another-yet-answers": [
+  {
+   "find": "god-brought-it-my-hand-did-it",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1327-1335",
+   "account": "The elders ask how he could quench his sight, and which divinity urged him on. Oedipus says that it was Apollo who brought these troubles to pass. But the hand that struck his eyes was none but his own. Why should he see, he asks, when nothing was sweet to see.",
+   "quote": "But the hand that struck my eyes was none other than my own, wretched that I am!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "unproven-claim-held-open": [
+  {
+   "find": "no-assent-until-proved",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 483-512",
+   "account": "The elders say the augur moves them with dread, but they neither approve nor deny. They know of no quarrel between the houses that could serve as proof. There is no sure test whether a seer knows more than they do. Oedipus passed the test of the winged maiden before all eyes, so they will not assent to blame until the word is made good.",
+   "quote": "But until I see the word made good, I will never assent when men blame Oedipus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-old-scores-on-the-day-of-return": [
+  {
+   "find": "the-wronged-man-takes-over",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1416-1434",
+   "account": "The elders say that Creon has come to plan and act; he alone is left to guard the land in Oedipus' place. Oedipus asks what claim to be believed he can have, since he was wholly false to him. Creon says that he has not come to mock him or reproach him with any past fault. Oedipus calls him noble and asks a favor.",
+   "quote": "I have not come to mock or reproach you with any any past fault.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "comes-back-when-the-case-is-different": [
+  {
+   "find": "ask-again-now-that-we-know",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1436-1445",
+   "account": "Oedipus asks to be cast out at once. Creon says he would have done so, but wants first to learn his whole duty from the god. Oedipus says the word was given in full: let the parricide perish. So it was said, Creon grants, but as things have come it is better to learn clearly what should be done.",
+   "quote": "But since we have come to such a pass, it is better to learn clearly what should be done.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-again-now-that-we-know",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1515-1523",
+   "account": "Oedipus will go in on terms: that Creon send him to live outside the land. Creon says that this is for the god to give. Oedipus takes his next words as consent and lets himself be led. The play ends with him going into the house and the exile not yet decided.",
+   "quote": "You ask for what the god must give.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helps-for-reasons-of-his-own": [
+  {
+   "find": "their-case-is-my-safety",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 132-146",
+   "account": "Oedipus says he will drive out the taint for his own benefit, not for far-off friends. Whoever killed Laius might want to strike at him as well. So by avenging Laius he serves himself. He tells the suppliants to rise and has the people summoned.",
+   "quote": "Avenging Laius, therefore, I serve myself.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "opens-his-own-record-to-the-judge": [
+  {
+   "find": "check-me-at-the-source",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 603-615",
+   "account": "Creon tells Oedipus to go to Pytho and ask whether he brought a true report of the oracle. Then, if he is found to have planned with the seer, he may be slain. He asks not to be held guilty on unproven inference. Oedipus answers that he must be quick, and in the play he sends no one to ask.",
+   "quote": "first go to Pytho, and ask whether I brought a true report of the oracle",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-can-tell-us-that": [
+  {
+   "find": "no-foresight-so-no-plan",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 977-988",
+   "account": "Iocasta says that chance is supreme for mortals and that they have clear foresight of nothing. It is best to live at random, as one may, and he bears life most easily to whom these things are nothing. Oedipus says that would be well said if his mother were not alive. Later that day she takes her own life.",
+   "quote": "It is best to live at random, as one may.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "check-inside-that-reports-outside": [
+  {
+   "find": "answers-to-another-master",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 408-411",
+   "account": "Oedipus has called the seer Creon's tool. Teiresias says he lives as the servant of Loxias, not of Oedipus, and will not be enrolled as Creon's client. On that ground he claims his reply.",
+   "quote": "For I do not live as your slave, but as Loxias’. I will not stand enrolled as Creon’s client.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "answers-to-another-master",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 444-462",
+   "account": "Ordered out, Teiresias says he will go when he has done the errand for which he came. He does not fear the king's frown, because Oedipus can never destroy him. He speaks his last prophecy and is led away unharmed.",
+   "quote": "I will go when I have performed the errand for which I came, fearless of your frown: you can never destroy me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-saw-it-the-others-only-felt-it": [
+  {
+   "find": "one-detail-from-one-survivor",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 116-125",
+   "account": "Oedipus asks whether no companion saw the deed. Creon says all perished but one, who fled and could tell only one thing with assurance: robbers fell on them, not one man but a great force. Oedipus hopes one thing may hold the clue to many. He asks at once how robbers could be so bold without bribes from Thebes.",
+   "quote": "All perished, save one who fled in fear, and he could tell with assurance only one thing of all that he saw.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-detail-from-one-survivor",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 290-293",
+   "account": "The elders recall faint old rumors that Laius was killed by wayfarers. Oedipus says he looks into every tale and has heard this one too, but nobody sees the one who saw it. He does not send for the man here; he asks for him only after Iocasta's account.",
+   "quote": "I too have heard that. But no one sees the one who saw it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hush-do-not-say-the-name": [
+  {
+   "find": "let-it-rest-and-ask-again",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 678-730",
+   "account": "Iocasta asks the elders what happened. They say suspicion arose from talk, on both sides, and that it is enough if the matter rests where it stopped. She then asks Oedipus, who tells her that he is called guilty of Laius' blood. To calm him she tells of the oracle and the three roads, and that brings on his fear.",
+   "quote": "It is enough, I think, enough, when our land is already vexed, that the matter should rest where it stopped.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sentence-turns-out-truer-than-he-meant": [
+  {
+   "find": "truer-than-he-knows",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 258-268",
+   "account": "Oedipus says that children by one mother would have tied him to Laius, had Laius' hope of offspring not failed. He will uphold the cause as though it were that of his own father. In the end the herdsman's answers show that Laius was his father, and that the wife they shared is his mother.",
+   "quote": "I will uphold this cause, as though it were that of my own father,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "scholar": "That the words are meant to be heard twice is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "truer-than-he-knows",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 60-64",
+   "account": "Oedipus tells the suppliants that they are all sick, yet none is as sick as he. He means his grief for the city, for himself and for them. By the end he is found to be the defilement the god wants driven out.",
+   "quote": "you all are sick, and though you are sick I know well that there is not one of you who is as sick as I",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "scholar": "That the words are meant to be heard twice is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "accuser-and-accused-in-one-room": [
+  {
+   "find": "equal-reply",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 408-428",
+   "account": "Teiresias says that although Oedipus is king, the right of reply must be the same for both. He uses it: he answers the taunt at his blindness, and says that Oedipus does not see where he lives or with whom. Oedipus orders him out.",
+   "quote": "Though you are king, the right of reply must be considered the same for both",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "equal-reply",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 543-548",
+   "account": "Creon asks Oedipus to hear a fair reply and then to judge from knowledge. Oedipus says he is a poor learner from a foe. When Creon begins to explain, Oedipus tells him not to explain that he is not false. Creon calls this stubbornness without sense.",
+   "quote": "hear a fair reply in answer to your words, and then judge for yourself on the basis of knowledge",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "equal-reply",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 574-582",
+   "account": "Oedipus has put a run of questions to Creon. Creon says it is just that he should now learn as much in return. Oedipus lets him. By three questions Creon has him grant the marriage and the power Iocasta shares; to the third, whether Creon ranks as an equal, Oedipus answers that just there he is seen to be a false friend.",
+   "quote": "to learn from you as much as you have from me now",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speaks-as-one-of-them": [
+  {
+   "find": "objectors-restate-their-loyalty",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 685-697",
+   "account": "The elders, who have won Creon's release, want the matter to rest. Oedipus asks if they see where they have come to, for all their noble intent, in blunting his zeal. They say, not for the first time, that they would be mad to forsake him, who set the land on a true course in its troubles and may guide it again.",
+   "quote": "in seeking to slacken and blunt my zeal",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "mood-noted-after-each-announcement": [
+  {
+   "find": "song-between-the-scenes",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 151-215",
+   "account": "The elders enter once the suppliants have been told to rise. They do not know yet what the oracle will ask of them, and are in fear. They count the deaths and call on the gods one by one to turn the plague away. Oedipus answers their prayer with his proclamation.",
+   "quote": "wondering what debt you will extract from me, perhaps unknown before, perhaps renewed with the revolving years",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "song-between-the-scenes",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 463-512",
+   "account": "After the seer has gone, the elders first sing of the unknown killer in flight, as if they had not heard a name. Then they turn to the seer's word, which troubles them. They have no proof and will not hold Oedipus guilty. Creon enters next.",
+   "quote": "I am flustered in my expectations, seeing neither the present nor the future clearly.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "song-between-the-scenes",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 863-910",
+   "account": "After Iocasta has scorned the oracles and Oedipus has told of his killing, the elders pray for reverence in word and deed. They sing against insolence and those who profane holy things, and do not say whom they mean. They want the oracles to come true, or worship will end. Iocasta then comes out to pray.",
+   "quote": "The old prophecies concerning Laius are fading; already men give them no value",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "song-between-the-scenes",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1186-1222",
+   "account": "After the herdsman has spoken and Oedipus has rushed in, the elders sing that no mortal is blessed. Time has found him out against his will. They wish they had never seen him, though he gave them new life. Then the messenger comes from the house.",
+   "quote": "Time the all-seeing has found you out, against your will",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "outsiders-side-with-the-wronged": [
+  {
+   "find": "lost-with-the-judge-cleared-by-the-hearers",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 673-677",
+   "account": "Oedipus lets Creon go but will hate him wherever he is. Creon tells him that he is sullen in yielding and that such natures are hardest on themselves. He goes, saying that he has found Oedipus undiscerning, but that in the view of these men he is just. The elders had pleaded for him as one bound by an oath.",
+   "quote": "I have found you undiscerning, but in the view of these men I am just.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-for-whom-he-speaks-and-that-he-is-one": [
+  {
+   "find": "one-speaks-for-the-crowd",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 9-57",
+   "account": "Oedipus turns to the old priest, since it is proper that he speak for the others. The priest first counts who sits there: the very young, old priests, chosen youths; the rest of the folk sit in the market-place and at shrines. Then he tells of the blight and the plague and begs Oedipus to find a defence. Oedipus answers the whole group.",
+   "quote": "some, nestlings still too tender for flight, others, bowed with age, priests, like me of Zeus, and some, these here, the chosen youth",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "glad-song-just-before-the-news": [
+  {
+   "find": "crowd-guesses-gladly",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1076-1109",
+   "account": "Iocasta has rushed away, and Oedipus calls himself the son of Fortune. The elders sing that at tomorrow's full moon Cithaeron will be honored as his nurse and mother. They guess that a nymph bore him to Pan, or that he is the child of Loxias, of Cyllene's lord or of the Bacchants' god. Then the herdsman is seen coming, and he tells whose child it was.",
+   "quote": "Or perhaps it was Cyllene’s lord, or the Bacchants’ god, dweller on the hill-tops",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "inquiry-in-the-order-of-who-holds-what": [
+  {
+   "find": "play-is-the-inquiry",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 103-134",
+   "account": "Creon says that the god wants the killers of Laius, who ruled before Oedipus. Oedipus asks where the dim track of the old crime can be found, then where, how, and who saw it. He says that he will start afresh and make dark things plain. From here on he questions one person after another.",
+   "quote": "Where shall the dim track of this old crime be found?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "play-is-the-inquiry",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1164-1185",
+   "account": "The herdsman gives the last piece: the child was Laius' own, and the lady gave it to him to be killed because of a prophecy. With what Iocasta and the Corinthian have said, nothing is missing. Oedipus says all is brought to pass and true, and rushes in.",
+   "quote": "Oh, oh! All brought to pass, all true.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "next-one-comes-when-they-need-him": [
+  {
+   "find": "enters-as-he-is-needed",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 73-86",
+   "account": "Oedipus is troubled that Creon has been away too long. The priest says that he has spoken at the right time, as people signal that Creon is drawing near. He is soon within hearing, and Oedipus asks him for the god's word.",
+   "quote": "You have spoken opportunely, since at this time these people here indicate that Creon is drawing near.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "enters-as-he-is-needed",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1409-1423",
+   "account": "Oedipus begs the elders to hide him, kill him or cast him into the sea. They do none of it, but say that Creon is here in good time to plan and perform what he asks, as he alone is left to guard the land. Creon enters and takes over the scene.",
+   "quote": "But here is Creon in good time to plan and perform that which you request.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "roles-that-shut-each-other-out": [
+  {
+   "find": "one-person-in-two-roles",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 455-460",
+   "account": "Teiresias says how the killer will be found: brother and father of the children he lives with, son and husband of the woman who bore him, heir to his father's bed and shedder of his father's blood. He tells Oedipus to go in and weigh it. It proves true.",
+   "quote": "brother and father of the children with whom he consorts; son and husband of the woman who bore him;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-person-in-two-roles",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1403-1408",
+   "account": "Oedipus speaks to the marriage rites. They gave him birth and then bore children to their own child. So they made one kinship of fathers, brothers, sons, brides, wives and mothers. He breaks off, since it is improper to name what it is improper to do.",
+   "quote": "you again bore children to your child, you created an incestuous kinship of fathers, brothers, sons, brides, wives, and mothers",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "new-trouble-buries-the-open-case": [
+  {
+   "find": "urgent-buries-the-case",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 126-134",
+   "account": "Creon says there were surmises after Laius was slain, but no avenger arose amid their troubles. Oedipus asks what prevented a full search. The Sphinx, says Creon, forced them to let obscure things go and look to the pressing trouble. Oedipus answers that he will start afresh; by then the plague is on the city. Later Creon says that they did make due search but learned nothing.",
+   "quote": "The riddling Sphinx had forced us to let things that were obscure go, and to investigate the pressing trouble.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-claimed-danger-forbids-checking-it": [
+  {
+   "find": "haste-against-a-supposed-plot",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 616-624",
+   "account": "The elders tell the king that those who are quick in counsel are not sure. Oedipus says that when a stealthy plotter moves quickly he must be quick too; if he waits, the other has won. Creon asks if he wants him banished. No, says Oedipus: dead. It takes Iocasta and the elders to hold him back.",
+   "quote": "If I await him in repose, his ends will have been gained, and mine lost.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "outsider-solves-it-and-nobody-knows-how": [
+  {
+   "find": "untrained-one-solves-it",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 35-39",
+   "account": "The priest reminds Oedipus that he freed the city from the tax to the songstress when he came. He knew no more than anyone else and had not been taught. It was with the assistance of a god, as the story goes. The priest now asks him to find a defence again, from a god or from a mortal.",
+   "quote": "you freed us from the tax that we rendered to the hard songstress, and that when you knew no more than anyone else",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "untrained-one-solves-it",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 390-403",
+   "account": "Oedipus tells Teiresias that the riddle needed a seer's help and that the seer was found not to have the art. He, the ignorant, stopped her by his wit alone, untaught by birds. He uses this to dismiss the seer's charge and goes on to threaten him. The charge later proves true.",
+   "quote": "having attained the answer through my wit alone, untaught by birds",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-helper-asked-for-his-own-act": [
+  {
+   "find": "each-helper-by-his-own-power",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 159-215",
+   "account": "The elders call first on Athena, then on Artemis, guardian of their earth, and on far-shooting Apollo. After telling of the deaths they ask that Zeus slay the god of death with his bolt, that Apollo's shafts and the fires of Artemis go out against him, and that Bacchus come with his torch. Oedipus then says that their prayer can be answered if they follow his words.",
+   "quote": "First I call on you, daughter of Zeus, immortal Athena,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "tells-the-helpers-it-does-not-spread": [
+  {
+   "find": "it-touches-no-one-else",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1409-1431",
+   "account": "Oedipus begs the elders to hide him abroad, slay him or cast him into the sea. He asks them to lay hands on him and not to fear, since his plague can rest on no other mortal. They do not act on it themselves; they point to Creon, who has come.",
+   "quote": "listen and fear not: my plague can rest",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ask-what-he-cannot-change": [
+  {
+   "find": "laws-no-man-made",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 863-882",
+   "account": "The elders sing of laws called into life in the high aether, whose father is Olympus alone; no mortal bore them and they will never sleep. Insolence breeds the tyrant, climbs to the top and is hurled down. They exempt the rivalry that benefits the state, and ask the god not to end it.",
+   "quote": "Their parent was no race of mortal men,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "obey-him-even-when-wrong": [
+  {
+   "find": "rule-even-if-wrong",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 626-633",
+   "account": "Creon says that Oedipus is not sane and asks what if he understands nothing. Still I must rule, says Oedipus. Not if you rule badly, says Creon. Oedipus calls on the city; Creon says that it is his too. The elders tell both to cease, and the point is not settled.",
+   "quote": "Not if you rule badly.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "earlier-rescue-becomes-a-claim": [
+  {
+   "find": "saved-us-before-save-us-again",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 30-57",
+   "account": "The priest says they do not rank Oedipus with the gods but hold him first among men, because he freed the city from the songstress's tax. The land calls him savior for that zeal, so he must guard the name. He warns against a reign remembered as first restored and then cast down. Oedipus answers that he has already sent to Apollo.",
+   "quote": "On, guard your fame, since now this land calls you savior on account of your former zeal.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "saved-us-before-save-us-again",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 159-168",
+   "account": "The elders sing to Athena, Artemis and Apollo as a three-fold help. They ask them to come now if they ever drove a pest from the borders before. The answer they get on stage is Oedipus, who says that they may hope for relief if they heed his words.",
+   "quote": "If ever before you drove a fiery pest from our borders to stop ruin rushing upon our city, come now also!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-he-carries-everyones-share": [
+  {
+   "find": "one-carries-the-sum",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 58-94",
+   "account": "Oedipus tells the suppliants that all are sick but none as sick as he. Each feels pain for himself alone, while he feels it for the city, himself and them. When Creon offers to report indoors, Oedipus has him speak to all, because his sorrow for them is greater than for his own life.",
+   "quote": "Your pain comes on each of you for himself alone, and for no other, but my soul is in pain at once for the city, for myself, and for you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "they-leave-when-the-forecast-fails": [
+  {
+   "find": "trust-hangs-on-a-visible-match",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 895-910",
+   "account": "The elders sing that they will no longer go to the earth's central shrine, nor to Abae or Olympia, if these oracles do not fit the outcome so that all can point to them. They ask Zeus not to let this escape him. The old prophecies about Laius are fading, and worship is perishing. Later the oracle proves true.",
+   "quote": "if these oracles do not fit the outcome, so that all mortals shall point at them with their fingers",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "finding-for-all-and-the-person-for-few": [
+  {
+   "find": "show-all-or-kin-only",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1287-1296",
+   "account": "The messenger says that Oedipus calls for someone to unbar the gates and show all the Cadmeans his father's slayer. He wants to banish himself and not bring the house under his own curse by staying. He has no strength and no guide. The gates open and the elders see him.",
+   "quote": "He cries for some one to unbar the gates and show to all the Cadmeans his father’s slayer",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "show-all-or-kin-only",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1422-1431",
+   "account": "Creon says that he has not come to mock. He tells the attendants to revere the Sun and not to show such a pollution openly, and to take him in as fast as they can. It accords best with pity that only kin see and hear a kinsman's woes. Oedipus stops him to ask a favor.",
+   "quote": "kinfolk alone should see and hear a kinsman’s woes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "fallen-one-still-gives-orders": [
+  {
+   "find": "told-he-is-no-longer-master",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1515-1523",
+   "account": "Creon tells Oedipus to end his grief and go in. Oedipus obeys unwillingly and asks if Creon knows on what terms. He asks for exile, and then not to have his children taken. Creon tells him to let them go and not to wish to be master in all things, for his mastery has not followed him through life. That ends their talk.",
+   "quote": "Do not wish to be master in all things: the mastery which you did attain has not followed you through life.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "pressed-to-speak-then-blamed-for-it": [
+  {
+   "find": "called-then-blamed-for-coming",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 356-358, 429-449",
+   "account": "Teiresias has said that Oedipus himself spurred him on to speak against his will. Oedipus orders him to be gone from his house. The seer says that he would not have come if he had not been called. Oedipus answers that he did not know the man would speak foolishly, or he would have waited long to summon him. The seer goes, but only after he has said all he came to say.",
+   "quote": "I would not have come if you had not called me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "same-cover-kept-for-one-and-not-another": [
+  {
+   "find": "age-shields-one-not-the-other",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 400-403",
+   "account": "Oedipus tells Teiresias that he and the plotter will rue their zeal. If he did not seem to be an old man, he would have learned to his cost how haughty he is. The threat is not carried out, and the seer goes on speaking.",
+   "quote": "if you did not seem to be an old man, you would have learned to your cost how haughty you are",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "age-shields-one-not-the-other",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1152-1158",
+   "account": "Oedipus tells the herdsman that he will speak in pain if he will not speak with good grace. The man begs him in the name of the gods not to mistreat an old man. Oedipus orders his hands tied at once. The herdsman says that he did give the child away. Oedipus threatens him with death unless he tells the whole truth, and he goes on to tell it.",
+   "quote": "No, in the name of the gods, do not mistreat an old man.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-what-he-gains-by-helping": [
+  {
+   "find": "bearer-states-his-gain",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1001-1007",
+   "account": "The Corinthian asks why he has not yet freed Oedipus of his fear, since he came to give him pleasure. Oedipus promises worthy thanks. The man says that he came for just this, to profit when Oedipus comes home. Oedipus says he will never go near his parents, so the man goes on to explain why he may.",
+   "quote": "I might profit from your returning home.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-who-may-hear-before-he-speaks": [
+  {
+   "find": "ask-who-may-hear",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 91-98",
+   "account": "Creon returns with the oracle and finds a crowd. He is ready to speak before them, or else to go inside. Oedipus tells him to speak to all. Creon then gives the god's order aloud, so the search is public from its first word.",
+   "quote": "If you want to hear in the presence of these people, I am ready to speak: otherwise we can go inside.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-who-may-hear",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 989-998",
+   "account": "The Corinthian hears that Oedipus fears a divine oracle. He asks whether another may properly know it. Oedipus says surely, and tells the prophecy about his mother and father. That answer leads the man to say that Polybus was not his father.",
+   "quote": "Proper, or improper, for another to know?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "giver-of-the-order-thinks-it-was-done": [
+  {
+   "find": "order-believed-done",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 717-722",
+   "account": "Iocasta says that Laius pinned the child's ankles and had it thrown on a remote mountain by the hands of others. She treats the death as a fact and builds on it her proof that the oracle failed. She does not say who did it, or that anyone saw it done.",
+   "quote": "had him thrown, by others’ hands, on a remote mountain",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "order-believed-done",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1171-1181",
+   "account": "The herdsman says the lady gave him the child to do away with, from fear of a prophecy that it would slay its father. Iocasta had told it as the act of Laius, by the hands of others. He gave it to the Corinthian out of pity, thinking that he would take it to another land. The child was saved, he says, for the direst woe.",
+   "quote": "Out of pity, master, thinking that he would carry him to another land, from where he himself came.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "new-holder-takes-the-open-case-as-his-own": [
+  {
+   "find": "office-inherits-the-case",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 255-268",
+   "account": "Oedipus tells the Thebans that even without a god's word they should not have left the killing of their king unpunished. He now holds the powers Laius held, his bed and his wife. So he will uphold the cause as though for his own father and leave no stone unturned. Laius later proves to be his father, and he the killer.",
+   "quote": "But now, since I hold the powers which he once held,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "first-statement-held-by-many": [
+  {
+   "find": "said-before-the-city",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 848-850",
+   "account": "Oedipus fears that the survivor may now speak of one man. Iocasta assures him that the tale was first told with several. The man cannot revoke it, because the city heard it and not she alone. The old version is never compared with a new one in the play.",
+   "quote": "for the city heard it, not I alone",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "own-terms-for-each-kind-of-knower": [
+  {
+   "find": "graded-call-to-speak",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 223-275",
+   "account": "Oedipus orders whoever knows the killer of Laius to tell him. A man who denounces himself will only leave the land unhurt; one who names an alien gets a reward and thanks. If they keep silent, nobody may shelter the murderer, speak to him, or share prayer, sacrifice or water with him. He adds a curse on the killer and one on those who disobey. The elders answer that they know nothing.",
+   "quote": "he will suffer no other punishment, but will only leave this land, unhurt",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-oath-may-not-close-the-case": [
+  {
+   "find": "curse-on-oneself-as-proof",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 644-657",
+   "account": "Creon says that he may perish accursed if he has done any of what he is charged with. Iocasta asks Oedipus to believe it for the oath's sake. The elders ask him never to cast a dishonoring charge, on an unproved rumor, on a friend who has bound himself with a curse. Oedipus gives way, though not to belief.",
+   "quote": "but perish accursed, if I have done any of the things of which you charge me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "curse-on-oneself-as-proof",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 658-668",
+   "account": "Oedipus tells the elders that by asking mercy for Creon they seek his own death or exile. They swear by the sun that they may die the worst death if they have this thought. The land's withering and the new quarrel wear them down, they say. Oedipus then lets Creon go.",
+   "quote": "Unblest, unbefriended, may I die the worst possible death, if I have this thought!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "curse-on-oneself-as-proof",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 943-949",
+   "account": "Iocasta asks the Corinthian whether Polybus is really dead. He says he is content to die if he does not speak the truth. She asks nothing more, sends for her husband, and mocks the oracles.",
+   "quote": "If I do not speak the truth, I am content to die.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "truth-provoked-is-heard-as-a-retort": [
+  {
+   "find": "accusation-draws-the-secret",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 326-358",
+   "account": "Oedipus begs Teiresias on behalf of all suppliants, then insults him, and gets nothing. Then he says the seer helped to plan the murder. Teiresias at once calls him the defiler of the land. Asked who taught him this, he says Oedipus himself did, by spurring him to speak against his will. Oedipus does not believe him.",
+   "quote": "You yourself. For you spurred me on to speak against my will.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "if-you-knew-why-did-you-not-say-so-then": [
+  {
+   "find": "why-not-then",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 390-398",
+   "account": "Oedipus asks Teiresias where he has proved himself a seer. When the Sphinx was there he said nothing to free the people, though the riddle needed a seer's help. Oedipus stopped her by wit alone, untaught by birds. The seer does not answer this point; he answers the taunt at his blindness.",
+   "quote": "Why, when the watchful dog who wove dark song was here, did you say nothing to free the people?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "why-not-then",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 558-573",
+   "account": "Oedipus asks Creon how long ago Laius died, whether the seer had his skill then, and whether he ever named Oedipus. Creon says he was as wise then, and never did so in his hearing. Why not, asks Oedipus. Creon does not know. Oedipus concludes that the seer speaks now only because Creon conferred with him.",
+   "quote": "And how was it that this sage did not tell this story then.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-full-answer-came-first-and-was-refused": [
+  {
+   "find": "full-answer-too-early",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 447-462",
+   "account": "Before he leaves, Teiresias says that the man sought for the murder of Laius is here. He is thought an alien but will be found a native, will go blind and poor to a foreign land, and is brother and father of his children, son and husband of his mother. Nobody acts on it; the elders sing that they will not assent until it is proved. By the end the birth, the marriage, the killing and the blindness have come out as he said.",
+   "quote": "is here, ostensibly an alien sojourner, but soon to be found a native of Thebes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "full-answer-too-early",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 747-755",
+   "account": "When place, time and stature match, Oedipus says he dreads that the seer can see. He asks Iocasta one thing more: how many went with Laius. Five, she says, with one carriage. Oedipus says that all is clear now. He still waits for the survivor before he gives up hope.",
+   "quote": "I have dread fears that the seer can see.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "trust-takes-years-distrust-a-day": [
+  {
+   "find": "good-takes-time-bad-a-day",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 609-615",
+   "account": "Creon says it is unjust to judge bad men good at random, or good men bad. Oedipus will learn the truth in time, since time alone reveals a just man; a bad one can be discerned in a single day. The elders support him with a warning against quick counsel.",
+   "quote": "You will surely learn about these affairs in time, since time alone reveals a just man.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-side-detail-of-the-comfort-is-the-clue": [
+  {
+   "find": "comfort-carries-the-clue",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 707-745",
+   "account": "To show that seers know nothing, Iocasta tells how an oracle said Laius would die by his child, yet foreign robbers killed him where three highways meet. Oedipus is shaken at once, because of the three roads. He asks about place, time and stature, and fears that he has cursed himself.",
+   "quote": "was murdered one day by foreign robbers at a place where the three highways meet",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "comfort-carries-the-clue",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1001-1022",
+   "account": "Oedipus says he stays away from Corinth for fear of killing his father and marrying his mother. The Corinthian, who came to please him, says the fear is vain, since he had no blood in common with Polybus. He himself gave him to Polybus as a gift. The search for Laius' killer turns into a search for Oedipus' parents.",
+   "quote": "Because you had no blood in common with Polybus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "warning-retired-on-an-unchecked-belief": [
+  {
+   "find": "forecast-written-off-too-soon",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 709-725",
+   "account": "Iocasta offers proof that no mortal has the seer's art. Laius was to die by his son, but the child was thrown on a mountain and robbers killed Laius. So Apollo did not bring it to pass, and Oedipus should pay seers no regard. The child, it later proves, lived.",
+   "quote": "thus the messages of the seer’s art had mapped out the future. Pay them no regard.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "forecast-written-off-too-soon",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 945-975",
+   "account": "On the news of Polybus' death Iocasta asks where the oracles stand now. Oedipus agrees: he was to slay his father, yet Polybus is dead and he touched no spear. He says Polybus has taken the oracles with him to Hades. The same messenger soon tells him that Polybus was not his father.",
+   "quote": "But as the oracles stand, at least, Polybus has swept them with him to his rest in Hades.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-only-witness-asks-to-be-sent-away": [
+  {
+   "find": "witness-asked-to-be-far-away",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 756-766",
+   "account": "Oedipus asks if the surviving servant is in the house. Iocasta says no. When he came back and found Oedipus ruling in Laius' place, he begged her, his hand on hers, to be sent to the pastures, far from sight of the town. She granted it as due to a good slave. She draws nothing from it. Oedipus wants him back at once.",
+   "quote": "to send him to the fields, to the pastures of the flocks, that he might be far from the sight of this town",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "anger-at-the-rumour-does-not-answer-it": [
+  {
+   "find": "denial-does-not-end-a-rumour",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 779-788",
+   "account": "Oedipus tells how a drunk man at a banquet said he was not his father's true son. The next day he questioned his parents, and they were angry at the man. That comforted him, but it rankled and the rumor spread. So he went to Delphi without telling them. As he tells it, they said nothing of a gift; that he hears only from the Corinthian.",
+   "quote": "So I had comfort about them, but the matter rankled in my heart, for such a rumor still spread widely.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "a-graver-answer-to-another-question": [
+  {
+   "find": "another-question-answered",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 787-797",
+   "account": "Oedipus went to Delphi over the taunt about his birth. Phoebus sent him away disappointed of the knowledge he came for. Instead he heard that he would defile his mother's bed and slay his father. He fled Corinth at once, away from Polybus and Merope, although who his parents were was what he had come to ask.",
+   "quote": "Phoebus sent me forth disappointed of the knowledge for which I had come",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-witness-came-and-was-never-asked": [
+  {
+   "find": "set-question-never-asked",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 859-862",
+   "account": "Oedipus agrees with Iocasta about oracles but still wants the peasant fetched, and tells her not to neglect it. The man is to say whether one or several killed Laius. She says that she will send at once.",
+   "quote": "But nevertheless send someone to fetch the peasant",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "set-question-never-asked",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1119-1185",
+   "account": "The herdsman is brought in. Oedipus asks about his service, his pastures, the Corinthian and the child. No one asks him how many men killed Laius. When he says whose child it was, and why it was to die, Oedipus cries that all is brought to pass and calls himself accursed in birth, wedlock and bloodshed.",
+   "quote": "You, old man—look this way and answer all that I ask—were you once in the service of Laius?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "half-the-danger-cleared-is-taken-for-all": [
+  {
+   "find": "half-a-fear-removed",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 973-988",
+   "account": "With Polybus dead, Iocasta tells Oedipus to take none of it to heart. He says he must still fear his mother's bed. She says chance rules and many have dreamed such things; the father's death is a great sign. Great, he says, but his fear is of her who lives, by whom he means Merope.",
+   "quote": "Great, I know. But my fear is of her who lives.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-inquiries-need-the-same-witness": [
+  {
+   "find": "two-searches-one-witness",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1047-1057",
+   "account": "Oedipus asks if anyone knows the herdsman who gave him to the Corinthian. The elders think it is the very peasant he already wanted to see, the survivor of the attack on Laius. Iocasta could say best, they add. He asks her, and she tells him to pay it no regard.",
+   "quote": "I think he speaks of no other than the peasant you already wanted to see.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "a-forced-answer-gives-only-what-the-threat-takes": [
+  {
+   "find": "answers-under-threat",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1147-1176",
+   "account": "The herdsman says that the Corinthian speaks without knowledge. Oedipus threatens pain and orders his hands tied. The man admits he gave the child. Threatened with death, he says that speaking will destroy him all the more. Bit by bit he says it was from another, of Laius' house, said to be Laius' own, given by the lady to be done away with.",
+   "quote": "You will not speak with good grace, but will in pain.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-accused-strikes-out-every-motive": [
+  {
+   "find": "nothing-to-gain",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 583-602",
+   "account": "Creon asks who would rule amid terrors when he can have the same power in peace. Now he gets all from Oedipus without fear, and everyone who wants something from the king comes to him. As king he would have to act against his own pleasure. The elders say he has spoken well; Oedipus does not change his mind.",
+   "quote": "How, then, could royalty be sweeter to me to have than painless rule and influence?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "weak-tokens-refused-one-mark-accepted": [
+  {
+   "find": "mark-on-the-body",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1031-1039",
+   "account": "Oedipus asks what pain he had when the shepherd took him up. The man says his ankles can bear witness: he freed him when they were pinned together, and from that he has his name. Oedipus knows the old trouble. He asks whether father or mother did it, and the man does not know.",
+   "quote": "The ankles of your feet might bear witness.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "led-back-by-questions-he-can-answer": [
+  {
+   "find": "jog-his-memory",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1128-1146",
+   "account": "The herdsman cannot say from memory whether he knows the Corinthian. The Corinthian tells how they grazed flocks at Cithaeron for six months at a time, two flocks and one, and drove them home for winter. The herdsman says it is true. Then the Corinthian asks about the boy he gave him, and says it is this man. The herdsman curses him and tells him to be silent.",
+   "quote": "Did any of this happen as I tell it, or did it not?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-who-is-behind-it-and-never-whether-it-is-true": [
+  {
+   "find": "who-is-behind-it",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 122-126",
+   "account": "Creon reports the survivor's word that a band of robbers fell on Laius. Oedipus asks how robbers could be so bold unless someone had worked an intrigue with bribes from Thebes. Creon says such things were surmised.",
+   "quote": "How then, unless some intrigue had been worked with bribes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "who-is-behind-it",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 378-403",
+   "account": "Teiresias has named Oedipus as the killer. Oedipus asks whether these are Creon's devices or his own. Teiresias says Creon is no trouble to him. Oedipus still declares that Creon wants the throne and has suborned the seer. He threatens both, and does not test the charge itself.",
+   "quote": "Are these Creon’s devices, or your own?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "who-is-behind-it",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 532-542",
+   "account": "Oedipus meets Creon and calls him the murderer of the house's master and the thief of its crown. He asks what weakness in him made Creon plot, and calls the attempt foolish without followers or wealth. Creon asks him to hear a reply and then judge.",
+   "quote": "Did you think that I would not notice this deed of yours creeping upon me by stealth",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-to-repeat-it-and-blamed-for-the-repeat": [
+  {
+   "find": "say-it-again",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 359-369",
+   "account": "Oedipus asks the seer to say it again so that he may learn it better. Teiresias asks if this is a test, then says he is the killer of the man whose slayer he seeks. Oedipus says he will regret having said such words twice. Teiresias offers more, and adds that he lives in unguessed shame with his closest kin.",
+   "quote": "Now you will regret that you have said such dire words twice.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "charge-fits-the-one-who-made-it": [
+  {
+   "find": "insult-comes-back",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 370-375",
+   "account": "Oedipus tells Teiresias that he is maimed in ears, wit and eyes. The seer says that every man here will soon hurl these same taunts at Oedipus. Oedipus answers that the seer lives in endless night and can hurt no one who sees the sun. By the end Oedipus is blind.",
+   "quote": "And you are a poor wretch to utter taunts that every man here will soon hurl at you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "insult-comes-back",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 410-430",
+   "account": "Because he was taunted with blindness, Teiresias says that Oedipus has sight but does not see what state he is in, where he lives or with whom. He asks if he knows who his parents are. One day darkness will be on those eyes. Oedipus orders him out.",
+   "quote": "since you have taunted my blindness, that though you have sight, you do not see what a state of misery you are in",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stop-with-no-reason-spurs-him-on": [
+  {
+   "find": "warning-without-a-ground",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 316-349",
+   "account": "Teiresias regrets coming and asks to be sent home. He says he will never reveal his troubles, not to call them Oedipus's. Oedipus says this betrays the state, begs, and then rages. In the end he says that Teiresias helped to plot the murder. Only then does the seer name him.",
+   "quote": "You will not learn the answers from me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "warning-without-a-ground",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1056-1085",
+   "account": "Iocasta tells Oedipus to waste no thought on the herdsman, then begs him for his own life to stop the search. He tells her that even if he proves a slave's son, she will not be baseborn. She calls him ill-fated; he sends for the man, and she rushes in. The elders fear a storm from this silence; Oedipus says she is ashamed of his lowly origin.",
+   "quote": "For the gods’ sake, if you have any care for your own life, do not continue this search! My anguish is enough.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rescue-counted-as-the-cause": [
+  {
+   "find": "blame-runs-back-to-the-rescuer",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1349-1366",
+   "account": "Oedipus curses the man who freed him from the shackle on his feet, and calls it a thankless deed. Had he died then, he would not have been such a grief to his friends and himself. He would not have shed his father's blood or married his mother. The elders say they too would have wished it so.",
+   "quote": "Perish the man, whoever he was, who freed me in the past years from the cruel shackle on my feet—a thankless deed!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-runs-back-to-the-rescuer",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1391-1408",
+   "account": "Oedipus calls on each station in turn: Cithaeron, which gave shelter and did not slay him, Polybus and Corinth, under whose fair show evils festered, the three roads that drank his father's blood, the marriage. Then he breaks off, as it is improper to name such deeds, and asks to be hidden or killed.",
+   "quote": "Alas, Cithaeron, why did you provide a shelter for me?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "check-names-the-fault-and-not-the-owner": [
+  {
+   "find": "cause-named-culprit-withheld",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 95-111",
+   "account": "Creon reports that Phoebus orders the land to drive out a defilement, by banishing the man or paying blood with blood. Asked who, Creon says it concerns Laius, who was slain, and that vengeance is due on his murderers, whoever they are. Asked where, he says the god said in this land. The name is not given.",
+   "quote": "In this land, the god said. What is sought for can be caught; only that which is not watched escapes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "cause-named-culprit-withheld",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 276-281",
+   "account": "The leader of the elders says it was for Phoebus, who set the search, to tell who did the deed. Oedipus grants that this is just, but says no man can force the gods to do what they do not want. The elders move on to the next best course: ask the seer.",
+   "quote": "But no man on earth can force the gods to do what they do not want.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reward-is-the-place-of-the-ruin": [
+  {
+   "find": "the-prize-holds-the-harm",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 439-443",
+   "account": "Oedipus complains of the seer's riddles. Teiresias asks if he is not the best at unravelling them. Oedipus says that he will be found great in just this. It was just that fortune that undid him, says Teiresias. Oedipus answers that he does not care, if it saved the city.",
+   "quote": "Yet it was just that fortune that undid you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "scholar": "These lines name only his fortune; the rule comes from 1196-1203 and the marriage from 420-425 and 1204-1215.",
+   "checked": "opened"
+  },
+  {
+   "find": "the-prize-holds-the-harm",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1196-1210",
+   "account": "The elders sing that Oedipus slew the maiden who sang darkly and stood like a tower against death. From that time he was called their king and held power in Thebes. Now no story is more grievous: the same harbor served him as child and as father.",
+   "quote": "And from that time, Oedipus, you have been called our king",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "already-sent-for-and-only-late": [
+  {
+   "find": "already-sent-for",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 65-83",
+   "account": "Oedipus tells the suppliants they are not waking him: after long thought he sent Creon to Delphi to ask what to do or say. He has counted the days and is troubled that Creon is away longer than is fitting. At that moment Creon is seen coming.",
+   "quote": "And now, when the lapse of days is reckoned, I am troubled about what he is doing",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "already-sent-for",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 284-299",
+   "account": "The elders advise asking Teiresias. Oedipus says he has not neglected this: on Creon's suggestion he sent a man for him twice, and has wondered why he is not here. The seer is led in soon after. The source of the suggestion later becomes part of the charge against Creon.",
+   "quote": "On Creon’s suggestion, I sent a man twice to bring him. And I have been wondering for some time why he is not here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-holder-asked-for-the-one-before": [
+  {
+   "find": "hand-to-hand-back-to-the-source",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1017-1046",
+   "account": "The Corinthian says Polybus got Oedipus as a gift from his hands. Asked if he bought or found him, he says he found him, but then says another shepherd gave him, a man said to be of Laius' household. More he does not know; the giver knows better. For whether the man lives he refers Oedipus to the people of the land.",
+   "quote": "I know not. He who gave you to me knows better of that than I.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hand-to-hand-back-to-the-source",
+   "work": "Oedipus the King",
+   "author": "Sophocles",
+   "date": "about 429 BC",
+   "place": "Oedipus the King 1156-1175",
+   "account": "Oedipus asks the herdsman if he gave this man the child. He did. From his own house? No, he received it. From whom? It was of the house of Laius, said to be his own child; the lady within could tell best. Did she give it to him? Yes, he says, to do away with. She has already gone inside.",
+   "quote": "It was not my own: I received it from another.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg004/tlg0011.tlg004.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

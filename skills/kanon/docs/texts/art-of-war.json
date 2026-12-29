@@ -2565,6 +2565,17 @@
    "quote": "strange spectacle of these rapidly moving lights so alarmed and discomfited the Romans that they withdrew from their position,",
    "source": "https://www.gutenberg.org/cache/epub/132/pg132-images.html",
    "checked": "opened"
+  },
+  {
+   "find": "too-weak-to-be-true",
+   "work": "The Art of War",
+   "author": "Sunzi",
+   "date": "about 5th to 4th century BC",
+   "place": "The Art of War 5.18, Chang Yu's note",
+   "account": "The Emperor Kao Tsu sends spies on the Hsiung-nu, who hide their able men and fed horses. Every spy recommends attack. Lou Ching alone objects: countries going to war like to display strength, yet only age and infirmity were seen, so it is surely a ruse. The Emperor ignores him and is surrounded at Po-teng.",
+   "quote": "Yet our spies have seen nothing but old age and infirmity. This is surely some _ruse_ on the part of the enemy",
+   "source": "https://www.gutenberg.org/cache/epub/132/pg132-images.html",
+   "checked": "opened"
   }
  ],
  "reward-the-first-to-take-one": [
@@ -2613,19 +2624,6 @@
    "place": "The Art of War 5.3, Giles's note after a comment on T'ai Tsung quoted by Chang Yu",
    "account": "Chang Yu lists writers who define the two by direction: front is direct, flank or rear is indirect. Against them he quotes a comment on the Emperor T'ai Tsung: the secret is to confuse the enemy about which is which. Giles restates it: any move on which the enemy has his attention fixed is direct, and one meant to be indirect becomes direct once he perceives it.",
    "quote": "any attack or other operation is _cheng_, on which the enemy has had his attention fixed",
-   "source": "https://www.gutenberg.org/cache/epub/132/pg132-images.html",
-   "checked": "opened"
-  }
- ],
- "too-weak-to-be-true": [
-  {
-   "find": "too-weak-to-be-true",
-   "work": "The Art of War",
-   "author": "Sunzi",
-   "date": "about 5th to 4th century BC",
-   "place": "The Art of War 5.18, Chang Yu's note",
-   "account": "The Emperor Kao Tsu sends spies on the Hsiung-nu, who hide their able men and fed horses. Every spy recommends attack. Lou Ching alone objects: countries going to war like to display strength, yet only age and infirmity were seen, so it is surely a ruse. The Emperor ignores him and is surrounded at Po-teng.",
-   "quote": "Yet our spies have seen nothing but old age and infirmity. This is surely some _ruse_ on the part of the enemy",
    "source": "https://www.gutenberg.org/cache/epub/132/pg132-images.html",
    "checked": "opened"
   }

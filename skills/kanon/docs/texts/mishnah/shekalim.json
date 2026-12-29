@@ -1,0 +1,792 @@
+{
+ "know-the-advisers-interest": [
+  {
+   "find": "they-read-the-rule-for-their-own-good",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:4",
+   "account": "Ben Bukri testifies that a priest who paid the shekel is no sinner. Rabban Yohanan ben Zakkai says rather that a priest who did not pay was guilty. The priests expounded a verse for their own benefit: a priest's meal-offering is wholly burnt, so if they had a share in the omer, two loaves and showbread, how could these be eaten?",
+   "quote": "only the priests expounded this verse for their own benefit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "refute-from-own-admissions": [
+  {
+   "find": "your-own-ruling-concedes-mine",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:1",
+   "account": "The watchers of seventh-year aftergrowth are paid from the chamber. Rabbi Yose says a man may volunteer without pay. They answer that he too admits these offerings can come only out of public funds.",
+   "quote": "you too admit that they can only be offered out of public funds.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sleeves-with-no-hiding-place": [
+  {
+   "find": "sleeves-with-no-hiding-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:2 and 5:2",
+   "account": "The person who draws coins from the treasury goes in without a cuffed garment, shoes, phylacteries or an amulet, because coins fit in them. If he later becomes poor, people would say it was for stealing; if rich, that he grew rich on it. Beside this, no authority over the public is held by fewer than two, with two named exceptions.",
+   "quote": "since all of these have places into which money can be inserted",
+   "source": "https://www.sefaria.org/Mishnah_Shekalim.3.2",
+   "checked": "opened"
+  }
+ ],
+ "fasts-that-climb-and-stop": [
+  {
+   "find": "the-penalty-climbs-when-it-fails",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:2",
+   "account": "Rabbi Judah says that at first they uprooted the mixed plants and threw them down before the owners. When transgressors increased, they threw them on the roads. Finally they decreed that the whole field be made ownerless.",
+   "quote": "[But] when transgressors increased in number, they used to uproot them and throw them on the roads. [Finally], they decreed that they should make the whole field ownerless.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fixed-table-of-values": [
+  {
+   "find": "a-loose-vow-has-a-least-amount",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 6:6",
+   "account": "One who says he is obligated to bring wood brings not less than two logs. For frankincense it is not less than a handful. For gold it is not less than a gold denar.",
+   "quote": "he may not bring less than two logs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "opened-once-for-all-who-came": [
+  {
+   "find": "three-draws-a-year",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:1-2",
+   "account": "The appropriation is made half a month before Pesah, Shavuot and Sukkot, says Rabbi Akiva; others give other dates. It is made in three baskets of three seahs each. They are marked aleph, beth, gimmel, or in Greek, says Rabbi Ishmael.",
+   "quote": "At three periods of the year the appropriation is made [from the shekels] in the chamber",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-that-can-be-added-up": [
+  {
+   "find": "count-then-place-each",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 6:3",
+   "account": "The thirteen prostrations face thirteen gates: four north, four south, three east, two west. The southern and northern gates are named, with the reason for the Water Gate and Jechoniah's Gate. In the east is Nicanor's Gate with a small gate on each side. The two in the west had no name.",
+   "quote": "There were also two gates in the west which had no name.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "count-then-place-each",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 6:4",
+   "account": "Thirteen tables are counted: eight of marble for rinsing entrails, two by the ramp, two in the Porch and one of gold inside. Each has its place, stuff and use.",
+   "quote": "There were thirteen tables in the Temple:Eight of marble in the place of slaughtering and on them they would rinse the entrails.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "reserved-means-not-used-at-all": [
+  {
+   "find": "no-trading-with-money-held-for-others",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:3-4",
+   "account": "Rabbi Ishmael buys wine, oil and fine flour with the surplus of the remainder, and the profit belongs to the Temple. Rabbi Akiva says that one may not make a profit with the property of the Temple or of the poor. On other surpluses the masters differ: gold plates for the Holy of Holies, the altar's 'dessert', or vessels. The text closes: neither Rabbi Akiva nor Rabbi Hananiah allowed the profit on produce.",
+   "quote": "one may not make a profit with the property of the Temple, nor with the property of the poor.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "holds-the-tally-and-does-not-press": [
+  {
+   "find": "not-pressed-for-the-sake-of-peace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:3",
+   "account": "Pledges were exacted from Israelites and Levites but not from the priests, because of the ways of peace. In the next line Ben Bukri testifies that a priest who paid is not a sinner. Rabban Yohanan ben Zakkai says rather that a priest who did not pay was guilty of a sin.",
+   "quote": "But they did not exact pledges from the priests, because of the ways of peace.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ox-not-muzzled": [
+  {
+   "find": "those-who-serve-may-use-the-supplies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:7",
+   "account": "Among the court's seven decrees is one on the salt and the wood: the priests may benefit from them. Next to it stands another, that using the ashes of the red heifer is not sacrilege.",
+   "quote": "concerning the salt and the wood that the priests may benefit from them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sold-carried-as-money-bought-again": [
+  {
+   "find": "change-it-into-fewer-coins-for-the-road",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:1",
+   "account": "Shekels may be changed into darics because of the load of the journey. The text goes on to what happens when a town's shekels are stolen or lost on the way.",
+   "quote": "They may change shekels into darics because of the load of the journey.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That a daric is worth more than a shekel, so that there are fewer coins to carry, is a reader's inference from the load of the journey.",
+   "checked": "opened"
+  }
+ ],
+ "each-post-with-its-holder": [
+  {
+   "find": "a-named-person-for-each-charge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 5:1",
+   "account": "The Temple's officers are listed: Yohanan over the seals, Ahiyah over libations, Mattityah over the lots, Petahiah over the bird-offering, Gevini the crier, the houses of Garmu and Avtinas over showbread and frankincense, and more. Petahiah is said to be Mordecai, so called because he opened matters and understood seventy tongues.",
+   "quote": "Yohanan the son of Pinchas was over the seals. Ahiyah over the libations.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-taken-in-and-sorted-once-at-the-close": [
+  {
+   "find": "throw-it-in-sort-it-monthly",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 5:6",
+   "account": "Whoever offered a vessel would throw it into the chamber of the vessels. Every thirty days the treasurers opened it. What was of use for the repair of the temple stayed, and the rest were sold for the same repair.",
+   "quote": "whoever offered a vessel as a gift would throw it in, and once in thirty days the treasurers opened it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "list-then-one-line-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:5",
+   "account": "From a non-Jew or a Samaritan the shekel, certain bird-offerings, sin-offerings and guilt-offerings are not accepted, while vows and gifts are. The rule: they accept what can be made as a vow-offering or freewill-offering, and nothing else.",
+   "quote": "all offerings which can be made as a vow-offering or a freewill-offering they do accept from them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-kind-in-each-lane": [
+  {
+   "find": "each-kind-waits-in-its-own-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 8:8",
+   "account": "The limbs of the daily offering lie on the lower half of the ramp on the west side. Those of the additional offering lie on the lower half on the east. Those of the new moon lie on top of the altar's rim.",
+   "quote": "Those of the additional offering (musaf) were placed on the half of the ramp downwards on the east side.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "core-from-one-purse-upkeep-from-the-other": [
+  {
+   "find": "core-from-the-draw-upkeep-from-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:2",
+   "account": "The red heifer, the scapegoat and the strip of scarlet come from the appropriation. Their ramps, the strip between the goat's horns, the water pool, the city wall and towers and all the city's needs come from the remainder. Abba Shaul says that the high priests built the heifer's ramp from their own means.",
+   "quote": "the wall of the city and its towers and all the needs of the city came out of the remainder in the chamber.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-room-between-giver-and-taker": [
+  {
+   "find": "giver-and-taker-never-meet",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 5:6",
+   "account": "In the chamber of secret gifts, sin-fearing persons put their gifts in secret. The poor who were descended of the virtuous were secretly supported from them.",
+   "quote": "sin-fearing persons used to put their gifts there in secret, and the poor who were descended of the virtuous were secretly supported from them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "giver-sorts-by-labelled-chest": [
+  {
+   "find": "one-chest-for-each-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 6:5",
+   "account": "Thirteen chests are labelled: new shekels, old shekels, bird-offerings, young pigeons, wood, frankincense, gold for the kapporet, and six for freewill offerings. One who has not paid this year may pay into the old next year. Rabbi Judah and the sages differ on what the bird chests buy.",
+   "quote": "“Old shekels” whoever has not paid his shekel in the past year may pay it in the coming year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "outposts-have-the-same-intake": [
+  {
+   "find": "the-same-chests-in-the-provinces",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:1",
+   "account": "There were shofar-shaped chests in the Temple, and just so there were shofar-shaped chests in the provinces. The townspeople then send their shekels.",
+   "quote": "Just as there were shofar-shaped chests in the Temple so there were shofar-shaped chests in the provinces.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "blocked-date-has-its-direction-set": [
+  {
+   "find": "when-the-day-is-blocked-move-the-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:1",
+   "account": "Rabbi Elazar and Rabbi Shimon set a term on the twenty-ninth of Elul rather than the first of Tishre. The first of Tishre is a holy day and one may not tithe on a festival, so they moved it up.",
+   "quote": "therefore they moved it up to the twenty-ninth of Elul.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "duty-moved-to-the-day-people-meet-anyway": [
+  {
+   "find": "one-set-of-dates-for-two-duties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:1",
+   "account": "Rabbi Akiva puts the drawing of the fund half a month before each of the three feasts, and says that these are also the seasons for the tithe of beasts. Ben Azzai, Rabbi Elazar and Rabbi Shimon give other dates. The last two avoid the first of Tishre because one may not tithe on a festival.",
+   "quote": "these are also the threshing floors [the seasons] for the tithe of beasts, the words of Rabbi Akiva.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-stop-lower-than-the-last": [
+  {
+   "find": "raised-but-never-lowered",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 6:4",
+   "account": "Two tables stand in the Porch. The showbread is laid on the marble one when it is brought in and on the gold one when it is taken out. Things sacred may be raised in honour but not lowered.",
+   "quote": "things sacred may be raised [in honor] but not lowered.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "notice-first-then-repair-and-inspection": [
+  {
+   "find": "announce-repair-then-inspect",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:1",
+   "account": "On the first of Adar they announce the shekels and kilayim. On the fifteenth they read the Megillah in walled cities, mend roads, streets and ritual baths, do all public duties and mark the graves. They also go out concerning kilayim.",
+   "quote": "they fix the roads and the streets and the ritual water baths, and they perform all public duties, and they mark the graves",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "easy-ways-to-pay-first-force-after-the-last": [
+  {
+   "find": "pay-near-then-pay-here-then-pledge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:3",
+   "account": "On the fifteenth of Adar they set up tables in the provinces, on the twenty-fifth in the Temple. When they were set up in the Temple they began to exact pledges, from Levites, Israelites, converts and freed slaves. Women, slaves and minors were not pressed.",
+   "quote": "When [the tables] were set up in the Temple, they began to exact pledges",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "covered-so-it-is-not-drawn-on-twice": [
+  {
+   "find": "cover-what-was-already-counted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:4",
+   "account": "After the first and the second appropriation he covers what is left with leather covers. After the third he does not. The reason: lest he forget and draw again from shekels already drawn from.",
+   "quote": "Lest he should forget and make a [fresh] appropriation from shekels from which had already been appropriated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hung-out-where-all-can-see-the-work": [
+  {
+   "find": "show-the-work-to-the-people",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 8:4-5",
+   "account": "A new curtain was spread out on the roof of the colonnade, so that the people might behold its beautiful workmanship. Rabban Shimon ben Gamaliel gives its make: a handbreadth thick, on seventy-two cords of twenty-four threads, forty cubits by twenty. Eighty-two young girls made it, and two were made every year.",
+   "quote": "it was spread out on the roof of the colonnade, so that the people might behold its workmanship which is beautiful.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-round-drawn-in-the-name-of-the-far-ones": [
+  {
+   "find": "each-draw-stands-for-a-region",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:4",
+   "account": "The first appropriation is made on behalf of the Land of Israel. The second is on behalf of the surrounding cities. The third is on behalf of Babylon, Medea and other distant countries.",
+   "quote": "He would make the first appropriation on behalf of the Land of Israel, and the second on behalf of the surrounding cities, and the third on behalf of Babylon",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "free-help-refused-so-it-stays-everyones": [
+  {
+   "find": "the-volunteer-is-refused",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:1",
+   "account": "The appropriation buys the daily and added offerings, the omer, the two loaves and the showbread. The watchers of seventh-year aftergrowth are paid from it too. Rabbi Yose says a man could volunteer to watch without pay. They answer that he too admits the offerings can come only from public funds.",
+   "quote": "he could volunteer to watch without payment. But they said to him: you too admit that they can only be offered out of public funds.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "price-moves-only-toward-the-buyer": [
+  {
+   "find": "the-price-moves-only-one-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:9",
+   "account": "Prices are fixed every thirty days. One who agreed to supply flour at four still supplies four if it goes to three. If he agreed at three and it goes to four, he supplies four. Wormy flour and sour wine are his loss, since he gets no money until the altar has accepted the offering.",
+   "quote": "For he is not entitled to his money until the altar has accepted [the offering].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-at-least-over-common-money": [
+  {
+   "find": "never-one-alone-over-money",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 5:2",
+   "account": "There were not less than three treasurers and seven superintendents. No position of authority over the public in money had less than two officers. The son of Ahiyah and Elazar were exceptions, as the majority of the public had accepted them.",
+   "quote": "for these had been accepted by the majority of the public.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-aside-is-not-yet-handed-over": [
+  {
+   "find": "loss-passes-when-the-centre-has-drawn",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:1",
+   "account": "Shekels may be changed into darics for lightness on the road, and the provinces have chests like the Temple's. A town's shekels are stolen or lost. After the appropriation the messengers swear to the treasurers; before it they swear to the townspeople, who pay anew. If the first are found, both are shekels and are not credited to the coming year.",
+   "quote": "But if the appropriation had not yet been made they swear to the townspeople, and the townspeople must pay [new] shekels in the place of the [lost] shekels.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-takes-the-money-another-gives-the-goods": [
+  {
+   "find": "one-sells-the-token-another-gives-the-goods",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 5:3-4",
+   "account": "Seals are marked calf, ram, kid and sinner, each for its own set of libations; Ben Azzai says five. A man pays Yohanan and gets a seal, and gives it to Ahiyah for the libations. In the evening they come together: a surplus is the sanctuary's, and a shortage Yohanan pays from his own pocket, for the Temple has the upper hand.",
+   "quote": "if there was more [than their value] the surplus belonged to the sanctuary, but if there was less [than their value] Yohanan would pay [the loss] out of his own pocket",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "odd-habit-keeps-an-unwritten-fact": [
+  {
+   "find": "a-bow-marks-the-hidden-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 6:1-2",
+   "account": "All made thirteen prostrations in the Temple, but the households of Rabban Gamaliel and Rabbi Hananiah made fourteen. The added one was before the wood storage, for they had a tradition that the Ark was hidden there. A priest noticed the floor differed and went to tell his friend; he died before he finished, and they knew for certain.",
+   "quote": "they had a tradition from their forefathers that the Ark was hidden there.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-asks-about-its-own-odd-line": [
+  {
+   "find": "why-then-was-it-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:1",
+   "account": "Two masters set terms on the first of Nisan, the first of Sivan and the twenty-ninth of Elul. The text asks why not the first of Tishre. It answers that this is a holy day, on which one may not tithe, so they moved it up a day.",
+   "quote": "Because the first of Tishre is a holy day, and it is not permitted to tithe on a festival",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "numbered-list-of-changes-by-decree": [
+  {
+   "find": "a-counted-list-of-what-the-court-changed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:6-7",
+   "account": "The court has decreed that the libations of a stray beast come from public funds. Rabbi Shimon says that this is one of seven such decrees and names the rest, from a non-Jew's burnt-offering to birds that became unfit. Rabbi Judah differs on the high priest's minhah and Rabbi Yose on the birds.",
+   "quote": "there were seven things that the court decree and that was one of them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-begun-it-is-owed": [
+  {
+   "find": "once-begun-it-is-owed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:3",
+   "account": "Pledges are not taken from minors. But a minor whose father has begun to pay the shekel for him may not discontinue it again.",
+   "quote": "Any minor on whose behalf his father has begun to pay the shekel, may not discontinue it again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-asked-but-accepted": [
+  {
+   "find": "not-asked-but-accepted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:5",
+   "account": "No pledges are taken from women, slaves or minors, but if they paid the shekel it is accepted. From a non-Jew or a Samaritan it is not accepted, nor are obligatory bird, sin and guilt offerings. Vow and freewill offerings from them are.",
+   "quote": "if they paid the shekel it is accepted from them. If a non-Jew or a Samaritan paid the shekel they do not accept it from them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-gift-bears-no-fee-a-loan-does": [
+  {
+   "find": "a-gift-bears-no-fee-a-loan-does",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:6-7",
+   "account": "The kalbon is owed by those bound to the shekel, not by priests, women, slaves or minors. One who pays for them, or for a poor man, neighbour or townsman, is exempt; if he lent it he is liable. One who pays for himself and his fellow owes one, Rabbi Meir says two. One who gives a sela and gets a shekel back owes two. It is a silver ma'ah for Rabbi Meir, half for the sages.",
+   "quote": "If one paid the shekel on behalf of a poor man or on behalf of his neighbor or on behalf of his fellow-townsman, he is exempt [from the kalbon]. But if he loaned [it] to them he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-status-two-duties-never-both": [
+  {
+   "find": "one-status-two-duties-never-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:7",
+   "account": "Brothers who are partners and owe the kalbon are exempt from the tithe of beasts. When they are liable to the tithe of beasts, they are exempt from the surcharge.",
+   "quote": "But when they are liable to the tithe of beasts they are exempt from the surcharge.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That both dues turn on whether the brothers hold the estate undivided is the commentators' reason (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "these-are-or-from-these": [
+  {
+   "find": "these-are-or-from-these",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:3",
+   "account": "A man gathers coins and says 'these are for my shekel'. Bet Shammai give the surplus to freewill-offerings; Bet Hillel leave it non-sacral. If he said 'from them I shall bring', all agree it is non-sacral. For a sin-offering 'these are' binds the surplus and 'from these' does not, and all agree.",
+   "quote": "“From these I shall bring a sin-offering, they agree that the surplus is non-sacral property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "asks-three-times-before-he-does-it": [
+  {
+   "find": "ask-three-times-before-the-draw",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:3",
+   "account": "He who made the appropriation did not make it until he said: should I make the appropriation? They say to him three times: make the appropriation.",
+   "quote": "And they say to him three times: “Make the appropriation! Make the appropriation! Make the appropriation!”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-do-we-know-asked-of-every-rule": [
+  {
+   "find": "the-rule-cites-its-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 1:5",
+   "account": "Offerings that cannot be made as a vow or a free gift are not accepted from a non-Jew or a Samaritan. The text then says that this is explicitly stated by Ezra, and quotes him.",
+   "quote": "And thus it is explicitly stated by Ezra, as it is said: “You have nothing to do with us to build a house unto our God” (Ezra 4:3).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-rule-cites-its-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:2",
+   "account": "The one who draws the money must be free of blame before others as before God. Two verses are cited for it, one from Numbers and one from Proverbs.",
+   "quote": "as it is said: “And you shall be guiltless before the Lord and before Israel” (Numbers 32:22)",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sees-his-own-coin-go-in": [
+  {
+   "find": "see-your-own-coin-go-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 3:3",
+   "account": "Those of Rabban Gamaliel's household enter with the shekel between their fingers. They throw it in front of him who makes the appropriation. He purposely presses it into the basket.",
+   "quote": "throw it in front of him who made the appropriation, while he who made the appropriation purposely pressed it into the basket.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lost-token-waits-for-the-evening-count": [
+  {
+   "find": "a-lost-token-waits-for-the-evening-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 5:5",
+   "account": "One who lost his seal waits until evening. If they find money left over to the value of his lost seal, they give it to him; if not, he gets nothing. The name of the day was written on the seals because of the defrauders.",
+   "quote": "If they found [money left over] to the value of his lost seal, they give [it] to him and if not he gets nothing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-owner-and-a-rule-for-ties": [
+  {
+   "find": "nearest-wins-a-tie-goes-to-the-strict",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:1",
+   "account": "Coins are found between chests: shekels and freewill-offerings, wood and frankincense, birds and pigeons, common money and tithe. They go to the nearer. Half way, they go to the freewill-offerings, the frankincense, the pigeons, the tithe. The rule: the nearer even if lenient, the more stringent if half way.",
+   "quote": "the go to that which is nearer [even if this] is lenient; but if half way in between, [they must go] to that which is the more stringent.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-place-time-and-form": [
+  {
+   "find": "presume-by-place-season-and-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:2",
+   "account": "Money found before animal dealers in Jerusalem is always tithe. On the Temple Mount it is non-sacred. In Jerusalem at large it is tithe in a festival season and non-sacred the rest of the year.",
+   "quote": "[If it was found] in Jerusalem during the time of a festival, it is [second] tithes [money]. But all the rest of the year it is non-sacred [money].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "presume-by-place-season-and-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:3-4",
+   "account": "Meat in the Temple court is burnt-offering if in limbs and sin-offering if in pieces; in Jerusalem it is well-being offering. Both are left to become disqualified and burned. Elsewhere in the land limbs are carrion and pieces permitted, but in a festival, when meat is abundant, limbs are too. Beasts found near Jerusalem are burnt-offerings if male, peace-offerings if female. Rabbi Judah counts those fit for a pesach as such within thirty days before the feast.",
+   "quote": "But [if found] during the time of a festival, when meat is abundant, it is permitted [to eat it] even when cut up in limbs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "presume-by-place-season-and-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 8:1-2",
+   "account": "Rabbi Meir holds all spit in Jerusalem clean but in the upper market. Rabbi Yose holds the middle of the road unclean most of the year and clean at festivals, with the sides the reverse, since the few move aside. Vessels on the way down to the immersion place are unclean and on the way up clean, says Rabbi Meir. Rabbi Yose says all are clean but the basket and tools for cemeteries.",
+   "quote": "for the way down is not the same as the way up, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "presume-by-place-season-and-form",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 8:3",
+   "account": "A slaughtering knife found on the fourteenth may be used at once; one found on the thirteenth is immersed again. A chopping knife is immersed on either day, but used at once if the fourteenth was Shabbat, or on the fifteenth. If it is found tied to a slaughtering knife it is treated as that knife.",
+   "quote": "If [the chopping knife] was found tied to a [slaughtering] knife it may be treated as the knife.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "prefer-the-rule-without-special-cases": [
+  {
+   "find": "prefer-the-uniform-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:7",
+   "account": "A man dedicates goods that hold animals fit for the altar. Rabbi Eliezer sells males for burnt-offerings and females for well-being offerings, and all proceeds go to repair. Rabbi Joshua offers the males themselves and buys burnt-offerings for the females' price. Rabbi Akiva prefers Rabbi Eliezer, since he applied a uniform rule; Rabbi Papias has heard both, for two cases.",
+   "quote": "for Rabbi Eliezer applied a uniform rule, but Rabbi Joshua differentiated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "find-the-fact-that-makes-each-right": [
+  {
+   "find": "i-heard-both-and-cannot-explain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:7",
+   "account": "Rabbi Eliezer and Rabbi Joshua differ on animals among goods dedicated to the Temple. Rabbi Papias says he has heard a tradition for both. Where a man dedicates explicitly it is as Rabbi Eliezer says; where he does not specify, as Rabbi Joshua says.",
+   "quote": "I have heard [a tradition in accordance] with both of their opinions",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fixed-across-people-or-across-time": [
+  {
+   "find": "the-same-for-everyone-not-forever",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:4",
+   "account": "Rabbi Shimon says that shekels have a fixed value and a sin-offering has none. Rabbi Judah says shekels had none either: they paid in darics, then selas, then tibs, and wanted to pay in dinars. Rabbi Shimon answers that they were the same for everyone, while a sin-offering differs from man to man.",
+   "quote": "nevertheless they are all of the same value for everyone",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-parts-so-that-both-rules-are-kept": [
+  {
+   "find": "split-the-thing-so-both-texts-hold",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 6:6",
+   "account": "Verses give the guilt-offering to the Lord and its money to the priests. Yehoyada the high priest expounded it: what is brought for sin or guilt buys burnt-offerings, the flesh for the Name and the hides for the priests. Thus the two verses are fulfilled.",
+   "quote": "Thus the two verses are fulfilled: a guilt offering for the Lord and a guilt offering for the priests",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "they-agree-where",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:3",
+   "account": "On coins set aside with 'these are for my shekel', Bet Shammai send the surplus to freewill-offerings and Bet Hillel call it non-sacral. If he said 'from them I shall bring', they agree that the surplus is non-sacral. If he said 'these are for a sin-offering', they agree that it goes to freewill-offerings.",
+   "quote": "they agree that the surplus is non-sacral property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "common-fund-completes-what-came-short": [
+  {
+   "find": "public-funds-complete-what-came-short",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:6",
+   "account": "Rabbi Shimon counts seven decrees of the court. A non-Jew's burnt-offering from overseas and a dead convert's sacrifices take libations from his own if sent or left, else from public funds. A dead high priest's minhah comes from public funds; Rabbi Judah says from his heirs.",
+   "quote": "But if [he did] not [send its libation-offerings], they should be offered out of public funds.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "public-funds-complete-what-came-short",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:7",
+   "account": "Of the same seven: priests may benefit from the salt and wood, and using the red heifer's ashes is not sacrilege. Birds that became unfit are replaced from public funds. Rabbi Yose says the supplier must replace them.",
+   "quote": "concerning bird-offerings which had become unfit [for sacrifice], that [others] should be offered [in their place] out of public funds.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "place-of-repair-by-grade-and-origin": [
+  {
+   "find": "how-bad-decides-where-it-is-cleaned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 8:4",
+   "account": "The curtain, defiled by a derived uncleanness, is immersed within and brought back. Defiled by a principal one, it is immersed outside and spread in the Hel. A new one was spread on the roof of the colonnade for the people to see its workmanship. By the next line three hundred priests were needed to immerse it.",
+   "quote": "But if it was defiled by a principal uncleanness, they immerse it outside and spread out in the Hel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-bad-decides-where-it-is-cleaned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 8:6-7",
+   "account": "Most holy meat is defiled inside or outside, by a principal or derived uncleanness. Bet Shammai burn all within but the outside-principal case; Bet Hillel burn all outside but the inside-derived. Rabbi Eliezer goes by the grade alone. Rabbi Akiva says: where it was defiled, there it is burned.",
+   "quote": "where it was defiled there it is burned.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-money-becomes-grave-once-spent": [
+  {
+   "find": "paid-from-the-wrong-purse",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:2",
+   "account": "A man gives his shekel to a fellow, who pays it as his own. If the appropriation was made, the fellow is guilty of sacrilege. So is one who paid with sanctuary money, once an animal bought from it was offered. One who used second tithe or seventh-year money must eat food equal to its value.",
+   "quote": "One who gave his shekel to his fellow to pay it on his behalf, but [his fellow] paid it on behalf of himself: if the appropriation had already been made [his fellow] is guilty of sacrilege.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "moved-between-funds-by-real-payments": [
+  {
+   "find": "out-as-wages-and-back-by-purchase",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:5",
+   "account": "From the surplus incense they separate the craftsmen's wages, exchange it for those wages and give it to the craftsmen. Then they buy it back out of a new appropriation. If the new month came in time they bring it with the new appropriation, and if not, from the old.",
+   "quote": "they would give it to the craftsmen as their wages, and then they would buy it back again out of a new appropriation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "out-as-wages-and-back-by-purchase",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:6",
+   "account": "A man dedicates his goods, and some are fit for public offerings. Rabbi Akiva would give them to the craftsmen as wages. Ben Azzai says the method is not correct: first the wages are separated, then exchanged for the money due, given, and bought back from the new appropriation.",
+   "quote": "this method is not correct. Rather, they separate from them the wages of the craftsmen",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finder-pays-so-nobody-finds": [
+  {
+   "find": "when-the-finder-pays-people-walk-away",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 7:5",
+   "account": "In olden times they took a pledge from anyone who found a stray animal, until he brought its libation-offerings. People would leave the animal and run away. So the court decreed that its libations come from public funds.",
+   "quote": "Then people would leave the animal and run away. So the court decreed that its libation-offerings should come from public funds.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "surplus-stays-with-the-kind-it-was-raised-for": [
+  {
+   "find": "surplus-stays-with-its-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 2:5",
+   "account": "Surplus for a burnt, meal or peace offering serves the same kind; for sin and guilt offerings it buys freewill-offerings; of shekels it is non-sacred. Money for nazirites, the poor, captives or the dead goes to others of the kind. For one nazirite it goes to freewill-offerings, for one poor man or captive to him, for one dead man to his heirs. Rabbi Meir lays that last aside until Elijah comes; Rabbi Natan builds a monument.",
+   "quote": "The surplus of [money raised for the ransom of] captives [must be used] for [the ransom of other] captives. The surplus of [money raised for the ransom of] a [particular] captive [must be given] to that captive.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-duties-outlive-the-centre": [
+  {
+   "find": "which-duties-outlive-the-house",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 8:8",
+   "account": "The laws of shekels and first-fruits are in force only when the Temple stands. The tithe of grain, the tithe of cattle and the firstborn hold whether or not it stands. If one dedicates shekels or first-fruits when it does not, they are holy; Rabbi Shimon says first-fruits are not.",
+   "quote": "are in force both when the Temple exists and when the Temple does not exist.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-gift-to-the-use-it-fits": [
+  {
+   "find": "prefer-the-uniform-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Shekalim 4:8",
+   "account": "For wine, oil and birds in such a dedication Rabbi Elazar rules by kind. They are sold for offerings of that kind and burnt-offerings are bought with the proceeds. The other goods go to repair of the Temple.",
+   "quote": "they should be sold for the use of [offerings of] each particular kind",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Shekalim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

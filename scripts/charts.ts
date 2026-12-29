@@ -257,10 +257,11 @@ const siteErrors =
 /**
 kanōn's corpus: every id, old ones too, is an address on its page (`#id`), so they are one set with the ids the page itself
 has; a core's `not` ends on the id of the structure to use instead; a structure's `works` are its sources' titles, each
-spelt one way in every file, and `sources` their count; text.ts asks for a source by its find and place, one in all the files.
+spelt one way in every file, and `sources` their count; `kanon text` asks for a source by its find and place, one in all the files.
 `texts` lists each file of texts/ but searched.json with its work, and where a work has several the `part` its places begin
 with; a source stands in its work's file, or in searched.json where its work has none.
-A family too big to read is split: its parts name it in `under`, one level deep, and hold what it held
+A family too big to read is split: its parts name it in `under`, one level deep, and hold what it held.
+A choice has two sides, and names on each the structures that take it, by their ids of today and none on both
 */
 const coreShape = loose('core', { not: string(), problem: string() });
 const strings = list(string());
@@ -285,7 +286,10 @@ const textShape = loose('text', {
   part: optional(string()),
   work: string(),
 });
+const sideShape = loose('side', { ids: strings });
+const choiceShape = loose('choice', { id: string(), sides: list(sideShape) });
 const kanonShape = loose('kanon.json', {
+  choices: list(choiceShape),
   families: list(familyShape),
   questions: list(questionShape),
   structures: list(structureShape),
@@ -354,10 +358,12 @@ const splitIds = new Set(kanon.families.flatMap(({ under }) => under ?? []));
 the families that hold structures: every one that is not split
 */
 const familyIds = new Set(kanon.families.map(({ id }) => id).filter((id) => !splitIds.has(id)));
+const todays = new Set(kanon.structures.map(({ id }) => id));
 const structureIds = new Set(kanon.structures.flatMap(({ id, was = [] }) => [id, ...was]));
 const addresses = [
   ...kanon.questions.map(({ id }) => id),
   ...kanon.families.map(({ id }) => id),
+  ...kanon.choices.map(({ id }) => id),
   ...kanon.structures.flatMap(({ id, was = [] }) => [id, ...was]),
   ...inPage('id="'),
 ];
@@ -434,6 +440,18 @@ const kanonErrors = [
     .keys()
     .filter((id) => kanon.structures.every((structure) => structure.id !== id))
     .map((id) => `texts/ has ${id}, kanon.json does not`),
+  ...kanon.choices.flatMap(({ id, sides }) => {
+    const taking = sides.flatMap((side) => side.ids);
+    return [
+      ...(sides.length === 2 && sides.every((side) => side.ids.length > 0)
+        ? []
+        : [`choice ${id} has not two sides with a structure on each`]),
+      ...repeated(taking).map((each) => `choice ${id} names ${each} twice`),
+      ...taking
+        .filter((each) => !todays.has(each))
+        .map((each) => `choice ${id}: ${each} is no structure's id of today`),
+    ];
+  }),
   ...repeated(kanon.texts.map(({ file }) => file)).map((file) => `text ${file} is listed twice`),
   ...[
     ...textFiles.symmetricDifference(

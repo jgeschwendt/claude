@@ -1,0 +1,1398 @@
+{
+ "standby-and-rehearsal": [
+  {
+   "find": "seven-days-set-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:1",
+   "account": "Seven days before the burning they separate the priest from his house to the Stone Chamber and sprinkle him through the week from all the sin-offerings there. Rabbi Yose says only on the third and seventh days. Rabbi Hanina, the vice-chief of the priests, says that the burner of the cow is sprinkled all seven days and the priest of Yom Kippur on the third and seventh only.",
+   "quote": "Seven days before the burning of the [red] cow they would separate the priest who was to burn the cow from his house to a chamber",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keep-the-saying-for-one-who-can-read-it": [
+  {
+   "find": "heard-without-explanation",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 1:1",
+   "account": "Rabbi Joshua says he heard only of a cow that is 'shelashit'. Asked what it means, he says he heard it so without explanation, and Ben Azzai explains that the usual form would mean third in number, while this form means three years old. The same exchange follows for a 'revai' vineyard. A third time a measure is given as three loaves to a kav; they suggest saying eighteen to a se'ah, and Ben Azzai shows the two differ, since the larger batch has been reduced by its hallah.",
+   "quote": "He replied: thus have I heard it without any explanation. Ben Azzai said: I will explain: if you say \"shelishit\" the meaning is ‘the third’ in number to others",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "granter-keeps-the-choice": [
+  {
+   "find": "asked-at-three-festivals",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:6",
+   "account": "If one carries the rope in his hand in his usual manner, the mixture is valid; if not, it is invalid. The question was sent to Yavneh on three festivals, and on the third it was ruled valid as a temporary measure.",
+   "quote": "The question was sent on to Yavneh on three festivals and on the third festival, it was ruled that the mixture was valid, as a temporary measure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "asked-at-three-festivals",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:7",
+   "account": "Coiling the rope little by little leaves the mixture valid; coiling it afterwards makes it invalid. Rabbi Yose says this too had been ruled valid as a temporary measure.",
+   "quote": "Rabbi Yose said: this also had been ruled to be valid as a temporary measure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleaner-is-soiled-by-cleaning": [
+  {
+   "find": "cleaning-water-soils-the-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:3",
+   "account": "If one who is clean for the hatat waters puts his head and the greater part of his body into them, he becomes unclean.",
+   "quote": "If one who was clean for the hatat waters puts his head and the greater part of his body into the hatat waters, he becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cleaning-water-soils-the-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:4",
+   "account": "In front of a certain public window people used to slip and tread on the spot where the water lay, and still went into the sanctuary. They said that hatat waters whose mitzvah had been performed do not defile.",
+   "quote": "they trod [on that spot] and did not refrain [from entering the sanctuary], because they said that hatat waters whose mitzvah had been performed do not defile.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unproven-claim-held-open": [
+  {
+   "find": "held-in-suspense",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:2",
+   "account": "What is only doubtfully pure for terumah is regarded as clean for the hatat waters. But where terumah would be suspended, the hatat waters are poured out. If clean things were handled on account of it, they are suspended.",
+   "quote": "Anything that is \"suspended\" where terumah is concerned, the hatat waters are poured out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-taken-other-rules-hold": [
+  {
+   "find": "rules-switch-at-the-mixing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 4:4",
+   "account": "Work makes the cow invalid only until it becomes ashes. Then the same ban passes to the water, and holds until the ashes are put into it.",
+   "quote": "until it becomes ashes And work causes the water to be invalid until the ashes are put into it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-switch-at-the-mixing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:6",
+   "account": "Hatat waters and ashes may not be carried across a river on a ship, floated over, or thrown from bank to bank, though one may wade across with water up to his neck. A person clean for the hatat may sail across with an empty clean vessel or with water that has not yet been prepared.",
+   "quote": "One may, however, cross over with the water up to his neck.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rules-switch-at-the-mixing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:1",
+   "account": "The hatat waters are not protected by a tightly fitting cover. Water not yet mixed with the ashes is protected by one.",
+   "quote": "The hatat waters are not protected by a tightly fitting cover; But water that had not yet been mixed with the ashes is protected by a tightly fitting cover.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "say-what-the-quarrel-was-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:4",
+   "account": "On one who means to drink hatat water, Rabbi Eliezer says it becomes invalid and Rabbi Joshua says only when he tips the flask. Rabbi Yose says that this was about water not yet prepared, and gives both men a later point for prepared water: tipping for Rabbi Eliezer, drinking for Rabbi Joshua. If it was poured straight into the throat it remains valid.",
+   "quote": "Rabbi Yose said: To what does this apply? To water that had not yet been prepared, But in the case of water that had been prepared: Rabbi Eliezer says: it becomes invalid [only] when one tips the flask;",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "everything-except-these-and-the-list-is-closed": [
+  {
+   "find": "any-source-except-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 2:1",
+   "account": "Rabbi Eliezer says the red cow may not be bought from non-Jews; the sages say it is valid. All offerings of the congregation or an individual may come from the land of Israel or outside it, from new produce or old. Only the omer and the two loaves must be from new produce and from within the land.",
+   "quote": "Except the omer and the two loaves, which may be brought only from new produce and from within the land.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ruled-pairs-where-likeness-misleads": [
+  {
+   "find": "was-it-ever-a-vessel",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:6",
+   "account": "Things at the edge of being a vessel are disputed one by one. A potters' egg is fit, and Rabbi Yose says unfit. A hen's egg is fit to Rabbi Meir and Rabbi Judah and unfit to the sages.",
+   "quote": "A hen's egg: Rabbi Meir and Rabbi Judah rule it is fit [as a vessel]; But the sages rule that it is unfit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrapper-that-carries-the-load-is-core": [
+  {
+   "find": "patch-counts-if-it-moves-with-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:7",
+   "account": "A hole below is stopped with a rag: the water is invalid, since it is not wholly enclosed by the vessel. A hole in the side is stopped with a rag: the water is valid, since it is. If he made a rim of clay and the water rose to it, it is invalid, but if the rim was solid enough for the vessel to be moved with it, valid.",
+   "quote": "If he made a rim of clay for the vessel and the water had risen to that spot, it is invalid; But if it was solid enough for the vessel to be moved with it, the water is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "patch-counts-if-it-moves-with-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:9",
+   "account": "Two stones are set close together to make a trough, or a trough was split. The water between them is not deemed prepared. If they are joined with lime or gypsum and can be moved together, it is.",
+   "quote": "If they were joined together with lime or gypsum and they can be moved together, the water between them is deemed to have been prepared.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-wide-an-opening-makes-two-one": [
+  {
+   "find": "wide-enough-to-be-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:8-9",
+   "account": "Of two troughs in one stone, preparing one does not prepare the other. If a hole the size of the spout of a water-skin joins them, or water overflows both even to the thickness of garlic peel, it does. Two stones set together as a trough do not prepare the water between them unless they are joined with lime or gypsum and can be moved together.",
+   "quote": "If a hole of the size of the spout of a water skin passed from one to the other, or if the water overflowed both, even if only [to a depth of] the thickness of garlic peel",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-parts-when-touched-count-as-the-whole": [
+  {
+   "find": "joined-for-harm-not-for-cure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:8",
+   "account": "A bell and its clapper, a flax spindle stick, a leather cover fastened to its knobs and drilled handles are regarded as connected. The base is not, either for uncleanness or for cleanness. Of a spindle for coarse stuff one should not sprinkle the stick or ring, but if he did, both count. Rabbi Yohanan ben Nuri adds handles wedged into holes.",
+   "quote": "The base is not regarded as connected either in respect of uncleanness or cleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "paired-cases-then-the-general-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 6:4",
+   "account": "Water led into a jar over a hand, a foot or vegetable leaves is invalid; over leaves of reeds or nuts it is valid. The general rule follows: what matters is whether the thing it passed over is susceptible to uncleanness.",
+   "quote": "This is the general rule: [water passing over] that which is susceptible to uncleanness is invalid, but [water passing over] that which is not susceptible to uncleanness is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-case-that-is-neither": [
+  {
+   "find": "gap-between-two-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 1:3",
+   "account": "Lambs are up to one year and rams up to two, counted from day to day. One of thirteen months is valid neither as a ram nor as a lamb, and three sages each have their own word for it. If a man offered it he must bring the libation of a ram, but it is not counted as his offering. The mishnah as printed here then closes by saying that one of thirteen months is a ram.",
+   "quote": "If a man offered it he must bring for it the libation of a ram, but it is not counted as his offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fix-one-measure-and-say-the-rest-is-free": [
+  {
+   "find": "strict-on-place-loose-on-fuel",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 4:2-3",
+   "account": "Burning outside the pit, in two pits, or two cows in one pit makes it invalid, and so does sprinkling not in the direction of the entrance of the Holy of Holies. But if it was burned without wood, with any wood, or with straw or stubble, it is valid, and so too if it was flayed and cut up.",
+   "quote": "If he burned it without wood, or with any kind of wood, and even if only with straw or stubble, it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hollow-built-under-what-cannot-be-checked": [
+  {
+   "find": "hollow-under-the-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:2",
+   "account": "Courtyards in Jerusalem were built over rock with a hollow beneath, which served as a protection against a grave in the depths. In them the children who would fetch the water were born and raised.",
+   "quote": "Courtyards were built in Jerusalem over rock, and beneath them there was a hollow which served as a protection against a grave in the depths.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "hollow-under-the-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:3",
+   "account": "The children arrived at the Temple Mount and got down. Beneath the Mount and the courts too there was a hollow, a protection against a grave in the depths. At the entrance of the courtyard stood the jar of ashes.",
+   "quote": "Beneath the Temple Mount and the courts was a hollow which served as a protection against a grave in the depths.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "hollow-under-the-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:6",
+   "account": "A ramp was made from the Temple Mount to the Mount of Olives, arches above arches, each arch set directly above the foundation of the arch below. The priest, the cow and all who helped went out along it.",
+   "quote": "being constructed of arches above arches, each arch placed directly above each foundation [of the arch below] as a protection against a grave in the depths",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pipe-that-cannot-catch-it": [
+  {
+   "find": "channel-that-cannot-catch-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 6:4",
+   "account": "If he uses his hand, his foot or vegetable leaves to lead water into a jar, the water is invalid; with leaves of reeds or nuts it is valid. The general rule turns on whether the thing passed over is susceptible to uncleanness.",
+   "quote": "[water passing over] that which is susceptible to uncleanness is invalid, but [water passing over] that which is not susceptible to uncleanness is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-for-the-harm-and-not-for-the-cure": [
+  {
+   "find": "joined-for-harm-not-for-cure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:9",
+   "account": "A list of loosely joined things, among them the baskets of a pack-saddle, a key chain and the loose stitches of washermen. They are regarded as connected in respect of uncleanness but not in that of sprinkling.",
+   "quote": "are regarded as connected in respect of uncleanness but not in that of sprinkling.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joined-for-harm-not-for-cure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:10",
+   "account": "The lid of a kettle hangs on a chain. Bet Shammai treat it as joined for uncleanness and not for sprinkling. Bet Hillel give the link a direction: sprinkling the kettle counts for the lid, sprinkling the lid does not count for the kettle.",
+   "quote": "if he sprinkled on the kettle, it is the same as if the lid also was sprinkled upon; but if he sprinkled on the lid only it is not the same as if the kettle also was sprinkled upon.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-pass-clears-what-the-first-left": [
+  {
+   "find": "residue-of-the-wash",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:2",
+   "account": "A vessel immersed in water that is not fit for the mixing must be dried; one immersed in fit water need not be. If he means to collect in it water already mixed with ashes, he must dry it in either case.",
+   "quote": "But if [he intended] to collect in it water that was already mixed with the ashes, he must dry it in either case.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "still-valid-but-used-before-it-can-spoil": [
+  {
+   "find": "valid-older-but-not-waited-for",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 1:1",
+   "account": "Rabbi Eliezer allows a cow of up to two years, the sages three or four, Rabbi Meir even five. But they did not keep it waiting so long, since it might grow some black hairs in the meantime and become invalid.",
+   "quote": "But they did not wait with it so long since it might in the meantime grow some black hairs and [thus] become invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "valid-older-but-not-waited-for",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 1:2",
+   "account": "Rabbi Yose the Galilean limits bulls to two years on the strength of a verse; the sages allow three. Rabbi Meir says those of four or five are valid too, but old animals are not brought, out of respect.",
+   "quote": "even those that are four or five years old are valid, but old animals are not brought out of respect.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-dirty-so-that-the-wash-counts": [
+  {
+   "find": "make-it-dirty-then-wash",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:4",
+   "account": "A reed pipe is cut to be a container for the hatat. Rabbi Eliezer says it must be immersed immediately. Rabbi Joshua says one defiles it and then immerses it. No reason is given, and no ruling between them.",
+   "quote": "it must be immersed immediately. Rabbi Joshua ruled: he defiles it and then immerses it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fresh-load-for-each-counted-stroke": [
+  {
+   "find": "one-dip-for-each-stroke",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:9",
+   "account": "The priest slaughters with his right hand and receives the blood with his left; Rabbi Judah says he receives it with the right and then puts it in the left. He dips his finger and sprinkles seven times towards the Holy of Holies, with a new dip for each. Then he wipes his hand on the cow, comes down and lights the fire.",
+   "quote": "Seven times he dipped his finger in the blood and sprinkled it towards the Holy of Holies, dipping once again for each sprinkling.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-dip-for-each-stroke",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 4:2",
+   "account": "If he made the seventh sprinkling out of the sixth and then sprinkled a seventh again, it is invalid. If he sprinkled an eighth out of the seventh and then an eighth again, it is valid.",
+   "quote": "If he made the seventh sprinkling out of the sixth and then sprinkled again a seventh time, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-open-item-for-each-pair-of-hands": [
+  {
+   "find": "no-other-work-in-between",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:1",
+   "account": "Five men who fill five jars may change their minds between five mixtures and one, and all the water stays valid. One man who filled five jars for five mixtures and then made one of them all has only the last valid; if he planned one and then made five, only the first mixed. If he tells another man to mix them for himself, only the first is valid; if he says 'for me', all are.",
+   "quote": "If one man filled five jars intending to prepare five [separate] mixtures, [even though] he changed his mind to prepare one mixture from all of them, only the last is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-other-work-in-between",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:2",
+   "account": "He fills with one hand and works with the other, or fills for himself and another man, or fills two jars at the same time: the water of both is invalid. It makes no difference for whom the work is done.",
+   "quote": "for work causes invalidity whether one acts for oneself or for another person.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "side-act-is-asked-which-step-it-serves": [
+  {
+   "find": "side-act-serves-this-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:8",
+   "account": "He puts the jar away safely, or turns it over to dry. If this is to draw more water, the water already drawn is valid; if to carry the ashes in it, invalid. Clearing potsherds from a trough is valid if it makes room for more water, and invalid if it keeps them from hindering him when he pours it out.",
+   "quote": "If in order that it may hold more water, the water is valid; But if he intended that they should not hinder him when he pours out the water, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ordinary-load-tied-up-before-the-guarded-one": [
+  {
+   "find": "own-first-then-the-charge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:5",
+   "account": "One who draws water for himself and for the hatat draws his own first, fastens the bucket to the pole, and then draws for the hatat. In the other order it is invalid. He must put his own behind him and the hatat water before him.",
+   "quote": "He must put his own behind him and that for the hatat before him, and if he put that for the hatat behind him it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-halves-within-one-day": [
+  {
+   "find": "begin-and-end-in-the-same-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:11",
+   "account": "Dipping and sprinkling by day is valid; dipping by day and sprinkling at night, or dipping at night and sprinkling the next day, is not. The man may immerse at night and sprinkle the next day, since sprinkling waits for sunrise. If any of these was done as early as the rise of dawn, it is valid.",
+   "quote": "If he dipped it during the day and sprinkled at night, or dipped at night and sprinkled on the following day, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "roles-listed-per-kind-of-person": [
+  {
+   "find": "each-role-its-own-barred-list",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:4",
+   "account": "All may prepare the mixture except a deaf-mute, an imbecile and a minor. Rabbi Judah allows a minor but disqualifies a woman and a hermaphrodite.",
+   "quote": "All are eligible to prepare the mixture, except a deaf mute, an imbecile and a minor.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-role-its-own-barred-list",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:10",
+   "account": "All may sprinkle except a tumtum, a hermaphrodite, a woman and a child without understanding. So the anonymous rule bars a woman from the sprinkling, though it did not bar her from the mixing.",
+   "quote": "All are eligible to sprinkle, except a tumtum, a hermaphrodite, a woman, and a child that is without understanding.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keep-it-alive-without-using-it": [
+  {
+   "find": "handled-for-its-own-sake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 2:3",
+   "account": "If someone rode on the cow, leaned on it, crossed a river by its help or put his cloak on it, it is invalid. If he tied it by its rope, made it a sandal so it would not slip, or spread a cloak on it because of flies, it is valid. A general rule is drawn from the pairs.",
+   "quote": "wherever anything is done for its own sake, it remains valid; but if for the sake of another, it becomes invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "right-result-that-nobody-did": [
+  {
+   "find": "put-in-not-fallen-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 6:1",
+   "account": "A man is about to mix. If the ashes fall on his hand or the side of the trough and then into the trough, or fall from the tube into the trough, the mixture is invalid.",
+   "quote": "the ashes fell upon his hand or upon the side of the trough and then fell into the trough, the mixture is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "never-exposed-rather-than-cleaned": [
+  {
+   "find": "children-raised-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:2",
+   "account": "Pregnant women are brought to courtyards over hollow rock, give birth there and raise the children there. Oxen with doors on their backs carry the children, stone cups in hand, to the Shiloah spring, where they get down, fill the cups and go up again. Rabbi Yose says each child let his cup down and filled it from his place.",
+   "quote": "And they used to bring there pregnant women, and there they gave birth to their children and there they raised them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "split-among-three-keepers-the-same-day": [
+  {
+   "find": "product-in-three-places",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:11",
+   "account": "The burnt remains are beaten with sticks and sifted. A black coal is crushed only if there are some ashes on it; a bone is crushed in either case. One part is put on the hel, one on the Mount of Olives, and one is divided among the priestly watches.",
+   "quote": "one part was deposited on the hel, one on the Mount of Olives, and one was divided among the priestly watches.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hold-the-water-not-the-hand": [
+  {
+   "find": "helper-may-hold-the-water-not-the-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:10",
+   "account": "A woman may assist a man while he sprinkles, and hold the water for him while he dips and sprinkles. If she held his hand, even only at the time of sprinkling, it is invalid.",
+   "quote": "If she held his hand, even if only at the time of sprinkling, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whose-work-stood-open-while-they-helped": [
+  {
+   "find": "whose-work-came-between",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:3",
+   "account": "One who mixes with one hand and works with the other spoils it if he mixed for himself, not if he mixed for another man. If he mixes for both, his own is invalid and the other man's valid; for two other men at once, both are valid.",
+   "quote": "If he prepared a mixture both for himself and for another man, his is invalid and that of the other man is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "whose-work-came-between",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:4",
+   "account": "Four exchanges are run through. 'You mix for me and I will mix for you': the first is valid. 'You fill and I will fill': the latter. 'You mix and I will draw': both are valid. 'You fill and I will mix': both are invalid.",
+   "quote": "[If he said,] \"Fill the water for me and I will prepare the mixture for you’, both mixtures are invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-hand-to-the-neighbour-is-it-the-same-job": [
+  {
+   "find": "help-within-one-job",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:11",
+   "account": "One helps the other to raise the water, or pulls out a thorn for him. For one mixture it is valid, for two it is invalid. Rabbi Yose says that even for two it is valid if they had made a mutual agreement.",
+   "quote": "even if there are to be two mixtures it is valid if they had made a mutual agreement between them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lost-only-if-both-fail-at-once": [
+  {
+   "find": "two-guards-only-both-at-once",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:1",
+   "account": "Two men guard a trough. If one becomes unclean the water stays valid, since it is in the domain of the other; if the first then becomes clean and the other unclean, it is still valid. The same holds when one and then the other does some work. If both become unclean simultaneously, or both do work at the same time, the water becomes invalid.",
+   "quote": "If the first became clean and the other became unclean the water is still valid since it is in the domain of the first. If both became unclean simultaneously the water becomes invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "carrier-joins-his-two-loads": [
+  {
+   "find": "the-carrier-joins-the-two-loads",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 10:6",
+   "account": "If a hatat flask touches a vessel of terumah, the flask becomes unclean and the terumah stays clean. If he holds one in each hand, both become unclean. If both are wrapped in separate papers both are clean; if only the hatat vessel is wrapped, both are unclean; if only the terumah is wrapped, both are clean, though Rabbi Joshua says that the hatat waters become unclean.",
+   "quote": "If he held the two vessels one in each of his two hands, both become unclean. If they were both wrapped in separate papers, they remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "extended-tool-but-the-tool-itself-acts": [
+  {
+   "find": "lengthen-the-tool-act-by-the-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:1",
+   "account": "Hyssop that is too short is lengthened with a thread and a spindle-reed, dipped and brought up; then he grasps the hyssop itself and sprinkles. Rabbi Judah and Rabbi Shimon say that the dipping too must be done with the hyssop itself.",
+   "quote": "Hyssop that is too short may be lengthened with a thread and a spindle-reed. He then dips it and brings it up again. He grasps the hyssop itself and sprinkles with it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-stroke-for-a-hundred-who-need-not-know": [
+  {
+   "find": "one-stroke-for-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:2",
+   "account": "One may sprinkle on a person with his knowledge or without it. One may sprinkle on a person and vessels together, even if there are a hundred of them.",
+   "quote": "It is permitted to sprinkle upon a person with his knowledge or without his knowledge.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "added-guard-gives-way-first": [
+  {
+   "find": "lesser-law-lighter-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:4-5",
+   "account": "Those who need immersion by the Torah are forbidden the sanctuary, and one who enters it, before or after immersing, incurs guilt. Those who need it by the words of the scribes are set out in the same way, with lighter effects on what they touch. If one of these entered the sanctuary, he incurs no guilt.",
+   "quote": "And if he entered the sanctuary, whether before or after his immersion, he incurs no guilt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "official-window-shields-private-one-does-not": [
+  {
+   "find": "public-window-exempts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:4",
+   "account": "A man was sprinkled from a window in a public domain and entered the sanctuary, and then the water was found to be invalid: he is exempt. If it was done from a private window, he is liable. A high priest is exempt in both cases, for he is never liable for entering the sanctuary.",
+   "quote": "But if the sprinkling was done from a private window and [a man who was thus sprinkled upon] entered the sanctuary, and the water was found to be invalid, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "giving-it-to-the-unfit-does-not-free-you": [
+  {
+   "find": "hand-over-only-to-the-fit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:10",
+   "account": "If one gives over his water to someone unclean, it is invalid; to a clean one, it is valid. Rabbi Eliezer says it is valid even with an unclean man, provided the owner did no other work in the meantime.",
+   "quote": "even if it was entrusted to an unclean man it is valid, provided the owner did no other work in the meantime.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "some-of-every-earlier-batch-goes-into-use": [
+  {
+   "find": "new-batch-prepared-with-the-old",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:5",
+   "account": "If the residue of the ashes of the seven cows was not found, they sprinkled with those of six, five, four, three, two or one. Rabbi Meir says Moses prepared the first, Ezra the second, and five came from the time of Ezra. The sages say seven came from the time of Ezra, and the makers are named: two each by Shimon the Just and Yohanan the high priest, one each by three others.",
+   "quote": "If they did not find the residue of the ashes of the seven [red cows] they performed the sprinkling with those of six, of five, of four, of three, of two or of one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rank-lost-by-a-stop-on-the-way": [
+  {
+   "find": "source-loses-rank-on-the-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 6:5",
+   "account": "A spring diverted into a wine vat or pools is invalid for zavim and metzoraim, and for the hatat, because it was not drawn into a vessel.",
+   "quote": "One who diverts a spring into a wine vat or into pools, the water is invalid for zavim and metzoraim.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "purpose-at-intake-sets-exposure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:8",
+   "account": "Hyssop gathered for firewood that got wet may be dried and is fit. Hyssop gathered for food that got wet is invalid even when dried. If it was gathered for the hatat, Rabbi Meir treats it like food, and Rabbi Judah, Rabbi Yose and Rabbi Shimon like firewood.",
+   "quote": "If it was gathered for food, and liquid fell upon it, even though it was dried, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "should-not-but-stands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 1:4",
+   "account": "Several kinds of offering are valid from the thirtieth day onwards. If they were offered on the eighth day, they are valid. A second group is valid from the eighth day from the start.",
+   "quote": "are valid from the thirtieth day onwards, and also on the thirtieth day. If they were offered on the eighth day they are valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "should-not-but-stands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:7",
+   "account": "Hyssop of unclean terumah is invalid for sprinkling. Hyssop of clean terumah should not be used, but if one had used it the sprinkling is valid.",
+   "quote": "That of clean terumah should not be used for sprinkling, but if one had used it for sprinkling it is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "should-not-but-stands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:9",
+   "account": "Three stalks growing as one should be cut apart and then bound together. If only one of the two steps was done, or neither, the hyssop is still valid. Rabbi Yose adds that a hyssop begins with three stalks and three buds, but its remnants need only two and its stumps may be of the smallest size.",
+   "quote": "or if they were neither cut apart nor bound together, they are nevertheless valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "high-bar-to-start-low-bar-to-continue": [
+  {
+   "find": "full-measure-to-begin-less-to-go-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:9",
+   "account": "Rabbi Yose says the mitzvah of the hyssop is three stalks with three buds on them. Its remnants need only have two, and its stumps may be of the smallest size.",
+   "quote": "the mitzvah of the hyssop is that it should have three stalks, and on them three buds, but its remnants need only have two, while its stumps may be of the smallest size.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That remnants are what is left after use is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "asks-three-times-before-he-does-it": [
+  {
+   "find": "asked-three-times-answered-three-times",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:10-11",
+   "account": "The cow bursts and the priest stands outside its pit with the cedar wood, the hyssop and the scarlet wool. He asks of each whether this is it, three times, and they answer yes three times to each question. After that he wraps them together with the rest of the strip of wool and casts them into the fire.",
+   "quote": "Three times he repeated each question and they answered him \"Yes, yes\" three times to each question.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-for-this-one-only": [
+  {
+   "find": "clearance-not-carried-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:4",
+   "account": "One may not bring a sin-offering by virtue of the purifications made for another, nor one child by virtue of the preparations for another. Rabbi Yose the Galilean says the children also had to sprinkle on each other; Rabbi Akiva says they did not need to.",
+   "quote": "One may not bring a sin-offering by virtue of [the purifications made for] another sin-offering, nor one child by virtue of [the preparations made for] another.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "faults-clustered-or-scattered": [
+  {
+   "find": "faults-clustered-or-scattered",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 2:5",
+   "account": "Two black or white hairs in one follicle make the cow invalid; Rabbi Judah says also within one kos, or in two that adjoin. Rabbi Akiva allows four or five dispersed hairs to be plucked out, Rabbi Eliezer even fifty. Rabbi Joshua ben Batera says even one on the head and one on the tail make it invalid. No ruling is given among them.",
+   "quote": "even if there were four or five but they were dispersed, they may be plucked out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-name-spoils-the-act": [
+  {
+   "find": "wrong-name-spoils-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 4:1",
+   "account": "If the cow was slaughtered, or its blood received or sprinkled, not for its own name, or for its own name and another in either order, it is invalid. Rabbi Eliezer rules it valid. The mishnah goes on to unwashed hands, one who is not the high priest, and missing garments, with a dissent on the first two.",
+   "quote": "or if this was done for its own name and for some other name, or for some other name and for its name, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wrong-name-spoils-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 4:3",
+   "account": "If he slaughtered it with the intention of eating its flesh or drinking its blood, it is valid. Rabbi Eliezer states the general form: no intention can invalidate the red cow.",
+   "quote": "Rabbi Eliezer rules: no intention can invalidate the red cow.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pardon-where-no-other-way": [
+  {
+   "find": "pardon-where-no-other-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 6:1",
+   "account": "After taking ashes from the tube he covers the tube or shuts a door: the ashes stay valid but the water becomes invalid. Setting the tube upright on the ground also spoils the water. Holding it in his hand does not, since it is impossible otherwise.",
+   "quote": "If in his hand, the water is valid, since it is impossible [otherwise]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "pardon-where-no-other-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:5",
+   "account": "One who carries his own water and the hatat water must put his own behind him and the hatat water before him; the other way round it is invalid. If both are for the hatat, one may go before and one behind, since it is impossible to do otherwise.",
+   "quote": "he may put one before him and one behind him and both are valid, since it is impossible to do otherwise.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "did-he-stop-was-it-work": [
+  {
+   "find": "did-he-stop-was-it-work",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:9",
+   "account": "A man carries his water and rules in a matter of law, shows others the way, kills a snake or picks up food to store it: the water is invalid. If the food was to eat, or the snake was hindering him, it stays valid. Rabbi Judah gives the rule: work spoils it whether he stopped or not; what is not work spoils it only if he stopped.",
+   "quote": "If it was not in the nature of work: If he stopped, it is invalid; But if he did not stop it remains valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "breaking-is-not-work-storing-is": [
+  {
+   "find": "breaking-is-not-work-storing-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 7:12",
+   "account": "One breaks down a fence even with the intention of putting it up again, and the water stays valid; if he puts a fence up, it becomes invalid. Eating figs while intending to store some is harmless, storing them is not. If he throws the figs left in his hand under the tree so they will not be wasted, the water is invalid.",
+   "quote": "One who broke down a fence [even] with the intention of putting it up again, the water remains valid; But if he put a fence up, the water becomes invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "when-does-a-plan-to-misuse-count": [
+  {
+   "find": "when-does-a-plan-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:4",
+   "account": "One intends to drink hatat water. Rabbi Eliezer says it becomes invalid, Rabbi Joshua only when he tips the flask. Rabbi Yose says this was about water not yet prepared; for prepared water Rabbi Eliezer says when he tips it and Rabbi Joshua when he drinks. If it was poured straight into his throat, it stays valid.",
+   "quote": "But in the case of water that had been prepared: Rabbi Eliezer says: it becomes invalid [only] when one tips the flask; And Rabbi Joshua says: [only] when one drinks.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "could-catch-it-counts-as-caught": [
+  {
+   "find": "could-catch-it-counts-as-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 10:1",
+   "account": "Any object that can take midras uncleanness is deemed, for the hatat waters, to have madaf uncleanness, whether it is otherwise unclean or clean; the same goes for a person. For objects that can take corpse uncleanness, Rabbi Eliezer says no, Rabbi Joshua says yes, and the sages say only what was in fact unclean.",
+   "quote": "Any object that is susceptible to midras uncleanness is for the purpose of the hatat waters deemed to have madaf uncleanness, whether it was otherwise unclean or clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-kinds-of-contact-count": [
+  {
+   "find": "hand-counts-foot-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 10:2",
+   "account": "One clean for the hatat who touches food or liquids with his hand becomes unclean, but with his foot he stays clean. If he moves them with his hand without touching, Rabbi Joshua says unclean and the sages say clean.",
+   "quote": "touched food or liquids with his hand, he becomes unclean, but if he did it with his foot he remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "hand-counts-foot-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 10:4",
+   "account": "The same person touches an oven. With his hand he becomes unclean, with his foot he remains clean.",
+   "quote": "With his hand becomes unclean, With his foot he remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "over-it-beside-it-on-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 10:3",
+   "account": "A jar of hatat waters that touches a dead sheretz stays clean. If it is put on top of one, Rabbi Eliezer says clean and the sages unclean. The same split follows for foods, liquids and Scriptures, with Rabbi Yose as the lenient voice.",
+   "quote": "A jar of hatat waters that touched a [dead] sheretz, remains clean. If the jar was put on it: Rabbi Eliezer rules that it remains clean, And the sages rule that it becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "aim-and-where-it-landed": [
+  {
+   "find": "aim-and-where-it-landed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:2",
+   "account": "One who means to sprinkle in front and sprinkles behind, or the reverse, has done nothing. If he means to sprinkle in front and it goes to the sides in front of him, it is valid.",
+   "quote": "If he intended to sprinkle in front of him and he sprinkled to the sides in front of him, his sprinkling is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "aim-and-where-it-landed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:3",
+   "account": "If he aimed at something susceptible and hit something that is not, he should not sprinkle again with the water left on the hyssop. If he aimed at what is not susceptible and hit what is, he can. The same holds for aiming at a man and hitting a beast, and the reverse.",
+   "quote": "[if he intended to sprinkle] upon a beast and he sprinkled upon a man, even though there was still some water on the hyssop, he can sprinkle with it again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-size-clears-one-count-only": [
+  {
+   "find": "small-size-clears-one-count-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:3",
+   "account": "Pressed figs of terumah fall into hatat waters and are taken out and eaten. At the size of an egg the water becomes unclean and the eater is liable for death. Below that size the water stays clean, but the eater is still liable. Rabbi Yose says that if the figs were clean, the water stays clean.",
+   "quote": "If their size is less than the size of an egg, the water remains clean but he who eats them is liable for death.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "small-size-clears-one-count-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:6",
+   "account": "One sprinkles with unclean hyssop. If it was the amount of an egg, both the water and the sprinkling are invalid. If less, the water remains valid but the sprinkling is invalid. The hyssop also defiles other hyssop, and that one another, even if they are a hundred.",
+   "quote": "If it was less than the amount of an egg, the water remains valid but the sprinkling is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-from-a-whole-vessel": [
+  {
+   "find": "was-it-ever-a-vessel",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:5",
+   "account": "The mixture may be made in vessels of any material, dung, stone or earth, and even in a boat. It may not be made in the walls of vessels, the sides of a large jug, the stopper of a jar or cupped hands, because one fills, mixes and sprinkles only with a vessel. Only on a vessel does a tight cover protect.",
+   "quote": "for one does not fill up, or mix in, or sprinkle the hatat with anything but a vessel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trusted-eyes-at-the-making": [
+  {
+   "find": "wait-by-the-furnace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:1",
+   "account": "One who brings the earthen vessel for the hatat must immerse and spend the night by the furnace. Rabbi Judah says he may bring it from the house too, for all are trustworthy in regard to the hatat. For terumah one may open the furnace and take one out; Rabbi Shimon says from the second row, Rabbi Yose from the third.",
+   "quote": "he may also bring it from the house and it is valid, for all are deemed trustworthy in regard to the hatat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-the-larger-part-tie-set-first": [
+  {
+   "find": "how-a-blend-is-ranked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:10",
+   "account": "The waters of the Jordan and the Yarmuk are unfit because they are mixed waters: a fit kind and an unfit kind together. If two fit kinds are mixed, both remain fit; Rabbi Judah says they are unfit.",
+   "quote": "And the following are mixed waters: a fit kind and an unfit kind that were mixed together.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-a-blend-is-ranked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:7",
+   "account": "Valid ashes are mixed up with wood ashes. In regard to uncleanness the majority is followed, but the mixture may not be prepared with it. Rabbi Eliezer allows it to be prepared with all of them.",
+   "quote": "we follow the majority with regard to uncleanness, but [the mixture] may not be prepared with it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "plain-name-means-the-plain-one": [
+  {
+   "find": "only-the-plain-name",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:7",
+   "account": "Any hyssop with an accompanying name is invalid, and 'this' hyssop is valid. Lavender, blue, Roman and wild hyssop are named as invalid.",
+   "quote": "Any hyssop that has an accompanying name is invalid. \"This\" hyssop is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-at-the-root": [
+  {
+   "find": "judge-by-root-or-by-tip",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 2:5",
+   "account": "Two hairs have black roots and red tips, or the reverse. Rabbi Meir says everything goes according to what is visible; the sages say, by the root.",
+   "quote": "everything goes according to what is visible, the words of Rabbi Meir. But the sages say: by the root.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-by-root-or-by-tip",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 2:2",
+   "account": "Black horns or hoofs are chopped off. If the cow had an extra digit and it was cut off, Rabbi Judah says it is invalid. Rabbi Shimon makes it depend on the place: it is invalid wherever no red hair grows where the part was removed.",
+   "quote": "wherever, if removed, no red hair grows in its place is it invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-look-alike-beside-it": [
+  {
+   "find": "no-second-one-in-sight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:7",
+   "account": "If the cow refuses to go out, they may not take a black one with it, lest people say a black cow was slaughtered, nor another red one, lest people say that two were. Rabbi Yose says this was not the reason; the verse says 'he shall bring her out', which means by herself.",
+   "quote": "nor another red [cow] lest people say, \"They slaughtered two.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-over-its-longest-cycle": [
+  {
+   "find": "fails-once-in-seven-years",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:9",
+   "account": "Salty or lukewarm water is spoiled and unfit. Waters that disappoint are unfit too: those that disappoint even once in a seven-year cycle. Those that do so only in times of war or years of drought are fit; Rabbi Judah says they are unfit.",
+   "quote": "those that disappoint even once in a seven year cycle. Those that disappoint only in times of war or in years of drought are fit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "can-his-reading-write-back": [
+  {
+   "find": "judge-the-visitor-by-how-it-drinks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:3",
+   "account": "A beast that drank from it makes it invalid. All birds do, except the dove, since it only sucks up the water; no creeping things do, except the weasel, since it laps. Rabban Gamaliel adds the snake because it vomits, and Rabbi Eliezer the mouse.",
+   "quote": "All birds cause invalidity, except the dove since it only sucks up the water.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "left-so-and-found-so": [
+  {
+   "find": "found-not-as-it-was-left",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:1",
+   "account": "A flask left uncovered and found covered is invalid. One left covered and found uncovered is invalid if a weasel could have drunk from it, or in Rabban Gamaliel's view a snake, or if dew could have fallen into it in the night.",
+   "quote": "A flask that one has left uncovered and on returning found it to be covered, is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cure-that-came-by-the-wrong-path": [
+  {
+   "find": "by-which-path-did-it-land",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:2",
+   "account": "It is doubtful whether the water came from the thread, the reed or the buds: invalid. It is doubtful whether both vessels were sprinkled or one dripped on the other: invalid. So too a needle on a piece of earthenware, when the drops may have come from the earthenware.",
+   "quote": "If he sprinkled upon two vessels and it is doubtful whether he sprinkled on both or whether some water from the one dripped on to the other, it is invalid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "measured-with-an-ideal-tool": [
+  {
+   "find": "measure-as-if-nothing-soaked-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:5",
+   "account": "The water needed is enough to dip the tops of the buds and to sprinkle. Rabbi Judah rules that they are regarded as though they were on a hyssop of brass. The same mishnah lets a clean person hold an unclean axe in the corner of his garment and sprinkle it, and he stays clean even with enough water on it for a sprinkling.",
+   "quote": "Sufficient for the tops of the buds to be dipped and for the sprinkling to be performed. Rabbi Judah ruled: they are regarded as though they were on a hyssop of brass.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That brass stands for a tool that soaks up nothing is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "sort-the-exposed-by-depth": [
+  {
+   "find": "outer-row-takes-the-exposure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:1",
+   "account": "One who brings a vessel for the hatat must immerse and spend the night by the furnace; Rabbi Judah says he may also bring it from the house. For terumah it is enough to open the furnace and take a vessel out. That view names no row. Rabbi Shimon says from the second row, Rabbi Yose from the third.",
+   "quote": "In the case of terumah one may open the furnace and take out [the vessel]. Rabbi Shimon says: from the second row. Rabbi Yose says: from the third row.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the outer rows are passed over because someone may have touched them is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "ban-reaches-only-the-place-it-names",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 2:3",
+   "account": "A cow that was the hire of a harlot or the price of a dog is invalid. Rabbi Eliezer says it is valid, since the verse forbids bringing such a thing into the house of the Lord, and this one was not brought into the house.",
+   "quote": "and this was not brought into the house.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lay-the-positions-on-a-grid": [
+  {
+   "find": "one-word-three-reaches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:8",
+   "account": "Rabbi Meir says all seas are like a ritual bath, from the verse on the gathering of the waters. Rabbi Judah says only the Great Sea, and that the plural is there because it holds many kinds of seas. Rabbi Yose says all seas purify when running, but are unfit for three higher uses.",
+   "quote": "only the Great Sea is equivalent to a ritual bath, for it says \"seas\" only because there are in it many kinds of seas.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-verdict-two-reasons-kept": [
+  {
+   "find": "same-ruling-other-reason",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:7",
+   "account": "If the cow refuses to go out, neither a black cow nor another red one may be taken out with it, because of what people would say. Rabbi Yose says it was not for this reason, but because the verse says 'and he shall bring her out', by herself.",
+   "quote": "Rabbi Yose says: it was not for this reason but because it is said \"And he shall bring her out\" by herself.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-it-once-at-exactly-your-standard": [
+  {
+   "find": "made-unclean-to-settle-the-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:7-8",
+   "account": "The elders go ahead on foot to the Mount of Olives, where there is a place of immersion. The priest who will burn the cow is deliberately made unclean on account of the Sadducees, so that they cannot say it can be done only by those on whom the sun has set. They lay their hands on him and ask him to immerse once; he goes down, immerses, comes up and dries himself.",
+   "quote": "was (deliberately) made unclean on account of the Sadducees so that they should not be able to say, \"It can be done only by those on whom the sun has set.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "extra-precaution-hands-the-critic-a-point": [
+  {
+   "find": "device-that-hands-the-critic-an-opening",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 3:3",
+   "account": "A male sheep has a rope tied between its horns with a bushy stick at the other end, which is thrown into the jar of ashes. The sheep is struck so that it starts backwards, and a child takes the ashes and puts enough to be seen upon the water. Rabbi Yose says not to give the Sadducees an opportunity to rule; the child himself took the ashes and mixed them.",
+   "quote": "do not give the Sadducees an opportunity to rule! Rather, [a child] himself took it and mixed it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "used-by-touch-or-used-by-use": [
+  {
+   "find": "once-touched-spent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 6:2",
+   "account": "Ashes float on the water, or are found at the bottom after it is emptied. Rabbi Meir and Rabbi Shimon let them be taken, and dried if need be, for another preparation. The sages say no other mixture may be prepared with ashes that have touched water.",
+   "quote": "with any ashes that have touched water no other mixture may be prepared from them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "old-stock-hidden-where-the-mixing-does-not-reach": [
+  {
+   "find": "hidden-old-stock",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 6:3",
+   "account": "If a bucket was in the trough at the mixing, even with the narrowest neck, its water is prepared. If a sponge was in the trough, the water in it is invalid; he should empty out the water until he gets to the sponge. If he touches the sponge, however much water washes over it, the water becomes invalid.",
+   "quote": "What should he do? He should empty out the water until he gets to the sponge.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "extra-step-for-what-leaves-no-visible-trace": [
+  {
+   "find": "clean-up-by-kind-of-trace",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:1",
+   "account": "If plain water falls in, Rabbi Eliezer would sprinkle twice and the sages say it is invalid. If dew falls in, he would put it in the sun so that the dew rises; the sages again say invalid. After a liquid or fruit juice the contents are poured away and the flask dried; after ink, gum, sulphate of copper or anything that leaves a mark, poured away without drying.",
+   "quote": "or anything that leaves a mark, fell into it, the contents must be poured away but it is not necessary to dry the flask.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "washed-and-waiting-for-the-evening": [
+  {
+   "find": "washed-but-the-sun-not-set",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:4",
+   "account": "After immersion he still defiles holy things and invalidates terumah, says Rabbi Meir; the sages say he invalidates both. He is permitted unconsecrated food and second tithe. If he enters the sanctuary, before or after his immersion, he incurs guilt.",
+   "quote": "After immersion [but before the sun sets] he defiles holy things and invalidates terumah, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The sunset stands only in the translator's brackets here; Tahorot 1:1 has one who must wait until sunset, and Parah 3:7 names those on whom the sun has set.",
+   "checked": "opened"
+  }
+ ],
+ "slightly-diluted-double-draw-off-or-void": [
+  {
+   "find": "diluted-give-it-twice-or-void-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:1",
+   "account": "The smallest amount of water falls into a flask. Rabbi Eliezer says the sprinkling must be done twice; the sages say the mixture is invalid. If dew dropped in, Rabbi Eliezer would put it in the sun so that the dew rises; the sages again say invalid. If fruit juice, or something that leaves a mark such as ink, fell in, all is poured away and no other view is given. After juice the flask must also be dried.",
+   "quote": "Rabbi Eliezer says: the sprinkling must be done twice; But the sages say that the mixture is invalid. If dew dropped into it: Rabbi Eliezer says: let it be put out in the sun and the dew will rise.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "those-before-the-failure-carry-it": [
+  {
+   "find": "those-before-the-failure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 4:4",
+   "account": "All who are occupied with the cow defile their clothing. If the invalidity occurred during the slaughter, it does not defile clothing. If it occurred during the sprinkling, it defiles those who were occupied with it before, and not those after; so, the text says, the stringency turns into a leniency.",
+   "quote": "but for those who were occupied with it after it had become invalid it does not defile their clothing unclean. Thus it follows that the stringency turns into a leniency.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-by-the-one-in-between": [
+  {
+   "find": "what-soiled-you-did-not-soil-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:2",
+   "account": "One who prepares the mixture should not wear his sandals, for liquid falling on a sandal would make it unclean and the sandal would defile him. If the liquid fell on his skin he remains clean. He could say to the sandal that what defiled it did not defile him, but it did.",
+   "quote": "That which defiled you did not defile me, but you did defile me.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-soiled-you-did-not-soil-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:3",
+   "account": "Those who burn the cow or the bulls and he who leads away the scapegoat defile garments, though the animals themselves do not. Here the garment says the line to the person.",
+   "quote": "The red cow and the bulls and the scapegoat do not themselves defile garments.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-soiled-you-did-not-soil-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:4",
+   "account": "One who eats the carrion of a clean bird makes garments unclean while it is still in his throat. The carrion itself does not make garments unclean. Again the garment says the line to the person.",
+   "quote": "while it is yet in his throat, causes garments to be unclean; But the carrion itself does not cause garments to be unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-soiled-you-did-not-soil-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:7",
+   "account": "Whatever makes terumah invalid makes a liquid unclean in the first grade. The liquid then conveys at one remove and makes unfit at one more, except in the case of a tevul yom. Here the food says the line to the liquid.",
+   "quote": "Whatever causes terumah to be invalid causes liquid to become unclean in the first grade so that it can convey uncleanness at one remove",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-soiled-you-did-not-soil-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:5-6",
+   "account": "A derived uncleanness does not defile vessels, but it defiles a liquid, and the liquid then defiles them. One earthenware vessel does not defile another, but it defiles a liquid, which defiles the second vessel.",
+   "quote": "An earthenware vessel does not defile another such vessel, but [it does defile] a liquid. And when the liquid becomes unclean it defile the vessel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "changed-from-within-or-from-outside": [
+  {
+   "find": "changed-by-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 8:11",
+   "account": "Water whose colour changed of itself remains fit. A channel from a distance is fit as long as it is watched so that no one cuts it off; Rabbi Judah says the presumption is that it is permitted. If clay or earth falls into a well, Rabbi Ishmael waits until it is clear and Rabbi Akiva does not.",
+   "quote": "A water channel that comes from a distance is fit, as long as it is watched so that no one cuts it off.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-not-weaken-even-after-a-hundred": [
+  {
+   "find": "even-if-they-are-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:6",
+   "account": "Unclean hyssop the size of an egg spoils both the water and the sprinkling; a smaller piece spoils only the sprinkling. It defiles other hyssop, and that other hyssop yet other, even if there are a hundred.",
+   "quote": "It also defiles other hyssop, and that other hyssop to other, even if they be a hundred.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "even-if-they-are-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:7",
+   "account": "If the hands of a man clean for the hatat become unclean, his whole body does too. He conveys it to his fellow, and his fellow to his fellow, even if they are a hundred.",
+   "quote": "his body also becomes unclean, and he conveys uncleanness to his fellow, and his fellow to his fellow, even if they be a hundred.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "even-if-they-are-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 12:8",
+   "account": "A hatat flask whose outside becomes unclean is unclean inside as well, and it conveys this to another flask, and that to another, even if they are a hundred.",
+   "quote": "A flask for hatat waters whose outer part has become unclean, its inner part also becomes unclean, and it conveys uncleanness to another flask",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "contact-counts-only-if-wanted": [
+  {
+   "find": "handled-for-its-own-sake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 2:4",
+   "account": "A bird that rests on the cow does no harm, but a male beast that mounts it makes it invalid. Rabbi Judah divides the second case: if the male was made to mount, it is invalid; if it did so of itself, the cow stays valid.",
+   "quote": "if the male was made to mount, it becomes invalid; but if it did so of itself, it remains valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-that-way-or-damaged-into-it": [
+  {
+   "find": "was-it-ever-a-vessel",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:7",
+   "account": "In a trough set in the stone one may not collect the water, prepare the mixture or sprinkle from it; it needs no tight cover and does not make a ritual bath invalid. If it was first a movable vessel and then was joined to the ground with lime, all five answers turn round. A hole stopped with a rag is then judged by place: water over a hole below is invalid, over a hole in the side valid, since it is wholly enclosed by the vessel.",
+   "quote": "If it was first a movable vessel and then was subsequently joined to the ground with lime, it is permissible to collect the water in it, to prepare the mixture in it and to sprinkle from it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rejected-stock-not-left-where-others-step-on-it": [
+  {
+   "find": "do-not-dump-it-where-others-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:5",
+   "account": "Hatat water that has become invalid may not be mixed into the mud, since it might become a snare for others. Rabbi Judah says it becomes neutralized. The two views run on for a cow that drank it: her flesh is unclean for twenty-four hours, or the water is neutralized in her bowels.",
+   "quote": "it may not be mixed into the mud since it might become a snare for others.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "void-for-use-and-still-harmful": [
+  {
+   "find": "void-for-use-still-does-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:8",
+   "account": "Hatat waters that have been invalidated still defile one who is clean for terumah, by his hands or body, though not one who is clean for the hatat. If the waters themselves became unclean, they defile that one too, but by his hands only.",
+   "quote": "Hatat waters that have been invalidated [still] defile one who is clean for terumah [by contact] with his hands or with his body.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "void-for-use-still-does-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:9",
+   "account": "Valid ashes were put on water that was unfit for the preparation. The result defiles one who is clean for terumah, by hands or body. It does nothing to one who is clean for the hatat.",
+   "quote": "But to one who is clean for the hatat it conveys uncleanness neither [by contact] with his hands nor with his body.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-is-fine-at-the-start-is-fine-at-the-end": [
+  {
+   "find": "residue-of-the-wash",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 5:3",
+   "account": "A pumpkin shell immersed in unfit water may be used for mixing as long as it has not been defiled, and not once it has been. Rabbi Joshua objects that the two ends must agree: what is allowed at the beginning should be allowed at the end, and what is not allowed at the end should not be at the beginning. In either case one may not collect in it water that already has ashes mixed in.",
+   "quote": "if one is allowed to mix in it the ashes and water at the beginning, one should also be allowed to do so at the end",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-by-what-it-gave-off": [
+  {
+   "find": "judge-the-visitor-by-how-it-drinks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 9:2",
+   "account": "Insects in the water spoil it if they burst or the colour changes. A beetle spoils it in any case, because it is like a tube. Rabbi Shimon and Rabbi Eliezer ben Jacob say a maggot or grain weevil does not, because they contain no moisture.",
+   "quote": "A beetle causes invalidity in any case, because it is like a tube.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "at-the-strictest-use-both-rules-weigh-the-same": [
+  {
+   "find": "lesser-law-lighter-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Parah 11:6",
+   "account": "For the hatat waters the difference falls away: both groups defile the waters, the ashes and the one who sprinkles. Rabbi Meir says of some related items that this is by contact and carrying, the sages by contact only.",
+   "quote": "All that require immersion in water, whether according to the words of the Torah or according to the words of the scribes, defile hatat waters, hatat ashes, and the one who sprinkled the hatat waters",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Parah.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

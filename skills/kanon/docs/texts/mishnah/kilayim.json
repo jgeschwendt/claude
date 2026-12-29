@@ -1,0 +1,966 @@
+{
+ "pluck-it-when-i-reach-it": [
+  {
+   "find": "pluck-it-when-i-reach-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:6",
+   "account": "A stray vegetable in a vineyard is forbidden if the owner lets it stay. If he sees it and says 'when I reach it I will pluck it', all is well. If he says 'when I come back', it becomes forbidden once it has grown by one part in two hundred.",
+   "quote": "When I reach it I will pluck it",
+   "source": "https://www.sefaria.org/Mishnah_Kilayim.5.6",
+   "checked": "opened"
+  },
+  {
+   "find": "grace-until-it-has-grown",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:8",
+   "account": "One carries a perforated flowerpot through a vineyard. If what is sown in it grows by a two-hundredth part, it is forbidden.",
+   "quote": "if [that which is sown in it] grows a two-hundredth part, it is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-quotes-the-coming-excuse": [
+  {
+   "find": "no-just-for-a-moment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:2",
+   "account": "Mattresses and pillows are outside the ban as long as his flesh does not touch them. But there is no temporary wearing of kilayim, nor on top of ten garments, even to evade taxes.",
+   "quote": "Neither may one wear kilayim even on top of ten [garments], even for the purpose of evading taxes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-just-for-a-moment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:4",
+   "account": "Shrouds and a donkey's packsaddle are not subject to the law. But one may not put such a packsaddle on one's shoulder, even to carry dung out on it.",
+   "quote": "One may not [however] place a packsaddle [made of kilayim] on one’s shoulder even for the purpose of carrying dung out on it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-length-in-several-units": [
+  {
+   "find": "the-two-views-are-nearly-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:6",
+   "account": "For long rows of different species Bet Shammai ask three furrows of newly broken land. Bet Hillel ask the width of a Sharon yoke. The text adds that they are close.",
+   "quote": "And the words of these are close to the words of these.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "thing-of-two-kinds-assigned-to-one-place": [
+  {
+   "find": "mixed-origin-classed-by-one-parent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:4",
+   "account": "Rabbi Judah says that all mules born from horses are permitted together though the father is a donkey, and all born from donkeys though the father is a horse. Those of a horse with those of a donkey are prohibited.",
+   "quote": "But [mules] born from a horse with [mules] born from donkeys are prohibited one with another.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "word-defined-right-by-its-rule": [
+  {
+   "find": "term-used-then-asked-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:5",
+   "account": "After the rule on non-fruit-bearing trees comes the question of what one is. The first answer: any tree that yields no fruit. Rabbi Meir says all but the olive and fig; Rabbi Yose, all that are not planted in whole fields.",
+   "quote": "What is a serak (non-fruit bearing) tree?Any tree which does not yield fruit. Rabbi Meir says: all trees are serak, except the olive and the fig tree.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "term-used-then-asked-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:2-3",
+   "account": "The text asks what a mehol is and answers: the space between vineyard and fence. Rabbi Judah gives another: the space between two vineyards. Then it asks what counts as a fence and as a trench.",
+   "quote": "What is considered a fence? One that is ten handbreadths high. And what is considered a trench? One ten handbreadths deep and four wide.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-combination-gets-its-line": [
+  {
+   "find": "every-pairing-ruled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 1:7",
+   "account": "No grafting tree on tree, vegetable on vegetable, tree on vegetable or vegetable on tree. Rabbi Judah permits a vegetable on a tree.",
+   "quote": "They may not graft from one tree to another, or from one vegetable to another, or from a tree to a vegetable, or from a vegetable to a tree. Rabbi Judah permits it from a vegetable to a tree.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "every-pairing-ruled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 1:8",
+   "account": "Five cases follow: vegetables in a sycamore trunk, rue on white cassia, a fig-shoot in squill for shade, a vine branch in a melon for its moisture, gourd seed in anchusa to preserve it. All are forbidden. Three of them, the rue, the vine and the gourd, are assigned to their pair.",
+   "quote": "They may not insert a vine branch into a melon, in order that the latter might shoot its moisture to the former, since that is [grafting] a tree on a vegetable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "every-pairing-ruled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:2",
+   "account": "Tame and wild beasts, clean and unclean, are paired in every way. All are forbidden for plowing, and to pull or lead together.",
+   "quote": "a behemah with a hayyah; a hayyah with a behemah; an unclean beast with an unclean beast [of another species]; a clean beast with a clean beast [of another species]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ruled-pairs-where-likeness-misleads": [
+  {
+   "find": "likeness-is-not-the-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 1:1-3",
+   "account": "Pairs of grains, beans and vegetables are listed as not being kilayim with each other. Rabbi Judah says that cucumbers and melons are. Rabbi Akiva adds garlic, onion and lupine with their wild forms to the permitted list.",
+   "quote": "Barley and oats, spelt and rye, or beans and sapir (a type of bean)",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "likeness-is-not-the-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 1:4",
+   "account": "Among trees, the pear and the crustumenian pear, and the medlar and azarolus, are not kilayim with each other. Apple and crab-apple, peach and almond, jujube and rimin are alike, and still are kilayim.",
+   "quote": "even though they are similar one to the other, they nevertheless constitute kilayim one with the other.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "likeness-is-not-the-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 1:5-6",
+   "account": "The same is said of radish and cabbage turnip and of gourds. Then of beasts: wolf and dog, goat and deer, horse and mule, donkey and wild donkey.",
+   "quote": "a donkey and a wild donkey, even though they are similar one to the other, constitute nevertheless, kilayim one with the other.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "odd-cases-placed-by-name",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:5-6",
+   "account": "Wild man-like creatures, hedgehog and bush-mole are placed as wild animals; Rabbi Yose says the first cause impurity in a tent like a human. The wild ox is tame and the dog wild, but Rabbi Yose says the reverse of both. Pig, wild donkey, elephant and monkey are placed; a human may work with any.",
+   "quote": "But Rabbi Yose says: [it is in the category] of hayyah. The dog [it is in the category of] hayyah. But Rabbi Yose says: [it is in the category] of behemah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-means-fastened-not-touching": [
+  {
+   "find": "when-is-it-joined",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:10",
+   "account": "One thread stuck through is no connection: no kilayim, and one who unties it on Shabbat is exempt. If its two ends come out on one side it is a connection, with kilayim and liability. Rabbi Judah asks for three stitches. A sack and a basket combine.",
+   "quote": "If one made its two ends come out on the same side [of the material], this constitutes a connection, and it comes under the prohibition of kilayim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "when-is-it-joined",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:9",
+   "account": "A string of wool may not be attached to linen, since it resembles weaving. Rabbi Yose forbids purple cords, since he stitches before he ties. Wool and linen strips may not be tied together as a girdle, even with a leather strap between.",
+   "quote": "It is prohibited to attach a string of wool to linen material, since this resembles weaving.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "distance-or-a-real-barrier": [
+  {
+   "find": "gap-or-barrier",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:8",
+   "account": "Mustard and safflower may not be next to grain but may be next to vegetables. One may sow next to fallow or plowed land, a loose wall, a path, a fence ten handbreadths high, a trench ten deep and four wide, a tree like a tent or a rock of set size.",
+   "quote": "or to a fence ten handbreadths high, or to a trench ten [handbreadths] deep and four wide, or to a tree forming a tent over the ground",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gap-or-barrier",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:10",
+   "account": "What lies within the separating area counts in its measure: ground used by vine roots, a grave, a rock. Grain in other grain needs a bet rova and vegetables in vegetables six handbreadths. For vegetables in grain Rabbi Eliezer asks six handbreadths instead of a bet rova.",
+   "quote": "the space which vine roots consume, a grave, a rock, [all] count in the measure of a bet rova.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gap-or-barrier",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:3",
+   "account": "A trench or a watchman's mound of set size in a vineyard may be sown. Rabbi Eliezer ben Jacob asks that the trench run right through. If branches intertwine over the mound it is forbidden. For a winepress Rabbi Eliezer permits and the sages prohibit.",
+   "quote": "But if the ends of the vine-branches become intertwined over it, it is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "gap-or-barrier",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:1",
+   "account": "A vine is bent underground, and seed may be sown above only if soil lies three handbreadths over it. Leading it through a gourd or a pipe does not change this. In rocky soil three fingerbreadths are enough.",
+   "quote": "then even if there is not soil over it only to the height of three fingerbreadths, it is permitted to sow seed above it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-threshold-used-by-many-rules": [
+  {
+   "find": "one-pair-bounds-three-rules",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:1",
+   "account": "The chapter opens with three lines of one shape. Only wool and linen are forbidden as kilayim. Only wool or linen is subject to uncleanness by scale disease. Priests wear only wool and linen to serve in the Temple.",
+   "quote": "Priests do not wear any materials to serve in the Temple except for wool and linen.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-label-over-unlike-cases": [
+  {
+   "find": "one-name-four-strengths",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:1",
+   "account": "Of the vineyard: no sowing, no letting grow, no benefit. Of seeds: no sowing or letting grow, but one may eat them. Of clothing: all is permitted except wearing. Of beasts: one may raise and keep them, and only cross-breeding is prohibited.",
+   "quote": "Kilayim of clothing: is permitted in all respects, except that it is forbidden to wear them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-cuts-one-unit-into-two": [
+  {
+   "find": "what-splits-one-unit-into-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:7",
+   "account": "One row of vines on his own land and one on his neighbour's combine across a road or a fence lower than ten handbreadths. A higher fence stops this. Rabbi Judah says that if he intertwines them above the fence they do combine.",
+   "quote": "If there is a fence higher than ten handbreadths they do not combine. Rabbi Judah says: If he intertwines them [the rows of vines] above [the fence] they do combine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-splits-one-unit-into-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:2",
+   "account": "Rabbi Eliezer ben Jacob: if one standing on the ground can harvest all of a vine-frame that projects from a terrace, it bars four cubits of the field; if not, only the soil right below. Rabbi Eliezer: a row on the ground and one on a terrace combine unless it is ten handbreadths up.",
+   "quote": "if a person standing on [level] ground is able to harvest all of it, [such an aris] prohibits [sowing seed in] four cubits of the field",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "many-kinds-in-a-small-bed-by-plan": [
+  {
+   "find": "many-kinds-in-a-small-bed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:1",
+   "account": "A bed six handbreadths square holds five kinds of seed, one on each side and one in the middle. With a border a handbreadth high it holds thirteen. Rabbi Judah allows six in the middle. A turnip may not go in the border since it would fill it.",
+   "quote": "it is permitted to sow in it five [different] types of seeds--four [species], one on [each of] the four sides of the bed, and one in the middle.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "many-kinds-in-a-small-bed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:2",
+   "account": "Different kinds of seed may not share one bed, but different vegetables may. Mustard and small peas count as seed, large peas as vegetable. Along a furrow or water channel a handbreadth deep three vegetables may be sown, one on each side and one in the middle.",
+   "quote": "it is permitted to sow three different species of vegetables, one on one side, one on the other side, and one in the middle.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "many-kinds-in-a-small-bed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:4",
+   "account": "Two rows each of cucumbers, gourds and Egyptian beans are permitted; one row of each is not. With one row of each and cucumbers again, Rabbi Eliezer permits and the sages forbid.",
+   "quote": "[But planting] one row of cucumbers, one row of gourds and one row of egyptian beans is prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "many-kinds-in-a-small-bed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:6",
+   "account": "Rows of gourds go into an onion field. Rabbi Ishmael pulls up two rows and plants one, Rabbi Akiva pulls up two and plants two, each leaving two rows of onions. The sages ask twelve cubits between gourd rows.",
+   "quote": "The sages say: if between one row [of gourds] and the next there are not twelve cubits, one may not allow that which is sown in the intervening space to remain.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "many-kinds-in-a-small-bed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:9",
+   "account": "A field is cut into twenty-four plots, each with its own kind. Rabbi Meir allows one or two plots of mustard but not three, since that looks like a field of mustard. The sages allow nine and not ten; Rabbi Eliezer ben Yaakov only one.",
+   "quote": "But the sages say: nine square plots are permitted, ten are forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "least-pattern-that-makes-it-whole": [
+  {
+   "find": "smallest-pattern-that-makes-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:5",
+   "account": "Five vines in a row are a vineyard to Bet Shammai. Bet Hillel want two rows. So one who sows within it has condemned one row by the first view and two by the second.",
+   "quote": "But Bet Hillel says: they do not constitute a vineyard unless there are two rows.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "smallest-pattern-that-makes-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:6",
+   "account": "Two vines opposite two with one more as a tail are a vineyard. Two opposite two with one in between or in the middle are not.",
+   "quote": "these are not a vineyard until there are two opposite two with one [other] forming a tail.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "smallest-pattern-that-makes-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:1",
+   "account": "A partly ruined vineyard is still one, a \"poor vineyard\", if ten vines within a bet seah can be harvested and are planted properly. A mixed-up one counts if two parallel vines stand opposite three.",
+   "quote": "if it is still possible to harvest ten vines within a bet seah, and they are planted according to halakhah, behold this is called a “poor vineyard.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "smallest-pattern-that-makes-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:2",
+   "account": "Rows are planted less than four cubits apart. Rabbi Shimon says it is not a vineyard. The sages say it is, and the middle rows are looked at as if they were not there.",
+   "quote": "it is a vineyard, and we look at the middle [rows] as if they were not there.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "disable-the-old-before-the-new-goes-in": [
+  {
+   "find": "clear-the-old-before-the-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:3",
+   "account": "A field sown with wheat is to be sown with barley. He waits until the wheat rots. If it has already grown he turns the soil and then sows. He may not say that he will sow first and turn after. The depth is as the furrows of the rainy season; Abba Shaul gives a limit of what may stay unplowed.",
+   "quote": "He should not say: “I shall [first] sow [the barley] and, then turn [the soil]” rather he must first turn [the soil] and then sow.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "clear-the-old-before-the-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:4",
+   "account": "The same holds from seed to vines and back. But he may cut the vines to less than a handbreadth above ground, sow, and uproot them later.",
+   "quote": "If he wants, he may cut down [the vines] to less than a handbreadth [above ground], and then he may sow [the grain] and later, he uproots [the vines].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "movable-cover-turned-each-year": [
+  {
+   "find": "use-half-turn-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:9",
+   "account": "Rabbi Judah tells of a man at Tsalmon with vine rows sixteen cubits apart. One year he turned the tips of two rows towards one place and sowed the furrow; the next year he turned them the other way and sowed what had been left. The matter came before the sages and they permitted it. Rabbi Meir and Rabbi Shimon permit even eight cubits between rows.",
+   "quote": "he would turn the tips of the vine branches in the opposite direction, and sow the land which had been left untilled [the preceding year]. The matter came before the sages, and they declared it permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-unneeded-joiner-answers-like-the-rest": [
+  {
+   "find": "rider-answers-with-the-driver",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:3",
+   "account": "The driver of two unlike animals yoked together receives the forty lashes, and so does the one who sits in the wagon. Rabbi Meir exempts the latter. A third animal tied to the straps is prohibited.",
+   "quote": "And the person sitting in the wagon receives the forty [lashes]. But Rabbi Meir exempts [the latter].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rider-answers-with-the-driver",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:4",
+   "account": "A horse may not be tied to the side of a wagon drawn by oxen nor behind it. Nor may a Libyan donkey be tied to one drawn by camels.",
+   "quote": "They may not tie a horse neither to the sides of a wagon [drawn by oxen] nor behind the wagon",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stranger-cannot-change-its-status": [
+  {
+   "find": "can-one-spoil-what-is-not-ones-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:4",
+   "account": "One lets his vine hang over his fellow's grain. The first view: he has prohibited it and is responsible. Rabbi Yose and Rabbi Shimon say a person does not prohibit what is not his own.",
+   "quote": "One who causes his vine to overhang his fellow’s grain, behold he has caused the grain to be prohibited and he is responsible for it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "can-one-spoil-what-is-not-ones-own",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:5",
+   "account": "Rabbi Yose tells of a man who sowed his vineyard in the sabbatical year. It came before Rabbi Akiva, who ruled that a person does not prohibit what is not his own.",
+   "quote": "the matter came before Rabbi Akiva, who said: a person does not prohibit [as kilayim] that which is not his own.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "purpose-sorts-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:8",
+   "account": "Canes stick out of a vine-frame because he is loath to cut them short: one may sow right under them. If he made them long so that new growth might spread along them, one may not.",
+   "quote": "If he made them [long] so that the new [growth] might spread along them, it is forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "purpose-sorts-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:5-6",
+   "account": "Sellers and tailors may handle mixed clothes in their usual way, so long as they do not intend shelter from sun or rain. The scrupulous carry them on a stick over their backs or sew them on the ground.",
+   "quote": "The scrupulous hang [such materials or garments] on a stick over their backs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "support-free-until-it-is-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:9",
+   "account": "Below a blossom that sticks out one thinks of a plumb line, and only what is straight below is barred. If a shoot was lengthened with rope or reed, it is permitted under the extension. If this was done so that growth might spread along it, it is forbidden.",
+   "quote": "it is regarded as if a plumb line were suspended from it, directly beneath it, it is prohibited [to sow].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "examine-unless-origin-clears-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:3",
+   "account": "Uses are sorted without a check: hand towels, scroll covers and bath towels are outside the ban, though Rabbi Elazar prohibits them. Barbers' covers are under it.",
+   "quote": "Hand towels, scroll covers, and bath towels do not come under the prohibition of kilayim. Rabbi Elazar prohibits. Barbers’ covers are subject to the prohibition of kilayim.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "reduce-below-or-pick-out-all": [
+  {
+   "find": "reduce-below-or-pick-out-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:1",
+   "account": "A seah that holds a quarter kav of another species should be reduced in it. Rabbi Yose says one should pick it all out. No ruling is given.",
+   "quote": "Any seah which contains a quarter [of a kav] of a different species, one should reduce [its proportion of the latter] Rabbi Yose says: one should pick [it all out].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "touch-it-and-you-own-it-all": [
+  {
+   "find": "touch-it-and-you-own-it-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:5",
+   "account": "Woad comes up among grain, many kinds on a threshing-floor, or herbs in clover: he need not weed them out. If he weeded or cut some, he is told to uproot all except one species. The mishnah opens with cumin and arum, which must not be sown over since they crop only after three years.",
+   "quote": "he is not obliged to weed them out. But if he weeded or cut down the weeds, they say to him: “Uproot it all, except for one species.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "too-small-to-use-at-all": [
+  {
+   "find": "too-small-to-use-at-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:1",
+   "account": "For a bare patch in a vineyard Bet Shammai require twenty-four cubits and Bet Hillel sixteen; for the strip by the fence sixteen and twelve. Below it no seed may come in; at it one leaves a working space and sows the rest.",
+   "quote": "If it is sixteen cubits, they leave a space in which to work [the vineyard] and they may sow the rest.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "too-small-to-use-at-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:2-3",
+   "account": "The strip between vineyard and fence works the same at twelve cubits. Rabbi Judah says that this is only the fence of the vineyard, and that the word means the space between two vineyards.",
+   "quote": "If there are less than twelve cubits, then one may not bring seed into it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "too-small-to-use-at-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:6",
+   "account": "The gap in a vine-frame razed in its middle needs eight cubits and somewhat more. With just eight one may not bring seed. With more, he leaves working space and sows the rest.",
+   "quote": "Then if the gap is [only] eight cubits, one may not bring seed there.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "too-small-to-use-at-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:4",
+   "account": "A vine is planted in a winepress or a hollow: one leaves it working room and sows the rest. Rabbi Yose asks for four cubits, or no seed may come in. A house inside a vineyard may be sown.",
+   "quote": "Rabbi Yose says: if there are not four cubits there, one may not bring seed there.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "too-small-to-use-at-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:7",
+   "account": "A vine-frame turns away from a wall at an angle and ends. It is given working space and the rest is sown. Rabbi Yose again asks for four cubits.",
+   "quote": "they give it space to work it and they may sow the rest.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "support-free-until-it-is-used": [
+  {
+   "find": "support-free-until-it-is-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:3",
+   "account": "Vines hang over part of papyrus-ropes, or of a tree that bears no fruit. No seed may come beneath the remainder. If he did so he has not made it prohibited, but if tendrils spread over it, what is below is forbidden.",
+   "quote": "he may not bring seed beneath the remainder [of the trellis]. However, if he did so, he has not caused them to be prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "support-free-until-it-is-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:4",
+   "account": "On a fruit tree seed may be brought beneath the remainder, and new tendrils are turned back. Rabbi Joshua, shown a vine on part of a fig tree by Rabbi Ishmael, permits it. Shown one on a beam of a sycamore with many beams, he forbids beneath this beam and permits beneath the rest.",
+   "quote": "beneath this beam it is prohibited [to sow] but beneath the remainder it is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-on-which-side-the-edge-falls": [
+  {
+   "find": "exactly-or-a-little-more",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:6",
+   "account": "Gaps in a vine-frame must be eight cubits and somewhat more. In all other measures the sages gave for a vineyard there is no \"and somewhat more\".",
+   "quote": "there is no ‘and somewhat more’, except in the case of gaps in an aris.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "forbidden-yet-not-spoiled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:3",
+   "account": "The remainders of a bare patch, of a strip by the fence, of a gap and of a trellis that are too small are forbidden but do not prohibit the seed. Beneath a vine, in its working space and within four cubits of a vineyard, the seed is prohibited.",
+   "quote": "The following are forbidden, but they do not prohibit [the seed sown there]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "forbidden-yet-not-spoiled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:2",
+   "account": "By a dried up vine it is forbidden to sow, but it does not prohibit the seed. Rabbi Meir says the same of a cotton plant. The mishnah opens with three buried vines, which combine if four to eight cubits apart.",
+   "quote": "A vine which has dried up, it is forbidden [to sow near it], but it does not prohibit [the seed as kilayim].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "forbidden-yet-not-spoiled",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:8",
+   "account": "Seed in a perforated flowerpot prohibits in a vineyard, in an unperforated one it does not. Rabbi Shimon says that both are forbidden and neither prohibits.",
+   "quote": "Rabbi Shimon says: both are forbidden but neither prohibits.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "power-to-spoil-starts-and-ends": [
+  {
+   "find": "power-to-spoil-starts-and-ends",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:7",
+   "account": "Grain prohibits from the time it has struck root, and grapes from when they are as large as white beans. Grain fully dried and grapes fully ripe no longer prohibit.",
+   "quote": "Grain which has become completely dried out, and grapes which have fully ripened no longer prohibit as kilayim.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "threshold-by-way-of-contact": [
+  {
+   "find": "threshold-by-way-of-contact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:5",
+   "account": "Of the bush-mole Rabbi Yose says in the name of Bet Shammai that an olive's size makes one who carries it unclean, and a lentil's size makes one who touches it unclean.",
+   "quote": "an olive's size [of its carcass] renders a person carrying it unclean, and a lentil’s size [of its carcass] renders a person touching it unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "act-allowed-only-in-set-form": [
+  {
+   "find": "purpose-sorts-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 1:9",
+   "account": "Turnips or radishes are buried under a vine. If some of the leaves are uncovered there is no fear of kilayim, the sabbatical year or tithes, and they may be pulled up on Shabbat.",
+   "quote": "if some of their leaves are uncovered, he need not have fear [of having transgressed] kilayim, or the sabbatical year, or tithes and they may also be pulled up on Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-wall-than-gap": [
+  {
+   "find": "more-standing-than-broken",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:4",
+   "account": "Reeds less than three handbreadths apart are a partition. A fence breached up to ten cubits has a doorway; beyond that it is prohibited opposite the breach. With many breaches it is permitted if what stands exceeds what is broken, and forbidden opposite them if not.",
+   "quote": "if that which remains standing exceeds that which is broken through, it is permitted [to sow there].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-vague-word-is-given-a-number": [
+  {
+   "find": "least-number-that-makes-a-mixture",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 1:9",
+   "account": "One who plants a grain of wheat and one of barley at one time has made kilayim. Rabbi Judah says not unless there are two of each, one and two, or one each of wheat, barley and spelt.",
+   "quote": "One who plants a [grain of] wheat and [a grain of] barley at one time, behold this is kilayim.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-repeat-has-work-to-do": [
+  {
+   "find": "every-word-carries-a-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:8",
+   "account": "Only what is spun or woven is forbidden. The rare word shatnez in the verse is broken into three: combed, spun and woven. Rabbi Shimon ben Elazar hears a different thing in it, that the transgressor is perverted and causes his father in heaven to avert himself.",
+   "quote": "“You shall not wear shatnez” (Deuteronomy 22:11), that which is shua (combed) tavui (spun) and nuz (woven).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-by-what-an-onlooker-takes-it-for": [
+  {
+   "find": "judged-by-what-it-looks-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:5",
+   "account": "A cucumber and a gourd may be planted in one hole if each leans the opposite way and their leaves are tipped apart. The reason given is that all that the sages prohibited here they decreed only because of appearance.",
+   "quote": "since all that the sages prohibited [in matters of kilayim] they only decreed because of appearance.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-what-it-looks-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:7",
+   "account": "The point of a wheat field runs into a barley field. It is permitted, because it looks like the end of his field.",
+   "quote": "If the point of an angle of a wheat [field] overlaps into a barley [field], it is permitted because it looks like the end of his field.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-what-it-looks-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:3",
+   "account": "The same is said when the point of a vegetable field runs into a field of another vegetable. For a full row the judges ask other things: a furrow from end to end, six handbreadths, or a footstep's width.",
+   "quote": "If the point of an angle of a vegetable field overlaps into a field of another vegetable, it is permitted because it looks like the end of his field.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-what-it-looks-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:1",
+   "account": "A vineyard is planted in a mixed-up way. It counts if two vines still stand opposite three, otherwise not. Rabbi Meir counts it anyway since it looks like a vineyard.",
+   "quote": "since it is in appearance like a vineyard [in general], it is a vineyard.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-what-it-looks-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:2",
+   "account": "Silk and floss-silk do not come under kilayim. They are still prohibited on account of appearance.",
+   "quote": "Silk and floss-silk do not come under the prohibition of kilayim, but are prohibited on account of appearance.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "test-strip-at-the-edge": [
+  {
+   "find": "strip-sown-as-a-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:7",
+   "account": "Next to a neighbour's field of another species he may sow some of that species. If his field and his neighbour's are both wheat he may sow a row of flax next to it, but of no other species. Rabbi Shimon says flax or any other is the same. Rabbi Yose permits a row of flax even in the middle, to check one's field.",
+   "quote": "Rabbi Yose said: even in the middle of one's field it is permitted to check one’s field with a row of flax.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "left-standing-only-if-people-usually-keep-it": [
+  {
+   "find": "only-what-people-usually-keep",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:8",
+   "account": "Thorns are left to grow in a vineyard. Rabbi Eliezer says it is prohibited. The sages say only something generally allowed to grow prohibits. Then plants are ruled one by one; on hemp Rabbi Tarfon and the sages differ.",
+   "quote": "But the sages say: he does not prohibit except if it something that is generally allowed to grow.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-only-what-someone-could-gain-by": [
+  {
+   "find": "examine-unless-origin-clears-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:7",
+   "account": "Birrus and Brindisian blankets, Dalmatian cloth and felt shoes may not be worn until examined. Rabbi Yose says that those from the coast or from beyond the sea need no examination, since it is presumed that they are sewn with hemp. Felt-lined shoes are outside the law.",
+   "quote": "do not require examination, since the presumption with regard to them is [that they are sewn] with hemp.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-case-close-to-the-first": [
+  {
+   "find": "second-site-tests-the-ruling",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:4",
+   "account": "Rabbi Ishmael shows Rabbi Joshua a vine hung on part of a fig tree and asks if he may sow beneath the remainder. He is told it is permitted. He then takes him to Bet Hamaganyah and shows him a vine on part of a beam of a sycamore that has many. There Rabbi Joshua forbids beneath this beam and permits beneath the rest.",
+   "quote": "He took him to Bet Hamaganyah and he showed him a vine [whose branches were] suspended on part of a beam belonging to the trunk of a sycamore, which had many beams.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the second visit was meant as a test is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "two-unknowns-do-not-match-each-other": [
+  {
+   "find": "mixed-origin-classed-by-one-parent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 8:5",
+   "account": "Mules of uncertain parentage are forbidden one with another. A ramakh is permitted.",
+   "quote": "Mules of uncertain parentage are forbidden [one with another,] And a ramakh is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-the-more-so-until-a-difference-is-named": [
+  {
+   "find": "how-much-more-met-by-a-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:7",
+   "account": "Rabbi Yose asks four cubits for a row of gourds in grain. They ask if he is stricter here than with a vine. He answers that the gourd is already treated more strictly: a single vine gets six handbreadths, a single gourd a bet rova.",
+   "quote": "Do you rule more stringently with regard to this than with regard to a vine?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "what-adds-up-to-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:1",
+   "account": "A seah holding a quarter kav of another species must be brought down. Rabbi Shimon says this was meant of one species. The sages say that all that is kilayim to the seah adds up to the quarter.",
+   "quote": "Rabbi Shimon says: they said this only if it consists of one species. But the sages say: anything which is kilayim, in a seah [it adds up] in making up the quarter.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-adds-up-to-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:2",
+   "account": "Garden seeds that are not eaten add up at one twenty-fourth of the seed for a bet seah. Rabbi Shimon says that as they ruled strictly so they ruled leniently, and he gives flax mixed in produce.",
+   "quote": "Rabbi Shimon says: just as they ruled to be stringent so too they ruled to be lenient",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "class-by-the-larger-part-tie-set-first": [
+  {
+   "find": "majority-names-the-mix",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 9:1",
+   "account": "Only wool and linen are forbidden together. If camel's and sheep's wool are blended and most is camel's, it is permitted; if most is sheep's, or half, it is forbidden. The same goes for hemp and linen.",
+   "quote": "if the greater part is camel’s wool, it is permitted [to mix it with linen], but if the greater part is sheep’s wool, it is forbidden; if it is half and half, it is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-where-the-measuring-starts": [
+  {
+   "find": "where-the-measuring-starts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 6:1",
+   "account": "Five vines stand by a fence. Bet Shammai measure four cubits from the vine to the field; Bet Hillel from the fence. Rabbi Yohanan ben Nuri says that all who say so are mistaken: four cubits between vine and fence decide if one leaves working space and sows the rest. For the working space he gives six handbreadths, Rabbi Akiva three.",
+   "quote": "Rabbi Yohanan ben Nuri said: all who say so are mistaken!",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "where-the-measuring-starts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:1",
+   "account": "A vine is buried and comes up again elsewhere like a knee. The working space is measured only from its second root.",
+   "quote": "they don’t measure [for how much space to work it] except from its second root.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "accepts-the-ruling-and-notes-where-he-stands": [
+  {
+   "find": "own-view-kept-but-the-others-preferred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 2:11",
+   "account": "Plants leaning over other plants are permitted, except the Greek gourd. Rabbi Meir adds the cucumber and Egyptian beans to the exception. He then says that he recognizes their words over his own.",
+   "quote": "Rabbi Meir says: also in the case of the cucumber or Egyptian beans. But I recognize their words [as more acceptable] than mine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clear-it-at-once-but-not-at-any-price": [
+  {
+   "find": "returned-in-a-bad-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:6",
+   "account": "An occupier by force sowed in a vineyard and it left his hands. The owner cuts it down even during hol hamoed. He pays workers up to a third; if they ask for more he cuts in his usual way, even if it goes on after the festival. The text then asks from when a man counts as such an occupier.",
+   "quote": "he (the original owner) should cut it down, even during hol hamoed. Up to what amount should he pay the workers? Up to a third.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The answer to the last question reads only \"has sunk\"; that it is the owner's name is the translator's addition. That hol hamoed is the festival's middle days, when work is held back, is from memory, not checked.",
+   "checked": "opened"
+  }
+ ],
+ "spoiled-circle-sized-by-density": [
+  {
+   "find": "damage-measured-as-a-circle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:5",
+   "account": "One who plants a vegetable in a vineyard, or lets it stay, makes forty-five vines prohibited when rows are four or five cubits apart. At six or seven cubits it is all within sixteen cubits in every direction, in a circle.",
+   "quote": "in the form of a circle, not of a square.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "origin-excused-remedy-grows-with-the-stage": [
+  {
+   "find": "accident-excused-remedy-by-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 5:7",
+   "account": "Seed that falls from a man, comes with manure or water, or is blown behind him is permitted. If blown in front of him, Rabbi Akiva says: as small shoots, turn the soil; as green ears, beat them out; as grain, burn it.",
+   "quote": "If it has produced small shoots, he must turn the soil. If it has reached the stage of green ears, he must beat them out. If it has grown into grain, it must be burnt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "accident-excused-remedy-by-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 7:7",
+   "account": "Wind blows vines over grain. He should fence them apart at once; if something unforeseeable befell him, it is permitted. Grain that bends under a vine is turned back and does not prohibit.",
+   "quote": "If wind has blown vines [so that they hang over] grain, one should immediately fence them apart. If an unforeseeable event occurred to him, it [the grain] is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-that-way-or-damaged-into-it": [
+  {
+   "find": "judged-by-how-it-began",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 3:2",
+   "account": "A border was a handbreadth high and has sunk. It remains valid, since it was valid at the beginning.",
+   "quote": "If a border was originally a handbreadth high and then it fell in height, it remains valid, since it was valid at the beginning.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-how-it-began",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kilayim 4:8",
+   "account": "Three rows of vines need sixteen cubits between rows. If the middle row is laid waste, still no seed may come in without that. If he had planted two rows at the outset, eight cubits are enough. This is said by Rabbi Eliezer ben Jacob in the name of Hananya ben Hakinai.",
+   "quote": "but if he had planted them [two rows] at the outset, it is permitted [to sow between them] if they are eight cubits [apart].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kilayim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

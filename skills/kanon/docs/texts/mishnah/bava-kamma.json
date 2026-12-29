@@ -1,0 +1,1279 @@
+{
+ "whose-fault-the-tiger": [
+  {
+   "find": "keeper-steps-into-the-owners-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:9",
+   "account": "An ox is handed to an unpaid guardian, a borrower, a paid guardian or a hirer. They take the owner's place, paying full for an attested danger and half for a harmless one.",
+   "quote": "they take the place of the owners",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "keeper-steps-into-the-owners-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:2",
+   "account": "If the owner delivered the flock to a shepherd, the shepherd takes the owner's place. A few lines before, delivery to a deaf-mute, an idiot or a minor leaves the owner liable.",
+   "quote": "If he delivered it to a shepherd, the shepherd takes the place of the owner.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whoever-opened-it-pays": [
+  {
+   "find": "left-it-in-the-common-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:1",
+   "account": "A man leaves a jug in the public domain. One who stumbles on it and breaks it is exempt, and if he is hurt the owner of the jug is liable. If a jug broke and another slipped on the water, he is liable; Rabbi Judah says only if he broke it with intention.",
+   "quote": "another came and stumbled over it and broke it, he is exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "left-it-in-the-common-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:2",
+   "account": "One who pours water in the public domain is liable for injury from it. So is one who hides thorns or glass there, makes his fence of thorns, or whose fence falls into it.",
+   "quote": "if his fence fell into the public domain and others were thereby injured, he is obligated for their injury",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-fault-loss-is-halved": [
+  {
+   "find": "split-what-lives-and-what-is-left",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:9",
+   "account": "An ox worth 100 gores one worth 200 and the carcass is worthless: the injured owner takes the live ox. Rabbi Meir applies the verse of selling and dividing to two of 200 with a worthless carcass. Rabbi Judah grants the law but says the half about dividing the dead ox is unfulfilled; his case is a carcass worth 50, where each takes half of both.",
+   "quote": "this one takes half of the live ox and half of the dead ox",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "debt-outlives-the-creditor": [
+  {
+   "find": "no-heir-then-a-named-office",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:11",
+   "account": "One who stole from a convert and swore falsely, and the convert died, repays the value and fifth to the priests and brings the guilt-offering. If he brought both and then died, the money goes to his sons. The animal pastures until blemished, is sold, and its price goes to the Temple treasury.",
+   "quote": "the Guilt-offering shall be left to pasture until it suffers a blemish, when it shall be sold",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "confess-repay-add-a-fifth": [
+  {
+   "find": "repay-first-then-atone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:12",
+   "account": "If he gave the money to one priestly watch and then the offering to the next, he has fulfilled his duty. If the offering went first and the money after, the offering must still be there to be offered by the second watch, or he brings another. A missing fifth does not prevent the offering. Money given to the priests cannot be recovered by his heirs.",
+   "quote": "But if he brought his Guilt-offering before he brought what he had stolen, he has not yet fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-after-a-warning-counts-as-a-choice": [
+  {
+   "find": "first-offence-half-known-danger-full",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 1:4",
+   "account": "The harmless pays half-damages from its own body. The attested danger pays full damages from the best property. The wolf, lion, bear, leopard, panther and snake always rank as attested; Rabbi Eliezer exempts tame ones, except the snake.",
+   "quote": "The harmless pays half-damages from its own body and the attested danger pays full damages from the best property",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "first-offence-half-known-danger-full",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:5",
+   "account": "If an ox kills a person, the owner pays the ransom only if the ox was an attested danger. In both cases the ox is put to death. For a slave he pays thirty sela, whatever the slave was worth.",
+   "quote": "if it was an attested danger [its owner] must pay the ransom, if it was accounted harmless he is exempt from paying the ransom",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-rule-read-for-its-reason": [
+  {
+   "find": "example-gives-the-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:5",
+   "account": "A pit, trench, cavern, ditch or channel all bring liability. Why then does it say 'a pit'? As a pit deep enough to kill is ten handbreadths, so anything ten deep is. If shallower, he is not liable for a death but is for damage.",
+   "quote": "Just as a pit which is deep enough to cause death is ten handbreadths deep, so anything is deep enough to cause death if it is ten handbreadths deep.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "cases-first-general-rule-last",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:1",
+   "account": "Wood made into utensils, wool made into garments, a cow that gave birth and a sheep that was sheared are each given an answer. Then the mishnah says: this is the general rule, all robbers pay by the value at the moment of theft.",
+   "quote": "This is the general rule: all robbers make restitution according to [the value of the stolen object] at the moment of theft.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cases-first-general-rule-last",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:6",
+   "account": "Set sums are listed for a blow on the ear, a slap, the back of the hand and other insults. Then it says: this is the general rule, all is in accordance with the person's honour. Rabbi Akiva answers that even the poor count as free people who lost their possessions.",
+   "quote": "This is the general rule: all is in accordance with the person’s honor.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whole-list-first-then-each-line-opened": [
+  {
+   "find": "headline-then-how",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 1:4",
+   "account": "Five things rank as harmless and five as attested dangers. The list names the tooth, the leg, the warned ox, the ox in the injured party's domain, and human beings, and ends with how the two classes pay.",
+   "quote": "rank as harmless and five as an attested danger",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "headline-then-how",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 2:1",
+   "account": "The next chapter opens by asking how the leg is an attested danger, and answers with cases. Later mishnahs reopen the tooth, the warned ox, the ox in the injured party's domain and human beings.",
+   "quote": "How is the leg [of a beast] an attested danger to break [what it tramples upon] as it walks along?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "twin-lists-one-detail-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:4",
+   "account": "Mishnah 7:2 lists thefts that bring fourfold or fivefold payment, and 7:4 those that bring only twofold. He sold it on the Sabbath, or he slaughtered it on the Sabbath; his father died after the slaughter, or before it; he dedicated it after, or before.",
+   "quote": "stole it and then dedicated it, and afterward slaughtered it or sold it, he makes twofold restitution",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-that-is-left-when-all-differences-go": [
+  {
+   "find": "common-factor-of-unlike-cases",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 1:1",
+   "account": "The four are the ox, the pit, the crop-destroying beast and fire. Fire is not alive as the two beasts are; the pit does not go forth to do injury as the others do. In common, it is their way to injure and you are responsible for them, so the one responsible pays with the best of his land.",
+   "quote": "What they have in common is that it is their way to do injury and that you are responsible for caring over them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-two-events-other-order-other-verdict": [
+  {
+   "find": "order-of-two-acts-sets-the-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:2",
+   "account": "He stole his father's animal, killed or sold it, and then the father died; or he killed it and then dedicated it. He pays fourfold or fivefold.",
+   "quote": "if he stole what was his father’s and slaughtered it or sold it, and afterward his father died",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "order-of-two-acts-sets-the-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:4",
+   "account": "He stole his father's animal, the father died, and then he killed or sold it; or he dedicated it first and killed it afterward. He pays only twofold. Rabbi Shimon makes it depend on whether the holy thing must be replaced if lost.",
+   "quote": "stole what was his father’s and his father died, and he afterward slaughtered or sold it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whoever-stops-calls-out-first": [
+  {
+   "find": "say-stop-before-you-stop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:5",
+   "account": "One carries a jar and another a beam, and the jar breaks on the beam: exempt, for both have the right to walk. If the beam was in front and its owner stopped, he is liable, but if he said 'stop' to the other he is exempt. With the jar in front it is mirrored: the beam owner is liable, unless the jar owner stopped, and liable again if he was told 'stop'.",
+   "quote": "If the owner of the beam stopped [walking suddenly], he is liable. If [the owner of the beam had said] “Stop” to the owner of the jar, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "say-stop-before-you-stop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:4",
+   "account": "Two pot-sellers walk one behind the other. The first stumbles and falls, and the second falls on him. The first is liable for the second's injury.",
+   "quote": "the first one is liable for the injury caused to the second",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-asset-for-harms-done-one-after-another": [
+  {
+   "find": "many-claims-on-one-asset",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:1",
+   "account": "An ox gores four or five others in turn. Rabbi Meir pays the last injured owner first, then the one before with what remains, and so back. Rabbi Shimon gives the last 100, the one before 50, and the first two 25 each. No ruling is given.",
+   "quote": "100, the [owner of the] previously injured ox receives 50, and the first two receive 25",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "terms-named-before-the-first-move": [
+  {
+   "find": "state-the-terms-before-you-begin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:4",
+   "account": "One pours out his wine to save another's honey in his jar, or leaves his donkey worth 100 in a flood to save another's worth 200. He can claim only his wages. If he had said 'I will save yours and you will pay me the value of mine', the other must pay.",
+   "quote": "But if he had said, “I will save what is yours and you will pay me the value of mine,”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-acts-and-his-tools-acts-on-two-lists": [
+  {
+   "find": "own-act-and-its-act-charged-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:10",
+   "account": "For shame, or for a slave's eye or tooth, a man answers for his own act and not his ox's. For injuring father or mother, or burning a heap on Shabbat, he answers for his ox and not for himself. On the last the reason given is that he is liable for his life.",
+   "quote": "There is one who is obligated for the act of his ox and exempt from his own act, and one who is exempt from the act of his ox and obligated on his own act.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "own-act-and-its-act-charged-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:2",
+   "account": "In injury the law is stricter for a man than for an ox. The man pays for injury, pain, healing, lost income and indignity, and for the value of the young; the ox pays only for injury.",
+   "quote": "The law is more strict in the case of a man than in the case of an ox",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "repairer-pays-for-what-he-spoils": [
+  {
+   "find": "craftsman-pays-for-what-he-spoils",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:3",
+   "account": "Craftsmen who ruin what they were given to repair must pay; a carpenter with a chest is one case. A builder who breaks the stones of a wall pays. If he pulled at one end and the other fell he is exempt, but if it fell due to the blow he is liable.",
+   "quote": "If he was pulling down at the one end and it fell down on the other, he is exempt; However, if it fell due to the blow, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leftovers-by-a-test-at-the-bench": [
+  {
+   "find": "scraps-by-size-and-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:10",
+   "account": "Shreds the laundryman pulls out are his, those the woolcomber pulls out are the householder's. Up to three threads are the laundryman's, more are not; black threads among white he may take, all of them. Thread enough to sew with, or cloth three fingers square, is the householder's. A plane's shavings are the carpenter's and a hatchet's are not, and in the householder's own place even the sawdust is his.",
+   "quote": "What a carpenter takes off with a plane belongs to him; but what [he takes off] with a hatchet belongs to the householder.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "someone-must-be-there-to-be-warned": [
+  {
+   "find": "appoint-someone-who-can-be-warned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:4",
+   "account": "If the ox of a deaf-mute, an insane person or a minor gores, the owner is exempt. When such an ox gores, the court appoints a guardian and the ox is testified against before him.",
+   "quote": "the court appoints a guardian over them, and [their oxen] are testified against in the presence of the guardian",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "left-in-the-way-goes-to-the-first-comer": [
+  {
+   "find": "anyone-may-take-the-obstruction",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:3",
+   "account": "A man puts straw and stubble into the public domain to become fertilizer. He is liable for injury, and whoever comes first may take possession of it. Rabban Shimon ben Gamaliel applies this to all who leave disruptive things there.",
+   "quote": "he is liable for his injury, and whoever comes first may take possession of them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tried-though-nobody-owns-it": [
+  {
+   "find": "judged-though-no-owner-stands-by-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:7",
+   "account": "The ox of a woman, of orphans, of a guardian, a wild ox, a Temple ox, and that of a proselyte who died with no heirs are all liable to death. Rabbi Judah exempts the wild ox, the Temple's and the dead proselyte's, since they have no owners.",
+   "quote": "are exempt from death, since they have no owners",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leave-to-enter-turns-the-risk-round": [
+  {
+   "find": "permission-turns-the-liability-round",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:2",
+   "account": "A potter brings pots into a courtyard without permission. If the householder's cattle break them he is not liable, and if they are hurt by the pots the potter is. With permission, the owner of the courtyard is liable. The same goes for produce.",
+   "quote": "But if he brought them in by permission the owner of the courtyard is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "permission-turns-the-liability-round",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:3",
+   "account": "The same is said of an ox brought in, whether it is gored, gores, or falls into the cistern and fouls the water. Rabbi says the householder is never liable unless he agreed to watch over it.",
+   "quote": "In no case is [the householder] liable unless he had agreed to watch over it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "permission-turns-the-liability-round",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:3",
+   "account": "A man stacks sheaves in another's field without permission. The field owner is exempt if his beast eats them, and the stack's owner is liable if it is hurt. With permission the field owner is liable.",
+   "quote": "If he made the stack with his permission, the owner of the field is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-waive-goods-not-body-not-others": [
+  {
+   "find": "consent-clears-goods-not-body",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:7",
+   "account": "'Blind my eye' leaves the doer liable, even with 'on condition that you are exempt'. 'Tear my garment' leaves him liable, but with that condition he is exempt. 'Do so to so-and-so, on condition that you are exempt' leaves him liable for person or property.",
+   "quote": "“Tear my garment”, or “Break my jug”, he that does so is liable. [If he added] “On the condition that you will be exempt”, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-himself-so-his-creditors-collect": [
+  {
+   "find": "creditors-take-what-he-may-not-keep",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:9",
+   "account": "A man stole from his father, swore falsely, and the father died. He repays the value and the fifth to the father's sons or brothers. If he will not or has not the means, he borrows and the creditors come and are repaid.",
+   "quote": "he must borrow and the creditors come and are repaid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That he pays because he may not keep his own part of the inheritance is a reader's inference; the text says only that he will not repay or has nothing to repay with.",
+   "checked": "opened"
+  },
+  {
+   "find": "creditors-take-what-he-may-not-keep",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:10",
+   "account": "A father vows that his son shall have no benefit from him. If he said only that, the son may still inherit when he dies. If he said 'in my life and at my death', the son must restore it to the sons or brothers; if he has nothing, he takes out a loan and the creditors collect.",
+   "quote": "If he has nothing, he takes out a loan, and the creditors come and exact payment.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-break-in-to-save-and-pays": [
+  {
+   "find": "enter-to-rescue-and-pay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:2",
+   "account": "A man may enter his fellow's field to save his swarm and pays for damage caused. He may not cut a branch even on condition that he pay for it. Rabbi Yishmael, son of Rabbi Yochanan ben Baroka, says he may cut it and repay the value.",
+   "quote": "he may not cut off a branch of the tree [to save his swarm] even on condition that he pay its value",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "giving-it-to-the-unfit-does-not-free-you": [
+  {
+   "find": "handing-to-the-unfit-keeps-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:4",
+   "account": "One who sends out fire by a deaf-mute, an idiot or a minor is not liable by the laws of man but is by the laws of Heaven. If he sent it by a person of sound senses, that person is liable.",
+   "quote": "he is not liable by the laws of man, but he is liable by the laws of Heaven",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "handing-to-the-unfit-keeps-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:2",
+   "account": "If he left the flock in the sun, or gave it to a deaf-mute, an idiot or a minor, and it did damage, he is liable.",
+   "quote": "he delivered it to the care of a deaf-mute, an idiot or a minor, and it came out and caused damage, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "returned-only-where-the-owner-can-keep-it": [
+  {
+   "find": "give-it-back-where-it-can-be-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:6",
+   "account": "What a man stole, borrowed or took as a deposit in an inhabited region he may not return in the wilderness. If it was with the understanding that he was going out to the wilderness, he may return it there.",
+   "quote": "he may not return it to him in the wilderness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "warnings-reset-with-a-new-keeper": [
+  {
+   "find": "does-the-record-survive-a-new-keeper",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:4",
+   "account": "The ox of a deaf-mute, insane person or minor was testified against before a guardian. If the owner recovers or comes of age, Rabbi Meir says the ox is harmless once more. Rabbi Yose says it stays as it was.",
+   "quote": "[the ox] is thereupon deemed harmless once more, according to Rabbi Meir. Rabbi Yose says, “It remains as it was before.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "scope-filter-before-liability": [
+  {
+   "find": "scope-filter-before-liability",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 1:2",
+   "account": "The injurer pays when the property is not Temple property, belongs to a member of the covenant, has an owner, and the injury was not in the injurer's own domain or one shared by both.",
+   "quote": "the injury is done in any place other than the private domain of the injurer and the common domain of the injured and injurer",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "scope-filter-before-liability",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 1:3",
+   "account": "Assessment in money must be made before a court and by witnesses who are free and members of the covenant. Women may be parties to the suit. The injured and the injurer may share in the compensation; that this is only in certain cases is the translator's word.",
+   "quote": "must be made before a court of law and by witnesses that are free",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "scope-filter-before-liability",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:3",
+   "account": "An Israelite's ox and a Temple ox that gore each other bring no payment, from the words 'the ox belonging to his neighbor'. An Israelite's ox that gores a gentile's is exempt too, while a gentile's ox that gores an Israelite's pays full damages.",
+   "quote": "as it says, “The ox belonging to his neighbor” (Exodus 21:35), and not an ox belonging to the Temple",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "act-must-be-whole-and-leave-the-place": [
+  {
+   "find": "act-must-be-whole-and-leave-the-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:5",
+   "account": "One who sold all but a hundredth, had a share in it, or spoiled the slaughter pays only twofold. Where the acts happened matters: if either theft or sale was outside the owner's domain he pays the heavy sum, and if both were inside he is exempt.",
+   "quote": "If he sold it all but a hundredth part",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "act-must-be-whole-and-leave-the-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:6",
+   "account": "If the animal died while he was dragging it in the owner's domain he is exempt. If he had lifted it or taken it out and it died, he is liable. The same test applies to one to whom he gave it, such as a creditor or guardian.",
+   "quote": "But if he had lifted it or taken it out of the owner’s domain and it died, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keep-the-risky-thing-away": [
+  {
+   "find": "keep-the-risky-thing-away",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:7",
+   "account": "Small herd animals may not be reared in the Land of Israel but may in Syria or the wildernesses. Fowls are barred in Jerusalem because of the Holy Things, and to priests anywhere in the Land because of clean foods. Pigs are barred anywhere. A dog must be chained, and pigeon snares must be thirty ris from an inhabited place.",
+   "quote": "One should not rear a dog unless it is tied with a chain.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-tariff-or-real-worth": [
+  {
+   "find": "one-flat-sum-whatever-the-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:5",
+   "account": "An ox gores a male or a female slave. Its owner pays thirty sela, whether the slave was worth a maneh or not even a dinar. For a free person the same mishnah speaks of a ransom, due only if the ox was an attested danger.",
+   "quote": "Whether [the slave] was worth a maneh or not even worth a dinar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-size-clears-one-count-only": [
+  {
+   "find": "below-the-measure-only-the-lesser-harm-is-charged",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:5",
+   "account": "A pit, trench, cavern, ditch or channel ten handbreadths deep counts as deep enough to cause death. If it is less than ten and an ox or an ass falls in and dies, the owner is not liable. If the beast was only damaged, he is.",
+   "quote": "If they were less than ten handbreadths deep and an ox or an ass fell in and died, the owner is not liable; but if it was damaged he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "holder-keeps-until-the-taker-proves": [
+  {
+   "find": "claimant-carries-the-proof",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:11",
+   "account": "One says 'your ox did it', the other 'it was a rock'. Or the owner of a big and a small ox, or a warned and a harmless one, says the lesser did it. In each case the burden lies on the one who wishes to exact compensation.",
+   "quote": "on the one who wishes to exact compensation lies the burden of proof",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "weak-source-for-small-listed-facts": [
+  {
+   "find": "weak-witness-for-a-narrow-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:2",
+   "account": "Rabbi Yochanan ben Baroka says a woman or child may be believed if they say that the swarm of bees went away from here.",
+   "quote": "A woman or child may be believed if they say, ‘The swarm of bees went away from here.’",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That a woman or a child is not usually heard as a witness is implied by 'may be believed'; this mishnah does not say it.",
+   "checked": "opened"
+  }
+ ],
+ "confession-costs-only-the-damage": [
+  {
+   "find": "confessed-or-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:7",
+   "account": "The keeper says the deposit is lost and answers 'Amen' to the oath. If witnesses testify that he consumed it, he pays only the value. If he confesses of himself, he pays the value, the fifth and a guilt-offering.",
+   "quote": "But if he confessed it of himself, he must repay the value and the [added] fifth and bring a Guilt-offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "confessed-or-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:8",
+   "account": "The keeper says it was stolen and swears. If witnesses testify that he stole it himself, he pays twofold. If he confesses, he pays the value and the fifth and brings a guilt-offering.",
+   "quote": "witnesses testify against him that he stole it, he must make twofold restitution",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "way-onto-the-danger-list-and-off-it": [
+  {
+   "find": "into-the-list-and-out-of-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 2:4",
+   "account": "Rabbi Judah says attested means testimony on three days, and harmless again means three days with no damage. Rabbi Meir says attested means testimony three times, and harmless means children can touch it and it will not gore.",
+   "quote": "A harmless one is one that children can touch and it will not gore.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bad-record-only-for-its-own-kind": [
+  {
+   "find": "record-holds-only-for-its-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:2",
+   "account": "An ox may be an attested danger for its own kind and not others, for people and not beasts, for children and not adults. Asked about one that gores only on the Sabbath, Rabbi Judah says it pays full on Sabbaths and half on weekdays. It is harmless again after three Sabbaths without injury.",
+   "quote": "After it refrains from doing injury for three Sabbath days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "example-must-use-every-clause": [
+  {
+   "find": "example-must-use-every-clause",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:9",
+   "account": "Rabbi Meir reads 'they shall sell the live ox and divide its price, they shall also divide the dead animal' on a case where the carcass is worth nothing. Rabbi Judah says: such is the law, but you have fulfilled the first half of the verse and not the second. He names a case where the corpse is worth 50.",
+   "quote": "Such indeed is the halachah, but you have fulfilled the verse ‘they shall sell the live ox and divide its price’, and you have not fulfilled the verse",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "half-of-half-when-in-doubt": [
+  {
+   "find": "half-of-a-half-when-in-doubt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:1",
+   "account": "An ox gored a cow and her newborn is found dead beside her, and none knows if she gave birth before. The owner pays half for the cow and a quarter for the newborn. In the reverse case, when a cow gored and her young is at her side, half is paid from the cow's value and a quarter from the young's.",
+   "quote": "the owner of the ox pays half damages for the cow and one quarter damages for the newborn",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "added-charge-falls-with-the-base": [
+  {
+   "find": "second-charge-rests-on-the-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:3",
+   "account": "Two witnesses prove theft and two others prove killing or sale. If both pairs are false, the first pay twofold and the last threefold. If one of the second set is false, that evidence is void. If one of the first set is false, all is void, since with no theft there is no slaughtering or selling.",
+   "quote": "if there is no evidence for stealing there is no evidence for slaughtering or selling",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "second-charge-rests-on-the-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:2",
+   "account": "The charge can be built from parts: theft by two witnesses, and killing or sale by two others. Together they bring fourfold or fivefold restitution.",
+   "quote": "according to the evidence of two witnesses and killed it or sold it according to the evidence of two others, he must make fourfold or fivefold restitution",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "second-charge-rests-on-the-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:4",
+   "account": "If the theft is proved by two but the killing or sale only by one witness or his own word, he pays twofold and not fourfold or fivefold.",
+   "quote": "slaughtered it or sold it according to the evidence of one witness or according to his own evidence, he makes twofold restitution",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "he-does-it-to-himself-is-no-licence": [
+  {
+   "find": "her-own-waste-is-no-licence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:6",
+   "account": "Rabbi Akiva fined a man 400 zuz for loosing a woman's hair. Given time, he broke a jug with an issar's worth of oil before her, and she loosed her hair and put the oil on her head by hand. He had set up witnesses, and asked if he should pay 400 for such a one. Akiva said, 'You have said nothing.' One who injures himself has no right to do so but is not liable; others who injure him are.",
+   "quote": "If a man injures himself, even though he has no right to do so, is not liable. But others who injure him are liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wish-for-secrecy-is-a-stop-sign": [
+  {
+   "find": "do-not-draw-from-a-suspect-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:9",
+   "account": "One does not buy wool, milk or kids from herdsmen, nor fruit from orchard guards. Wool garments from women in Judea, flax from women in Galilee, and calves in the Sharon are allowed. In all cases where the seller says to hide them it is forbidden. Eggs and fowls may be bought in any case.",
+   "quote": "in all cases in which [the seller] says to hide them away, it is forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-not-draw-from-a-suspect-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:1",
+   "account": "One may not take change from the chest of an excise collector or the wallet of tax collectors, or take charity from them. It may be taken from them at their own house or in the market.",
+   "quote": "One may not make change from the chest of an excise collector or from the wallet of tax collectors",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "theft-reported-before-the-find": [
+  {
+   "find": "public-report-before-the-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:3",
+   "account": "A man recognizes his utensils or books in another's hands. If a report of theft had gone out, the purchaser swears how much he paid and takes that price. If not, the owner has no power, for I might say that he first sold them to another and this one bought from him.",
+   "quote": "I might say that he had first sold them to another and this one bought it from him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-doubt-over-many-hands-or-one": [
+  {
+   "find": "one-of-you-did-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:11",
+   "account": "Two oxen pursue a third and it is injured. Each owner says 'your ox did it', and both are exempt. If both oxen were owned by one man, both are obligated.",
+   "quote": "they are both exempt. However, if they were both owned by one man, they are both obligated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "sure-of-the-debt-unsure-of-the-payment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:7",
+   "account": "A man says 'I robbed you', or 'you lent me' or 'deposited with me, but I do not know whether I returned it'. He must repay. If he says 'I do not know whether I robbed you', or borrowed, or received it, he is exempt.",
+   "quote": "but I do not know whether I returned it or not” he is obligated to repay",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pay-what-you-gained-or-what-he-lost": [
+  {
+   "find": "pay-the-gain-or-pay-the-loss",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 2:2",
+   "account": "A beast that eats fruit in the public domain is exempt, but the owner pays any benefit. If it ate from the middle of the marketplace or in front of a shop, he pays the benefit; from the sides of the market or inside the shop, he pays the damage. For clothing or utensils it ate he pays half.",
+   "quote": "from the middle of the marketplace, [the owner] pays what [the animal] benefited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "pay-the-gain-or-pay-the-loss",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:2",
+   "account": "If a flock fell into a garden and benefited, he pays the benefit. If it went down in its usual way and did damage, he pays the damage, measured by what a seah's space in that field was worth before and is worth now. Rabbi Shimon says that for fully grown produce he repays produce, seah for seah.",
+   "quote": "They assess what a seah’s space of ground in that field was worth before and what it is worth now.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grace-for-the-tool-not-for-the-person": [
+  {
+   "find": "people-get-no-first-pass",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 2:6",
+   "account": "Human beings are always an attested danger, whether the act was inadvertent or deliberate and whether they were awake or asleep. If a man blinds another's eye or breaks his utensils, he pays full damages.",
+   "quote": "Human beings are always an attested danger, whether the damage is caused inadvertently or deliberately",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-if-he-guarded-as-one-should": [
+  {
+   "find": "how-much-guarding-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:9",
+   "account": "The owner tied the ox or locked it up properly, and it still got out. Rabbi Meir holds him liable in every case. Rabbi Judah holds him liable for a harmless ox but not for an attested one, since the verse speaks of one not guarded. Rabbi Eliezer says its only guarding is the knife.",
+   "quote": "Rabbi Eliezer says: “Its only guarding is the knife.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-much-guarding-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:1",
+   "account": "A man penned his flock and shut it in properly, and it got out and did damage: he is exempt. If he had not shut it in properly, he is liable. If the pen was broken through at night or by bandits he is not liable, and if bandits led the flock out they are liable.",
+   "quote": "If a man brought his flock into a pen and shut it in properly and it went out and caused damage, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pays-for-what-is-usually-inside": [
+  {
+   "find": "pay-for-what-is-usually-inside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:5",
+   "account": "A stack is burned with utensils in it. Rabbi Judah says he pays for what was in it, the Sages only for a stack of wheat or barley. They agree that for a large building he pays for everything, since men leave their goods in their houses.",
+   "quote": "for such is the custom among men to leave [their goods] in their houses",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gravest-penalty-has-the-shortest-list": [
+  {
+   "find": "heavy-penalty-narrow-scope",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 7:1",
+   "account": "Twofold restitution applies to what has life and what has not. Fourfold and fivefold apply only to an ox or a sheep, by the words of the verse. One who steals from a thief does not pay twofold.",
+   "quote": "More encompassing in use is the rule of twofold restitution than the rule of fourfold or fivefold restitution",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-split-into-heads-each-with-its-own-measure": [
+  {
+   "find": "five-heads-each-with-its-own-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:1",
+   "account": "The five are injury, pain, healing, lost income and indignity. Injury is measured by worth at market before and after; pain by what such a man would take to suffer it; lost income as if he were a watchman, since the limb is already paid for. Healing is owed until fully healed, and indignity only if intended.",
+   "quote": "He who wounds his fellow is liable to compensate him on five counts: for injury, for pain, for healing, for loss of income and for indignity.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "five-heads-each-with-its-own-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:3",
+   "account": "Heads drop out by the case: a man who wounds his own Hebrew slave owes all but loss of income. For a Canaanite slave he owes all five, though Rabbi Judah says slaves get none for indignity.",
+   "quote": "he is liable on all five counts, except loss of income if it was his slave",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fixed-sum-or-each-persons-standing": [
+  {
+   "find": "set-tariff-against-weighing-the-person",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:6",
+   "account": "A blow on the ear costs a sela, or a maneh by another tradition; a slap 200 zuz; the back of the hand, or loosing a woman's hair, 400. All is by the person's honour, the text says. Rabbi Akiva says even the poor in Israel count as free people who have lost their possessions.",
+   "quote": "Even the poor in Israel are regarded as free people who have lost their possessions",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "loss-valued-at-one-named-moment": [
+  {
+   "find": "value-fixed-at-one-moment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:1",
+   "account": "A man stole wood and made utensils, or wool and made garments, or a cow that later bore young. He pays by the value at the moment of theft. A cow already pregnant when stolen is repaid as a cow about to bear. This is called the general rule for all robbers.",
+   "quote": "all robbers make restitution according to [the value of the stolen object] at the moment of theft",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wrong-work-paid-at-the-lower-of-cost-and-gain": [
+  {
+   "find": "lesser-of-cost-and-gain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:4",
+   "account": "If the dyer's cauldron burned the wool, he pays its value. If he dyed it badly, the owner pays the cost of dyeing or the improvement, whichever is less. If he dyed it black for red, Rabbi Meir has the dyer pay for the wool; Rabbi Judah again uses the lesser of the two.",
+   "quote": "if the cost of the dying was worth more than the improvement, he must pay only [the value of the] improvement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "derived-case-gets-no-more-than-its-source": [
+  {
+   "find": "derived-rule-no-stricter-than-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 2:5",
+   "account": "For goring in the injured party's domain, Rabbi Tarfon says full damages and the Sages say half. He argues that since foot and tooth, exempt in public, pay full there, horn, which pays half in public, should pay full. They reply that half in public can yield only half here. He recasts it, deriving horn from foot, and they give the same answer.",
+   "quote": "It is enough if the inferred law is as strict as that from which it is inferred",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "example-gives-the-test",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:7",
+   "account": "An ox and all other beasts are alike for falling into a pit and seven other laws, and so are wild animals and birds. 'An ox or an ass' is written because Scripture spoke of prevailing conditions.",
+   "quote": "But Scripture spoke of prevailing conditions.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "net-the-harm-and-pay-the-rest": [
+  {
+   "find": "net-the-harm-pay-the-excess",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:8",
+   "account": "Two harmless oxen hurt each other: half-damages are paid on the greater hurt. Two attested ones: full. If mixed, the attested one pays full on the excess and the harmless one half. The same holds for two men and for man and ox; Rabbi Akiva has even a harmless ox pay full to a man.",
+   "quote": "the owner pays half-damages for that one which suffered the greater hurt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-penalties-stack": [
+  {
+   "find": "heaviest-penalty-swallows-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:5",
+   "account": "One who strikes father or mother and leaves a wound, or wounds another on the Sabbath, owes none of the five counts because he is liable for his life. One who wounds his own Canaanite slave owes none either, and no reason is given. By contrast, 8:3 says that one who left no wound on a parent, or wounded another on Yom Kippur, owes all five.",
+   "quote": "he is not liable for any of the [five] counts because he is liable for his life",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "heaviest-penalty-swallows-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:10",
+   "account": "If a man's ox lit a heap of produce on Shabbat he is obligated. If he lit it himself he is exempt, because he is liable for his life.",
+   "quote": "he lit a heap of produce on Shabbat he is exempt, because he is liable for his life",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "debt-sleeps-until-he-can-own": [
+  {
+   "find": "debt-sleeps-until-they-can-pay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:4",
+   "account": "It is a losing proposition to meet a deaf-mute, an idiot or a minor: who injures them owes, and they owe nothing. So too with a slave or a married woman, but these pay after some time, if she is divorced or he is freed.",
+   "quote": "However, they pay after some time; if the woman was divorced or the slave freed they are liable for restitution.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hands-back-the-thing-whose-worth-is-gone": [
+  {
+   "find": "here-is-yours-before-you",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:2",
+   "account": "If a stolen coin cracked, fruit rotted or wine soured, he pays the value at the theft. If the coin went out of use, terumah became unclean, leaven met Passover, or a beast was condemned, he may say 'here is what is yours before you'. Rabbi Meir allows that for slaves who grew old.",
+   "quote": "if he stole a coin and it went out of use, or “Heave offering” (terumah) and it became ritually unclean, or leaven and the time of Passover arrived",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "go-any-distance-for-the-debt-not-for-the-fine": [
+  {
+   "find": "chase-him-for-the-debt-not-the-fine",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:5",
+   "account": "One who robbed a perutah's worth and swore falsely must take it to him even as far as Medea. He may not give it to the man's son or agent but may give it to the agent of the court. If the man died, he returns it to his heirs.",
+   "quote": "he must take it to him even as far as Medea",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "chase-him-for-the-debt-not-the-fine",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:6",
+   "account": "If he repaid the value but not the fifth, or was forgiven all but less than a perutah of the value, he need not go after him. If he paid the fifth but not the value, or a perutah of the value is left, he must.",
+   "quote": "If he had repaid him the [added] fifth but not the value",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trace-only-what-can-carry-a-claim": [
+  {
+   "find": "stolen-goods-already-eaten",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:1",
+   "account": "A man stole and fed it to his children or left it before them: they are exempt. If it was something subject to mortgage, they are liable to restore it.",
+   "quote": "But if it was something which is subject to mortgage (that is, real estate), they are liable to make restitution.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "secret-return-is-closed-by-the-owners-count": [
+  {
+   "find": "quiet-return-and-the-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:8",
+   "account": "A man stole a lamb from the flock and restored it, and it died or was stolen again: he is responsible. If the owner knew neither of its theft nor of its return and counted the flock and found it complete, the thief is exempt.",
+   "quote": "If the owner knew neither of its theft nor of its return and counted the flock and found it complete, the thief is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-who-enabled-part-pays-the-whole": [
+  {
+   "find": "part-enabling-counts-as-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 1:2",
+   "account": "Of anything I am responsible to guard, I have made its damage possible. If I made it possible in part, I must pay as if I had made it possible in full.",
+   "quote": "I must make restitution for that injury as if I totally rendered it possible to do injury",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "provoked-harm-stays-off-its-record": [
+  {
+   "find": "driven-to-it-does-not-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:4",
+   "account": "An ox from the stadium is not put to death. The words 'when it will gore' are read as excluding a case where others cause it to gore.",
+   "quote": "“When it will gore” (Exodus 21:28), and not “When others cause it to gore.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "usual-way-in-full-odd-way-half": [
+  {
+   "find": "usual-way-full-odd-way-half",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 2:1",
+   "account": "A beast that breaks things as it walks pays full; if it kicked, or pebbles flew from its feet, half. If it broke a vessel and that fell on another, full for the first and half for the second. Fowls follow the same rule unless their feet were entangled or they were jumping.",
+   "quote": "for the first one pays full damages and for the other half damages",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "usual-way-full-odd-way-half",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 2:3",
+   "account": "A dog or goat that jumped from a roof and broke vessels pays full. A dog took a cake to a stack of grain, ate the cake and burned the stack: full for the cake, half for the stack.",
+   "quote": "For the cake [the owner] pays full damages And for the stack of grain [the owner] pays half damages.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "equal-right-to-the-way-neither-pays": [
+  {
+   "find": "equal-right-to-the-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:6",
+   "account": "Two are walking in the public domain, one running and one walking, or both running, and they injure one another. Neither is liable.",
+   "quote": "the one running and the other walking, or both running and they injured one another, neither is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "equal-right-to-the-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 3:7",
+   "account": "By contrast, one who splits wood in a private domain and hurts someone in public, or in public and hurts someone in private, or from one private domain to another, is liable.",
+   "quote": "if he was in a private domain and injured anyone in another private domain, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "aim-or-result-stated-for-each-penalty": [
+  {
+   "find": "meant-one-hit-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:6",
+   "account": "An ox rubs against a wall that falls on a man, or means to kill an animal and kills a man, or means one kind of victim and kills another. It is exempt from death.",
+   "quote": "if it intended to kill an animal and it killed a man",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "meant-one-hit-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:4",
+   "account": "An ox aims at another ox and strikes a woman who miscarries: the owner owes nothing for the offspring. A man who aims at his fellow and strikes her must pay. The worth is assessed by her value before and after; Rabban Shimon ben Gamaliel objects that a birth raises her value, and assesses the offspring itself.",
+   "quote": "But if a man intended to strike his fellow and struck a woman and her offspring came forth [as a miscarriage], he must pay the value of the offspring.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-far-a-spreading-harm-is-yours": [
+  {
+   "find": "how-far-the-spread-is-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:4",
+   "account": "If fire passed over a fence four cubits high, a public way or a river, he is exempt. For fire lit in his own domain, Rabbi Eleazar ben Azariah looks at it as in the middle of a kor's space, Rabbi Eliezer says sixteen cubits, like a public highway, and Rabbi Akiva fifty. Rabbi Shimon says all is by the nature of the fire. No ruling is given.",
+   "quote": "If it passed over a fence four cubits high, or over a public way, or over a river, he is exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whose-thing-reached-over-the-line": [
+  {
+   "find": "whose-thing-stuck-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:6",
+   "account": "A spark flies from under a hammer and does damage: he is liable. A camel's load of flax reaches into a shop and catches fire: the camel's owner is liable. If the shopkeeper left his light outside, he is liable; Rabbi Judah says not if it was a Hanukkah light.",
+   "quote": "But if the shopkeeper left his light outside, the shopkeeper is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "did-the-neighbours-fail-too": [
+  {
+   "find": "everyones-disaster-or-only-yours",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:5",
+   "account": "A stolen field is seized by tyrants. If the whole district suffered, the robber may say 'what is yours is in front of you'; if it was on his account, he must provide another field. If a flood swept it away, he may say the same as the first.",
+   "quote": "if the whole district suffered, he may say to him, “Here, what is yours is in front of you.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "charged-by-the-kind-of-thing-it-caught": [
+  {
+   "find": "same-hazard-charged-by-what-it-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:6",
+   "account": "An ox and its trappings fall into a pit: the owner of the pit is liable for the beast and exempt for the trappings. If the ox was deaf, insane or young, he is liable. If a boy, a girl, a slave or a bondwoman fell in, he is not. No reason is given.",
+   "quote": "If a boy or a girl or a slave or a bondwoman fell in, he is not liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-hazard-charged-by-what-it-caught",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:5",
+   "account": "A man sets fire to a stack with utensils in it, and they burn too. Rabbi Judah has him pay for all that was in it. The sages have him pay only for a stack of wheat or barley. They agree that for a large building he pays for everything in it, since people leave their goods in their houses.",
+   "quote": "“He need only pay for a stack of wheat or barley.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "some-losses-owed-only-if-meant": [
+  {
+   "find": "one-fall-two-tests-of-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:1",
+   "account": "One who shames a naked, blind or sleeping man is liable. A sleeping man who shames another is exempt. One who falls from a roof and both injures and shames is liable for the injury and not for the shame, since a man is liable only when he intended it.",
+   "quote": "If a man fell from the roof and caused injury and inflicted indignity, he is liable for the injury but not for the indignity",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "could-the-other-have-got-out": [
+  {
+   "find": "same-loss-turns-on-who-was-held",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:5",
+   "account": "A man sets fire to a stack. If a kid was tied to it and a slave stood near by, and both burned, he is liable. If the slave was tied and the kid stood near by, he is not liable. The same two are lost in both cases.",
+   "quote": "If a kid was fastened to it [to the stack] and a slave stood near by, and they were burnt with it, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason for the difference; that the one held in place decides is a reader's inference from the two cases.",
+   "checked": "opened"
+  }
+ ],
+ "paid-and-still-not-forgiven": [
+  {
+   "find": "payment-is-not-the-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 8:7",
+   "account": "Even though he pays, he is not forgiven until he seeks forgiveness, learned from Abimelech being told to restore and be prayed for. That the one who must forgive should not be cruel is learned from Abraham, who prayed and Abimelech was healed.",
+   "quote": "Even though a man pays [him that suffers the indignity], he is not forgiven until he seeks [forgiveness] from him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-applied-to-its-own-result-down-to-a-floor": [
+  {
+   "find": "fine-on-the-fine-down-to-a-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:7",
+   "account": "He paid the value and swore falsely about the added fifth. He pays a fifth on the fifth, and so on, until it is less than a perutah's worth.",
+   "quote": "he must pay a fifth on the fifth [and so on] until the value [of the added fifth] becomes less than a perutah’s worth",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owner-has-given-up-hope": [
+  {
+   "find": "owner-gave-up-hope",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 10:2",
+   "account": "Excise collectors or bandits took his donkey or coat and gave him another: it is his own, since the original owners gave up hope. What one saves from flood, troops or bandits is his if the owner gave up hope; so too a swarm of bees.",
+   "quote": "they are his own, since the original owners gave up hope of recovering them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fate-of-the-thing-apart-from-blame-of-its-owner": [
+  {
+   "find": "the-danger-goes-either-way-only-the-owners-debt-varies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:5",
+   "account": "An ox gores a person and he dies. If it was an attested danger the owner pays the ransom; if it was accounted harmless he does not. In both cases the ox is under the death penalty, and so too if it killed a son or a daughter.",
+   "quote": "In both cases the ox is obligated for the death penalty.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "paid-to-the-office-stays-there": [
+  {
+   "find": "paid-to-the-office-stays-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 9:12",
+   "account": "One who had robbed a convert gave the money to the men of the priestly watch and then died. His inheritors cannot recover it from the priests, from the verse that whatever a man gives to a priest shall be his. In the mishnah before, where he brought the money and the offering and then died, the money goes to his sons.",
+   "quote": "gave the money to the men of the priestly watch and then died, his inheritors cannot recover it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-verdict-is-the-cut-off-for-changes": [
+  {
+   "find": "after-the-verdict-no-transfer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 4:8",
+   "account": "If an ox is going out to be stoned and its owners dedicate it, it is not dedicated, and if slaughtered its flesh is forbidden. If they did so before its sentence was complete, it is dedicated and its flesh is permitted.",
+   "quote": "But if before its sentence was complete its owner dedicated it, it is dedicated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "last-to-add-or-leave-it-open-answers": [
+  {
+   "find": "last-hand-is-liable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 6:4",
+   "account": "One brings fire and then another wood: he that brought the wood is liable. If the wood came first, he that brought the fire is. If another fanned the flames, he is liable; if the wind did, all are exempt.",
+   "quote": "If another came and fanned the flames, the one who fanned the flame is liable. If the wind fanned the flame, they are all exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "last-hand-is-liable",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Kamma 5:6",
+   "account": "Two partners own a pit. One goes over it and does not cover it, then the other does the same: the second is liable. If the first covered it and the second found it uncovered and did not cover it, the second is liable.",
+   "quote": "the other also went over it and did not cover it, the second one is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

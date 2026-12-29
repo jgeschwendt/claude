@@ -1,0 +1,1428 @@
+{
+ "watch-seven-days": [
+  {
+   "find": "one-day-of-watching",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:3",
+   "account": "One trod on a bird, or knocked it against a wall, or an animal trampled it, and it still jerks its limbs. If it stayed alive twenty-four hours and was then slaughtered, it is valid.",
+   "quote": "and it remained alive after this for twenty-four hours, and it was thereafter slaughtered, it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-i-but-the-lord": [
+  {
+   "find": "kinds-told-by-signs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:6",
+   "account": "The marks of cattle and wild animals are stated in the Torah. Those of birds are not, but the sages said that every bird that seizes prey is unclean, and every bird with an extra toe, or with a crop and a gizzard that can be peeled, is clean. Rabbi Elazar bar Zadok adds that a bird that parts its toes is unclean.",
+   "quote": "The characteristics of birds are not stated, but the sages said: every bird that seizes its prey is unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "kinds-told-by-signs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:7",
+   "account": "Locusts have four marks; Rabbi Yose says that its name must also be locust. Fish have fins and scales; Rabbi Judah asks for at least two scales and one fin. Scales and fins are then defined.",
+   "quote": "Rabbi Yose says: its name must be locust",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "record-the-retraction": [
+  {
+   "find": "changed-mind-kept-in-record",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:4",
+   "account": "On an animal whose throat organs were cut wrongly Rabbi Yeshevav says nevelah and Rabbi Akiva says terefah. Rabbi Yeshevav states a general rule in the name of Rabbi Joshua, by which a fault in the slaughtering makes it nevelah. The mishnah ends by saying that Rabbi Akiva agreed with him.",
+   "quote": "And Rabbi Akiba [ultimately] agreed with him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the rule is what moved him is a reader's inference; the text only sets one after the other.",
+   "checked": "opened"
+  }
+ ],
+ "one-act-judged-two-ways": [
+  {
+   "find": "doer-punished-work-stands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:1",
+   "account": "One who slaughters on Shabbat or Yom Kippur is liable for his own life. The slaughtering is valid.",
+   "quote": "One who slaughtered on Shabbat or Yom Kippur, even though he is liable for his own life, the slaughtering is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doer-punished-work-stands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:1",
+   "account": "A person slaughters an animal and its young, both unconsecrated, outside the sanctuary. Both are valid to eat, but he who slaughtered the second incurs forty lashes.",
+   "quote": "they are both valid, but [he who slaughtered] the second incurs forty lashes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clear-place-rules-the-dark-one": [
+  {
+   "find": "term-fixed-by-its-other-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:5",
+   "account": "The \"one day\" on which mother and young may not both be killed means the day with the night before it. Rabbi Shimon ben Zoma derives it from \"one day\" in the creation story, where it is the day and the night preceding it.",
+   "quote": "so too the “one day” mentioned in connection with “it and its young” means the day and the night preceding it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-quotes-the-coming-excuse": [
+  {
+   "find": "good-purpose-no-licence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:5",
+   "account": "One may not take the mother with the young even for the sake of purifying the metzora.",
+   "quote": "One may not take the mother with the young even for the sake of purifying the metzora",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "checker-finishes-the-small-rest": [
+  {
+   "find": "duty-passes-to-who-sees",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:4",
+   "account": "A person slaughtered and did not cover the blood, and another person saw it. The other must cover it.",
+   "quote": "If a person slaughtered and did not cover up the blood and another person saw it, the other must cover it up",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "filed-by-subject-with-its-own-date": [
+  {
+   "find": "made-later-written-in-its-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:6",
+   "account": "The nerve is forbidden in clean animals only; Rabbi Judah says in unclean ones too. He argues that it was forbidden from the time of Jacob's sons, when unclean animals were still allowed to them. They reply that the law was ordained at Sinai but written in its proper place.",
+   "quote": "this law was ordained at Sinai but was written in its proper place",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-scope-line-opens-each-rule": [
+  {
+   "find": "same-scope-line-opens-each-law",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:1",
+   "account": "The law of \"it and its young\" is in force in the land and outside, with the Temple and after it, for unconsecrated and consecrated animals.",
+   "quote": "applies both within the land of Israel and outside it, both during the existence of the Temple and after it, in respect of both unconsecrated and consecrated animals",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-scope-line-opens-each-law",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:1",
+   "account": "Covering the blood has the same opening, but it applies to unconsecrated animals only. It covers wild animals and birds, at one's disposal or not.",
+   "quote": "It applies to unconsecrated animals but not to consecrated animals",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-scope-line-opens-each-law",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:1",
+   "account": "The law of the sciatic nerve opens with it for both sorts of animals. Then come its own limits: cattle and wild animals, right and left hip, not birds.",
+   "quote": "[The prohibition of] the sciatic nerve is in force both within the land and outside it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-scope-line-opens-each-law",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:1",
+   "account": "The priest's shoulder, cheeks and stomach open with it, for unconsecrated and not for consecrated animals.",
+   "quote": "The [law of] the shoulder and the cheeks and the stomach is in force both within the Land and outside it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-scope-line-opens-each-law",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 11:1",
+   "account": "The first of the fleece opens with it, again for unconsecrated animals only.",
+   "quote": "The law of the first of the fleece is in force both within the Land and outside it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-scope-line-opens-each-law",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:1",
+   "account": "Letting the mother bird go opens with it, for unconsecrated birds and not for consecrated ones.",
+   "quote": "The law of letting [the mother bird] go from the nest is in force both within the holy land and outside it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "each-stricter-in-its-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:6",
+   "account": "The ban on fat is stricter in that sacrilege, piggul, leftover and uncleanness apply to it. The ban on blood is stricter in that it covers cattle, wild animals and birds, clean and unclean, while fat covers clean cattle only.",
+   "quote": "In certain respects the prohibition of the fat is stricter than the prohibition of the blood, and in certain respects the prohibition of the blood is stricter than the prohibition of the fat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-law-wider-than-its-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 11:1",
+   "account": "The priest's shoulder, cheeks and stomach are of stricter application than the first of the fleece. The first law applies to herds and flocks, many or few. The second applies only to sheep, and only when there are many.",
+   "quote": "is of stricter application than the law of the first of the fleece",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-law-wider-than-its-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:1",
+   "account": "Covering the blood is of broader application than letting the mother bird go. The first applies to wild animals and birds, at one's disposal or not. The second applies only to birds, and only to those not at one's disposal.",
+   "quote": "The law of covering up the blood is of broader application than the law of letting [the mother bird] go",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-combination-gets-its-line": [
+  {
+   "find": "every-combination-worked-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:1-2",
+   "account": "An animal and its young are slaughtered on one day. The text goes through both ordinary, both consecrated or one of each, both outside or both inside, and then the mixed places for two alike. Each case tells if each animal is valid, and who has karet, lashes or nothing.",
+   "quote": "If both were unconsecrated and [the first was slaughtered] inside [the sanctuary] and [the second] outside, the first is invalid and [he who slaughtered it is] not liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-parts-when-touched-count-as-the-whole": [
+  {
+   "find": "touching-the-shred-is-touching-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:4",
+   "account": "A hide has an olive's bulk of unclean flesh clinging to it. One who touches a shred hanging from it, or a hair that was opposite to it, becomes unclean.",
+   "quote": "one who touches a shred hanging from it, or a hair that was opposite to it, he becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "fatal-list-harmless-list-one-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:1",
+   "account": "A list of defects makes cattle terefah: a pierced gullet, a cut windpipe, a pierced heart cavity, a severed cord, a fall from a roof and more. Then the rule: if an animal with such a defect could not go on living, it is terefah.",
+   "quote": "This is the rule: if an animal with a similar defect could not continue to live, it is terefah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fatal-list-harmless-list-one-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:2",
+   "account": "The matching list does not fail. The windpipe is only pierced or cracked; the heart is pierced but not to its cavity; the spine is broken but the cord whole; an olive's size of the liver remains. An animal stripped of its hide is disputed: Rabbi Meir says valid, the rabbis invalid.",
+   "quote": "If the spine was broken but the cord was not severed; If the liver was removed but an olive's size of it remained",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fatal-list-harmless-list-one-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:3-4",
+   "account": "The two lists are made again for birds. A bird that fell in the fire fails if its innards turned green and passes if they stayed red. Broken wings or legs pass; if the down is gone, Rabbi Judah says it fails.",
+   "quote": "If they turned green, it is invalid, But if they remained red it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "material-by-what-grows-in-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:7",
+   "account": "One may cover blood with fine dung, fine sand, lime, clay, or brick ground to powder. Coarse dung or sand and unground brick will not do, nor a vessel turned over it. Rabban Shimon ben Gamaliel gives the rule: anything in which plants would grow.",
+   "quote": "one may cover it with anything in which plants would grow; but one may not cover it with anything in which plants would not grow",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "boundary-anyone-can-check-on-the-spot": [
+  {
+   "find": "named-part-bounded-by-joints",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:4",
+   "account": "The shoulder is from the joint up to the shoulder-socket of the forelimb. The matching part of the hind leg is the thigh, though Rabbi Judah bounds it otherwise. The cheek is from the joint of the jaw to the last protrusion of the windpipe.",
+   "quote": "From the joint up to the shoulder-socket of the forelimb, and this is the same for the nazirite",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-threshold-used-by-many-rules": [
+  {
+   "find": "one-carve-out-in-three-rules",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:1",
+   "account": "All flesh is forbidden to be cooked in milk except the flesh of fish and of locusts. It may not be placed on the table with cheese, with the same exception. One who vows not to eat meat is allowed the flesh of fish and locusts.",
+   "quote": "One who vows not to eat meat, he is allowed to eat the flesh of fish and locusts.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "where-one-holds-the-other-does-not": [
+  {
+   "find": "where-one-holds-the-other-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:4",
+   "account": "The back of the neck is the place for nipping a bird's head and the front the place for slaughter. So each place that is fit for one is unfit for the other. Side cases are given for each.",
+   "quote": "the place which is appropriate for slaughtering is inappropriate for nipping, and the place which is appropriate for nipping is inappropriate for slaughtering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "where-one-holds-the-other-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:5",
+   "account": "The age that qualifies turtle doves disqualifies pigeons, and the reverse. When the neck feathers begin to turn yellow, both kinds are disqualified.",
+   "quote": "At the period when the neck feathers begin to turn yellow in either kind they are disqualified",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "where-one-holds-the-other-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:6",
+   "account": "The pattern is run through other laws: red cow and heifer, disabilities of priests and of Levites, earthenware and other vessels, wooden and metal things, bitter and sweet almonds. Each half is stated, then turned round.",
+   "quote": "When bitter almonds are subject to tithing sweet almonds are exempt, and when sweet almonds are subject to tithing bitter almonds are exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "where-one-holds-the-other-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:7",
+   "account": "More pairs follow: where there is a power to sell there is no fine, and the reverse; when the shofar is blown there is no havdalah, and the reverse. A drink called temed swaps two rules at the moment it ferments. The shofar pair is worked out for a festival before and after Shabbat.",
+   "quote": "Whenever there is [the power] to sell, there is no fine, and whenever there is a fine there is no power to sell",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-goes-by-one-feature-of-the-build": [
+  {
+   "find": "no-part-no-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:1",
+   "account": "The ban on the sciatic nerve applies to cattle and wild animals, on the right and the left hip. It does not apply to a bird, because a bird has no socket on its hip.",
+   "quote": "But it does not apply to a bird because it does not have a socket",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "no-part-no-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:4",
+   "account": "Rabbi Yose the Galilean reasons that whatever is banned as nevelah is banned from being cooked in milk. That would take in fowl. But Scripture says \"in its mother's milk\", and this shuts out fowl, which has no mother's milk.",
+   "quote": "“In its mother’s milk;” this excludes fowl which has no mother's milk",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-is-one-breach-counted-by": [
+  {
+   "find": "pair-counted-once-or-twice",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:3",
+   "account": "A man eats an olive's bulk of the sciatic nerve from one thigh and another olive's bulk from the other thigh. He incurs eighty stripes. Rabbi Judah says he incurs only forty.",
+   "quote": "he incurs eighty stripes. Rabbi Judah says: he incurs only forty stripes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sealed-it-is-safe-with-any-hole-it-is-not": [
+  {
+   "find": "sealed-until-pierced",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:5",
+   "account": "A stopped-up thigh-bone of a nevelah or sheretz leaves the one who touches it clean; if it is at all pierced it conveys uncleanness. The bone of a corpse or a consecrated animal conveys it either way. Carrying follows contact: what cannot do it by contact cannot by carrying.",
+   "quote": "if it was stopped up, he who touches it remains clean, but if it was at all pierced it conveys uncleanness by contact",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sealed-until-pierced",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:6",
+   "account": "A sheretz egg with an embryo in it is clean. If it was pierced, however small the hole, it is unclean.",
+   "quote": "If it was pierced, however small the hole was, it is unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-way-by-touch-so-none-by-carrying": [
+  {
+   "find": "no-first-way-no-second-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:5",
+   "account": "The rules for touching a stopped-up or pierced thigh-bone are given. The text asks how we know the same for carrying. It cites \"he that touches and he that carries\" and concludes that carrying follows contact both ways.",
+   "quote": "And anything that cannot [become unclean] by contact, cannot become [unclean] by carrying.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "longest-pause-is-as-long-as-the-act": [
+  {
+   "find": "pause-as-long-as-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:3",
+   "account": "While slaughtering, the knife or his clothes fall and he picks them up, or he sharpens the knife, or he tires and his friend comes to go on. If he delayed as long as it takes to slaughter, it is invalid. Rabbi Shimon says the measure is the time it takes to examine the slaughtering.",
+   "quote": "or if he got tired and his friend came and [continued] slaughtering, if he delayed the time that it takes to slaughter, it is invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bad-part-off-before-the-act-that-settles-the-whole": [
+  {
+   "find": "two-cuts-other-order",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:4",
+   "account": "A fetus puts out a limb. If it is cut off at once and then the mother is slaughtered, its flesh is clean. If the mother is slaughtered first and then it is cut off, Rabbi Meir says the flesh is unclean as if it touched nevelah. The sages say that it is only like what touched a slaughtered terefah.",
+   "quote": "If he slaughtered the mother first and then cut if off, the flesh [of the fetus] is unclean like that which had touched nevelah, the words of Rabbi Meir",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "later-buyer-acted-first-and-keeps-it": [
+  {
+   "find": "first-right-lost-to-first-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:3",
+   "account": "Two people bought a cow and its young. He who bought first can slaughter first. But if the second went before him, he holds his advantage.",
+   "quote": "he who bought first can slaughter first; but if the second preceded him, he holds his advantage",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "breach-counted-at-the-act-that-completes-it": [
+  {
+   "find": "penalty-by-order",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:3",
+   "account": "A cow and then its two calves: eighty lashes. The two calves and then the cow: forty. The cow, its calf, then the calf's calf: eighty. The cow, the grand-calf, then the calf: forty, though Symmachos in Rabbi Meir's name says eighty.",
+   "quote": "If a person slaughtered a cow and then two of its calves, he is liable for eighty lashes. If he slaughtered its two calves and then the cow, he is liable for forty lashes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-bad-purpose-spoils-the-joint-act": [
+  {
+   "find": "one-bad-partner-spoils",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:2",
+   "account": "If two persons held the knife and slaughtered, even with one cutting higher and one lower, it is valid.",
+   "quote": "If two persons held the knife and slaughtered, even if one cut higher up and the other cut lower down [in the neck], the slaughtering is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-bad-partner-spoils",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:8",
+   "account": "Slaughter as a sacrifice to mountains, seas or deserts is invalid. If two held one knife, one meaning that and the other a legitimate purpose, it is invalid.",
+   "quote": "one intending it as a sacrifice to one of these things and the other for a legitimate purpose, the slaughtering is invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-bad-partner-spoils",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:10",
+   "account": "Two hold one knife over an ordinary animal outside the court. One declares it to be one of the listed sacrifices and the other means a legitimate purpose. It is invalid.",
+   "quote": "one declaring it to be one of the above and the other intending it for a legitimate purpose, the slaughtering is invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "right-result-that-nobody-did": [
+  {
+   "find": "must-be-done-by-someone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:3",
+   "account": "A knife falls and slaughters an animal, even in the proper way. It is invalid, for the verse says \"you shall slaughter and eat\": what you slaughter, you may eat.",
+   "quote": "If a knife fell down and slaughtered [an animal], even though it slaughtered it in the proper way, the slaughtering is invalid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "must-be-done-by-someone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:4",
+   "account": "If a man covered the blood and it became uncovered, he need not cover it again. If the wind covered it, he must cover it again.",
+   "quote": "If he covered it up and it became uncovered, he need not cover it up again. If the wind covered it up, he must cover it up again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "risk-moves-with-the-right-to-compel": [
+  {
+   "find": "forced-to-deliver-at-peak",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:4",
+   "account": "At these four periods a butcher can be made to slaughter against his will. Even if the ox is worth a thousand dinars and the buyer has paid one, they force him. Therefore if the animal died the loss is the buyer's; at other times it is the seller's.",
+   "quote": "Even if the ox was worth a thousand dinars and the purchaser has only [paid] a dinar, they can force the butcher to slaughter it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sold-whole-or-sold-by-weight": [
+  {
+   "find": "sold-by-lot-or-by-weight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:3",
+   "account": "A man says \"sell me the entrails of a cow\" and the priest's gifts are among them. He gives them to a priest and the seller need not reduce the price. If he bought by weight, he gives them to a priest and the seller must reduce the price.",
+   "quote": "But if he bought them from him by weight, he must give them to a priest, and [the seller] must reduce the price",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bad-part-may-stay-if-anyone-can-see-where-it-is": [
+  {
+   "find": "left-in-because-its-place-is-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:2",
+   "account": "One may send a non-Jew a thigh with the sciatic nerve still in it, because its place is known.",
+   "quote": "One may send to a non-Jew a thigh in which the sciatic nerve has not been removed, because its place is known",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "duty-stays-while-he-keeps-any-part": [
+  {
+   "find": "duty-goes-with-the-last-of-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 11:2",
+   "account": "A man bought the fleeces of his neighbour's flock. If the seller kept some back the seller is liable; if he withheld nothing the buyer is. If he sold the grey and kept the white, or sold the males' wool and not the females', each gives for himself. Fleeces bought from a non-Jew's flock are exempt.",
+   "quote": "If the seller kept some back, the seller is liable, But if he did not withhold anything, the buyer is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-closing-words-where-one-special-time-meets-another": [
+  {
+   "find": "close-that-names-two-high-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:7",
+   "account": "If a festival falls on the day after Shabbat, havdalah is said and the shofar is not blown. The text asks how it is said, and gives \"Who distinguishes between holy and holy\". Rabbi Dosa says \"between the more holy and less holy day\". If the festival falls on the day before Shabbat, the shofar is blown and there is no havdalah.",
+   "quote": "“Who distinguishes between holy and holy.” Rabbi Dosa says: “Who distinguishes between the more holy and less holy day.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The usual wording, for a special day that ends in a working day, is not in the text. That these words are a change from it is known from elsewhere (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "duty-named-as-left-out-of-the-deal": [
+  {
+   "find": "due-kept-out-by-a-word",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:3",
+   "account": "The priest's gifts are owed from slaughtered animals. If he said \"except the gifts\", he is exempt from giving them. The line stands between the case of a share held with a priest or a non-Jew and the case of buying a cow's entrails.",
+   "quote": "If he said, “Except the gifts” he is exempt from giving the gifts.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text does not say who speaks or in what deal; that it is a sale is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "rulings-against-his-usual-leaning-listed": [
+  {
+   "find": "camps-swapped-and-noted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:1",
+   "account": "Bet Shammai let fowl be placed on the table with cheese and Bet Hillel do not. Rabbi Yose says that this is one of the leniencies of Bet Shammai and the stringencies of Bet Hillel.",
+   "quote": "this is one of the leniencies of Bet shammai and the stringencies of Bet Hillel",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "meant-as-food-becomes-food",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:7",
+   "account": "An amniotic sac is found in a slaughtered animal; one who is not fastidious may eat it. It takes no uncleanness. If he intended to eat it, it can take food-uncleanness, but not that of nevelah.",
+   "quote": "If he intended to eat it, it can contract food uncleanness but not the uncleanness of nevelah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "enough-to-be-of-use-to-him": [
+  {
+   "find": "enough-to-be-a-gift",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 11:2",
+   "account": "One gives the priest the weight of five selas in Judah, equal to ten in Galilee. It is bleached wool, not dirty, enough to make a small garment. The verse says \"give him\", which is read as enough to be considered a gift.",
+   "quote": "sufficient to make from it a small garment, for it is written, “Give him,” when there is enough to be considered a gift",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "before-and-after-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:3",
+   "account": "One must cut open an udder and empty its milk, and cut open a heart and empty its blood. If he did not, he has not transgressed the law on its account. Putting fowl on a table with cheese also breaks no negative commandment.",
+   "quote": "he must cut it open and empty it of its milk; if he did not cut it open he has not transgressed the law on its account",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "but-not-in-sight-of-the-people": [
+  {
+   "find": "not-in-the-street",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:9",
+   "account": "One may not slaughter into the sea, rivers or vessels, nor into a hole. But at home one may dig a hole for the blood to run into. In the street he should not, so as not to follow the ways of the heretics.",
+   "quote": "In the street, however, he should not do so as not to follow the ways of the heretics",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "not-in-the-street",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:7",
+   "account": "A miscarried sac of a consecrated animal must be buried. It may not be buried at a cross-roads or hung on a tree, for these are Amorite practices.",
+   "quote": "It may not be buried at cross-roads or hung on a tree, for these are amorite practices",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "open-to-the-stain-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:5",
+   "account": "If an animal was slaughtered and no blood came out, it may be eaten with unwashed hands, for blood has not made it open to impurity. Rabbi Shimon says the slaughter itself has made it so.",
+   "quote": "they are valid and may be eaten by him whose hands have not been washed, for they have not been rendered susceptible to impurity by blood",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "open-to-the-stain-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:7",
+   "account": "Flesh hanging loose from a living animal can take food-uncleanness where it hangs, but must first be made open to it. If the animal is slaughtered, Rabbi Meir says its blood does this; Rabbi Shimon says it does not.",
+   "quote": "And [in order to become unclean] they must be first rendered susceptible to uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "worked-until-it-is-another-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:2",
+   "account": "The skins of a person, the domestic pig, a young camel's hump, certain reptiles and others are considered flesh. If tanned or trampled as much as is usual for tanning they become clean, except a man's skin. Rabbi Yohanan ben Nuri says the eight reptiles have real skins.",
+   "quote": "If any of these skins was tanned or trampled upon as much as [was usual] for tanning, it becomes clean, excepting the skin of a man",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-vague-word-is-given-a-number": [
+  {
+   "find": "how-many-is-many",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 11:2",
+   "account": "Bet Shammai say two sheep, from a verse with \"two sheep\". Bet Hillel say five, from a verse with \"five dressed sheep\". Rabbi Dosa ben Harkinas wants five with a set weight of fleece each; the sages say five, whatever their fleeces weigh.",
+   "quote": "How much is “many”? Bet Shammai say: [at least] two sheep",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tool-judged-by-its-action": [
+  {
+   "find": "tool-judged-by-its-action",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:2",
+   "account": "One may slaughter with a sickle's smooth edge, a flint or a reed. All tools are good except a scythe, a saw, teeth or a fingernail, since these strangle. A scythe moved forward only is invalid to Bet Shammai and valid to Bet Hillel. If its teeth were filed away it is an ordinary knife.",
+   "quote": "with any implement one may slaughter, except a scythe, a saw, teeth or a finger nail, since these strangle",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-here-barred-there": [
+  {
+   "find": "passes-here-barred-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:5",
+   "account": "An animal that suffered from smoke, cold, oleander or bad water is permitted. If it ate poison or was bitten by a snake it is not forbidden as terefah, but it is forbidden as a danger to life.",
+   "quote": "it is not forbidden as trefah but it is forbidden as a danger to life",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "covered-by-the-outer-act": [
+  {
+   "find": "covered-by-the-outer-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:5",
+   "account": "A living nine months' fetus is found in a slaughtered animal. Rabbi Meir says that it needs its own slaughter; the sages say its mother's slaughter permits it. Rabbi Shimon Shezuri says so even if it is eight years old and ploughing the field. If the mother was ripped open and not slaughtered, it must be slaughtered.",
+   "quote": "even if it is eight years old and is plowing the field, the slaughtering of its mother renders it permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fence-at-the-table-of-use": [
+  {
+   "find": "fence-at-the-table-of-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:1",
+   "account": "Flesh may not be cooked in milk or placed on the table with cheese, except fish and locusts. For fowl, Bet Shammai allow the table and not the eating; Bet Hillel allow neither. The text asks which table is meant: the one at which one eats. Where food is set out one may place them side by side.",
+   "quote": "Concerning the table upon which one eats; but on the table whereon the food is set out one may place the one beside the other, and not be concerned",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fence-at-the-table-of-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:2",
+   "account": "One may wrap meat and cheese in one cloth provided they do not touch. Rabban Shimon ben Gamaliel says two people at an inn may eat at one table, one meat and the other cheese, without concern.",
+   "quote": "two people at an inn may eat at the same table, the one meat and the other cheese, without concern",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-is-not-at-hand": [
+  {
+   "find": "only-what-is-not-at-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:1",
+   "account": "Letting the mother go applies to birds not at one's disposal. Geese and fowls that nested in the open field are such. If they nested within a house, or are Herodian doves, one is not bound to let the mother go.",
+   "quote": "Such as geese and fowls that made their nests in the open field",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-sides-must-qualify": [
+  {
+   "find": "both-sides-must-qualify",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:2",
+   "account": "An unclean bird need not be let go. Nor need an unclean bird on a clean bird's eggs, or a clean bird on an unclean one's. For a male partridge Rabbi Eliezer obligates and the sages exempt.",
+   "quote": "If an unclean bird was sitting on the eggs of a clean bird, or a clean bird on the eggs of an unclean bird, one is not obligated to let it go",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "swap-does-not-meet-the-duty": [
+  {
+   "find": "swap-does-not-meet-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:3",
+   "account": "One says \"I will take the mother and let the young go\". He is still obligated to let her go, for it is written that you shall surely let the mother go.",
+   "quote": "“I will take the mother and let the young go,” he is still obligated [to let her go]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wing-touch-sets-it-off": [
+  {
+   "find": "wing-touch-sets-it-off",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:3",
+   "account": "The mother bird is hovering over the nest. If her wings touch the nest, one is obligated to let her go. If they do not touch it, one is not.",
+   "quote": "If her wings touch the nest, one is obligated to let her go; if her wings do not touch the nest, one is not obligated to let her go.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-is-enough": [
+  {
+   "find": "one-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:3",
+   "account": "There is only one young bird or one egg in the nest. One must still let the mother go. The verse says \"a nest\", which is read as any nest whatsoever.",
+   "quote": "If there was but one young bird or one egg [in the nest], one is still obligated to let the mother go",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-repeat-has-work-to-do": [
+  {
+   "find": "each-repeat-has-its-job",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:4",
+   "account": "Rabbi Akiva says that the verse on a kid in its mother's milk is written three times to exclude wild animals, fowl and unclean animals. Rabbi Yose the Galilean reasons from the ban on nevelah in the same verse, which would take in fowl. Then \"its mother's milk\" shuts fowl out, since fowl has none.",
+   "quote": "for it is written three times, “You shall not seethe a kid in its mother's milk;” to exclude wild animals, fowl, and unclean animals",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-tests-for-a-mixture": [
+  {
+   "find": "trace-that-can-be-sensed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:5",
+   "account": "Blood mixed with water must be covered if it still has the colour of blood. If mixed with wine or other blood, that is regarded as though it were water. Rabbi Judah says blood does not annul other blood.",
+   "quote": "If it became mixed with wine, [the wine] is to be regarded as though it was water",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "trace-that-can-be-sensed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:4",
+   "account": "A thigh cooked with its nerve is forbidden if there was enough nerve to give it flavour. This is measured as if it were meat cooked with turnips.",
+   "quote": "How does one measure this? As if it were meat [cooked] with turnips.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "trace-that-can-be-sensed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:5",
+   "account": "The nerve is cooked with permitted nerves. If it can be recognised, the others are forbidden only if it gives them flavour. If it can no longer be recognised, all are forbidden. So too a piece of nevelah or unclean fish among other pieces.",
+   "quote": "But if it can no longer [be recognized] then they are all forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "trace-that-can-be-sensed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:3",
+   "account": "A drop of milk falls on a piece of meat in a pot. If it flavours that piece, the piece is forbidden. If he stirred the pot, it is forbidden only if the drop flavours all that is in the pot.",
+   "quote": "If he stirred up the pot, then it is forbidden only if [the drop of milk] imparted a flavor into [all that was in] the pot",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "holder-keeps-until-the-taker-proves": [
+  {
+   "find": "in-doubt-the-claimant-proves",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:4",
+   "account": "A convert owned a cow. If he slaughtered it before he converted he is exempt from the gifts; if after, he is liable. If there was a doubt he is exempt, for the burden of proof lies on the claimant.",
+   "quote": "If there was a doubt about it, he is exempt, for the burden of proof lies upon the claimant",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unknown-class-bears-both-limits": [
+  {
+   "find": "doubtful-kind-keeps-both-rules",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:1",
+   "account": "Covering the blood applies to wild animals and birds, and to a koy, because it is an animal in doubt. It may not be slaughtered on a festival. If it was, one may not cover its blood.",
+   "quote": "It applies also to a koy, for it is an animal about which there is a doubt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "parts-add-within-one-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:1",
+   "account": "Hide, juice, bones, sinews, horns and hooves join to make up the minimum that conveys food-uncleanness. They do not join to make up the minimum for nevelah-uncleanness. The text concludes that Scripture made more cases convey the first than the second.",
+   "quote": "join together [to make up the minimum quantity in order] to convey food-uncleanness, but not to [make up the minimum quantity in order to] convey nevelah-uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "parts-add-within-one-kind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:4",
+   "account": "Two half-olives of unclean flesh cling to one hide. Rabbi Ishmael says they convey uncleanness by carrying and not by contact; Rabbi Akiva says by neither. Yet Rabbi Akiva agrees that two half-olives stuck on a twig and waved do make him unclean. The hide is different, he holds, because it makes them negligible.",
+   "quote": "Because the hide renders them negligible",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trusted-eyes-at-the-making": [
+  {
+   "find": "unfit-hand-under-watch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:1",
+   "account": "All may slaughter except a deaf-mute, an imbecile or a minor, lest they spoil it. If any of these slaughtered while others were standing over them, it is valid.",
+   "quote": "And if any of these slaughtered while others were standing over them, their slaughtering is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "unfit-hand-under-watch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:3",
+   "account": "If such people slaughtered while others watched, the blood must be covered; if they were alone, it need not be. For the ban on killing mother and young in one day, watched work also counts. If they were alone Rabbi Meir permits slaughtering the other after it and the rabbis forbid it, yet both agree that one who did so has not incurred lashes.",
+   "quote": "If a deaf-mute, an imbecile or a minor slaughtered while others watched them, one must cover up the blood; but if they were alone, they are exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-by-the-motion-not-the-mark": [
+  {
+   "find": "motion-shows-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:3",
+   "account": "Chopping off the head at one stroke is invalid. If he was slaughtering and went through the neck, or two necks, at one stroke, it is valid if the knife is as long as the neck. That limit holds only if he moved one way; if he moved it to and fro, even a tiny blade is valid.",
+   "quote": "if he moved the knife to and fro, however small it was, even if it was a scalpel, the slaughtering is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "false-label-that-could-be-true": [
+  {
+   "find": "false-label-bites-if-it-could-be-true",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:10",
+   "account": "Outside the court one slaughters an ordinary animal as an olah, shelamim, doubtful asham, Pesah or todah: it is invalid, though Rabbi Shimon says valid. As a hatat, asham, first-born, tithe or substitute it is valid. The general rule: if the named sacrifice can be a vow or free gift it is invalid, if not it is valid.",
+   "quote": "if he declares it to be a sacrifice which cannot be brought either as a votive or a freewill-offering it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-sees-both-sides-must-warn-at-busy-times": [
+  {
+   "find": "tell-the-buyer-at-peak-times",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:3",
+   "account": "On four festival eves one who sells a beast must say \"I sold today its mother to be slaughtered\", or its young. Rabbi Yose the Galilean adds the eve of Yom Kippur in the Galilee. Rabbi Judah says this is only when no time passed between the sales. He agrees that if the mother went to the bridegroom and the young to the bride he must tell them, since both will surely slaughter the same day.",
+   "quote": "At four periods in the year he who sells a beast to another must inform him, “I sold today its mother to be slaughtered,”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-doubt-over-many-hands-or-one": [
+  {
+   "find": "one-exempt-lost-in-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:3",
+   "account": "A first-born got mixed up with a hundred other animals. If a hundred and one persons slaughtered them, all are exempt from the priest's gifts. If one person slaughtered them all, only one animal is exempt. No reason is given.",
+   "quote": "they are all exempt from the gifts. If one person slaughtered them all, only one animal is exempt from the gifts.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mark-the-hidden-exemption": [
+  {
+   "find": "partner-shown-by-a-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:3",
+   "account": "One who slaughters for a priest or a non-Jew is exempt from the gifts. If he had a share in the animal with them, he must indicate this by some sign.",
+   "quote": "If he had a share [in the animal] with them, he must indicate this by some sign",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "smallest-duty-carries-the-rest": [
+  {
+   "find": "smallest-case-carries-the-largest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:5",
+   "account": "The commandment of the nest deals with what is worth only an issar. Yet the Torah says of it, \"in order that you may fare well and have a long life\". How much more, then, for the harder commandments. This is the last mishnah of the tractate.",
+   "quote": "If in respect of so light a commandment, which deals with that which is but worth an issar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "test-only-the-doubtful",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:6",
+   "account": "For a dying animal Rabban Shimon ben Gamaliel needs a jerk of foreleg and hind leg, Rabbi Eliezer a spurt of blood, the sages a jerk of either leg or a moving tail. A small animal that stretched out its foreleg and did not draw it back fails; that is only life going out. All this holds for one believed to be dying; one believed sound is valid with no sign.",
+   "quote": "But if it was believed to be sound, even though it did not show any of these signs, the slaughtering is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trust-by-topic-not-by-person": [
+  {
+   "find": "is-the-tradesman-believed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:1",
+   "account": "Rabbi Meir says butchers are not trustworthy about the removal of the sciatic nerve. The sages say they are trustworthy about it and about the forbidden fat as well.",
+   "quote": "Butchers are not trustworthy with regard to the [removal of the] sciatic nerve, the words of Rabbi Meir",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-never-comes-without-it": [
+  {
+   "find": "trace-found-the-next-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:6",
+   "account": "Rabbi Shimon says that if one slaughtered a dying animal at night, rose early and found the sides of the throat full of blood, it is valid. It proves that the blood spurted, which is Rabbi Eliezer's measure.",
+   "quote": "found the sides [of the throat] full of blood, the slaughtering is valid, for this proves that it spurted [the blood]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-amount-or-all-of-it": [
+  {
+   "find": "threshold-or-the-whole-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:3",
+   "account": "One who eats an olive's bulk of the sciatic nerve gets forty stripes. If he ate all of it and it was less than an olive's bulk, he is liable. An olive's bulk from each thigh brings eighty; Rabbi Judah says only forty.",
+   "quote": "If he ate all of it and it was not as much as an olive’s bulk, he is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "two-in-a-list-limit-each-other",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:3",
+   "account": "The verse says \"upon the young or upon the eggs\". As the young are living, so the eggs must be such as would live; this shuts out spoiled eggs. As the eggs need the mother, so the young must need her; this shuts out those able to fly.",
+   "quote": "And just as the eggs need the care of the mother so the young must be such as need the care of the mother; this excludes those that are able to fly",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trade-cases-until-the-real-difference-is-left": [
+  {
+   "find": "analogy-broken-by-the-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:4",
+   "account": "The sages liken a limb to a slaughtered terefah, and Rabbi Meir answers that the limb is not part of the animal. The text then asks how we know slaughter makes a terefah clean. The first answer, that it once was fit, fails for an animal born terefah. It is withdrawn, and a new one is put in: slaughter is valid for its kind.",
+   "quote": "Take away with this argument that you brought forth! For where would we know this of an animal that was born terefah from the womb?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "agreement-marks-the-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:3",
+   "account": "The seller must tell the buyer at four times of the year that he sold the mother or the young that day. Rabbi Judah says this holds only when no time passed between the sales. He agrees that one who sold the mother to the bridegroom and the young to the bride must tell them, since it is certain that both will slaughter on the same day.",
+   "quote": "Rabbi Judah agrees that if he sold the mother to the bridegroom and the young to the bride, he must inform them of it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "agreement-marks-the-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:3",
+   "account": "A deaf-mute, an imbecile or a minor slaughtered with nobody watching. Rabbi Meir permits slaughtering the mother or young after them and the rabbis forbid it. They agree that a person who did slaughter after them has not incurred forty lashes.",
+   "quote": "They agree, that if a person did slaughter [after them], he has not incurred forty lashes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "agreement-marks-the-edge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:4",
+   "account": "Two half-olives of unclean flesh cling to a hide. Rabbi Ishmael says they convey uncleanness by carrying, Rabbi Akiva says not at all. Rabbi Akiva agrees that two half-olives stuck on a twig and waved do make a man unclean. The text asks why he differs on the hide and answers that the hide makes them negligible.",
+   "quote": "Rabbi Akiva agrees that if there were two pieces of flesh, each the size of half of an olive, that he stuck on a twig and he waved them, he becomes unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "good-argument-and-the-rule-stands": [
+  {
+   "find": "good-argument-stopped-by-the-text",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 10:1",
+   "account": "The shoulder, cheeks and stomach are due to the priest from unconsecrated animals only. One might argue that consecrated ones, which already owe the breast and thigh, should owe these all the more. The verse is read to say that only what is mentioned in this passage shall be his.",
+   "quote": "how much more are consecrated animals, with are subject to the law of the breast and the thigh, subject also to these dues",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "repair-ordered-instead-of-the-penalty": [
+  {
+   "find": "repair-in-place-of-punishment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:4",
+   "account": "One took the mother with the young. Rabbi Judah says that he has incurred lashes and need not now let her go. The sages say he must let her go and incurs no lashes. The general rule follows: a ban that has a remedy in a later positive act carries no lashes.",
+   "quote": "any negative commandment which has of a remedy by the subsequent fulfillment of a positive commandment one does not incur lashes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "botched-act-or-bad-material": [
+  {
+   "find": "fault-in-the-doing-or-in-the-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:4",
+   "account": "The throat organs were cut in a wrong way, or he paused till the animal died. Rabbi Yeshevav says it is nevelah, Rabbi Akiva says terefah. Rabbi Yeshevav gives a rule in Rabbi Joshua's name: a fault in the slaughtering makes nevelah; due slaughter with some other defect makes terefah. In the end Rabbi Akiba agreed with him.",
+   "quote": "whenever an animal is rendered invalid by a fault in the slaughtering it is nevelah; whenever an animal has been duly slaughtered but is rendered invalid by some other defect it is terefah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-doers-purpose-is-judged": [
+  {
+   "find": "whose-intention-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:7",
+   "account": "Slaughter done for a non-Jew is valid. Rabbi Eliezer calls it invalid, even if only the liver is meant for him, saying that such a man's thoughts are usually towards idolatry. Rabbi Yose argues from the heavier case: with consecrated animals, where intention can spoil, all depends on the one who performs the service; so all the more here.",
+   "quote": "is it not logical that everything should depend solely upon the intention of him who slaughters",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-touches-it-before-who-carries-it": [
+  {
+   "find": "one-who-reaches-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:3",
+   "account": "A human fetus dies in the womb and the midwife reaches in and touches it. She is unclean seven days, but the mother is clean until it comes out. For an animal, the shepherd who touches it is clean; Rabbi Yose the Galilean says he is unclean if the animal was an unclean kind.",
+   "quote": "the midwife is unclean for seven days, but the mother is clean until the fetus comes out",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-a-proper-act-with-no-use-count": [
+  {
+   "find": "does-a-useless-act-still-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 5:3",
+   "account": "One slaughtered and it was found terefah, or for idols, or it was a red cow or a condemned ox. Rabbi Shimon exempts him from the law of \"it and its young\", the sages make him liable. If it became nevelah under his hand, or he stabbed it or tore it, he does not transgress that law.",
+   "quote": "Rabbi Shimon exempts [him from having transgressed the law of “it and its young”]; but the sages make him liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "does-a-useless-act-still-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:2",
+   "account": "A like list is asked about covering the blood. Here Rabbi Meir makes him liable and the sages exempt him. Again, stabbing or tearing brings no duty to cover.",
+   "quote": "Rabbi Meir makes him liable to cover up the blood; but the sages make him exempt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "came-from-it-or-only-inside-it": [
+  {
+   "find": "content-by-source-not-holder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 8:5",
+   "account": "Milk in the stomach of a properly slaughtered animal that suckled from a terefah is forbidden. Milk in the stomach of a terefah that suckled from a kosher animal is permitted. Yet milk curdled with the skin of a valid animal's stomach is forbidden if the skin gave it flavour, and milk in the stomach of a nevelah or a Gentile's animal is forbidden.",
+   "quote": "The [milk in the] stomach of a terefah animal which had suckled from a kosher animal is permitted, because the milk is collected inside",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "own-body-or-within",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:1",
+   "account": "What is cut from the fetus and left in the womb may be eaten. What is cut from the spleen or kidneys and left inside may not. The rule: what is of the body of the animal is forbidden, what is not of its body is permitted.",
+   "quote": "that which is from the body of the animal is forbidden, but that which is not from the body of the animal is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "half-changed-judged-by-the-half-you-touch": [
+  {
+   "find": "half-changed-judged-by-side",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:6",
+   "account": "A mouse is half flesh and half earth. One who touches the flesh is unclean, one who touches the earth is clean. Rabbi Judah says that he is unclean even if he touched the earth over against the flesh.",
+   "quote": "A mouse which is half flesh and half earth, if a man touched the flesh he becomes unclean, but if he touched the earth he remains clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "claim-gone-once-the-material-is-worked": [
+  {
+   "find": "claim-ends-when-dyed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 11:2",
+   "account": "If the owner did not manage to give the fleece to the priest until he dyed it, he is exempt. If he bleached it but did not dye it, he is still liable.",
+   "quote": "If the owner did not manage to give [the fleece to the priest] until he dyed it, he is exempt. If he bleached it but did not dye it, he is still liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clean-means-usual-care-or-nothing-left": [
+  {
+   "find": "spatter-counts-if-alone",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:6",
+   "account": "Blood that spurted out and blood on the knife must also be covered. Rabbi Judah says that this is when there is no other blood; when there is other blood it need not be.",
+   "quote": "When there is no other blood but that; but when there is other blood besides this, it need not be covered up",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "all-of-it-or-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 7:2",
+   "account": "When a person removes the sciatic nerve he must remove all of it. Rabbi Judah says only so much as is needed to fulfil the commandment of removing it.",
+   "quote": "Rabbi Judah says: only so much as is necessary to fulfill the mitzvah of removing it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-than-half-counts-as-all": [
+  {
+   "find": "most-counts-as-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 2:1",
+   "account": "One organ of the throat must be cut in a bird, two in cattle. The greater part of an organ is equal to the whole. Half of one in a bird, or one and a half in cattle, is invalid. Rabbi Judah says that he must also cut the veins.",
+   "quote": "The greater part of an organ is equivalent to [the whole of] it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "most-counts-as-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 1:3",
+   "account": "A cut at the top ring that leaves a hair's breadth all round toward the head is valid. Rabbi Yose son of Rabbi Judah says it is enough if the hair's breadth is left on the greater part of the round.",
+   "quote": "if there was only left [towards the head] a hair's breadth of the greater part of its circumference, [the slaughtering is valid]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "most-counts-as-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:6",
+   "account": "An animal's hind legs cut off below the joint leave it permitted; above the joint it is terefah, and so too if the juncture of the tendons is gone. If the bone was broken, the greater part of the flesh round the break decides. If it remained, the slaughtering renders it clean; if not, it does not.",
+   "quote": "If the bone was broken but the greater part of the flesh [around the fracture] remained, it is rendered clean by the slaughtering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-part-whose-coming-makes-it-final": [
+  {
+   "find": "head-out-is-born",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:1",
+   "account": "A fetus puts out a limb and draws it back: it may be eaten when its mother is slaughtered. If it put out its head, even though it drew it back, it is considered born.",
+   "quote": "If it put forth its head, even though it put it back in, it is considered as born",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "head-out-is-born",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:2",
+   "account": "In a hard first birth one may cut off each limb as it comes and throw it to dogs. If the greater portion came forth it must be buried, and she is exempt from the law of the firstling.",
+   "quote": "If the greater portion came forth it must be buried, and she is exempt from the law of the firstling",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-closing-act-for-the-whole-batch": [
+  {
+   "find": "one-closing-act-for-the-batch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 6:4",
+   "account": "If a hundred wild animals or a hundred birds were slaughtered in one place, one covering suffices for all, and also for a wild animal and a bird together. Rabbi Judah says that after a wild animal he should cover its blood and then slaughter the bird.",
+   "quote": "If a person slaughtered a hundred wild animals in one place, one covering suffices for all",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "separate-when-depends-on-the-use": [
+  {
+   "find": "detached-by-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:3",
+   "account": "Flaying for a covering, the hide is separate once enough is stripped to take hold of. For a water-skin, once the breast is flayed. Flaying from the feet up, only when the whole hide is off. On the neck skin Rabbi Yohanan ben Nuri says not connected, the sages say connected until the whole is flayed.",
+   "quote": "In order to make a water-skin, until the breast has been flayed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "half-detached-part-judged-by-its-state-before-the-end": [
+  {
+   "find": "hanging-part-at-the-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:7",
+   "account": "If the animal died, Rabbi Meir says that the hanging limb is unclean as a limb severed from a living creature, not as a limb of a carcass. Rabbi Shimon declares it clean.",
+   "quote": "The limb is unclean as a limb severed from a living creature, but is not unclean as the limb of a nevelah (carcass), the words of Rabbi Meir",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "hanging-part-at-the-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:8",
+   "account": "The same is asked of a person. While he lives the hanging limb and flesh are clean. If he died the flesh is clean and the limb, to Rabbi Meir, is as one severed from the living and not from a corpse; Rabbi Shimon declares it clean.",
+   "quote": "the limb is unclean as a limb severed from the living body but is not unclean as a limb severed from a corpse",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owed-again-each-time-it-comes-back": [
+  {
+   "find": "again-each-time-it-returns",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 12:3",
+   "account": "If one let the mother go and she returned, even four or five times, he must let her go again. If he took the young and put them back in the nest, and then the mother returned to them, he need not.",
+   "quote": "If one let [the mother] go and she returned, even four of five times, he is still obligated [to let her go again]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.12?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "some-rules-start-at-the-stop-order-others-at-the-real-stop": [
+  {
+   "find": "one-rule-starts-before-the-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 9:1",
+   "account": "A man slaughters an unclean animal for a Gentile and it still has convulsions. It can already convey food-uncleanness. It conveys nevelah-uncleanness only after it is dead, or its head has been chopped off.",
+   "quote": "it can convey food-uncleanness, but it conveys nevelah-uncleanness only after it is dead, or its head has been chopped off",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-kind-its-own-way-out-and-no-stricter": [
+  {
+   "find": "disposal-by-former-standing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:7",
+   "account": "An animal in its first pregnancy miscarries an amniotic sac: it may be thrown to dogs. In the case of a consecrated animal it must be buried. It may not be buried at a cross-roads or hung on a tree.",
+   "quote": "it may be thrown to dogs. But in the case of a consecrated animal it must be buried.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "disposal-by-former-standing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 4:2",
+   "account": "In a hard first birth one may cut off each limb as it comes out and throw it to the dogs. If the greater portion came forth, it must be buried, and the mother is exempt from the law of the firstling.",
+   "quote": "one may cut off each limb [as it comes out] and throw it to the dogs. If the greater portion came forth it must be buried",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the fetus is buried because it now counts as a birth is a reader's inference. Chullin 4:1 says of the head alone that once it is out the fetus is considered born.",
+   "checked": "opened"
+  }
+ ],
+ "same-blow-graver-for-the-small": [
+  {
+   "find": "harm-matched-to-size",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chullin 3:1",
+   "account": "The list counts an animal mauled by a wolf. Rabbi Judah divides it: small animals by a wolf, large cattle by a lion, small fowl by a hawk, large fowl by a falcon. For a torn stomach he likewise gives one measure for large animals and one for small.",
+   "quote": "small animals [are terefah] if mauled by a wolf, large cattle if mauled by a lion; small fowl if mauled by a hawk, large fowl if mauled by a falcon",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chullin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

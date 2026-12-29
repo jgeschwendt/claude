@@ -1,0 +1,1901 @@
+{
+ "jubilee-reset": [
+  {
+   "find": "one-year-and-no-one-to-enforce-it",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Lines 69-80 and 469-525",
+   "account": "Two brothers agree to rule in turn, a year each, and the first swears to it by the gods. He sits down on the throne and does not get up. If one must do wrong, he says, to do it for power is the fairest cause. The other comes back with an army.",
+   "take": "Fix the handover so that it happens without the holder's consent.",
+   "quote": "as soon as Eteocles was seated on the bench of power, he did not leave the throne",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "fleece-both-ways": [
+  {
+   "find": "sign-with-two-readings",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1255-1258",
+   "account": "While the brothers are being cheered, the seers sacrifice sheep and watch the tongues and forks of the fire, the damp reek, which is a bad omen, and the tapering flame, which is a sign of both victory and defeat. The messenger gives no result and urges Jocasta to go and stop her sons.",
+   "quote": "the tapering flame which gives decisions on two points, being both a sign of victory and defeat.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sealed-thunders": [
+  {
+   "find": "left-out-with-the-reason",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 748-752",
+   "account": "Eteocles agrees to post captains at the seven gates, man for man against the enemy. He says that to tell each one's name is a great waste of time when the enemy are camped beneath the walls. He gives Creon a few more orders before he goes. The names are not given in this scene.",
+   "quote": "To tell each one’s name is a great waste of time, when the enemy are camped beneath our very walls.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "left-out-with-the-reason",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1356-1359",
+   "account": "The second messenger is asked by Creon how the brothers died. He leaves out the success at the towers, because the walls are near enough for Creon to learn each event as it happened. He starts at the duel between the armies.",
+   "quote": "for the walls are not far away so as to prevent your learning each event as it occurred.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "left-out-with-the-reason",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 40-45",
+   "account": "Jocasta tells how the horses bloodied the feet of Oedipus at the branching road. She breaks off, asking why she need speak of matters outside these evils, and gives only the result: son killed father and took the chariot to Polybus.",
+   "quote": "Then—why need I speak of matters outside these evils?—son slew father, and taking his chariot",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "verse-then-how-was-that": [
+  {
+   "find": "questions-in-order-of-dread",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1072-1089",
+   "account": "Jocasta asks the messenger if Eteocles is alive; he is. Then the towers: they stand. Were they in danger: on the brink. Then, by the gods, what of Polyneices: both sons are living as yet. Then she asks how the attack was beaten off, so that she can go in and cheer the old blind man.",
+   "quote": "As yet your sons are living, the pair of them.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "canon-tables": [
+  {
+   "find": "same-event-told-twice-unlike",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1427-1459",
+   "account": "The messenger tells Creon that Jocasta came up just as both sons had fallen, and saw their mortal wounds. Both were still breathing; Eteocles laid his hand on her and Polyneices spoke. When both had died she took a sword from the dead and drove it through her throat.",
+   "quote": "Just as her two sons had fallen and lay dying, their wretched mother came on the scene,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "scholar": "That the two accounts differ is a reader's comparison; no speaker says so.",
+   "checked": "opened"
+  },
+  {
+   "find": "same-event-told-twice-unlike",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1567-1578",
+   "account": "Antigone, who was there, tells Oedipus that their mother rushed out to make her last appeal and found her sons at the Electran gate, fighting out their duel with spears. She does not say that they spoke to her. Then the mother took a sword from the dead and fell with her arms around them.",
+   "quote": "But the mother found her sons at the Electran gate, in a meadow where the lotus blooms, fighting out their duel with spears",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "scholar": "That the two accounts differ is a reader's comparison; no speaker says so.",
+   "checked": "opened"
+  }
+ ],
+ "end-by-repeating-the-start": [
+  {
+   "find": "closing-tag-for-the-players",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1764-1765",
+   "account": "Oedipus has just said that a mortal must bear what the gods decree. The chorus then call on greatly revered Victory to occupy their life and never to cease crowning them. Nothing is said of Thebes or of the dead, and the play ends.",
+   "quote": "may you occupy my life and never cease to crown me!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "scholar": "That they ask for the prize in the play contest is a reader's inference; the lines name only Victory.",
+   "checked": "opened"
+  }
+ ],
+ "attention-holds-one-thing": [
+  {
+   "find": "own-loss-hides-the-next",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1322-1334",
+   "account": "Creon comes for his sister to lay out his son and learns that she went out because her sons were to fight in single combat. He says that in his tenderness to his dead son he had not learned of it. The chorus leader thinks it is already decided, and the messenger is seen coming.",
+   "quote": "In my tenderness to my dead son, I was not able to learn this.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "praise-passed-to-better": [
+  {
+   "find": "enemy-cause-conceded",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 151-155",
+   "account": "Antigone prays that Artemis strike Parthenopaeus down for coming to sack her city. The old servant joins the wish, but says the attackers have come with justice and he fears the gods will take the rightful view.",
+   "quote": "May it be so, my child; but they have come here with justice,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "enemy-cause-conceded",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 256-260",
+   "account": "The chorus sing that they fear Argos and what comes from the gods. The man who approaches his home in armor, they say, is setting out to a contest that is not without justice.",
+   "quote": "that is not without justice.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "turns-with-nobody-to-call-time": [
+  {
+   "find": "take-turns-first-holder-keeps",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 69-80",
+   "account": "The brothers agree that Polyneices, the younger, goes first into willing exile while Eteocles holds the scepter, and that they then change places yearly. Once seated, Eteocles does not leave the throne and drives his brother out. Polyneices marries into the house of Adrastus and comes back with an Argive army to demand the scepter and his share.",
+   "quote": "he did not leave the throne, but drove Polyneices into exile from this land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "take-turns-first-holder-keeps",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 473-491",
+   "account": "Polyneices puts the terms before his mother: one full year for his brother, then his own turn. Eteocles agreed and called the gods to witness his oath, but kept the rule and his brother's share. Polyneices offers even now to send the army away, take his turn, and give the house back after an equal period. Eteocles refuses.",
+   "quote": "receiving my house in turn to dwell in, and once more restore it to him for an equal period",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "take-turns-first-holder-keeps",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 535-548",
+   "account": "Jocasta argues to Eteocles for Equality, which set measures, weights and numbers for men. Night and sun go their yearly course on equal terms and neither is envious when it has to yield. She asks if he, unlike them, will not be content with his share. He is not moved.",
+   "quote": "neither of them is envious when it has to yield.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "flight-that-leads-there": [
+  {
+   "find": "precaution-leads-to-the-harm",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 69-80",
+   "account": "Jocasta says her sons feared the gods might fulfil their father's curses if they lived together. So they agreed to live apart and rule by turns. Eteocles kept the throne and drove his brother into exile, and the brother is now at the walls with an army.",
+   "quote": "that the gods might fulfil his prayers if they dwell together; and they made an agreement, that Polyneices, the younger, should first leave the land in voluntary exile",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "scholar": "That the agreement itself led to the end is a reader's inference; the play lays it on the curse and the gods.",
+   "checked": "opened"
+  },
+  {
+   "find": "precaution-leads-to-the-harm",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 473-483",
+   "account": "Polyneices says he left of his own free will because he was anxious to escape their father's curse and did not want to plunge into deadly enmity with his brother. Eteocles broke the oath, and the harm he hoped to avoid is, he says, now the case. By the end of the day each has killed the other.",
+   "quote": "being anxious to escape the curse",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "danger-is-over-in-the-one-who-ends-it": [
+  {
+   "find": "rescuer-brings-next-harm",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1019-1053",
+   "account": "In their song the chorus tell how the Sphinx carried off youths and the city wailed, house after house. Then Oedipus came from Delphi, a joy at first and later a grief: he guessed the riddle, made an unholy union with his mother, polluted the city, and by his curses gave his sons over to strife.",
+   "quote": "to this land of Thebes, a joy to us then, but afterwards a cause of grief",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "start-in-the-middle-of-things": [
+  {
+   "find": "odes-go-back-to-the-founding",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 638-689",
+   "account": "The brothers have just parted to fight. The chorus sing of Cadmus' arrival, the dragon and the men sprung from its teeth who died at once, and then call on their ancestor Epaphus for help. Eteocles then comes in to plan the battle.",
+   "quote": "Cadmus of Tyre came to this land, and at his feet a four-footed,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "odes-go-back-to-the-founding",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 784-833",
+   "account": "After Eteocles leaves for the gates the chorus sing to Ares, whose revel has chariots and no music. They wish Cithaeron had not reared Oedipus and the Sphinx had never come, then recall the dragon's race, Harmonia's wedding and the walls raised to Amphion's lyre. Then Teiresias enters.",
+   "quote": "the walls and towers of Thebes rose to the sound of Amphion’s lyre,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "odes-go-back-to-the-founding",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1019-1066",
+   "account": "When Menoeceus has gone to his death the chorus sing first of the Sphinx and Oedipus, then admire the young man, and end on the dragon and the curse that came from it. The messenger's shout breaks in with news of the battle.",
+   "quote": "You came, you came, O winged creature, born of earth",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reported-dead-and-let-in": [
+  {
+   "find": "win-not-checked",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1414-1424",
+   "account": "Polyneices falls with a sword wound through the body. Eteocles thinks his victory complete, throws down his sword and starts to strip him, with no thought for himself. Polyneices, still breathing and still holding his sword, drives it through his brother's heart. They lie side by side and have not decided the mastery.",
+   "quote": "But the other, thinking his victory now complete, threw down his sword and began to despoil him, wholly intent on that, without a thought for himself.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "holder-cannot-sell-what-is-not-his": [
+  {
+   "find": "holder-is-only-a-manager",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 549-558",
+   "account": "Jocasta asks Eteocles why he honours tyranny so much, and what he gains by having more than others. The wise find enough in what suffices. Mortals have no possessions of their own; they manage the gods' property, and the gods take it back when they will. He is not persuaded.",
+   "quote": "Mortals indeed have no possessions of their own; we hold the management of the gods’ property; and when they will, they take it back again.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reason-made-after-the-wish": [
+  {
+   "find": "authority-keeps-changing",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1644-1668",
+   "account": "Antigone asks Creon why he makes laws over a helpless corpse. He says it was Eteocles' purpose, not his. She says an order that is wrong should not be obeyed; he says the dead man was his country's enemy and must pay. When she holds to the body he calls these the god's decrees; when she asks to bathe it he says the city forbids it. She answers the god with another decree, not to insult the dead. He does not give way.",
+   "quote": "This was Eteocles’ purpose, not mine.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "strict-form-broken-only-where-it-differs": [
+  {
+   "find": "gate-by-gate-roll",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1104-1140",
+   "account": "The messenger goes through the seven gates. Six leaders bear a device: Atalanta with the boar, Argus with his eyes, a lion's skin and Prometheus with a torch, frantic colts, a giant carrying a city, a hundred vipers. The prophet Amphiaraus has no boastful sign, only plain weapons. After the list he tells the fighting.",
+   "quote": "came the prophet Amphiaraus, bringing the victims on a chariot; he had no boastful sign, but weapons chastely plain.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "objections-each-get-a-means": [
+  {
+   "find": "companion-answers-each-objection",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1683-1710",
+   "account": "Oedipus thanks Antigone and tells her to stay and be happy. She asks who will tend him; he will fall where fate appoints. She asks to share his sorrows; he says wandering with her blind father would be shameful. Not so, she says, but glory, if she is discreet. In the end he tells her to come, since she is eager to share his exile.",
+   "quote": "And who will tend you in your blindness, father?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "small-ask-first": [
+  {
+   "find": "requests-step-down",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 615-618",
+   "account": "Ordered out, Polyneices asks to see his father. Eteocles refuses. At least his sisters then; he will not ever see them either, and Eteocles asks why their bitterest enemy calls on them. All that is left is a farewell to his mother, who is there.",
+   "quote": "At least then my maiden sisters.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "requests-step-down",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1656-1673",
+   "account": "Creon says Polyneices shall have no burial. Antigone begs him in her mother's name, and is refused. She asks only to bathe the body, then to bandage the wounds; each is forbidden. At last she says she will at least kiss his mouth, and Creon, instead of forbidding it, warns her not to bring disaster on her marriage.",
+   "quote": "At least let me bandage the cruel wounds.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-the-post-needs-before-the-names": [
+  {
+   "find": "victim-by-elimination",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 940-951",
+   "account": "Teiresias says one of the race born from the dragon's teeth must die. Creon and his sons are the only ones left of pure blood on both sides. Haemon is held back because he is betrothed, even if the marriage has not been consummated. That leaves Menoeceus, whose death can save his country.",
+   "quote": "holds him back from the slaughter, for he is no longer single; even if he has not consummated his marriage, yet he is betrothed.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "threat-ends-the-talk-only": [
+  {
+   "find": "open-defiance-goes-secret",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1742-1746",
+   "account": "Earlier Antigone told Creon openly that she would bury Polyneices although the state forbade it, and he threatened her with death. Creon has now gone. She grieves for the insult to her brother's unburied body and tells her father that she will bury him secretly, though she has to die for it. The play does not show it done.",
+   "quote": "I will bury him secretly, though I have to die for it, father.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ally-shames-the-host": [
+  {
+   "find": "unbound-already-serve",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 994-1018",
+   "account": "Menoeceus says it would be shameful if men bound by no oracle stand shoulder to shoulder before the towers while he leaves like a coward, a traitor to father, brother and city. An old man may be pardoned, he may not. He ends with a general rule: if each gave the good in his power to the common stock, cities would have fewer troubles.",
+   "quote": "For it is shameful: those whom no oracles bind",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "trace-both-lines-to-where-they-meet": [
+  {
+   "find": "claim-by-shared-descent",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 243-249",
+   "account": "The chorus sing that if Thebes suffers, Phoenicia shares it, since both descend from Io. They claim the city's sorrows as their own.",
+   "quote": "our blood is one; we are all children of Io, the horned maid; these sorrows I claim as mine.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-by-shared-descent",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 676-689",
+   "account": "In their song the chorus call in a foreign tongue on Epaphus, son of Io and Zeus, to come to the land because his descendants settled it. They ask him to send Persephone and Demeter to help.",
+   "quote": "oh! in foreign prayers: come, come to this land; your descendants settled here",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-line-marked-seen-told-or-guessed": [
+  {
+   "find": "witness-says-how-he-saw",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 141-144",
+   "account": "Antigone asks the old servant how he knows the captains so clearly. He says he saw and learned the devices on their shields when he carried the terms of the truce to her brother, and so knows the armed men.",
+   "quote": "I saw and learned the devices on their shields before, when I went with the terms of the truce to your brother",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "witness-says-how-he-saw",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1139-1164",
+   "account": "The messenger has described the attackers at all seven gates. He says he could see each of them because he was carrying the watchword to the leaders of the companies. After the first gate is saved he follows Eteocles to the next, and tells what he saw there.",
+   "quote": "as I carried the watch-word along to the leaders of our companies.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hard-news-with-leave-to-stop": [
+  {
+   "find": "bad-news-pressed-out",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 891-914",
+   "account": "Teiresias says there is one means of safety, that telling it is unsafe and painful, and says farewell. Creon stops him and demands it. The seer warns that he will soon not want it and asks if he truly wishes to hear; Creon says yes. Then he is told that he must sacrifice his son.",
+   "quote": "Though you want this now, you will not want it soon.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "bad-news-pressed-out",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1207-1221",
+   "account": "The messenger has given Jocasta good news of both sons and the city. She asks what her sons will do next. He says let the rest be, asks to be let go to his master, and says he would not add ill news to good. She says he is hiding some evil and will not let him leave; he then tells her that the brothers are resolved on single combat.",
+   "quote": "I would not add ill news to the good you have heard.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ending-the-terms-do-not-name": [
+  {
+   "find": "duel-with-no-rule-for-a-draw",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1220-1243",
+   "account": "From a tower Eteocles tells both armies not to trade their lives for him or his brother. He will fight him alone: if he kills him he keeps the house, if he is conquered the city goes to his brother, and the Argives are to go home. Polyneices agrees, both armies shout approval, and the generals swear an oath between the lines.",
+   "quote": "and will engage my brother in single combat; and if I slay him, I will possess my house alone, but if I am conquered I will hand down the city to him alone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "duel-with-no-rule-for-a-draw",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1460-1475",
+   "account": "Both brothers are dead. The Thebans say their master won, the Argives theirs; some say Polyneices gave the first wound, others that with both dead nobody won. They rush for their weapons. The Thebans had sat down under arms, catch the Argives before they are equipped, and fill the plain with dead and fugitives.",
+   "quote": "some holding that Polyneices gave the first wound with his spear, others that, as both were dead, victory rested with neither.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "past-service-as-a-claim": [
+  {
+   "find": "past-credit-does-not-hold",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1688-1689",
+   "account": "Antigone asks her father where Oedipus is now, and that famous riddle. Lost, he says: one day blessed him and one destroyed him.",
+   "quote": "Lost! One day blessed me, one destroyed me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "past-credit-does-not-hold",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1728-1736",
+   "account": "On his way out Oedipus says he is the one who came into songs of victory for guessing the riddle. Antigone tells him he is bringing up the reproach of the Sphinx again, and to talk no more of past success, since this misery was in store for him all the while.",
+   "quote": "Talk no more of past success.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "past-credit-does-not-hold",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1758-1763",
+   "account": "At the end Oedipus calls on the citizens to look at him, who solved the riddle and alone controlled the Sphinx, now driven out in dishonour. Then he asks why he laments to no use: a mortal must bear what the gods decree. No citizen answers.",
+   "quote": "I, who alone controlled the murderous Sphinx’s power, am now myself driven from the land in dishonor and misery.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "late-repair-costs-more": [
+  {
+   "find": "late-remedy-costs-more",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 886-893",
+   "account": "Teiresias tells Creon that the best course was to let no child of Oedipus be citizen or king, since they were under a ban and would overthrow the city. But evil now has the mastery, and one other means of safety remains. It is unsafe for him to tell and painful for those who must supply it, so he starts to go.",
+   "quote": "The best course was to prevent any child of Oedipus becoming either citizen or king in this land",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "handed-over-by-walking-it-together": [
+  {
+   "find": "wall-view-by-question",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 103-149",
+   "account": "On the roof the servant tells Antigone to look at the first man, and she asks who the one with the white crest is, his family and his name. He points to the one crossing the stream; she asks who that is, and later who the youth with flowing hair is. He answers with name and home or father: Hippomedon, Tydeus and, in the next lines, Parthenopaeus. She adds what strikes her in each.",
+   "quote": "Who is he? Who is his family? Tell me his name, old man.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wall-view-by-question",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 150-192",
+   "account": "The questions go on: she asks where her own brother is, and sees only his outline beside Adrastus. Then come Amphiaraus with the victims and Capaneus measuring the walls. She answers with longing for her brother and a prayer against Capaneus.",
+   "quote": "I see the outline of his form, the likeness of his breast.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "standing-from-a-kept-record-of-calls": [
+  {
+   "find": "adviser-shows-his-last-success",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 852-864",
+   "account": "Teiresias says he arrived only yesterday from the Erechtheidae, who were at war with Eumolpus. He gave them the victory, he says, and received the golden crown he wears from the enemy's spoils. Creon takes the crown as an omen and asks him how to save Thebes. The answer costs Creon his son.",
+   "quote": "I take your crown of victory as an omen.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "done-is-checked-by-what-should-be-gone": [
+  {
+   "find": "forbidden-act-half-undone",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 13-44",
+   "account": "Phoebus tells Laius not to beget a child, for the child will kill him. He does so when drunk, then, aware of the warning, gives the baby to shepherds to expose, its ankles pierced. Polybus' horsemen find the child and his wife brings it up. Years later Laius sets out to ask if the child is dead, and meets him on the road, where the son kills him.",
+   "quote": "so did Laius, my husband, seeking to learn if the child he had exposed was dead.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "forbidden-act-half-undone",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1595-1611",
+   "account": "Oedipus tells the same events from the side of the child. Apollo foretold to Laius, before the birth, that the child would kill him; the father, thinking him an enemy, sent him out as food for beasts. He escaped, fate made him a slave in the service of Polybus, he killed his father and came to his mother's bed.",
+   "quote": "the father who begot me tried to kill me, thinking me his enemy, for it was fated he should die at my hand",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "same-news-opposite-moves": [
+  {
+   "find": "one-sign-moves-both-sides",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1187-1199",
+   "account": "Seeing Capaneus struck, Adrastus takes it that Zeus is hostile and draws his men outside the trench. The Theban cavalry see a lucky omen and drive out into the middle of the Argives with great slaughter. The towers are safe for today; the messenger says the future rests with the gods.",
+   "quote": "But when Adrastus saw that Zeus was hostile to his army, he drew the Argive troops outside the trench.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "trouble-traced-to-an-old-wrong": [
+  {
+   "find": "sown-enemy-old-debt",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 657-675",
+   "account": "The chorus sing how Cadmus killed the dragon of Ares with a stone and, on the advice of Pallas, threw its teeth on the fields. Armed men came up from the earth, and slaughter soon joined them to it again.",
+   "quote": "from which the earth brought forth a sight fully-armed, above the surface of the soil",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sown-enemy-old-debt",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 930-941",
+   "account": "Creon asks how this came on him and his son. Teiresias says Ares is avenging his earth-born snake. One of the race sprung from its teeth must shed his blood in the dragon's den; if earth gets human blood for blood, she will be kind and Ares will be an ally.",
+   "quote": "If the earth receives fruit for fruit and human blood for blood, you shall find her kind to you again",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sown-enemy-old-debt",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1060-1066",
+   "account": "After Menoeceus goes to die, the chorus sing to Pallas, who helped kill the serpent and set Cadmus to the task. From that, they sing, a demon's curse swooped on the land and ravaged it.",
+   "quote": "from which a demon’s curse swooped upon this land and ravaged it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "forecast-closed-by-name": [
+  {
+   "find": "curse-fulfilled-check",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1425-1426",
+   "account": "When the messenger has told how both brothers fell, the chorus leader speaks to the absent Oedipus. She mourns for his sorrows and says that the god, it seems, has fulfilled his curses.",
+   "quote": "The god, it seems, has fulfilled those curses of yours.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "curse-fulfilled-check",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1546-1581",
+   "account": "Antigone tells Oedipus that his sons and wife are dead. When he asks by what fate, she says that his own avenging curse came on his sons, and that she says it in sadness, not to reproach him. She then tells how the mother died, and that the god brought all these sorrows together on one day.",
+   "quote": "I do not say this to reproach or mock you, but in sadness: your own avenging curse",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "founders-fault-charged-to-each-heir": [
+  {
+   "find": "blame-along-the-line",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 867-880",
+   "account": "Teiresias tells Creon the land has been sick since Laius became a father against the gods' will. The gods planned Oedipus' blinding as an example; his sons wronged him; he cursed them; they will kill each other. The city is being dragged into their ruin.",
+   "quote": "This country, Creon, has been long afflicted, ever since Laius became a father against the will of the gods",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-along-the-line",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1608-1614",
+   "account": "Oedipus says he destroyed his sons by leaving them the legacy of curses he had from Laius. He says he was not so foolish as to do such things to his own eyes and his children's lives without some god.",
+   "quote": "by bequeathing to them the legacy of curses I received from Laius.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "substitute-nobody-asked-about": [
+  {
+   "find": "offers-himself-instead",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 967-971",
+   "account": "After Teiresias has left, Creon says that he himself, being in the prime of life, is ready to die to save his country. In the next breath he tells his son to flee before the city learns of the oracle. His offer is not mentioned again.",
+   "quote": "I myself, for I am in the prime of life, am ready to die to save my country.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "losses-told-in-rising-weight": [
+  {
+   "find": "news-in-rising-parts",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1332-1355",
+   "account": "Creon reads disaster in the messenger's face. The messenger cries out twice, then says that his sister's sons are dead. Creon laments; the messenger says there are sorrows besides those. Creon asks how they could be worse, and is told that his sister has died with them. Only then does he ask how the sons did it.",
+   "quote": "If you only know the sorrows other than those!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "his-orders-outlast-him": [
+  {
+   "find": "order-outlives-its-giver",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 774-777",
+   "account": "Before he goes to fight, Eteocles lays a commandment on Creon and the city. If his cause prevails, they are never to give Polyneices' corpse a grave in Theban soil, and whoever buries him is to die, even if it is a friend. Both brothers die that day.",
+   "quote": "let the one who buries him die, even if it is a friend.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "order-outlives-its-giver",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1627-1634",
+   "account": "Eteocles is dead, and so is his brother. Creon has one of the dead taken to the palace, but orders Polyneices to be cast unburied beyond the borders. He has it proclaimed that whoever wreathes or buries the corpse shall die; it is to lie unwept, a meal for birds. Asked why, he says it was Eteocles' purpose, not his (1646).",
+   "quote": "Whoever is caught decking his corpse with wreaths or giving it burial, shall be requited with death.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-bears-it-for-many": [
+  {
+   "find": "public-gain-private-loss",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1054-1059",
+   "account": "The chorus sing in admiration of Menoeceus, who has gone to die for his country. He leaves tears to Creon and brings a crown of victory to the city's seven towers. They wish for such children.",
+   "quote": "who has gone to his death in his country’s cause, leaving tears to Creon, but bringing a crown of victory to our seven fenced towers.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "public-gain-private-loss",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1202-1207",
+   "account": "Hearing that her sons live and the land has escaped, Jocasta says the gods have treated them well. Then she thinks of Creon, who has lost his son: a public success, a private grief. She goes straight on to ask about her own sons.",
+   "quote": "by losing his son to his sorrow, a public success, a private grief.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "public-gain-private-loss",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1310-1321",
+   "account": "Creon asks if he should weep for himself or for his city. His son died for his country with glory for his name and grievous woe for his father. He has carried the body home himself and comes for his sister to bathe it and lay it out; she is not there.",
+   "quote": "My son has died for his country, bringing glory to his name, but grievous woe to me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-contrary-words-left-unjoined": [
+  {
+   "find": "hide-the-fault-it-speaks",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 327-336",
+   "account": "Jocasta tells Polyneices how the old blind man lives in the house. He longs for the two brothers, has rushed to kill himself by sword or noose, and moans curses on his sons. Now he hides himself in darkness, weeping.",
+   "quote": "and now he hides himself in darkness, always weeping and lamenting.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guide-and-not-a-map": [
+  {
+   "find": "guide-for-the-blind",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 834-848",
+   "account": "Teiresias comes in led by his daughter, whom he calls an eye to his blind feet. She goes before him so that he does not stumble and keeps safe the auguries he took. Near the end of the way Creon tells Menoeceus to take him by the hand.",
+   "quote": "keep safe for me in your maiden hand the auguries I took when I observed omens from birds,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "guide-for-the-blind",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1546-1549",
+   "account": "Antigone tells Oedipus that his sons and his wife are dead, and says what that wife did for him: she always worked to tend his blind footsteps, as with a staff. Later he asks who will guide him now, and says that she would have done it.",
+   "quote": "who would always labor to tend your blind footsteps as with a staff.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "guide-for-the-blind",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1710-1722",
+   "account": "Going into exile, Oedipus asks Antigone to be his guide. He asks where he is putting his foot and calls for his staff; she tells him this way, and to set his steps here.",
+   "quote": "This way, this way, come to me, place your steps here, like a dream in your strength.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-person-for-each-breach": [
+  {
+   "find": "defence-copies-the-attack",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 737-752",
+   "account": "Creon says seven men are appointed to attack the seven gates and tells Eteocles to choose seven against them. They are to lead companies, with others sharing command because one man does not see everything, and to be picked for both courage and prudence. Eteocles goes to post them, man for man.",
+   "quote": "With others to share the command, for one man doesn’t see everything.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "defence-copies-the-attack",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1090-1097",
+   "account": "The messenger reports how it was done. Eteocles sent seven companies with their captains to the seven gates, and set cavalry to cover cavalry and infantry to support infantry, so that help was close for any weak point. The gates hold.",
+   "quote": "so that assistance might be close at hand for any weak point in the walls.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "answer-the-reason-not-the-grief": [
+  {
+   "find": "comforts-refused-in-turn",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1747-1757",
+   "account": "Oedipus tells Antigone to show herself to her companions; her own laments suffice. To pray at the altars; they have had enough of her tale. To go to the Bromian god among the Maenads' hills; she once danced there, but asks if she should now offer the gods homage that is not homage.",
+   "quote": "danced upon the hills in the holy choir of Semele—shall I now offer the gods homage that is not homage?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "first-part-here-the-rest-in-order": [
+  {
+   "find": "oracle-leaves-one-part-open",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1703-1712",
+   "account": "Oedipus tells Antigone that the oracle of Loxias is now being fulfilled: he is to die in Athens after a life of wandering. She asks which town will take him in, and he names Colonus, home of the god of horses. They set out; the play ends before he arrives.",
+   "quote": "That I should die in Athens after a life of wandering.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "outsiders-side-with-the-wronged": [
+  {
+   "find": "stranded-foreign-chorus",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 202-241",
+   "account": "The chorus sing that they were chosen from Tyre as an offering to Loxias, to serve him at Parnassus. They came by way of Thebes, home of their kin. They wish to be at the god's valleys, but war has come before the walls.",
+   "quote": "But the water of Castalia is still waiting for me to drench the maiden glory of my hair",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "stranded-foreign-chorus",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 280-287",
+   "account": "The chorus leader tells Polyneices who they are: first-fruits of war sent from Phoenicia for Phoebus. Oedipus' son was about to send them on to the oracle when the Argive army came.",
+   "quote": "But when the noble son of Oedipus was about to send me to the hallowed oracle and the altars of Loxias,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "stranded-foreign-chorus",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 497-527",
+   "account": "After Polyneices' speech the chorus leader says that, though she was not born in Hellas, his words seem full of sense to her. After Eteocles' speech she says one should not speak well about deeds that are not good. Neither remark decides anything.",
+   "quote": "To me, although I was not born and bred in Hellas, your words seem full of sense.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "terms-of-leaving-while-he-still-needs-you": [
+  {
+   "find": "ties-fail-with-the-money",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 400-405",
+   "account": "Jocasta asks how Polyneices lived before his marriage. Sometimes he had enough for the day and sometimes not. She asks if his father's friends and guests helped; friends are nothing in misfortune, he says. She asks about his noble breeding; it did not find him food.",
+   "quote": "Poverty is a curse; breeding did not find me food.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ties-fail-with-the-money",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 438-442",
+   "account": "Having asked his mother to end the feud, Polyneices says that wealth is what men value most and has the greatest power. This is what he has come to secure at the head of his army, for a man well-born but poor is worth nothing.",
+   "quote": "for a man well-born but poor is worth nothing.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-voice-tells-how-things-stand": [
+  {
+   "find": "prologue-by-a-party",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1-87",
+   "account": "Jocasta, alone before the palace, tells the history from Cadmus through the oracle to Laius, the exposed child, the killing, the riddle, her marriage and the sons' broken agreement. She ends with what she has just done: she has persuaded one son to meet the other under truce. Then she prays to Zeus to reconcile them and goes in.",
+   "quote": "Now I, to end their strife, have persuaded one son to meet the other under truce, before seizing arms; and the messenger I sent tells me that he will come.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "turns-shrink-as-it-tightens": [
+  {
+   "find": "agon-that-shrinks",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 469-585",
+   "account": "Polyneices makes his case in one speech, Eteocles answers in another, and the chorus leader comments after each. Jocasta then speaks longer than either, first to Eteocles and then to Polyneices, with an argument for each. She ends by asking both to lay their violence aside.",
+   "quote": "That I say to you; and this to you, Polyneices; Adrastus has conferred a foolish favor on you;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "agon-that-shrinks",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 594-624",
+   "account": "The brothers now speak to each other, line against line, then in halves of a line. When Polyneices calls on the altars, Eteocles finishes his sentence against him; every appeal is turned back. It ends with each wanting to face the other in the fight.",
+   "quote": "Who would hear you after you have marched against your fatherland?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-short-question-until-the-answer-is-plain": [
+  {
+   "find": "leave-to-ask-then-line-by-line",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 382-426",
+   "account": "Jocasta says she is afraid to ask for fear of stinging her son's heart. He tells her to leave nothing out. She then asks line by line: what exile is like, what is worst, how he lived, whether friends helped, how he came to Argos and won a wife, and how he raised an army.",
+   "quote": "No, question me, leave out nothing; for your will, mother, is my pleasure too.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-per-plan-one-line-to-kill-it": [
+  {
+   "find": "plans-tested-one-by-one",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 710-748",
+   "account": "Creon brings word from an Argive captive that the enemy will encircle the city. Eteocles wants to march out, then to attack by night, at dinner, or with cavalry. Creon answers each: too few men, no safe way back, a fright is not a victory, they are fenced with chariots. Eteocles asks if he should surrender; Creon tells him of seven men for seven gates and to choose seven against them, and Eteocles agrees.",
+   "quote": "Yes, if in the event of defeat you can return safely here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "way-checked-before-the-protected-one-walks-it": [
+  {
+   "find": "scout-before-the-protected",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 88-102",
+   "account": "The old servant tells Antigone, whose mother has let her go up to the roof, to wait while he looks whether any citizen is on the road, since blame could come to him and to her. After a pause he reports that no citizen is near and tells her to mount the stairs.",
+   "quote": "No, there is no citizen near the house,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-comes-first-of-several-with-equal-claim": [
+  {
+   "find": "several-owed-who-comes-first",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1524-1529",
+   "account": "Antigone stands by the bodies of her mother and her two brothers. She asks on which she should first throw her offering of hair: on the breast of the mother who suckled her, or by the wounds of her brothers. She gives no answer, and calls her father out of the house.",
+   "quote": "shall I throw my offerings first, plucking the hair from my head?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "help-sworn-in-an-order",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 427-434",
+   "account": "Polyneices tells his mother how he got an army. Adrastus swore to his two sons-in-law, Tydeus and him, to bring both back to their countries, him first. Many chiefs joined; he calls it a bitter though needful service, since he marches on his own city, and calls the gods to witness that he is unwilling.",
+   "quote": "that he would restore us both to our country, me first.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "race-against-what-is-already-on-its-way": [
+  {
+   "find": "race-to-get-there-first",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 970-976",
+   "account": "Creon tells his son to flee before the whole city learns of the oracle, since Teiresias will tell the rulers and captains at the gates. If they are ahead of him, the son is saved; if too late, he dies. He is not overtaken by the news: the son himself stays.",
+   "quote": "now if we can forestall him, you are saved, but if you are too late, we are ruined and you will die.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "race-to-get-there-first",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1259-1283",
+   "account": "The messenger tells Jocasta to go and restrain her sons by any speech or charm she has. She calls Antigone, and they hurry to fall at the brothers' knees between the armies. If she can forestall the fight, she says, she may live.",
+   "quote": "For, if I can forestall the onset of my sons, I may yet live",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "race-to-get-there-first",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1427-1438",
+   "account": "Jocasta and Antigone come up in great haste just as both brothers have fallen. She sees the mortal wounds and says the help she brings is too late. She throws herself on each in turn and mourns.",
+   "quote": "O my sons, the help I bring is too late.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sends-one-who-had-no-part-in-the-quarrel": [
+  {
+   "find": "send-one-he-has-not-insulted",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 766-773",
+   "account": "Eteocles says one thing is left: to ask Teiresias about heaven's will. He sends Creon's son to fetch him and leaves Creon to do the talking. The seer will readily speak with Creon, he says, but has reason to reproach him, since he scorned the prophetic art to his face.",
+   "quote": "I have before now so scorned his prophetic art to his face, that he has reasons to reproach me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "send-one-he-has-not-insulted",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 861-867",
+   "account": "Creon tells Teiresias that Eteocles has gone to the fight and has told him to ask how the city can best be saved. Teiresias says that for Eteocles he would have kept his lips closed, but to Creon he will speak. The answer turns out to demand Creon's own son.",
+   "quote": "For Eteocles I would have closed my lips and refrained from all response, but to you I will speak",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "leader-goes-to-the-failing-part": [
+  {
+   "find": "leader-goes-where-it-gives",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1163-1172",
+   "account": "When the first gate is secure Eteocles goes to the next, with the messenger behind him. There Tydeus' spearmen have driven the defenders from the battlements. He rallies them, puts them back at the towers, and hurries on to other gates once the trouble is stopped.",
+   "quote": "Your son then, seeing these gates secure, went on to the next, and I followed him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "told-what-his-win-gives-his-own-people": [
+  {
+   "find": "each-champion-told-his-stake",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1244-1254",
+   "account": "Lords of Thebes arm Eteocles and Argive chiefs arm Polyneices. Friends tell Polyneices it rests with him to set up a trophy to Zeus and give Argos fame. Others tell Eteocles he is fighting for his city and will hold the scepter if he wins.",
+   "quote": "Polyneices, it rests with you to set up an image of Zeus as a trophy and crown Argos with fair renown.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "goes-through-every-support-and-finds-none": [
+  {
+   "find": "helpers-gone-through-and-none-left",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1615-1620",
+   "account": "Told to leave, Oedipus asks who will now guide his blind steps. His wife would have, but she is dead. His two sons are gone. He is no longer young enough to find a livelihood himself. He does not name Antigone; later she says that she will share his exile.",
+   "quote": "Who now will be my guide and tend the blind man’s step? The one who is dead? If she were alive, I know well that she would.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asker-says-his-rank-first": [
+  {
+   "find": "ask-name-give-name",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 278-300",
+   "account": "Polyneices asks the women from what country they come. The leader tells him and asks in return who he is. He names father, mother and himself; they kneel as their custom is, greet him as kin of their royal house, and call his mother out.",
+   "quote": "Now tell me in return who you are, who have come to this fortress of the Theban land with its seven gates.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "claims-the-win-before-he-has-it": [
+  {
+   "find": "boast-struck-at-the-top",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 179-192",
+   "account": "Antigone asks for the man who insults the city, and is shown Capaneus measuring the walls. She prays to Nemesis and to Zeus' thunder and lightning to silence his boasting, for he says he will give the Theban girls as slaves.",
+   "quote": "O Nemesis, and roaring thunder-peals of Zeus and blazing lightning-bolts, oh! put to sleep his presumptuous boasting!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "boast-struck-at-the-top",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1172-1186",
+   "account": "Capaneus comes with a long ladder, boasting that even the holy fire of Zeus would not keep him from destroying the city. He climbs under a hail of stones, sheltered by his shield. Just as he crosses the parapet Zeus strikes him with a thunderbolt, and his burning body falls.",
+   "quote": "But, just as he was scaling the parapet of the wall, Zeus smote him with a thunderbolt",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speaks-freely-because-they-do-not-pay-her": [
+  {
+   "find": "dependent-cannot-speak-his-mind",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 390-395",
+   "account": "Jocasta asks what annoys the exile most. Polyneices says one thing: he cannot speak his mind. The follies of the rulers must be borne; she says it is painful to join in the folly of fools, and he says that to gain our ends we must serve against our nature.",
+   "quote": "One thing most of all; he cannot speak his mind.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "post-promised-to-whoever-solves-it": [
+  {
+   "find": "open-prize-one-test",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 45-54",
+   "account": "The Sphinx is ravaging Thebes after Laius' death. Creon proclaims that he will marry Jocasta to anyone who guesses the riddle. Oedipus guesses it, gets the scepter as his prize and marries Jocasta; neither of them knows that she is his mother.",
+   "quote": "he would marry me to anyone who should guess the riddle of the crafty maiden.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "must-say-it-and-not-do-it": [
+  {
+   "find": "speak-only-others-decide",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 922-928",
+   "account": "Creon begs Teiresias to be silent and not tell the city. The seer says that would be to act unjustly and he cannot be silent. Creon asks if he will kill his child; he says that is for others to decide and for him to speak.",
+   "quote": "That is for others to decide; it is for me to speak.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "respected-and-refused-all-the-same": [
+  {
+   "find": "praised-and-still-refused",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1620-1626",
+   "account": "Oedipus tells Creon that to banish him is to kill him. Yet he will not twine his arms about Creon's knees and seem a coward, for he would not betray his former nobility. Creon says he has spoken well in refusing, but that he cannot let him live in the land.",
+   "quote": "You have spoken well, in refusing to touch my knees, but I could not allow you to dwell in the land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "too-dangerous-to-keep-against-his-will": [
+  {
+   "find": "threat-wins-release",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1672-1682",
+   "account": "Creon warns Antigone not to spoil her marriage, and says she must marry his son. She says that night will find in her another Danaid bride, and calls the sword to witness. She means to share her father's exile and his death. Creon tells her to leave the land: she will not murder his son.",
+   "quote": "Then that night will find in me another Danaid bride!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "scholar": "The Danaid brides killed their husbands on the wedding night (from memory, not checked); Creon's answer, 'you will not murder my son', shows that he takes it so.",
+   "checked": "opened"
+  }
+ ],
+ "each-open-thing-gets-its-keeper-before-the-risk": [
+  {
+   "find": "orders-left-before-the-risk",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 756-780",
+   "account": "Eteocles tells Creon to see to Antigone's marriage with Haemon if he should fall, and ratifies the betrothal. For his father he has only small praise and no provision. He sends Creon's son for Teiresias, and lays an order on Creon and the city about his brother's corpse. Then he calls for his arms and goes. He does not come back.",
+   "quote": "But if I suffer any misfortune, you must see to the marriage between Antigone, my sister and Haemon, your son",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "last-wish-that-a-third-party-can-refuse": [
+  {
+   "find": "last-request-to-the-dying-circle",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1437-1453",
+   "account": "Eteocles, dying, cannot speak; he lays his hand on his mother and his wet eye shows his love. Polyneices says he pities them and his brother, whom he loved though he became an enemy. He asks mother and sister to bury him in his native land and to calm the city's anger, then puts her fingers on his eyelids. The mother kills herself soon after.",
+   "quote": "Bury me, mother, and you, my sister, in my native land",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "last-request-to-the-dying-circle",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1656-1661",
+   "account": "Creon, now ruler, says that Polyneices shall have no burial. Antigone says she will bury him although the state forbids it; she does not mention that he asked for it. He says she will be making her own grave by his. She calls that a noble end and will not let go of the body.",
+   "quote": "I will bury him, although the state forbids.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "fault-locked-away-with-the-one-who-carries-it": [
+  {
+   "find": "hide-the-fault-it-speaks",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 63-68",
+   "account": "Jocasta says that when her sons were grown they hid their father behind bars, so that his misfortune, which needed much skill to hide, might be forgotten. He is still alive in the house. Afflicted by his fate, she says, he curses his sons and prays that they divide the house with the sword.",
+   "quote": "they hid their father behind bars, so that his misfortune,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hide-the-fault-it-speaks",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 870-880",
+   "account": "Teiresias tells Creon that the sons were foolish to throw the veil of time over their father's blinding, as if they could outrun the gods. By denying him honour and freedom they drove him to curse them. Teiresias left nothing undone or unsaid, and earned their hatred; now, he says, death by each other's hands awaits them.",
+   "quote": "went foolishly astray in wishing to throw over it the veil of time—as if they could outrun the gods!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "wants-the-remedy-until-he-pays": [
+  {
+   "find": "wants-the-remedy-until-the-price",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 898-925",
+   "account": "Creon asks how he could not wish to save his country and where he should show greater zeal. Teiresias names Menoeceus. At once Creon says he did not hear and renounces his city; it is not this prophecy he needs. The seer asks if truth is dead because he is unfortunate, and Creon begs him by his knees not to tell the city.",
+   "quote": "I did not hear; I never listened; I renounce my city!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "wants-the-remedy-until-the-price",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 960-969",
+   "account": "Teiresias has gone. Creon says that he will never give his son to die for the city; all men love their children. Let no man praise him and kill his child at the same time.",
+   "quote": "Let no man praise me, and kill my child at the same time.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-read-back-as-proof": [
+  {
+   "find": "name-read-as-fact",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 636-637",
+   "account": "As Polyneices leaves, Eteocles says their father, prompted by some god, gave him a true name: Polyneices, man of many quarrels. Then he goes out himself; nobody answers him.",
+   "quote": "It was a true name our father gave you, when, prompted by some god, he called you Polyneices, man of many quarrels.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "name-read-as-fact",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1493-1499",
+   "account": "Antigone, coming in with the bodies, tells the dead Polyneices that he was rightly named after all. His strife, she says, was not strife but murder on murder, and it has ruined the house.",
+   "quote": "Oh, Polyneices! you were rightly named, after all",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-thing-itself-laid-beside-the-claim": [
+  {
+   "find": "told-then-shown",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1476-1484",
+   "account": "The messenger ends by saying that others, with Antigone, are bringing the dead for their friends to mourn. The chorus then sing that the misfortunes of the house are no longer hearsay: three corpses lie at the palace for all to see.",
+   "quote": "No longer do the misfortunes of this house extend to hearsay only; three corpses of the slain lie here at the palace for all to see",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "a-polished-defence-makes-the-wrong-weigh-more": [
+  {
+   "find": "plain-case-claimed",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 526-527",
+   "account": "Eteocles has said openly that he will do wrong for the sake of tyranny. The chorus leader answers that one should not speak well about deeds that are not good; that is bitter to justice. She faults the good speaking, given what it speaks for.",
+   "quote": "One should not speak well on deeds that are not good",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-riddle-fitted-to-the-first-likeness": [
+  {
+   "find": "oracle-read-from-an-event",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 408-425",
+   "account": "Loxias told Adrastus to marry his daughters to a boar and a lion. One night two exiles, Polyneices and Tydeus, came to his porch and fought about a bed. Then he understood the oracle and gave the two of them his two daughters. Polyneices finds no fault with the marriage as yet.",
+   "quote": "That he should marry his daughters to a boar and a lion.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "both-hold-back-the-one-fact-that-would-end-it": [
+  {
+   "find": "two-seekers-collide",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 32-45",
+   "account": "Oedipus goes to the shrine of Phoebus to learn who his parents are; Laius goes to learn whether his exposed child is dead. They meet at a branching road in Phocis. The charioteer orders the stranger to make way for the king; he walks on in silence, the horses bloody his feet, and son kills father.",
+   "quote": "Stranger, make way for the king! But he walked on without a word, in his pride.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "cites-the-absent-for-more-than-was-heard": [
+  {
+   "find": "authority-cited-past-what-was-heard",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1584-1594",
+   "account": "Creon tells Oedipus that Eteocles left him the rule of the land by giving it as a dowry with Antigone's marriage to Haemon. He says Teiresias clearly said that the city would never prosper while Oedipus lived there, so he must go. It is not insult or enmity, he says, but fear of harm from Oedipus' avenging fiends.",
+   "quote": "for Teiresias clearly said that the city would never prosper as long as you made your home here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "scholar": "A reader's inference from the scenes shown: Eteocles only ratifies the betrothal and names no dowry (756-760); Teiresias speaks against the sons of Oedipus holding a place in the city, not of the old man's living there (886-888).",
+   "checked": "opened"
+  }
+ ],
+ "subject-stays-and-hears-it": [
+  {
+   "find": "subject-hears-the-verdict",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 903-914",
+   "account": "Before he speaks Teiresias asks where Menoeceus is and says to let him go far off. Creon answers that the boy is his son, will keep silent, and will be glad to hear the means of safety. So the seer names Menoeceus as the sacrifice with Menoeceus standing there.",
+   "quote": "Yes, for he will rejoice to hear the means of safety.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "subject-hears-the-verdict",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1006-1014",
+   "account": "His father wants him gone, but Menoeceus, once alone with the women, says he will stand on the battlements and sacrifice himself over the dragon's den, the spot the seer described. He goes, and the messenger later reports that he did it.",
+   "quote": "will sacrifice myself over the dragon’s deep, dark den, the spot the seer described, and will set my country free.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rule-dropped-in-the-same-breath": [
+  {
+   "find": "rule-for-his-own-dead-only",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1315-1321",
+   "account": "Creon has carried his son's body home in his arms. He comes for his sister Jocasta, that she may bathe the corpse and lay it out. He gives the reason as a general rule: those who are not dead must reverence the god below by paying honor to the dead.",
+   "quote": "For those who are not dead must reverence the god below by paying honor to the dead.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "scholar": "Setting this beside 1627-1634 is a reader's inference; no speaker does it.",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-for-his-own-dead-only",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1627-1670",
+   "account": "Creon, now ruler, orders the body of Polyneices to be cast out unburied, unwept, a meal for birds. He says this was Eteocles' purpose, not his own. Antigone means to bury him, then asks only to bathe the body, then to bandage the wounds. He refuses each time: the man was his country's enemy, and the city forbids it.",
+   "quote": "No; you will never pay honor to this corpse.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speaks-about-how-he-speaks": [
+  {
+   "find": "plain-case-claimed",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 469-495",
+   "account": "Polyneices opens by saying the words of truth are simple while those of injustice, sick in themselves, need clever treatment. He gives the agreement, the oath, the breach and his offer. He closes by saying he made his points without stringing words together to entangle his mother.",
+   "quote": "and justice needs no subtle interpretations, for it has a fitness in itself",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "manner-turns-and-judge-before-the-matter": [
+  {
+   "find": "mediator-sets-the-rules",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 443-468",
+   "account": "Eteocles comes in a hurry and says let someone begin. Jocasta tells him haste carries no justice, makes both sons turn and look at each other, and advises them to keep only the object of coming in view and forget old quarrels. Polyneices is to speak first, since he alleges the wrong, and she asks a god to be judge and reconciler.",
+   "quote": "he ought only to keep in view the object of his coming, forgetting all previous quarrels.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "mediator-sets-the-rules",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 584-593",
+   "account": "Having answered each son, Jocasta asks both to lay their violence aside. Eteocles says it is no longer a contest of words, that her good wishes accomplish nothing, and that he will be reconciled only if he keeps the scepter. He orders his brother out, and the mediation is over.",
+   "quote": "the time we still delay is idle waste; your good wishes accomplish nothing;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "answered-in-the-same-kind-so-both-cancel": [
+  {
+   "find": "rival-prayers-for-one-thing",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1364-1376",
+   "account": "Polyneices looks to Argos and asks Hera, whose land he lives in by marriage, to let him kill his brother. Many weep, and the messenger calls it a shameful crown. Eteocles looks to the temple of Pallas and asks to kill the man who came to sack his country. In the fight each kills the other.",
+   "quote": "O Lady Hera, for I am yours, since I have married the daughter of Adrastus and dwell in your land, grant that I may slay my brother",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "fair-is-only-a-word-he-says": [
+  {
+   "find": "no-shared-measure",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 499-525",
+   "account": "Eteocles answers his brother's charge of a broken oath without denying it. Men disagree, he says, because fairness and equality do not exist beyond the name. He would go to the stars or under the earth to win Tyranny, and will not hand it over. If we must do wrong, tyranny is the fairest cause for it; in all else piety should be the aim. Jocasta's plea for Equality does not move him, and no peace is made.",
+   "quote": "fairness and equality have no existence in this world beyond the name; there is really no such thing.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "army-at-the-door-is-his-reason-to-refuse": [
+  {
+   "find": "no-yielding-under-arms",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 510-519",
+   "account": "Eteocles says he is ashamed that his brother should gain his object by coming with arms and wasting the land. It would disgrace Thebes to yield the scepter for fear of Mycenae. Words can do all that the sword can; his brother may live here on other terms, but the rule he will never willingly give up.",
+   "quote": "this would be a disgrace to Thebes, if I should yield my scepter up to him for fear of Mycenaean might.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-goods-side-by-side-and-only-one-can-be-kept": [
+  {
+   "find": "two-alternatives-put",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 559-567",
+   "account": "Jocasta puts two alternatives to Eteocles: to rule, or to save the city. She asks if he will say to rule, and sets out what follows if his brother wins: Thebes taken, its girls captured and dishonoured, and the wealth he seeks a grief to the city. He later answers only that he will keep the scepter.",
+   "quote": "whether you wish to rule or save your city? Will you say you wish to rule?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "two-alternatives-put",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 951-952",
+   "account": "Having explained the sacrifice, Teiresias tells Creon to choose one of two destinies, the city or his son. Then he goes home. Creon chooses his son and tries to send him away, but the son himself chooses the city.",
+   "quote": "Choose one of these two destinies: either save the city or your son.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "agree-only-on-where-to-fight": [
+  {
+   "find": "rivals-agree-to-meet",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 621-624",
+   "account": "Polyneices asks where Eteocles will be stationed before the towers, so that he can set himself against him and kill him. Eteocles says he has the same desire. Jocasta begs them to escape their father's curse; Eteocles answers by wishing destruction on the whole house.",
+   "quote": "I too have the same desire.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "rivals-agree-to-meet",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 754-756",
+   "account": "Leaving to post the captains, Eteocles wishes that he may find his brother face to face and kill him with his spear for coming to waste his country. Later in the day he himself proposes the duel, and Polyneices agrees.",
+   "quote": "And may I find my brother face to face,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-stroke-opens-the-striker": [
+  {
+   "find": "each-stroke-opens-the-guard",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1380-1413",
+   "account": "Both watch through the spy-holes in their shields and their spears find nothing. Eteocles kicks a stone aside, bares a leg and is hit; the effort bares Polyneices' shoulder, and Eteocles hits him in the breast but breaks his spear-head. He gives ground, then breaks the other's spear with a rock, and they are equal again. With swords, Eteocles uses a Thessalian trick: he draws back the left foot, then steps in and strikes through the navel.",
+   "quote": "And the wounded man, seeing Polyneices’ shoulder bare in this effort, plunged his spear with all his might into his breast",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "smaller-share-stays-an-enemy": [
+  {
+   "find": "equal-shares-keep-the-peace",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 535-548",
+   "account": "Jocasta tells Eteocles to honor Equality rather than Ambition. Equality joins friend to friend, city to city and allies to allies, and set measures, weights and numbers for men. The less, she says, is always in opposition to the greater and begins the dawn of hatred. She asks if he will not be content with his fair share and give the same to his brother. He refuses.",
+   "quote": "the less is always in opposition to the greater,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "arms-kept-at-hand-until-the-result-is-accepted": [
+  {
+   "find": "arms-kept-during-the-test",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1460-1472",
+   "account": "When both brothers are dead the armies wrangle over who has won and rush to their weapons. By some lucky forethought, the messenger says, the Thebans had sat down under arms. They attack at once, before the Argives are fully equipped; none withstands them, and the plain fills with fugitives and dead.",
+   "quote": "They rushed to their weapons, but by some lucky forethought the people of Cadmus had sat down under arms",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "full-force-after-a-recorded-objection": [
+  {
+   "find": "blame-put-on-record",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 431-434",
+   "account": "Telling his mother of the army he brought, Polyneices calls the gods to witness that he does not willingly raise the spear against his own friends. He asks her to end the feud.",
+   "quote": "Now I call the gods to witness, that it is not willingly I have raised the spear against my willing friends.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-put-on-record",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 484-493",
+   "account": "Polyneices says he will send the army away if he gets his turn, and will attack the towers if he does not. He calls the gods to witness that he deals justly and is robbed of his country.",
+   "quote": "I call the gods to witness that spite of my just dealing in everything I am being unjustly robbed of my country, a most unholy act.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-put-on-record",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 625-635",
+   "account": "Driven out, Polyneices calls his land and the gods to witness how he is treated. If anything happens to the city, it is to blame his brother, not him, for he came and goes unwillingly. In the same speech he hopes to kill his brother and rule Thebes.",
+   "quote": "If anything happens to you, my city, blame him, not me;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "agrees-so-as-to-be-left-alone": [
+  {
+   "find": "assent-as-cover",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 977-998",
+   "account": "Told to flee, Menoeceus asks where to go, by what road, under whose protection and with what means, and calls it a good plan. He will first greet Jocasta, he says, and tells his father to be off. When Creon has gone he tells the women how cleverly he banished his father's fears, and that he will go and save the city.",
+   "quote": "How cleverly, ladies, I banished my father’s fears by crafty words to gain my end",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "list-of-causes-and-no-way-to-strike-one": [
+  {
+   "find": "blame-along-the-line",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 350-353",
+   "account": "Jocasta curses whatever brought this on, and lists the candidates without choosing: the sword, strife, her sons' father, or a visitation of heaven on the house. What she is sure of is that all the anguish has come on her.",
+   "quote": "whether the sword or strife or your father that is to blame, or heaven’s visitation",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "boundary-ended-by-its-exceptions": [
+  {
+   "find": "seclusion-lifted-by-steps",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 88-92",
+   "account": "At her own entreaty Antigone's mother lets her leave her maiden chamber for the top of the house to see the army. The servant guards against anyone seeing her.",
+   "quote": "although your mother allowed you at your entreaty to leave your maiden chamber",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seclusion-lifted-by-steps",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 193-201",
+   "account": "When she has seen what she wanted, the servant sends Antigone back in to her chamber. A crowd of women is coming to the palace, and he fears their gossip. Both go in.",
+   "quote": "My child, go inside, and stay beneath the shelter of your maiden chamber",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seclusion-lifted-by-steps",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1264-1279",
+   "account": "Jocasta calls Antigone out to go to the army and stop the duel. Antigone says she cannot face the crowd; her mother says coyness is not for her now. She agrees and tells her mother to lead on.",
+   "quote": "Coyness is not for you now.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seclusion-lifted-by-steps",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1485-1492",
+   "account": "Antigone comes in with the three bodies, her cheek unveiled, her hair and robe loose. She says she feels no shame from maiden modesty as she escorts the dead. At the end she leaves the city with her father.",
+   "quote": "I do not veil my tender cheek shaded with curls, nor do I feel shame, from maiden modesty",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "all-thrown-in-when-the-slow-fight-is-lost": [
+  {
+   "find": "rush-when-losing-at-range",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1141-1152",
+   "account": "The messenger says they first fought with bows, javelins, slings and stones, and the Thebans were winning. Then Tydeus and Polyneices shouted to the Argives not to wait to be torn to pieces but to fall on the gates with light-armed men, cavalry and chariots together. All came at once; many fell on both sides. The gates held.",
+   "quote": "why delay to fall upon the gates with all your might, light-armed and cavalry and charioteers?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-what-he-will-do-to-himself-if-it-fails": [
+  {
+   "find": "die-if-too-late",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1280-1283",
+   "account": "Hurrying to the armies, Jocasta tells Antigone that if she can forestall the fight she may live. If her sons are dead she will lie down in death with them. Antigone does not answer this, and they go.",
+   "quote": "but if they are dead, I will lie down in death with them.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "die-if-too-late",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1454-1459",
+   "account": "Both sons breathe their last. Their mother takes a sword from the dead, drives it through her throat, and lies dead with her arms round them both.",
+   "quote": "there she lies, dead with those she loved so well, her arms thrown round them both.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "place-is-where-the-foretold-sign-appears": [
+  {
+   "find": "site-shown-by-a-sign",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 638-665",
+   "account": "The chorus sing that a heifer never yoked lay down at the feet of Cadmus, and so fulfilled the oracle that told him to make his home there, in wheat plains by the waters of Dirce. When he came to draw water he had to kill the dragon of Ares that guarded it.",
+   "quote": "untamed heifer threw itself down, fulfilling an oracle, where the god’s prophecy told him to make his home in the plains rich with wheat,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "left-out-side-names-the-acts-that-were-its-own": [
+  {
+   "find": "own-part-in-the-rite-not-done",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 337-349",
+   "account": "Jocasta tells Polyneices she hears that he has married abroad, a ceaseless regret to her. She did not light the marriage-torch, as is the custom for the mother. The river Ismenus supplied no bath, and the streets of Thebes were silent when the bride came in. She blames whatever caused it, and does not ask him to undo it.",
+   "quote": "I was not the one who lit for you the marriage-torch,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "removed-as-a-danger-and-not-for-a-fault": [
+  {
+   "find": "sent-away-for-the-citys-safety",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1589-1626",
+   "account": "Creon tells Oedipus that he will no longer let him live in Thebes, for the city would never prosper while he made his home there. He says it is not in insult nor as an enemy, but from fear of harm through the avenging fiends. Oedipus answers that banishment will kill him; Creon says he could not allow him to stay.",
+   "quote": "And I say this not in insult, nor because I am your enemy, but from fear that some calamity will come upon the land",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "his-hand-is-laid-on-what-he-cannot-see": [
+  {
+   "find": "touch-in-place-of-sight",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 1693-1702",
+   "account": "Before he leaves, Oedipus asks to be led near so that he can touch Jocasta's body, and Antigone brings him to it; he calls her mother and wife. Then he asks where his sons lie and has his blind hand laid on their faces. He speaks to both together; she calls Polyneices the name most dear to her.",
+   "quote": "Lay my blind hand upon their poor faces.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hated-for-the-truth-or-false-to-the-source": [
+  {
+   "find": "adviser-loses-either-way",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 954-959",
+   "account": "Leaving, Teiresias tells his daughter that a man who practises the prophet's art is a fool. If his answer is adverse, those who asked dislike him; if he pities and deceives them, he wrongs the gods. Phoebus alone should be prophet, since he fears no one.",
+   "quote": "Phoebus should have been man’s only prophet, for he fears no one.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "adviser-loses-either-way",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 877-879",
+   "account": "Teiresias tells Creon why he stands badly with the royal brothers. When they were wronging their father he left nothing undone or unsaid, and for that they came to hate him.",
+   "quote": "And I, because I left nothing undone or unsaid, incurred the hatred of the sons of Oedipus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "let-in-for-one-talk-on-a-third-ones-word": [
+  {
+   "find": "safe-conduct-for-a-talk",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 80-83",
+   "account": "Jocasta has persuaded one son to meet the other under truce before they take up arms, and a messenger tells her that Polyneices will come. The aim is to end the strife. The meeting takes place and does not end it.",
+   "quote": "the messenger I sent tells me that he will come.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "safe-conduct-for-a-talk",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 261-279",
+   "account": "Polyneices is let in so easily at the gate that he fears a net. He comes sword in hand and turns his eye everywhere. He says he both trusts and mistrusts his mother, who persuaded him to come. Only when he sees an altar close by does he sheathe the sword and speak to the women.",
+   "quote": "Still I trust my mother, and at the same time mistrust her, the one who persuaded me to come here under truce.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "safe-conduct-for-a-talk",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 357-368",
+   "account": "Polyneices tells his mother that he crossed the city in terror that his brother would kill him by treachery. One thing brought him to the walls of his fathers: the truce and her word.",
+   "quote": "the truce and your word, which brought me to to the paternal walls",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "safe-conduct-for-a-talk",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 593-601",
+   "account": "When the talk has failed Eteocles orders his brother out of the walls or to die. The two trade threats, and Eteocles says his brother boasts because the truce saves his life. Polyneices answers that the same is true of him. He leaves alive.",
+   "quote": "Relying on the truce, which saves your life, you turn boaster.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "suppose-you-win-suppose-you-lose": [
+  {
+   "find": "both-outcomes-run-out",
+   "work": "Phoenician Women",
+   "author": "Euripides",
+   "date": "about 409 BC",
+   "place": "Phoenician Women 568-583",
+   "account": "Jocasta asks Polyneices to suppose he takes Thebes: how will he set up a trophy and what will he inscribe on the spoils of his own burned city? Then suppose he is beaten: how will he go back to Argos with countless dead left behind, all for one marriage? He is eager for two evils, she says. He does not answer the point and still demands his share.",
+   "quote": "You are eager for two evils, my son, the loss of those there and ruin in the midst of your efforts here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg015/tlg0006.tlg015.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

@@ -2132,6 +2132,19 @@
    "checked": "opened"
   }
  ],
+ "test-that-names-no-end": [
+  {
+   "find": "deadly-tasks-turn-into-proof",
+   "work": "Iliad",
+   "author": "Homer",
+   "date": "about 8th century BC",
+   "place": "Iliad 6, Bellerophon's tasks in Lycia",
+   "account": "The king sends Bellerophon against the Chimaera, then the Solymi, then the Amazons, and last sets an ambush of his best men on the road back. None of the ambushers returns. The king then knows he must be a god's offspring, keeps him, gives him his daughter and equal honour, and the Lycians give him land. Later in the same tale he comes to be hated by the gods and wanders alone.",
+   "quote": "Then the king knew that he must be the valiant offspring of a god, so he kept him in Lycia, gave him his daughter in marriage, and made him of equal honour in the kingdom with himself",
+   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
+   "checked": "opened"
+  }
+ ],
  "start-in-the-middle-of-things": [
   {
    "find": "subject-outcome-then-trigger",
@@ -5583,19 +5596,6 @@
    "checked": "opened"
   }
  ],
- "tasks-meant-to-ruin-prove-him": [
-  {
-   "find": "deadly-tasks-turn-into-proof",
-   "work": "Iliad",
-   "author": "Homer",
-   "date": "about 8th century BC",
-   "place": "Iliad 6, Bellerophon's tasks in Lycia",
-   "account": "The king sends Bellerophon against the Chimaera, then the Solymi, then the Amazons, and last sets an ambush of his best men on the road back. None of the ambushers returns. The king then knows he must be a god's offspring, keeps him, gives him his daughter and equal honour, and the Lycians give him land. Later in the same tale he comes to be hated by the gods and wanders alone.",
-   "quote": "Then the king knew that he must be the valiant offspring of a god, so he kept him in Lycia, gave him his daughter in marriage, and made him of equal honour in the kingdom with himself",
-   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
-   "checked": "opened"
-  }
- ],
  "guesses-offered-with-the-question": [
   {
    "find": "answer-rules-out-each-guess",
@@ -6086,19 +6086,6 @@
    "checked": "opened"
   }
  ],
- "winner-writes-the-losers-orders": [
-  {
-   "find": "invented-orders-of-the-fallen",
-   "work": "Iliad",
-   "author": "Homer",
-   "date": "about 8th century BC",
-   "place": "Iliad 16, Hector guesses what Achilles said",
-   "account": "Hector says he supposes Achilles charged Patroclus not to come back until he had torn the bloody shirt on Hector's body. In fact Achilles told him to come back as soon as the ships were safe. Patroclus does not correct this; he answers only about who beat him.",
-   "quote": "‘Come not back to the ships, knight Patroclus, till you have rent the blood-stained shirt of murderous Hector about his body.’",
-   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
-   "checked": "opened"
-  }
- ],
  "leave-to-fetch-the-one-who-can": [
   {
    "find": "two-bad-choices-and-a-third",
@@ -6235,6 +6222,17 @@
    "quote": "Take something from this store if you would have the Achaeans speak well of you, and give him a better prize even than that which you have now offered; but I will not give up the mare",
    "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
    "checked": "opened"
+  },
+  {
+   "find": "spare-prize-for-one-who-can-no-longer-enter",
+   "work": "Iliad",
+   "author": "Homer",
+   "date": "about 8th century BC",
+   "place": "Iliad 23, Nestor is given the urn",
+   "account": "The fifth prize is unawarded. Achilles takes it to Nestor as a memorial of the funeral, saying he cannot win one now that age is on him. Nestor accepts, tells of games he won in his youth, and says he is glad not to be forgotten.",
+   "quote": "I give you this prize though you cannot win one; you can now neither wrestle nor fight",
+   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
+   "checked": "opened"
   }
  ],
  "stronger-side-asks-for-a-test-without-rank": [
@@ -6246,19 +6244,6 @@
    "place": "Iliad 23, Menelaus with the staff",
    "account": "An attendant gives Menelaus the staff and calls for silence. He asks the princes to judge without favour, lest someone say he got the mare by lies and influence. Then he says he will determine it himself, and calls on Antilochus to swear.",
    "quote": "judge between us and show no favour, lest one of the Achaeans say, ‘Menelaus has got the mare through lying and corruption",
-   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
-   "checked": "opened"
-  }
- ],
- "honour-beside-the-ranking": [
-  {
-   "find": "spare-prize-for-one-who-can-no-longer-enter",
-   "work": "Iliad",
-   "author": "Homer",
-   "date": "about 8th century BC",
-   "place": "Iliad 23, Nestor is given the urn",
-   "account": "The fifth prize is unawarded. Achilles takes it to Nestor as a memorial of the funeral, saying he cannot win one now that age is on him. Nestor accepts, tells of games he won in his youth, and says he is glad not to be forgotten.",
-   "quote": "I give you this prize though you cannot win one; you can now neither wrestle nor fight",
    "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
    "checked": "opened"
   }
@@ -12025,6 +12010,28 @@
    "quote": "you would rebuke and check them with words of gentleness and goodwill. Therefore my tears flow both for you and for my unhappy self",
    "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
    "checked": "opened"
+  },
+  {
+   "find": "leader-falls-group-breaks",
+   "work": "Iliad",
+   "author": "Homer",
+   "date": "about 8th century BC",
+   "place": "Iliad 16, Pyraechmes is killed at the ship",
+   "account": "Patroclus throws into the thick of the press and kills Pyraechmes, who leads the Paeonians. Because he was their leader and finest soldier, they all panic. Patroclus drives them from the ship and puts out the fire.",
+   "quote": "for by killing their leader, who was the finest soldier among them, Patroclus struck panic into them all.",
+   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
+   "checked": "opened"
+  },
+  {
+   "find": "leader-falls-group-breaks",
+   "work": "Iliad",
+   "author": "Homer",
+   "date": "about 8th century BC",
+   "place": "Iliad 16, the Lycians see their king dead",
+   "account": "The Lycians have fought long over Sarpedon after Glaucus rallied them. When Hector flees and they see their king lying under a heap of corpses, they too give way, and the Achaeans strip the armour.",
+   "quote": "Neither would the brave Lycians stand firm; they were dismayed when they saw their king lying struck to the heart",
+   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
+   "checked": "opened"
   }
  ],
  "done-but-not-released": [
@@ -12379,30 +12386,6 @@
    "checked": "opened"
   }
  ],
- "stops-when-its-driver-looks-away": [
-  {
-   "find": "leader-falls-group-breaks",
-   "work": "Iliad",
-   "author": "Homer",
-   "date": "about 8th century BC",
-   "place": "Iliad 16, Pyraechmes is killed at the ship",
-   "account": "Patroclus throws into the thick of the press and kills Pyraechmes, who leads the Paeonians. Because he was their leader and finest soldier, they all panic. Patroclus drives them from the ship and puts out the fire.",
-   "quote": "for by killing their leader, who was the finest soldier among them, Patroclus struck panic into them all.",
-   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
-   "checked": "opened"
-  },
-  {
-   "find": "leader-falls-group-breaks",
-   "work": "Iliad",
-   "author": "Homer",
-   "date": "about 8th century BC",
-   "place": "Iliad 16, the Lycians see their king dead",
-   "account": "The Lycians have fought long over Sarpedon after Glaucus rallied them. When Hector flees and they see their king lying under a heap of corpses, they too give way, and the Achaeans strip the armour.",
-   "quote": "Neither would the brave Lycians stand firm; they were dismayed when they saw their king lying struck to the heart",
-   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
-   "checked": "opened"
-  }
- ],
  "same-reward-to-his-people-if-he-fails": [
   {
    "find": "if-you-fall-your-house-stays-whole",
@@ -12539,6 +12522,19 @@
    "place": "Iliad 6, Hector foresees Andromache in Argos",
    "account": "Hector imagines his wife carrying water as a slave and someone saying she was the wife of Troy's bravest warrior. He wishes to be dead before he hears her cry. The day he pictures is still ahead when the book ends.",
    "quote": "then will one say who sees you weeping, ‘She was wife to Hector, the bravest warrior among the Trojans during the war before Ilius.’",
+   "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
+   "checked": "opened"
+  }
+ ],
+ "blamed-for-what-nobody-told-him": [
+  {
+   "find": "invented-orders-of-the-fallen",
+   "work": "Iliad",
+   "author": "Homer",
+   "date": "about 8th century BC",
+   "place": "Iliad 16, Hector guesses what Achilles said",
+   "account": "Hector says he supposes Achilles charged Patroclus not to come back until he had torn the bloody shirt on Hector's body. In fact Achilles told him to come back as soon as the ships were safe. Patroclus does not correct this; he answers only about who beat him.",
+   "quote": "‘Come not back to the ships, knight Patroclus, till you have rent the blood-stained shirt of murderous Hector about his body.’",
    "source": "https://www.gutenberg.org/cache/epub/2199/pg2199-images.html",
    "checked": "opened"
   }

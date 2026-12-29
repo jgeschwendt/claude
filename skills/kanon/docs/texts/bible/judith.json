@@ -1105,18 +1105,6 @@
    "checked": "opened"
   }
  ],
- "you-left-me-no-choice": [
-  {
-   "find": "attacker-says-they-did-it-to-themselves",
-   "work": "Judith",
-   "place": "Judith 11:1-4",
-   "account": "Holofernes tells Judith not to fear, for he has never hurt anyone who chose to serve Nebuchadnezzar. He would not have lifted his spear against her people if they had not slighted him; they have done these things to themselves.",
-   "quote": "but they have done these things to themselves.",
-   "source": "https://ebible.org/eng-web/JDT11.htm",
-   "scholar": "Chapter 3 tells how he treated those who did yield: garrisons, men taken, groves cut down.",
-   "checked": "opened"
-  }
- ],
  "small-sign-of-consent-asked-first": [
   {
    "find": "token-of-earth-and-water",
@@ -1332,6 +1320,18 @@
    "account": "Judith begins a song of thanksgiving, and all the people sing it. It tells how Asshur came and what he threatened, how the Lord brought him to nothing by the hand of a woman, how she dressed and struck, and how the enemy fled.",
    "quote": "And Judith began to sing this song of thanksgiving in all Israel, and all the people sang with loud voices this song of praise.",
    "source": "https://ebible.org/eng-web/JDT16.htm",
+   "checked": "opened"
+  }
+ ],
+ "own-step-taken-for-necessity": [
+  {
+   "find": "attacker-says-they-did-it-to-themselves",
+   "work": "Judith",
+   "place": "Judith 11:1-4",
+   "account": "Holofernes tells Judith not to fear, for he has never hurt anyone who chose to serve Nebuchadnezzar. He would not have lifted his spear against her people if they had not slighted him; they have done these things to themselves.",
+   "quote": "but they have done these things to themselves.",
+   "source": "https://ebible.org/eng-web/JDT11.htm",
+   "scholar": "Chapter 3 tells how he treated those who did yield: garrisons, men taken, groves cut down.",
    "checked": "opened"
   }
  ]

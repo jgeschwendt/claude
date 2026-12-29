@@ -1,0 +1,412 @@
+{
+ "name-the-ground-you-do-not-measure": [
+  {
+   "find": "four-questions-not-to-ask",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:1",
+   "account": "Whoever speculates on four things, it were better had he not come into the world: what is above, what is beneath, what came before, what came after. The same is said of one who takes no thought for his creator's honor.",
+   "quote": "Whoever speculates upon four things, it would have been better had he not come into the world: what is above, what is beneath, what came before, and what came after.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "standing-correction-in-every-set": [
+  {
+   "find": "clean-the-house-after-the-open-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:7",
+   "account": "When the festival was over they purified the Temple court. If it ended on a Friday they did not, for the honor of Shabbat. Rabbi Judah said not on a Thursday either, for the priests are not free.",
+   "quote": "When the festival was over, they undertook the purification of the Temple court.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "clean-the-house-after-the-open-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:8",
+   "account": "They immersed the vessels which were in the Temple. All needed it except the gold altar and the bronze altar: Rabbi Eliezer says they are like the ground, and the sages give as the reason that they were overlaid.",
+   "quote": "All the vessels that were in the Temple required immersion, except the altar of gold and the altar of bronze",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "part-fixed-part-as-able": [
+  {
+   "find": "floor-under-each-of-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:2",
+   "account": "Bet Shammai set the pilgrimage-offering at two pieces of silver and the hagigah at one ma'ah. Bet Hillel turn it round: one ma'ah for the first and two pieces for the second. No ruling is given.",
+   "quote": "the pilgrimage-offering must be worth [at least] one ma'ah of silver and the hagigah two pieces of silver",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "floor-under-each-of-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:5",
+   "account": "One who has little of both money and guests is told the set least amounts. One who has much of both is told the verse: every man as he is able.",
+   "quote": "[He that has] little of either, for him is it is said: “One ma'ah of silver’, ‘two pieces of silver.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-lists-what-mends-and-what-does-not": [
+  {
+   "find": "what-can-be-given-back-can-be-mended",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:7",
+   "account": "Rabbi Shimon ben Menasya says that what cannot be made straight is he who lies with a forbidden relation and has a mamzer by her; a thief or robber can restore the object and make it straight. Rabbi Shimon ben Yohai says only what was once straight can be called twisted, and that is a disciple of the sages who forsakes the Torah.",
+   "quote": "Should you say that it applies to a thief or robber, he is able to restore [the stolen object] and make straight.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "everything-except-these-and-the-list-is-closed": [
+  {
+   "find": "all-except-this-list",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:1",
+   "account": "All must appear at the Temple except a named list. It has the deaf, the imbecile and the minor, those of unknown or double sex, women, slaves not freed, the lame, blind, sick and aged, and one who cannot go up on foot.",
+   "quote": "All are obligated to appear [at the Temple], except a deaf person, an imbecile and a minor",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "compare-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:1",
+   "account": "The chapter opens by saying that sacred things are held stricter than terumah. The points follow one after another, each with both sides: vessels within vessels, parts of a vessel, carrying, garments.",
+   "quote": "Greater stringency applies to sacred things than to terumah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "compare-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:4",
+   "account": "Then the heading is turned round, and terumah is the stricter. In Judah the common people are trusted on sacred wine and oil all year, but on terumah only in the season of the presses.",
+   "quote": "Greater stringency applies to terumah [than to sacred things]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "graver-goods-are-traced-further": [
+  {
+   "find": "taint-spreads-wider-the-higher-the-stake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:5",
+   "account": "For ordinary food, tithe and terumah, hands are washed; for sacred food they are immersed. For the water of purification, if the hands are impure the whole body is.",
+   "quote": "With regard to the [water of] purification, if one’s hands became impure, one’s [whole] body is impure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "taint-spreads-wider-the-higher-the-stake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:1",
+   "account": "For terumah the outside, inside and handle of a vessel count as separate; for sacred things they do not. One who carries a thing of midras-uncleanness may carry terumah with it, but not sacred things.",
+   "quote": "The outside and inside and handle [of a vessel are regarded as separate] for terumah, but not for sacred things.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "taint-spreads-wider-the-higher-the-stake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:2",
+   "account": "A vessel joins all its contents for impurity with sacred things, not with terumah. Sacred things are spoiled at the fourth degree, terumah at the third. One impure hand leaves the other clean for terumah, but for sacred things both must be immersed.",
+   "quote": "A vessel unites all its contents [for impurity] in the case of sacred things, but not in the case of terumah. Sacred things become invalid [by impurity] of a fourth degree, but terumah [only by impurity] of a third degree.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-duties-one-purse-shift-the-mix": [
+  {
+   "find": "shift-the-mix-to-what-is-short",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:5",
+   "account": "Many to eat and little money: many thanksgiving-offerings and few burnt-offerings. Much money and few to eat: the other way round. Little of both and much of both each have their own line.",
+   "quote": "He that has many people to eat [with him] and little money, brings many thanksgiving-offerings and few burnt-offerings.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "taken-apart-before-the-strict-wash": [
+  {
+   "find": "untie-dry-wash-retie",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:1",
+   "account": "For terumah a garment may be tied and then immersed, and vessels may be immersed inside vessels. For sacred things he must untie it, dry it, immerse it and afterwards retie it, and no vessel is immersed within another.",
+   "quote": "for in the case of sacred things, he must [first] untie [any knots in the unclean garment], dry it [if it is wet, then] immerse it, and afterwards retie it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "graver-subject-fewer-hearers": [
+  {
+   "find": "fewer-hearers-for-graver-matter",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:1",
+   "account": "Forbidden relations are not expounded before three, nor the work of creation before two. The chariot is not expounded even before one, unless he is a sage who understands of his own knowledge.",
+   "quote": "Nor [the work of] the chariot in the presence of one, unless he is a sage and understands of his own knowledge.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-much-each-rule-rests-on": [
+  {
+   "find": "how-much-each-rule-hangs-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:8",
+   "account": "The release of vows hovers in the air with nothing to rest on. Shabbat, festival offerings and trespass have scant scripture and many rules. Civil cases, Temple worship, purity and forbidden relations have what to rest on.",
+   "quote": "are as mountains hanging by a hair, for they have scant scriptural basis but many halakhot",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bound-to-it-once-he-can-do-it": [
+  {
+   "find": "of-age-when-able",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:1",
+   "account": "Who is a minor for going up to the Temple? Bet Shammai: whoever cannot ride on his father's shoulders from Jerusalem to the Temple Mount. Bet Hillel: whoever cannot hold his father's hand and go up, and they bring a verse.",
+   "quote": "whoever is unable to hold his father’s hand and go up from Jerusalem to the Temple Mount",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-funds-may-pay": [
+  {
+   "find": "which-funds-may-pay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:3",
+   "account": "Burnt-offerings in the festival week come from unconsecrated money, thanksgiving offerings from tithe money. For the first day of Pesah Bet Shammai ask for unconsecrated money, and Bet Hillel allow tithe money too.",
+   "quote": "Burnt-offerings during the festival [week] are to be brought from [animals bought with] unconsecrated money",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "which-funds-may-pay",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:4",
+   "account": "Israelites meet their duty with vow-offerings, freewill-offerings and cattle tithe. Priests meet it with sin- and guilt-offerings, firstlings, the breast and the shoulder, but not with birds or meal-offerings.",
+   "quote": "Israelites fulfill their obligation with vow-offerings, freewill-offerings and cattle tithe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-for-his-rung-and-those-below": [
+  {
+   "find": "clean-for-one-rung-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:6",
+   "account": "One who immersed for ordinary food may not eat tithe; for tithe, not terumah; for terumah, not holy things; for holy things, not the waters of purification. One who immersed for the stricter may have the lighter.",
+   "quote": "If one immersed for something possessing a stricter [degree of holiness], one is permitted [to have contact with] something possessing a lighter [degree of holiness].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "clean-for-one-rung-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:7",
+   "account": "The clothes of each rung are unclean to the next one up, five rungs in all. Yose ben Yoezer was the most pious of the priesthood, yet his apron was unclean for those who ate sacred things. Yohanan ben Gudgada kept the sacred rung all his life, yet his was unclean for the purification water.",
+   "quote": "Yose ben Yoezer was the most pious in the priesthood, yet his apron was [considered to possess] midras-impurity for [those who ate] sacred things.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "checked-again-just-before-use": [
+  {
+   "find": "clean-made-is-washed-all-the-same",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:2",
+   "account": "Vessels that were finished in purity still need immersion before they are used for sacred things. For terumah they need none.",
+   "quote": "Vessels that have been finished in purity require immersion [before they are used] for sacred things, but not [before they are used] for terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "clean-made-is-washed-all-the-same",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:3",
+   "account": "Dry food may be eaten with impure hands if it is terumah, not if it is sacred. One who has not yet buried his dead, and one who still lacks atonement, need immersion for sacred things but not for terumah.",
+   "quote": "The one who has not yet buried his dead (an onen) and one who lacks atonement require immersion for sacred things but not for terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-only-if-he-meant-it": [
+  {
+   "find": "done-without-intent-is-not-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:6",
+   "account": "At the end of the ladder of immersions comes one line. If he immersed but without special intention, it is as though he had not immersed.",
+   "quote": "If he immersed but without special intention, it is as though he had not immersed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trusted-in-season-and-inside-the-line": [
+  {
+   "find": "trusted-in-season-and-within-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:4",
+   "account": "In Judah common people are trusted on terumah wine and oil in the season of the presses, and on jugs meant for terumah also seventy days before. If the season passed the priest should not accept a jar of terumah wine, but the owner may leave it for the next season.",
+   "quote": "he [the priest] should not accept it from him, but [the am ha-aretz] may leave it for the coming [season] of the wine-press",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "trusted-in-season-and-within-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:5",
+   "account": "From Modi'im inwards potters are trusted on earthenware, outwards they are not. A potter who came inside is trusted, with the same pots and the same buyers. If he went out again he is not.",
+   "quote": "then the same potter, the same pots and the same buyers are trusted [to be pure]. But if he went out [from Modi’im outwards] he is not trusted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "trusted-in-season-and-within-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:6",
+   "account": "Right after the tax-collectors and the thieves comes this line: in Jerusalem they are believed about sacred things, and during a festival about terumah as well. The text does not say who \"they\" are.",
+   "quote": "And in Jerusalem they are believed in regard to sacred things, and during a festival also in regard to terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trusted-on-the-graver-part-so-on-the-whole": [
+  {
+   "find": "trusted-on-the-graver-part-so-on-the-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:4",
+   "account": "Out of season the priest should not accept the common man's jar of terumah wine. But if the man says he has set apart a quarter log in it as a sacred thing, he is believed. The translator adds in brackets that this holds for the purity of the whole jug.",
+   "quote": "But if he said to him, “I have set apart a quarter log [of wine] as a sacred thing,” he is believed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ask-the-intruder-what-he-touched": [
+  {
+   "find": "the-intruder-is-believed-on-what-he-touched",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:6",
+   "account": "Tax-collectors have entered a house, or thieves have given back stolen vessels. If they say that they have not touched anything, they are believed.",
+   "quote": "Tax-collectors who entered a house, and similarly thieves who restored [stolen] vessels are believed if they say, “We have not touched [anything].”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "strip-the-signs-of-the-rejected-rule": [
+  {
+   "find": "act-so-as-not-to-prove-them-right",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:4",
+   "account": "The schools differ on Atzeret that falls on a Friday, and agree that if it falls on Shabbat the slaughter is after Shabbat. In that case the high priest does not put on his special garments, and mourning and fasting are permitted, so as not to confirm those who say that Atzeret is after Shabbat.",
+   "quote": "in order not to confirm the view of those who say that Atzeret is after Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-case-both-sides-grant": [
+  {
+   "find": "the-case-where-all-agree",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:4",
+   "account": "Atzeret falls on a Friday. Bet Shammai say that the day of slaughter is after Shabbat, and Bet Hillel say it is not. They agree that if Atzeret falls on Shabbat itself, the day of slaughter is after Shabbat.",
+   "quote": "They agree, however, that if it falls on Shabbat, the day of the slaughter is after Shabbat.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "open-question-handed-down-with-the-names": [
+  {
+   "find": "one-dispute-down-the-pairs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:2",
+   "account": "May hands be laid on a sacrifice on a festival? Pair after pair, one says no and the other yes, down to Shammai, who says no, and Hillel, who says yes. Hillel and Menahem did not dispute; Menahem went out and Shammai entered. The first of each pair were patriarchs, the second heads of the court.",
+   "quote": "Hillel and Menahem did not dispute. Menahem went out, Shammai entered.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-dispute-down-the-pairs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 2:3",
+   "account": "The two schools carry the matter on. Bet Shammai allow thanksgiving offerings on the festival but no laying of hands and no whole burnt-offerings. Bet Hillel allow both offerings and the laying of hands.",
+   "quote": "They may bring thanksgiving offerings [on Yom Tov] but they may not lay their hands on them, and [they may not bring] wholly burnt-offerings.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "spare-set-ready-and-what-spoils-the-first": [
+  {
+   "find": "second-and-third-set",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:8",
+   "account": "All the vessels in the Temple had second and third sets, so that if the first was defiled a second could be brought in its place. People were told to be careful not to touch the table or the menorah.",
+   "quote": "All the vessels that were in the Temple had second and third sets, so that if the first was defiled, they might bring a second set in its place.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "after-the-window-still-owed-or-gone": [
+  {
+   "find": "window-shuts-and-the-debt-with-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 1:6",
+   "account": "One who did not bring his hagigah on the first day of Sukkot may bring it through the whole festival, even on the last day. Once the festival has passed he is not liable. Of him it is said: a lack cannot be made good.",
+   "quote": "If the festival, passed and he did not bring the festival offering, he is no longer liable for it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "opened-under-the-exception-and-half-used": [
+  {
+   "find": "opened-under-the-exception",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Chagigah 3:7",
+   "account": "One opened his jar of wine or broke into his dough to sell for the festival. Rabbi Judah says he may finish it. The sages say he may not.",
+   "quote": "Rabbi Judah says: he may finish [selling them after the festival]; But the sages say: he may not finish.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Chagigah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

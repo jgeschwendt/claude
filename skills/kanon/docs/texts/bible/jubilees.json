@@ -5575,17 +5575,6 @@
    "checked": "opened"
   }
  ],
- "shut-every-inlet-then-open-the-drain": [
-  {
-   "find": "undone-by-the-gates-that-let-it-in",
-   "work": "Jubilees",
-   "place": "Jubilees 5:24-32",
-   "account": "God opens seven floodgates of heaven and seven mouths of the deep, and the waters stand five months. In the fourth month the fountains are closed and the floodgates held back. On the new moon of the seventh month the mouths of the abysses are opened, and the water goes down into the deep. Hilltops are seen in the tenth month, the earth in the first, and it is dry in the second.",
-   "quote": "all the mouths of the abysses of the earth were opened, and the water began to descend into the deep below",
-   "source": "https://www.ccel.org/c/charles/otpseudepig/jubilee/5.htm",
-   "checked": "opened"
-  }
- ],
  "agreement-taken-up-again-each-year": [
   {
    "find": "agreement-renewed-each-year",
@@ -5995,6 +5984,17 @@
    "account": "Terah teaches his son Abram writing. The child understands that all go astray after graven images. At two weeks of years he separates himself from his father so as not to worship idols with him.",
    "quote": "and his father taught him writing, and he was two weeks of years old",
    "source": "https://www.ccel.org/c/charles/otpseudepig/jubilee/11.htm",
+   "checked": "opened"
+  }
+ ],
+ "each-source-told-to-stop-then-the-all-clear": [
+  {
+   "find": "undone-by-the-gates-that-let-it-in",
+   "work": "Jubilees",
+   "place": "Jubilees 5:24-32",
+   "account": "God opens seven floodgates of heaven and seven mouths of the deep, and the waters stand five months. In the fourth month the fountains are closed and the floodgates held back. On the new moon of the seventh month the mouths of the abysses are opened, and the water goes down into the deep. Hilltops are seen in the tenth month, the earth in the first, and it is dry in the second.",
+   "quote": "all the mouths of the abysses of the earth were opened, and the water began to descend into the deep below",
+   "source": "https://www.ccel.org/c/charles/otpseudepig/jubilee/5.htm",
    "checked": "opened"
   }
  ]

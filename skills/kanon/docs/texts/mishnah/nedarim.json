@@ -1,0 +1,1325 @@
+{
+ "the-corrected-newspaper": [
+  {
+   "find": "earlier-rule-kept-beside-the-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:6",
+   "account": "The earlier ruling released a vow only for Sabbaths and festivals and kept it for other days. Then Rabbi Akiva taught that a vow released in part is released whole.",
+   "quote": "The earlier ruling was that for these days the vow is cancelled, but for others it is binding, until Rabbi Akiva came",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "earlier-rule-kept-beside-the-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:12",
+   "account": "At first three women who made certain statements were divorced with their ketubah. Later the ruling was changed and each statement got its own new treatment.",
+   "quote": "But subsequently they changed the ruling",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cite-and-state-the-difference": [
+  {
+   "find": "say-only-the-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:1",
+   "account": "A man barred from all benefit from his neighbor and a man barred from food benefit alone differ in just two things. One is walking on his land; the other is the use of tools not used for food. The first man is barred from both, the second is not.",
+   "quote": "The only difference between one who is under a vow not to benefit at all from his neighbor, and one who is under a vow prohibiting food benefit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "entry-rule-by-era": [
+  {
+   "find": "same-ban-other-reach-by-date-made",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:5",
+   "account": "If the ban was laid before the seventh year, he may not enter his neighbor's field nor eat what hangs over from it. If laid in the seventh year, he may not enter but may eat what hangs over. If the ban was on food alone, he may enter in both cases, and in the seventh year eat as well.",
+   "quote": "If [the vow was imposed] in the seventh year, he may not enter his field, but may eat of the produce that hangs over",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "descendants-counted-as-having-paid": [
+  {
+   "find": "forebears-settled-it-for-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:5",
+   "account": "Men barred from each other must assign away their share in the town's goods in order to use them. Rabbi Judah says the Galileans need not, because their ancestors have already done so for them.",
+   "quote": "The Galileans need not assign [their portion], because their ancestors have already done so for them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "cases-first-then-the-general-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:3",
+   "account": "Vows until the grain, grape or olive harvest end when it arrives. The general rule follows: with a fixed time the wording decides between arrival and end; with none it is always arrival.",
+   "quote": "This is a general rule: Whatever has a fixed time and one vows, “Until it arrives,” he is forbidden until it arrives",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cases-first-then-the-general-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:3",
+   "account": "A betrothed woman vows, is divorced and betrothed again the same day, even a hundred times, and her father and last betrothed can annul. The general rule follows: so long as she has not been in her own control for an hour.",
+   "quote": "This is the general rule: as long as she has not passed out into her own control for even one hour",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whole-list-first-then-each-line-opened": [
+  {
+   "find": "headline-then-unpack",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:1-3",
+   "account": "The Sages void four types of vows, named in one line. Then each is taken up by name with its cases.",
+   "quote": "Four types of vows the Sages have invalidated: Vows of incentive, vows of exaggeration, vows in error, and vows [broken] under pressure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "headline-then-unpack",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:3-4",
+   "account": "A short rule says there is a vow within a vow but no oath within an oath. Another says unspecified vows are read strictly and specified ones leniently. After each comes 'How is this so?' and set cases.",
+   "quote": "Unspecified vows are interpreted strictly, but if specified [they are interpreted] leniently. How so?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "narrow-the-ruling-by-asking-when",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:6",
+   "account": "A man who vows off meat may have broth. Rabbi Judah prohibits it and tells that Rabbi Tarfon once forbade him even eggs boiled with the meat. They reply that this is so, and ask when it is true: when he says 'this meat'.",
+   "quote": "They replied: That is so. When is this true? When he says “This meat is prohibited to me.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "two-bonds-each-stricter-somewhere",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:2",
+   "account": "Certain odd wordings bind as oaths and not as vows. But a vow on the sukkah he makes or the tefillin he puts on binds, while an oath on them does not, because one cannot swear to transgress the commandments.",
+   "quote": "as vows they are binding, but as oaths they are not, because one cannot swear to transgress the commandments",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-bonds-each-stricter-somewhere",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:3",
+   "account": "Vows stack and oaths do not. Whoever says twice 'I will be a nazir if I eat this' and eats is liable for each. Whoever swears twice not to eat it and eats is liable for one oath.",
+   "quote": "There is a vow within a vow, but not an oath within an oath.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-combination-gets-its-line": [
+  {
+   "find": "count-first-then-the-grid",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:10",
+   "account": "Nine young women are listed whose vows stand. They are crossed by age at vowing, age now, and whether the father is dead, alive, or the girl is like an orphan. Rabbi Judah adds one married off as a minor, widowed or divorced, and back with her father while still young.",
+   "quote": "There are nine young girls whose vows stand",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-a-are-b-now-ask-it-backwards": [
+  {
+   "find": "the-part-is-in-the-whole-not-the-whole-in-the-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:6",
+   "account": "A ban on seafarers leaves land-dwellers free. A ban on land-dwellers covers seafarers, since they are included, and that means even those who sail far off.",
+   "quote": "because seafarers are included in land-dwellers",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-part-is-in-the-whole-not-the-whole-in-the-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:10",
+   "account": "A ban on cabbage covers asparagus, and one on asparagus leaves cabbage free. Grits cover grits pottage and lentils cover lentil cakes, not the reverse. Grits pottage covers garlic, and garlic leaves the pottage free. Rabbi Yose permits the pottage, the garlic and the cakes.",
+   "quote": "from cabbage is forbidden asparagus; from asparagus, is permitted cabbage",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-part-is-in-the-whole-not-the-whole-in-the-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:4-5",
+   "account": "Rabbi Meir says a ban on a house leaves the upper story free, and one on a bed leaves a couch free. The Sages include both. All leave the house free under a ban on the upper story, and the bed under a ban on the couch.",
+   "quote": "But the Sages say: the upper story is included in “house”. He who vows not to benefit from the upper story is permitted the use of the house.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "group-is-whoever-people-call-by-that-name": [
+  {
+   "find": "a-group-name-means-what-people-call-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:8",
+   "account": "A ban on the black-haired covers the bald and the gray-haired. It leaves women and children free. The reason given is that only men are called black-haired.",
+   "quote": "because only men are called black-haired",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-group-name-means-what-people-call-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:11",
+   "account": "A ban on the uncircumcised leaves free uncircumcised Israelites and covers circumcised heathens. A ban on the circumcised does the reverse. The reason is that the word is used only of non-Jews, and three verses are quoted for it.",
+   "quote": "because “uncircumcised” is a term applicable only to non-Jews",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "group-named-by-practice",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:10",
+   "account": "A ban on those who rest on the Sabbath, or on garlic eaters, covers Israelites and Samaritans. A ban on those who go up to Jerusalem covers Israelites and leaves Samaritans free.",
+   "quote": "He who vows [not to benefit] from those who rest on the Sabbath, is forbidden [to benefit] both from Israelites and Samaritans (Cutheans).",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason; that the practice decides is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "does-the-ban-reach-what-is-made-of-it": [
+  {
+   "find": "derivative-is-free-unless-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:5",
+   "account": "A ban on milk leaves curds free, but Rabbi Yose forbids. A ban on curds leaves milk free. Abba Shaul says a ban on cheese covers salted and unsalted.",
+   "quote": "He who vows [abstinence] from milk is permitted to eat curds. But Rabbi Yose forbids it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "derivative-is-free-unless-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:7-8",
+   "account": "A ban on grapes leaves wine free and one on olives leaves oil free; 'these olives and grapes' covers what comes out of them. A ban on dates leaves date honey free. Rabbi Judah ben Bathyra forbids a product that bears the name of its origin; the Sages permit it.",
+   "quote": "if it bears the name of its origin, and he vows to abstain from it, he is forbidden [to benefit] from what comes from it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "derivative-is-free-unless-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:6-7",
+   "account": "'Konam be these fruits to me' covers what is exchanged for them and what grows from them. 'If I eat or taste of them' leaves both free where the seed perishes; where the seed does not perish, even the second growth is forbidden. The same is said of a wife's handiwork.",
+   "quote": "but if the seed does not perish, even that which grows out of that which [first] grew from it is forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "made-thing-is-not-its-raw-stuff",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:3",
+   "account": "One who vows not to wear garments may use sack-cloth, curtain and blanket wrapping. One who bars wool from coming upon him may cover himself with shearings, and one who bars flax with its stalks. Rabbi Judah says it depends on the person who vows.",
+   "quote": "“Konam, if wool comes upon me,” he may cover himself with wool shearings",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That 'wool' and 'flax' here mean the woven stuff is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "bare-term-or-anything-so-treated",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:4",
+   "account": "'Fish or fishes' covers large and small, salted and unsalted, raw and cooked, but not chopped terith or brine. Each of those names has its own reach.",
+   "quote": "he is forbidden [to eat] them, whether large or small, salted or unsalted, raw or cooked",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "same-as-him-on-whose-terms": [
+  {
+   "find": "bind-by-likeness-to-a-dedicated-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 1:3",
+   "account": "'May it be to me as the lamb, the wood, the fire, the altar, the Temple' binds, even with no mention of an offering. Rabbi Judah says that one who says 'Jerusalem' has said nothing.",
+   "quote": "if one vowed by reference to the altar utensils, even though he did not mention “korban”, behold this one was vowed by a korban",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bind-by-likeness-to-a-dedicated-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:1",
+   "account": "A man says that what he eats of another's shall be unconsecrated, or as swine, an idol, carrion, creeping things, Aaron's dough or his terumah. In all these cases the vow does not bind.",
+   "quote": "“As the flesh of the swine”; “As an object of idolatrous worship”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bind-by-likeness-to-a-dedicated-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 1:4",
+   "account": "'A sin-offering, a peace-offering, should be that which I eat from you' binds, though Rabbi Judah permits it. 'Like a korban' binds with no dissent. On 'that which I shall not eat of yours should be a korban' Rabbi Meir forbids. 'Konam be my mouth which speaks with you', or my hands or feet, also binds.",
+   "quote": "“Konam be my mouth which speaks with you”, “My hands which work for you” [or] “My feet which walk with you,’ he is forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sayings-hung-on-the-word-that-called-them": [
+  {
+   "find": "one-word-opens-a-chain-of-sayings",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:11",
+   "account": "After the ruling on 'uncircumcised', Rabbi Eleazar ben Azariah speaks of the foreskin. Then Rabbi Ishmael, Rabbi Yose, Rabbi Joshua ben Karha, Rabbi Nehemiah and Rabbi each say 'Great is circumcision' with a reason, and another explanation closes the row.",
+   "quote": "Rabbi Ishmael says: Great is circumcision, since thirteen covenants were made upon it. Rabbi Yose says: Great is circumcision, for it overrides the Sabbath.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "your-house-or-this-house": [
+  {
+   "find": "your-house-or-this-house",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:3",
+   "account": "'Konam if I enter your house' or 'buy your field': the owner dies or sells, and he may. 'Konam if I enter this house' or 'buy this field': the owner dies or sells, and he still may not.",
+   "quote": "[But if he says] “Konam, if I enter this house”, or “[Konam] if I purchase this field”, and [the owner] dies or sells it to another, he is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "your-house-or-this-house",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:3",
+   "account": "A ban on priests and Levites as such: they take their gifts against his will. A ban on these priests and Levites: others take them.",
+   "quote": "“Konam be the benefit these priests and Levites have from me,” other [priests and Levites] should take",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-word-or-anything-so-treated": [
+  {
+   "find": "bare-term-or-anything-so-treated",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:3",
+   "account": "A ban on what is pickled covers pickled vegetables only; 'if I taste anything pickled' covers all. So also seethed meat, roasted meat by Rabbi Judah, and salted fish, each against 'anything' seethed, roasted or salted.",
+   "quote": "from what is pickled is forbidden only pickled vegetables; [If he says, “Konam,] if I taste anything pickled”, he is forbidden all pickled",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bare-term-or-anything-so-treated",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:2",
+   "account": "A ban on food prepared in a pot covers only what is boiled in it. 'Whatever goes down into a pot' covers everything prepared in one.",
+   "quote": "“Konam that I taste whatever goes down into a pot”, he is forbidden everything prepared in a pot",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bare-term-or-anything-so-treated",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:1",
+   "account": "A ban on 'cooked' leaves roasted and seethed food free. 'Any cooked dish' covers what is loosely cooked in a pot and leaves food cooked solid free, as well as a lightly boiled egg.",
+   "quote": "He who vows [not to eat] what is “cooked [mebushal] is permitted what is roasted or seethed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "penalty-over-before-the-breach-can-happen": [
+  {
+   "find": "penalty-and-condition-on-two-clocks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:9",
+   "account": "He bars her from his benefit until Pesach if she visits her father's house before the festival [of Sukkot]. If she goes before Pesach she is barred until Pesach. If after, it falls under 'he shall not break his word'. With the dates the other way, going before Pesach bars her until the festival, and after Pesach she may go.",
+   "quote": "if she goes after Pesach she is subject to, “he shall not break his word”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "priced-at-a-loss-to-prove-no-gain": [
+  {
+   "find": "trade-at-a-loss-to-take-no-benefit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:11",
+   "account": "One who vows not to benefit from Israelites buys from them for more and sells for less. If they are not to benefit from him, he buys for less and sells for more, if they will listen. If both, he benefits only from non-Jews.",
+   "quote": "he may buy things from them for more [than their worth] and sell them for less",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "state-the-need-to-someone-free-to-help": [
+  {
+   "find": "help-by-way-of-a-third-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:7",
+   "account": "The neighbor goes to a shopkeeper and says that so-and-so may not benefit from me and I do not know what to do. The shopkeeper supplies him and then takes payment from the neighbor. It is the same with laborers for a house, a fence or a harvest.",
+   "quote": "“So-and-so is forbidden by vow to benefit from me, and I do not know what to do.” The shopkeeper may then provide for him, and come and receive payment from him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "help-by-way-of-a-third-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:8",
+   "account": "On the road he gives food as a gift to a third person, and the other may eat it. If no one is there he lays it on a stone and says it is free to whoever wants it, and the other takes it. Rabbi Yose prohibits this.",
+   "quote": "“This is free to whomever desires it”, and the other takes and eats it. Rabbi Yose prohibits this.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grant-that-names-who-gets-no-right-in-it": [
+  {
+   "find": "earmarked-past-the-barred-man",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:8",
+   "account": "A man's son-in-law may not benefit from him, and he wants to give his daughter money. He tells her it is a gift provided her husband has no rights in it, and it is for her own use.",
+   "quote": "“This money is given to you as a gift, providing that your husband has no rights with it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owned-by-nobody-or-owned-by-all-of-us": [
+  {
+   "find": "commons-of-all-and-commons-of-the-town",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:4",
+   "account": "'I am herem to you' bars the other, 'you are herem to me' bars the speaker, and both together bar both. Both may still use what belongs to those who came up from Babylonia, but not what belongs to the town.",
+   "quote": "Both are permitted [to enjoy the use of] those things which belong to those who came up from Babylonia",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "commons-of-all-and-commons-of-the-town",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:5",
+   "account": "The Temple Mount, its courts and the well in the middle of the road are of the first kind. The square, bath-house, synagogue, ark and scrolls are of the second, and he assigns his part to the Patriarch. Rabbi Judah says the Patriarch needs no formal transfer; the Sages say all need one. Rabbi Judah says the Galileans' fathers have already assigned theirs.",
+   "quote": "And he should assign his portion to the Patriarch.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whose-loss-his-rules": [
+  {
+   "find": "does-he-still-have-a-share-in-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:3",
+   "account": "A man is barred from his neighbor, who owns a bath-house or olive press leased to someone in town. If the neighbor has an interest in them, he may not use them; if not, he may.",
+   "quote": "which is leased to someone in the town, and he has an interest in them, he is forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-gap-ends-the-old-power": [
+  {
+   "find": "an-hour-outside-ends-the-old-power",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:3",
+   "account": "A betrothed woman vows, is divorced and betrothed again the same day, even a hundred times. Her father and her last betrothed husband can annul her vows. The rule is that she has not gone out into her own control even for an hour.",
+   "quote": "as long as she has not passed out into her own control for even one hour, her father and last husband can annul her vows",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "an-hour-outside-ends-the-old-power",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:9",
+   "account": "A wife vows; the same day her husband divorces her and takes her back. He cannot annul the vow. Once she has gone into her own domain for a single hour, the power is lost.",
+   "quote": "once she has gone into her own domain [even] for a single hour, he cannot annul",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "false-word-under-threat-binds-nobody": [
+  {
+   "find": "false-word-to-the-robber",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:4",
+   "account": "One may vow to murderers, robbers or tax collectors that produce is terumah or the king's when it is not. Beth Shammai bar an oath, bar offering a vow, and free him only from what he was made to say. Beth Hillel allow an oath, allow offering, and free him from the added words as well, so that wife and children are both permitted.",
+   "quote": "One may vow to murderers, robbers, or tax collectors that it [the produce which they demand] is terumah, even if it is not",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-goes-on-despite-the-break": [
+  {
+   "find": "what-may-still-be-done-for-him",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:3",
+   "account": "The neighbor may give his terumah with his consent, bring certain offerings for him, teach him midrash, halakhoth and aggadoth but not Scripture, and support his wife and children. He may not feed his beasts. Rabbi Eliezer allows an unclean beast; the Sages answer that he could sell it or feed it to dogs.",
+   "quote": "And he may support his wife and children, even though he is liable for their maintenance.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-may-still-be-done-for-him",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:4",
+   "account": "On a sick visit he stands and does not sit. He may heal his life but not his money. They may share a large bath, not a small one, and a table, not one bowl, unless it is a bowl that returns. Rabbi Meir bars work in one furrow; the Sages allow it at a distance.",
+   "quote": "He may afford him a cure of life, but not a cure of money.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-one-way-so-closed-both-ways": [
+  {
+   "find": "ban-one-way-close-both-ways",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:6",
+   "account": "A man is barred by vow from his neighbor's benefit. He may not borrow from him, take a loan or buy. Nor may he lend him objects or money, or sell to him.",
+   "quote": "may not lend [objects] to him or borrow from him, lend [money] to him or receive from him a loan, sell to him or purchase from him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-who-part-and-share-a-yard": [
+  {
+   "find": "shared-ground-between-two-who-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:1",
+   "account": "Joint owners who vow not to benefit from one another may not enter the yard. Rabbi Eliezer ben Jacob says each enters his own. Both may not set up a mill or oven or raise chickens. If one alone is barred he may not enter, though Rabbi Eliezer ben Jacob lets him say he enters his own. The one who vowed is forced to sell his share.",
+   "quote": "They force the one who vowed to sell his share [of the courtyard].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-ground-between-two-who-part",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:2",
+   "account": "A man from the street is barred from one of the two owners. He may not enter. Rabbi Eliezer ben Jacob lets him say he enters by the friend's right and not by his.",
+   "quote": "“I am entering into your friend’s and not into yours.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-to-undo-one-to-keep": [
+  {
+   "find": "two-must-lift-one-may-keep",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:1",
+   "account": "A betrothed young woman's vows are annulled by her father and her betrothed. If only one of them annuls, it is not annulled, and all the more if one upheld it.",
+   "quote": "If her father annulled [her vow] but not the husband, or if the husband annulled [it] but not the father, it is not annulled",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "power-falls-back-one-way-only": [
+  {
+   "find": "power-falls-back-one-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:2",
+   "account": "If the father dies, his authority does not pass to the husband. If the husband dies, his passes to the father. But the husband can annul the vows of one of full age, and the father cannot.",
+   "quote": "If the father dies, his authority does not pass over to the husband. If the husband dies, his authority passes over to the father.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-paying-bring-the-power": [
+  {
+   "find": "does-paying-give-power",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:5",
+   "account": "A girl of age has waited twelve months, or a widow thirty days, and the man owes her maintenance. Rabbi Eliezer says that since he is responsible for that he may annul her vows. The Sages say not until she enters his domain.",
+   "quote": "since her [betrothed] husband is responsible for her maintenance, he may annul [her vows]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "override-only-where-she-harms-herself": [
+  {
+   "find": "power-only-over-self-denial",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:1",
+   "account": "He can annul vows of self-denial, such as to bathe or not, to adorn herself or not. Rabbi Yose says these are not self-denial.",
+   "quote": "And these are the vows which he can annul: vows which involve self-denial.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "power-only-over-self-denial",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:2",
+   "account": "The produce of the whole world: he can annul. Of one region: he brings from another. Of one shopkeeper: he cannot, unless he can get his living only from him. These are Rabbi Yose's words.",
+   "quote": "“Konam be the produce of this region to me,” he should bring her that of a different region.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "power-only-over-self-denial",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:3",
+   "account": "She bars all benefit from mankind. He cannot annul it. She can still have the gleanings, forgotten sheaves and corners of the field.",
+   "quote": "he cannot annul, and she can benefit from gleanings, forgotten sheaves, and the corners of the field",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "ban-tied-to-serving-another-can-be-lifted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:11",
+   "account": "She vows to have no benefit from her father or his if she makes anything for her husband, or none from her husband if she makes anything for her father or his. He can annul.",
+   "quote": "“Konam the benefit that I derive from you, if I make anything for my father or your father,” he can annul.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the loss to herself makes the difference is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "ban-tied-to-serving-another-can-be-lifted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:4",
+   "account": "She vows that what she does for her father, his father, her brother or his brother is barred to them. The husband cannot annul it.",
+   "quote": "“Konam that which I do for my father,” [or] “your father,” [or] “my brother,” [or] “your brother,” [the husband] cannot annul it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "power-over-it-by-the-hour-it-was-said": [
+  {
+   "find": "judged-by-the-hour-it-was-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:9",
+   "account": "A widow or divorcee says she will be a nazirite after thirty days and marries within them; the husband cannot annul. A wife says the same and he annuls; she is widowed or divorced within them, and it stays annulled.",
+   "quote": "even if she married within the thirty days, he cannot annul it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "due-flows-though-he-forbids-it": [
+  {
+   "find": "a-due-is-not-his-to-withhold",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:3",
+   "account": "A man says that priests and Levites shall have no benefit from him. They can take from him against his will. If he named these priests and these Levites, others take.",
+   "quote": "“Konam be the benefit which priests and Levites have from me”, they can take [from him] against his will.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That what they take is the priestly and levitical dues is a reader's inference; the text does not name it.",
+   "checked": "opened"
+  }
+ ],
+ "given-only-if-he-could-give-it-away": [
+  {
+   "find": "a-gift-he-could-give-away",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:6",
+   "account": "At Beth Horon a father was barred from his son's benefit. The son gives a neighbor the courtyard and the wedding feast, only so that his father may come and eat. The neighbor says: if they are mine, let them be dedicated to heaven. The son says he did not give them for that. The neighbor answers that they were given so that son and father could eat and be reconciled, while the sin should fall on his head. The Sages rule that a gift which would not be dedicated if the taker dedicated it is no gift.",
+   "quote": "every gift which is not [so given] that if he [the recipient] dedicates it, it is dedicated, is no gift [at all]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-clear-open-promises-while-they-still-can": [
+  {
+   "find": "clear-the-books-before-handover",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:4",
+   "account": "It is the practice of scholars to say to a daughter before she leaves that all the vows she vowed in his house are annulled. The husband says the like before she enters his domain. Once she enters he cannot annul them.",
+   "quote": "because once she enters into his domain he cannot annul them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "terms-read-by-local-use": [
+  {
+   "find": "words-and-terms-follow-local-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:4",
+   "account": "Rabbi Judah says a plain reference to terumah binds in Judea and not in Galilee, because Galileans do not know the terumah of the Temple-chamber. A plain reference to haramim binds in Galilee and not in Judea, because Galileans do not know the priestly kind.",
+   "quote": "An unspecified reference to terumah in Judea is a valid vow, but not in Galilee, because the Galileans are unfamiliar with the terumah of the Temple-chamber.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "words-and-terms-follow-local-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:4",
+   "account": "A vow runs until the harvest. It means the start of the wheat harvest, not the barley, in the place where he vowed: the hills if he was in the hills, the valley if in the valley.",
+   "quote": "It all depends on the place where he vowed: if in hill-country, the hill-country [harvest]; if in the valley, the valley harvest.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "near-words-bind-like-the-word": [
+  {
+   "find": "near-words-bind-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 1:1",
+   "account": "All substitutes for vows, bans, oaths and nazirite vows have the force of the thing itself. 'I am separated from you' or 'that I should eat of yours' binds. On 'I am banned to you' Rabbi Akiba leaned to the strict side. 'As the vows of the wicked' binds; 'as the vows of the fit' is nothing, but 'as their freewill-offerings' binds.",
+   "quote": "All the substitutes for vows have the validity of vows.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "near-words-bind-too",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 1:2",
+   "account": "The bent words are sorted by what they stand for, and each group is named. They are konam, qonah and qonas for korban; herek, herech and heref for herem; nazik and its like for nazirite vows; shevuthah and its like for an oath.",
+   "quote": "One who says, “konam” “qonah” or “qonas”: these are the substitutes for korban.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bargaining-words-do-not-bind": [
+  {
+   "find": "haggling-oaths-do-not-bind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:1",
+   "account": "A seller vows not to go below a sela and the buyer not to go above a shekel. Both want three denarii. Vows of incentive like these are one of four types the Sages have voided.",
+   "quote": "both of them want [a price] of three denarii",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "haggling-oaths-do-not-bind",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:2",
+   "account": "'Konam if I did not see on this road as many as left Egypt', or a snake like the beam of an olive press. These are vows of exaggeration.",
+   "quote": "“Konam if I did not see on this road as many as departed from Egypt”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "future-words-cancelled-beforehand": [
+  {
+   "find": "cancel-in-advance-if-remembered",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:1",
+   "account": "Rabbi Eliezer ben Jacob adds this to the first type of void vow. One who wants to subject his friend to a vow to eat with him may say that every vow he will make is void, provided he remembers this when he vows.",
+   "quote": "“Every vow which I may make in the future shall be void”, providing that he remembers this at the time of the vow",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "scope-read-from-the-occasion": [
+  {
+   "find": "read-what-the-speaker-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:7",
+   "account": "A man vows off those who see the sun. He is barred even from the blind, who do not see it. The reason given is that he meant those whom the sun sees.",
+   "quote": "because he meant those whom the sun sees",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "read-what-the-speaker-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:9",
+   "account": "A ban on 'those born' leaves free those yet to be born. A ban on 'those to be born' covers those born as well. Rabbi Meir permits even those to be born; the Sages say he meant all whose nature it is to be born.",
+   "quote": "But the Sages say: he meant all whose nature it is to be born.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "read-what-the-speaker-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:6",
+   "account": "A man is refused the loan of a cow and vows never to plow his field 'with it'. If he usually plowed himself, he is forbidden and others are permitted. If he did not, he and others are forbidden.",
+   "quote": "If he generally plowed himself, he is forbidden, but others are permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "read-what-the-speaker-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:3",
+   "account": "Rabbi Judah says all depends on the person. One who sweats and smells under a load of wool and vows that wool shall not come upon him may wear it, but not throw a bundle over his back.",
+   "quote": "he may wear them, but not throw them [as a bundle] over his back",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "read-what-the-speaker-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:5-6",
+   "account": "Rabbi Judah: a ban on wine until Pesach shall be ends on Pesach night, when people drink wine. 'No meat until the fast' ends on its eve, when people eat meat. Rabbi Yose, his son, says the same of garlic and the Sabbath eve.",
+   "quote": "for he meant until the hour when people usually drink wine",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "read-what-the-speaker-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:7",
+   "account": "A man pressed to marry his niece, or divorcing his wife, vows she shall never benefit from him; they may, since he meant only marriage. A man pressed to eat at a house vows not to enter it or drink a drop; he may enter and drink cold water.",
+   "quote": "they are permitted to benefit from him, because he meant only marriage",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "date-ends-the-rule-or-picks-the-items": [
+  {
+   "find": "where-the-date-sits-in-the-sentence",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:8",
+   "account": "'What you will produce I will not eat until Pesach': what she makes before Pesach he may eat after it. 'What you produce until Pesach I will not eat': what she makes before Pesach he may not eat after it.",
+   "quote": "“That what you produce until Pesach I will not wear”, what she produces before Pesach he may not eat after Pesach.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-line-inside-the-doorway": [
+  {
+   "find": "where-a-named-place-begins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:5",
+   "account": "One who vows not to benefit from a town may enter its border but not its outskirts. One who vows not to benefit from a house is forbidden from the door-stop inwards.",
+   "quote": "But one who vows not to benefit from a house, is forbidden [only] from the door-stop and inwards.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the border is the Shabbat limit is the translator's bracket.",
+   "checked": "opened"
+  }
+ ],
+ "vague-is-read-strictly": [
+  {
+   "find": "vague-is-read-strictly",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:4",
+   "account": "'This is to me as salted meat, as herem, as a tithe, as terumah.' Each has a sense that binds (what is Heaven's, tithes of beasts, terumah of the Temple-chamber) and one that does not (what is idolatrous, herem to the priests, grain tithes, terumah of the threshing-floor). If he did not specify, it binds. These are Rabbi Meir's words. For terumah and haramim Rabbi Judah goes by region.",
+   "quote": "If he vowed by that which is to Heaven, his vow is valid. If by that which is idolatrous, his vow is invalid. And if it was unspecified, his vow is valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-decision-on-the-wrong-facts-is-made-again": [
+  {
+   "find": "a-decision-on-the-wrong-facts-is-made-again",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:5",
+   "account": "His wife vowed and he thought it was his daughter, or the reverse. She took a nazirite vow and he thought it a korban. She vowed off figs and he thought grapes. In each case he must annul again.",
+   "quote": "If his wife vowed, and he thought that his daughter had vowed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "keep-part-keeps-all-cancel-part-cancels-none": [
+  {
+   "find": "keep-part-keeps-all-cancel-part-cancels-none",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:6",
+   "account": "She vows off 'these figs and grapes'. If he confirms for figs, the whole is confirmed. If he annuls for figs, it is not annulled until he annuls for grapes too. If she says 'the figs that I taste and these grapes that I taste', they are two vows.",
+   "quote": "If he annuls it in respect of figs, it is not annulled, unless he annuls in respect of grapes too.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-clock-waits-for-knowledge": [
+  {
+   "find": "the-clock-waits-for-knowledge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:7",
+   "account": "A husband knew there were vows but not that they could be annulled: he may annul them now. He knew that he could annul but not that this was a vow: Rabbi Meir says he cannot, the Sages say he can.",
+   "quote": "“I knew that there were vows, but I did not know that they could be annulled”, he may annul them [now]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-favour-is-a-gift-where-it-has-a-price": [
+  {
+   "find": "use-is-a-benefit-where-it-has-a-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:1",
+   "account": "One barred from food benefit may not borrow a sieve, mill-stone or oven, but may borrow a cloak or a ring. In a place where such things are rented out, that too is forbidden.",
+   "quote": "In a place where things such as these are rented out, it is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "use-is-a-benefit-where-it-has-a-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 4:2",
+   "account": "The neighbor may pay his shekel, pay his debts and return his lost thing. Where people are paid for that, the benefit should become sacred property.",
+   "quote": "Where payment is taken for this, the benefit should become sacred property.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "this-one-follows-into-the-mixture": [
+  {
+   "find": "this-one-follows-into-the-mixture",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:6",
+   "account": "A ban on meat leaves broth free; Rabbi Judah prohibits, and tells that Rabbi Tarfon forbade him even eggs boiled with the meat. They answer that this is so when he says 'this meat': if it is mixed with another thing and there is enough to give its taste, it is forbidden.",
+   "quote": "When he says “This meat is prohibited to me.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "this-one-follows-into-the-mixture",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:7",
+   "account": "A ban on wine leaves food that tastes of wine free. 'This wine' that falls into food makes it forbidden if there is enough to give taste.",
+   "quote": "“Konam if I taste this wine”, and it falls into food, if it is sufficient to impart its taste [to the food] it is forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "would-the-errand-boy-mention-it": [
+  {
+   "find": "would-the-messenger-come-back-and-mention-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:1",
+   "account": "A man bans vegetables. Gourds are permitted, but Rabbi Akiba prohibits. They argue: a messenger sent for vegetables says 'I could find only gourds'. He answers that this is so, but he would never say 'I could find only pulse', so gourds are included and pulse is not.",
+   "quote": "“I could find only gourds.” He said to them: That is so! But would he say, “I could find only pulse?”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "plain-name-means-the-plain-one": [
+  {
+   "find": "borrowed-name-is-another-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 6:9",
+   "account": "A ban on wine leaves apple-wine free, one on oil leaves sesame oil, one on honey leaves date honey. So also leeks and porrets, vegetables and field-vegetables. The reason closes the list: it is an accompanying name.",
+   "quote": "from vegetables, he is permitted field-vegetables, because it is an accompanying name",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "the-named-example-is-only-the-usual-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 5:5",
+   "account": "A man should assign his share of the town's goods to the Patriarch. Rabbi Judah says that one who assigns it to the Patriarch need not formally confer title, unlike one who assigns it to a private person. The Sages say both need it, and that the Patriarch was mentioned because this is usual.",
+   "quote": "both this and this require formal conferring of title, they mentioned the Patriarch in particular as this is usual",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "list-the-members-beside-the-word": [
+  {
+   "find": "two-words-two-scopes-each-master-his-map",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 7:2",
+   "account": "A ban on grain (dagan) covers dry Egyptian beans by Rabbi Meir, while the Sages keep it to the five species. A ban on produce (tevuah) covers only the five species, says Rabbi Meir. Dagan covers all, but leaves tree fruits and vegetables free.",
+   "quote": "only the five species of grain are forbidden him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-reason-that-fits-every-case-sorts-nothing": [
+  {
+   "find": "a-ground-that-would-free-every-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:1",
+   "account": "Rabbi Eliezer would release a vow by the honor of father and mother; the Sages forbid. Rabbi Zadok says one might then release by the honor of God. If so, there would be no vows! The Sages grant Rabbi Eliezer that in a matter between a man and his parents that ground may be used.",
+   "quote": "If so, there would be no vows!",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trade-cases-until-the-real-difference-is-left": [
+  {
+   "find": "argue-by-greater-case-answer-by-the-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:6",
+   "account": "May a man annul the vows of his brother's waiting widow? Rabbi Eliezer says yes, Rabbi Joshua only if there is one brother, Rabbi Akiva no. Rabbi Eliezer argues from a wife he himself acquired to one given by Heaven. Rabbi Akiva replies that others too have rights in her. Rabbi Joshua says that fits two brothers, not one. Rabbi Akiva says she is not as fully acquired as a betrothed girl.",
+   "quote": "Akiva, your words apply to two yevamim; but what will you answer if there is only one yavam?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "argue-by-greater-case-answer-by-the-difference",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:7",
+   "account": "May vows be annulled before they are made? Rabbi Eliezer argues that one who can annul what is in force can surely annul what is not yet. They answer from a verse: only what can be upheld can be annulled.",
+   "quote": "if he can annul vows which have already had the force of a prohibition, surely he can annul those which have not had the force of prohibition",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harmless-this-time-and-still-formally-undone": [
+  {
+   "find": "void-but-still-sent-through-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:1",
+   "account": "A man says to his wife 'you are like my mother to me'. The text puts this after the vows that do not bind, and says he must be given an opening on other grounds, so that he should not act lightly.",
+   "quote": "he must be given an opening on other grounds, in order that he should not act lightly in such matters",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "void-but-still-sent-through-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 2:5",
+   "account": "A man vows by a common word and then says he meant an odd sense: the herem of the sea, the gifts of kings, his former wife. Rabbi Meir says they need not ask a sage, but if they ask they are punished and treated strictly. The Sages say they are given an opening on other grounds.",
+   "quote": "they are given an opening on other grounds, in order that they should not act lightly with vows",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cut-into-separate-acts-so-one-error-falls-alone": [
+  {
+   "find": "released-in-part-released-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:6",
+   "account": "Vows are released by reference to Sabbaths and festivals. The earlier ruling freed only those days. Rabbi Akiva taught that a vow partly released is wholly released.",
+   "quote": "a vow which is partially released is entirely released",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "released-in-part-released-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:7",
+   "account": "'From any of you': one is released, all are. 'From this one or this one': releasing the first frees all, the last only himself, a middle one those after him. If he says korban for each one, each needs a separate release.",
+   "quote": "if the first was released, all are released; if the last one was released, he is released, but the rest are forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "released-in-part-released-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:8",
+   "account": "He bans wine because it harms the stomach, and is told that old wine is good for it. All wine is freed. So with onions and village onions; such a case came before Rabbi Meir and he permitted all onions.",
+   "quote": "He is released in respect of mature wine, and not only in respect of mature wine, but of all wine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "released-in-part-released-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:2",
+   "account": "A man bans people eating his figs, and they are his father and brothers with others among them. Beth Shammai free only father and brothers; Beth Hillel free all.",
+   "quote": "Beth Shammai says: his father and brothers are permitted, but the rest are forbidden. Beth Hillel says: all are permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mend-it-and-ask-if-this-is-what-he-refused": [
+  {
+   "find": "show-him-again-what-he-refused",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:10",
+   "account": "A man vowed not to benefit from his sister's daughter. She was taken into Rabbi Ishmael's house and they made her beautiful. Rabbi Ishmael asks him: did you vow not to benefit from this one? He says no, and Rabbi Ishmael permits her to him. Then he weeps and says that the daughters of Israel are beautiful but poverty disfigures them.",
+   "quote": "“My son! Did you vow not to benefit from this one!” He said, “No,” and Rabbi Ishmael permitted her [to him].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text tells it as a case of a vow made in error.",
+   "checked": "opened"
+  }
+ ],
+ "false-at-the-time-or-changed-since": [
+  {
+   "find": "bond-made-on-a-wrong-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:2",
+   "account": "A man bars his wife because she stole his purse or beat his child, and learns that she did not. Another bars people eating his figs and finds they are his father or brothers. A third forgot his vow and ate. These are vows in error.",
+   "quote": "because she stole my purse or beat my child, and it was subsequently learnt that she had not beaten him nor stolen",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bond-made-on-a-wrong-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:10",
+   "account": "A man vows not to marry an ugly, black-skinned or short woman and she turns out not to be so. He may marry her, not because she changed but because the vow was an error. In Rabbi Ishmael's house a rejected niece was made beautiful; he asked the man if she was the one he vowed about, and he said no, and she was permitted. Rabbi Ishmael wept and said that poverty disfigures the daughters of Israel.",
+   "quote": "not because she was ugly, and became beautiful, or black and became light-skinned, short and grew tall, but because the vow was made in error",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "was-it-there-or-did-it-come-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:2",
+   "account": "A man vows to take no benefit from someone who then becomes a scribe or is marrying off a son, or not to enter a house that becomes a synagogue. Rabbi Eliezer lets the vow be released by this new fact; the Sages forbid it.",
+   "quote": "“Had I known that it would become a synagogue, I would not have vowed,” Rabbi Eliezer permits [the vow to be released],but the Sages forbid it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "was-it-there-or-did-it-come-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:3",
+   "account": "He will not marry her because her father is wicked, or enter a house because of a wild dog or a snake. The father has died or repented, the dog is dead. Rabbi Meir says these are like new facts and yet not treated as new. The Sages do not agree with him.",
+   "quote": "behold these are like new facts, yet actually not [treated] as new facts",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cancel-it-while-it-still-does-nothing": [
+  {
+   "find": "cancel-the-harmless-one-in-case-it-bites-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:4",
+   "account": "She vows that what she makes for her husband is barred to him. The first view says he need not annul. Rabbi Akiva says he should, lest she make more than is fitting for him. Rabbi Yohanan ben Nuri says he should, lest he divorce her and she then be forbidden to him.",
+   "quote": "he should annul it, lest he divorce her and she thereby be forbidden to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-word-opened-the-door-so-each-claim-gets-its-answer": [
+  {
+   "find": "rule-changed-when-it-could-be-used-as-a-way-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 11:12",
+   "account": "At first a woman who said 'I am defiled to you', 'Heaven is between me and you' or 'I have been removed from the Jews' was divorced and paid. Then they changed it, so that she should not set her eye on another. The first must bring proof. For the second they make a request. For the third he annuls his part and she lives with him, and she stays removed from other Jews.",
+   "quote": "But subsequently they changed the ruling to prevent her from setting her eye on another and spoiling herself to her husband",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.11?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "listed-events-excuse-without-a-hearing": [
+  {
+   "find": "events-excuse-the-promise",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:3",
+   "account": "A man put his neighbor under a vow to eat with him. The neighbor or his son fell sick, or a river kept him from coming. This is a vow broken under pressure, one of the four void types.",
+   "quote": "or a river prevented him [from coming] such is a vow [broken] under pressure",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "if-binds-once-until-binds-each-time": [
+  {
+   "find": "if-not-can-be-bought-back-until-cannot",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 3:5",
+   "account": "'These saplings are a korban if they are not cut down', or 'this garment if it is not burnt': they can be redeemed. 'Until they are cut down', 'until it is burnt': they cannot.",
+   "quote": "“Behold these saplings are a korban until they are cut down”; or, “This garment is a korban until it is burnt”, they cannot be redeemed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason for the difference; that 'until' renews the hold is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "until-it-starts-or-until-it-is-over": [
+  {
+   "find": "until-it-comes-or-until-it-is-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:2",
+   "account": "'Until Pesach' ends when it arrives, 'until it is' when it is completed. 'Until before Pesach': Rabbi Meir says until it arrives, Rabbi Yose until it is completed.",
+   "quote": "“Until Pesach,” he is forbidden until it arrives; “Until it is [Pesach],” he is forbidden until it is completed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "until-it-comes-or-until-it-is-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:3",
+   "account": "The general rule: what has a fixed time ends at its coming or at its end by the wording. What has none, like the grain, grape or olive harvest, ends at its coming whichever way he says it.",
+   "quote": "But whatever has no fixed time, whether he says, “Until it be,” or “Until it arrives,” he is forbidden only until it arrives.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "season-ends-when-people-put-the-tools-away": [
+  {
+   "find": "season-ends-when-the-knives-are-folded",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:4",
+   "account": "'Until the summer' ends when people begin to bring figs home in baskets. 'Until the summer is past' ends when the knives are folded up.",
+   "quote": "“Until the summer [harvest] is past,” [he is forbidden] until the knives are folded up",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "season-ends-when-the-knives-are-folded",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:5",
+   "account": "'Until the rains' runs to the second rainfall; Rabban Shimon ben Gamaliel says to the time it is due. 'Until the rains cease' runs to the end of Nisan by Rabbi Meir, and until Pesach is over by Rabbi Judah.",
+   "quote": "until the [normal] time for the [second] rainfall is reached",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-it-as-received": [
+  {
+   "find": "count-it-as-received",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:7",
+   "account": "A man vows to take no benefit from a friend unless he accepts wheat and wine for his sons. The friend answers: you vowed only to honor me, and this is my honor. In the reverse case, a gift demanded for the speaker's son, Rabbi Meir holds the friend to the vow until he gives; the Sages let the speaker say that he regards it as received.",
+   "quote": "“I regard it as though I have received it.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "had-you-known-would-you-have-bound-yourself": [
+  {
+   "find": "release-by-had-you-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:4",
+   "account": "Rabbi Meir has them ask: had you known that you break 'you shall not bear a grudge', 'love your neighbor' and the like, would you have vowed? If he says no, it is absolved.",
+   "quote": "And should he reply, “Had I known that this is so, I would not have vowed,” he is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "release-by-had-you-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:5",
+   "account": "A man vowed not to benefit from his wife, whose ketubah was four hundred denarii. Rabbi Akiva orders him to pay in full. He says he got four hundred from his father and asks to give her half. Rabbi Akiva says he must pay even if he sells the hair of his head. The man says he would not have vowed had he known, and Rabbi Akiva releases him.",
+   "quote": "even if you have to sell the hair of your head you must pay her her ketubah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "release-by-had-you-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 9:9",
+   "account": "They ask by his own honor and his children's: had you known that people would say you are in the habit of divorcing, and call your daughters the daughters of a divorced woman? If he says he would not have vowed, he is released.",
+   "quote": "They release one’s vows [by reference] to his own honor and the honor of his children.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-day-until-midnight-or-a-full-day-of-hours": [
+  {
+   "find": "until-nightfall-however-long-that-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:8",
+   "account": "Annulment lasts the whole day, which may turn out strict or lenient. If she vowed on the eve of the Sabbath he has that eve and the Sabbath day until nightfall. If she vowed just before nightfall, he has only until nightfall, and after that he cannot.",
+   "quote": "for if night fell and he had not annulled it, he can no longer annul it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "term-stretches-with-the-calendar",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:5",
+   "account": "A man vows off wine for a year. If the year is intercalated he is forbidden during the year and its extension. 'Until the beginning of Adar' means the first Adar, and 'until the end of Adar' the end of the first Adar.",
+   "quote": "“Until the beginning of Adar,” [he is forbidden] until the beginning of the first Adar; “Until the end of Adar,” until the end of the first Adar.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "this-day-or-one-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 8:1",
+   "account": "'Today' ends at dark. 'This Sabbath' covers the week, with the Sabbath going to the past week; 'this month' and 'this year' leave the next beginning to the next. But 'one day', 'one month', 'one year' run from day to day.",
+   "quote": "But if he says, “One day,” “One Sabbath,” “One month,” “One year,” [or] “One week of years,” he is forbidden from day to day.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-yes-before-there-is-something-to-decide-on": [
+  {
+   "find": "no-approval-in-advance",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nedarim 10:7",
+   "account": "A man tells his wife that all she vows until he returns is upheld: he has said nothing. That all is annulled: Rabbi Eliezer says it is; the Sages say it is not, since what has not come into the category of upholding has not come into that of annulment.",
+   "quote": "that which has not entered the category of upholding, has not entered the category of annulment",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nedarim.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

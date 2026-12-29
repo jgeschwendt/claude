@@ -1,0 +1,1320 @@
+{
+ "rules-agreed-before-battle": [
+  {
+   "find": "won-by-neither-accepted-test",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1292-1307",
+   "account": "Polyneices says he claimed the throne as eldest-born. His younger brother put him out without defeating him by an argument of law or a trial of might; he brought the city over by persuasion. Polyneices then gathered seven armies in Argos to win it back or die.",
+   "quote": "when he had neither defeated me by an argument of law, nor made a trial of might and deed. He brought over the city by persuasion.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "narrow-by-lot": [
+  {
+   "find": "named-from-a-few-clues",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1156-1173",
+   "account": "Theseus reports a suppliant who is of Oedipus' race but not of his city and who wants a short talk and safe return. Oedipus asks what land and what purpose. When Theseus asks whether he has kin at Argos, Oedipus stops him: from this he knows who it is, his hated son.",
+   "quote": "From hearing these things I know who the suppliant is.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "verse-then-how-was-that": [
+  {
+   "find": "short-news-then-the-account",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1579-1603",
+   "account": "The messenger tells the citizens his news can be put most briefly: Oedipus is dead. But the story cannot be told in brief words, as the deeds were not brief. The elders ask how, whether by a painless fate, and he begins at the point where they last saw Oedipus leave and gives the places, acts and words in order.",
+   "quote": "But the story of the happening cannot be told in brief words, as the deeds done there were not brief.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refute-from-own-admissions": [
+  {
+   "find": "praise-turned-on-the-praiser",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1000-1009",
+   "account": "Oedipus says Creon thinks it fine to flatter Theseus and Athens for good government, yet forgets that this land excels in honouring the gods. It is from her that he planned to steal a suppliant and an old man, after carrying off his daughters.",
+   "quote": "It is from her that you had planned to steal me, a suppliant and an old man, and tried to seize me,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "praise-called-in-as-debt",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1003-1013",
+   "account": "Before Theseus, Oedipus says Creon flatters the king and Athens for good government, yet forgets that this land excels in honouring the gods. It is from this very land that he tried to steal a suppliant. So the praise is turned into the charge, and Oedipus calls on the goddesses to show Creon what men guard the city.",
+   "quote": "Yet while giving such generous praise, you forget that if any land knows how to worship the gods with honors, this land excels in that.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-the-men": [
+  {
+   "find": "report-traced-to-its-source",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 412-417",
+   "account": "Oedipus asks Ismene who told her of the oracle. She names the sacred envoys back from Delphi. He asks whether Phoebus really said it; she says that so say the men who have come back to Thebes. He asks whether his sons have heard, and she says both have.",
+   "quote": "So say the men who have come back to Thebes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "report-traced-to-its-source",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 791-793",
+   "account": "Oedipus asks Creon whether he is not wiser than he about the fortunes of Thebes. He says he is, by as much as his sources are truer, and names Phoebus and Zeus.",
+   "quote": "Yes, far wiser, by as much as the sources of my knowledge are truer: Phoebus I mean, and his father, Zeus himself.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hold-the-mouse-until-all-is-named": [
+  {
+   "find": "taker-held-by-his-own-rule",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 904-1037",
+   "account": "Theseus holds back the harm his anger would do and says the law Creon brought will be the rule for his correction: he will not leave until he brings the maidens. He then orders him to guide the way and tells him the captor has been captured. Creon says he will not object while he is here, but at home he too will know how to act. The daughters come back with Theseus; what becomes of Creon is not told.",
+   "quote": "But now, just such law as he himself has brought will be the rule for his correction.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-heir-at-a-time": [
+  {
+   "find": "one-heir-at-a-time",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "lines 1518-1534",
+   "account": "The place of the grave protects Athens and may not be told to the people or even to the daughters. Theseus alone learns it. When his life ends he is to tell his eldest son alone, and that one the next, always.",
+   "quote": "when you reach the end of life, reveal them to your eldest son alone, and let him reveal them to his successor in turn forever",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-holder-one-heir",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1754-1769",
+   "account": "The daughters ask to see their father's tomb. Theseus says it is not right: Oedipus told him that no one should go near it or address it in prayer, and that by seeing to this he would keep the country free from pain. The oath was heard by the divinity. Antigone says that if this was her father's intention they must be content.",
+   "quote": "Children, he told me that no one should draw near that place, or approach with prayer the sacred tomb in which he sleeps.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "finding-buried-in-talk": [
+  {
+   "find": "own-hardship-left-out-of-the-report",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 361-366",
+   "account": "Asked for her news, Ismene says she will pass by what she suffered in looking for her father, so as not to feel it again in the telling. She has come to tell of the evils that beset his sons, and she tells them.",
+   "quote": "I will pass by; I would not renew the pain in the recital.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "same-fault-same-penalty": [
+  {
+   "find": "same-share-to-both-rivals",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1370-1396",
+   "account": "Oedipus tells Polyneices he can never overthrow Thebes: he will fall first, stained with blood, and his brother too. He renews the curses he had sent up against them both, prays that this son die by a related hand and kill the one who drove him out, and tells him to announce to the Cadmeans and to his allies what portions Oedipus has given his sons. Within the play the deaths are foretold, not shown.",
+   "quote": "go and announce to all the Cadmeans, and to your own faithful allies, that Oedipus has distributed such portions to his sons.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "another-asks-for-the-one-who-cannot": [
+  {
+   "find": "second-voice-pleads",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 237-257",
+   "account": "The elders have ordered Oedipus out. Antigone asks them to pity her, if they cannot bear her father, and pleads by all they hold dear. They say they pity both alike but fear the gods and can say no more. Oedipus' own argument follows, and only then do they leave the case to the ruler.",
+   "quote": "pity at least my poor self, I implore you, who supplicate you for my father alone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "second-voice-pleads",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1173-1205",
+   "account": "Oedipus refuses Theseus' request to hear his son. Antigone asks him for his daughters' sake, saying that words do no harm, that wrong should not be paid with wrong, and that one treated well should know how to repay it. He says she has overcome him.",
+   "quote": "My child, by your pleading you overcome me; but your pleasure here is my grief.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-sets-the-pace": [
+  {
+   "find": "the-led-man-leads",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1540-1590",
+   "account": "Oedipus says the divine summons urges him and tells his children to follow: he now leads them as they led him. They are not to touch him but to let him find the tomb unaided; he says Hermes and the goddess of the dead lead him. The messenger confirms that he went with no friend as guide and himself led the way for all.",
+   "quote": "Children, follow me. For now in turn it is I that shine forth wondrously as a leader for you, as you were your father’s.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "intent-apart-from-result": [
+  {
+   "find": "did-it-but-not-knowing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 265-274",
+   "account": "Oedipus tells the elders that his acts were suffered more than done. He was repaying a wrong, so even with knowledge he could not be called evil; and in fact he went where he went unknowing, while those who wronged him knew. They leave the judgment to their ruler.",
+   "quote": "But, as it was, all unknowing I went where I went—while they who wronged me knowingly sought my ruin.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "did-it-but-not-knowing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 521-548",
+   "account": "The elders say \"You have performed\" and Oedipus breaks in: he has not performed, a gift was given him by the city. To the killing he says yes, but that he has a plea of justice: he killed in ignorance and is pure before the law. Theseus comes before the elders answer.",
+   "quote": "I killed in ignorance and perished utterly. Pure before the law, without knowledge of my act, I have come to this!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "did-it-but-not-knowing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 960-1015",
+   "account": "Creon has called him parricide and polluted. Oedipus answers that the doom was spoken before he was born, that he did not know whom he killed, and that neither he nor his mother knew. He sets against this what is willing: Creon chooses to revile them now. The elders then call the stranger a good man whose fate is accursed.",
+   "quote": "But one thing, at least, I know: that you willingly revile her and me, but I did not willingly marry her, and I do not willingly speak now.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shape-of-a-petition": [
+  {
+   "find": "roll-of-seven",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1309-1330",
+   "account": "Polyneices says he brings his own prayers and those of his allies, whose seven armies stand round Thebes. He names Amphiaraus, Tydeus, Eteoclus, Hippomedon, Capaneus and Parthenopaeus, each with a word on him, and himself last. All of them, he says, beg his father to give up his anger. It does not move Oedipus.",
+   "quote": "leading the fearless army of Argos to Thebes. It is we who implore you, father, every one of us,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reader-asked-to-stand-in-his-place": [
+  {
+   "find": "put-the-accuser-in-the-act",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 991-999",
+   "account": "Oedipus asks Creon to answer just one thing: if someone came up to murder him here and now, would he ask whether the man was his father, or strike back at once. He says that anyone who loves his life would strike, and that his father's soul would not contradict him. Creon gives no answer to it.",
+   "quote": "would you ask if the murderer was your father, or would you revenge yourself on him straightaway?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shelter-holds-only-inside-the-line": [
+  {
+   "find": "seat-that-protects",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 36-47",
+   "account": "Told he is sitting on ground no one may tread, Oedipus calls himself the goddesses' suppliant and says he will never leave the seat. The man of Colonus, who had told him to get up, now says he dares not remove him without warrant from the city.",
+   "quote": "Nevermore will I depart from my seat in this land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seat-that-protects",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1156-1180",
+   "account": "Theseus says a man has thrown himself down as a suppliant at Poseidon's altar and asks to speak with Oedipus and go back unharmed. Oedipus does not want to hear him. Theseus asks whether the man's suppliant state does not bind him, out of respect for the god.",
+   "quote": "But consider whether his suppliant state constrains you;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "owner-says-it-seems": [
+  {
+   "find": "small-odd-thing-raised",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1150-1162",
+   "account": "Having brought the daughters back, Theseus says a matter came up on his way that is small but food for wonder, and that a man must hold nothing beneath his concern. He asks for advice on it. It proves to be the coming of Polyneices.",
+   "quote": "And mortal man must consider nothing beneath his concern.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "you-were-once-in-their-place": [
+  {
+   "find": "help-from-one-who-was-there",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 556-568",
+   "account": "Theseus asks Oedipus for his petition and says it would have to be dire for him to stand aloof. He too was reared in exile and fought perils in foreign lands. He knows he is a man, with no greater share of tomorrow than Oedipus has.",
+   "quote": "For I know well that I am a man, and that my portion of tomorrow is no greater than yours.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "everyone-knows-it-so-nobody-wrote-it": [
+  {
+   "find": "honour-by-living-with-it",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 52-65",
+   "account": "Oedipus asks what place he has entered. The man of Colonus tells him all he knows: whose ground it is, what the threshold is called, and whose name the people bear in common. He says such places get their honour from the people's living with them and not from story.",
+   "quote": "They receive their honor not through story, but rather through our living with them.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "praise-called-in-as-debt",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 258-291",
+   "account": "Ordered out, Oedipus asks the elders what good fame does if it ends in idle breath, since men say Athens alone can shelter the outraged stranger. He says they fear only his name. They answer that his words must move awe and leave the case to the rulers.",
+   "quote": "What help comes, then, of repute or fair fame, if it ends in idle breath;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "praise-called-in-as-debt",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 668-727",
+   "account": "The elders sing the land's praises one gift after another: nightingale, ivy, narcissus, crocus, springs, olive, horses, oar. Antigone sees Creon coming with followers and at once tells the land that it must now make the praises seen in deeds. Oedipus asks the elders for the final proof of his safety and they promise it.",
+   "quote": "Land that is praised above all lands, now it is your task to make those bright praises seen in deeds!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "auditor-yields-to-good-reason": [
+  {
+   "find": "no-verdict-before-the-story",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 589-606",
+   "account": "Theseus says that if Oedipus is willing to go back, exile does not become him. Oedipus answers that when he was willing they refused, and Theseus calls him foolish for being angry amid woes. Oedipus tells him to admonish when he has heard the story and to forbear till then. Theseus tells him to speak, since he must not pronounce without knowledge, and asks until he has the reason.",
+   "quote": "Speak. I must not pronounce without knowledge.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-falls-due-after-he-is-gone": [
+  {
+   "find": "worth-starts-at-the-end",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 388-411",
+   "account": "Ismene says Oedipus will be wanted by the Thebans in life and death, for their safety. He asks who could profit from such as he, and whether he becomes a man when he no longer exists. She says yes, the gods who ruined him now raise him; he calls it a paltry thing to raise up age when youth was ruined. She adds that his tomb holds a curse for them if it should suffer misfortune, and that they will feel his anger when they stand at it.",
+   "quote": "When I no longer exist, then I am a man?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "worth-starts-at-the-end",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 576-587",
+   "account": "Oedipus offers Theseus his worn body as a gift. Asked for the gain, he says it can be learned later, when he is dead and Theseus has buried him. Theseus finds the favour a brief one; Oedipus warns that the struggle over it is no light one.",
+   "quote": "I come to offer you my care-worn body as a gift—not one fine to look on, but the gains from it are better than beauty.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "burial-asked-in-advance",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1405-1436",
+   "account": "Polyneices asks his sisters, if the curse comes true and they return to Thebes, not to leave him dishonoured but to give him burial and funeral rites. It will add praise to that which they win from their father. Antigone answers with a plea to call off the war; he asks again as he goes. Neither sister says yes in this scene.",
+   "quote": "but give me burial and due funeral rites. So the praise which you now win from this man here for your labors will be increased by another praise no less, through your care for me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "tell-him-each-thing-as-he-reaches-it": [
+  {
+   "find": "led-step-by-step-to-a-stop",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 173-202",
+   "account": "Oedipus takes Antigone's hand and moves off the holy ground. He asks the elders \"Further, then?\" and again \"Further?\", and they tell him to come on. At a ledge of rock they tell him to go no farther, he asks \"This far?\", they say enough, and Antigone fits step to step and seats him.",
+   "quote": "There! Do not incline your steps beyond that ledge of bedrock.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-opened-it-is-given-it": [
+  {
+   "find": "kin-by-work-not-birth",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 337-360",
+   "account": "Oedipus says his sons live like Egypt's men, who he says sit weaving at home while the wives go out to win the bread. The sons to whom the toil belonged keep the house, while the two daughters bear his woes in their place: one as his guide, the other as his guard and bringer of news.",
+   "quote": "but the wives go forth to win the daily bread. And in your case, my daughters, those to whom these toils belonged keep the house at home like maidens, while you two, in their place, bear your poor father’s woes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "kin-by-work-not-birth",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1354-1369",
+   "account": "Oedipus tells Polyneices that he drove out his own father when he had the throne, and that without the daughters he would be dead. They are his nurses, and men, not women, in sharing his toil. The sons he declares to be another's and none of his; the curse follows.",
+   "quote": "But now these girls preserve me; they are my nurses; they are men, not women, in sharing my toil. But you are from another and are no sons of mine.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "title-is-the-measure-he-is-held-to": [
+  {
+   "find": "name-states-the-wish",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 485-489",
+   "account": "Oedipus asks for the words of the prayer and calls it the most important part. The elders say they call the goddesses Eumenides so that with well-wishing power they may receive the suppliant, and that this is to be the prayer. It is to be spoken too low to hear.",
+   "quote": "We call them Eumenides, so that with well-wishing power they may receive the suppliant as his saviors.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "moved-but-not-shifted": [
+  {
+   "find": "pity-held-back-by-a-higher-fear",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 254-257",
+   "account": "The elders tell Antigone that they pity her and her father alike, but that they dread the gods' punishment and can say nothing beyond what they have said.",
+   "quote": "we pity you and him alike for your misfortune; but dreading the punishment of the gods, we could not say anything beyond what we have now said to you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-line-marked-seen-told-or-guessed": [
+  {
+   "find": "fight-sung-by-those-who-cannot-see",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1044-1098",
+   "account": "The elders wish they were where the enemy turns to fight, and name first one likely place, then another. They ask whether the battle is now or yet to be, predict that the maidens will be met soon, wish to be a dove above it, and pray to the gods for victory. Then they see the daughters coming and tell Oedipus his watcher was no false prophet.",
+   "quote": "Wandering stranger, you will not say your watcher was a false prophet, for I see your daughters once again drawing near.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "strike-what-bears-him": [
+  {
+   "find": "take-the-supports",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 813-875",
+   "account": "Creon says Oedipus will soon feel pain; asked for the deed behind the word, he says one daughter has just been seized and sent away. His guards then drag off Antigone, and he says these two staffs will never again support the old man's path. He goes on to threaten to take Oedipus himself. The daughters are later brought back, and he is made captive.",
+   "quote": "So those two staffs will never again support your path.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helper-of-the-wounded-is-struck": [
+  {
+   "find": "pity-held-back-by-a-higher-fear",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1480-1485",
+   "account": "As the thunder comes again, the elders ask the god for mercy. They pray that they may not get a return without profit for having cared for a man accursed.",
+   "quote": "May I find you well disposed, and may I not, because I have cared for a man accursed, somehow obtain a favor without profit!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "give-up-the-whole-ask-for-one": [
+  {
+   "find": "refused-one-thing-granted-the-next",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1756-1777",
+   "account": "Theseus will not let the daughters go to the tomb and tells them what their father ordered. Antigone accepts it and asks to be sent to Thebes, in case they can stop the bloodshed that threatens their brothers. Theseus says he will do this and any other service he can. The elders end the lament and say these things are fixed; whether the sisters succeed is not told.",
+   "quote": "Send us to ancient Thebes, in case we may somehow stop the bloodshed that threatens our brothers.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stop-the-practice-first-then-ask-for-mercy": [
+  {
+   "find": "talk-only-on-lawful-ground",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 153-191",
+   "account": "The elders tell Oedipus to withdraw from the holy field: if he has anything to say to them, he must leave forbidden ground and speak where it is lawful for all. Antigone advises doing as the townspeople do. He asks not to be wronged after leaving his refuge, gets a promise, and moves.",
+   "quote": "leave forbidden ground, and speak where it is lawful for all; but, till then, refrain.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "bind-now-judge-later": [
+  {
+   "find": "close-the-road-before-the-hearing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 893-1041",
+   "account": "Oedipus says Creon has torn away his daughters. Theseus at once orders the people from the sacrifice to run and ride to the place where two highways meet, so the maidens may not pass. Then he rebukes Creon, and Creon and Oedipus make their speeches. Theseus ends it with \"Enough of words\", since the doers are in flight, and goes with Creon as guide; the daughters are brought back.",
+   "quote": "and race on foot and by horse full speed, to the region where the two highways meet, so that the maidens may not pass, and I not become a mockery to this stranger as one worsted by force.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "old-care-called-in-as-a-debt": [
+  {
+   "find": "favour-called-in-for-a-favour",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 510-521",
+   "account": "The elders want to hear Oedipus' story and he begs them to leave it. They say he should grant their wish as they have granted his to the full, and he begins to tell.",
+   "quote": "Grant my wish, as I have granted yours to the full.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "favour-called-in-for-a-favour",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1201-1205",
+   "account": "Antigone closes her plea by saying it is not good that a man should be treated well and then not know how to repay it. Oedipus yields to the hearing that Theseus asked for.",
+   "quote": "nor is it good that a man should be treated well, and thereafter not know how to requite it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "odd-visible-sign-fixed-beforehand": [
+  {
+   "find": "end-known-by-named-signs",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 44-110",
+   "account": "On hearing whose ground it is, Oedipus says he will never leave this seat and calls it the watchword of his fate. In prayer he tells why: Phoebus had said he would find rest at a seat of the Awful Goddesses, with profit for those who took him in and ruin for those who drove him out. Earthquake, thunder or lightning would be the signs.",
+   "quote": "And he went on to warn me that signs of these things would come,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "end-known-by-named-signs",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1456-1517",
+   "account": "Thunder sounds again and again. Oedipus says it will soon lead him to Hades and sends for Theseus. Antigone asks how he knows; he only says he knows it well. Theseus asks for the proof, is told that thunder and lightning are the appointed signs, and says he is persuaded, since he has found Oedipus no false prophet.",
+   "quote": "The gods themselves herald the news to me, nor do they cheat me of any of the appointed signs.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "grounds-then-terms-then-title": [
+  {
+   "find": "grounds-stacked-then-standing-given",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 631-648",
+   "account": "Theseus asks who would reject such good will. He names the grounds: a spear-friend's hearth open by mutual right, a suppliant to the gods, and a return for the land. He settles Oedipus in the land as a citizen, tells the elders to protect him if he stays, and offers his own house. Oedipus chooses the grove, since there he will conquer those who cast him out.",
+   "quote": "In reverence for these claims, I will never spurn his favor, and I will establish a dwelling for him as a citizen in the land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-says-he-only-answers-the-last-blow": [
+  {
+   "find": "first-wrong-excuses-the-answer",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 226-236",
+   "account": "Asked about their promise, the elders say no one is punished for paying back what was first done to him, and that deceit on one side matches deceit on the other. On that ground they order Oedipus out.",
+   "quote": "No man is visited by the punishment of fate if he requites deeds which were first done to himself.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "first-wrong-excuses-the-answer",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 950-955",
+   "account": "Creon says he would not have tried to seize Oedipus had the old man not been cursing him and his race. As he was wronged, he judged that he had a right to pay it back.",
+   "quote": "As I was wronged in this way, I judged that I had a right to this requital.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "scholar": "Creon threatens to take Oedipus (860-861) before the open curse at 864-870; Oedipus' earlier words about his vengeful spirit (787-790) may be what he means. The text does not settle it.",
+   "checked": "opened"
+  },
+  {
+   "find": "first-wrong-excuses-the-answer",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1189-1200",
+   "account": "Antigone tells her father that even if his son does him the most impious of wrongs, it is not right to wrong him in return. She asks him to look at what his own anger brought him. He agrees to hear the son, then curses him.",
+   "quote": "so, even if he wrongs you with the most impious of wrongs, father, it is not right for you to wrong him in return.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "friends-left-behind-to-listen": [
+  {
+   "find": "inside-courier",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 332-420",
+   "account": "Oedipus says Ismene once brought him, unknown to the Cadmeans, all the oracles about him. Now she comes with her one faithful servant and brings the news by her own mouth: the brothers' strife, the new oracle, and that Creon will come soon on account of it. She names her source, the envoys back from Delphi, and says both sons know.",
+   "quote": "Yes, and to bring you news by my own mouth, with the only faithful servant that I had.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "why-is-the-food-on-the-table": [
+  {
+   "find": "soft-offer-met-by-prior-knowledge",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 728-803",
+   "account": "Creon praises the city, says he comes without thought of force and with a mandate from all Thebes, pities father and daughter, and asks Oedipus to come home. He does not mention the oracle. Oedipus, told of it by Ismene, says to the elders what the offer is for and tells Creon to go. Creon drops the mild tone and soon says he has seized a daughter.",
+   "quote": "noble in appearance, but in substance base. And I will declare it to these men too, to show you up as base.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-saw-it-the-others-only-felt-it": [
+  {
+   "find": "last-act-seen-by-one",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1640-1666",
+   "account": "Oedipus sends everyone off but Theseus. The messenger says that when they looked back Oedipus was nowhere and the king stood alone with a hand before his eyes, as if at a sight no one could endure; then he bowed to earth and heaven. How Oedipus died no man can tell except Theseus. It was not fire or whirlwind; it was an escort from the gods or the earth opening. The messenger will not try to win over those who think him senseless.",
+   "quote": "But by what fate Oedipus perished, no man can tell, except Theseus alone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-scale-puts-nothing-first": [
+  {
+   "find": "ranking-with-the-best-out-of-reach",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1211-1248",
+   "account": "After Oedipus agrees to hear the suppliant, the elders sing that whoever wants more than a moderate span clings to folly. Not to be born is best; next best, once born, is to go back with all speed. They list envy, strife, battle, murder and last old age, and say that this poor man, not they alone, is in such years.",
+   "quote": "Not to be born is, beyond all estimation, best; but when a man has seen the light of day, this is next best by far, that with utmost speed he should go back from where he came.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speak-to-the-one-who-decides": [
+  {
+   "find": "silence-answered-by-the-case",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1254-1291",
+   "account": "Polyneices weeps, calls himself the worst of men in care for his father, and gets no word back. He asks his sisters to move their father's silence. Antigone tells him to say himself what he has come to seek, since words may give joy or stir anger or pity and so give a voice to the mute. He then speaks, and Oedipus does answer, with a curse.",
+   "quote": "When words flow, you know, they may give joy, or incite anger or pity, and so they may give a voice to the mute.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "words-given-to-the-one-who-returns": [
+  {
+   "find": "rite-taught-one-step-at-a-time",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 461-509",
+   "account": "The elders advise Oedipus to atone to the goddesses whose ground he trod. By question and answer they give the steps: water from an ever-flowing spring; bowls crowned with a ewe-lamb's wool; three streams poured facing the dawn, the last bowl filled with water and honey and no wine; nine olive branches laid three times with both hands; a prayer too low to hear; then leave without looking back. If he does it they will come to his aid; if not, they would fear for him. Ismene goes to do it, and is told that a guardian there will direct her.",
+   "quote": "If you should do this, I would be bold enough to come to your aid; but otherwise, stranger, I would fear for you.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sworn-while-the-will-is-there": [
+  {
+   "find": "calm-decision-undone",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 367-375",
+   "account": "Ismene says her brothers first decided to leave the throne to Creon and spare the city pollution, when they thought calmly about the old blight on the family. Now strife has seized them, and the younger has stripped the elder of the throne and driven him out.",
+   "quote": "At first it was their decision that the throne should be left to Creon, and the city spared pollution, when they thought calmly about the ancient blight on our race,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "last-line-says-they-got-what-they-came-for": [
+  {
+   "find": "mourning-closed-by-the-wish-met",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1697-1777",
+   "account": "Antigone says her father died on the foreign ground he desired, but that he died without her near. The elders tell the sisters to cease, since his end is blessed. The sisters still ask how they are to live. Theseus says there is no room for sorrow where the favour of the night below is stored up, and that divine retribution would follow. The elders end the play by telling them to raise no more lament, since these things are fixed.",
+   "quote": "Cease from your grief, dear girls, since his end is blessed. No one is beyond the reach of evil.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guard-with-a-last-thing-to-do": [
+  {
+   "find": "outcry-brings-the-power",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 841-862",
+   "account": "As Creon's guards seize Antigone, the elders cry for the men of Colonus to come, since the city is attacked by force. No one comes in time and she is led off. They then stand in Creon's way and say they will not let go unless he gives back the maidens.",
+   "quote": "Help, men of Colonus, bring help! The city, our city, is attacked by force! Come to our aid!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "outcry-brings-the-power",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 884-896",
+   "account": "Creon says he will take Oedipus himself, and the elders shout to people and rulers to come, as the men are on their way over the border. Theseus comes in from his sacrifice to the sea-god, faster than was pleasant, and asks to know the situation. Oedipus tells him in two lines.",
+   "quote": "What fear has moved you to stop my sacrifice at the altar to the sea-god, the lord of your Colonus?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-do-i-alone-know": [
+  {
+   "find": "handover-races-the-end",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1457-1509",
+   "account": "At the first thunder Oedipus asks that someone fetch Theseus, and asks it again at the next. He asks whether the man is near and will find him alive and master of his senses, since he wants to grant the favour he promised. The elders call to Theseus to come even if he is at a sacrifice. He comes in time, and Oedipus says he wishes to die without cheating him.",
+   "quote": "Is the man near? Will he find me still alive, children, and master of my senses?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "which-duty-needs-me-in-person": [
+  {
+   "find": "one-stands-in-for-all",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 488-509",
+   "account": "The elders allow the prayer to be said by Oedipus or by whoever prays for him. He says he lacks the strength and sight, and that one soul is enough to pay this debt for ten thousand if it comes with good will. Ismene goes and Antigone stays to watch him. Creon later says he has seized one of the two daughters; that is while Antigone is still at her father's side.",
+   "quote": "For I think that one soul suffices to pay this debt for ten thousand, if it comes with good will.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-short-question-until-the-answer-is-plain": [
+  {
+   "find": "drawn-out-line-by-line",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 203-224",
+   "account": "The elders ask his lineage. Oedipus begs them not to ask; they say \"Speak!\", and Antigone says he is driven to the verge. He then gives it in pieces, a son of Laius, the race of the Labdacidae, the pitiful Oedipus, and they cry out at each piece and at last say \"You are he?\"",
+   "quote": "Then speak I will. I have no way to hide it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "drawn-out-line-by-line",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 510-548",
+   "account": "While Ismene is away at the rite the elders ask for the old story. Oedipus begs them, by their hospitality, not to uncover it; they say it is widespread anyway and that they granted his wish, so he should grant theirs. By half lines they get the marriage and the killing, and he gets in his plea that he did not know. Theseus' arrival ends it.",
+   "quote": "Seeing that the tale is wide-spread and in no way weakens, I wish, friend, to hear it straight.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stranger-asks-the-local-rule-first": [
+  {
+   "find": "do-as-the-locals-do",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 11-13",
+   "account": "Oedipus wants to stop and ask where they are. He says they have come to learn as foreigners from the townsmen and to carry out what they hear.",
+   "quote": "We have come to learn as foreigners from the townsmen, and to bring to completion whatever we hear.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "do-as-the-locals-do",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 170-191",
+   "account": "Told to leave the grove, Oedipus asks his daughter what to do. She says they must behave as the townspeople do, listening and giving way where needed. The elders promise that no one will remove him against his will, and he begins to move. They tell him to detest what the city detests and revere what it holds dear, and he goes to where he may lawfully speak.",
+   "quote": "My father, we must behave just as the townspeople do, listening and giving way where it is necessary.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "do-as-the-locals-do",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 922-928",
+   "account": "Theseus says that on Creon's land he would take no one away without leave of its ruler, however just his claim, since he would know how a stranger ought to live among citizens.",
+   "quote": "I would know how a stranger ought to live among citizens.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-announces-who-comes-to-one-who-cannot-see": [
+  {
+   "find": "one-sees-for-two",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 28-35",
+   "account": "Antigone says there is no need to go and ask, as she sees a man nearby. Oedipus asks whether he is coming toward them. She says he is at their side and that he should say what seems timely. Oedipus tells the man that she has sight for herself and for him.",
+   "quote": "He is at our side already. Speak whatever seems timely to you, for the man is here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-sees-for-two",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 720-725",
+   "account": "Antigone breaks off from the praise of the land. Oedipus asks what new thing has happened, and she says Creon is drawing near with followers. He turns at once to the elders for safety, before Creon speaks.",
+   "quote": "Creon there draws near us, and not without followers, father.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-sees-for-two",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1249-1253",
+   "account": "Antigone sees the stranger coming, without attendants and in tears. Oedipus asks who he is, and she names Polyneices before he speaks.",
+   "quote": "Look, the stranger, it seems, is coming here to us.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "finder-leaves-it-and-reports-up": [
+  {
+   "find": "hold-in-place-and-refer-up",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 36-80",
+   "account": "The man of Colonus tells Oedipus to leave the holy seat; Oedipus says he will not. The man says he dares not remove him without a warrant from the city. He tells Oedipus to stay where he found him and goes to tell the people of the district, who are to decide whether he stays or goes.",
+   "quote": "I dare not remove you without warrant from the city, until I report what I am doing.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hold-in-place-and-refer-up",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 288-307",
+   "account": "The elders have ordered Oedipus out of the land. He asks that they do no wrong until their leader has come and heard all. They say his words must move awe and that they are content to let the rulers judge; the man who first found him has already gone to fetch the king.",
+   "quote": "But I am content that the rulers of our country should judge in this case.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "wanted-for-his-use-and-kept-outside": [
+  {
+   "find": "kept-at-the-border",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 396-415",
+   "account": "Ismene explains Creon's purpose: to plant Oedipus near the Theban land, in their power, while he may not set foot inside. His tomb would harm them if it met misfortune. He asks whether they will cover him in Theban dust; she says the guilt of kindred blood forbids it, and he says then they will never be his masters.",
+   "quote": "To plant you near the Cadmean land, so that they may have you in their power,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "kept-at-the-border",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 781-793",
+   "account": "Creon has asked Oedipus to come home to the house of his ancestors. Oedipus tells the men of Colonus what the offer leaves out: he is to be planted near the borders so that Thebes may escape harm. He says Thebes will have his vengeful spirit instead.",
+   "quote": "not to bring me home, but to plant me near your borders, so that your city might escape uninjured by evils from this land.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "both-sides-need-the-one-they-cast-off": [
+  {
+   "find": "both-sides-need-the-same-man",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 385-460",
+   "account": "Ismene reports the oracle that the Thebans will want Oedipus for their safety, and that both sons know of it. He asks whether they put the kingship before calling him back; she says so with grief. He prays that their strife not be quenched and that its end may rest with him, and says neither will win him as an ally.",
+   "quote": "No, never will they win Oedipus for an ally, nor will good ever come to them from this reign at Thebes;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "both-sides-need-the-same-man",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1291-1345",
+   "account": "Polyneices tells his father he was thrust out by his younger brother, who won the city by persuasion, and that he has seven armies round Thebes. Oracles say the side Oedipus joins will win, so he asks him to drop his anger and promises to bring him home. Without him, he says, he cannot even return alive. The answer, later, is a curse.",
+   "quote": "For if anything trustworthy comes from oracles, they said that whoever you join with in alliance will have victorious strength.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-his-name-stands-guard": [
+  {
+   "find": "absent-mans-name-as-shield",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 652-910",
+   "account": "Oedipus begins to say what may happen if Theseus leaves him. Theseus says threats often vanish, the elders will see to it, and his name will shield Oedipus even when he is not present. Creon then comes, says he has already seized one daughter, and has the other dragged off in front of the elders, who can only shout and lay hold of him. They say he will take Oedipus too unless the ruler prevents it; it takes Theseus in person to stop him.",
+   "quote": "if indeed Phoebus has been your escort here. Even if I am not present, still my name, I know, will shield you from harm.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "whose-it-is-and-may-he-take-it-here": [
+  {
+   "find": "own-claim-does-not-replace-leave",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 824-840",
+   "account": "The elders tell Creon he acts unjustly. He says he will not touch the old man but \"her who is mine\", and when they ask how it is just he answers that he takes his own. They tell him to let her go; he tells them not to command where they are not masters, and his guards take her.",
+   "quote": "I take my own.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "own-claim-does-not-replace-leave",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 911-931",
+   "account": "Theseus tells Creon he has come to a city that sanctions nothing without law and has spurned its authorities. If he himself were on Theban land he would lead no one away without leave of its ruler, even if his claim were the most just of all. He puts the blame on Creon, not on Thebes, and demands the maidens back.",
+   "quote": "without permission from the ruler of the land, whoever he might be—no, even if my claim were the most just of all.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "he-keeps-his-helper-at-a-distance": [
+  {
+   "find": "stain-kept-from-the-helper",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1130-1138",
+   "account": "Oedipus asks for Theseus' right hand and to kiss his cheek. He stops himself: how could he wish him to touch a man in whom every stain of evils lives. He will not allow it even if Theseus consents, says that only those who know such burdens can share them, and greets him from where he stands.",
+   "quote": "I will not touch you—nor will I allow it, if you do consent. They alone, who know them, can share these burdens.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "blames-the-envoy-and-not-his-people": [
+  {
+   "find": "envoy-parted-from-his-city",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 735-930",
+   "account": "Creon says he is not one man's envoy but has a mandate from all his people, and later that harming him means war with Thebes. Theseus tells him it was not Thebes that trained him to be evil, that she would not praise him if she learned of this, and that he disgraces a city that does not deserve it.",
+   "quote": "Yet it was not Thebes that trained you to be evil. Thebes is not accustomed to rearing unjust men;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "scholar": "That this lets Theseus hold the man without a quarrel with Thebes is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "counts-on-passers-by-to-bring-the-missing-fact": [
+  {
+   "find": "news-travels-by-the-name",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 296-307",
+   "account": "Oedipus asks who will bring the king the word that it is he. The man who went to fetch the king left before Oedipus gave his name. The elders say the way is long and travellers' words wander about; when Theseus hears the name he will come fast. Theseus does come later and says he knew who it was from what many had told him in the past about the ruined eyes; who told him the man was here is not said.",
+   "quote": "The way is long, and many words from travellers often wander about.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "his-word-while-he-lives-an-oath-for-after": [
+  {
+   "find": "word-or-oath",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 648-656",
+   "account": "Theseus says he will never betray Oedipus. Oedipus says he will not bind him with an oath as if he were an evil man, and Theseus answers that an oath would win no more than his word. Oedipus still voices fear after fear, and Theseus tells him not to instruct him in his duties.",
+   "quote": "I will not bind you with an oath as if an evil man.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "word-or-oath",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1630-1637",
+   "account": "In the messenger's report, Oedipus, called by the god, sends for Theseus and asks for the sworn pledge of his right hand for his children, and tells the daughters to give theirs to him. Theseus is to promise never to betray them of his own free will. He swears it, and only then does Oedipus send his daughters away.",
+   "quote": "Friend, give me the sworn pledge of your right hand for my children; and you, my daughters, for him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-leaves-the-account-to-the-other": [
+  {
+   "find": "each-leaves-the-telling-to-the-other",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1115-1154",
+   "account": "Oedipus asks Antigone to tell briefly what happened. She says he should hear it from Theseus, since the deed was his. Theseus says he has no need to boast of what Oedipus will learn from the two when they are together, and goes on to a new matter. How the fight was won is not told on the stage.",
+   "quote": "Here is our savior: you should hear the story from him, father, since the deed was his.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "closes-the-job-with-the-thing-itself": [
+  {
+   "find": "promise-closed-by-showing-the-thing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1038-1149",
+   "account": "Theseus pledges that unless he dies first he will not cease until Oedipus has his children back. He returns with both alive. He says he would add lustre to his life by deeds more than words, and gives the daughters' presence as proof that he kept his promise.",
+   "quote": "I will not cease until I put you in possession of your children.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sure-they-would-have-agreed": [
+  {
+   "find": "acting-on-a-guessed-ruling",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 939-959",
+   "account": "Creon says he did not think Athens empty of men. He judged that it would not keep his kin against his will, nor receive a parricide, since he knew of the Areopagus, which lets no such wanderer live in the city. Trusting in that, he tried to take his prize. He adds a second ground, the curses called on him, and says that lack of aid makes him weak though his case is just. Theseus has already settled Oedipus in the land.",
+   "quote": "Such wisdom, I knew, was immemorial on the Areopagus, which does not allow such wanderers to dwell within this city. Trusting in that, I sought to take this prize.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "promise-given-before-they-know-his-name": [
+  {
+   "find": "promise-given-before-the-name",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 174-295",
+   "account": "The elders promise that no one will ever remove Oedipus against his will, and he leaves his refuge. When he gives his name they shout at him to leave the land; he asks what becomes of their promise, and they say deceit on one side matches deceit on the other. He answers that they made him rise from his seat and so must protect him. They do not renew the promise, but they stop driving him out and leave the case to their ruler.",
+   "quote": "And your promise—to what fulfillment will you bring it?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hearing-granted-that-binds-to-nothing": [
+  {
+   "find": "hearing-binds-to-nothing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1156-1210",
+   "account": "Theseus reports a suppliant at Poseidon's altar who asks no more than to confer with Oedipus and return unharmed. Oedipus knows it is his hated son and refuses. Theseus asks whether he cannot listen without doing what he does not wish to do, and whether he owes the god respect; Antigone says there is no harm in hearing words, and that wicked plans are betrayed by speech. Oedipus yields, on condition that no one gets power over him, and Theseus gives his word.",
+   "quote": "What? Can you not listen, without doing what you do not wish to do? Why does it pain you to hear him?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hearing-binds-to-nothing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1284-1396",
+   "account": "Polyneices first names the guarantee he was given at the altar, to speak and hear and go unharmed, and asks all present to keep it. He makes his plea. Oedipus says he answers only because Theseus sent the man, then curses him and sends him off. Polyneices leaves unharmed and with nothing.",
+   "quote": "first claiming the help of the god himself, from whose altar the king of this land raised me to come to you, with a guarantee to speak and hear, and go my way unharmed.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "said-to-him-for-those-who-will-judge": [
+  {
+   "find": "bystanders-called-to-witness",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 802-814",
+   "account": "Oedipus says it is enough for him if Creon's pleading fails with him and with the men nearby, and tells him to be gone, speaking for these men too. Creon says he calls these men, and not Oedipus, to witness how he answers his friends.",
+   "quote": "I call these men, and not you, to witness the tenor of your words to your friends.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "bystanders-called-to-witness",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 871-873",
+   "account": "Cursed by Oedipus, Creon asks the people of the land whether they see it. Oedipus answers that they see both, and know that he has suffered in deeds and defends himself only in words.",
+   "quote": "They see both you and me. They know that I have suffered in deeds, and my defense is mere words.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "wish-asked-out-until-it-meets-the-obstacle": [
+  {
+   "find": "wish-questioned-until-it-fails",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1723-1736, 1754-1769",
+   "account": "Antigone wants to hurry back. Ismene asks to do what, to see what, and whose home; it is their father's in the netherworld. Ismene asks how this can be right and reminds her that he died without a tomb, apart from everyone. Antigone asks to be led there and killed too. Later she asks Theseus to see the tomb. He says that her father forbade anyone to go near it, and she is content with that.",
+   "quote": "That he perished without a tomb, apart from everyone.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "bad-forecast-kept-from-those-who-go": [
+  {
+   "find": "leader-hides-the-bad-forecast",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1399-1430",
+   "account": "After the curse Polyneices says the end is such that he cannot mention it to his companions or turn them back, but must go in silence to meet it. Antigone asks who will dare follow him once he hears the prophecy. He says he will not report bad news, since a good leader tells the better news and not the worse. He leaves for the war, though his father had told him to announce it.",
+   "quote": "I will not report ill-tidings; a good leader should tell the better news, and not the worse.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "nobody-who-knew-the-rule-would-do-this": [
+  {
+   "find": "outsider-read-from-the-breach",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 118-137",
+   "account": "The elders come in searching for whoever entered the grove and tell each other to look everywhere. They reason that he must be a wanderer and no dweller in the land, since otherwise he would never have gone into the untrodden grove that they themselves pass in silence with eyes turned away. They still do not see him when he steps out.",
+   "quote": "a wanderer, not a dweller in the land; otherwise he never would have advanced into this untrodden grove of the maidens with whom none may strive.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "too-bold-to-be-alone": [
+  {
+   "find": "look-for-the-backer",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1028-1037",
+   "account": "While making Creon lead the way, Theseus says he knows well that he did not reach such outrage without an accomplice or resource. He means to look into this, so as not to make the city weaker than one man. Creon neither admits nor denies it, and no backer is named afterward.",
+   "quote": "There was someone you were trusting in when you did these deeds. This I must consider, and I must not make this city weaker than one man.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "granted-after-the-wish-had-gone": [
+  {
+   "find": "favour-at-the-wrong-time",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 427-444",
+   "account": "Oedipus meets the objection that the city only gave him the exile he wished for. On the first day he longed for death by stoning and no one helped him. After a long time, when his anguish had softened, the city drove him out by force, and his sons did not say the one word that would have stopped it.",
+   "quote": "Perhaps you will say that that was my own wish then, and that the city fittingly granted me that gift. Not so!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "favour-at-the-wrong-time",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 765-782",
+   "account": "Oedipus tells Creon the same to his face: you refused to cast me out when I yearned for it, and did it when staying at home was sweet. He likens Creon's present kindness to a gift refused to a man in need and given when he is sated and can have no joy of it.",
+   "quote": "But when my fierce anger had spent its force, and seclusion in the house was sweet to me,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "break-planned-for-while-still-friends": [
+  {
+   "find": "pledge-for-the-day-friends-turn",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 604-628",
+   "account": "Theseus asks how bitterness could come between him and Thebes. Oedipus says only gods escape age and death; strength decays, trust dies, and between cities sweet turns bitter and then dear again. One day a small cause will scatter today's pledges, and then his buried body will drink the Thebans' blood. He asks only that Theseus keep his pledge.",
+   "quote": "For some now, for others tomorrow, sweet feelings turn to bitter, and then once more to being dear.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "turn-back-now-and-never-lead-again": [
+  {
+   "find": "cannot-lead-them-twice",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1414-1446",
+   "account": "Antigone begs Polyneices to take the army back to Argos and not destroy himself and his city. He says he could not lead the same force again once he had shrunk back, and that it is shameful for the eldest to be mocked in exile. She points out that the prophecy is moving to its end; he says he must not yield, asks her not to hold him, and goes to what she calls a death foreseen.",
+   "quote": "No, it is not possible. For how could I lead the same force again, when once I had shrunk back?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "leaving-gone-through-as-a-list": [
+  {
+   "find": "leave-taking-in-order",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 1590-1647",
+   "account": "The messenger says Oedipus sat down, loosened his clothes, and had his daughters bring water; he was washed and dressed. When nothing he required was still undone, thunder came from below. He held his daughters and wept with them; a voice called him and asked why he delayed. He then had Theseus swear to care for them, told them to leave, and let Theseus alone remain.",
+   "quote": "and nothing that he required was still undone, then Zeus of the Underworld sent forth his thunder, and the maidens shuddered as they heard.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "leaves-each-side-what-it-earned": [
+  {
+   "find": "same-thing-helps-host-harms-expeller",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 87-93",
+   "account": "Oedipus tells the goddesses what Phoebus foretold: he will close his life at their seat, with profit for those who received him and ruin for those who sent him out.",
+   "quote": "for those who received me, but ruin for those who sent me forth, who drove me away.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "same-thing-helps-host-harms-expeller",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 455-460",
+   "account": "Oedipus tells the elders that if they and the goddesses of the place defend him, they will get a great savior for their city and troubles for his enemies.",
+   "quote": "are willing to defend me, you will obtain a great savior for this city,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "listens-from-hiding-before-he-shows-himself": [
+  {
+   "find": "listen-before-showing",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 111-138",
+   "account": "Antigone warns that old men are coming to spy out the resting-place. Oedipus says he will be mute and asks her to hide him in the grove until he learns how they will speak. He hears them say that one has come who does not revere the goddesses at all. Then he steps forward with Antigone, before they find him: \"Behold the man you seek!\"",
+   "quote": "how these men will speak. For in learning is the safeguard of our course.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "guess-made-surer-by-each-new-sign": [
+  {
+   "find": "recognised-by-adding-signs",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 310-323",
+   "account": "Antigone sees a woman on a colt, in a Thessalian hat that shades her face. She says yes, no, I cannot tell; then the woman greets her with bright glances and a signal as she comes nearer, and Antigone says it is clearly Ismene. She tells her blind father he will know her by her voice.",
+   "quote": "Is it she, or is it not? Does my judgment err? Yes—no—I cannot tell—ah, me!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "recognised-by-adding-signs",
+   "work": "Oedipus at Colonus",
+   "author": "Sophocles",
+   "date": "401 BC",
+   "place": "Oedipus at Colonus 551-559",
+   "account": "Theseus says he knew the son of Laius from what many had told him about the ruined eyes. Coming here he is more certain by sight, since clothing and face both assure him. He then asks for the petition without asking for the name.",
+   "quote": "and now on coming here, through sight I am more fully certain.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg007/tlg0011.tlg007.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

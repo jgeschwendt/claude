@@ -1,0 +1,857 @@
+{
+ "answer-waits-for-the-place": [
+  {
+   "find": "answer-when-out-of-there",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:4",
+   "account": "Proclos asks his question while Rabban Gamaliel is bathing. He replies that they do not answer questions of Torah in a bathhouse. When he comes out he gives two reasons.",
+   "quote": "“We do not answer [questions relating to torah] in a bathhouse.” When he came out, he said to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "break-clay-wash-the-rest": [
+  {
+   "find": "intact-skin-can-be-rinsed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:2",
+   "account": "Libation wine falls on grapes. They may be rinsed and are permitted, but if they were split they are prohibited.",
+   "quote": "If yen nesekh fell upon grapes, one may rinse them and they are permitted, but if they were split they are prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ground-to-dust": [
+  {
+   "find": "dispose-so-nothing-comes-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:3",
+   "account": "Rabbi Yose says one may grind an idol to powder and scatter it to the wind or throw it in the sea. The others answer that it may then become manure, and cite the verse that nothing proscribed may stick to your hand.",
+   "quote": "They said to him, even so it may then become manure",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "freedom-with-its-one-forbidden-use": [
+  {
+   "find": "permit-does-not-cover-that-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:9",
+   "account": "Even where letting a house to an idolater was permitted, it was not permitted for a residence, since he will bring idols into it. A verse is given as the ground.",
+   "quote": "Even in such a place where the letting of a house has been permitted, they did not say [that this was permitted if it was] for the purpose of a residence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "helper-takes-the-rank-of-what-it-serves": [
+  {
+   "find": "which-was-made-for-which",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:4",
+   "account": "Proclos asks Rabban Gamaliel why he bathes in the bathhouse of Aphrodite. He answers after he comes out: I did not come into her domain, she came into mine; people say Aphrodite was made as an adornment for the bath, not the bath for her. He adds that people urinate before this statue, and only what is treated as a god is prohibited.",
+   "quote": "I did not come into her domain, she has come into mine",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "core-fault-takes-the-extras-not-back": [
+  {
+   "find": "end-the-head-and-the-rest-follows",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:4",
+   "account": "He who annuls an idol annuls the things that pertain to it. If he annulled only those things, they are permitted but the idol is still prohibited.",
+   "quote": "He who annuls an idol annuls the things that pertain to it. If he only annulled the things that pertain to it these are permitted but the idol itself is prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-loosens-ring-by-ring": [
+  {
+   "find": "rules-by-ring",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:8",
+   "account": "Rabbi Meir: in the land of Israel no houses or fields are let to idolaters; in Syria houses are let but not fields; outside, houses are sold and fields let. Rabbi Yose sets each ring one step looser: in the land houses may be let, in Syria houses sold and fields let, outside both sold. No ruling is given.",
+   "quote": "Outside of the land of Israel, houses may be sold and fields let to them, these are the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "two-lists-that-face-each-other",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:6-7",
+   "account": "First come things of non-Jews forbidden to eat: unwatched milk, preserves into which wine or vinegar is usually put, minced herring. Then come things permitted: watched milk, preserves into which it is not usually put, unminced herring. Rabbi Yose disputes one kind of olive in the second list.",
+   "quote": "preserves into which they are not accustomed to put wine or vinegar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-the-class-with-all-its-rules": [
+  {
+   "find": "class-it-by-the-likeness-chosen",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:6",
+   "account": "The stones, timber and rubbish of a fallen wall that belonged to a shrine defile like a creeping thing, by one verse. Rabbi Akiba says they defile like a menstruous woman, by another verse, so that an idolatrous object also defiles by being carried.",
+   "quote": "just as a menstruous woman impurifies [an object] by carrying it, so also an idolatrous object defiles by its being carried",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the first likeness does not include defiling by carrying is implied by the dispute, not said.",
+   "checked": "opened"
+  }
+ ],
+ "help-him-up-to-the-forbidden-step": [
+  {
+   "find": "join-up-to-the-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:7",
+   "account": "One may not join idolaters in building a basilica, scaffold, stadium or platform. One may join them in building bathhouses. On reaching the cupola where the idol is placed, he must not build.",
+   "quote": "When however he reaches the cupola in which the idol is placed he must not build.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "join-up-to-the-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:9",
+   "account": "A Jew may tread a winepress with a non-Jew but not pick grapes with him. With a Jew who works in impurity one may neither tread nor pick, but may move empty casks to the press and full ones from it. With an impure baker one may not knead or roll, but may carry loaves to the bakery.",
+   "quote": "one may neither knead nor roll dough with him but we may carry loaves with him to the bakery",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "local-habit-above-a-common-floor": [
+  {
+   "find": "local-custom-above-a-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:6",
+   "account": "Where the custom is to sell small animals to non-Jews it is permitted; where it is not, it is not. In no place may one sell large animals, whole or maimed. Rabbi Judah permits a maimed one and Ben Bateira permits a horse.",
+   "quote": "where the custom is not to sell, such sale is not permitted. In no place however is it permitted to sell large animals",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "known-by-his-name-so-not-let-out": [
+  {
+   "find": "named-after-its-owner",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:9",
+   "account": "Houses may be let to an idolater in some places. A bath-house may be let in no place, because it is called by the name of the owner.",
+   "quote": "In no place may one let a bath-house to an idolater, as it is called by the name of the owner.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-a-believer-can-unmake-it": [
+  {
+   "find": "only-their-side-can-end-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:4",
+   "account": "An idolater can annul an idol belonging to himself or to another idolater. A Jew cannot annul the idol of an idolater.",
+   "quote": "An idolater can annul an idol belonging to himself or to another idolater, but a Jew cannot annul the idol of an idolater.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "terms-first-goods-after": [
+  {
+   "find": "settle-before-it-changes-hands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:7",
+   "account": "Craftsmen sent a cask of libation wine as wages may ask for its value in money, but not once it is in their possession. A Jew selling wine to a non-Jew keeps the purchase money if the price was set before measuring; if he measured first it is prohibited.",
+   "quote": "should he have set the price before he measured it out, the purchase-money is permitted; But should he have measured it out before he set the price, the purchase-money is prohibited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-and-marked-reason-unknown": [
+  {
+   "find": "rule-kept-reasons-fail",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:5",
+   "account": "On the road Rabbi Ishmael asks Rabbi Joshua why the cheese of non-Jews was forbidden. Joshua says it is curdled with rennet of an animal not properly slaughtered. Ishmael points to the stricter rennet of a burnt-offering, which it was said a priest may suck out; the Sages did not agree with that saying. Joshua then says rennet of calves sacrificed to idols. Ishmael asks why benefit was not then forbidden too. Joshua diverts him to how he reads a word in the Song of Songs, and corrects his answer. The question about the cheese gets no further reply.",
+   "quote": "He (Rabbi Joshua) diverted him to another matter, saying",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "barred-first-but-what-follows-differs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:8",
+   "account": "One may not sit in the shadow of an asherah, but if he sat he is pure. One may not pass beneath it, and if he passed he is impure. If the tree encroaches on the public road and he passed beneath, he is pure.",
+   "quote": "One may not sit in its shadow, but if he sat he is pure. Nor may he pass beneath it, and if he passed he is impure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "closed-period-has-margins": [
+  {
+   "find": "quiet-days-before",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:1-2",
+   "account": "For three days before a festival of idolaters it is forbidden to trade with them, lend, borrow, repay or be repaid. Rabbi Ishmael forbids three days before and three days after. The Sages forbid only before; after the festival it is permitted.",
+   "quote": "Rabbi Ishmael says on the three preceding days and the three following days it is forbidden; But the Sages say: before their festivities it is forbidden, but after their festivities it is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "assume-lawful-use-until-told": [
+  {
+   "find": "road-with-one-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:4",
+   "account": "The question is asked whether one may go to a place where a festival is held. If the road leads solely there, it is forbidden. If one can go by it to any other place, it is permitted.",
+   "quote": "If the road leads solely to that place, it is forbidden; But if one can go by it to any other place, it is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sale-turns-on-stated-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:5",
+   "account": "Some goods, such as frankincense and a white rooster, may not be sold to idolaters; Rabbi Judah permits the rooster in some cases. Other things may be sold if not specified, and are forbidden if specified. Rabbi Meir adds three more goods to the fixed list.",
+   "quote": "As for other things, if they are not specified their sale is permitted, but if specified it is forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text does not say what is specified or by whom. That the buyer names use for an idol is the usual reading (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "barred-at-making-or-at-first-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:4",
+   "account": "The idol of an idolater is prohibited immediately. An idol belonging to a Jew is not prohibited until it is worshipped.",
+   "quote": "The idol of an idolater is prohibited immediately; but if it belonged to a Jew it is not prohibited until it is worshipped.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "status-starts-at-the-vat",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:8",
+   "account": "A press of trodden grapes may be bought from a non-Jew though he lifted the grapes by hand. The juice does not become libation wine until it goes down into the vat. Then what is in the vat is prohibited and the rest is permitted.",
+   "quote": "When it has descended into the vat, what is in the vat is prohibited; But the remainder is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ban-only-as-wide-as-its-marks": [
+  {
+   "find": "ban-only-as-wide-as-its-marks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:3",
+   "account": "Rabbi Meir lists the public festivals and counts anniversaries of deaths among them. The Sages say a death is attended by idolatry only where there is burning. For a private day, such as shaving the beard, landing after a voyage, release from prison or a banquet for a son, the ban holds only for that day and that person.",
+   "quote": "the prohibition only applies to that day and that particular person",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "ban-only-as-wide-as-its-marks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:4",
+   "account": "If the festival is inside a city, trade is permitted outside it, and the other way round. In Beth-Shean some shops were decorated and some not. The Sages forbade buying in the decorated ones and permitted the others.",
+   "quote": "the Sages said: in the decorated stores it is forbidden [to buy] but in the undecorated ones it is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unfit-it-then-hand-it-over": [
+  {
+   "find": "unfit-it-then-hand-it-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:5",
+   "account": "A white rooster may not be sold to an idolater. Rabbi Judah permits it among other roosters. If it is alone, one clips its spur and then sells it, because a defective animal is not sacrificed to an idol.",
+   "quote": "one should clip its spur and then sell it to him, because a defective [animal] is not sacrificed to an idol",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "unfit-it-then-hand-it-over",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:8",
+   "account": "A thing attached to the soil may not be sold to idolaters, but once cut down it may be. Rabbi Judah permits the sale beforehand, on condition that it be cut down. No reason is given.",
+   "quote": "R. Judah says, one may sell it on condition that it be cut down.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judged-by-which-way-it-crosses": [
+  {
+   "find": "going-in-or-coming-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:3",
+   "account": "Rabbi Akiba says meat being brought into a place of idol worship is permitted, and meat brought out is forbidden because it is like a sacrifice to the dead. With people on a pilgrimage to worship idols one may not do business; with those returning one may.",
+   "quote": "With non-Jews going on a pilgrimage [to worship idols] it is forbidden to have any business transactions, but with those returning it is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "suspicion-set-by-role",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:1",
+   "account": "Animals are not left in inns of non-Jews, and a man or woman is not alone with them, each for a stated suspicion. A Jewish woman may not be midwife to a non-Jewish woman, but the reverse is allowed. A Jewish woman may not nurse a non-Jewish child, but a non-Jewish woman may nurse a Jewish one 'in her premises'.",
+   "quote": "But a non-Jewish woman may suckle the child of a Jewish woman in her premises.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-the-open-is-enough": [
+  {
+   "find": "in-the-open-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:2",
+   "account": "Rabbi Meir says one should not have one's hair cut by non-Jews in any place. The Sages permit it in a public place, but not when the two are alone.",
+   "quote": "But the Sages said: in a public place it is permitted, but not when the two persons are alone.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "property-yes-person-no": [
+  {
+   "find": "property-yes-person-no",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:2",
+   "account": "One may let non-Jews heal when the healing relates to money, but not when it is personal healing. No reason is given.",
+   "quote": "We may allow them to heal us when the healing relates to money, but not personal healing",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That 'money' means one's goods, such as animals, is the usual reading (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "two-grades-of-ban": [
+  {
+   "find": "two-grades-of-ban",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:3-4",
+   "account": "Wine of non-Jews and some other things are forbidden even for benefit. For wineskins, brine and cheese Rabbi Meir bans all benefit; the Sages say the ban does not extend to benefit. For grape seeds and skins the Sages forbid them fresh and permit them dry.",
+   "quote": "the prohibition extending to any benefit that may be derived from them, this is the opinion of Rabbi Meir. But the Sages say, when fresh they are forbidden but when dry they are permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-grades-of-ban",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:6",
+   "account": "A list is given of things forbidden to eat but not for benefit, among them unwatched milk, bread and oil. Inside the list it is noted that Rabbi and his court permitted the oil. The list closes by repeating its grade.",
+   "quote": "Behold these are prohibited but the prohibition does not extend to deriving benefit from them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "use-it-if-it-does-not-feed-them": [
+  {
+   "find": "use-it-if-it-does-not-feed-them",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:3",
+   "account": "The garden or bathhouse of an idolatrous shrine may be used so long as it is not to the advantage of the idolaters. If it belongs jointly to the shrine and to others, it may be used whether or not it is to the advantage.",
+   "quote": "one may use them whether it be to the advantage [of idolatry] or not",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-sale-of-what-can-hurt-others": [
+  {
+   "find": "no-sale-of-what-can-hurt-others",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:7",
+   "account": "One should not sell idolaters bears, lions or anything that may injure the public. The rule on joining them in building a basilica, scaffold, stadium or platform follows.",
+   "quote": "One should not sell them bears, lions or anything which may injure the public.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-tests-for-a-mixture": [
+  {
+   "find": "same-kind-any-drop-other-kind-by-taste",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:8-9",
+   "account": "Libation wine is prohibited and prohibits by the smallest quantity. Wine in wine and water in water prohibit by the smallest quantity; wine in water and water in wine only when a flavour is given. The general rule follows. Then comes a list of things that prohibit by the smallest quantity, such as an idolatrous object and the scapegoat.",
+   "quote": "with the same type [the mixture is disqualified] by the smallest quantity, but with a different type [it is disqualified when the prohibited element] imparts a flavor",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-kind-any-drop-other-kind-by-taste",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:2",
+   "account": "Wine fallen on figs or dates forbids them if there is enough to give flavour. A cask broke over the dried figs of Boethus ben Zpnin, he consulted the Sages and they permitted them. The general rule: what gains by the flavour is forbidden and what does not gain is permitted, as vinegar on split beans.",
+   "quote": "whatever derives advantage [from yen nesekh by its] imparting a flavor is prohibited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unwatched-for-as-long-as-the-harm-needs": [
+  {
+   "find": "time-enough-to-break-in-and-hide-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:11",
+   "account": "Wine prepared in purity is left in a non-Jew's house open to the street. In a mixed city it is permitted; in a city of non-Jews only, a guard is needed. He need not watch all the time; going out and coming in is enough. Rabbi Shimon ben Eleazar says it is all one with the domain of a non-Jew.",
+   "quote": "There is no need for the guard to sit and watch [the whole time]; even if he keeps going out and coming in it is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "time-enough-to-break-in-and-hide-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:3-4",
+   "account": "Wine carried with a non-Jew, left on a wagon or ship, or left in a shop with him, is permitted while it is presumed guarded. If the Jew told him he was going away, for as long as it takes to bore a hole, stop it and let the clay dry, it is prohibited. Rabban Shimon ben Gamaliel measures by opening the cask and a new stopper drying.",
+   "quote": "[a length of time] sufficient for him to open a cask, put a new stopper on and [the new stopper] to become dry",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "search-only-where-it-could-have-gone": [
+  {
+   "find": "likely-ground-is-a-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:5",
+   "account": "The others discuss whether mountains that are worshipped are themselves banned. Rabbi Akiba explains the verse in another way: wherever you find a high mountain, a raised hill or a green tree, know that an idolatrous object is there.",
+   "quote": "wherever you find a high mountain or elevated hill or green tree, know that an idolatrous object is there",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trusted-eyes-at-the-making": [
+  {
+   "find": "watched-while-it-was-made",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:6",
+   "account": "Among things forbidden to eat is milk which a non-Jew milked without an Israelite watching him. Benefit from it is not forbidden.",
+   "quote": "milk which a non-Jew milked without an israelite watching him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "watched-while-it-was-made",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:7",
+   "account": "The permitted list opens with the same milk when a Jew watched the milking.",
+   "quote": "milk which a non-Jew milked with a Jew watching him; honey, grape-clusters",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fit-while-its-kind-can-be-seen": [
+  {
+   "find": "whole-enough-to-recognise",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:6-7",
+   "account": "Minced herring and brine with no kalbith-fish floating in it are forbidden to eat. Herring not minced and brine containing fish are permitted. The text pairs them in two lists and gives no reason.",
+   "quote": "pickled herring which has not been minced, brine containing fish",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That mincing hides which fish it is, is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "worst-member-or-a-mark-on-each": [
+  {
+   "find": "mark-of-office-or-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:1",
+   "account": "Rabbi Meir forbids all images because they are worshipped once a year. The Sages forbid only one with a staff, bird or orb in its hand. Rabban Shimon ben Gamaliel forbids any with anything in its hand.",
+   "quote": "[an image] is not prohibited except one that has a staff or bird or orb in its hand",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "look-under-what-gets-the-blame": [
+  {
+   "find": "look-under-the-thing-honoured",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:7",
+   "account": "An asherah is defined as any tree with an idol beneath it; Rabbi Shimon says any tree that is worshipped. In Sidon a worshipped tree had a heap of stones beneath it. Rabbi Shimon told them to examine the heap; they found an image in it, and he permitted the tree, since it is the image that they worship.",
+   "quote": "“since it is the image that they worship, we permit the tree for you.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "by-count-or-by-visible-link": [
+  {
+   "find": "by-count-or-by-visible-link",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:1",
+   "account": "Rabbi Ishmael says three stones side by side next to a merculis are prohibited and two are permitted. The Sages say they are prohibited if they are seen to be connected with it and permitted if not.",
+   "quote": "if [the stones] are seen to be connected with it they are prohibited, but if they do not appear to be connected with it they are permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "used-there-or-only-left-there": [
+  {
+   "find": "kind-of-thing-tells-its-purpose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:2",
+   "account": "Coins, a garment or utensils found on a mercurius are permitted. Grape-clusters, wreaths of grain, wine, oil, fine flour, or anything like what is offered on the altar, are prohibited.",
+   "quote": "anything resembling what is offered upon the altar, such is prohibited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "emergency-reads-the-same-fact-otherwise": [
+  {
+   "find": "peace-or-war-reads-the-same-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:6",
+   "account": "An idol its worshippers abandoned in time of peace is permitted; in time of war it is prohibited. No reason is given. Pedestals of kings are permitted, because they are set up at the time the kings pass by.",
+   "quote": "An idol which its worshippers abandoned in time of peace is permitted, in time of war it is prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "peace-or-war-reads-the-same-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:6",
+   "account": "If marauders entered a city in peace, open casks are prohibited and sealed ones permitted. In war both are permitted, because they have no leisure to offer libations.",
+   "quote": "In a time of war both are permitted because they do not have the leisure to offer libations.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-near-it-has-a-claim-on-it": [
+  {
+   "find": "creditor-near-the-goods",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:10",
+   "account": "A non-Jew is found standing by a vat of wine. If he had lent money to the Jew, the wine is prohibited; if not, it is permitted.",
+   "quote": "if he had loaned money to the Jew, then [the wine] is prohibited; but should he not have loaned money to the Jew, then it is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "creditor-near-the-goods",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:12",
+   "account": "A Jew prepares a non-Jew's wine in purity and leaves it in that man's domain. If the owner writes that he has received the money, it is permitted. In Beth-Shan the owner would not let it go until he was paid, and the wine was prohibited.",
+   "quote": "writes for him “I have received the money from you,” then [the wine] is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "touch-that-was-not-the-act": [
+  {
+   "find": "touch-without-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:10",
+   "account": "A non-Jew fell in a vat and climbed out, or measured it with a reed, or flicked out a hornet, or tapped a frothing cask. These things happened; the Rabbis said the wine may be sold, and Rabbi Shimon permits it. When one threw a cask into the vat in anger, they declared the wine fit.",
+   "quote": "All of these things actually happened, and [the Rabbis] said that the wine may be sold, but Rabbi Shimon permits it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-as-touched-all-that-was-offered": [
+  {
+   "find": "within-reach-and-invited",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:5",
+   "account": "A Jew eats with a non-Jew, sets some flasks on the table and others on a side-table, and goes out. What is on the table is prohibited, on the side-table permitted. If he told him to mix and drink, the side-table is prohibited too. Open casks are prohibited and closed ones permitted, unless he was gone long enough to reseal one.",
+   "quote": "what is upon the table is prohibited and what is upon the side-table is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passers-by-from-both-sides-are-guard-enough": [
+  {
+   "find": "mixed-town-needs-no-guard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:11",
+   "account": "A Jew prepares a non-Jew's wine in purity and leaves it in that man's domain, in a house open to the public domain. In a city where non-Jews and Jews live it is permitted. In a city where only non-Jews live it is prohibited unless someone sits and guards. Rabbi Shimon ben Eleazar says it is all one with the domain of a non-Jew.",
+   "quote": "should it be in a city where non-Jews and Jews reside, it is permitted. But should it be in a city where only non-Jews reside it is prohibited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the passers-by act as the guard is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "trace-that-only-the-bad-process-leaves": [
+  {
+   "find": "shape-of-the-hole-tells",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:3",
+   "account": "Skins pierced at the animal's heart are among the things of non-Jews forbidden even for benefit. Rabban Shimon ben Gamaliel says a round tear makes the skin forbidden and an oblong one leaves it permitted. No reason is given.",
+   "quote": "when its tear is round, [the skin] is forbidden, but if oblong it is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the round tear is the one made for the rite is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "taken-from-which-point-of-the-chain": [
+  {
+   "find": "from-the-counter-or-from-the-store",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 2:7",
+   "account": "Locusts that come out of the basket are prohibited, but locusts from storage are permitted. The same rule is said to apply to terumah. No reason is given.",
+   "quote": "but if from storage they are permitted. The same rule applies to terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the basket is a shopkeeper's stands only in the translator's brackets. That goods on display may have been treated with wine is the usual reason (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "same-sign-on-the-costly-and-the-common": [
+  {
+   "find": "same-mark-counts-on-the-costly-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:3",
+   "account": "One who finds utensils with the figure of the sun, the moon or a dragon casts them into the Dead Sea. Rabban Shimon ben Gamaliel says that on precious utensils the figures are prohibited and on common ones permitted.",
+   "quote": "if [one of these figures] is upon precious utensils they are prohibited, but if upon common utensils they are permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That a figure on a common vessel is only ornament is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "judge-the-effect-a-week-later": [
+  {
+   "find": "effect-judged-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:1",
+   "account": "Rabbi Judah would take repayment from idolaters before their festival, since paying only depresses them. The Rabbis answer that though it is depressing at the time, they are glad of it later. The first rule, which forbids it, is what they defend.",
+   "quote": "even though it is depressing at the time, they are glad of it subsequently",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hand-back-the-tainted-share-or-lose-all": [
+  {
+   "find": "give-up-the-gain-or-lose-it-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:9",
+   "account": "Bread and garments made with asherah wood are forbidden, even mixed with others. Rabbi Eliezer says one casts the advantage into the Dead Sea. They answer that there is no redemption for an idol. The exchange is given twice.",
+   "quote": "They said to him: there is no process of redemption for an idol.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "give-up-the-gain-or-lose-it-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:10",
+   "account": "If banned wine falls into a vat, all of it is prohibited for use. Rabban Shimon ben Gamaliel says the whole may be sold to non-Jews, less the value of the banned wine in it.",
+   "quote": "the whole of it may be sold to non-Jews with the exception of [a quantity corresponding to] the value of the yen nesekh in it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-paid-work-an-exception": [
+  {
+   "find": "for-pay-is-it-another-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 1:8",
+   "account": "One should not make jewelry for an idol, such as necklaces, ear-rings or finger-rings. Rabbi Eliezer says that for payment it is permitted. No reason and no ruling are given.",
+   "quote": "Rabbi Eliezer says, for payment it is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-for-it-altered-for-it-or-only-held-it": [
+  {
+   "find": "made-for-altered-for-only-held",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:7",
+   "account": "The same three steps are given for shrines, stones and trees. A shrine built for idolatry is prohibited; one plastered for it has the renovation removed; one that only had an idol brought in and taken out is permitted. For a tree trimmed for idolatry, the new growth is removed.",
+   "quote": "If he had only brought an idol into it and taken it out again, [the house] is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleaned-at-the-strength-it-was-used": [
+  {
+   "find": "clean-it-as-it-was-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:12",
+   "account": "Utensils bought from a non-Jew that are used with cold liquids are immersed. Those used with hot are dipped in boiling water. Those made white-hot in the fire are made white-hot. A knife may be polished.",
+   "quote": "Those which are customarily used with hot liquids, he must be dip in boiling water; Those which are customarily made white-hot in the fire, he must make white-hot in the fire.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "clean-it-as-it-was-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:11",
+   "account": "A press covered with pitch by a non-Jew: if stone, it is scoured and clean. If wood, Rabbi says scour it and the Sages say peel off the pitch. If earthenware, even peeling leaves it prohibited.",
+   "quote": "If it was of earthenware, even though he peeled off the pitch it is prohibited.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ban-what-hands-made-not-the-ground": [
+  {
+   "find": "only-what-hands-made",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:5",
+   "account": "Mountains and hills that are worshipped are permitted, but what is on them is prohibited. Rabbi Yose the Galilean reads it from the verse: their gods on the mountains, not the mountains. An asherah is prohibited because manual labour is connected with it. Rabbi Akiba reads the verse as a sign: wherever there is a high mountain, a hill or a green tree, know that an idolatrous object is there.",
+   "quote": "whatever has manual labour connected with it is prohibited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whatever-was-made-with-it-goes-too": [
+  {
+   "find": "taint-goes-down-the-line",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:9",
+   "account": "Wood from an asherah is forbidden. If it heated a new oven, the oven is broken; an old one must be allowed to cool. Bread baked in it is forbidden, and if it is mixed with other loaves all are forbidden. The same holds for a shuttle, the garment woven with it and garments mixed with that one.",
+   "quote": "If he heated an oven with them if it was new it must be broken to pieces; if it was old, it must be allowed to cool.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "half-a-purge-approves-the-rest": [
+  {
+   "find": "half-a-purge-honours-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:7",
+   "account": "In Rome the elders are asked why God does not abolish idols if he has no desire for them. They say people worship sun, moon and stars: should he destroy his universe on account of fools? Told that he should then destroy only what is unnecessary, they reply that this would strengthen the hands of those who worship the rest, who would say these are gods, for they have not been abolished.",
+   "quote": "know that these are deities, for behold they have not been abolished",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hired-for-it-or-it-came-along": [
+  {
+   "find": "paid-for-the-act-or-in-passing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:1",
+   "account": "If a non-Jew hires a workman to help move libation wine, the wage is prohibited. If he hired him for other work, even if he also tells him to move one cask, the wage is permitted. If a donkey is hired to carry the wine, its wages are prohibited; if it is hired to sit on, they are permitted though the rider rests his jar on it.",
+   "quote": "But if he hired it to sit upon, even though the non-Jew rested his jar [of yen nesekh] upon it, its wages are permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "spreads-one-way-draw-the-arrow": [
+  {
+   "find": "drop-left-in-the-funnel",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 5:7",
+   "account": "A Jew measures wine through a funnel into a non-Jew's flask and then into a Jew's flask. If a drop was left in the funnel, the second is prohibited. If he pours from vessel to vessel, the wine he poured from is permitted and the wine he poured into is prohibited.",
+   "quote": "should a drop of the [first] wine have remained [in the funnel], then [the wine measured into the second flask] is prohibited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-stand-but-not-be-rebuilt-there": [
+  {
+   "find": "step-back-when-you-rebuild",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:6",
+   "account": "A man's house next to an idolatrous shrine collapses. He may not rebuild it there; he withdraws four cubits into his own ground and builds. If the wall was shared with the shrine, it is judged half and half.",
+   "quote": "He withdraws a distance of four cubits into his own ground and build there.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-lasting-cut-ends-it-scorn-does-not": [
+  {
+   "find": "small-cut-not-an-insult",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 4:5",
+   "account": "Cutting off the tip of an idol's ear, nose or finger, or defacing it, annuls it. Spitting before it, dragging it or throwing filth at it does not. If the owner sold or pledged it, Rabbi says it is annulled and the Sages say it is not.",
+   "quote": "If he cut off the tip of its ear, the tip of its nose, or the tip of its finger; or if he defaced it, although there was no reduction in the mass of the material, he has annulled it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "small-cut-not-an-insult",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:10",
+   "account": "An asherah is annulled by pruning or trimming it, even by taking off a stick, twig or leaf. If he smoothed it for its own sake it stays prohibited; if not for its own sake it is permitted.",
+   "quote": "If he smoothed it out for its own sake, it is prohibited; but if not for its own sake, it is permitted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the one who trims is a pagan stands only in the translator's brackets.",
+   "checked": "opened"
+  }
+ ],
+ "set-broken-up-each-part-asked-if-it-stands-alone": [
+  {
+   "find": "broken-bit-or-thing-in-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:2",
+   "account": "Fragments of images are permitted. The figure of a hand or a foot is prohibited, because such an object is worshipped.",
+   "quote": "If one found the figure of a hand or the figure of a foot, behold it is prohibited because such an object is worshipped.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-only-while-it-feeds-you": [
+  {
+   "find": "dispose-so-nothing-comes-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Avodah Zarah 3:8",
+   "account": "Vegetables may be sown under an asherah in winter but not in summer, and lettuce in neither. Rabbi Jose forbids vegetables in winter too, because the leaves fall on them and become manure.",
+   "quote": "because the foliage falls upon them and becomes manure for them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Avodah_Zarah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

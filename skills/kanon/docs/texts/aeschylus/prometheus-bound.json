@@ -1,0 +1,1187 @@
+{
+ "watchman": [
+  {
+   "find": "fair-warning-moves-the-blame",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1058-1079",
+   "account": "Hermes tells the chorus to withdraw quickly so that the thunder does not stun them. They refuse. He then tells them to remember his warning, and not to blame fortune or Zeus but themselves, since they go into the net forewarned and not suddenly or secretly.",
+   "quote": "Not so, but blame yourselves. For well forewarned, and not suddenly or secretly shall you be entangled in the inextricable net of calamity by reason of your folly.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "sealed-thunders": [
+  {
+   "find": "secret-that-will-open-the-chains",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Lines 167-177 and 515-525",
+   "account": "Prometheus is chained to a rock and knows which marriage will cost Zeus his throne. He says openly that he knows it and that he will not tell. By keeping the secret he expects to be set free. Threats at the end do not get it out of him.",
+   "take": "If you hold something back as a lever, say that you hold it and what would release it.",
+   "quote": "it is by safeguarding it that I am to escape my dishonorable bonds",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-mender-needs-mending": [
+  {
+   "find": "the-giver-cannot-use-his-gift-on-himself",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 82-87",
+   "account": "Power, leaving, asks whether mortals can lighten the load of the one who gave them gifts. He mocks the name Prometheus, saying that he himself now needs forethought to get out of this work.",
+   "quote": "Falsely the gods call you Prometheus,for you yourself need forethought to free yourself from this handiwork.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-giver-cannot-use-his-gift-on-himself",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 469-475",
+   "account": "Prometheus ends a list of arts by saying he has no cunning means to end his own suffering. The chorus compares him to an unskilled doctor who falls ill, loses heart and cannot find the remedy for his own disease. He answers with more of the list.",
+   "quote": "yet have myself no cunning means to rid me of my present suffering.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-giver-cannot-use-his-gift-on-himself",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 507-514",
+   "account": "The chorus tells him not to help mortals beyond reason while disregarding his own distress. Prometheus answers that he will be freed only after countless pains, because skill is far weaker than Necessity.",
+   "quote": "Skill is weaker by far than Necessity.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "find-the-point-at-issue": [
+  {
+   "find": "admit-the-act-dispute-the-measure",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 259-272",
+   "account": "The chorus asks whether he does not see that he did wrong. Prometheus says he knew it all the while and erred of his own will. He did not think he would be punished like this, wasting on a cliff. He then asks them to stop mourning and come down to hear what is coming.",
+   "quote": "Of my own will, yes, of my own will I erred—I will not deny it.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "quarrel-line-against-line",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 964-1010",
+   "account": "Hermes says that wilfulness brought Prometheus here; Prometheus says he would not trade his lot for servitude. Revel, blame, mad, child: each word comes back turned. Hermes says at last that much speaking will be in vain, and passes from pleading to the list of penalties.",
+   "quote": "I think that by speaking much I will only speak in vain; for you are not soothed nor are you softened by my entreaties.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "offered-unasked-in-his-place": [
+  {
+   "find": "released-only-by-a-willing-substitute",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1020-1031",
+   "account": "Hermes tells Prometheus that after a long time under the rock he will come back to the light, and an eagle will feed on his liver. He is to look for no end until some god takes his woes on himself and goes willingly down to the realm of Death. Hermes says this is truth, not boasting. In this play no such god appears.",
+   "quote": "Look for no term of this your agony until some god shall appear to take upon himself your woes and of his own free will descend into the sunless realm of Death and the dark deeps of Tartarus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "a-threat-they-do-not-fear": [
+  {
+   "find": "only-the-top-is-free",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 966-969",
+   "account": "Hermes has come with the Father's demand. Prometheus says that he would not exchange his hard lot for the servitude of Hermes. Hermes answers with scorn that it is no doubt better to serve this rock than to be the trusted messenger of Zeus.",
+   "quote": "For your servitude, rest assured, I’d not barter my hard lot, not I.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "punished-so-that-others-hear": [
+  {
+   "find": "onlookers-learn-from-the-penalty",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 390-396",
+   "account": "Prometheus warns Oceanus of the day Zeus's heart may be angry with him. Oceanus says that Prometheus's plight is his instructor. Told to keep to that purpose, he goes home.",
+   "quote": "Your plight, Prometheus, is my instructor.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "onlookers-learn-from-the-penalty",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 526-560",
+   "account": "The chorus prays that Zeus never sets his power against their will, and that they never offend in speech. They shudder at Prometheus, who has no fear of Zeus and honours mortals too much, and say they learned this lesson from his ruin. They set today's song beside the one they sang at his wedding.",
+   "quote": "I have learned this lesson from observing the luck, Prometheus, that has brought about your ruin.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "onlookers-learn-from-the-penalty",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 894-906",
+   "account": "Having heard Io's story, the chorus prays never to be a partner of Zeus. Seeing her crushed by wandering makes them shudder. They say they do not see how they could escape if he chose them.",
+   "quote": "For I shudder when I behold the loveless maidenhood of Io, cruelly crushed like this",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "table-of-outward-signs": [
+  {
+   "find": "signs-sorted-so-they-can-be-read",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 454-458",
+   "account": "Mortals had no sign of winter, spring or summer they could depend on, and managed everything without judgment. Prometheus taught them the risings and settings of the stars, which he says are hard to tell apart.",
+   "quote": "or of flowery spring or of fruitful summer, on which they could depend but managed everything without judgment, until I taught them to discern the risings of the stars and their settings,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "signs-sorted-so-they-can-be-read",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 484-499",
+   "account": "Prometheus marked out many ways of reading the future. He told apart the dreams that come true, explained voices and chance meetings, and sorted birds into auspicious and sinister, with their ways of life and feuds. Then come entrails, the colour of the gall, the liver-lobe, and signs from flames.",
+   "quote": "and among dreams I first discerned which are destined to come true; and voices baffling interpretation I explained to them, and signs from chance meetings.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-omens-in-the-ranks": [
+  {
+   "find": "hide-the-end-then-give-the-tool",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 248-256",
+   "account": "The chorus asks whether he went further than saving mortals. Prometheus says he made them stop foreseeing their doom, by setting blind hopes in them; the chorus calls this a great benefit. He adds that he gave them fire, from which they will learn many arts.",
+   "quote": "I caused blind hopes to dwell within their breasts.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "line-for-each-who-had-a-hand": [
+  {
+   "find": "will-and-hand-named-apart",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 618-621",
+   "account": "Io asks Prometheus who has bound him in the ravine. He answers with one line that names Zeus for the will and Hephaestus for the hand. When she asks for what offence, he says that this much is enough.",
+   "quote": "Zeus by his will, Hephaestus by his hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-that-tells-what-happened": [
+  {
+   "find": "crossing-kept-in-the-name-of-the-place",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 729-734",
+   "account": "Prometheus tells Io that she must leave the Cimmerian isthmus and go through the channel of Maeotis. Among mankind there will always be talk of her passing, and the strait will be called Bosporus after her.",
+   "quote": "and ever after among mankind there shall be great mention of your passing, and it shall be called after you the Bosporus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "crossing-kept-in-the-name-of-the-place",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 836-841",
+   "account": "Telling the part of her road already behind her, he says that a gulf of the sea she was driven along will be called Ionian. He calls the name a memorial of her crossing for all mankind.",
+   "quote": "be well assured, shall bear the name Ionian, as a memorial of your crossing for all mankind.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "small-code-of-signals": [
+  {
+   "find": "letters-hold-all-things-in-memory",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 459-461",
+   "account": "In his list of gifts Prometheus says he invented numbers, chief of sciences, for mortals. With them came the combining of letters, by which to hold all things in memory; he calls it the mother of the Muses' arts.",
+   "quote": "I invented for them, and the combining of letters, creative mother of the Muses’ arts, with which to hold all things in memory.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hard-news-with-leave-to-stop": [
+  {
+   "find": "hearer-sets-how-much-bad-news",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 622-630",
+   "account": "Io asks when her wandering will end. Prometheus says it would be better for her not to know; he is not unwilling, but hesitates to crush her spirit. She tells him not to be kinder than she wishes. He gives way because she insists.",
+   "quote": "Do not be more kind to me than I myself desire.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hearer-sets-how-much-bad-news",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 682-699",
+   "account": "Having told her past, Io asks for the toils still ahead and forbids him to soothe her with untrue words. The chorus is horrified, and Prometheus says they lament too soon. They then ask him to go on, because it comforts the sick to know beforehand what pain is coming.",
+   "quote": "for I consider false words to be the foulest sickness.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "hearer-sets-how-much-bad-news",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 740-756",
+   "account": "Prometheus says that what she has heard is not yet even the introduction. Io cries out; he asks what she will do when she learns the rest. She asks why she did not throw herself from the rock. He answers that she would hardly bear his own pains, since he cannot die, and the talk turns to the fall of Zeus before her road is taken up again.",
+   "quote": "What! You are crying and groaning again? What will you do, I wonder, when you have learned the sufferings still in store for you?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "met-at-the-last-gate-with-the-price": [
+  {
+   "find": "penalty-read-out-in-order-before-it-falls",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1007-1035",
+   "account": "Hermes says that first the Father will shatter the cliff and bury Prometheus in the rock. After a long time he will come up again, and an eagle will feed on his liver all day. There is no end until a god takes his place. This is truth and no boasting, Hermes says; he should reflect.",
+   "quote": "Therefore be advised, since this is no counterfeited vaunting but utter truth;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "penalty-read-out-in-order-before-it-falls",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1080-1090",
+   "account": "Hermes has gone. Prometheus says that the threat has now passed from word to deed: the earth rocks, thunder rolls, the winds fight each other. He calls on his mother and the sky to see the wrongs he suffers, and vanishes.",
+   "quote": "Indeed, now it has passed from word to deed—the earth rocks, the echoing thunder-peal from the depths rolls roaring past me;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "feed-them-then-tell-them": [
+  {
+   "find": "soften-in-season-not-at-the-swelling",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 379-388",
+   "account": "Oceanus asks whether Prometheus does not know that words are the physicians of a sick temper. Prometheus grants it on a condition: if one softens the soul in season and does not hasten to reduce its rage by violence. Oceanus asks what harm there is in zeal, and is told lost labour and simplicity.",
+   "quote": "If one softens the soul in season, and does not hasten to reduce its swelling rage by violence.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rival-reads-our-gathering": [
+  {
+   "find": "the-noise-of-the-work-brings-witnesses",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 128-135",
+   "account": "The daughters of Oceanus tell Prometheus not to fear: they come as friends. The clang of iron reached the depths of their caves and drove their modesty away. They won their father's consent as best they might, and hurried so much that they came without sandals.",
+   "quote": "for the reverberation of the clang of iron pierced the depths of our caves and drove my grave modesty away in fright;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-to-hand-over-your-own-people": [
+  {
+   "find": "one-given-up-under-threat-to-all",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 663-673",
+   "account": "The oracle orders Inachus to thrust Io out to roam to the ends of the earth; if he will not, a thunderbolt from Zeus will destroy his race. He bars her from his house. Io says that it was against his will and hers, forced by the constraint of Zeus. At once her form and mind are distorted.",
+   "quote": "he drove me away and barred me from his house, against his will and mine; but the constraint of Zeus forced him to act by necessity.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "valid-claim-with-no-one-to-take-it-to": [
+  {
+   "find": "one-hand-holds-law-and-judgement",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 186-195",
+   "account": "The chorus says that Zeus cannot be moved by entreaty. Prometheus grants that he is harsh and keeps justice in his own hands. He still says that Zeus will soften, once he has been crushed in the way Prometheus knows, and will then come to him in friendship.",
+   "quote": "keeps justice in his own hands; but nevertheless one day his judgement will soften, when he has been crushed in the way that I know.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-hand-holds-law-and-judgement",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 322-329",
+   "account": "Oceanus uses the same fact as a reason to give way. Since a harsh monarch rules and is accountable to no one, Prometheus should keep quiet and not add to his troubles.",
+   "quote": "and do not add insult to injury, seeing that a harsh monarch now rules who is accountable to no one.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-hand-holds-law-and-judgement",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 399-406",
+   "account": "Once Oceanus has gone the chorus mourns for Prometheus. They say that Zeus holds his power by laws he appointed himself and is overbearing to the older gods.",
+   "quote": "For Zeus, holding this unenviable power by self-appointed laws,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "names-the-source-before-the-answer": [
+  {
+   "find": "the-forecaster-names-his-source",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 209-218",
+   "account": "Prometheus tells the chorus how he knew the way the war of the gods would be won. His mother Themis, or Earth, had often foretold to him that guile and not strength would prevail. He passed this on to the Titans, who paid no attention, and he and his mother went over to Zeus.",
+   "quote": "Often my mother Themis, or Earth (though one form, she had many names), had foretold to me the way in which the future was fated to come to pass.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-forecaster-names-his-source",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 871-876",
+   "account": "Having foretold to Io that a man of her line, renowned with the bow, will free him, Prometheus says that this is the oracle his mother, the Titan Themis, recounted to him. The manner and the means he leaves out: they would need long telling and be of no use to her.",
+   "quote": "Such is the oracle recounted to me by my mother, Titan Themis, born long ago.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "then-now-and-what-i-did-between": [
+  {
+   "find": "each-gift-told-against-its-lack",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 442-506",
+   "account": "Prometheus tells the chorus how mortals had eyes and saw to no avail, lived in caves and had no sign of the seasons. He lists what he gave: the stars, numbers, letters, yoked beasts, ships, and, after the chorus breaks in, medicine, the reading of signs and metals. Some gifts, such as numbers and ships, stand without a lack beside them. He ends with the sum of the matter: every art comes from Prometheus.",
+   "quote": "Hear the sum of the whole matter in the compass of one brief word—every art possessed by man comes from Prometheus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-the-striker-can-heal": [
+  {
+   "find": "the-one-behind-the-harm-lifts-it",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 735-741, 846-852",
+   "account": "Prometheus tells the chorus that Zeus, wanting union with this mortal girl, has imposed these wanderings on her. Elsewhere in the play the hate of Hera is named as what drives her. Later he foretells the end to her: at Canobus, at the mouth of the Nile, Zeus will restore her to her senses by the mere touch of his hand, and she will bear Epaphus. In the play this is only foretold; Io leaves in frenzy.",
+   "quote": "There at last Zeus restores you to your senses by the mere stroke and touch of his unterrifying hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-the-one-who-entrusted-it-may-judge": [
+  {
+   "find": "absent-appraiser-sets-the-standard",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 52-77",
+   "account": "Power tells Hephaestus to hurry so that the Father does not see him loitering. When Hephaestus has ringed the legs and calls the work done, Power orders full force on the fetters, because the appraiser of their work is severe. The appraiser never comes on; Hephaestus finishes and goes.",
+   "quote": "Now hammer the piercing fetters with your full force; for the appraiser of our work is severe.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "scholar": "That the severe appraiser is Zeus is a reader's inference: the line does not name him.",
+   "checked": "opened"
+  }
+ ],
+ "the-tool-is-cleared-and-the-hand-charged": [
+  {
+   "find": "will-and-hand-named-apart",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 45-51",
+   "account": "Hephaestus says he hates his handicraft. Power answers that the craft is in no way to blame for these troubles. Hephaestus still wishes it had fallen to another, and Power says that no one is free except Zeus.",
+   "quote": "Why hate it? Since in truth your craft is in no way to blame for these present troubles.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "failures-told-before-he-is-bound": [
+  {
+   "find": "earlier-cases-told-as-warning",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 343-378",
+   "account": "Prometheus tells Oceanus to keep quiet and clear of harm, since he would not wish affliction on others. He is already distressed, he says, for his brother Atlas, who bears the pillar of heaven and earth. Then he tells of Typhon, who withstood all the gods, was burnt by the bolt and lies under Aetna, from which fire will one day burst. He tells Oceanus that he needs no teacher and should save himself. Oceanus argues on, then goes home.",
+   "quote": "And now, a helpless and a sprawling bulk, he lies hard by the narrows of the sea, pressed down beneath the roots of Aetna;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "scholar": "That the two cases are told to warn Oceanus off is a reader's inference from where they stand; Prometheus gives his pity for them as the reason.",
+   "checked": "opened"
+  }
+ ],
+ "warner-pushed-over-to-the-other-side": [
+  {
+   "find": "counsellor-refused-goes-over",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 199-223",
+   "account": "Prometheus says his mother had foretold that guile, not force, would win the war of the gods. He argued this to the Titans, who trusted in their strength and paid no attention. He then joined Zeus with his mother, as a welcome volunteer, and by his counsel Cronus and his allies now lie in Tartarus.",
+   "quote": "And though I argued all this to them, they did not pay any attention to my words.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-which-motives-were-not-his": [
+  {
+   "find": "silent-until-the-enforcers-leave",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 436-440",
+   "account": "After the chorus has mourned for him, Prometheus explains a silence of his own. He says it comes neither from pride nor from wilfulness: painful thoughts eat at him. He then goes on to tell what he did for mankind.",
+   "quote": "No, do not think it is from pride or even from wilfulness that I am silent.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-one-is-ended-without-being-told-why": [
+  {
+   "find": "sentence-spoken-before-it-is-done",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1-35",
+   "account": "Power names the charge to Hephaestus: Prometheus stole fire and gave it to mortals, and must pay so that he learns to bear the rule of Zeus. Hephaestus then tells Prometheus himself what he will suffer: no human voice, scorching sun, frost, no sleep. He repeats the reason, that Prometheus gave mortals honours beyond their due, and adds his own view, that everyone whose power is new is harsh. Prometheus says nothing.",
+   "quote": "Such is his offence; for this he is bound to make requital to the gods,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "every-other-loyalty-cleared-away": [
+  {
+   "find": "one-hand-holds-law-and-judgement",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 148-151",
+   "account": "The chorus tells Prometheus that there are new rulers in heaven. Zeus, they say, governs by lawless customs and brings to nothing what was mighty before.",
+   "quote": "lawless customs; that which was mighty before he now brings to nothing.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "predecessors-good-word": [
+  {
+   "find": "count-the-rulers-who-fell-before",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 907-914",
+   "account": "Prometheus says that when Zeus is thrown from his throne, the curse his father Cronus spoke as he fell will be fulfilled to the uttermost. No other god but Prometheus can show him the way out.",
+   "quote": "hurl him into oblivion from his sovereignty and throne; and then immediately the curse his father Cronus invoked as he fell from his ancient throne, shall be fulfilled to the uttermost.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ordinary-bump-breaks-only-the-weak-one": [
+  {
+   "find": "bind-yourself-to-an-equal",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 887-906",
+   "account": "When Io has run off, the chorus praises the sage who first said to marry within one's own class. Marriage on equal terms holds no dread for them. The love of a mightier god would be a war that cannot be fought, and they see no way to escape the designs of Zeus.",
+   "quote": "When marriage is on equal terms, in my opinion it is no cause for dread; so never may the love of the mightier gods cast on me its irresistible glance.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "watch-fitted-to-who-is-watched": [
+  {
+   "find": "bind-limb-by-limb-and-strike-again",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 52-76",
+   "account": "Power orders the wrists riveted, then says to strike harder and leave nothing loose, because the captive is clever at finding a way out. Hephaestus reports one arm fixed; Power orders the other, then the wedge through the chest, the girths, the legs. After Hephaestus says the work is done, Power still orders the fetters hammered with full force.",
+   "quote": "Strike harder, clamp him tight, leave nothing loose; for he is wondrously clever at finding a way even out of desperate straits.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "route-told-stage-by-stage": [
+  {
+   "find": "a-route-by-landmark-and-hazard",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 705-741",
+   "account": "Prometheus tells Io to turn toward the sunrise, skirt the Scythian nomads along the shore, beware of the Chalybes, and not cross the river Hybristes before the Caucasus. The Amazons will gladly guide her. Then come the isthmus, the channel, and Asia. He says that this is not yet even the introduction.",
+   "quote": "Do not cross this, for it is hard to cross, until you come to Caucasus itself,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "a-route-by-landmark-and-hazard",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 786-818",
+   "account": "Prometheus goes on with the road: keep clear of the Gorgons, whom no mortal may look on and live, of the gryphons and of the Arimaspians. She is to follow the river Aethiop to the cataract, and from there the Nile will lead her to the land where she and her children will found a colony. If anything is confusing she may ask again; he has more leisure than he wants.",
+   "quote": "O Io, and for your children to found your far-off colony. If anything of this is confusing to you and hard to understand, may you question me yet again, and gain a clear account;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-stays-put-and-callers-draw-it-out": [
+  {
+   "find": "fixed-centre-callers-in-turn",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 114-135",
+   "account": "Chained and unable to see who comes, Prometheus asks whether someone has come to stare and with what motive. It is the chorus, who say they come as friends with their father's consent. They stay to the end of the play.",
+   "quote": "Has someone come to this crag at the edge of the world to stare at my sufferings—or with what motive?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "fixed-centre-callers-in-turn",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 286-396",
+   "account": "Oceanus arrives on a winged beast, offers help and advice, and goes home. Prometheus greets him by asking whether he too has come to stare. What this visit brings out is the danger to anyone who pleads for him.",
+   "quote": "So then you too have come to stare upon my sufferings?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "fixed-centre-callers-in-turn",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 561-886",
+   "account": "Io is not seeking him: she wanders in, driven by the gadfly, and asks what land this is and who is bound there. He answers openly, since it is right to speak so to friends. What this visit brings out is her past, her road ahead, and that someone of her line will free him. Then the frenzy takes her again and she runs off.",
+   "quote": "What land is this? What people? By what name am I to call the one I see exposed to the tempest in bonds of rock?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "fixed-centre-callers-in-turn",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 941-1079",
+   "account": "Hermes comes last, sent by the Father to learn which marriage will bring him down. Prometheus refuses. Hermes foretells the punishment, warns the chorus to withdraw, is refused by them too, and leaves. After him no one else comes; the storm does.",
+   "quote": "But wait, for over there I see his messenger, the servant of our new lord and master.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-short-question-until-the-answer-is-plain": [
+  {
+   "find": "ask-again-until-the-order-is-plain",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 655-672",
+   "account": "Io tells her father of the dreams that come night after night. He sends many messengers to Pytho and Dodona to learn what would please the gods, and they bring back riddles. At last comes a clear command to drive her out, or a thunderbolt will destroy his whole race. He obeys, against his will and hers.",
+   "quote": "what deed or word of his would find favor with the gods. But they returned with report of oracles, riddling, obscure, and darkly worded.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-one-it-happened-to-tells-the-past": [
+  {
+   "find": "past-from-the-one-who-lived-it",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 631-644",
+   "account": "Prometheus is about to tell Io's future when the chorus stops him. They want her to tell with her own lips what befell her, and then to be instructed by him about the toils to come. Prometheus leaves it to her, and says it is worth weeping where the listener will weep too. Io is ashamed but agrees.",
+   "quote": "Let us first inquire the story of her affliction and let her with her own lips relate the events that brought horrid calamity upon her. Then let her be instructed by you as to the toils still to come.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "past-from-the-one-who-lived-it",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 700-704",
+   "account": "Io has finished. Prometheus marks the change of teller: the first request, her story from her own lips, has been met. Now he will tell what she is still fated to endure.",
+   "quote": "You gained your former request easily from me; for you first desired the story of her ordeal from her own lips.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "second-in-line-reminds-of-the-promise": [
+  {
+   "find": "the-second-in-line-calls-in-the-promise",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 782-786, 819-822, 844-876",
+   "account": "Prometheus agrees to tell Io her road and the chorus who will free him. When the road has been told, the chorus says that if anything is left for Io he should speak, and if not, he should grant the favour they asked, which he probably still remembers. He adds the proof for Io and then tells the rest to them both.",
+   "quote": "But if you have told all, grant us in turn the favor we request—you probably have it still in memory.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "skill-unwilling-overseer-supplies-the-will": [
+  {
+   "find": "unwilling-craftsman-under-an-overseer",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 12-81",
+   "account": "Hephaestus says he lacks the nerve to bind a kindred god, yet fears to disregard the Father. Power answers each groan with the next order: wrists, arms, chest, sides, legs. Hephaestus asks to be spared the needless ordering, and Power says he will hound him on. The binding is finished, and Hephaestus is the first to leave.",
+   "quote": "Indeed, I’ll order you, yes and more—I’ll hound you on.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "pleader-may-become-the-next-case": [
+  {
+   "find": "go-between-refused-and-sent-home",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 325-396",
+   "account": "Oceanus says he is confident Zeus will grant him Prometheus's release. Prometheus thanks him, calls it lost labour, and tells him not to earn enmity by lamenting for him. After an exchange of single lines Oceanus says that the plight before him is his instructor, and goes home; the urging, he says, meets his own eagerness.",
+   "quote": "Beware that you do not do yourself harm by the mission you take.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-eye-shared-by-three": [
+  {
+   "find": "one-eye-among-three",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 792-797",
+   "account": "On the road he describes to Io, Prometheus names the daughters of Phorcys, three ancient maids shaped like swans. They have one eye among them and a single tooth. Neither sun nor moon looks on them. He does not say how the eye is used.",
+   "quote": "three in number, shaped like swans, possessing one eye amongst them and a single tooth;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shows-he-has-it-and-keeps-the-key-part": [
+  {
+   "find": "the-secret-that-is-worth-its-silence",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 168-195",
+   "account": "Prometheus tells the chorus that Zeus will one day need him to reveal the design that will strip him of his sceptre. Neither charm nor threat will get it; the price is release and compensation. He expects that in the end Zeus will come to him in friendship.",
+   "quote": "and I will never, cowering before his dire threats, divulge this secret, until he releases me from my cruel bonds and provides compensation for this outrage.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-secret-that-is-worth-its-silence",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 511-525",
+   "account": "The chorus asks what is fated for Zeus. Prometheus says that even Zeus cannot escape what is foretold, but refuses the rest: it is not the time. He gives the reason, that keeping it is his way out of his bonds.",
+   "quote": "No matter what, this must be kept concealed;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-secret-that-is-worth-its-silence",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 761-770",
+   "account": "Io asks step by step. Prometheus tells her that Zeus will fall by a marriage, and that the bride will bear a son mightier than his father. When she asks with whom, he says he may not speak of it. Zeus has no way out, he says, except through him, if he is freed.",
+   "quote": "Why ask with whom? I may not speak of this.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-secret-that-is-worth-its-silence",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 944-1006",
+   "account": "Hermes demands to know which marriage he boasts of. Prometheus says he will learn nothing, and that no torment or device will move him until the fetters are loosed. The demand is not met on either side: he is not freed and does not tell, and the play ends with him swallowed by the storm.",
+   "quote": "For nothing of this shall bend my will even to tell at whose hands he is fated to be hurled from his sovereignty.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "helper-who-raised-him-is-hit-first": [
+  {
+   "find": "kingmaker-punished-by-the-king",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 224-228",
+   "account": "Prometheus says he helped the tyrant of the gods and got foul payment for it. He explains it as a disease of tyranny to have no faith in friends. He then turns to the charge itself, which is what he did for mortals.",
+   "quote": "and with this foul payment he has responded; for it is a disease that is somehow inherent in tyranny to have no faith in friends.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "kingmaker-punished-by-the-king",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 304-308",
+   "account": "Prometheus shows himself to Oceanus as a spectacle. He calls himself the friend of Zeus who helped him set up his power and is now bent by him.",
+   "quote": "Look upon me here—a spectacle, the friend of Zeus, who helped him to establish his sovereign power, by what anguish I am bent by him!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "kingmaker-punished-by-the-king",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 436-441",
+   "account": "Prometheus tells the chorus that painful thoughts eat at him when he sees himself so maltreated. Who but he, he asks, assigned the new gods their privileges? He does not go on with it, since they know the story already. Earlier, at 230, he says that Zeus assigned them.",
+   "quote": "And yet who else but I definitely assigned",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ask-what-he-cannot-change": [
+  {
+   "find": "above-the-ruler-a-rule",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 511-521",
+   "account": "Prometheus says that skill is weaker than Necessity. The chorus asks who steers Necessity: the three Fates and the Furies. Has Zeus less power than they? Yes, since even he cannot escape what is foretold. When they ask what is foretold for him, Prometheus stops.",
+   "quote": "Yes, in that even he cannot escape what is foretold.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "own-plan-makes-his-downfall": [
+  {
+   "find": "ruler-prepares-his-own-fall",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 757-770",
+   "account": "Io asks who will take the sceptre from Zeus. Prometheus says he will do it himself, by his own empty-headed purposes: a marriage from which a son mightier than his father is born. The one way out is Prometheus, if released.",
+   "quote": "By himself and his own empty-headed purposes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ruler-prepares-his-own-fall",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 907-931",
+   "account": "Prometheus foretells to the chorus that Zeus plans a marriage that will hurl him from his throne, and that his thunderbolt will not protect him. Despite himself Zeus is preparing an opponent with a flame mightier than lightning. The chorus says that this is only his desire uttered as a curse; he says that it is both what will be and what he desires.",
+   "quote": "Such an adversary is he now preparing despite himself, a prodigy irresistible, even one who shall discover a flame mightier than the lightning",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "count-those-who-held-it-before": [
+  {
+   "find": "count-the-rulers-who-fell-before",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 953-963",
+   "account": "Hermes has demanded an answer in the name of Zeus. Prometheus says that he is young and thinks he lives beyond the reach of grief. He himself has seen two sovereigns cast out from those heights and will live to see the third. He sends Hermes back with nothing.",
+   "quote": "Have I not seen two sovereigns cast out from these heights? A third, the present lord, I shall live to see cast out in ruin most shameful and most swift.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "last-step-cannot-be-taken": [
+  {
+   "find": "no-hold-on-one-who-cannot-die",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 930-940",
+   "account": "The chorus asks why he is not afraid to say such things. Prometheus asks why he should fear when he is fated not to die. They warn that Zeus might give him a worse ordeal; he says he is ready for anything.",
+   "quote": "Why should I fear since I am fated not to die?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "no-hold-on-one-who-cannot-die",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1040-1053",
+   "account": "Hermes has listed what will be done to him. Prometheus says it is no news and invites the lightning, the earthquake and the flood. He sets one limit: Zeus will never bring him to death. The storm then comes.",
+   "quote": "of the stars in heaven; and let him lift me on high and hurl me down to black Tartarus with the swirling floods of stern Necessity: do what he will, me he shall never bring to death.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "new-power-is-strict-at-first": [
+  {
+   "find": "new-power-is-the-harsh-one",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 28-35",
+   "account": "Hephaestus tells Prometheus what he will suffer for helping mortals. He says that the heart of Zeus is hard, and gives a general rule with it: everyone whose power is new is harsh. Then Power tells him to stop delaying.",
+   "quote": "and everyone is harsh whose power is new.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "new-power-is-the-harsh-one",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 145-151",
+   "account": "The chorus weeps at the sight of the bonds. The reason they give is that there are new rulers in heaven: Zeus governs with lawless customs and brings to nothing what was mighty before.",
+   "quote": "For there are new rulers in heaven, and Zeus governs with lawless customs",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "new-power-is-the-harsh-one",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 309-329",
+   "account": "Oceanus advises Prometheus to know himself and take on new ways, because the ruler among the gods is new too. Harsh words may reach Zeus and make the present pains seem like play. Prometheus does not take the advice.",
+   "quote": "Learn to know yourself and adapt yourself to new ways; for new also is the ruler among the gods.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "tied-to-the-one-he-must-hurt": [
+  {
+   "find": "kinship-weighed-against-the-order",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 14-19, 36-44",
+   "account": "Hephaestus lacks the nerve to bind a kindred god, but says that it is perilous to disregard the Father. Power asks why he pities one the gods hate; he answers that kinship is a strangely potent tie, and companionship too. Power agrees, and asks whether he does not fear disobedience more. Hephaestus calls him pitiless, and binds Prometheus.",
+   "quote": "A strangely potent tie is kinship, and companionship as well.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-messengers-ever-come": [
+  {
+   "find": "the-ruler-is-met-only-through-servants",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1-20",
+   "account": "Power tells Hephaestus that he has the charge to carry out the mandates laid on him by the Father. Hephaestus says that for Power and Force the behest of Zeus is now fulfilled, and that he himself is constrained. Zeus is spoken of and does not come.",
+   "quote": "And now, Hephaestus, yours is the charge to observe the mandates laid upon you by the Father—to clamp this miscreant",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-ruler-is-met-only-through-servants",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 941-952, 1030-1035",
+   "account": "Prometheus sees the messenger of the new lord coming. Hermes says that the Father commands him to tell which marriage he boasts of. Refused, he recites the punishment and vouches for it: the mouth of Zeus does not utter falsehood. Zeus himself is never seen; the storm he sends comes after the messenger has gone.",
+   "quote": "Therefore be advised, since this is no counterfeited vaunting but utter truth; for the mouth of Zeus does not know how to utter falsehood, but will bring to pass every word.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "display-turns-on-the-punisher": [
+  {
+   "find": "penalty-on-show-shames-both-sides",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 152-167",
+   "account": "Prometheus wishes that Zeus had thrown him below Hades in bonds, so that no god or other could gloat over him. As it is, he says, he suffers to delight his enemies. The chorus asks which god is so hard as to exult in this, and says that all feel with him except Zeus.",
+   "quote": "But, now, a miserable plaything of the winds, I suffer pains to delight my enemies.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "penalty-on-show-shames-both-sides",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 237-248",
+   "account": "Prometheus ends his account of the charge: he pitied mortals and is thought unworthy of pity himself. He calls himself a spectacle that shames the glory of Zeus. The chorus says that only one made of iron and stone would feel nothing, and he answers that to friends he is indeed a spectacle of pity.",
+   "quote": "but am in this way mercilessly disciplined, a spectacle that shames the glory of Zeus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "pressed-again-and-again-in-private": [
+  {
+   "find": "the-same-request-pressed-every-night",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 645-662",
+   "account": "Io says that visions came to her room at night with seductive words: Zeus desires her, and she should go out to the meadow of Lerna. This went on night after night, to her distress. At last she found the courage to tell her father, who sent to the oracles to learn what to do. The clear answer that came in the end was to drive her from home, and he did so against his will and hers.",
+   "quote": "By such dreams was I, to my distress, beset night after night, until at last I gained courage to tell my father of the dreams that haunted me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-one-points-to-the-one-above": [
+  {
+   "find": "only-the-top-is-free",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 45-51",
+   "account": "Hephaestus hates his handicraft for what it has to do here. Power says that the craft is not to blame and that every job is troublesome except to command the gods: no one is free except Zeus. Hephaestus says he knows it by this task, and goes on with the work.",
+   "quote": "no one is free except Zeus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-what-answer-he-needs-and-comes-once": [
+  {
+   "find": "answer-point-by-point-no-second-trip",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 944-963",
+   "account": "Hermes tells Prometheus that the Father commands him to say which marriage will hurl him from power. It is to be told without riddles and exactly as it stands, and must not cost Hermes a double journey. Prometheus tells him to scurry back the way he came, for he will learn nothing.",
+   "quote": "but point by point, as the case exactly stands; and do not impose upon me a double journey, Prometheus—you see Zeus is not appeased by dealings such as yours.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "speaks-once-the-enforcers-have-gone": [
+  {
+   "find": "silent-until-the-enforcers-leave",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 76-113",
+   "account": "Prometheus speaks no word while he is riveted and mocked. When Power and Force have gone he calls on sky, winds, rivers, earth and sun to see what he suffers. He then states the offence himself: he stole fire for mortals and pays for it.",
+   "quote": "See what I, a god, endure from the gods.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "forecaster-first-tells-your-own-past": [
+  {
+   "find": "prove-the-forecast-by-the-hearers-own-past",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 589-608",
+   "account": "Prometheus, a stranger to Io, calls her daughter of Inachus and says that Hera's hate drives her. He does not offer this as proof. She takes it as knowledge: she asks who he is, that he names her father and her plague correctly, and in the same speech asks what she is still to suffer and whether there is a cure. He says he will tell her plainly.",
+   "quote": "unhappy wretch, that you thus correctly address the miserable maiden, and have named the heaven-sent plague that wastes and stings me with its maddening goad.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "prove-the-forecast-by-the-hearers-own-past",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 823-846",
+   "account": "When Io has heard all her travels, Prometheus says she should know that it was no vain tale. As proof he tells what she went through before she came: Dodona, where the talking oaks hailed her as bride-to-be of Zeus, and the run along the gulf. He calls these tokens that his mind sees more than is manifest, and then goes back to the future.",
+   "quote": "I will describe the toils she has endured before she came here, giving this as a sure proof of my account.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "fault-only-its-subject-can-find": [
+  {
+   "find": "only-the-bound-one-may-fault-the-binding",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 60-63",
+   "account": "Hephaestus reports that one arm is fixed for good. Power orders the other riveted too, so that the captive learns he is a fool beside Zeus. Hephaestus answers that no one except the captive could justly blame his work, and Power moves straight on to the wedge.",
+   "quote": "None but he could justly blame my work.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "offered-one-of-two-both-hearers-want-one": [
+  {
+   "find": "two-tales-two-hearers",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 777-787",
+   "account": "Io tells Prometheus not to offer a favour and withdraw it. He offers her one of two tales: her further sufferings, or who will free him. The chorus asks him to give Io the first and themselves the second. He says he will not refuse to tell all, and he takes them in that order.",
+   "quote": "Consent to bestow on her one of these favors, and on me the other; do not deny me the tale.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rescue-comes-from-the-one-who-held-back": [
+  {
+   "find": "the-one-who-does-not-strike-carries-the-line",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 855-873",
+   "account": "Prometheus foretells that fifty maidens of Io's line will flee marriage with their cousins and kill their husbands in the night. One will be charmed by desire and will not kill; she chooses to be called coward rather than murderess. From her will come a royal line in Argos, and from it the archer who will free him.",
+   "quote": "However, love’s desire shall charm one of the maidens not to slay her mate; rather, her resolve will lose its edge; for she will make her choice between two evil names to be called coward rather than murderess.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "disagrees-and-does-not-desert": [
+  {
+   "find": "agree-with-the-critic-and-still-stay",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 1036-1070",
+   "account": "The chorus tells Prometheus that Hermes is right to ask him to drop his stubbornness. When Hermes then tells them to leave him, they call it baseness. They will suffer any fate with him, for they have learned to detest traitors. At the end they vanish with him.",
+   "quote": "How do you charge me to practise baseness? With him I am content to suffer any fate; for I have learned to detest traitors, and there is no pest",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-pursuer-gone-and-still-driven": [
+  {
+   "find": "watcher-dead-pursuit-goes-on",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 566-573",
+   "account": "Io comes in crying that the gadfly, phantom of Argus, is stinging her again. She sees the many-eyed herdsman following. Not even dead does the earth hide him: he comes from the shades and drives her hungry along the shore.",
+   "quote": "not even in death does the earth conceal him, but passing from the shades he hounds me, the forlorn one, and drives me famished along the sands of the seashore.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "watcher-dead-pursuit-goes-on",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 677-682",
+   "account": "Telling the chorus her story, Io says that Argus followed her steps with his many eyes until a sudden death took him. She does not say who killed him. She is still tormented by the gadfly and driven from land to land.",
+   "quote": "A sudden death robbed him of life unexpectedly; while I, still tormented by the gadfly, am driven on from land to land before the heaven-sent plague.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-names-another-event-that-would-end-it": [
+  {
+   "find": "sentence-with-a-condition-instead-of-a-date",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 20-27",
+   "account": "As he begins, Hephaestus tells Prometheus that his burden will wear him out for ever. The reason he gives is that the one who will free him is not yet born.",
+   "quote": "Evermore the burden of your present ill shall wear you out; for your deliverer is not yet born.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sentence-with-a-condition-instead-of-a-date",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 257-262",
+   "account": "The chorus asks whether no end is assigned to the ordeal. Prometheus says none, except when it seems good to Zeus. The chorus asks how it ever will, says he has done wrong, and drops the subject because it pains them both.",
+   "quote": "No, none except when it seems good to him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sentence-with-a-condition-instead-of-a-date",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 752-756",
+   "account": "Io has wished to die. Prometheus tells her she would hardly bear his lot, since death is not allotted to him. His own pains, he says, have no limit set until Zeus is thrown from power.",
+   "quote": "But now no limit to my tribulations has been appointed until Zeus is hurled from his sovereignty.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shares-dealt-and-one-group-has-no-seat": [
+  {
+   "find": "shares-handed-out-and-one-group-left-out",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 228-241",
+   "account": "Prometheus says that as soon as Zeus sat on the throne he gave the gods their several privileges. Of mortals he took no notice; he meant to end them and make a new race. None dared oppose this but Prometheus. He says that this is why he is tortured.",
+   "quote": "Against this purpose none dared make stand except me— I only had the courage; I saved mortals so that they did not descend, blasted utterly, to the house of Hades.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "advice-is-easy-for-one-who-is-not-in-it": [
+  {
+   "find": "advice-is-easy-from-dry-ground",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 259-265",
+   "account": "The chorus has said he did wrong and should seek release. Prometheus answers that it is easy for one whose foot is free from harm to advise one in misery. He then admits the act anyway.",
+   "quote": "It is easy for him who keeps his foot free from harm to counsel and admonish him who is in misery.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "advice-is-easy-from-dry-ground",
+   "work": "Prometheus Bound",
+   "author": "Aeschylus (ascribed)",
+   "date": "5th century BC",
+   "place": "Prometheus Bound 335-341",
+   "account": "Prometheus has just told Oceanus not to harm himself by going to Zeus. Oceanus replies that he is far better at admonishing others than himself, and that he judges this by fact, not hearsay. He still wants to go, and is talked out of it later.",
+   "quote": "In truth, you are far better able to admonish others than yourself. It is by fact, not by hearsay, that I judge.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

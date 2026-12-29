@@ -19,6 +19,8 @@ declare module 'claude-code' {
       shift: Shift | null;
       /** the pane's rows pressed away from their default (the newest recall open, the rest shut), by key */
       toggled: string[];
+      /** whether the session was held over a nociceptor that has not answered since */
+      unheard: boolean;
     };
   }
 }

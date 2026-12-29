@@ -1670,6 +1670,17 @@
    "checked": "opened"
   }
  ],
+ "where-the-tree-falls-there-it-stays": [
+  {
+   "find": "once-sent-it-cannot-be-called-back",
+   "work": "2 Esdras",
+   "place": "2 Esdras 16:3-16",
+   "account": "The warning says that a sword, a fire and calamities have been sent, and asks who can turn them back. Can one drive off a hungry lion, quench a fire in stubble, turn back an arrow from a strong archer? The Lord sends the calamities, and they will not return until they come upon the earth; the fire will not go out until it consumes the earth's foundations.",
+   "quote": "Behold, the calamities are sent out, and will not return again until they come upon the earth.",
+   "source": "https://ebible.org/eng-web/2ES16.htm",
+   "checked": "opened"
+  }
+ ],
  "no-new-proof-to-order": [
   {
    "find": "trust-without-the-signs",
@@ -1937,17 +1948,6 @@
    "simile": true
   }
  ],
- "message-goes-on-when-the-carrier-is-stopped": [
-  {
-   "find": "content-outlives-its-container",
-   "work": "2 Esdras",
-   "place": "2 Esdras 9:29-37",
-   "account": "Ezra prays that God sowed his law in the fathers, who did not keep it and perished, while the law did not perish because it was God's. He sets this against custom: seed, ship, food or drink come to an end and the ground, sea or vessel remains. With us it does not happen that way, he says: we who received the law perish by sin, and the law remains in its honor.",
-   "quote": "these come to an end, but the receptacles remain. Yet with us, it doesn’t happen that way.",
-   "source": "https://ebible.org/eng-web/2ES09.htm",
-   "checked": "opened"
-  }
- ],
  "cover-lasts-as-long-as-the-task": [
   {
    "find": "gift-that-lasts-as-long-as-the-task",
@@ -1966,6 +1966,17 @@
    "account": "Ezra drinks the cup, his heart utters understanding and his spirit retains its memory. His mouth is opened and shut no more, and for forty days he speaks by day and does not hold his tongue by night, until ninety-four books are written.",
    "quote": "My mouth was opened, and shut no more.",
    "source": "https://ebible.org/eng-web/2ES14.htm",
+   "checked": "opened"
+  }
+ ],
+ "one-line-the-next-can-start-from": [
+  {
+   "find": "content-outlives-its-container",
+   "work": "2 Esdras",
+   "place": "2 Esdras 9:29-37",
+   "account": "Ezra prays that God sowed his law in the fathers, who did not keep it and perished, while the law did not perish because it was God's. He sets this against custom: seed, ship, food or drink come to an end and the ground, sea or vessel remains. With us it does not happen that way, he says: we who received the law perish by sin, and the law remains in its honor.",
+   "quote": "these come to an end, but the receptacles remain. Yet with us, it doesn’t happen that way.",
+   "source": "https://ebible.org/eng-web/2ES09.htm",
    "checked": "opened"
   }
  ],
@@ -3009,17 +3020,6 @@
    "account": "In forty days ninety-four books are written. The Most High tells Ezra to publish the first ones openly for the worthy and unworthy to read, and to keep the last seventy for the wise, because in them is the spring of understanding. Ezra says he did so.",
    "quote": "publish openly, and let the worthy and unworthy read them; but keep the last seventy, that you may deliver them to those who are wise among your people",
    "source": "https://ebible.org/eng-web/2ES14.htm",
-   "checked": "opened"
-  }
- ],
- "no-recall-once-it-is-sent": [
-  {
-   "find": "once-sent-it-cannot-be-called-back",
-   "work": "2 Esdras",
-   "place": "2 Esdras 16:3-16",
-   "account": "The warning says that a sword, a fire and calamities have been sent, and asks who can turn them back. Can one drive off a hungry lion, quench a fire in stubble, turn back an arrow from a strong archer? The Lord sends the calamities, and they will not return until they come upon the earth; the fire will not go out until it consumes the earth's foundations.",
-   "quote": "Behold, the calamities are sent out, and will not return again until they come upon the earth.",
-   "source": "https://ebible.org/eng-web/2ES16.htm",
    "checked": "opened"
   }
  ],

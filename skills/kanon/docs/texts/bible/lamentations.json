@@ -364,29 +364,6 @@
    "checked": "opened"
   }
  ],
- "report-not-rounded-off-with-hope": [
-  {
-   "find": "hope-in-the-middle-not-the-end",
-   "work": "Lamentations",
-   "date": "6th century BC",
-   "place": "Lamentations 3:21-66",
-   "account": "From verse 21 the man speaks of hope, waiting and mercy. By verse 42 the voice says that Yahweh has not pardoned. Tears run, enemies hunt, and he says that he is cut off. From verse 55 he tells that he called and was heard, and the poem ends asking that the enemies be paid back.",
-   "quote": "My eye runs down with streams of water, for the destruction of the daughter of my people.",
-   "source": "https://ebible.org/eng-web/LAM03.htm",
-   "scholar": "That the middle place is meant as the centre of the book is a reader's inference.",
-   "checked": "opened"
-  },
-  {
-   "find": "hope-in-the-middle-not-the-end",
-   "work": "Lamentations",
-   "date": "6th century BC",
-   "place": "Lamentations 5:21-22",
-   "account": "The people ask to be turned back and their days renewed. The next and last verse of the book says that they are utterly rejected.",
-   "quote": "Renew our days as of old.",
-   "source": "https://ebible.org/eng-web/LAM05.htm",
-   "checked": "opened"
-  }
- ],
  "appeal-to-the-one-he-accuses": [
   {
    "find": "appeal-to-the-one-who-shut-the-door",
@@ -442,6 +419,27 @@
    "account": "Jerusalem asks Yahweh to look at her distress and to deal with her enemies as with her. The poem ends on her many sighs and her faint heart. He does not reply.",
    "quote": "For my sighs are many, and my heart is faint.",
    "source": "https://ebible.org/eng-web/LAM01.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "hope-in-the-middle-not-the-end",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 3:21-66",
+   "account": "From verse 21 the man speaks of hope, waiting and mercy. By verse 42 the voice says that Yahweh has not pardoned. Tears run, enemies hunt, and he says that he is cut off. From verse 55 he tells that he called and was heard, and the poem ends asking that the enemies be paid back.",
+   "quote": "My eye runs down with streams of water, for the destruction of the daughter of my people.",
+   "source": "https://ebible.org/eng-web/LAM03.htm",
+   "scholar": "That the middle place is meant as the centre of the book is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "hope-in-the-middle-not-the-end",
+   "work": "Lamentations",
+   "date": "6th century BC",
+   "place": "Lamentations 5:21-22",
+   "account": "The people ask to be turned back and their days renewed. The next and last verse of the book says that they are utterly rejected.",
+   "quote": "Renew our days as of old.",
+   "source": "https://ebible.org/eng-web/LAM05.htm",
    "checked": "opened"
   }
  ],

@@ -5181,19 +5181,6 @@
    "checked": "opened"
   }
  ],
- "oath-met-by-an-oath": [
-  {
-   "find": "oath-met-by-an-oath",
-   "work": "Psalms",
-   "date": "about 10th to 3rd century BC",
-   "place": "Psalm 132:1-12",
-   "account": "Yahweh is asked to remember how David swore to him not to rest until he found him a dwelling. After the plea, the psalm says that Yahweh has sworn to David to set his offspring on the throne, and will not turn from it. Their children too will sit there for ever, if they keep his covenant.",
-   "quote": "Yahweh has sworn to David in truth. He will not turn from it: “I will set the fruit of your body on your throne.",
-   "source": "https://ebible.org/eng-web/PSA132.htm",
-   "scholar": "That the second oath answers the first is a reader's inference from the shared words.",
-   "checked": "opened"
-  }
- ],
  "ruler-described-by-whom-he-serves": [
   {
    "find": "ruler-described-by-whom-he-serves",
@@ -6534,6 +6521,19 @@
    "account": "The people have already told God outright that he rejected and scattered them (44:9-14). Now they ask the Lord why he sleeps, and why he hides his face and forgets their affliction.",
    "quote": "Why do you hide your face, and forget our affliction and our oppression?",
    "source": "https://ebible.org/eng-web/PSA044.htm",
+   "checked": "opened"
+  }
+ ],
+ "free-wish-spent-on-an-old-promise": [
+  {
+   "find": "oath-met-by-an-oath",
+   "work": "Psalms",
+   "date": "about 10th to 3rd century BC",
+   "place": "Psalm 132:1-12",
+   "account": "Yahweh is asked to remember how David swore to him not to rest until he found him a dwelling. After the plea, the psalm says that Yahweh has sworn to David to set his offspring on the throne, and will not turn from it. Their children too will sit there for ever, if they keep his covenant.",
+   "quote": "Yahweh has sworn to David in truth. He will not turn from it: “I will set the fruit of your body on your throne.",
+   "source": "https://ebible.org/eng-web/PSA132.htm",
+   "scholar": "That the second oath answers the first is a reader's inference from the shared words.",
    "checked": "opened"
   }
  ]

@@ -1,0 +1,1444 @@
+{
+ "the-debtor-dictates": [
+  {
+   "find": "written-at-the-word-of-the-one-it-binds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:3",
+   "account": "A bill of divorce is written for the man without his wife, and a receipt for the wife without her husband, if the scribe knows them. A debt note is written for the debtor alone, not for the creditor alone; a deed of sale for the seller alone, not for the buyer alone. Yet the husband, the debtor and the buyer pay the fees.",
+   "quote": "They may write out a document for the debtor even though the creditor is not with him, but they may not write out a document for the creditor unless the debtor is with him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "written-at-the-word-of-the-one-it-binds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:4",
+   "account": "Betrothal, marriage, tenancy, sharecropping and arbitration documents need the consent of both. The bridegroom or the tenant pays, and for arbitration both. Rabban Shimon ben Gamaliel has two documents written, one for each party.",
+   "quote": "They may not write documents of arbitration or any document drawn up before a court except with the consent of both parties.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "more-folds-more-witnesses": [
+  {
+   "find": "tied-deed-signed-on-the-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:1-2",
+   "account": "An ordinary document has its witnesses inside, a folded and tied one on its back. Signed the wrong way round, neither is valid. The ordinary one needs at least two witnesses, the tied one three. One rabbi says that a tied one can be made ordinary by undoing it.",
+   "take": "Make it impossible to take one form for the other.",
+   "quote": "In a folded and tied document, its witnesses are to sign on the back of it.",
+   "source": "https://www.sefaria.org/api/texts/Mishnah_Bava_Batra.10?context=0&commentary=0",
+   "scholar": "That the tied deed was to slow down a hasty divorce is told in the Talmud, not here.",
+   "checked": "opened"
+  }
+ ],
+ "take-the-yield-spare-the-source": [
+  {
+   "find": "leave-the-stock-that-renews",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:3",
+   "account": "Who buys the fruit of a dovecote lets go the first pair hatched. Of a beehive's fruit he takes three swarms, and then the rest may be made sterile. Of honeycombs he leaves two, and of olive trees bought for their branches he leaves two shoots. The same line sorts what is sold with what: a donkey's foal goes with it, a cow's calf does not.",
+   "quote": "[If he bought] olive trees to cut down the branches, he must leave two shoots.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "swap-and-owe-both": [
+  {
+   "find": "a-one-sided-swap-loses-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:7",
+   "account": "A public path runs through a man's field. He takes it and gives them another by the side of the field. The new path is given for good, and the old one does not become his.",
+   "quote": "what he has given he has given and what he has taken for himself does not become his",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-this-then-that-read-as-replaced": [
+  {
+   "find": "the-later-word-wins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 7:3",
+   "account": "If a seller says, as measured by the rope, whether less or more, the second phrase voids the first. If he says, less or more, as measured by the rope, the rope voids the looseness. This is the view of Ben Nanas.",
+   "quote": "makes void the condition “be it less or more”, according to Ben Nanas",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-later-word-wins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:2",
+   "account": "A debt document says a maneh at the top and 200 zuz at the bottom, or the reverse. Everything follows the bottom amount.",
+   "quote": "everything goes according to the bottom amount",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "owner-of-all-with-no-use-of-it": [
+  {
+   "find": "given-now-used-until-death",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:7",
+   "account": "Rabbi Judah has the father write, from today and after my death; Rabbi Yose says he need not. The father cannot sell, since it is written over to the son; the son cannot, since the father has possession. If the father sold it, it is sold until he dies; if the son did, the buyer has no claim until then. The father gives the crops to whom he wishes, and what he left harvested belongs to all his heirs.",
+   "quote": "the father cannot sell it since it is written over to the son, and the son cannot sell it since it is in the possession of the father",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "list-what-is-settled-and-start-above-it": [
+  {
+   "find": "do-not-reopen-what-is-agreed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:10",
+   "account": "A house falls on a man and his mother, and both schools agree to split the property. Rabbi Akiva says that here he agrees the property stays in its former status. Ben Azzai answers that they are already distressed over the disagreements, and he is bringing disagreement to the points on which they agree. The mishnah ends there.",
+   "quote": "you are coming to bring disagreement on the points in which they agree",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-side-holds-the-text": [
+  {
+   "find": "one-copy-for-each-side",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:4",
+   "account": "The mishnah lists documents that need the consent of both sides, and says who pays. Rabban Shimon ben Gamaliel then says that two are written, one copy for each. No reply is given.",
+   "quote": "Two documents are written for the two parties, one copy for each.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Whether he means every document in the list or only the last kind is not said.",
+   "checked": "opened"
+  }
+ ],
+ "two-questions-four-boxes": [
+  {
+   "find": "four-box-grid",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:1",
+   "account": "The mishnah opens with the four groups. Fathers, sons and brothers by the father do both. A man as to his mother and wife inherits but does not bequeath; a woman as to her sons and husband bequeaths but does not inherit. Brothers from the same mother do neither.",
+   "quote": "There are those who inherit and bequeath, there are those who inherit but do not bequeath, there are those who bequeath but do not inherit and there are those who neither bequeath nor inherit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "helper-takes-the-rank-of-what-it-serves": [
+  {
+   "find": "greater-carries-lesser-not-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:5",
+   "account": "With a large animal, head and feet, lungs and liver are each sold alone. With a small animal the head carries the feet and the lungs carry the liver. The feet do not carry the head, nor the liver the lungs.",
+   "quote": "If he sold the head he has sold the feet. If he sold the feet he has not sold the head.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "distance-or-a-real-barrier": [
+  {
+   "find": "a-wall-replaces-the-distance",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:12",
+   "account": "A tree must stand four cubits from another's field, vine or any other kind. If there is a wall between, each may plant up to the wall on his side. Roots that enter the other's property may be cut.",
+   "quote": "If there was a wall between, each may plant up to the wall on either side.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "split-only-if-each-part-is-still-one": [
+  {
+   "find": "divide-while-the-name-holds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:6",
+   "account": "A courtyard is divided only if each partner gets four cubits, a field only if each gets nine kavs, a garden a half-kav; Rabbi Judah and Rabbi Akiva set smaller sizes. The general rule is that what still bears the same name after division is divided. If both partners wish, they may divide below the size, but Sacred Books may not be divided even if both are willing.",
+   "quote": "whatever can be divided and still be called by the same name, they divide; otherwise they do not divide",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "distance-kept-by-the-one-who-brings-the-harm": [
+  {
+   "find": "setback-by-kind-of-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:1",
+   "account": "A cistern, ditch, cave, channel or laundry pool stays three handbreadths from a fellow's wall and is plastered with lime. Refuse, manure, salt, seeds, the plow and urine have their three as well. The mill and the oven are measured twice, three from one part and four from another.",
+   "quote": "three from the belly of the oven and four from the rim of the oven",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "setback-by-kind-of-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:4",
+   "account": "A second wall may not be built beside a friend's wall unless it is four cubits off. A wall facing his windows, whether higher, lower or level with them, may not be within four cubits either.",
+   "quote": "whether it is higher or lower than them or level with them, it may not be within four cubits",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "setback-by-kind-of-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:5",
+   "account": "A dovecote stays fifty cubits from a town. A man may not build one even in his own domain unless his ground runs fifty cubits in every direction. Rabbi Judah asks for four kors' space, the length of a pigeon's flight.",
+   "quote": "none may build a dovecote in his own domain unless his ground extends fifty cubits in every direction",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "setback-by-kind-of-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:8",
+   "account": "A permanent threshing floor is kept fifty cubits from the town, and on one's own land needs fifty cubits on each side. It must also be kept from a fellow's plants and ploughed land so as not to do damage.",
+   "quote": "he must distance it from his fellow's plants and ploughed land so that it will not cause damage",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "setback-by-kind-of-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:9",
+   "account": "Carcasses, graves and tanneries stay fifty cubits from a town. For a tannery the side counts too: only to the east. Rabbi Akiva allows any side but the west.",
+   "quote": "A tannery may be set up only to the east of a town.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "setback-by-kind-of-harm",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:10",
+   "account": "A flax pool is kept from vegetables, leeks from onions, and mustard from bees. Rabbi Yose permits the mustard. The text gives no distance and no reason.",
+   "quote": "A pool for soaking flax must be distanced from vegetables, and leeks from onions, and mustard plant from bees.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "room-left-for-him-to-mend-his-own": [
+  {
+   "find": "leave-room-to-mend",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:5",
+   "account": "A man's wall may not be built within four cubits of his neighbour's roof-gutter, so that the neighbour can set up his ladder. In the same line the ladder itself is kept four cubits from a dovecote, lest a marten jump in.",
+   "quote": "so that the other can set up his ladder",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "three-trees-are-a-piece-of-land": [
+  {
+   "find": "enough-of-them-make-a-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:4",
+   "account": "The buyer of two trees in a field has not bought the ground, though Rabbi Meir says he has. The seller may not trim the branches, what grows from the roots is the seller's, and if the trees die he has no ground. With three trees he has bought the ground, the branches may be trimmed, stem and root growth alike are the buyer's, and if they die the ground is his.",
+   "quote": "If he bought three trees, he has bought the ground [between them].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "table-of-sizes-for-bare-requests": [
+  {
+   "find": "standard-size-when-none-was-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:4",
+   "account": "For a bridal or widow's house Rabbi Akiva gives four cubits by six; Rabbi Yishmael says that is a cattle-shed. Small house, large house and hall follow, with height half the length and breadth together, proved from the sanctuary. Rabban Shimon ben Gamaliel asks if all houses should be built like the Sanctuary.",
+   "quote": "Should all [houses] be according to the building of the Sanctuary?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "standard-size-when-none-was-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:7",
+   "account": "A private path is four cubits and a public one sixteen. The king's path and the path to a grave have no set measure. The judges of Tzippori give the halting places four kabs' space.",
+   "quote": "The king’s path has no prescribed measure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "standard-size-when-none-was-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:8",
+   "account": "A tomb made to order is a vault four cubits by six with eight niches of set size, and a court before it for the bier and its bearers. Rabbi Shimon asks for a larger vault with thirteen niches. Rabban Shimon ben Gamaliel says it all depends on the rock.",
+   "quote": "All depends on the nature of the rock.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pull-back-your-edge-before-you-build-out": [
+  {
+   "find": "draw-back-then-build-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:8",
+   "account": "Balconies may not be built out over the public domain. But a man may draw his own wall back within his own domain and build out from there.",
+   "quote": "he may withdraw [his wall] within his own domain and build out from it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "half-is-half-the-worth": [
+  {
+   "find": "halve-by-worth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 7:4",
+   "account": "When half a field is sold, it is divided into portions of equal value and the buyer takes half. If the southern half was named, it is still divided by value and he takes the south. He takes on the dividing wall and the large and small ditches, six and three handbreadths.",
+   "quote": "it must be divided between them into portions of equal value",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-share-for-each-title-he-holds": [
+  {
+   "find": "add-up-each-title",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:3",
+   "account": "The daughters of Zelophehad took three portions of the land. One was their father's as one who came out of Egypt, one was his among his brothers from Hepher's property, and since he was first-born he took a double portion there.",
+   "quote": "The daughters of Zelophehad took three portions of the inheritance",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-group-turns-away-the-doubtful-one": [
+  {
+   "find": "the-doubtful-one-is-pushed-away",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:2",
+   "account": "A man leaves sons, daughters and one of doubtful gender. If the property is great the males push him onto the females, and if small the females push him onto the males. A promise of 100 for a male and 200 for a female gives him nothing, but, whatsoever my wife shall bear, does. As only heir he inherits everything.",
+   "quote": "if the property was small the females may thrust him onto the males",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "third-size-worked-out-from-two": [
+  {
+   "find": "third-measure-from-the-other-two",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:4",
+   "account": "Sizes are given for a small house, a large house and an eating hall. The height is half the length and half the breadth together, and the sanctuary is the proof. Rabban Shimon ben Gamaliel asks if all houses should be built like the Sanctuary.",
+   "quote": "The height should be [the sum] of half its length and half its breadth. Proof of the matter is the sanctuary.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shortage-turns-the-order-of-claims": [
+  {
+   "find": "when-short-the-order-flips",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:1",
+   "account": "A man leaves sons and daughters. If the property is great the sons inherit and the daughters are maintained; if small, the daughters are maintained and the sons go begging. Admon has the son say, must I suffer a loss because I am a male. Rabban Gamaliel approves of Admon's opinion.",
+   "quote": "if the property was small the daughters receive maintenance and the sons go begging at people’s doors",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-class-of-claim-has-its-own-pool": [
+  {
+   "find": "add-up-each-title",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:4",
+   "account": "Son and daughter are alike in inheritance, but the firstborn takes a double portion of the father's property and not of the mother's. Daughters are maintained from the father's property and not from the mother's.",
+   "quote": "he does not take a double portion of the mother’s property",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "down-the-branch-before-across": [
+  {
+   "find": "line-before-next-rank",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:2",
+   "account": "The son precedes the daughter, and all the son's offspring precede her too. She and her offspring precede the brothers, and they and theirs precede the father's brothers. The father has precedence over all his offspring.",
+   "quote": "whosoever has precedence in inheritance, his offspring also has precedence",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "access-by-role-never-becomes-a-right": [
+  {
+   "find": "trusted-access-never-becomes-title",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:3",
+   "account": "Craftsmen, partners, sharecroppers and guardians cannot establish ownership through possession. Nor can a husband in his wife's property, a wife in her husband's, a father in his son's or a son in his father's.",
+   "quote": "Craftsmen, partners, sharecroppers and guardians cannot establish ownership through possession.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "common-gain-unless-said-first": [
+  {
+   "find": "common-gain-unless-declared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:3",
+   "account": "Elder sons who improve the estate improve it to the common benefit. If they said, see what our father has left us, we will work and from that we will eat, it is to their own. The same two cases are told of a widow.",
+   "quote": "If they said, “See, what our father has left us, lo, we will work and from that we will eat”, they improve it to their own benefit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "common-gain-unless-declared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:4",
+   "account": "Brothers are partners. If one falls into a public office, that falls to the common benefit. If one gets sick and needs healing, his healing is at his own expense.",
+   "quote": "If brothers were partners and one of them fell into a public office, it falls to the common benefit.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "penalty-note-in-a-third-hand": [
+  {
+   "find": "note-held-by-a-third-until-the-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:5",
+   "account": "A man has paid part of his debt and gives the document to a third party. He says that if he has not paid by such a day, the document goes back to the creditor. The time comes and he has not paid. Rabbi Yose says to give it; Rabbi Judah says not to.",
+   "quote": "If I have not paid you back by such and such a day, give him (the creditor) back the debt document",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-pays-for-the-record": [
+  {
+   "find": "fee-fixed-by-role",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:3",
+   "account": "The husband pays for the bill of divorce and for the receipt, the debtor for the debt document, the buyer for the deed of sale. Yet the deed of sale may be written for the seller alone, and not for the buyer alone.",
+   "quote": "And the buyer pays the (scribe’s) fee.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "fee-fixed-by-role",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:4",
+   "account": "For betrothal and marriage the bridegroom pays, for tenancy and sharecropping the tenant. For arbitration and any document drawn up before a court, both parties pay.",
+   "quote": "And both parties pay the (scribe’s) fee.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "local-custom-fills-the-gap": [
+  {
+   "find": "local-custom-sets-the-spec",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:1",
+   "account": "Two partners who want a partition in a courtyard build the wall in the middle. Whether it is of unshaped stones, hewn stones, half-bricks or whole bricks follows the custom of the place. Each material has its own width, and each partner gives the same half of it: three handbreadths, two and a half, two, or one and a half.",
+   "quote": "so they should build it everything is according to local custom",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "local-custom-sets-the-spec",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:2",
+   "account": "The same goes for a garden. Where people are used to fencing, one partner can oblige the other to fence; in a valley, where they are not, he cannot.",
+   "quote": "in a valley, where it is not customary to build a fence, they cannot obligate him to do so",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "local-custom-sets-the-spec",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:11",
+   "account": "Where the custom is small measures, one may not use large ones, and the other way round. Where they level the measure off, one may not heap it, and where they heap it, one may not level it.",
+   "quote": "Where the custom is to smooth down [what is in the measure] they should not heap it up",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "local-custom-sets-the-spec",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:1",
+   "account": "The rule says a simple document is signed within and a sewn one behind, and a misplaced signature voids it. Rabban Shimon ben Gamaliel says instead that all of it should follow local custom. No ruling between them is given.",
+   "quote": "Everything should follow local custom.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gate-that-each-can-be-made-to-pay-for": [
+  {
+   "find": "compelled-to-the-common-gate",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:5",
+   "account": "A partner is compelled to help build a gate-house and door for the courtyard, and a resident to help build the town wall, double doors and a bolt. Rabban Shimon ben Gamaliel objects in both cases: not all courtyards are fit for a gate-house, and not every town is fit for a wall. No ruling is given.",
+   "quote": "Not every town is fit for a wall.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-disturbance-may-be-stopped": [
+  {
+   "find": "which-nuisance-may-be-stopped",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:3",
+   "account": "A bakery, dyer's shop or cattle stall may not open under a storehouse; under a wine store all but the stall are allowed. In a courtyard a man may protest a shop: the noise of those who go in and out keeps him awake. The maker of utensils should go and sell in the market, but none may protest the noise of his hammer, or of mill-stones, or of children.",
+   "quote": "But none may protest and say to him, “I cannot sleep because of the noise of the hammer”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cut-back-as-far-as-the-work-needs": [
+  {
+   "find": "cut-back-only-to-need",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:12",
+   "account": "A tree is planted four cubits from another's field, unless a wall stands between. If its roots enter, the other may cut them to three handbreadths so that they do not hinder the plough. If he digs a cistern, trench or cave, he may cut as far down as he digs, and the wood is his.",
+   "quote": "he may cut them away as far down as he digs, and the wood shall belong to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "cut-back-only-to-need",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:13",
+   "account": "A tree stretching over a field is cut to the reach of an ox-goad held over the plough. A carob or sycamore, or any tree over an irrigated field, may be cut by the plumb line. Abba Shaul says the same of every tree that bears no fruit.",
+   "quote": "he may cut it away as far as is reached by an ox-goad held over the plough",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-shared-yard-stricter-than-street": [
+  {
+   "find": "shared-court-stricter-than-street",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:7",
+   "account": "One may not open a window into a jointly held courtyard, nor lead a house from the next courtyard or a new upper room into it. He may split his house or build above it if it opens into his own house. He may not face another's door or window, enlarge a small window, or make one into two; in the public domain he may do all of these.",
+   "quote": "if it was a single window he may not make it into two. But in the public domain he may open a door opposite another’s door",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "right-of-way-with-hours-and-destination": [
+  {
+   "find": "way-through-anothers-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:5",
+   "account": "A man has a cistern behind another's house. He goes in and out only when others are used to doing so. He may not water his cattle there but draws the water and lets them drink outside.",
+   "quote": "he must draw water and let them drink outside",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "way-through-anothers-ground",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:6",
+   "account": "With a garden behind a garden, he may not bring in merchants or go through to another field, and the outer owner may sow the path. If by consent he has a path at the side, he comes and goes when he likes and may bring merchants. Even then he may not go on into another field, and neither of them may sow the path.",
+   "quote": "he may bring in merchants, but he may not enter through it into another field",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-side-puts-on-its-own-lock": [
+  {
+   "find": "a-lock-for-each-side",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:5",
+   "account": "The case is a cistern behind a fellow's house. After limiting the hours and the cattle, the mishnah has both the cistern's owner and the owner of the house make a lock.",
+   "quote": "He and the owner of the house should each make themselves a lock.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "void-as-one-word-valid-as-another": [
+  {
+   "find": "call-it-a-gift",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:5",
+   "account": "A man says his firstborn shall not get a double portion, or a son shall not inherit: he has said nothing, since it is against what is written in the Torah. If he shares his property out by mouth, unequally, it holds, but not if he said, by inheritance. If he wrote anywhere in it that it is a gift, it is valid. Rabbi Johanan ben Baroka lets the inheritance wording stand for one who was qualified to inherit.",
+   "quote": "If he had written down, whether at the beginning or in the middle or at the end [of his will] that it should be as a gift, his words are valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-to-earn-or-made-for-use": [
+  {
+   "find": "shared-asset-keeps-its-makers-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:7",
+   "account": "A father leaves a bath house or olive press to a rich and a poor brother. If he made it for hire, the profit is split equally. If for his own use, the rich one may tell the poor one to buy slaves and wash them there, or to buy olives and press them.",
+   "quote": "if he made them for his own use alone, the rich brother may say to the poor brother",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-aside-is-not-yet-handed-over": [
+  {
+   "find": "risk-passes-when-the-measure-is-full",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:8",
+   "account": "Wine or oil is being sold and its value moves. Before the measure is filled, the rise or fall belongs to the seller; after, to the buyer. If a middleman stood between them and the jar broke, the loss is the middleman's.",
+   "quote": "If there was a middleman between them, and the jar broke, it is broken to [the loss of] the middleman.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-visible-act-where-nobody-is-put-out": [
+  {
+   "find": "one-act-when-title-is-already-given",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:3",
+   "account": "Three years are for one who tries to acquire the land through possession. When it was a gift, or brothers divided an inheritance, or a convert's property is claimed, it is enough that he shut in, walled up or broke down anything.",
+   "quote": "if the claimant has shut in, walled up or broken down anything, this counts as securing ownership through possession",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the convert left no heirs is added by the translator.",
+   "checked": "opened"
+  }
+ ],
+ "what-goes-along-what-stays-and-what-must-be-named": [
+  {
+   "find": "what-goes-with-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:1",
+   "account": "The sale of a house leaves out its side chambers, the room behind it, and a roof with a railing over ten handbreadths high. Rabbi Judah leaves out also a roof with an entrance shaped like a door, whatever the railing.",
+   "quote": "he has not sold its side chambers, even though they open into the house",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-goes-with-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:3",
+   "account": "With a house go the door, the permanent mortar and the lower millstone. The key, the movable mortar, the upper stone, the oven and the stove do not go. If he said, the house and all that is in it, these go too.",
+   "quote": "he has sold also the door, but not the key",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-goes-with-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:4",
+   "account": "With a courtyard go its houses, cisterns, trenches and caves, not the movables. The wide phrase adds the movables, but in neither case the bath-house or olive press. Rabbi Eliezer says he has sold only the open space of the courtyard.",
+   "quote": "But in neither case has he sold the bath-house, or the olive press that are in it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-goes-with-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:5-6",
+   "account": "With an olive press go the vat, grindstone and posts, not the boards, wheel or beam; Rabbi Eliezer adds the beam. A bath house goes without its planks, benches and curtains. The wide phrase adds these, but never the bath house's water containers or stores of wood.",
+   "quote": "In neither case has he sold the water containers or the stores of wood.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-goes-with-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:7",
+   "account": "With a town go its houses, cisterns, bath houses, presses and irrigated fields. The wide phrase adds the movables, even cattle and slaves. Rabban Shimon ben Gamaliel says the town watchman is sold with the town.",
+   "quote": "If a man sold a town he has also sold the town watchman.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-goes-with-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:8-9",
+   "account": "With a field go the stones and canes it needs, its unreaped crop, and the watchman's hut if it is fastened with mortar. Unneeded stones and picked produce go only by the wide phrase. A cistern, winepress or dovecote, or a hut not fastened, does not go in either case.",
+   "quote": "the watchman’s hut if it was fastened down with mortar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-goes-with-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:1",
+   "account": "With a ship go the mast, sail, anchor and all that steers it, not the slaves, bags or lading unless the wide phrase is used. A wagon does not carry its mules nor the mules the wagon, and so with yoke and oxen.",
+   "quote": "he has also sold the mast, the sail, the anchor, and all the means of steering it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stock-phrase-carries-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:2",
+   "account": "A man sells a house and writes in the deed, the depth and height. He has still not sold the cistern or the cellar. Rabbi Akiva says that he must buy himself a path to them; the Sages say that he need not. If he says 'excepting these', Akiva agrees that he need not. If he sells them to another man, the two views are the other way round.",
+   "quote": "even though he had written in the deed of sale, “the depth and height”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the phrase was a usual one in deeds is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "vessel-carries-its-content",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:3",
+   "account": "The mishnah runs through things that hold others. Who sold a dungheap sold the dung, a cistern its water, a hive its bees, a dovecote its pigeons. A donkey goes with its foal, but a cow does not go with its calf.",
+   "quote": "If he sold a cistern, he has sold the water in it. If he sold a bee-hive he has sold the bees.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-way-to-the-part-you-kept": [
+  {
+   "find": "path-to-what-you-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:2",
+   "account": "A house was sold without its cistern or cellar. Rabbi Akiva says the seller must buy himself a path; the Sages say he need not. Akiva agrees that if he said, excepting these, he need not. If he sold the cellar to another, the two sides change places: Akiva says that man need not buy a path, the Sages that he must.",
+   "quote": "And Rabbi Akiva agrees that if he had said to him, “Excepting these [the cistern or cellar]” that he need not buy himself a path.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "path-to-what-you-kept",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:9",
+   "account": "The same dispute is told again of the cistern, winepress or dovecote left in a sold field. Again the views turn round when the kept thing is sold to another person.",
+   "quote": "And Rabbi Akiva agrees that if he had said, “Excepting these”, he need not buy himself a way thereto.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sale-carries-least-and-gift-carries-all": [
+  {
+   "find": "kind-of-transfer-sets-the-scope",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 4:9",
+   "account": "After listing what a sale of a field leaves out, the mishnah limits the list to sale. Who gives the field gives everything in it; so also brothers who divided, one who took a convert's field, and one who dedicated it. Rabbi Shimon says a dedication carries only the grafted carobs and cropped sycamores.",
+   "quote": "But if he gives it as a gift, he gives everything that is in it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "yours-when-you-draw-it-not-when-he-measures": [
+  {
+   "find": "it-is-yours-when-you-pull-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:7",
+   "account": "If the buyer drew the produce to him unmeasured, it is his; if the seller measured it and the buyer did not draw it, it is not. A clever buyer rents the place it is in. Flax is acquired by moving it, or, if still attached to the ground, by plucking any small quantity.",
+   "quote": "If [the buyer] is clever he will rent the place [in which the produce is located].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-answers-when-a-weak-carrier-loses-it": [
+  {
+   "find": "handing-it-to-a-weak-carrier",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:9",
+   "account": "A father sends a child with a coin; the shopkeeper measures oil and gives change, and the child breaks the flask and loses the coin. The shopkeeper is liable. Rabbi Judah exempts him, since the father sent the child for this. The Sages agree with him when the flask was in the child's hand and the shopkeeper measured into it.",
+   "quote": "Rabbi Judah declares him exempt, since the father sent the child for this purpose.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "written-does-not-mean-issued": [
+  {
+   "find": "undelivered-paper-is-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:6",
+   "account": "A man died and a testament was found bound to his thigh. It counts as nothing. If through it he had granted title to another, heir or not, his words are valid.",
+   "quote": "If a man died and a testament was found bound to his thigh, this counts as nothing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finish-shows-whose-it-was": [
+  {
+   "find": "finish-side-marks-the-owner",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:2",
+   "account": "Where he cannot oblige his fellow to fence, a man who still wants to must draw back into his own portion, build there, and put a finishing on the outside. So if the wall falls, place and stones are his. If they acted by consent they build in the middle and finish both sides, and then both place and stones belong to both.",
+   "quote": "If they acted with each other’s consent, they should build the wall in the middle and put a finishing on both sides. Therefore if the wall falls, the place and the stones belong to them both.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-copy-rules-the-other-only-repairs": [
+  {
+   "find": "second-copy-only-for-repair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:2",
+   "account": "When the top and bottom amounts differ, the bottom one governs. The mishnah asks why the top figure is written at all. It answers that if a letter of the lower figure is erased, they can learn it from the upper one.",
+   "quote": "So that, if a letter of the lower figure was erased, they can learn from the upper figure.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "replacement-says-that-it-replaces-a-lost-one": [
+  {
+   "find": "rebuild-the-lost-record-in-court",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:6",
+   "account": "A man's debt document was erased. He must have witnesses testify to the loan and come before the court. The court's text names him, the day of the erasure and the witnesses.",
+   "quote": "his debt document was erased on such and such a day, and so and so and so and so are his witnesses",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "new-note-or-receipt-beside-the-old": [
+  {
+   "find": "reissue-or-receipt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:6",
+   "account": "A man has paid part of his debt. Rabbi Judah says to exchange the document for a new one; Rabbi Yose says to write a receipt. Judah objects that the debtor will have to guard his receipt from mice. Yose answers that this is good for him, as long as the other's rights are not damaged.",
+   "quote": "It turns out that this one (the debtor) will have to guard his receipt from mice.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "shared-name-blocks-every-claim": [
+  {
+   "find": "same-name-stops-every-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:7",
+   "account": "Two in one town are both Joseph son of Shimon. Neither can bring a debt document against the other, nor can another man against them. A document found saying that Joseph ben Shimon's is paid makes both paid. They should write names to the third generation, then a sign, then Cohen.",
+   "quote": "neither can bring forth a debt document on the other, and another person cannot bring forth a debt document against them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stronger-form-reaches-further": [
+  {
+   "find": "stronger-record-reaches-further",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:8",
+   "account": "Who lent by a document may recover from mortgaged property. Who lent only before witnesses, or holds only the debtor's signature, recovers from unmortgaged property alone. So too from a guarantor who signed after the witnesses.",
+   "quote": "if he had lent only before witnesses (and not through a document), he may recover the debt only from unmortgaged property",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tested-by-the-largest-load": [
+  {
+   "find": "size-the-road-by-its-largest-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:14",
+   "account": "A tree over the public domain is cut so that a camel and its rider can pass. Rabbi Judah says a camel laden with flax or bundles of branches. Rabbi Shimon says every tree is cut to the plumb line, because of impurity.",
+   "quote": "enough must be cut away to allow a camel and its rider pass by",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "size-the-road-by-its-largest-load",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:8",
+   "account": "Cisterns, trenches and caves may not be hollowed out under the public domain. Rabbi Eliezer permits it if a wagon loaded with stones can go over it.",
+   "quote": "Rabbi Eliezer permits it if it is such that a wagon loaded with stones can [safely] go over it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "member-by-time-or-by-stake": [
+  {
+   "find": "member-by-time-or-by-stake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:5",
+   "account": "The mishnah asks how long a man must live in a town to count as one of its men. The answer is twelve months. If he has bought a dwelling place, he counts at once.",
+   "quote": "If he has purchased a dwelling place he immediately counts as one of the men of the town.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-label-sets-the-warranty": [
+  {
+   "find": "the-label-sets-the-warranty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:3",
+   "account": "Wine that turns sour after sale is not the seller's concern. If it was known that his wine would turn sour, it is a mistaken purchase. Sold as spiced wine, it must last until Shavuoth; old wine must be last year's, and vintage old wine from the year before last.",
+   "quote": "But if it was known [to the seller] that his wine would [soon] turn sour, this is a mistaken purchase.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "about-loosens-the-measure": [
+  {
+   "find": "about-loosens-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 7:1",
+   "account": "A kor's space of soil is sold. Crevices ten handbreadths deep and rocks ten high are not counted in the measure; smaller ones are. If he said about a kor's space, even the bigger ones are counted.",
+   "quote": "If he said to him, “About a kor’s space of soil”, even if it contained crevices deeper than ten handbreadths or rocks higher than ten handbreadths, they are included in the measurement.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "about-loosens-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 7:2",
+   "account": "If sold as measured by a rope, less land lowers the price and more must be given back. If he said, whether less or more, a gap of a quarter-kab in each seah is let stand. More than that, a reckoning must be made.",
+   "quote": "if [the error] was more than this, a reckoning must be made",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "about-loosens-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 7:3",
+   "account": "Sold by its marks and boundaries, a gap of less than a sixth leaves the sale standing. At a sixth, the buyer may reduce the price.",
+   "quote": "the difference was less than a sixth, the sale stands",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "spoken-word-when-writing-is-barred": [
+  {
+   "find": "spoken-word-when-writing-is-barred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:7",
+   "account": "Rabbi Eliezer says land passes only by money, document or possession, and movables only by drawing, even for the dying. They cite a mother who gave her veil by word and was obeyed; he answers with a curse on her sons. The Sages hold the words valid on a Sabbath, since he cannot write, but not on a weekday. Rabbi Joshua says that if on the Sabbath, how much more on a weekday.",
+   "quote": "On a Sabbath his words remain valid, since he cannot write, but not on a weekday.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-payout-until-the-way-back-is-shut": [
+  {
+   "find": "shut-the-door-on-a-staged-default",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:7",
+   "account": "A man stood guarantor for a woman's ketubah and her husband divorced her. Rabban Shimon ben Gamaliel says the husband must vow to have no further benefit from her. Otherwise he might conspire against the guarantor's property and take his wife back.",
+   "quote": "lest he make a conspiracy against the property of the guarantor and take his wife back again",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "holder-keeps-until-the-taker-proves": [
+  {
+   "find": "who-must-prove",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:6",
+   "account": "The document did not say, who lies dying. The giver says he was dying when he wrote it, the receivers that he was healthy. Rabbi Meir says he must bring proof that he was dying. The Sages say the burden is on him who makes a claim against his fellow.",
+   "quote": "He who makes a claim against his fellow bears the burden of proof.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "nearest-owner-and-a-rule-for-ties": [
+  {
+   "find": "stray-goes-to-nearest-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:6",
+   "account": "A young pigeon found within fifty cubits belongs to the owner of the dovecote; beyond that, to the finder. Between two dovecotes it goes to the nearer one. At a like distance from both, they share it.",
+   "quote": "if it is at a like distance from either, they share it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "checked-when-it-usually-fails": [
+  {
+   "find": "clean-the-gauge-by-its-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:10-11",
+   "account": "The wholesaler cleans his measures every thirty days, the householder every twelve months; Rabban Shimon ben Gamaliel says it is just the opposite. The shopkeeper cleans his measures twice a week, polishes weights weekly and cleans the scales after every weighing. Rabban Shimon ben Gamaliel adds that dry measures do not need it.",
+   "quote": "The shopkeeper must clean out his measures twice in the week and polish his weights once a week and clean out his scales after every weighing.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "routine-is-presumed-done-the-unusual-not": [
+  {
+   "find": "presumption-follows-the-duty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:4",
+   "account": "A courtyard wall falls, and each partner is obliged to help rebuild it to four cubits. For that part he is presumed to have paid unless the other proves he has not. For the wall above four cubits he comes to owe only once he builds near it, and then he is presumed not to have paid unless he proves he has.",
+   "quote": "He is presumed not to have paid [his share] unless he brings proof that he has.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "long-use-stands-as-title": [
+  {
+   "find": "use-long-enough-stands-as-title",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:1",
+   "account": "Houses, cisterns, irrigated fields and all that yields continually need three complete years. A rain-fed field needs three years that need not be complete: Rabbi Yishmael counts eighteen months, Rabbi Akiva fourteen. Rabbi Yishmael adds that with a tree plantation, bringing in the grapes, the olives and the figs counts as three years.",
+   "quote": "if he brought in his produce (grapes), collected the olives and gathered in his fig harvest, this counts as three years",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "long-use-needs-a-story-of-how-it-began": [
+  {
+   "find": "possession-needs-a-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:3",
+   "account": "The owner asks, what are you doing on my property. If the holder answers that no one ever said anything to him, his possession is not valid. If he says you sold it to me, or gave it, or your father did, it is valid. One who holds by inheritance need not make a claim.",
+   "quote": "An act of possession without which there is no claim [on the ownership of the property] is not valid possession",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "false-whole-is-paid-by-each-part": [
+  {
+   "find": "false-proof-paid-by-segment",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:4",
+   "account": "If two testify to all three years and are found false, they make full restitution to the owner. If two testify to each year, they divide the restitution between them. If three brothers testify and another is included with them, it is three acts of testimony, but one single act when the evidence is proved false.",
+   "quote": "but their words count as a single act of testimony when the evidence is proved false",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-is-built-fixed-makes-a-claim": [
+  {
+   "find": "only-fixed-works-make-a-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:5",
+   "account": "A beast, an oven, a mill-stone, fowl or manure put in a courtyard does not count toward title. If he built a partition ten handbreadths high for them, brought the fowl inside the house, or made a place three handbreadths deep or high for the manure, it does.",
+   "quote": "if he built for his beast a partition ten hand-breadths high, so too for an oven, so too for a stove, so too for a mill-stone",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "only-fixed-works-make-a-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:6",
+   "account": "An Egyptian ladder gives no title but a Tyrian one does, and so with windows. An Egyptian window is one a man's head cannot enter; Rabbi Judah says that if it has a frame it gives title even so. A gutter spout gives no title to itself, only to its place.",
+   "quote": "If it has a frame, even though a man’s head cannot enter through it, it can give title through possession.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "does-the-price-show-what-was-meant": [
+  {
+   "find": "read-the-scope-from-around-the-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:1",
+   "account": "The sale of a yoke does not carry the oxen. Rabbi Judah says the price tells all: if someone asks for a yoke for 200 zuz, it is known that no yoke costs that. The Sages say the price is not proof.",
+   "quote": "The price is not proof.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "read-the-scope-from-around-the-words",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:2",
+   "account": "A donkey is sold without its trappings; Nahuma of Madi says with them. Rabbi Judah says it depends. If the donkey stood there with its trappings on and he said, sell me this donkey, they go with it; if he said, that donkey, they do not.",
+   "quote": "Sometimes they are sold and sometimes they are not sold.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "admission-binds-only-the-speaker": [
+  {
+   "find": "admission-binds-only-the-speaker",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:6",
+   "account": "If a man says, this is my son, he is believed. If he says, this is my brother, he is not believed, yet the other joins him in his own portion. If the other dies the property returns to its place; what he inherited from elsewhere, the man's brothers inherit with him.",
+   "quote": "If [he said], “This is my brother”, he is not believed, yet the other may join him in his portion.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-he-kept-shows-he-meant-it": [
+  {
+   "find": "what-he-kept-shows-he-meant-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:6",
+   "account": "One who lies dying writes his property over to others. If he kept back any land whatsoever, his gift remains valid; if he kept back none, it does not. The translator adds that the question is what happens if he does not die.",
+   "quote": "If he did not keep back any land whatsoever, his gift does not remain valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gap-in-the-claim-is-read-at-the-lowest": [
+  {
+   "find": "doubt-reads-the-paper-low",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:2",
+   "account": "A note reads 100 zuz which are 20 sela: he claims only 20 sela. If it reads 100 zuz which are 30 sela, he claims only 100 zuz. If it reads silver zuzim which are, and the rest is erased, at least two.",
+   "quote": "and the rest was erased, [the creditor can claim] at least two zuzim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-reads-the-paper-low",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:7",
+   "account": "A man tells his son that one of his debt documents is paid and he does not know which: all are deemed paid. If two are found written to the same debtor, the large one is paid and the small one is not.",
+   "quote": "“One of my debt documents is paid and I do not know which one”, then all are deemed to be paid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-mark-beside-what-can-be-enforced": [
+  {
+   "find": "valid-but-disliked",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:5",
+   "account": "A man writes his property to others and passes over his sons. What he has done is done, but the Sages are not comfortable with it. Rabban Shimon ben Gamaliel says that if the sons did not behave properly it is counted to his credit.",
+   "quote": "what he has done is done, but the Sages are not comfortable with it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cleared-if-he-guarded-as-one-should": [
+  {
+   "find": "does-keeping-the-rule-excuse",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:2",
+   "account": "An oven in a house needs four cubits of space above it, and in an upper room three handbreadths of flooring beneath it. If it causes damage he must pay all the same. Rabbi Shimon says the measurements were stated only so that if damage came he would be exempt.",
+   "quote": "They only mentioned these measurements so that if the object caused damage he would be exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "expected-loss-published-only-the-excess-is-a-fault": [
+  {
+   "find": "accept-so-many-bad-in-a-hundred",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:2",
+   "account": "The buyer of grain accepts a quarter-kab of refuse in each seah. The buyer of figs accepts ten wormy ones in a hundred, of a wine cellar ten sour jars in a hundred, and of jars in Sharon ten not fully dry in a hundred.",
+   "quote": "[If he bought] figs he must agree to accept ten that are eaten by worms for every one hundred.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-measures-leans-it-to-the-other": [
+  {
+   "find": "lean-the-scale-to-the-buyer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:8",
+   "account": "After emptying the measure the seller lets three more drops drip for the buyer. What then drains from the overturned measure is the seller's. The shopkeeper need not give the drops; Rabbi Judah says he is exempt only on Sabbath eve as it grows dark.",
+   "quote": "The shopkeeper is not obligated to let three more drops drip.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "lean-the-scale-to-the-buyer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:11",
+   "account": "The scales must sink a handbreadth. If he gave an exact measure he owes the overweight: a tenth for liquid measures and a twentieth for dry.",
+   "quote": "If he gave him an exact measure, he must give him his overweight, a tenth for liquid measures and a twentieth for dry measures.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unknown-owner-split-or-leave-it": [
+  {
+   "find": "order-of-deaths-unknown",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:8",
+   "account": "A house falls on a man and his father, and the man owed a ketubah or a debt. The father's heirs say the son died first; the creditors say the father did. The School of Shammai says to split it; the School of Hillel says the property remains in its former status.",
+   "quote": "The father died first and the son died afterward.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "order-of-deaths-unknown",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:9",
+   "account": "It falls on a man and his wife. The heirs of each say the other died first. Shammai's school splits; Hillel's leaves the ketubah with the husband's heirs and the property that comes and goes with her with her father's heirs.",
+   "quote": "The property remains in its former status the Ketubah to the husband’s heirs",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-if-the-gift-comes-back": [
+  {
+   "find": "which-gifts-can-be-claimed-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:4",
+   "account": "Brothers made a groomsmen's present in their father's lifetime. When it is returned after his death it goes to the common benefit, since it can be recovered in court. Jars of wine or oil sent to a fellow cannot be recovered.",
+   "quote": "for the groomsmen’s gift [counts as a loan] and can be recovered in a court of law",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "which-gifts-can-be-claimed-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:5",
+   "account": "A man sent betrothal gifts of 100 maneh and ate a betrothal meal of one dinar there: they are not recoverable. If he did not eat it, they are. Many gifts sent to come back with her to his house are recoverable; few, meant for use in her father's house, are not.",
+   "quote": "But if he did not eat the betrothal meal, they are recoverable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-must-go-and-who-is-paid": [
+  {
+   "find": "who-came-first-sets-the-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:7",
+   "account": "A tree must stand twenty-five cubits from a town, or fifty for a carob or sycamore. If the town was first the tree is cut without compensation; if the tree was first it is cut with compensation. If it is in doubt, it is cut and nothing is paid.",
+   "quote": "If it is in doubt which was there first, the tree shall be cut down and no compensation given.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "who-came-first-sets-the-price",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:11",
+   "account": "Near a cistern the same distances hold. If the cistern was first the tree is cut and compensation is given; if the tree was first, or if it is in doubt, it is not cut. Rabbi Yose says it is not cut even if the cistern was first, since each acted within his own domain.",
+   "quote": "If it is in doubt which was there first, the tree shall not be cut down.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-side-that-lost-may-cancel": [
+  {
+   "find": "only-the-wronged-side-may-undo",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 5:6",
+   "account": "Four rules are given for those who sell. Good wheat that proves bad lets the buyer retract; bad wheat that proves good lets the seller; where the word was true neither may. If dark wheat was white, olive wood was sycamore, or wine was vinegar, or the reverse, either may retract.",
+   "quote": "If he sold bad wheat and it is found to be good, the seller can retract.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "equal-from-now-not-backward": [
+  {
+   "find": "equal-from-now-not-backward",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:7",
+   "account": "Elder and younger sons may not live off the estate at each other's cost; all share alike. If the elder sons married from the estate, so may the younger. If the younger ask to marry in the way the elder had, they are not heard, since what the father gave them he gave.",
+   "quote": "they do not listen to them, for what their father gave them, he has given",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "equal-from-now-not-backward",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 8:8",
+   "account": "The same is said of elder and younger daughters, on upkeep and on marrying. One difference is noted: daughters can claim maintenance at the sons' cost, but not at the other daughters'.",
+   "quote": "they cannot claim maintenance at the cost of the [other daughters]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-object-only-where-silence-could-cost": [
+  {
+   "find": "right-to-object-matches-power-to-claim",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:6",
+   "account": "A projection of a handbreadth or more can give title through possession, and the other can protest against it. If it is less than a handbreadth, it cannot give title and the other cannot protest.",
+   "quote": "if it is less than a handbreadth it cannot give title through possession and the other cannot protest against it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sends-learners-to-the-one-who-corrected-him": [
+  {
+   "find": "the-master-sends-you-to-his-corrector",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:8",
+   "account": "A case comes before Rabbi Yishmael and he rules on the guarantor who signed late. Ben Nanos says he is wrong, and Yishmael asks why. After the answer, Yishmael says that he who wants to be wise should study monetary cases, and that whoever does so should serve Shimon ben Nanos.",
+   "quote": "he who wishes to occupy himself with laws concerning monetary matters, let him serve [as a pupil] of Shimon ben Nanos",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "past-the-limit-all-of-it-goes-back": [
+  {
+   "find": "past-the-limit-return-it-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 7:2",
+   "account": "The buyer got too much land. He gives back its value in money, but if the seller wants, the land; the money option is there to strengthen the seller. If the surplus would leave a nine-kab field, or a half-kab garden, he must give back land, and not only the part over the quarter-kab but all of the surplus.",
+   "quote": "And not only must he give back the quarter-kab’s space, but all of the surplus.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "share-falls-due-when-you-build-on-it": [
+  {
+   "find": "share-falls-due-on-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:3",
+   "account": "A man's land surrounds his fellow's on three sides and he fences all three. The fellow is not obliged to share. Rabbi Yose says that if he rises and builds the fourth side, they oblige him to share in all of the costs.",
+   "quote": "If he rose and built a fence on the fourth side, they obligate him to share in all of the costs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text says only 'he rose and built'. That this is the man whose land is surrounded is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "share-falls-due-on-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 1:4",
+   "account": "Above four cubits, a partner is not obliged to help rebuild the courtyard wall. But if he builds another wall near it, even with no roof on it yet, they oblige him to share in all of the costs.",
+   "quote": "built another wall near it, even if he did not put a roof upon it, they obligate him to share in all of the costs",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-one-use-so-it-was-promised": [
+  {
+   "find": "seller-answers-for-the-one-use",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 6:1",
+   "account": "Grain is sold and does not sprout. The seller is not liable, even for flax-seed. Rabban Shimon ben Gamaliel says that for garden-seeds, which are not used for food, he is liable.",
+   "quote": "If it was garden-seeds, which are not used for food, he is liable.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sponsor-bound-only-if-relied-on": [
+  {
+   "find": "guarantor-only-if-lent-on-his-word",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:8",
+   "account": "A guarantor signed after the witnesses' signatures. Rabbi Yishmael lets the creditor recover from his unmortgaged property. Ben Nanos says from neither kind: a man who finds a debtor being choked in the street and says, leave him alone, is not liable. He who says, lend him and I will pay you, is liable, for he lent through trust in him.",
+   "quote": "“Lend him money and I will pay thee”, he is liable, for he lent him the money through his trust in the guarantor",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "window-worked-out-from-what-the-other-must-do-in-it": [
+  {
+   "find": "clock-long-enough-for-news",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:2",
+   "account": "Judea, beyond the Jordan and the Galilee count as three regions. If the owner is in one and the holder in another, the possession proves nothing until they are in the same region. Rabbi Judah explains the three years differently: one year of holding in the owner's absence in Spain, one to make it known to him, one for him to return.",
+   "quote": "they could make it known to the owner during the next year and he could return in the third year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bought-with-it-standing-so-it-stays": [
+  {
+   "find": "bought-as-it-stood",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 2:5",
+   "account": "A dovecote needs fifty cubits of ground on each side. But if a man bought it, and there was only a quarter-kab's space, he has a right to the dovecote.",
+   "quote": "there was only a quarter-kab’s space of ground, he has a right to the dovecote",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "bought-as-it-stood",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 3:8",
+   "account": "Projections and balconies may not be built out into the public domain. If a man bought a courtyard in which they already were, his right to keep them may not be disputed.",
+   "quote": "If he bought a courtyard in which were already projections and balconies, his right to maintain them may not be disputed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "others-take-it-for-him-only-if-he-cannot": [
+  {
+   "find": "spoken-word-when-writing-is-barred-2",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 9:7",
+   "account": "The same pattern is told of acquiring for another. Others may acquire for a minor, but not for an adult. Rabbi Joshua again argues that if it holds for a minor, how much more so for an adult.",
+   "quote": "others may acquire possession on behalf of a minor, but not on behalf of an adult",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "debtor-first-then-the-one-who-vouched": [
+  {
+   "find": "guarantor-only-if-lent-on-his-word",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Bava Batra 10:7",
+   "account": "A lender may not exact payment from the guarantor, unless he said, on condition that I may exact it from whom I wish. Rabban Shimon ben Gamaliel says that if the borrower has property, in neither case can he go to the guarantor.",
+   "quote": "If the borrower had property, in neither case can he exact payment from the guarantor.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Batra.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "void-if-a-stand-in-does-it": [
+  {
+   "find": "act-in-person-or-by-agent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:1",
+   "account": "A man can betroth through himself or his agent, and a woman may be betrothed through herself or her agent. A father may give his young daughter in betrothal himself or through his agent.",
+   "quote": "A man can betroth [a woman] through himself or through his agent.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grid-first-and-the-misfits-by-name": [
+  {
+   "find": "two-questions-then-exceptions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:7",
+   "account": "Duties are sorted by whether they are positive or negative and whether they depend on time. Women are exempt from positive time-bound ones and bound by the rest. Three prohibitions are then excepted by name: rounding the head, marring the beard, and a priest's impurity through the dead.",
+   "quote": "All positive, time-bound commandments, men are obligated and women are exempt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-questions-then-exceptions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:9",
+   "account": "A commandment that depends on the land is kept only in the land; one that does not is kept everywhere. Orlah and kilayim are excepted. Rabbi Eliezer adds the prohibition of new produce.",
+   "quote": "every commandment which is not dependent on the land is practiced both in and outside the land, except orlah and kilayim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-parent-does-the-mixed-one-follow": [
+  {
+   "find": "status-by-two-questions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:12",
+   "account": "Valid bond and no breach: the child follows the male. Valid bond with a breach: the child follows the flawed parent. No bond with this man but possible with another: a mamzer. No bond possible with anyone: the child follows her. An example is given for each.",
+   "quote": "wherever there is kiddushin and there is transgression, the child goes after the status of the flawed parent",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "bands-that-overlap-and-no-ladder": [
+  {
+   "find": "overlapping-bands",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:1",
+   "account": "Ten classes went up from Babylonia. Priests, Levites and Israelites may intermarry; Levites, Israelites, halalim, converts and freed slaves may; converts, freed slaves, mamzerim, netinim, hushlings and foundlings may.",
+   "quote": "Levites, Israelites, halalim, converts, and freed slaves may marry each other.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-the-others-release-then-one-takes-it": [
+  {
+   "find": "two-claims-both-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:7",
+   "account": "A father says he betrothed his daughter but does not know to whom. One man who claims it is believed. If two claim it, both must give a get, or if they want one gives a get and the other marries her.",
+   "quote": "both must give a get; but if they want, one may give a get and the other marry her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-claims-both-release",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:9",
+   "account": "A father, or a woman, authorizes an agent and then acts in person with another man. Whichever act was first is valid. If it is unknown, both men must give a divorce, or if they wish one gives it and the other marries her.",
+   "quote": "And if it is unknown, both must give her a divorce. And if they wish, one gives a divorce, and the other marries her.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "reservation-that-starts-later-blocks-nobody": [
+  {
+   "find": "later-start-leaves-a-gap",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:1",
+   "account": "He says 'be betrothed to me after thirty days' and another betroths her within them: she is betrothed to the second, and if he is a priest she may eat terumah. If he says 'from now and after thirty days' and another comes, she is betrothed and not betrothed. Then neither an Israelite's daughter given to a priest nor a priest's daughter given to an Israelite may eat terumah.",
+   "quote": "“Be betrothed to me after thirty days,” and another comes and betroths her within the thirty days, she is betrothed to the second",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "watcher-he-is-not-ashamed-before": [
+  {
+   "find": "company-that-guards",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:12",
+   "account": "A man may not be alone with two women, but a woman may be alone with two men. Rabbi Shimon allows a man with two women if his wife is there, and he may sleep with them in an inn, because his wife watches him. A man may be alone with his mother and his daughter; when they grow up, each sleeps in his or her own garment.",
+   "quote": "he may sleep with them in an inn, because his wife watches him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-hand-may-carry-the-release": [
+  {
+   "find": "freed-through-whose-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:3",
+   "account": "A Canaanite slave goes free by money or by document. Rabbi Meir says by money through others, and by document through himself. The Sages say by money through himself and by document through others, provided the money comes from others.",
+   "quote": "by money, through his own agency, and by document, through the agency of others, providing that the money comes from others",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grounded-in-three-things-at-once": [
+  {
+   "find": "three-strands-hold",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:10",
+   "account": "He who knows Bible, Mishnah and the ways of the land will not easily sin, and a verse on the threefold cord is cited. He who knows none of them does not belong to civilization. The same mishnah says that one who performs one commandment is rewarded and his days prolonged.",
+   "quote": "He who is familiar with Bible, Mishnah, and the ways of the land will not easily sin",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "messenger-takes-it-for-himself": [
+  {
+   "find": "agent-takes-it-for-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:1",
+   "account": "A man tells his fellow to go and betroth a certain woman to him, and the fellow betroths her to himself. She is betrothed.",
+   "quote": "he goes and betroths her to himself, she is betrothed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-out-of-the-post-before-anything-happens": [
+  {
+   "find": "keep-role-away-from-temptation",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:13",
+   "account": "An unmarried man must not learn to be a scribe, nor may a woman. Rabbi Eliezer extends it to one who has no wife.",
+   "quote": "An unmarried man must not learn to be a scribe, nor may a woman learn to be a scribe.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "keep-role-away-from-temptation",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:14",
+   "account": "Rabbi Judah bars an unmarried man from tending cattle and two unmarried men from sleeping under one cover; the Sages permit it. One whose business is with women must not be alone with women.",
+   "quote": "One whose business is with women must not be alone with women.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trade-chosen-by-what-it-makes-of-you": [
+  {
+   "find": "pick-the-trade-by-what-it-does-to-you",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:14",
+   "account": "Rabbi Meir says teach a clean and easy trade, for wealth hangs on merit and not on the trade. Abba Gurion, in the name of Abba Guria, rules out drivers, sailors, shepherds and shopkeepers as trades of robbers; Rabbi Judah says in his name that most camel-drivers are worthy and most sailors pious. Rabbi Nehorai teaches his son only Torah, since other trades fail a man in sickness or old age.",
+   "quote": "when a man comes to sickness or old age or suffering and cannot engage in his profession, he must die of starvation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "act-for-a-state-not-yet-there": [
+  {
+   "find": "act-outside-present-power",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:5",
+   "account": "He says 'you are betrothed to me after I convert', 'after you are freed', 'after your husband dies' or 'after your yavam performs halitzah'. She is not betrothed. So too if he says it of a friend's child, if it should be a girl.",
+   "quote": "“After your husband dies” or, “after your sister dies”; “After your yavam performs halizah for you”; she is not betrothed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-kind-has-its-own-act-of-taking": [
+  {
+   "find": "act-of-taking-fits-the-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:4",
+   "account": "Rabbi Meir and Rabbi Eliezer say large animals are acquired by being handed over and small ones by lifting. The Sages say small animals are acquired by being led.",
+   "quote": "Large animals are acquired by being handed over and small animals by lifting",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "act-of-taking-fits-the-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:5",
+   "account": "Property that has security is acquired by money, deed or possession. Property without security is acquired only by being drawn to the purchaser.",
+   "quote": "Property which has security is acquired by money, by deed or by possession.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "small-thing-rides-on-the-large-ones-transfer": [
+  {
+   "find": "lesser-rides-with-the-greater",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:5",
+   "account": "Goods that give no security may be acquired together with property that does, by money, deed or possession. Such goods in turn oblige the property that gives security to an oath.",
+   "quote": "Property which does not have security may be acquired in conjunction with property which does have security by money, deed, or possession",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-named-act-binds-both-sides": [
+  {
+   "find": "one-act-closes-both-sides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:6",
+   "account": "If an ox is exchanged for a cow, as soon as one party takes possession the other assumies liability for what is given in return. The sanctuary's title is acquired by money, an ordinary person's by hazakah. Dedication to the sanctuary equals delivery to an ordinary person.",
+   "quote": "as soon as this one takes possession, the other one assumes liability for what is given in exchange",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-term-binds-and-a-hint-only-helps": [
+  {
+   "find": "instruction-or-mere-pointer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:4",
+   "account": "A man tells his agent to go and betroth so-and-so in a certain place, and the agent does it elsewhere: she is not betrothed. If he only said 'she is in such a place', and the agent betroths her elsewhere, she is betrothed.",
+   "quote": "“She is in such and such a place,” and he betroths her elsewhere, she is betrothed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "for-one-receiver-the-word-is-already-delivery": [
+  {
+   "find": "word-counts-as-delivery-for-one-receiver",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:6",
+   "account": "The sanctuary's title to property is acquired by money, and an ordinary person's by hazakah. The mishnah closes by saying that dedication to the sanctuary is equal to delivery to an ordinary person.",
+   "quote": "Dedication to the sanctuary is equal to delivery to an ordinary person.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "This translation says only 'dedication'; that it is done by word of mouth is in the Hebrew (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "count-each-or-count-the-sum": [
+  {
+   "find": "count-each-or-count-the-sum",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:1",
+   "account": "A man says 'be betrothed with this date, be betrothed with this one'; she is betrothed only if one of them is worth a perutah. If he says 'with this and with this and with this', their joint worth is enough. If she eats them one by one, one of them must be worth a perutah.",
+   "quote": "If she eats them one by one, she is not betrothed unless one of them is worth a perutah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stated-fact-must-hold": [
+  {
+   "find": "stated-fact-must-hold",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:2",
+   "account": "He says the cup is wine and it is honey, or the denar is silver and it is gold, or that he is poor and he is rich. In each case, both ways round, she is not betrothed. Rabbi Shimon says that if he deceived her to her advantage, she is betrothed.",
+   "quote": "if he deceives her to [her] advantage, she is betrothed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-act-over-clashing-members": [
+  {
+   "find": "one-act-over-clashing-members",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:7",
+   "account": "One who betroths a woman and her daughter, or a woman and her sister, at one time has betrothed neither. It once happened that a man gathered a basket of figs that belonged to five women, two of them sisters, and betrothed them with it, and one accepted for all. The Sages said that the sisters are not betrothed; the text does not state the rest.",
+   "quote": "one accepted it on behalf of them all and the sages said: the sisters are not betrothed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-thing-and-its-price": [
+  {
+   "find": "tainted-token-clean-proceeds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:9",
+   "account": "One who betroths with orlah, a condemned ox, a nazirite's hair or meat boiled in milk has not betrothed. If he sells them and betroths with the proceeds, she is betrothed.",
+   "quote": "If he sells them and betroths [her] with the proceeds, she is betrothed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "tainted-token-clean-proceeds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:10",
+   "account": "With terumot, tithes, priestly gifts, or the water or ashes of purification, she is betrothed, even if he is an Israelite. These restricted things do work as the price.",
+   "quote": "behold she is betrothed, even if he is an Israelite",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "conditions-by-verb": [
+  {
+   "find": "conditions-by-verb",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:2",
+   "account": "On condition that he give her two hundred zuz, she is betrothed and he must give it. With thirty days set, it depends on giving in time. On condition that he have two hundred zuz, she is betrothed if he has it. On condition that he show her the money he must show it, and money lying on the table does not count.",
+   "quote": "But if he shows her [money lying] on the table, she is not betrothed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "conditions-by-verb",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:3",
+   "account": "On condition that he owns a bet kor of land, she is betrothed if he owns it, and if he named a place it must be there. On condition that he show it, he must show it, and showing it to her in a plain does not count.",
+   "quote": "But if he shows it to her in a plain, she is not betrothed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-branches-said": [
+  {
+   "find": "both-branches-said",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:4",
+   "account": "Rabbi Meir says a stipulation not made like that of the children of Gad and Reuben is no stipulation; there Moses said what follows if they cross and if they do not. Rabbi Hanina ben Gamaliel says it had to be stated, or it would have implied that they should not inherit even in Canaan.",
+   "quote": "every stipulation which is not like that of the children of Gad and the children of Reuben is not a [valid] stipulation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "approver-dies": [
+  {
+   "find": "approver-dies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:6",
+   "account": "A man betroths on condition that his father consents: it holds if the father consents and not if he does not. If the father dies, she is betrothed. If the son dies, the father is instructed to say that he does not consent.",
+   "quote": "If his father dies, she is betrothed; if the son dies, the father is instructed to say that he does not consent.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "condition-of-service": [
+  {
+   "find": "condition-of-service",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:6",
+   "account": "He betroths on condition that he speak to the government on her behalf, or work for her as a laborer. If he does so she is betrothed; if not, she is not.",
+   "quote": "if he speaks to the government on her behalf or works for her as a laborer, she is betrothed; if not, she is not betrothed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-back-to-a-fixed-depth": [
+  {
+   "find": "check-back-to-a-fixed-depth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:4",
+   "account": "One who marries a priest's daughter must investigate four mothers, which are eight, each named by her line. For the daughter of a Levite or an Israelite one more is added.",
+   "quote": "must investigate her lineage up to four mothers, which are eight",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "weak-source-for-small-listed-facts": [
+  {
+   "find": "last-word-believed-one-way",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:8",
+   "account": "A man who says at the time of his death 'I have sons' is believed. If he says 'I have brothers', he is not believed. No reason is given.",
+   "quote": "If a man declares at the time of his death “I have sons,” he is believed; “I have brothers,” he is not believed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-he-had-in-mind-changes-nothing": [
+  {
+   "find": "unspoken-thought-has-no-force",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:3",
+   "account": "A man betroths on condition that he is a priest, a townsman, near the bathhouse, or has sons, and it is not so. Even if she declares that in her heart she would have agreed in any case, she is not betrothed. The same holds if she deceives him.",
+   "quote": "In my heart I would have agreed to be betrothed to him in any case",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "unspoken-thought-has-no-force",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:5",
+   "account": "A man betroths and then says he thought she was a priest's daughter and she is a Levite's, or poor and she is wealthy. She is betrothed, since she did not deceive him.",
+   "quote": "she is betrothed, since she did not deceive him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "believed-while-it-is-in-his-hands": [
+  {
+   "find": "word-holds-while-the-power-holds",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:8",
+   "account": "A father says of his minor daughter, 'I betrothed her and divorced her while she was a minor', and he is believed; if she is now of age he is not. 'She was captive and I redeemed her' is never believed. If he does not say which daughter he betrothed, those of age are not included.",
+   "quote": "“I gave her in betrothal and divorced her while she was still a minor,” and she is now of majority age, he is not believed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-unknowns-do-not-match-each-other": [
+  {
+   "find": "doubtful-matches-nobody",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:3",
+   "account": "All who are forbidden to enter the assembly may intermarry; Rabbi Judah forbids it. Rabbi Eliezer permits certain with certain, but not certain with doubtful, nor doubtful with doubtful. The doubtful are the shtuki, the asufi and the Samaritan.",
+   "quote": "those who are doubtful with others who are doubtful this is prohibited",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubtful-matches-nobody",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:2",
+   "account": "The doubtful are defined by what is not known. A hushling knows his mother but not his father; a foundling was gathered from the marketplace and knows neither. Abba Saul called the hushling 'checked one'.",
+   "quote": "he who knows who his mother is but not his father",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-stops-at-a-trusted-post": [
+  {
+   "find": "stop-the-check-at-a-trusted-post",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:5",
+   "account": "They do not check from the altar upward, nor from the dais, nor from the Sanhedrin. Those whose fathers were known public officers or charity collectors may marry into the priesthood with no check. Rabbi Yose adds a signed witness in the old court of Tzippori, and Rabbi Hanina ben Antigonus one recorded in the king's list of officers.",
+   "quote": "They do not check from the altar and upwards, nor from the duchan [dais] and upwards, nor from the Sanhedrin and upwards.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "prove-only-what-changed-while-away": [
+  {
+   "find": "prove-only-what-is-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:10",
+   "account": "A man goes overseas with his wife and returns with her and children: he need bring no proof for either. If he says she died and these are her children, he must bring proof for the children but not for the woman.",
+   "quote": "he must bring proof with regard to the children, but not with regard to the woman",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "prove-only-what-is-new",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:11",
+   "account": "If he says he married a woman overseas and here she is with her children, he must prove the woman but not the children. If she died, he must prove both.",
+   "quote": "he must bring proof about the woman, but not about the children",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-word-cannot-lower-anothers-standing": [
+  {
+   "find": "own-word-cannot-lower-anothers-standing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:8",
+   "account": "A man says of his son that he is a mamzer, and he is not believed. Even if husband and wife both say it of the child in her womb, they are not believed. Rabbi Judah says that they are believed.",
+   "quote": "And even if both [the husband and wife] say about the fetus inside her, “it’s a mamzer” they are not believed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "your-claim-binds-only-you": [
+  {
+   "find": "claim-binds-its-maker",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:10",
+   "account": "He says 'I betrothed you' and she denies it: he is barred from her relatives, but she is permitted to his. If she claims it and he denies it, she is barred and he is not. If she answers 'you betrothed my daughter', he is barred from the mother's relatives, and mother and daughter are free.",
+   "quote": "he is prohibited to her relatives, but she is permitted to his relatives",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "claim-binds-its-maker",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:11",
+   "account": "He says 'I betrothed your daughter' and she says 'you betrothed me'. He is barred from the daughter's relatives while the daughter is free; the mother is barred from his relatives while he is free to marry hers.",
+   "quote": "he is forbidden to the junior’s [the daughter’s] relatives, while the junior is permitted to his relatives",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "knowing-decides-whether-the-act-takes-hold": [
+  {
+   "find": "knowing-or-not-flips-the-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:8",
+   "account": "With second tithe, Rabbi Meir says he has not betrothed, knowing or not; Rabbi Judah says that if deliberate he has. With sanctified property Rabbi Meir says deliberate use betroths and unwitting does not; Rabbi Judah says the reverse. No ruling is given.",
+   "quote": "if unwittingly, he has betrothed her; if deliberately, he has not betrothed her",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hold-all-it-could-mean-or-the-plainest": [
+  {
+   "find": "how-far-doubt-spreads",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:9",
+   "account": "A man with two groups of daughters says he betrothed 'my eldest', but does not know which eldest. Rabbi Meir forbids all except the youngest of the juniors. Rabbi Yose permits all except the eldest of the seniors. With 'my youngest' they differ in the same way, and no ruling is given.",
+   "quote": "they are all permitted, except the eldest of the seniors",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "later-acts-that-rest-on-a-void-start": [
+  {
+   "find": "later-good-acts-do-not-mend-a-void-start",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:6",
+   "account": "A man betroths two women with one perutah, or one woman with less, and afterward sends gifts. She is not betrothed, because he sent the gifts on account of the first kiddushin. The same is true if a minor betroths.",
+   "quote": "she is not betrothed, because he sent them on account of the first kiddushin",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-many-generations-the-mark-lasts": [
+  {
+   "find": "one-sound-parent-clears",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:6",
+   "account": "The daughter of a male halal is unfit for the priesthood for all time. If an Israelite marries a halalah, his daughter is fit; if a halal marries an Israelite's daughter, his daughter is unfit. Rabbi Judah treats a male convert's daughter like a halal's.",
+   "quote": "The daughter of a male halal is unfit for the priesthood for all time.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-sound-parent-clears",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 4:7",
+   "account": "Rabbi Eliezer ben Jacob says one Israelite parent makes a convert's daughter fit, but two converts do not, even for ten generations. Rabbi Yose says she is fit even when both parents are converts. No ruling is given.",
+   "quote": "even if a male convert marries a female convert, his daughter is fit for the priesthood",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mark-shed-by-a-round-trip-below": [
+  {
+   "find": "clean-by-way-of-a-lower-state",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 3:13",
+   "account": "Rabbi Tarfon says mamzerim can be purified. A mamzer marries a slave woman, so her son is a slave; when the son is freed he is a free man. Rabbi Eliezer says he is a slave mamzer.",
+   "quote": "if he frees him, it is found that the son is a free man",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "named-condition-voids-the-start-unnamed-only-ends-it": [
+  {
+   "find": "defect-found-by-stage",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 2:5",
+   "account": "If he betrothed on condition that she had no vows or bodily defects and she had, she is not betrothed. If he married her with no conditions and they were found, she leaves without her ketubah. The defects that disqualify priests serve as the list for women too.",
+   "quote": "If he married her without making any conditions and she was found to be under vows, she leaves without her ketubah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-lists-ways-in-and-ways-out": [
+  {
+   "find": "ways-in-and-ways-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:1",
+   "account": "A woman is acquired in three ways: money, document or intercourse. She acquires herself in two: divorce or the husband's death. A yevamah is acquired only by intercourse, and goes free by halitzah or the yavam's death. The schools of Shammai and Hillel differ on the least sum of money, a denar or a perutah.",
+   "quote": "A woman is acquired in three ways and acquires herself in two",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "ways-in-and-ways-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:2",
+   "account": "A Hebrew slave is acquired by money or document. He goes free by years, by the Jubilee, or by deduction from the purchase price. A maidservant has one more way out, signs of maturity. One whose ear is bored goes free only by the Jubilee or the master's death.",
+   "quote": "acquires himself by years, by Jubilee, and by deduction from the purchase price",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "left-to-the-role-except-with-ones-own": [
+  {
+   "find": "two-questions-then-exceptions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Kiddushin 1:8",
+   "account": "Eight rites, from laying hands to receiving the blood, are done by men and not by women. The exception is the meal-offering of a sotah and of a female nazirite, where they themselves wave the offering.",
+   "quote": "are performed by men but not by women, except the meal-offering of a sotah and a female nazirite",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Kiddushin.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

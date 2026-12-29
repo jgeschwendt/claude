@@ -1,0 +1,550 @@
+{
+ "how-much-bad-spoils-the-whole": [
+  {
+   "find": "taint-by-proportion-or-by-any",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:4",
+   "account": "A mixture that received terumah affects a second one only in proportion. Dough leavened by terumah does so only in proportion. Drawn water spoils a mikveh only in proportion.",
+   "quote": "Drawn water can disqualify a mikweh only in proportion.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "taint-by-proportion-or-by-any",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:1",
+   "account": "Animals forbidden for the altar make others unfit, however few they are. The list has beasts used in sin, set aside for or worshipped as idols, a whore's fee, a dog's exchange, mixed kinds, terefah and caesarean-born.",
+   "quote": "All [animals] forbidden for the altar render [others] unfit however few there are.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "compare-by-what-each-has-over-the-other",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 2:3",
+   "account": "Dedications are stricter: they make a substitute, a group can make them, and embryos and limbs can be dedicated. A substitute is stricter: it takes hold on a blemished animal and never becomes fit for shearing or work. Rabbi Yose son of Rabbi Judah adds that error equals intent only for the substitute.",
+   "quote": "In some ways [the laws relating to] dedications are more stringent than [that those relating to] a substitute, and in some ways [those relating to] a substitute are more stringent",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "compare-by-what-each-has-over-the-other",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 7:1",
+   "account": "Dedications for the altar have rules that those for Temple repairs lack: they make substitutes, can become piggul or remnant, their milk stays forbidden after redemption, killing them outside is an offence, and artisans are not paid from them. The next lines give the reverse, and then what both share.",
+   "quote": "There are [laws] which apply to dedications for the altar which do not apply to dedications for repairs of the Temple",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-on-at-every-link-for-ever": [
+  {
+   "find": "status-passes-down-forever",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:1",
+   "account": "The offspring of a shelamim and of its substitute are shelamim till the end of time, with laying on of hands, libations and waving. Rabbi Eliezer says that the offspring is not offered.",
+   "quote": "their offspring and the offspring of their offspring, till the end of time, are regarded as shelamim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "status-passes-down-forever",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:2",
+   "account": "The line of a todah is a todah for ever, only without the loaves of bread. The line of an olah's substitute is an olah for ever: flayed, cut up and wholly burned.",
+   "quote": "are considered as a todah, only they do not require the accompaniment of loaves of bread",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "status-passes-down-forever",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:3",
+   "account": "The line of an asham's substitute, for ever, grazes until unfit; it is then sold and the money goes to freewill-offerings. Rabbi Eliezer says they are left to die. Rabbi Elazar says he brings burnt offerings with the money.",
+   "quote": "The substitute of an asham, the young of its substitute, their young and the young of their young until the end of time, go out to pasture until unfit for sacrifice.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-heart-and-you-name-the-whole": [
+  {
+   "find": "name-any-part-and-the-whole-is-taken",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:3",
+   "account": "The first view allows no swap between limbs or embryos and whole animals. Rabbi Yose argues from dedicating: one who says that a foot shall be a burnt offering makes the whole animal one. So one who says that a foot shall be in place of a dedicated animal should make the whole animal a substitute. No ruling is given.",
+   "quote": "if one says, “This foot shall be in place of this [whole dedicated animal],” the whole [animal] should become a substitute in its place!",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "borrowed-status-cannot-be-lent-again": [
+  {
+   "find": "the-copy-makes-no-copy",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:5",
+   "account": "A doubtful graveyard cannot make another doubtful graveyard. Terumah cannot be made after terumah. A substitute cannot make another substitute. The offspring of a dedicated animal cannot make one; Rabbi Judah says it can, and they answer that only the dedicated animal itself does.",
+   "quote": "A substitute cannot make another substitute.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-word-spoken-before-the-default-falls": [
+  {
+   "find": "name-it-before-the-rule-takes-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 5:1",
+   "account": "How can we act deceptively with a firstborn? Of an animal about to bear for the first time he says: if it is a male, let it be an olah; if a female, a shelamim. Whatever is born is offered by his words, and if both are born, each by its own.",
+   "quote": "if what is in the inside of this [animal] is a male, let it be an olah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "follow-up-falls-due-when-the-main-part-is-done": [
+  {
+   "find": "the-side-part-is-owed-once-the-main-is-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 2:1",
+   "account": "For a private sacrifice the owner is responsible for it and for its libations. For a congregation's sacrifice they are not liable for it or for its libations. Yet they are liable for the libations once the sacrifice has been offered.",
+   "quote": "although they are liable for their libations once the sacrifice has been offered",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the liability is for a sacrifice that was lost or not brought is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "why-it-came-decides-how-it-is-used": [
+  {
+   "find": "same-gift-owed-or-free",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:4",
+   "account": "The text asks what is the difference between Rabbi Elazar and the sages, since a freewill-offering can also be an olah. As an obligation, he lays on hands and brings the libations himself, and if he is a priest the service and the hide are his. As a freewill-offering, the congregation gives the libations and the division on duty has the work and the hide.",
+   "quote": "What then is the difference between the opinion of Rabbi Elazar and that of the sages?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tighter-where-the-doer-gains": [
+  {
+   "find": "who-gains-sets-the-sale",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:5",
+   "account": "The substitutes of a firstborn and of a tithed animal, and their young for all time, are eaten by the owners when blemished. The same line is drawn again: all other blemished dedications are sold and killed in the market and weighed by the pound, but not these.",
+   "quote": "All [blemished] dedications are sold in the market, killed in the market, and weighed by the pound, but not a first-born and an animal tithed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The ground, who gets the profit, is not given here; it stands in Bekhorot 5:1.",
+   "checked": "opened"
+  }
+ ],
+ "only-the-first-house-can-extend-it": [
+  {
+   "find": "power-stays-where-it-began",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:1",
+   "account": "Can a priest make a substitute for a firstborn he was given? Rabbi Akiva says no, like other priestly gifts. Rabbi Yohanan ben Nuri objects that priests have a claim on a living firstborn and not on the others. Akiva turns to the verse: holiness begins in the owner's house, so substitution does too.",
+   "quote": "Now where does the holiness [of the original animal] occur? In the house of the owners; so too the substitution occurs in the house of the owners.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-can-do-it-a-group-cannot": [
+  {
+   "find": "alone-yes-as-a-group-no",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:6",
+   "account": "A congregation or partners cannot make a substitute, since the verse speaks to one: \"he shall not substitute\". An individual can. Birds, meal offerings and things for Temple repairs do not make one either.",
+   "quote": "an individual can make a substitute but a congregation or partners cannot make substitute",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "alone-yes-as-a-group-no",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 2:2",
+   "account": "A private sin offering whose owner has already been atoned for is left to die. A congregation's is not; Rabbi Judah says it is. Rabbi Shimon argues from the cases that apply only to an individual.",
+   "quote": "A hatat of an individual whose owners have been atoned for is left to die, whereas that of a congregation is not left to die.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-word-binds-or-the-whole-sentence": [
+  {
+   "find": "first-word-or-whole-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 5:3",
+   "account": "\"Its young shall be an olah and it shall be a shelamim\": his words stand. The other way round, Rabbi Meir treats the young as young of a shelamim. Rabbi Yose: if he meant this at first, his words stand, since both cannot be said together. If he changed his mind, they do not.",
+   "quote": "since it is impossible to mention both kinds [of sacrifices] simultaneously, his words stand",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "first-word-or-whole-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 5:4",
+   "account": "\"This is the substitute of an olah and of a shelamim\": Rabbi Meir makes it the substitute of an olah only. Rabbi Yose says the same split again: meant at first, both stand; a change of mind, only the olah.",
+   "quote": "“Behold, this animal shall be the substitute of an olah and the substitute of a shelamim,” it is the substitute of an olah, the words of Rabbi Meir",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "forbidden-yet-it-works",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:1",
+   "account": "All can substitute, men and women. Not that one may; but if one did, the substitute is sacred and he receives forty lashes. The verse says that then \"it and its substitute\" shall be holy.",
+   "quote": "Not that one is permitted to substitute, but that if one did so, the substitute is sacred, and he receives forty lashes.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-exact-spot": [
+  {
+   "find": "a-word-that-points-at-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 5:6",
+   "account": "\"This shall be instead of a hatat\": he has said nothing. \"Instead of this hatat\", or of the one I have in the house, and he had it: his words stand. An unclean animal \"shall be an olah\" is nothing; \"for an olah\" means it is sold and the money buys one.",
+   "quote": "and he had it in the house, his words stand",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "a-word-that-points-at-nothing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 5:5",
+   "account": "\"Tahat\", \"temurah\" and \"halufah\" each make a substitute. \"This shall be redeemed for this\" does not. If the dedicated animal was blemished, it then becomes hullin and he makes up the difference in value.",
+   "quote": "“This shall be redeemed for this,” it is not the case of a [valid] substitute",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "barred-thing-and-its-price": [
+  {
+   "find": "taint-only-on-what-could-be-offered",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:4",
+   "account": "A man pays a prostitute. If he gave money, it is permitted. If he gave wine, oil, flour or the like, which are offered on the altar, it is forbidden for the altar. Dedicated animals given to her are permitted. Common birds are disqualified, for scripture says \"for any vow\".",
+   "quote": "wine, oil, flour and anything similar which is offered on the altar, it is forbidden for the altar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "where-the-unlabelled-goes": [
+  {
+   "find": "where-the-unlabelled-goes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 7:2",
+   "account": "For dedications the default is the other way. Unspecified dedications go to the repairs of the Temple.",
+   "quote": "Unspecified dedications go to the repairs of the Temple.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-for-many-or-one-for-one": [
+  {
+   "find": "one-for-many-or-one-for-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:2",
+   "account": "One can substitute across herd and flock, sheep and goat, male and female, whole and blemished. One for two, two for one, one for a hundred, a hundred for one. Rabbi Shimon says only one for one, for the verse says \"it and its substitute\".",
+   "quote": "Rabbi Shimon says: one can only substitute one for one",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "set-aside-or-already-used": [
+  {
+   "find": "set-aside-or-already-used",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:1",
+   "account": "Muktzeh is an animal set aside for idolatry: it is forbidden, what is upon it is permitted. Ne'evad is one that was used for it: both are forbidden. In both cases it may be eaten.",
+   "quote": "Both it [the animal itself] and that which is upon it, are forbidden.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "do-not-release-it-to-the-dogs": [
+  {
+   "find": "do-not-release-it-to-the-dogs",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:5",
+   "account": "A dedicated animal that became a terefah may not be redeemed, since dedicated animals are not redeemed to be given to dogs.",
+   "quote": "since we may not redeem dedicated [animals] in order to give them to dogs to eat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-case-really-done-against-the-rule": [
+  {
+   "find": "we-did-it-so",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:1",
+   "account": "Rabbi Eliezer and the sages dispute if a shelamim's offspring is offered. Rabbi Joshua and Rabbi Papias testify that it is. Papias tells of a cow they had: they ate it on Pesah and its offspring as a shelamim on the festival.",
+   "quote": "I testify that we had a cow of a shelamim and we ate it on Pesah and we ate its offspring as a shelamim on the festival",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "roles-where-a-slip-counts-as-meant": [
+  {
+   "find": "error-as-good-as-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 2:3",
+   "account": "Rabbi Yose son of Rabbi Judah says that for a substitute they made error the same as intent. For a dedication they did not.",
+   "quote": "they made an error to be the same as intent when it comes to a substitute, but they did not make an error to be the same as intent when it comes to dedication",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "is-the-named-case-a-limit-or-an-example": [
+  {
+   "find": "exactly-the-two-named",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:3",
+   "account": "A prostitute's fee and a dog's price are barred. A dog's fee and a prostitute's price are permitted, since it says \"both of these\": two and not four.",
+   "quote": "both’ but not four",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "singled-out-to-teach-the-rest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 1:6",
+   "account": "Rabbi Shimon asks why the tithe is mentioned, when it is already included in the law of substitutes. To compare with it. The tithe is a private offering, so public ones are out. It is for the altar, so gifts for repairs are out.",
+   "quote": "Then why was it specially mentioned? In order to make a comparison with it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-what-they-really-disputed": [
+  {
+   "find": "restate-the-dispute",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:1",
+   "account": "Rabbi Eliezer says the offspring of a shelamim is not offered; the sages say it is. Rabbi Shimon says there is no dispute about the offspring's offspring: it is not offered. They disputed only the offspring itself.",
+   "quote": "there is no dispute between them as regards the offspring of the offspring of a shelamim",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "good-argument-and-the-rule-stands": [
+  {
+   "find": "scripture-stops-the-argument",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:4",
+   "account": "Dedicated animals, which a blemish spoils, are free of the ban on a prostitute's fee. Birds, which a blemish does not spoil, should then be free all the more. Scripture says \"for any vow\", and this brings in the bird.",
+   "quote": "Scripture says, “For any vow,” (Deuteronomy 23:19) this includes a bird.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "left-over-companion-given-to-another-in-need": [
+  {
+   "find": "the-extra-one-goes-to-who-needs-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 5:2",
+   "account": "He said that a male shall be an olah, and two males are born. One is offered as an olah, and the second is sold to persons who owe an olah; its money is hullin. The same with two females and a shelamim. For a tumtum or hermaphrodite, Rabban Shimon ben Gamaliel says no holiness attaches.",
+   "quote": "the second shall be sold to persons obligated to bring an olah and its money becomes hullin",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "put-to-pasture-until-time-settles-it": [
+  {
+   "find": "pasture-until-blemished",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:3",
+   "account": "A female is set aside for an asham. She grazes until unfit, is sold, and he brings an asham with the money. If he already brought one, the money goes to freewill-offerings. Rabbi Shimon would sell without waiting for a blemish. An asham whose owner died or was already atoned for also grazes and is sold, for freewill-offerings; Rabbi Eliezer says it is left to die, and Rabbi Elazar says he brings burnt offerings with the money.",
+   "quote": "An asham whose owner died or whose owner obtained atonement [through another animal] goes out to pasture until unfit for sacrifice. It is then sold and its money goes for freewill-offerings.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-what-cannot-be-settled-there-is-brought-in": [
+  {
+   "find": "carries-its-own-remedy",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 3:5",
+   "account": "Other dedications come from outside the land; a firstborn and a tithed animal do not. If these did come whole, they are offered. Rabbi Shimon gives the reason: they have a remedy wherever they are, while the others stay holy although blemished.",
+   "quote": "Because a first-born and an animal tithed have a remedy wherever they are",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lost-one-turns-up-after-its-replacement": [
+  {
+   "find": "the-lost-one-turns-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 4:2",
+   "account": "A lost sin offering was replaced and the replacement offered. If the first is found, it is left to die. If it was money that was lost, a hatat was brought, and the money is then found, it goes to the Dead Sea.",
+   "quote": "If one set aside a hatat and it was lost and he sacrificed another in its place, if then the first [animal] is found, it is left to die.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-lost-one-turns-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 4:3",
+   "account": "Lost and found before the duty is done, in every mix of money and animals: a blemished animal is sold, he brings one hatat from both sums, and the rest is a freewill-offering. If both animals are unblemished, Rabbi says one is offered and one left to die. The sages say it is left to die only if found after atonement, and money goes to the Dead Sea only then.",
+   "quote": "the only hatat which is left to die is a case where it is found after the owners obtained atonement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-lost-one-turns-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 4:1",
+   "account": "A sin offering past its year, or lost and found blemished: if the owners are already atoned for, it is left to die. If not, it grazes until unfit, is sold, and another is bought.",
+   "quote": "If the owners obtained atonement [afterwards, through another animal], is left to die",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-lost-one-turns-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 4:4",
+   "account": "A blemished sin offering is sold and another bought. Rabbi Elazar son of Rabbi Shimon says: if the second was offered before the first was killed, the first is left to die, since the owners already have atonement.",
+   "quote": "if the second animal was offered before the first was killed, it is left to die, since the owners have [already] obtained atonement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "how-many-generations-the-mark-lasts": [
+  {
+   "find": "taint-stops-at-the-young",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:5",
+   "account": "The offspring of any animal disqualified for the altar are permitted for the altar. For the young of a terefah, Rabbi Eliezer says no, the sages yes. Rabbi Hanina ben Antigonus bars a clean animal that nursed from a terefah.",
+   "quote": "With regard to any animals that are disqualified for the altar, their offspring are permitted for the altar.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "taint-stops-at-the-young",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:3",
+   "account": "Of the fee and the dog's price, their offspring are permitted, since the verse says \"both of these\": they but not their young.",
+   "quote": "implying they but not their offspring",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counter-case-shows-another-trait-was-the-cause": [
+  {
+   "find": "the-counter-case-shows-the-true-cause",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 2:1",
+   "account": "It is said that public sacrifices override Shabbat and impurity and private ones do not. Rabbi Meir points to the high priest's griddle cakes and the Yom Kippur bull: private, and they override. So the matter depends on whether the time for the offering is fixed.",
+   "quote": "The matter therefore depends on [whether] the time [for the offering up] is fixed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "follows-what-was-given-for-it": [
+  {
+   "find": "in-place-of-not-beside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:3",
+   "account": "Two partners divide: one takes ten lambs, the other nine and a dog. All taken in place of the dog are forbidden for the altar. Those taken with the dog are valid.",
+   "quote": "all those taken in place of the dog are forbidden [for the altar], but those taken with a dog are valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "in-place-of-not-beside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 6:2",
+   "account": "\"Take this lamb as your fee\": even if there are a hundred, all are forbidden for the altar. If a man gives a lamb so that his fellow's bondwoman will lie with his servant, Rabbi Meir says it is no fee and the sages say it is.",
+   "quote": "even if there are a hundred lambs, they are all forbidden",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "purpose-class-fixed-value-on-top": [
+  {
+   "find": "grade-is-not-changed-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 7:3",
+   "account": "Neither altar gifts nor gifts for repairs may be changed from one holiness to another. One may dedicate their value and may proscribe them. If they die they are buried; Rabbi Shimon says that those for repairs are redeemed.",
+   "quote": "may not be changed from one holiness to another",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-kind-its-own-way-out-and-no-stricter": [
+  {
+   "find": "each-to-its-own-disposal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 7:6",
+   "account": "Offerings slaughtered with the wrong time or place in mind are burned. All that is buried must not be burned, and all that is burned must not be buried. Rabbi Judah says that one who wishes to be strict may burn what is buried. They answer: he is not allowed to change.",
+   "quote": "They said to him: he is not allowed to change.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-to-its-own-disposal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 7:4",
+   "account": "The list for burial: a dedicated animal's miscarriage and placenta, the stoned ox, the heifer whose neck was broken, a metzora's birds, a nazirite's hair, a donkey's firstborn, meat in milk, hullin slaughtered in the court. Shimon says that the last is burned.",
+   "quote": "And the following are things which must be buried",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "each-to-its-own-disposal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Temurah 7:5",
+   "account": "The list for burning: chametz on Pesah, unclean terumah, orlah, mixed seeds in a vineyard. Of these, what is usually burned is burned and what is usually buried is buried. One may kindle with unclean terumah's bread and oil.",
+   "quote": "that which it is customary to burn is to be burned and that which it is customary to bury is to be buried",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Temurah.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

@@ -1,0 +1,1268 @@
+{
+ "doubt-default-by-who-can-answer": [
+  {
+   "find": "doubt-default-by-who-can-answer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:6 and 4:7",
+   "account": "When it is unknown whether something became unclean there is a default, and it differs by place and person. In public the doubtful case is clean. In an alley with something unclean in it, one who cannot be questioned is presumed clean, and one with the sense to answer is presumed unclean.",
+   "quote": "that lacks understanding to be inquired of is in a case of doubtful uncleanness presumed to be clean",
+   "source": "https://www.sefaria.org/Mishnah_Tahorot.3.6",
+   "scholar": "The Mishnah gives the rule without its reason. The verse behind it, on the suspected wife, who can be asked, is supplied by the Talmud (Sotah 28b).",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-falls-by-the-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:1",
+   "account": "A place goes from private to public and back, and any doubt arising in it is judged by what it is at the time. A dangerously ill man carried out and in again is judged likewise. Rabbi Shimon says the public domain causes a break.",
+   "quote": "while it is a private domain any condition of doubt arising in it is unclean but while it is a public domain any condition of doubt arising in it is deemed clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-falls-by-the-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:6",
+   "account": "Doubt in a private domain is unclean unless he says that he did not touch the unclean thing. In a public one it is clean unless he can say that he did.",
+   "quote": "A condition of doubt in a private domain is unclean unless he says, \"I did not touch the unclean thing.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-falls-by-the-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:2",
+   "account": "Clean and unclean are on two sides of the line, one in each domain, or one stands while the other passes, and contact is in doubt. Rabbi Joshua rules unclean and the sages clean.",
+   "quote": "There are four cases of doubt which Rabbi Joshua ruled are unclean and the sages rule are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-falls-by-the-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:3",
+   "account": "In a public domain a man climbs a tree that holds an uncleanness, or puts his hand into a hole that has one: the doubt is unclean. Whether he entered an unclean shop open to the public is a clean doubt. If he entered one of two shops and does not know which, it is unclean.",
+   "quote": "If one put his hand into a hole [in the wall] in which there was an object of uncleanness and there is doubt whether he did or did not touch it, such a condition of doubt is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "asked-together-asked-apart": [
+  {
+   "find": "asked-together-asked-apart",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:5",
+   "account": "There are two paths, one clean and one not. Two men each take one and neither knows which. By Rabbi Judah, if each asks for himself, both are ruled clean. If they ask together both are ruled unclean, because one of them surely is not.",
+   "quote": "if they asked for a ruling simultaneously, both are to be declared unclean",
+   "source": "https://www.sefaria.org/Mishnah_Tahorot.5.5",
+   "checked": "opened"
+  },
+  {
+   "find": "asked-apart-asked-together",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:6",
+   "account": "Two loaves, one unclean, are eaten by two men in turn, and each then prepares clean food. Rabbi Judah and Rabbi Yose say the same as before.",
+   "quote": "if each by himself asked for a ruling they are both to be declared clean, but if they asked simultaneously both are to be declared unclean. Rabbi Yose ruled: in either case they are both unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "like-runs-in-the-same-steps": [
+  {
+   "find": "numbered-rulings-and-the-opposite-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:1",
+   "account": "Thirteen rulings govern the carrion of a clean bird, and they are listed: intention, minimum bulk, waiting for sunset, guilt for entering the sanctuary and more. The list ends in a three-way dispute on whether slaughter or nipping cleanses it.",
+   "quote": "Thirteen rulings govern the carrion of a clean bird:There must be intention; It need not be rendered susceptible",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "numbered-rulings-and-the-opposite-case",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:3",
+   "account": "The carrion of an unclean bird is run through the same points. It must be rendered susceptible, no olive's worth defiles in the gullet, no waiting for sunset, no guilt for the sanctuary; intention and the burning of terumah stay as before.",
+   "quote": "The carrion of an unclean bird requires intention; and it must be rendered susceptible; It conveys food uncleanness if its minimum bulk is that of an egg",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unproven-claim-held-open": [
+  {
+   "find": "held-in-suspense",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:5",
+   "account": "Terumah is burned on account of six doubts, all named, such as found vessels and found spit, when it is certain that they were touched. Where touching them is itself in doubt, Rabbi Yose burns in a private domain. The sages only suspend it there, and in a public domain call it clean.",
+   "quote": "in a private domain the terumah is only held in suspense and in a public domain it is deemed clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "held-in-suspense",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:6",
+   "account": "Of two kinds of spittle one is possibly unclean and one surely clean. Terumah is suspended if someone touched, carried or shifted one in a private domain, and also if he touched one in a public domain while it was moist, or carried it moist or dry. If there was but one possibly unclean spittle, terumah is burned for it even in a public domain.",
+   "quote": "If there was but one [kind of possibly] unclean spittle and a person touched, carried or shifted it in a public domain, terumah is burned on account of it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whole-list-first-then-each-line-opened": [
+  {
+   "find": "list-first-then-each-line-opened",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:7",
+   "account": "The doubts the sages declared clean are listed: drawn water for a mikveh, floating uncleanness, liquids, hands, the public domain, ordinances of the scribes, non-sacred food, a sheretz, negaim, a nazirite vow, a first-born and sacrifices.",
+   "quote": "These are the cases of doubtful uncleanness that the sages declared to be clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "list-first-then-each-line-opened",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:8-13",
+   "account": "From floating uncleanness to sacrifices the lines are quoted in turn, most with a case or a dispute; the public domain is only repeated. The first line, drawn water for a mikveh, is not opened here but in Mikvaot 2:3. For floating uncleanness Rabbi Shimon splits vessels from ground, and Rabbi Judah going down into the water from coming up.",
+   "quote": "\"A doubt concerning an object of uncleanness that floated upon water:\" [It is clean] whether the water was in vessels or in the ground.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-then-when-does-it-hold": [
+  {
+   "find": "rule-first-then-when-it-applies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:7",
+   "account": "Wine is emptied from a cistern into jars. A sheretz found in the first jar condemns all the others, in the last only that one. The text asks when this applies: when each jar drew directly; if a ladle did, only the jar with the find is unclean. It asks again: only when the man examined the jars or covered them, but not both. If he did both, a find in one jar, in the cistern or in the ladle condemns the whole cistern.",
+   "quote": "When does this apply? When the wine was drawn directly with each jar, but if it was drawn with a ladle and a [dead] creeping thing was found in one of the jars, it alone is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "decide-it-rule-by-rule-not-by-kind": [
+  {
+   "find": "same-place-two-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:7",
+   "account": "A valley in summer is private for the laws of Shabbat and public for uncleanness. In the rainy season it is private in both respects.",
+   "quote": "in summer time is a private domain in respect of the laws of Shabbat, but as a public domain in respect of those of uncleanness; And in the rainy season it is regarded as a private domain in both respects.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-place-two-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:8",
+   "account": "A basilica is split the same way. Rabbi Judah tests by sight: if one standing at one door can see those who enter and leave at the other, it is private in both respects.",
+   "quote": "if one is standing at one door can see those that enter and leave at the other door, it is regarded as a private domain in both respects",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-place-two-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:9",
+   "account": "A covered forum is private for Shabbat and public for uncleanness, and so are its sides. Rabbi Meir says the sides are private in both respects.",
+   "quote": "Rabbi Meir says: the sides are regarded as a private domain in both respects.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-place-two-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:10",
+   "account": "Colonnades and a courtyard into which many enter by one door and leave by another are private for Shabbat and public for cleanness.",
+   "quote": "A courtyard into which many people enter by one door and leave by another, is a private domain in respect of Shabbat and a public domain in respect of the laws of cleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-means-fastened-not-touching": [
+  {
+   "find": "joined-for-harm-not-for-cure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:9",
+   "account": "A flow from one vessel to another, or a slope of dripping moisture, connects neither for uncleanness nor for cleanness. A pool of water connects for both.",
+   "quote": "A pool of water serves as a connective in respect both of uncleanness and cleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "graver-goods-are-traced-further": [
+  {
+   "find": "one-more-step-for-each-grade-of-holiness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 2:3-5",
+   "account": "In common food the first grade conveys and the second only invalidates; the third may be eaten in a dish mixed with terumah. In terumah the first and second convey and the third invalidates. In holy food the first three convey, the fourth is invalid, and the fifth may be eaten in a dish with holy food.",
+   "quote": "First, second and third [degrees of uncleanness] in holy foods are unclean and convey uncleanness; Fourth [degree of uncleanness] is invalid and causes no uncleanness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-more-step-for-each-grade-of-holiness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 2:7",
+   "account": "Rabbi Eliezer says that the three kinds are equal as sources. What differs is what they strike: a first grade conveys at two removes and invalidates one more in holy food, one and one in terumah, and only invalidates in common food.",
+   "quote": "conveys uncleanness at one remove and causes invalidity at one additional remove in the case of terumah; and causes invalidity in common food.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passes-and-fails-in-near-twins": [
+  {
+   "find": "paired-cases-then-the-general-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:3",
+   "account": "A thing lost and found on the same day is clean. Lost by day and found at night, lost at night and found by day, or found the next day, it is unclean. The general rule follows: if the night or part of it has passed over it, it is unclean.",
+   "quote": "This is the general rule: if the night or part of the night has passed over it, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "just-enough-is-too-little-once-you-draw": [
+  {
+   "find": "first-drop-takes-it-under",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:1",
+   "account": "Sauce, bean-mash and milk are first grade when fluid and second grade when solid. If they melt again and are exactly an egg's bulk, they are clean. If they are more, they stay unclean, since the first drop touched an egg's bulk as it came out.",
+   "quote": "But if it was more than the bulk of an egg they remain unclean, for as soon as the first drop issued forth it became unclean by contact with an egg's bulk.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "first-drop-takes-it-under",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:3",
+   "account": "A man with corpse uncleanness presses grapes of exactly an egg's bulk and the juice is clean, if he does not touch the liquid's place. With more it is unclean. If the presser is a zav, even one berry's juice is unclean, for that works by carrying.",
+   "quote": "If its bulk was exactly that of an egg, the juice remains clean provided he does not touch the place on which the liquid is",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "first-drop-takes-it-under",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:2",
+   "account": "A mass of olives falls into a heated oven. At exactly an egg's bulk the oven stays pure, with more it becomes unclean by the first drop. If the olives lay separated, even a se'ah of them leaves it clean. Before this, three sages name liquids that always stay first grade: oil, honey, wine.",
+   "quote": "If the olives were separated even if there was a se'ah of them, it remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "first-drop-takes-it-under",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:5",
+   "account": "Grapes dropped in an empty part of the wine-press are trodden on. If they were exactly an egg's bulk the contents stay clean; if more, the first drop takes uncleanness from the rest.",
+   "quote": "for so soon as the first drop came out it contracted uncleanness from the remainder whose bulk is that of an egg.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "watch-those-who-think-it-harmless": [
+  {
+   "find": "watch-those-who-think-it-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:1",
+   "account": "Olive-workers are locked in a press with objects that have midras uncleanness. Rabbi Meir says the press is unclean, Rabbi Judah clean. Rabbi Shimon says that if they regard the objects as clean, the press is unclean, and if they regard them as unclean, it stays clean. Rabbi Yose says it is unclean only because the am haaretz is not expert in the laws of hesset.",
+   "quote": "if they regard them as clean, the olive-press is deemed unclean; but if they regard them as unclean,the olive-press remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "watch-those-who-think-it-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:3",
+   "account": "The workers are brought to the cavern to immerse. Rabbi Meir says bringing them within its domain is enough; Rabbi Yose says to stand over them until they immerse. Rabbi Shimon says to stand over them if they regard the vessels as clean, and that it is not needed if they regard them as unclean.",
+   "quote": "if they regard the vessels as clean, one must stand over them until they immerse; but if they regard them as unclean, it is not necessary to stand over them until they immerse.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "added-guard-gives-way-first": [
+  {
+   "find": "lesser-law-lighter-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:11",
+   "account": "A doubt over an ordinance of the scribes is deemed clean, for instance whether he ate unclean food or whether three log of drawn water fell on him. But a doubt about a father of uncleanness, even a rabbinical one, is unclean.",
+   "quote": "But if a condition of doubt arose concerning a father of uncleanness even though it was only rabbinical, it is deemed unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "came-in-unasked-so-it-does-not-count": [
+  {
+   "find": "came-in-without-leave",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:5",
+   "account": "The wife of an am haaretz enters a haver's house to take out his son, his daughter or his cattle. The house remains clean, since she had entered it without permission.",
+   "quote": "the house remains clean, since she had entered it without permission.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "their-deed-counts-their-word-does-not": [
+  {
+   "find": "their-act-counts-their-plan-does-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:6",
+   "account": "If a deaf-mute, one not of sound senses or a minor intended the pigeon in the wine-press as food, it stays insusceptible. If they picked it up, it becomes susceptible.",
+   "quote": "since only an act of theirs is effective while their intention is of no consequence.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "key-seal-or-mark-and-what-each-hands-over": [
+  {
+   "find": "key-seal-or-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:7",
+   "account": "Clothes are left in the cubbies of the bath house attendants. Rabbi Elazar ben Azariah says they are clean; the sages say not, unless he gives him the key or the seal or left some sign on them. Clothes left with an Israelite are unclean unless he says he has watched over them carefully.",
+   "quote": "[they are not clean] unless he gives him the key or the seal or unless he left some sign on them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "key-seal-or-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:1",
+   "account": "One gives his key to an am haaretz and the house stays clean, since he gave him only the guarding of the key. In the same mishnah a potter goes down to drink: his inner pots stay clean, the outer ones do not. Rabbi Yose says that pots tied together are all clean.",
+   "quote": "One who gave over his key to an \"am haaretz\" the house remains clean, since he only gave him the guarding of the key.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "key-seal-or-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:1",
+   "account": "Vessels are forgotten in a courtyard shared with an am haaretz: they are unclean, even with tightly fitting lids. Rabbi Judah clears an oven with a tight lid; Rabbi Yose only one with a partition ten handbreadths high.",
+   "quote": "even an oven is unclean unless he made for it a partition ten handbreadths high.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-sample-is-shown-or-the-key-is-given": [
+  {
+   "find": "one-basket-before-the-priest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:4",
+   "account": "One who has finished gathering his olives puts aside one basketful, and Rabbi Meir says to put it in front of a priest. Rabbi Judah says he must hand over the key immediately, Rabbi Shimon within twenty-four hours.",
+   "quote": "One who had finished [the gathering of his olives] and put aside one basketful, let him put it [in the container] in front of a priest",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the priest has a claim on the basketful is a reader's inference; the text does not say why it is put before him.",
+   "checked": "opened"
+  }
+ ],
+ "purpose-sorts-the-act": [
+  {
+   "find": "purpose-at-intake-sets-exposure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:6",
+   "account": "What is designated for human food is susceptible until it is unfit for a dog; what is not designated is not susceptible until someone designates it. A pigeon that fell into a wine-press becomes susceptible if one means it for an idolater, not if one means it for a dog; Rabbi Yohanan ben Nuri says it is susceptible in that case too.",
+   "quote": "whatever is designated as food for human consumption is susceptible to uncleanness unless it is rendered unfit to be food for a dog",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "purpose-at-intake-sets-exposure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:5-6",
+   "account": "Olives left to soften for pressing become susceptible. If they are to be salted, Bet Shammai says they become so and Bet Hillel says not. Olives drying on a roof do not, even piled a cubit high; put in the house to putrify they do, even if he means to take them up later; put there only until he has secured his roof they do not.",
+   "quote": "If he put them in the house while he secured his roof or until he could take them elsewhere, they do not become susceptible to uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "strict-only-when-the-share-is-set-aside",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:4",
+   "account": "One puts grapes into the press from baskets or from the ground. Bet Shammai say with clean hands, or he defiles them. Bet Hillel say he may use unclean hands and then set aside his terumah in cleanness. From the grape-pot or from leaves, all agree on clean hands.",
+   "quote": "Bet Hillel says: he may put them in with unclean hands and then he may set aside his terumah in a condition of cleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-offering-opens-the-door": [
+  {
+   "find": "one-offering-for-five-doubts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:13",
+   "account": "A woman has had five doubtful miscarriages or five discharges of doubtful zivah. She brings only one sacrifice and may then eat other sacrifices, and has no obligation to bring the remainder.",
+   "quote": "she brings only one sacrifice and may then eat other sacrifices, she being under no obligation to bring the remainder.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-toward-the-light-minimum-only": [
+  {
+   "find": "counts-toward-the-light-minimum-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:4",
+   "account": "Hide, juice, bones, sinews, horns and hooves join together to make the minimum for food-uncleanness, but not for nevelah-uncleanness. An animal still in convulsions likewise can convey the first, and the second only when it is dead or its head is off. So more cases convey the lighter kind than the heavier.",
+   "quote": "[Scripture] has [thus] made more cases that convey food-uncleanness than those that convey nevelah-uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "counts-toward-the-light-minimum-only",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:2",
+   "account": "In a clean bird, feathers and down contract and convey uncleanness but do not count toward the minimum; beak and claws do both. Rabbi Ishmael counts the down, and Rabbi Yose the ends of the wings and tail, since they are left unplucked on fattened birds.",
+   "quote": "The large feathers and the down contract uncleanness and convey uncleanness but do not combine [with the flesh to constitute the prescribed minimum].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-to-a-higher-standard": [
+  {
+   "find": "kept-to-a-higher-standard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 2:8",
+   "account": "Common food prepared under the conditions of consecrated food is still regarded as common food. Rabbi Elazar bar Zadok says it is regarded as terumah, conveying at two removes and invalidating at one more.",
+   "quote": "Common food that was prepared under conditions proper to the cleanness of consecrated food is still regarded as common food.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "attention-dropped-guard-dropped": [
+  {
+   "find": "attention-dropped-guard-dropped",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:8",
+   "account": "A clean man had given up the thought of eating pure food. Rabbi Judah says it stays clean, since unclean people usually keep away from it; the sages say it is unclean. For his own hands the rule is flat: even if he says he knows they did not become unclean, they are, since hands are always busy.",
+   "quote": "even though he says, \"I know that my hands have not become unclean,\" his hands are unclean, since the hands are always busy.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-night-out-of-sight": [
+  {
+   "find": "one-night-out-of-sight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:3",
+   "account": "Lost and found on the same day, it is clean; if the night or part of it passed over it, unclean. Clothes spread out in a public domain stay clean, in a private one they do not, unless he watched them. A bucket that fell into the cistern of an am haaretz is unclean when the owner goes to fetch something to draw it up, since it was left for a time in that man's domain.",
+   "quote": "This is the general rule: if the night or part of the night has passed over it, it is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-loosely-cover-cleanly": [
+  {
+   "find": "take-loosely-cover-cleanly",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:7",
+   "account": "One takes olives for one pressing or two. Bet Shammai lets him scrape off what he needs in uncleanness but cover up in cleanness. Bet Hillel lets him cover up in uncleanness too. Rabbi Yose lets him dig with metal axes and carry it to the press in uncleanness.",
+   "quote": "he may scrape off [what he requires] in a condition of uncleanness, but he must cover up [what he takes] in a condition of cleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The translator's bracket reads 'cover up [what he takes]'; that the stock left behind is covered is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "by-what-it-lay-in": [
+  {
+   "find": "by-what-it-lay-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:4",
+   "account": "From baskets or spread on the ground, Bet Shammai wants clean hands and Bet Hillel allows unclean ones, with the terumah set aside in cleanness afterwards. From the grape-pot or from leaves, all agree that clean hands are needed.",
+   "quote": "[If they are taken] from the grape-pot or from what was spread out on leaves, all agree that they must be put in with clean hands",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "by-what-it-lay-in",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:5",
+   "account": "One eats grapes from the baskets or the ground, and they burst and drip into the press: it stays clean. If he eats from the grape-basket or from leaves and a berry drops into the vat, all is clean if it has a seal and unclean if it has none.",
+   "quote": "If it has a seal all in the vat remains clean; But if it has no seal, all in the vat becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "in-by-naming-out-when-fit-for-none": [
+  {
+   "find": "in-by-naming-out-when-fit-for-none",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:6",
+   "account": "A general rule is given for clean food. What is designated for human food is susceptible unless it is made unfit to be food for a dog. What is not so designated is not susceptible unless it is designated for human consumption. The case is a pigeon that fell into a wine-press: meant for an idolater it is susceptible, meant for a dog it is not. Rabbi Yohanan ben Nuri says it is. If a deaf-mute, one of unsound senses or a minor meant it as food, that does nothing; if they picked it up it becomes susceptible, since only their act counts.",
+   "quote": "whatever is designated as food for human consumption is susceptible to uncleanness unless it is rendered unfit to be food for a dog",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That a change of mind does not take it out is a reader's inference; only the dog test is stated.",
+   "checked": "opened"
+  }
+ ],
+ "holder-keeps-until-the-taker-proves": [
+  {
+   "find": "who-wants-to-take-must-prove",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:12",
+   "account": "The doubt concerning first-borns covers human and cattle, unclean beast and clean. It is deemed clean, and the reason given is a rule of proof: the one who wishes to extract from his fellow bears the burden.",
+   "quote": "for the one who wishes to extract from his fellow bears the burden of proof.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ask-the-intruder-what-he-touched": [
+  {
+   "find": "believed-on-one-point",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:2",
+   "account": "Something unclean is found in front of olive-workers or grape harvesters. They are believed when they say they did not touch it, and so are the young children among them.",
+   "quote": "they are believed to say, \"We have not touched it.\" And the same law applies also to the young children among them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "believed-on-one-point",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:8",
+   "account": "A dead sheretz is found on the leaves in the press. The olive-press men are asked whether they can say that they did not touch it.",
+   "quote": "If it was found on the leaves, the olive-press men shall be asked whether they can say, \"we did not touch it.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "who-near-it-has-a-claim-on-it": [
+  {
+   "find": "standing-beside-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:9",
+   "account": "A woman goes in for bread for a poor man and comes out to find him beside loaves of terumah; another finds her friend raking coals under a pot of terumah. Rabbi Akiva says unclean, the sages clean. Rabbi Eliezer ben Pila asks why, and answers that women are gluttonous, and each may be suspected of uncovering her neighbour's pot to know what she cooks.",
+   "quote": "when she came out she found him standing at the side of loaves of terumah",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "table-of-witnesses-and-his-own-word": [
+  {
+   "find": "witness-count-against-his-own-word",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:9",
+   "account": "One witness says a man became unclean and he denies it: he is clean. If two say so and he denies it, Rabbi Meir says unclean and the sages believe him about himself. Two against one win both ways, in any domain. One against one, men or women, is unclean in a private domain and clean in a public one.",
+   "quote": "If two witnesses say, \"You have become unclean,\" and he says, \"I have not become unclean,\" Rabbi Meir says: he is unclean. But the sages say: he may be believed on his own evidence.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mixed-sum-takes-the-lower-grade": [
+  {
+   "find": "two-halves-of-unlike-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:5",
+   "account": "Half an egg of first grade and half of second make an egg of second grade. A whole egg of first and a whole egg of second make first grade; if they are divided, each part is second. If the two parts fall on a terumah loaf separately they make it unfit; if together, they give it second grade.",
+   "quote": "may be combined together to convey uncleanness according to the lighter grade of the two.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "two-halves-of-unlike-grade",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:6",
+   "account": "Two eggs of first grade and two of second are mixed. Divided in two, each half is still first grade; divided in three or four, each part is second. The same is worked out for second and third grade.",
+   "quote": "But if they were divided into three or four parts, each is regarded as having second grade.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-innocent-story-or-drop-it": [
+  {
+   "find": "one-innocent-story-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:7",
+   "account": "A child is found beside a graveyard with lilies that grow only in a place of uncleanness. He is clean, for another person may have gathered them and given them to him. A donkey's harness in a graveyard is clean as well.",
+   "quote": "he is nevertheless clean, for I could say that another person gathered them and gave them to him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-innocent-story-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:8",
+   "account": "A child is found beside dough with a piece of it in his hand. Rabbi Meir says the dough is clean. The sages say unclean, since it is the nature of a child to slap dough.",
+   "quote": "But the sages say that it is unclean, since it is the nature of a child to slap dough.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-innocent-story-is-enough",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:4",
+   "account": "A house was left closed and is found open. The sages keep it clean, since thieves who had been there may have changed their mind and gone away. Rabbi Meir says it is unclean.",
+   "quote": "though thieves had been there, they may have changed their mind and gone away.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "known-state-holds-until-known-change",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:12",
+   "account": "A doubt about negaim is clean at the beginning, before it had been determined to be unclean. After it was so determined, a doubt is unclean.",
+   "quote": "it is deemed clean in the beginning before it had been determined to be unclean, but after it had been determined to be unclean, a condition of doubt is deemed unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "left-so-and-found-so": [
+  {
+   "find": "found-not-as-it-was-left",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:2",
+   "account": "An am haaretz is left alone in a house. Left awake and found awake, asleep and asleep, or awake and found asleep, the house stays clean. Left asleep and found awake, Rabbi Meir says the house is unclean, and the sages only what he can reach.",
+   "quote": "If he left him asleep and found him awake, the house is unclean, the words of Rabbi Meir.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "found-not-as-it-was-left",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:4",
+   "account": "A house left open and found open, locked and locked, or open and found locked, stays clean. If it was closed and is found open, Rabbi Meir says unclean. The sages say clean, since thieves may have been there and changed their mind.",
+   "quote": "One who left his house open and found it open, or locked and found it locked, or open and found it locked, it remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "as-found-so-it-was": [
+  {
+   "find": "as-found-so-it-was",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:5",
+   "account": "All cases of uncleanness are judged by how they look when found. If unclean then, assumed unclean all the time; if clean then, clean; so too covered and uncovered. A needle found full of rust or broken is clean.",
+   "quote": "for all doubtful cases of uncleanness are determined according to their appearance at the time they are found.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "as-found-so-it-was",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:7",
+   "account": "A man touched someone in the night and did not know whether he was alive or dead; in the morning he found him dead. Rabbi Meir says he is clean. The sages say unclean, since doubtful cases follow how things look when they are discovered.",
+   "quote": "in the morning when he got up he found him to be dead: Rabbi Meir says that he is clean. But the sages rule that he is unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "as-found-so-it-was",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:9",
+   "account": "A sheretz is found burnt upon the olives, or a rag completely worn out. The olives stay clean, because the case follows how the thing looked when it was found.",
+   "quote": "If it was found burnt upon the olives, and so also in the case of a rag that was completely worn out, [the olives remain] clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "could-it-have-got-there": [
+  {
+   "find": "far-enough-for-it-to-dry",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:8",
+   "account": "Dough shows traces of hens' pecking and there is unclean liquid in the house. If there was distance enough for the hens to dry their mouths on the ground, it is clean; for a cow or dog, to lick its tongue; for other beasts, for the tongue to dry. Rabbi Eliezer ben Jacob clears a smart dog, for it does not leave food to go after water.",
+   "quote": "if there was distance enough between the liquid and the loaves for the hens to dry their mouths on the ground, the dough is clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "far-enough-for-it-to-dry",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:2",
+   "account": "Olive-workers go in and out of a press where there is unclean liquid. If there is space between the liquid and the olives for their feet to dry on the ground, they remain clean.",
+   "quote": "if there is space enough [on the ground] between the liquid and the olives for their feet to be dried on the ground, the olive workers remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "passing-harm-or-standing-harm": [
+  {
+   "find": "harm-in-motion-has-no-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:3",
+   "account": "A weasel with a dead sheretz or a dog with carrion passes between clean people, or they pass it: the doubt is clean, since the uncleanness had no resting place. If the animals were picking at it on the ground and a man went there and does not know whether he touched it, the doubt is unclean, since it had one.",
+   "quote": "their condition of doubt is deemed clean, since the uncleanness , had no resting place.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "harm-in-motion-has-no-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:2",
+   "account": "A weasel with a dead sheretz in its mouth passes over loaves of terumah, and it is doubtful whether the sheretz touched them. The loaves are clean.",
+   "quote": "it is doubtful whether the sheretz did or did not touch them, in such condition of doubt [the loaves] are clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "harm-in-motion-has-no-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:1",
+   "account": "A loaf is thrown among keys or a key among loaves, one of them unclean, and what was clean stays clean. Rabbi Judah divides it: a loaf thrown among keys becomes unclean, a key thrown among loaves leaves them clean.",
+   "quote": "if a loaf was thrown among keys the former becomes unclean, but if a key was thrown among loaves the latter remain clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-falls-by-the-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:6",
+   "account": "A man speaking at the edge of a cistern squirts some spittle, and it is in doubt whether it reached the cistern. The doubt is regarded as clean. The place is not named as private or public here.",
+   "quote": "there arises the doubt whether it reached the cistern or not, the condition of doubt is regarded as clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hold-the-suspect-not-its-contacts": [
+  {
+   "find": "strict-on-catching-lenient-on-passing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:9",
+   "account": "An unclean person stretched his foot among clean liquids, or held out an unclean loaf between them, and it is in doubt whether they were touched: unclean. A stick with unclean liquid at its end was thrown among clean loaves and it is in doubt whether it touched: clean.",
+   "quote": "If a man had in his hand a stick on the end of which there was an unclean liquid and he threw it among clean loaves and there is doubt whether it touched them or not",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "usual-act-gets-the-benefit": [
+  {
+   "find": "does-this-happen-by-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:1",
+   "account": "In a public domain lie a dead sheretz and a dead frog, or there are two paths, one unclean and one clean. A man went by one, or shifted or overshadowed one, and does not know which. Rabbi Akiva says unclean, the sages clean.",
+   "quote": "if there were two paths, the one unclean and the other clean, and a man walked through one of them but it is not known which",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "does-this-happen-by-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:2",
+   "account": "A man touched something and does not know which it was: again Rabbi Akiva says unclean and the sages clean. Rabbi Yose says unclean in every case except the path, since people usually walk but do not usually touch.",
+   "quote": "since it is the usual custom for people to walk but it is not their usual practice to touch.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-bad-one-in-town": [
+  {
+   "find": "one-in-town-taints-every-unknown",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:8",
+   "account": "If there is in the town one who is not of sound sense, a Gentile or a Samaritan woman, all spit found there is deemed unclean. If a woman trod on a man's clothes or sat with him in a boat, they stay clean if she knew he eats terumah; if not, he must ask her.",
+   "quote": "If there was in the town one who was not of sound sense, a Gentile, or a Samaritan woman, all spit encountered in the town is deemed unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-in-town-taints-every-unknown",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:7",
+   "account": "A man sits in a public domain, and someone treads on his clothes, or spits and he touches the spit. For the spit terumah is burnt; for the clothes the majority is followed. If he slept there, his clothes are unclean to Rabbi Meir and clean to the sages.",
+   "quote": "on account of the spit terumah must be burnt, but on account of the clothes the majority principle is followed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "maybes-do-not-multiply": [
+  {
+   "find": "doubts-do-not-add-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:4",
+   "account": "Did he enter the courtyard or the house, was the uncleanness there, was it enough, was it unclean, did he touch it? In a private domain any such doubt is unclean, in a public one clean. Rabbi Elazar parts from this at one point: a doubt whether he entered is clean, a doubt whether he touched is unclean.",
+   "quote": "However many doubts and doubts about doubts that you can multiply, a condition of doubt in a private domain is unclean, and in a public domain it is deemed clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "unbroken-work-shows-where-he-was": [
+  {
+   "find": "while-the-mill-turned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:4",
+   "account": "A haver's wife leaves the wife of an am haaretz grinding grain in her house. If the handmill stopped, the house is unclean; if it did not, only what she can reach. With two women the house is unclean in either case, says Meir, since one grinds while the other goes about touching. The sages again say only what she can reach.",
+   "quote": "If there were two women, the house is unclean in either case, since while the one is grinding, the other can go about touching",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "guard-is-worth-what-he-sees": [
+  {
+   "find": "guard-judged-by-his-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:5",
+   "account": "An am haaretz is left in the house to guard him. If he can see those who enter and leave, only food, liquids and uncovered earthenware are unclean. If he cannot see them, all is unclean, even though the man has to be led and even though he was bound.",
+   "quote": "And if he cannot see either those who enter or those who leave, even though the am haaretz has to be led and even though he was bound, all is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trust-by-topic-not-by-person": [
+  {
+   "find": "believed-on-one-point",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:6",
+   "account": "Tax collectors make a house unclean. If a Gentile was with them they are believed when they say they did not enter, but not when they say they did not touch anything.",
+   "quote": "If a Gentile was with them they are believed if they say, \"we did not enter\" but they are not believed if they say \"we didn't touch anything.\"",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tell-the-keeper-how-strict-you-are": [
+  {
+   "find": "grade-by-what-the-keeper-knows",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:2",
+   "account": "Vessels deposited with an am haaretz have corpse and midras uncleanness. If he knew that the depositor eats terumah, they are free of the first but keep the second. Rabbi Yose says clothes in a tightly packed chest have midras, loosely packed only madaf, even though the owner has the key.",
+   "quote": "If he knew that he eats terumah, they are free from corpse uncleanness but are unclean with midras uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text has only 'he knew that he eats terumah'; taking it as the keeper knowing this of the owner is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "sort-the-exposed-by-depth": [
+  {
+   "find": "outer-row-takes-the-exposure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:1",
+   "account": "A potter leaves his pots and goes down to drink. The innermost pots remain clean and the outer ones are unclean. Rabbi Yose says this is so only when they are not tied together; tied together, all are clean.",
+   "quote": "A potter who left his pots and went down to drink: the innermost pots remain clean but the outer ones are unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That passers-by may have touched the outer pots is a reader's inference; the text gives no reason.",
+   "checked": "opened"
+  }
+ ],
+ "one-doubt-answered-differently-for-each-it-touches": [
+  {
+   "find": "one-doubt-two-verdicts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:4",
+   "account": "A raven carries an olive's bulk of corpse, and it is doubtful whether it overshadowed a person or vessels in a private domain. The person's doubt is unclean, the vessels' doubt clean.",
+   "quote": "The person's condition of doubt is deemed to be unclean But the vessels’ condition of doubt is deemed clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-doubt-two-verdicts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 2:1",
+   "account": "A woman who immersed that day empties a pot with unwashed hands and sees liquid on them. It is uncertain whether it splashed from the pot or a stalk touched her hands. The vegetables are invalid but the pot remains clean.",
+   "quote": "it is uncertain whether it was splashed from the pot or whether a stalk had touched her hands, the vegetables are invalid but the pot remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-doubt-two-verdicts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:10",
+   "account": "Rabbi Yose says a doubt about liquids is unclean for food and clean for vessels. His case is dough made from one of two jars, one unclean and one clean, when it is not known which was used.",
+   "quote": "a condition of doubt in the case of liquids is deemed unclean in respect of food and clean in respect of vessels.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "second-result-judged-by-whether-the-first-still-exists": [
+  {
+   "find": "both-still-on-the-table",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:3",
+   "account": "He walks one path, prepares clean foods which are eaten, is sprinkled twice, immerses and becomes clean, then walks the second path and prepares food. The latter is clean. If the first foods still exist, both are suspended. If he had not become clean in between, the first is suspended and the second burnt.",
+   "quote": "If the first foods were still in existence both must be held in suspense. If he had not become clean in the meantime, the first is held in suspense and the second must be burnt.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "both-still-on-the-table",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 5:4",
+   "account": "The same three outcomes are told of a man who touches a sheretz or a frog, immerses, and then touches the other.",
+   "quote": "If he did not immerse in the meanwhile, the first are held in suspense and the second must be burnt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "check-what-they-really-disputed": [
+  {
+   "find": "say-what-the-quarrel-was-about",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:3",
+   "account": "Rabbi Eliezer calls the sap that issues from olives clean and the sages unclean. Rabbi Shimon says they did not dispute that such sap is clean. They disputed what comes from the vat: that Rabbi Eliezer says is clean and the sages unclean.",
+   "quote": "But about what did they dispute? About that which comes from the vat: That Rabbi Eliezer says is clean And the sages say is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "slow-way-by-waiting-or-fast-way-by-effort": [
+  {
+   "find": "clean-by-what-it-is-made-of",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:8",
+   "account": "Vessels of the olive-press, wine-press and basket-press need only be dried if they are of wood. If they are of reed grass, they are left unused for twelve months or scalded in hot water. Rabbi Yose says that to put them in the current of the river is sufficient.",
+   "quote": "But if they are of reed grass they must be left unused for twelve months, or they must be scalded in hot water.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "joined-when-hit-or-joined-later": [
+  {
+   "find": "stuck-before-or-stuck-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:7",
+   "account": "Loaves stuck together all become first grade if a sheretz defiled one, second if a liquid did, third if hands did. When they are separated, each still has that grade.",
+   "quote": "if one of them was defiled from a sheretz, they all become unclean in the first degree; If they were then separated they are still regarded as having first degree uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stuck-before-or-stuck-after",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:8",
+   "account": "Others stick to a piece that is already first grade, and all are first grade while stuck. After separation it stays first and they are second. With an original of second grade they fall to third, and with an original of third grade the others stay clean throughout.",
+   "quote": "If they were separated, it still remains unclean in the first degree but all the others are have only second degree uncleanness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harm-by-the-one-in-between": [
+  {
+   "find": "what-soiled-you-did-not-soil-me",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:7",
+   "account": "Three sages differ on what the outer parts of vessels defiled by liquids can do. Shimon the brother of Azariah says neither view is right: the outer parts act through liquids, which defile at one remove and disqualify at a second. The refrain is quoted for this as well.",
+   "quote": "liquids that were defiled from the outer parts of vessels defile at one remove and disqualify at a second remove.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-binds-the-parts-carries-it-through": [
+  {
+   "find": "the-wet-link-carries-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 1:9",
+   "account": "Among holy loaves with holy water in their hollows, one unclean loaf makes all unclean. Among terumah loaves it reaches two and invalidates one more. If there was dripping liquid between them, all become unclean even in the case of terumah.",
+   "quote": "If there was dripping liquid between them, even in the case of terumah all become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-wet-link-carries-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 2:1",
+   "account": "A woman touches a leaf outside the pot at a dry spot: it alone becomes unclean, even if it is an egg's bulk. At a wet spot, a leaf of an egg's bulk makes everything unclean and a smaller one only itself. If the leaf is put back into the pot, all becomes unclean. If she was herself unclean from one with corpse uncleanness, wet or dry makes no difference: the leaf's bulk alone decides.",
+   "quote": "touched a leaf outside the pot on a dry spot, even though the leaf had an egg's bulk of volume, it alone becomes unclean while all the rest remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-wet-link-carries-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:8",
+   "account": "Dough lies at the high end of a sloping trough with moisture at the low end. Three pieces that together make an egg's bulk do not combine there, but two do. If the liquid was level, even pieces the size of a mustard seed combine. Rabbi Yose combines the two only when they compress liquid between them, and Rabbi Dosa does not combine crumbled food at all.",
+   "quote": "If the liquid was level, even though the piece was the size of a mustard seed they are combined together.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-far-by-how-it-lies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:8",
+   "account": "A sheretz in the milling stones makes only the touched spot unclean, unless moisture was running, and then all is. If it touched the mass of olives, even a barley grain's bulk of it, the mass is unclean.",
+   "quote": "only the place that it has touched becomes unclean. But if moisture was running, all become unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "how-far-by-how-it-lies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:9",
+   "account": "If it was on broken-off pieces and touched an egg's bulk, the entire mass is unclean. If those pieces lay on other broken-off pieces, only the touched place is.",
+   "quote": "If it was found on broken off pieces that lay upon other broken off pieces, even though it touched as much as an egg's bulk, only the place it touched becomes unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "order-of-filling-shows-what-to-reject": [
+  {
+   "find": "trace-it-by-order-of-drawing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:7",
+   "account": "A cistern is emptied into jars and a dead sheretz is found. In the first jar, all the others are unclean; in the last, only that one. This is for drawing with each jar itself; with a ladle only the one jar is unclean. All this holds if he examined the jars or covered them but not both; if he did both, a find in one jar makes the whole cistern unclean, and so does a find in the cistern or the ladle.",
+   "quote": "If one is emptying out the cistern [into jars] and a [dead] sheretz was found in the first jar, all the other jars are deemed unclean; but if it was found in the last, only that one is unclean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "trace-it-by-order-of-drawing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 4:4",
+   "account": "Water is drawn in ten buckets and a sheretz is found in one: it alone is unclean. If one vessel was poured into another and the sheretz is in the lower one, the upper one remains clean.",
+   "quote": "If one poured out from one vessel into another and a dead sheretz was found in the lower vessel, the upper one remains clean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "trace-it-by-order-of-drawing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:9",
+   "account": "A find among the olives lying on the roof leaves the vat clean. A find in the vat makes the olives on the roof unclean too.",
+   "quote": "If it was found [on olives that were lying] on the roof, [the olives in] the vat remain clean. If it was found in the vat, [the olives on] the roof are [also] regarded as unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lost-as-far-as-he-could-reach": [
+  {
+   "find": "as-far-as-he-can-reach",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:3",
+   "account": "Craftsmen are left in a house. Rabbi Meir says the house is unclean. The sages say only the part where they can stretch out their hand and touch.",
+   "quote": "the only part that is unclean is where they can stretch out their hand and touch it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "as-far-as-he-can-reach",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 7:6",
+   "account": "If tax collectors entered, the house is unclean. If thieves did, only where their feet stepped is unclean, and there only food, liquids and open earthenware; couches and tightly covered vessels stay clean. If a Gentile or a woman was with the thieves, all is unclean.",
+   "quote": "If thieves entered a house, only that part in which the feet of the thieves have stepped is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-later-form-with-its-own-status": [
+  {
+   "find": "grade-follows-the-state-of-the-stuff",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:1",
+   "account": "Sauce, bean-mash and milk are unclean in the first degree while fluid. If they turn solid they become unclean in the second degree. If they melt again and were exactly an egg's bulk they are clean. If they were more they remain unclean, for the first drop that came out was made unclean by contact with an egg's bulk.",
+   "quote": "Sauce, bean-mash and milk, when in a condition of fluidity, are unclean in the first degree. If they turned solid they become unclean in the second degree.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "grade-follows-the-state-of-the-stuff",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:2",
+   "account": "Rabbi Meir says oil always remains unclean in the first degree. The sages say honey also, and Rabbi Shimon Shezuri says wine too.",
+   "quote": "Rabbi Meir says: oil always remains unclean in the first degree. And the sages say: honey also. Rabbi Shimon Shezuri says: also wine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "measured-now-so-free-and-bound-again": [
+  {
+   "find": "present-size-decides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 3:4",
+   "account": "An egg's bulk of food, an olive's bulk of corpse, a lentil's bulk of sheretz and others are left in the sun and shrink: they become clean and no guilt falls on account of them. If they are then left in the rain and swell, they are unclean and guilt is incurred again.",
+   "quote": "If they were then left out in the rain and they swelled, they become unclean and guilt is incurred on account of them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-at-the-first-step-or-only-at-the-last": [
+  {
+   "find": "all-of-it-or-the-first-touch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 8:9",
+   "account": "A stick is completely covered with unclean liquid. Rabbi Joshua says it becomes clean as soon as it touches the water of the mikveh. The sages say only when the whole of it is immersed.",
+   "quote": "as soon as it has touched the [water in the] mikveh, it becomes clean, the words of Rabbi Joshua. But the sages say: only when the whole of it is immersed.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "not-finished-while-more-is-still-to-come": [
+  {
+   "find": "not-finished-while-more-is-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:1",
+   "account": "The question is at what stage olives become susceptible. Bet Shammai says when they exude moisture in the vat, not in the basket, and Rabbi Shimon puts that at three days. Bet Hillel says when three olives stick together. Rabban Gamaliel says when their preparation is finished, and the sages agree with him.",
+   "quote": "Rabban Gamaliel says: as soon as their preparation is finished, and the sages agree with his view.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "not-finished-while-more-is-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:2",
+   "account": "He has finished gathering but means to buy more, or finished buying but means to borrow, or mourning, a wedding feast or another hindrance came. Then even if zavim and zavot trample over them, the olives stay clean. If unclean liquid falls on them, only the place it touches is unclean.",
+   "quote": "If he finished the gathering but intended to buy some more, or if he had finished buying but intended to borrow some more",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "not-finished-while-more-is-meant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 9:3",
+   "account": "When their preparation is finished they are susceptible, and unclean liquid that falls on them makes them unclean. On the sap Rabbi Eliezer and the sages differ. Rabbi Shimon then restates the quarrel: they never disputed the sap of the olives, only what comes from the vat.",
+   "quote": "they did not dispute the ruling that sap that issues from olives is clean. But about what did they dispute? About that which comes from the vat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "less-care-and-the-harm-runs-further": [
+  {
+   "find": "kept-to-a-higher-standard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 2:6",
+   "account": "The third grade in terumah invalidates holy food prepared at the holy standard. If that food was prepared only at the terumah standard, the harm goes further: it conveys at a first and a second remove and invalidates at one more.",
+   "quote": "But if it was only prepared under conditions of cleanness appropriate to terumah, it conveys uncleanness at a first and at a second remove",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "takes-over-its-grade-or-a-fixed-one": [
+  {
+   "find": "kept-to-a-higher-standard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 2:2",
+   "account": "Rabbi Eliezer says one who eats food takes the food's own grade: first, second or third. Rabbi Joshua says second for the first two, and for the third second towards holy things only. All this applies to common food prepared at the terumah standard.",
+   "quote": "All this applies to common food that was prepared in condition of cleanness that is appropriate for terumah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "did-he-go-in-or-did-he-touch": [
+  {
+   "find": "doubts-do-not-add-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 6:5",
+   "account": "A man entered a valley in the rainy season and does not know whether he entered the field with the uncleanness. Rabbi Elazar rules clean and the sages unclean.",
+   "quote": "I went into that place but I do not know whether I entered that field or not: Rabbi Elazar rules that he is clean; But the sages rule that he is unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-line-moves-with-the-workers": [
+  {
+   "find": "same-place-two-classes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:8",
+   "account": "The space between the rollers and the grape skins is regarded as public. The vineyard in front of the harvesters is private and what is behind them is public. This is so when the public enter at one end and go out at the other.",
+   "quote": "A vineyard in front of the grape harvesters is deemed to be a private domain and one which is behind the harvesters is deemed to be a public domain.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trusted-as-far-as-he-can-be-seen": [
+  {
+   "find": "guard-judged-by-his-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Tahorot 10:2",
+   "account": "The workers of the olive-press may go outside the door and relieve themselves behind the wall and still be deemed clean. The limit is how far they can be seen.",
+   "quote": "How far may they go and still be deemed clean? As far as they can be seen.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Tahorot.10?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

@@ -224,6 +224,38 @@
    "checked": "opened"
   }
  ],
+ "exit-rite": [
+  {
+   "find": "win-closed-with-common-thanks",
+   "work": "1 Maccabees",
+   "date": "about 100 BC",
+   "place": "1 Maccabees 4:23-25",
+   "account": "After the camp at Emmaus is plundered they return home. They sing a song of thanksgiving and praise heaven, because he is good and his mercy endures forever. The writer closes: Israel had a great deliverance that day.",
+   "quote": "Then they returned home, and sang a song of thanksgiving, and gave praise to heaven, because he is good, because his mercy endures forever.",
+   "source": "https://ebible.org/eng-web/1MA04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "win-closed-with-common-thanks",
+   "work": "1 Maccabees",
+   "date": "about 100 BC",
+   "place": "1 Maccabees 4:54-56",
+   "account": "When the new altar is dedicated with songs and instruments, all the people fall on their faces and praise heaven for their success. They then celebrate for eight days with offerings.",
+   "quote": "All the people fell on their faces, worshiped, and gave praise toward heaven, which had given them good success.",
+   "source": "https://ebible.org/eng-web/1MA04.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "win-closed-with-common-thanks",
+   "work": "1 Maccabees",
+   "date": "about 100 BC",
+   "place": "1 Maccabees 5:54",
+   "account": "The people brought from Gilead go up to mount Zion with gladness. They offer whole burnt offerings because not one of them was slain until they returned in peace.",
+   "quote": "They went up to mount Zion with gladness and joy, and offered whole burnt offerings",
+   "source": "https://ebible.org/eng-web/1MA05.htm",
+   "checked": "opened"
+  }
+ ],
  "debt-paid-somewhere": [
   {
    "find": "old-harm-remembered-and-answered",
@@ -1161,7 +1193,7 @@
    "checked": "opened"
   }
  ],
- "stops-when-its-driver-looks-away": [
+ "what-one-person-quietly-held-up": [
   {
    "find": "order-giver-silenced-at-start",
    "work": "1 Maccabees",
@@ -1683,6 +1715,28 @@
    "account": "Ptolemy, holding the coast cities, sends to Demetrius to make a covenant. He offers him the daughter whom Alexander has, and his father's kingdom, saying Alexander tried to kill him. He takes her from Alexander and gives her to Demetrius, and their enmity is openly seen.",
    "quote": "I will give you my daughter whom Alexander has, and you shall reign over your father’s kingdom;",
    "source": "https://ebible.org/eng-web/1MA11.htm",
+   "checked": "opened"
+  }
+ ],
+ "harm-to-the-ward-is-harm-to-the-owner": [
+  {
+   "find": "third-party-warned-in-the-same-letter",
+   "work": "1 Maccabees",
+   "date": "about 100 BC",
+   "place": "1 Maccabees 8:31-32",
+   "account": "The Romans tell the Jews that they have written to King Demetrius about the evils he is doing. The letter asks why he has made his yoke heavy on their friends and allies the Jews. If the Jews plead against him any more, Rome will do them justice and fight him on sea and land. The chapter ends there.",
+   "quote": "If therefore they plead any more against you, we will do them justice, and fight with you on sea and on land.",
+   "source": "https://ebible.org/eng-web/1MA08.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "one-warning-to-all-neighbors",
+   "work": "1 Maccabees",
+   "date": "about 100 BC",
+   "place": "1 Maccabees 15:15-24",
+   "account": "Numenius returns from Rome with letters. The consul writes to King Ptolemy that kings and countries should not seek the Jews' harm, fight them or be allies of those who do. He writes the same to Demetrius, Attalus, Arathes, Arsaces and a long list of places, with a copy to Simon. In the next verses King Antiochus breaks with Simon and threatens war.",
+   "quote": "that they should not seek their harm or fight against them, their cities, and their country, or be allies with those who fight against them",
+   "source": "https://ebible.org/eng-web/1MA15.htm",
    "checked": "opened"
   }
  ],
@@ -2342,28 +2396,6 @@
    "quote": "they commit their government to one man year by year, that he should rule over them",
    "source": "https://ebible.org/eng-web/1MA08.htm",
    "scholar": "The text calls it what Judas heard. Rome in fact had two consuls each year (from memory, not checked).",
-   "checked": "opened"
-  }
- ],
- "same-warning-to-all-who-could-harm": [
-  {
-   "find": "third-party-warned-in-the-same-letter",
-   "work": "1 Maccabees",
-   "date": "about 100 BC",
-   "place": "1 Maccabees 8:31-32",
-   "account": "The Romans tell the Jews that they have written to King Demetrius about the evils he is doing. The letter asks why he has made his yoke heavy on their friends and allies the Jews. If the Jews plead against him any more, Rome will do them justice and fight him on sea and land. The chapter ends there.",
-   "quote": "If therefore they plead any more against you, we will do them justice, and fight with you on sea and on land.",
-   "source": "https://ebible.org/eng-web/1MA08.htm",
-   "checked": "opened"
-  },
-  {
-   "find": "one-warning-to-all-neighbors",
-   "work": "1 Maccabees",
-   "date": "about 100 BC",
-   "place": "1 Maccabees 15:15-24",
-   "account": "Numenius returns from Rome with letters. The consul writes to King Ptolemy that kings and countries should not seek the Jews' harm, fight them or be allies of those who do. He writes the same to Demetrius, Attalus, Arathes, Arsaces and a long list of places, with a copy to Simon. In the next verses King Antiochus breaks with Simon and threatens war.",
-   "quote": "that they should not seek their harm or fight against them, their cities, and their country, or be allies with those who fight against them",
-   "source": "https://ebible.org/eng-web/1MA15.htm",
    "checked": "opened"
   }
  ],
@@ -3046,38 +3078,6 @@
    "account": "Antiochus presses Dor with engines and shuts Tryphon in. He refuses Simon's help and sends an envoy with demands. Meanwhile Tryphon boards a ship and flees to Orthosia. The king has to pursue him, and leaves the war on Judea to a captain.",
    "quote": "Meanwhile, Tryphon embarked on board a ship, and fled to Orthosia.",
    "source": "https://ebible.org/eng-web/1MA15.htm",
-   "checked": "opened"
-  }
- ],
- "win-closed-by-thanks-together": [
-  {
-   "find": "win-closed-with-common-thanks",
-   "work": "1 Maccabees",
-   "date": "about 100 BC",
-   "place": "1 Maccabees 4:23-25",
-   "account": "After the camp at Emmaus is plundered they return home. They sing a song of thanksgiving and praise heaven, because he is good and his mercy endures forever. The writer closes: Israel had a great deliverance that day.",
-   "quote": "Then they returned home, and sang a song of thanksgiving, and gave praise to heaven, because he is good, because his mercy endures forever.",
-   "source": "https://ebible.org/eng-web/1MA04.htm",
-   "checked": "opened"
-  },
-  {
-   "find": "win-closed-with-common-thanks",
-   "work": "1 Maccabees",
-   "date": "about 100 BC",
-   "place": "1 Maccabees 4:54-56",
-   "account": "When the new altar is dedicated with songs and instruments, all the people fall on their faces and praise heaven for their success. They then celebrate for eight days with offerings.",
-   "quote": "All the people fell on their faces, worshiped, and gave praise toward heaven, which had given them good success.",
-   "source": "https://ebible.org/eng-web/1MA04.htm",
-   "checked": "opened"
-  },
-  {
-   "find": "win-closed-with-common-thanks",
-   "work": "1 Maccabees",
-   "date": "about 100 BC",
-   "place": "1 Maccabees 5:54",
-   "account": "The people brought from Gilead go up to mount Zion with gladness. They offer whole burnt offerings because not one of them was slain until they returned in peace.",
-   "quote": "They went up to mount Zion with gladness and joy, and offered whole burnt offerings",
-   "source": "https://ebible.org/eng-web/1MA05.htm",
    "checked": "opened"
   }
  ],

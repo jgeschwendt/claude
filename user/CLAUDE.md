@@ -11,6 +11,8 @@
 
 **Close the loop:** the turn it fires, state what you encoded and where; omitting either is a violation, not a judgment call.
 
+**Every session leaves the next one better**, uncorrected too: a miss, a dead end, a better way or a gap in a tool or reference goes back into that tool or reference before the session ends. A tool of ours learns as it is used, from the use itself: never by a command someone must remember, nor a separate process that comes round later. ⁅since 2026-12-29 · kanōn: "self improvement must be at the heart of everything we do, every session must make the next better"; "it should learn as its being used not a separate process"⁆
+
 Why: only encoded rules outlive the session.
 
 ## Lingo
@@ -87,7 +89,7 @@ Name each repo-relative tool's target—`git -C <repo>`, `mise x -C <repo>`, `cd
 - `floodgate wait <owner>/<repo>#<n>` exits when a queued PR lands (0, its sha) or bounces (1, the gate's tail), `gh pr checks <n> --watch --fail-fast` when CI ends, each in the background; never an `until gh …` loop.
 - `jq` over `python3 -c 'import json…'` for JSON.
 - `mise run fetch-pdf <url|file> [-l <last page>] [-o <file>]` for a PDF's text, never `mkdir`+`curl`+`pdftotext`; `mise run git-where <repo>` for a repo's branch, uncommitted files and last commits, never `git log` then `git status`.
-- `mise run -C <repo> check` is the gate in every repo that defines it—never `cargo fmt`/`clippy`/`test` or `stele check && stele emit --check` by hand as the gate; one step alone to answer one question is a probe (`stele check` for a claim's freshness at a commit). A repo without one gets it before its next gate.
+- `mise run -C <repo> check` is the gate in every repo that defines it—never `cargo fmt`/`clippy`/`test` or `stele check && stele emit --check` by hand as the gate; between edits, `mise run -C <repo> quick` where the repo has it (`mise tasks -C <repo>` lists them), never fmt, clippy, oxlint or tsc one by one; one step alone to answer one question is a probe (`stele check` for a claim's freshness at a commit). A repo without one gets it before its next gate.
 - `ripgrep` over `grep`.
 - `run-loaded --reason <why> [--for <minutes>] -- <command…>` for anything that loads this Mac on purpose—a stress or soak test, a gate looped beside busy work: bifrost's triggers freeze undeclared load. Never bare busy loops, and never "under load" in a brief without naming it; exit 75 means nothing ran.
 - `sudo` asks for his Touch ID, no TTY needed: tell him the exact command and why first, since the prompt names only sudo, then run that one command in the background, where it waits for his finger. With the lid closed or him away it cannot be approved: hold it. ⁅verified 2026-12-25⁆

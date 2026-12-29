@@ -1,0 +1,995 @@
+{
+ "drive-them-off-then-return": [
+  {
+   "find": "stop-at-what-you-came-for",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "lines 723-730",
+   "account": "Theseus goes to war to recover the unburied dead. He wins, panic fills the city and the way in is open. He holds his men back, because the aim stated at the start was the bodies and not the town. The aim, not the opportunity, says when it is over.",
+   "take": "Write the aim in one line before starting, and stop on it even when more is suddenly easy. The best moment to widen the work is also the moment nobody checks it.",
+   "quote": "he had not come, said he, to sack the town, but to ask for the bodies of the dead",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "word-for-word-message": [
+  {
+   "find": "messenger-who-says-more-than-the-message",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 426-462",
+   "account": "Theseus calls the herald a dabbler in the art of talk and answers his attack, since he issued the challenge. Then he says that had his city not sent him he would have paid for his words. A herald's duty is to tell his message and hurry back; let Creon send one less talkative next time.",
+   "quote": "to tell the message he is bidden and hie him back in haste.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "messenger-who-says-more-than-the-message",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 566-583",
+   "account": "After the threats Theseus and the herald trade single lines, the herald saying that he must give Theseus his turn. He taunts him as young and rash and says that he and his city always meddle. Theseus says that his boasting does not anger him, and orders him out with the idle words he brought.",
+   "quote": "I will hear thee; not that I wish it, but I must give thee thy turn.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "canon-tables": [
+  {
+   "find": "one-man-two-records",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 494-505",
+   "account": "The Theban herald speaks of Capaneus on the ladder at the gates, swearing to sack the town whether the god would or no, and burnt by the thunderbolt. For him this proves that the gods were right to kill the ungodly, and that Theseus should not bury them.",
+   "quote": "swearing he would sack our town, whether the god would or no;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-man-two-records",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 860-871",
+   "account": "Adrastus points to the same Capaneus and says that he had wealth and never boasted, kept a moderate table, was the same to friends present and absent, and broke no promise. He mentions the bolt of Zeus but not the oath on the ladder. Theseus gives him a tomb apart, as a consecrated corpse.",
+   "quote": "yet was he the last to boast of his prosperity; nor would he ever vaunt himself above a poorer neighbour",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "question-does-not-apply": [
+  {
+   "find": "question-that-assumes-the-answer",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 399-425",
+   "account": "The Theban herald asks who the despot of the land is. Theseus says that he has begun falsely: the city is free, the people rule in yearly turn and the poor share equally with the rich. The herald takes this as a point given to him, as in a game of draughts, and attacks rule by the people.",
+   "quote": "Sir stranger, thou hast made a false beginning to thy speech, in seeking here a despot.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "broken-by-its-own-use": [
+  {
+   "find": "old-make-room-for-the-young",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1108-1113",
+   "account": "Iphis, who has just seen his daughter die after losing his son, says that he hates old age. He hates too those who lengthen life by drugs and magic spells. When they can no longer benefit the world they should die and leave the young their place. He asks to be taken home to waste away.",
+   "quote": "folk that death should take away to leave the young their place, when they no more can benefit the world.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "senior-calls-the-silent-one-to-ask": [
+  {
+   "find": "low-standing-adviser-is-let-speak",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 293-300",
+   "account": "Aethra asks Theseus whether she may name a plan for his glory and the city's. He says that wise counsel often comes from women. She still hesitates and he says it is shameful to hide good counsel from friends. She decides not to be silent and blame herself later, whatever people say of women's advice; her speech turns him.",
+   "quote": "Nay then, I will not hold my peace to blame myself hereafter for having now kept silence to my shame",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shape-of-a-petition": [
+  {
+   "find": "why-this-door",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 184-192",
+   "account": "Adrastus says that Theseus may ask why he passes over the Peloponnese and lays this on Athens. Sparta is cruel and changeable, the other states small and weak. Athens alone could do it: it has an eye for suffering and a young, brave king. Theseus is not persuaded by this speech.",
+   "quote": "Thy city alone would be able to undertake this labour;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "take-nothing-so-none-can-claim": [
+  {
+   "find": "gift-refused-to-stay-free",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 871-877",
+   "account": "Adrastus praises Eteocles the Argive before Theseus: young, not rich, high in honour in Argos. His friends often offered him gold, but he would not have it in his house, so as not to make his character a slave under the yoke of wealth.",
+   "quote": "And though his friends oft offered gifts of gold, he would not have it in his house, to make his character its slave by taking wealth’s yoke upon him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "leader-puts-himself-last": [
+  {
+   "find": "chief-does-the-lowest-task",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 754-770",
+   "account": "Adrastus learns that Theseus buried the ordinary fallen near Eleutherae and brings back the seven chiefs. He supposes slaves gathered them; the messenger says no slave was set to it. Theseus washed the wounds himself and wrapped the bodies. Adrastus calls it a burden with some disgrace; the messenger asks what disgrace men's sorrows are to their fellow men.",
+   "quote": "Slaves! not one of them was set to do this toil.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "chief-does-the-lowest-task",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 934-940",
+   "account": "Theseus will bury Capaneus apart, in a tomb he has built near the temple, and the rest on one pyre. Adrastus says that Theseus' slaves must take up this toil at once. Theseus answers that he will look to the others himself, and calls the biers forward.",
+   "quote": "Myself will look to those others; let the biers advance.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-question-its-own-source": [
+  {
+   "find": "seer-asked-where-sight-fails",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 211-218",
+   "account": "Among the god's gifts to men Theseus lists the seer, who foretells from flame, entrails and birds where sight fails and knowledge is not sure. With such provision, he says, it is pride not to be content and to think ourselves wiser than the gods. He counts Adrastus among those who do.",
+   "quote": "And where sight fails us and our knowledge is not sure, the seer foretells by gazing on the flame",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "seer-asked-where-sight-fails",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 155-160",
+   "account": "Theseus asks Adrastus whether he consulted seers and looked into the flame of the offerings before he marched. Adrastus groans that this is where he failed most: he went in spite of Amphiaraus. The march ended in ruin.",
+   "quote": "Didst consult seers, and gaze into the flame of burnt-offerings?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "go-on-first-then-who-delayed-us": [
+  {
+   "find": "came-for-cure-not-judgment",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 246-261",
+   "account": "Theseus tells Adrastus to go in peace, since a man ill advised should not drag others down. Adrastus answers that he did not choose him to judge his trouble or punish his errors but to cure it. If the king will not, he must accept it, and he calls the old women away. The plea fails here; Theseus' mother later moves him on other grounds.",
+   "quote": "I did not choose thee, king, to judge my affliction, but came to thee to cure it",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "peace-terms-before-the-fight": [
+  {
+   "find": "request-first-threat-second",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 381-398",
+   "account": "Theseus tells his herald to ask the king of Thebes, as a favour, for leave to bury the dead, which will win him the love of the Athenians. If they agree, he is to come back; if not, to say that they may expect the army, which is camped and under review. A Theban herald comes in and Theseus tells his own to stay. The request is made later, on the field, by Theseus' herald.",
+   "quote": "And if they will acquiesce, come back again, but if they hearken not, thy second message runneth thus,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "request-first-threat-second",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 668-674",
+   "account": "In the messenger's report both armies are drawn up when Theseus' herald calls for silence. He says they came only for the bodies, by the law of Hellas, and have no wish to lengthen the slaughter. Creon lets nobody answer and stands silent under arms. Then the chariots begin the fight.",
+   "quote": "no wish have we to lengthen out the slaughter.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "goodwill-ends-with-the-one-who-knew": [
+  {
+   "find": "favour-handed-down-the-generations",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 361-364",
+   "account": "Leading his mother away, Theseus says that a son who does not repay his parents by service is wretched. When he has given them his best, he in turn receives the same from his own sons. The mothers around him have lost the sons who would have done this.",
+   "quote": "he in his turn from his own sons receives all such service as he gave to them.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "favour-handed-down-the-generations",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1165-1179",
+   "account": "Handing over the bones, Theseus asks Adrastus and the mothers to remember the favour. He tells the boys to hand it on to their children's children, with Zeus as witness. Adrastus promises a gratitude that never grows old. Athena then tells Theseus not to let the boys go so lightly.",
+   "quote": "to children’s children ever handing on the kindness ye received from us.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-price-but-an-order": [
+  {
+   "find": "plea-through-the-one-close-to-him",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 20-62",
+   "account": "Aethra says that Adrastus urges her to persuade her son Theseus to recover the dead by words or by arms. The Argive mothers fall at her knees: she too once bore a son, so let her share their feeling and persuade him to go to the Ismenus. She has sent a herald to call him.",
+   "quote": "and persuade thy son, whose aid we implore, to go unto the river Ismenus",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "plea-through-the-one-close-to-him",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 286-346",
+   "account": "Theseus has refused Adrastus and the old women. He sees his mother weeping at the altar and asks why; she offers advice for his honour and the city's. He asks what spiteful tongues will say of him when she, who fears for him most, bids him do it. He agrees to recover the dead.",
+   "quote": "bidst me undertake this enterprise? Yea, I will go about this business",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-line-marked-seen-told-or-guessed": [
+  {
+   "find": "witness-says-where-he-stood",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 634-693",
+   "account": "A man tells the women that Theseus has won, and that he himself was a servant of Capaneus, taken prisoner earlier and now escaped. He stood on a turret by Electra's gate and saw three divisions; the detail of the high ground, he says, he heard. Where the chariots met he saw it himself, but does not know what to tell first.",
+   "quote": "The many horrors happening there I saw, not merely heard about, for I was at the spot",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "seated-and-silent-first": [
+  {
+   "find": "silence-called-before-the-words",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 668-674",
+   "account": "With both armies drawn up, the herald of Theseus calls to all to be still and listen, the ranks of Cadmus by name. He says that they came for the bodies, by the law of all Hellas, and want no more slaughter. Creon does not let his herald answer, and the battle starts.",
+   "quote": "Then did the herald of Theseus cry aloud to all: Be still, ye folk! hush, ye ranks of Cadmus,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "feed-them-then-tell-them": [
+  {
+   "find": "question-held-until-the-grief-is-out",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 837-843",
+   "account": "When the shared lament over the bodies has ended, Theseus tells Adrastus that he meant to question him while he was mourning before the host but let it pass. Now he asks him to tell the young citizens where such brave men came from. Adrastus answers gladly.",
+   "quote": "I meant to question thee when thou wert venting thy lamentations to the host, but I will let it pass",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "tell-her-after-it-is-cleaned": [
+  {
+   "find": "sight-withheld-until-it-can-be-borne",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 941-949",
+   "account": "Adrastus tells the mothers to come to their sons. Theseus objects that it would kill them to see how the bodies are altered. Adrastus gives way and tells them to wait: when the fire has done its work they shall gather the bones. Later the boys carry the ashes in to them.",
+   "quote": "It would kill them to see how they are altered.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "war-with-one-man-not-the-people": [
+  {
+   "find": "blame-the-steersman-not-the-city",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 877-880",
+   "account": "Adrastus says of Eteocles the Argive that he hated not his city but those who sinned against her. A city is not to be blamed if a bad governor gives it an evil name.",
+   "quote": "for a city is no wise to be blamed if it get an evil name by reason of an evil governor.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "penalty-that-goes-on-after-the-end": [
+  {
+   "find": "right-ends-when-the-debt-is-paid",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 494-513",
+   "account": "The herald argues that the dead were justly punished by the gods, Capaneus by the thunderbolt and the seer by the opened earth. To help them is to claim to be wiser than Zeus. The chorus answers that the punishment from Zeus was enough and there was no need for this insult.",
+   "quote": "The punishment Zeus hath inflicted was surely enough; there was no need to heap this wanton insult on us.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "right-ends-when-the-debt-is-paid",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 522-548",
+   "account": "Theseus says that he did not start the war and will harm no state; he claims only to bury the dead. If Thebes suffered from the Argives, they are dead and it had splendid vengeance, so its right is at an end. He asks whether they fear that the dead will dig under their land or beget avengers in the earth.",
+   "quote": "and covered them with shame, and now your right is at an end.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "taken-while-the-keeper-was-away-for-it": [
+  {
+   "find": "watch-lifted-in-another-trouble",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1034-1044",
+   "account": "Old Iphis comes to fetch his son's body and to look for his daughter Evadne, who longed to die with her husband Capaneus. He had her well guarded, but took the watch away in the present troubles and she ran out. He asks the women whether they have seen her; she is on the rock above the pyre.",
+   "quote": "Ere this she was well guarded in my house, but, when I took the watch away in the present troubles, she escaped.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "goes-along-and-lets-him-speak": [
+  {
+   "find": "one-who-knows-lets-them-speak",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 104-114",
+   "account": "Theseus asks his mother who the man in the gateway is, whose the boys are, and why they have come. She answers the first two and says of the third that she knows, but it is for them to tell. He tells Adrastus to unveil his head and speak, for nothing is achieved without words.",
+   "quote": "I know; but ’tis for them to tell their story, my son.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "replaced-one-still-in-the-field": [
+  {
+   "find": "failed-leader-left-behind",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 584-597",
+   "account": "Theseus gives the order to start and says he will go to the seven gates himself, sword in hand, as his own herald. He tells Adrastus to stay and not to blend his fortunes with his, for he will lead with his own good star. All he needs is the favour of the gods who respect right. He wins.",
+   "quote": "But thee, Adrastus, I bid stay, nor blend with mine thy fortunes, for I will take my own good star to lead my host",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "written-words-and-a-witness-stone": [
+  {
+   "find": "oath-kept-in-three-places",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1196-1212",
+   "account": "Athena tells Theseus to cut the throats of three sheep over a bronze tripod that Heracles left him, engrave the oath inside it, and give it to the god at Delphi to keep as a witness for Hellas. The knife is to be buried by the pyres of the seven chiefs, to dismay the Argives if they ever come against Athens. The place of burning becomes sacred land.",
+   "quote": "a witness and memorial unto Hellas of the oath.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "partner-brings-his-ruin": [
+  {
+   "find": "sound-joined-to-tainted",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 219-228",
+   "account": "Theseus tells Adrastus that he hurt his house by giving his daughters to strangers and mingling its pure line with muddy water. A wise man does not join just and unjust stock. The god confuses their fates and often destroys the one who did no wrong by the fate of the sinner.",
+   "quote": "no! never should the wise man have joined the stock of just and unjust in one,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sound-joined-to-tainted",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 246-249",
+   "account": "Theseus asks what fair pretext he could give his countrymen for becoming the ally of Adrastus. He sends him away, since a man who was ill advised should not drag the fortune of Athens down. Later his mother changes his mind about the dead.",
+   "quote": "For why shouldst thou, having been ill-advised thyself, seek to drag our fortune down?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sound-joined-to-tainted",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 589-593",
+   "account": "Theseus now goes to war for the dead, but still without the tie. He tells Adrastus to stay behind and not to blend his fortunes with his, for he will lead under his own good star. He wins and brings back the seven.",
+   "quote": "But thee, Adrastus, I bid stay, nor blend with mine thy fortunes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shaped-early-because-it-keeps-the-shape": [
+  {
+   "find": "good-conduct-is-taught-early",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 909-917",
+   "account": "Adrastus ends his praise of the dead by telling Theseus not to wonder that they dared to die. Courage may be learnt, as a baby learns to say and hear things it does not yet grasp, and what a child learns he keeps till he is old. So, he says, train your children well.",
+   "quote": "Courage may be learnt, for even a babe doth learn",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "same-event-each-explains-by-what-he-holds": [
+  {
+   "find": "one-event-read-as-penalty-and-as-honour",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 494-505",
+   "account": "The Theban herald says that Capaneus was burnt by the thunderbolt and the seer swallowed by the earth with his chariot because the gods rightly slay the ungodly. If Theseus wants to bury these men, he must claim to be wiser than Zeus or grant that they were justly killed.",
+   "quote": "nor should the yawning earth have snatched away the seer, opening wide her mouth to take his chariot and its horses in",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "one-event-read-as-penalty-and-as-honour",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 925-938",
+   "account": "Theseus says that the gods snatched the son of Oecleus alive into the earth with his chariot, and so plainly blessed him. Capaneus, struck by the bolt of Zeus, he buries apart from the rest as a consecrated corpse, in a tomb he has built near the temple.",
+   "quote": "the gods snatched hence to the bowels of the earth, and. his chariot too, manifestly blessing him",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "scholar": "The seer of 500 and the son of Oecleus are both Amphiaraus (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "lone-warning-against-owner-and-expert": [
+  {
+   "find": "warning-drowned-by-the-eager",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 155-162",
+   "account": "Asked whether he consulted seers, Adrastus says he went even in spite of Amphiaraus. The clamour of the younger men carried him away. Theseus says he favoured courage instead of discretion, and Adrastus agrees that many generals fall by it.",
+   "quote": "I was carried away by the clamour of younger men.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "warning-drowned-by-the-eager",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 229-251",
+   "account": "Theseus says Adrastus scorned the seers and ruined his city, led by young men who add war to war. One wants to lead an army, another to hold power, a third to gain, careless of what the people suffer by it. Theseus refuses him. The chorus says that the error rests with the young men and he may be pardoned.",
+   "quote": "one aspires to lead an army;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ruled-by-those-who-watch": [
+  {
+   "find": "decider-asks-what-will-be-said",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 314-345",
+   "account": "Aethra warns Theseus that some will say he stood aloof from cowardice. He keeps his opinion of Adrastus but grants that shunning danger does not suit the name he has made among the Greeks. He asks what spiteful tongues will say of him, and takes the task.",
+   "quote": "For what will spiteful tongues say of me, when thou, my mother, who more than all others fearest for my safety,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "name-the-bar-now-or-it-goes-through": [
+  {
+   "find": "ask-the-refuser-what-harm-he-fears",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 542-548",
+   "account": "Theseus asks why Thebes, which comes with threats, is afraid of giving the dead to the earth. Do they think that the dead will undermine their land from the grave, or beget children there who will avenge them? He calls these paltry and groundless terrors. The herald names no fear; he only repeats that Thebes will not give them up.",
+   "quote": "What is your fear? Think you they will undermine your land",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-exception-for-the-sake-of-the-absent": [
+  {
+   "find": "law-stands-or-falls-in-this-case",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 537-563",
+   "account": "Theseus tells the Theban herald that to refuse burial harms all Hellas, not Argos, for if this becomes law it will dismay the bravest. He will bury the dead by force if they are not given up. It shall not be said that the old law was set at naught when it came to him and Athens.",
+   "quote": "for, if this law be enacted, it will strike dismay into the stoutest hearts.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-same-hand-could-swap-your-places": [
+  {
+   "find": "strong-today-may-fall-tomorrow",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 549-557",
+   "account": "Theseus tells the Thebans, through their herald, to learn that life is struggle and that fortune comes to some soon and to some late. So wrongs should be borne with moderation and nothing done that hurts a whole city. The herald does not yield, and it comes to battle.",
+   "quote": "These lessons should we take to heart, to bear with moderation, free from wrath, our wrongs, and do naught to hurt a whole city.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "a-full-mind-has-no-room-for-the-second-job": [
+  {
+   "find": "right-to-judge-without-time-to-judge",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 417-425",
+   "account": "The Theban herald asks how a people that cannot judge rightly can steer a state. Time, not haste, gives understanding. A poor farmer, even with some schooling, cannot give his mind to public matters because of his work. Then a worthless man wins a name by beguiling the people. Theseus replies in praise of equal law, not to this point.",
+   "quote": "would still be unable from his toil to give his mind to politics.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-voice-for-the-fear-one-for-the-hope": [
+  {
+   "find": "waiting-in-two-voices",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 598-633",
+   "account": "With the army gone, the chorus sings in two halves. One fears the battle and asks what will be said of them as its cause; the other says that fate may bring the victor low. One sees contradictions in how the gods treat men; the other says that fear has bent its judgment. They end calling on Zeus, and the messenger arrives.",
+   "quote": "The former fear hath warped thy judgment. Vengeance calls vengeance forth; slaughter calls for slaughter,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-begins-the-line-another-ends-it": [
+  {
+   "find": "lament-led-and-answered",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 798-836",
+   "account": "As the bodies come in, Adrastus tells the mothers to raise the wail and answer his note. They trade cries, finishing each other's lines. He wishes he had died at Thebes. The mothers end by naming the bitter marriages, the oracle and Oedipus' curse that has come on him.",
+   "quote": "cry in answer when ye hear my note of woe.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "lament-led-and-answered",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1123-1164",
+   "account": "The sons bring the ashes and mourn in turns with the dead men's mothers. The boys carry urns and speak of their desolate houses; the old women ask what thanks they have for their nights of care. The turns move from grief to revenge and back to the ashes, which the women ask to hold.",
+   "quote": "Two mourners hath he left behind, thy mother and thee",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-keeps-the-other-lot-in-view": [
+  {
+   "find": "each-rank-keeps-the-other-in-view",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 176-179",
+   "account": "Pleading with Theseus, Adrastus says that it is wise for the rich to see the poor man's poverty, and for the poor to look with ambition at the rich. Those whom fortune favours should gaze on misery. Theseus refuses him at first, and says that the poor envy more than is right.",
+   "quote": "and they, whom fortune frowns not on, should gaze on misery’s presentment;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "leader-goes-to-the-failing-part": [
+  {
+   "find": "leader-goes-where-the-line-gives",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 694-719",
+   "account": "The messenger tells that Creon came forward himself when his side was failing, and that Theseus went to meet him. The Thebans broke the Athenian left while the Athenian right routed theirs. Theseus then went to his wavering part, called out that Athens' cause was lost if they did not hold, and fought there with a club until the enemy fled.",
+   "quote": "no! next he sought that part of his army which was wavering;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-one-addressed-answers": [
+  {
+   "find": "answer-belongs-to-the-one-addressed",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 513-521",
+   "account": "Adrastus begins to abuse the herald. Theseus tells him to be silent, for the man came with his message to him and he must answer. He then takes the herald's first point first: Creon is not his master and cannot order Athens.",
+   "quote": "for ’tis not to thee this fellow is come with his message, but to me, and I must answer him.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-where-his-power-over-him-comes-from": [
+  {
+   "find": "by-what-right-is-it-ordered",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 516-527",
+   "account": "Theseus says he will answer the herald's first point first. He knows of no Creon who is his master and could compel Athens; time would have to flow backward for that. Then he turns to the matter: he did not choose this war and claims only to bury the dead, keeping the law of all Hellas.",
+   "quote": "I am not aware that Creon is my lord and master, or that his power outweigheth mine",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "held-by-a-ring-that-uses-no-force": [
+  {
+   "find": "bond-of-branches",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 8-41",
+   "account": "Aethra tells how the Argive mothers threw themselves at her knees with suppliant branches when she had come to sacrifice at Eleusis. She waits at the altar, held by a bond that does not bind, from pity and reverence for the sacred fillets. She has sent for Theseus, to rid the land of their grief or loose the bonds with due respect to the gods.",
+   "quote": "I wait, holding these sprays of foliage, a bond that bindeth not",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "bond-of-branches",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 87-103",
+   "account": "Theseus comes looking for his mother, who has been away long, and finds her at the altar among weeping strangers. She tells him that they are the mothers of the seven chiefs and keep her prisoner with their boughs. So the decider is brought to the place by her absence.",
+   "quote": "With suppliant boughs they keep me prisoner, as thou seest, in their midst.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "bond-of-branches",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 354-364",
+   "account": "Theseus has agreed to go to the people and then to Thebes for the dead. Only then does he ask the old women to take their wreaths from his mother, so that he can lead her home. A son, he says, must repay his parents by service.",
+   "quote": "But do ye, aged ladies, remove from my mother your holy wreaths,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ones-in-the-middle-keep-the-order": [
+  {
+   "find": "middle-rank-holds-the-city",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 238-245",
+   "account": "While refusing Adrastus, Theseus says that there are three ranks of citizens. The rich are useless and always want more; the poor are envious and misled by vicious leaders. The middle class preserves cities by keeping the order the state lays down. He then asks what fair pretext he could give his countrymen for an alliance.",
+   "quote": "while the class that is midmost of the three preserveth cities,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-for-a-vote-he-is-sure-of": [
+  {
+   "find": "ask-for-the-vote-you-would-win",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 346-358",
+   "account": "Theseus tells his mother he wants the whole city's sanction. His mere wish would ensure it, but the people will be better disposed if he puts it to them, for he made them supreme and gave all an equal vote. He takes Adrastus along as the text for his speech.",
+   "quote": "which my mere wish will ensure; still by communicating the proposal to them I shall find the people better disposed.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "ask-for-the-vote-you-would-win",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 393-394",
+   "account": "Theseus comes back and tells his herald that the city gladly undertook the enterprise of its own accord, when it perceived his wish. His words hold both: the free act and the wish that preceded it. No voice from the assembly is reported.",
+   "quote": "Moreover, the city gladly of its own accord undertook this enterprise, when it perceived my wish.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "written-so-that-the-weak-can-quote-it": [
+  {
+   "find": "written-law-lets-the-weak-answer",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 429-441",
+   "account": "Theseus tells the herald that with a despot the law is in one man's hands and equality ends. With written laws the poor man can speak back to the rich and prevails if justice is with him. Freedom's mark is the question who has good counsel for the state: he who wants to answer gains renown, he who does not is silent.",
+   "quote": "But when the laws are written down, rich and poor alike have equal justice,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "cuts-down-the-best-people": [
+  {
+   "find": "ruler-cuts-the-tallest",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 442-455",
+   "account": "Theseus says a people that rules itself is glad of its young men, while a king thinks them hostile and kills the leading men he judges discreet, fearing for his power. How can a city last when one man mows down the young like flowers in spring? And why earn wealth for a tyrant, or raise daughters for his whim?",
+   "quote": "and strives to slay the leading men, all such as he deems discreet, for he feareth for his power.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "order-with-an-hour-and-two-results": [
+  {
+   "find": "order-with-a-deadline",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 467-478",
+   "account": "The Theban herald forbids Theseus to admit Adrastus and orders him driven out before the sun sets, in spite of his suppliant bough. Theseus is not to take up the dead by force. If he obeys, his city will come safe to port; if not, war with Thebes and its allies. Theseus refuses and there is war.",
+   "quote": "drive him forth in disregard of the holy suppliant bough he bears, ere sinks yon blazing sun",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "named-terms-while-you-still-hold-it": [
+  {
+   "find": "oath-before-the-goods-leave",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1183-1195",
+   "account": "Adrastus and Theseus have said farewell when Athena speaks. She tells Theseus not to give the bones to the boys to take to Argos so lightly, but to take an oath first. Adrastus is to swear as king for all Argos: never to attack Athens, and to repel others who do. The form includes a prayer that Argos be miserably destroyed if it breaks the oath.",
+   "quote": "Give not these bones to the children to carry to the land of Argos, letting them go so lightly; nay, take first an oath of them",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "oath-before-the-goods-leave",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1227-1234",
+   "account": "Theseus tells Athena he will obey, since she keeps him from going astray, and will bind the king by an oath. The chorus calls Adrastus to go and take it, for the service already done deserves their regard. The play ends as they go; the swearing itself is not shown.",
+   "quote": "Let us go, Adrastus, and take the oath to this monarch and his state; for the service they have already done us claims our warm regard.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refused-request-stays-where-it-was-made": [
+  {
+   "find": "refused-plea-left-on-the-altar",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 258-270",
+   "account": "Adrastus tells the old women to go but to leave their green branches there, calling heaven and earth, Demeter and the sun to witness that their prayers got nothing. The chorus asks Theseus whether he will betray these symbols and send old women away without their due. They do not leave; they go to his knees again.",
+   "quote": "Yet leave behind you here the woven leaves of pale green foliage,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-habit-from-each-for-those-who-come-next": [
+  {
+   "find": "praise-of-the-dead-as-lessons",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 841-917",
+   "account": "Theseus asks Adrastus to tell the younger citizens how such men came to be. Adrastus, calling himself a willing praiser of friends, takes five in turn: Capaneus moderate and true, Eteocles (not the Theban king) refusing gifts of gold, Hippomedon hardy, Parthenopaeus a good settler, Tydeus skilled in arms. He ends that courage can be taught. Theseus adds the seer and Polynices himself.",
+   "quote": "Tell it to our younger citizens of thy fuller wisdom, for thou art skilled to know.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "new-charge-covers-the-last-failure": [
+  {
+   "find": "new-charge-covers-the-old-failure",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 410-416",
+   "account": "The Theban herald, praising rule by one man, says that at Thebes nobody puffs up the citizens and twists them for his own gain. Such a speaker is loved one moment and a bane the next, hides his earlier failures by new slanders of others, and escapes punishment. Theseus answers with the faults of despots and does not take up this point.",
+   "quote": "yet by fresh calumnies of others he hides his former failures and escapes punishment.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-riddle-fitted-to-the-first-likeness": [
+  {
+   "find": "oracle-fitted-to-the-first-likeness",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 138-154",
+   "account": "Adrastus says that Apollo told him to give his daughters to a boar and a lion. One night two exiles, Tydeus and Polynices, came to his door and fought, and he likened them to those beasts and gave them the girls. He set out to avenge the wrong done to Polynices, and that ruined him.",
+   "quote": "Yea, for, as they fought, I likened them to those monsters twain.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "do-not-ask-what-nobody-was-placed-to-see": [
+  {
+   "find": "do-not-ask-what-no-one-could-see",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 846-856",
+   "account": "Theseus asks Adrastus to tell the young citizens who the dead were, but spares him one question lest he be laughed at: whom each man met and whose spear killed him. No one amid flying darts can say for certain who each champion is. He would not ask it nor believe those who dare to say it, for a man facing the enemy scarcely sees what it is his duty to see.",
+   "quote": "I could not ask such questions, nor yet believe those who dare assert the like;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-voter-leaves-himself-out": [
+  {
+   "find": "voters-leave-themselves-out-of-the-cost",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 479-493",
+   "account": "The Theban herald warns Theseus against hope. When a city votes on war no man counts on his own death but shifts it on to his neighbour; had they seen death while voting, Hellas would not have rushed to ruin. Everyone knows that peace is better, he says, and still they choose war. He is making this case to have the burial given up.",
+   "quote": "no man ever takes his own death into account, but shifts this misfortune on to his neighbour",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "judgment-stands-and-a-new-ground-turns-it": [
+  {
+   "find": "keep-the-judgment-change-the-decision",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 293-346",
+   "account": "Aethra hesitates, is told it is shameful to hide good counsel, and speaks. She tells Theseus to heed heaven, to stop men who break the custom of all Hellas, and not to be called a coward who fought a wild pig but shunned the spear. He says his words to Adrastus were fair and stand, but it does not suit him to shun danger, and he will recover the dead.",
+   "quote": "yet do I perceive the truth of thy warning to me, that it ill suits my character to shun dangers.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "each-says-it-once-then-they-go-on-to-the-work": [
+  {
+   "find": "argued-parked-then-business",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 409-466",
+   "account": "The herald says that one ruler is better than a mob misled by speakers and poor men with no time for politics. Theseus answers that under a despot there is no common law, while written law gives weak and strong the same justice. The herald then says to hold each his own view on these points, and states Creon's demand.",
+   "quote": "On these disputed points hold thou this view, but I the contrary.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "peace-for-one-pair-and-war-for-another": [
+  {
+   "find": "peace-for-one-pair-war-for-the-next",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1143-1152",
+   "account": "The boys ask their dead fathers whether they will one day bear arms and avenge them. The old women first say God grant it, then that they have sorrows enough already. The boys ask whether the Asopus will one day reflect their bronze arms as they lead troops.",
+   "quote": "Some day, if god so will, shall the avenging of my father be my task; not yet this sorrow sleeps.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "peace-for-one-pair-war-for-the-next",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1213-1226",
+   "account": "Having told Theseus what oath Argos must swear to Athens, Athena turns to the boys. When their beards grow they shall sack Thebes and avenge their fathers, led by Aegialeus, with Diomedes, son of Tydeus. It cannot be otherwise, she says, and they shall be sung as the After-born. The play ends without peace between Argos and Thebes.",
+   "quote": "when ye are grown to men’s estate, the town beside Ismenus shall ye sack,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plain-only-once-out-of-reach": [
+  {
+   "find": "told-only-when-past-stopping",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1009-1072",
+   "account": "Evadne stands on the rock over Capaneus' pyre and sings that she will leap; the chorus hear it and see her father come, who does not yet know. He asks why her dress is not mourning. She says it would anger him, that he would not judge wisely, that she has come for a victory over all women, and then that she will leap. He asks her not to speak so before the crowd; she wants every Argive to know, says he shall never catch her, and jumps.",
+   "quote": "It would but anger thee to hear what I intend, and so I fain would keep thee ignorant, my father.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "choice-that-runs-only-once": [
+  {
+   "find": "no-second-life-to-correct-the-first",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1080-1113",
+   "account": "Having lost son and daughter, Iphis asks why men may not be young twice and old twice. In a house we set wrongs right by later judgment, but not in a life. Had he known what it is to lose children, he would never have wished for them. He asks to be taken home to waste away, and hates those who stretch out life by drugs and spells when they are of no more use and should leave the young their place.",
+   "quote": "If aught goes wrong within our homes, we set it right by judgment more maturely formed, but our life we may not so correct.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-how-it-came-about-before-helping": [
+  {
+   "find": "petitioner-questioned-to-his-own-fault",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 113-162",
+   "account": "Theseus asks Adrastus about his defeat, his failed request to Thebes, and whether the whole city asks. Then why he marched, why he married his daughters to foreigners, and whether he consulted seers. Adrastus says that this is the very point where he failed: he went in spite of the seer Amphiaraus, carried away by the clamour of younger men. Theseus says he chose courage over discretion.",
+   "quote": "Ah me! thou pressest on the very point, wherein I most did fail.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "winner-does-what-ruined-the-loser": [
+  {
+   "find": "winner-repeats-the-losers-fault",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 734-749",
+   "account": "Hearing of the victory, Adrastus says that Argos thought itself irresistible and refused Eteocles' fair terms, and so perished. Then Thebes, like a beggar with new wealth, grew insolent and was ruined in its turn. Cities, he says, could end their trouble by parley and choose the sword.",
+   "quote": "though ye might by parley end your mischief, yet ye choose the sword instead of reason to settle all disputes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "last-check-after-the-farewell": [
+  {
+   "find": "god-comes-after-the-farewell",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 1180-1230",
+   "account": "Theseus asks what else he can do, and he and Adrastus wish each other well. Athena then tells him to hear his duty: the oath, the tripod, the knife, the sacred ground; and she foretells the boys' war. Theseus accepts, saying that she sets him upright so that he does not go astray.",
+   "quote": "Hearken, Theseus, to the words that I Athena utter, telling thee thy duty, which, if thou perform it, will serve thy city.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "settler-makes-the-places-cause-his-own": [
+  {
+   "find": "newcomer-takes-his-share",
+   "work": "Suppliant Women",
+   "author": "Euripides",
+   "date": "about 423 BC",
+   "place": "Suppliant Women 888-900",
+   "account": "Adrastus praises Parthenopaeus, who came from Arcadia and grew up in Argos. As is the duty of strangers settled in another land, he showed no jealousy and was no quibbler, but fought for Argos like her own son. He was glad when the city did well and grieved when it did not. He died before Thebes with the others.",
+   "quote": "became no quibbler, chiefest source of annoyance citizen or stranger can give, but took his stand amid the host, and fought for Argos as he were her own son",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg008/tlg0006.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

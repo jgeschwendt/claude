@@ -13,6 +13,10 @@ import {
 } from 'claude-code';
 
 const refused = atom({ key: 'refused', plugin: 'subether' } as const, '');
+/**
+Whether this session was held over a nociceptor that has not answered since
+*/
+const unheard = atom({ key: 'unheard', plugin: 'subether' } as const, false);
 
 /**
 `open`'s exit while errors are open; any other but 0 is damage, or a ledger that does not read
@@ -40,6 +44,12 @@ What damage needs: a person, whom only the loop can tell
 */
 const TO_TELL =
   "nociceptor could not read all of this session's errors, as said above. Do not repair or delete what is damaged: tell the person what it says.";
+
+/**
+What no answer needs: silence is not "none open"
+*/
+const NO_ANSWER =
+  'nociceptor did not answer, so whether this session has errors open is not known. Tell the person that, and that `~/.local/bin/nociceptor` alone shows what is wrong with it.';
 
 /**
 The caller of a headless run reads the last message alone, and may parse it
@@ -75,34 +85,51 @@ const answer = async ($: EngineInterface, owner: string): ReturnType<typeof ask>
   }
   const atTop = await ask($, owner, '/');
   // none of its own open: what the root said is still told
-  return (atTop?.exitCode ?? 0) === 0 ? atRoot : atTop;
+  return (atTop?.exitCode ?? 0) === 0 ? (atRoot ?? atTop) : atTop;
 };
 
 /**
-The other Stop hooks' answer, a block added while an error is open, or once on any other failure but no answer. A
-block beside their `continue: false` would not hold, only take a headless run's result
+What holds the stop, nothing if it may stop: errors open each time, damage unless a Stop hook held this turn before,
+`isActive`, and no answer so too, once until nociceptor answers again, as a machine may not have it
+*/
+const over = async (
+  $: EngineInterface,
+  owner: string,
+  isActive: boolean,
+): Promise<(false | string)[]> => {
+  const ran = await answer($, owner);
+  const isOpen = ran?.exitCode === OPEN;
+  // the same error, open again later, refuses again
+  await update($, refused, (was) => (isOpen ? was : ''));
+  const wasUnheard = await read($, unheard);
+  await update($, unheard, () => ran === undefined && (wasUnheard || !isActive));
+  if (ran === undefined) {
+    return isActive || wasUnheard ? [] : [NO_ANSWER];
+  }
+  // a ledger that does not read lists nothing, and stderr says why; one killed says nothing
+  return ran.exitCode === 0 || (!isOpen && isActive)
+    ? []
+    : [
+        ran.stdout.trim() ||
+          ran.stderr.trim() ||
+          `nociceptor exited ${ran.exitCode}, saying nothing`,
+        isOpen && toDo(owner, ran.at),
+        (!isOpen || ran.stdout.startsWith('damaged ')) && TO_TELL,
+      ];
+};
+
+/**
+The other Stop hooks' answer, a block added over what holds the stop. One beside their `continue: false` would not
+hold, only take a headless run's result
 */
 const hold: Hook<'classic.Stop'> = async ($, e, next) => {
   const rest = await next(e);
-  const owner = `loop:${e.session_id}`;
-  const ran = rest.preventContinuation ? undefined : await answer($, owner);
-  const isOpen = ran?.exitCode === OPEN;
-  if (!isOpen) {
-    // the same error, open again later, refuses again
-    await update($, refused, () => '');
-  }
-  if (ran === undefined || ran.exitCode === 0 || (!isOpen && e.stop_hook_active)) {
-    return rest;
-  }
-  // a ledger that does not read lists nothing, and stderr says why; one killed says nothing
-  const said = [
-    rest.block,
-    ran.stdout.trim() || ran.stderr.trim() || `nociceptor exited ${ran.exitCode}, saying nothing`,
-    isOpen && toDo(owner, ran.at),
-    (!isOpen || ran.stdout.startsWith('damaged ')) && TO_TELL,
-    AGAIN,
-  ];
-  return { ...rest, block: said.filter(Boolean).join('\n\n') };
+  const said = rest.preventContinuation
+    ? []
+    : await over($, `loop:${e.session_id}`, e.stop_hook_active);
+  return said.length === 0
+    ? rest
+    : { ...rest, block: [rest.block, ...said, AGAIN].filter(Boolean).join('\n\n') };
 };
 
 /**

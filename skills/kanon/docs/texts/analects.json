@@ -2086,19 +2086,6 @@
    "checked": "opened"
   }
  ],
- "same-everywhere-so-stay": [
-  {
-   "find": "same-everywhere-so-stay",
-   "work": "Analects",
-   "author": "Confucius",
-   "date": "about 5th to 3rd century BC",
-   "place": "Analects 18.2",
-   "account": "Hui of Liu-hsia was dismissed three times as chief criminal judge. Someone asks if it is not time to leave. Serving uprightly, he would be dismissed anywhere; serving crookedly, he need not leave his parents' country.",
-   "quote": "Serving men in an upright way, where shall I go to, and not experience such a",
-   "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
-   "checked": "opened"
-  }
- ],
  "not-to-serve-is-also-a-breach": [
   {
    "find": "not-to-serve-is-also-a-breach",
@@ -5209,6 +5196,19 @@
    "place": "Analects 11.6",
    "account": "Chi K'ang asks which disciple loves to learn. Confucius names Yen Hui, who died early, and says that now there is no one like him. In 6.2 Duke Ai asks the same and is also told that Hui did not transfer his anger or repeat a fault.",
    "quote": "Unfortunately his appointed time was short, and he died. Now there is no one who loves to learn, as he did.",
+   "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+   "checked": "opened"
+  }
+ ],
+ "moves-away-and-takes-the-trouble-along": [
+  {
+   "find": "same-everywhere-so-stay",
+   "work": "Analects",
+   "author": "Confucius",
+   "date": "about 5th to 3rd century BC",
+   "place": "Analects 18.2",
+   "account": "Hui of Liu-hsia was dismissed three times as chief criminal judge. Someone asks if it is not time to leave. Serving uprightly, he would be dismissed anywhere; serving crookedly, he need not leave his parents' country.",
+   "quote": "Serving men in an upright way, where shall I go to, and not experience such a",
    "source": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
    "checked": "opened"
   }

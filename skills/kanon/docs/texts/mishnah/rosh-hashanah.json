@@ -1,0 +1,532 @@
+{
+ "question-them-apart": [
+  {
+   "find": "questioned-one-at-a-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:6",
+   "account": "They bring in the older and ask if he saw the moon before or behind the sun, north or south, how high, how tilted, how broad. If he says before the sun he is rejected. Then the second is tested, and if the accounts are the same the evidence stands.",
+   "quote": "If their accounts were the same, their evidence was accepted.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-wrong-date-everyone-shares": [
+  {
+   "find": "a-wrong-date-everyone-shares",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:8-9; Talmud 25a (with Babylonian Talmud)",
+   "account": "The head of the court accepts doubtful witnesses and fixes the month. Two sages see that it must be wrong. The head orders one of them, Joshua, to come with staff and money on the day that Joshua holds to be the fast. One friend tells him that the festivals are the ones the court proclaims, on time or not. The other objector now says that to reopen this ruling is to reopen every ruling since Moses. Joshua goes, and is received as 'my teacher in wisdom'.",
+   "quote": "whether you have proclaimed them at their proper time or whether you have declared them not at their proper time",
+   "source": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2.8-9",
+   "scholar": "That Joshua was the better astronomer is a common inference; the text says only that he was the head's teacher in wisdom.",
+   "checked": "opened"
+  },
+  {
+   "find": "true-because-declared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:7",
+   "account": "The head of the court says 'Sanctified' and all the people answer twice. They sanctify the moon whether it is seen at its proper time or not. Rabbi Elazar bar Zadok says that if it is not at its time they do not, for heaven has already done so.",
+   "quote": "Whether the new moon is seen at its proper time or not at its proper time they sanctify it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "true-because-declared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:1",
+   "account": "The court and all Israel saw it, and the witnesses were examined, but it grew dark before 'Sanctified' was said. The month gets a thirtieth day.",
+   "quote": "there was no time left to say “Sanctified” before it grew dark",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "true-because-declared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:9",
+   "account": "Rabbi Akiva comforts Rabbi Joshua by teaching that whatever Rabban Gamaliel did is valid. He reads the verse to say: proclaimed at their proper time or not, I have no appointed times but these.",
+   "quote": "I have no other appointed times save these",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "beacons-then-messengers": [
+  {
+   "find": "beacons-then-messengers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:1-4",
+   "account": "The new month is announced by fires from hill to hill, and each man waves his torch until he sees the next hill answer. Outsiders light false fires. The court switches to messengers. In the same way testimony was open to all until false witnesses were sent, and after that only known men could testify, with another sent along to vouch for them.",
+   "take": "Keep the good half, which is that you repeat until the next hop answers. When a channel anyone can write to carries decisions, plan the switch to a named sender now; you will need it after the first forgery.",
+   "quote": "until he would see his colleague doing likewise on the top of the second mountain",
+   "source": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2.1-4",
+   "checked": "opened"
+  }
+ ],
+ "rule-with-its-history": [
+  {
+   "find": "cutoff-born-of-a-fault-dropped-with-its-cause",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:4",
+   "account": "Testimony was taken all day. Once the witnesses were late and the Levites went wrong in the hymn, so it was taken only until the afternoon offering; if any came later, that day and the next were both kept holy. After the destruction Rabban Yohanan ben Zakkai decreed that it be taken all day again.",
+   "quote": "On one occasion the witnesses were late in arriving, and the Levites went wrong in the daily hymn.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the cutoff was lifted because its cause was gone is a reader’s inference; the text says only \"after the destruction of the temple\".",
+   "checked": "opened"
+  }
+ ],
+ "leader-varies-crowd-holds": [
+  {
+   "find": "leader-speaks-people-answer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:7",
+   "account": "The head of the court says \"Sanctified\" over the new moon. All the people answer after him, \"Sanctified, sanctified\".",
+   "quote": "The head of the court says, “Sanctified,” and all the people answer after him, “Sanctified, sanctified.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "some-means-barred-even-in-rescue": [
+  {
+   "find": "the-end-does-not-free-the-means",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:8",
+   "account": "For the shofar one may not go past the border, move a pile of rocks, climb a tree, ride or swim. One may not cut it with a forbidden tool. He may pour wine or water into it.",
+   "quote": "[For the sake of] the shofar of Rosh Hashanah one is not allowed to go past the [Shabbat] border, nor remove a pile of rocks",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ask-whoever-holds-the-office-then": [
+  {
+   "find": "unnamed-members-equal-the-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:9",
+   "account": "Rabbi Joshua, ordered to act against his own count, goes to Rabbi Dosa. Dosa asks why the names of the elders who went up with Moses are not told. It is to teach that every group of three that has acted as a court over Israel is like the court of Moses. Joshua then obeys.",
+   "quote": "To teach that every group of three which has acted as a court over Israel, behold it is like the court of Moses.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "case-list-then-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:8",
+   "account": "Dice players, usurers, pigeon racers, traders in Seventh Year produce and slaves may not testify. The rule: where a woman's testimony is not accepted, theirs is not either.",
+   "quote": "This is the general rule: any testimony for which a woman is not qualified, they too are not qualified.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-longer-note-carries-the-day": [
+  {
+   "find": "length-shows-which-one-leads",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:3-4",
+   "account": "At the new year a straight ibex shofar with a gold mouth stands between two trumpets; the shofar is long and the trumpets short. On fast days curved ram shofars with silver mouths flank two trumpets; the shofars are short and the trumpets long.",
+   "quote": "The shofar gave a long blast and the trumpets a short one, since the commandment of the day was with the shofar.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "quota-order-and-what-is-left-out": [
+  {
+   "find": "least-count-and-what-is-left-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:6",
+   "account": "No fewer than ten kingship, ten remembrance and ten shofar verses are said; Rabbi Yohanan ben Nuri says three of each is enough. Verses of punishment are not used. He starts with the Torah and ends with the prophets; Rabbi Yose accepts an ending from the Torah.",
+   "quote": "They do not recite less than ten kingship [verses], ten remembrance [verses], and ten shofar",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-count-has-its-own-new-year": [
+  {
+   "find": "many-new-years",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:1",
+   "account": "The first of Nisan is for kings and festivals, the first of Elul for the tithe of beasts, the first of Tishri for years, sabbaticals, planting and vegetables, and Shevat for trees. Rabbi Elazar and Rabbi Shimon move the beasts to Tishri; Bet Hillel move the trees to the fifteenth of Shevat.",
+   "quote": "There are four new years",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "part-without-an-act-goes-where-one-is": [
+  {
+   "find": "a-part-with-no-act-should-move",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:5",
+   "account": "Rabbi Yohanan ben Nuri puts the kingship verses in the third blessing, with no blast. Rabbi Akiva asks why say them if he does not blow for them, and puts them with the sanctification of the day, where he blows. No ruling is given.",
+   "quote": "if he does not blow the shofar for the kingship-verses, why should he say them?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-acts-for-all-if-they-are-one-group": [
+  {
+   "find": "one-for-all-or-each-for-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:9",
+   "account": "At the blasts and prayers of the new year, each individual is bound just as the leader is. Rabban Gamaliel says the prayer leader fulfils the duty for the whole congregation. The Mishnah gives both.",
+   "quote": "Just as the shaliah tzibbur is obligated, so every single individual is obligated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-addition-belongs-to-one-of-two-leaders": [
+  {
+   "find": "two-leaders-split-the-service",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:7",
+   "account": "On Rosh Hashanah the second leader blows the shofar. On days with Hallel the first recites it.",
+   "quote": "the second one blows the shofar. On days when Hallel is said, the first one recites the Hallel",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trainees-beside-the-crew-not-in-the-count": [
+  {
+   "find": "trained-before-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:8",
+   "account": "Children are not stopped from blowing the shofar; they may be helped until they learn. One who is only practising has not done his duty, nor has one who hears him.",
+   "quote": "on the contrary, they may help them until they learn how to blow",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-bound-can-discharge-for-others": [
+  {
+   "find": "only-the-bound-can-act-for-another",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:8",
+   "account": "A deaf-mute, a lunatic and a minor cannot discharge others. The general principle is stated.",
+   "quote": "one who is not himself obligated in the matter cannot perform it on behalf of others",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rescuer-gets-the-freedom-of-the-place": [
+  {
+   "find": "one-who-came-to-help-is-a-resident",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:5",
+   "account": "At first the witnesses could not leave the court all day. Rabban Gamaliel decreed two thousand cubits in any direction. The same goes for a midwife and for those who rescue from fire, bandits, flood or a fallen building.",
+   "quote": "these are like residents of the town, and may go two thousand cubits",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "word-goes-out-only-where-a-date-hangs-on-it": [
+  {
+   "find": "send-word-only-when-a-date-hangs-on-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:3",
+   "account": "Messengers go out for six months: Nisan for Pesah, Av for the fast, Elul for Rosh Hashanah, Tishri for the festivals, Kislev for Hanukkah and Adar for Purim. In Temple times also for Iyar.",
+   "quote": "There are six months [at the beginning of which] messengers go out.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "report-to-the-place-not-to-the-head": [
+  {
+   "find": "go-to-the-meeting-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:4",
+   "account": "Rabbi Joshua ben Korha adds one more decree of Rabbi Yohanan ben Zakkai. Wherever the head of the court may be, the witnesses go only to the place of the assembly.",
+   "quote": "the witnesses should have to go only to the place of the assembly",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-run-together-count-as-one-signal": [
+  {
+   "find": "two-run-together-count-as-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:9",
+   "account": "The blasts are three sets of three. A teki'ah equals three teru'ahs and a teru'ah three yevavot. If the first teki'ah is drawn on into the second, it counts only as one.",
+   "quote": "If one prolonged the first teki'ah so that it went directly into the second, it counts only as one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "override-covers-the-whole-chain": [
+  {
+   "find": "break-the-rest-to-set-the-date",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:4-5",
+   "account": "For Nisan and Tishri they profane Shabbat; while the Temple stood, for every month, so that the offering be on the right day. They do so whether the moon was clearly seen or not. Rabbi Yose says that if it was clearly seen they do not.",
+   "quote": "On account of two months they profane Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "break-the-rest-to-set-the-date",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:9",
+   "account": "A witness who cannot walk is brought on a donkey or in a litter. If they may be attacked they take sticks, and if it is far they take food, up to a journey of a night and a day.",
+   "quote": "If they [the witnesses] are likely to be attacked, they may take sticks",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "late-news-keep-both-days": [
+  {
+   "find": "late-news-keep-both-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:4",
+   "account": "Witnesses to the new moon are taken only until the afternoon offering, after the Levites once went wrong in the hymn. If witnesses come later, that day is kept as holy and so is the next. After the destruction testimony is taken all day again.",
+   "quote": "If witnesses came after the afternoon sacrifice that day should be kept as holy and also the next day.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "counts-only-if-he-meant-it": [
+  {
+   "find": "same-act-counts-by-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:7",
+   "account": "One passes behind a synagogue, or lives next to it, and hears the shofar or the Megillah. If he directed his heart he has fulfilled the duty; if not, not. Both heard; one meant it and one did not.",
+   "quote": "Even though this one heard and this one heard, this one directed his heart and this one did not.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "spare-witness-is-heard-and-thanked": [
+  {
+   "find": "do-not-turn-away-the-spare-witness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:6",
+   "account": "More than forty pairs are on their way, and Rabbi Akiva holds them back in Lod. Rabban Gamaliel sends to him: if you prevent the multitude, you will cause them to stumble in the future.",
+   "quote": "if you prevent the multitude [from coming to provide testimony] it will turn out that you cause them to stumble in the future",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-not-turn-away-the-spare-witness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:5",
+   "account": "In the court of Bet Yazek, where the witnesses are examined, large feasts are made for them so that they have a reason to come. At first they could not leave all day; Rabban Gamaliel decreed that they may go two thousand cubits.",
+   "quote": "They would make large feasts for them there so that they would have an incentive to come.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "do-not-turn-away-the-spare-witness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:6",
+   "account": "Once one pair's evidence stands, the others are asked only the heads of the matter. They are not needed; it is so that they do not leave disappointed and will come again.",
+   "quote": "not because they were required at all, but so that they should not go out disappointed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-go-in-case-one-is-ruled-out": [
+  {
+   "find": "send-both-in-case-one-fails",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:7",
+   "account": "A father and son who saw the moon both go. They cannot join as a pair, but if one is disqualified the other joins another witness. Rabbi Shimon says all relatives may testify.",
+   "quote": "not that they can join together as witnesses but so that if one of them is disqualified the other may join with another witness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "named-few-are-shut-out-and-nobody-for-himself": [
+  {
+   "find": "trades-that-bar-a-witness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:8",
+   "account": "A dice player, a usurer, pigeon racers, traders in Seventh Year produce and slaves may not testify to the moon. A general rule ties the list to testimony for which a woman is not qualified.",
+   "quote": "A dice player, a usurer, pigeon racers, or traffickers in Seventh Year produce, and slaves.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "companion-vouches-for-the-man-not-the-story": [
+  {
+   "find": "send-one-to-vouch",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:1",
+   "account": "If they do not know the one who came to testify, they send another with him to testify about him.",
+   "quote": "If they don’t know him [the one who came to testify], they send another with him to testify",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text says they send another with him \"to testify\"; that he speaks to the man’s reliability is in the translator’s brackets, and follows from \"if they don’t know him\".",
+   "checked": "opened"
+  }
+ ],
+ "pictures-for-the-untrained-witness": [
+  {
+   "find": "show-pictures-to-the-unlearned",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:8",
+   "account": "Rabban Gamaliel has diagrams of the moon on a tablet on the wall of his upper chamber. He shows them to the unlearned and asks if it looked like this or this.",
+   "quote": "he used to show them to the unlearned and say, “Did it look like this or this?”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-matter-has-its-own-review-date": [
+  {
+   "find": "each-matter-judged-at-its-season",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:2",
+   "account": "At Pesah the world is judged for produce, at Shavuot for fruit of the tree, and at Sukkot for rain. On Rosh Hashanah all people pass before Him like a division of soldiers.",
+   "quote": "At four set times the world is judged",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-benches-pass-different-parts-of-one-testimony": [
+  {
+   "find": "same-witnesses-two-benches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 1:7",
+   "account": "Rabbi Yose tells of Tobias the doctor, who saw the moon with his son and his freed slave. The priests accepted him and his son and struck out the slave. The court accepted him and the slave and struck out the son.",
+   "quote": "The priests accepted his evidence and that of his son and disqualified his slave.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "judge-who-saw-it-becomes-the-witness": [
+  {
+   "find": "the-judge-who-saw-steps-down",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:1",
+   "account": "If only the court saw the moon, two stand up and testify before the rest. If just three saw it and they are the court, two stand up, colleagues are seated beside the one left, the two testify, and it is declared. The reason: an individual is not trusted by himself.",
+   "quote": "two [of them] should stand up and they should seat some of their colleagues with the one [remaining judge]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-reason-that-fits-every-case-sorts-nothing": [
+  {
+   "find": "reason-that-fits-them-all",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:2",
+   "account": "All shofars may be used except that of a cow, because it is a keren. Rabbi Yose asks: are not all shofars called keren, as in the verse on the ram's keren? No answer is given.",
+   "quote": "Are not all shofars called keren as it says",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "acts-against-his-own-reckoning-and-is-honoured": [
+  {
+   "find": "obey-while-holding-the-other-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:8-9",
+   "account": "Rabban Gamaliel accepts two witnesses. Rabbi Dosa ben Harkinas calls them false, and Rabbi Joshua says 'I see your argument'. Gamaliel orders Joshua to come with staff and money on the day that is Yom Kippur by Joshua's count. Akiva and then Dosa himself tell him that the court's act stands; he goes, and Gamaliel rises, kisses him, and calls him teacher in wisdom and student in accepting the decision.",
+   "quote": "if we call in question the court of Rabban Gamaliel we must call in question the decisions of every court which has existed since the days of Moses until now",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mend-tried-under-the-real-load": [
+  {
+   "find": "patched-tool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:6",
+   "account": "A shofar that split and was stuck together is not valid, nor one made of fragments. If a hole was closed, it is invalid if it interferes with the blowing, and valid if not.",
+   "quote": "if it interferes with the blowing it is not valid, but if it does not it is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "works-by-turning-them-to-the-real-cause": [
+  {
+   "find": "the-sign-points-past-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:8",
+   "account": "Did the hands of Moses make war? No: as long as Israel looked upward and subjected their hearts to their Father in heaven they prevailed, and if not they fell. The same is said of the serpent on the pole, which neither killed nor kept alive.",
+   "quote": "Did the serpent kill or did the serpent keep alive?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "practice-moves-out-when-the-centre-is-gone": [
+  {
+   "find": "center-lost-practice-spread",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:1-2",
+   "account": "On Shabbat the shofar was blown in the Temple and not in the country. After the destruction Rabban Yohanan ben Zakkai decreed it be blown wherever there is a court. Rabbi Eliezer says he meant Yavneh only; they answer, Yavneh and any place with a court. Still, near towns that could see and hear Jerusalem used to blow, while in Yavneh only the court did.",
+   "quote": "Rabban Yohanan ben Zakai decreed that it should be blown [on Shabbat] in every place where there was a court",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "center-lost-practice-spread",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 4:3",
+   "account": "The lulav decree is told a second time, among his other decrees after the destruction.",
+   "quote": "When the temple was destroyed, Rabbi Yohanan ben Zakkai decreed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "repeat-until-the-next-one-is-seen-to-repeat-it": [
+  {
+   "find": "wave-until-the-next-one-waves",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 2:3-4",
+   "account": "A man climbs the hill, lights the torch and waves it until he sees the next doing the same on the second hill, and so on to the third. The stations are named from the Mount of Olives to Bet Biltin. From there they go no further, but wave until the whole diaspora is lit like one bonfire.",
+   "quote": "until he saw the next one doing the same thing on the top of the second mountain",
+   "source": "https://www.sefaria.org/Mishnah_Rosh_Hashanah.2.1-4",
+   "checked": "opened"
+  }
+ ],
+ "the-signal-counts-and-its-echo-does-not": [
+  {
+   "find": "the-sound-not-the-echo",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Rosh Hashanah 3:7",
+   "account": "Someone blows into a pit, a cistern or a jug. If one heard the sound of the shofar he has done his duty. If he heard the echo, he has not.",
+   "quote": "if he hears the echo [also], he has not fulfilled his obligation",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Rosh_Hashanah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

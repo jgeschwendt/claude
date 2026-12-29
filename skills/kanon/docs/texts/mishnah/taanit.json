@@ -1,0 +1,493 @@
+{
+ "record-the-retraction": [
+  {
+   "find": "the-master-takes-it-back",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:4",
+   "account": "Rabbi Akiva says that Musaf cancels Ne'ilah and the wood-offering cancels Minhah. Ben Azzai tells him that Rabbi Joshua learned the reverse. Akiva retracts and learns like Ben Azzai.",
+   "quote": "Rabbi Akiva retracted and learned like Ben Azzai.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "prompt-everyone-alike": [
+  {
+   "find": "everyone-in-borrowed-white",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:8",
+   "account": "On the fifteenth of Av and on Yom Kippur the daughters of Jerusalem go out in borrowed white garments, so as not to shame any who has none. All the garments need immersion. They dance in the vineyards and tell the young man to set his eyes on family and not on beauty.",
+   "quote": "the daughters of Jerusalem would go out in borrowed white garments in order not to shame any one who had none",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "fasts-that-climb-and-stop": [
+  {
+   "find": "fasts-that-climb-and-stop",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:4-7",
+   "account": "No rain by a set date: a few people fast three days, lightly. Still none by the next date: the whole town, three days, lightly. Then three harder fasts, then seven harder still. After that the court decrees no more. People cut back on trade, building and weddings, and the few go on fasting until the season ends. Then they stop, since rain after that is a sign of a curse.",
+   "quote": "If these fasts have passed and they have not been answered the court does not decree additional fasts",
+   "source": "https://www.sefaria.org/Mishnah_Ta'anit.1.4-7",
+   "checked": "opened",
+   "also": [
+    "Rule of Benedict 23-28: two private warnings, a public one, exclusion, the rod, prayer, and last the knife"
+   ]
+  },
+  {
+   "find": "ladder-of-pressure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:4-7",
+   "account": "With no rain by the seventeenth of Marheshvan, individuals fast three fasts. By the new month of Kislev the court sets three mild fasts on all, then three hard ones, then seven more with the shofar and shops locked, thirteen in all. After that, business, building and weddings are cut down and individuals fast again until the end of Nisan.",
+   "quote": "If these passed and there was no answer the court decrees upon the community a further seven, making a total of thirteen.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "added-to-the-daily-never-instead": [
+  {
+   "find": "daily-form-plus-six",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:2-3",
+   "account": "On fast days an old man says twenty-four blessings before the people: the eighteen of every day and six more. The six are named, and each ends with its own closing. Rabbi Judah puts other passages in place of two.",
+   "quote": "He recites before them twenty-four benedictions, the eighteen recited daily, to which he adds six.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "names-the-guilty-and-says-he-is-too-weak": [
+  {
+   "find": "spared-because-of-who-he-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:8",
+   "account": "Rabbi Shimon ben Shetah sends to Honi: were you not Honi I would have excommunicated you. But what can he do, for Honi is like a son who is spoiled before his father, and his father does what he asks.",
+   "quote": "Were you not Honi I would have excommunicated you",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "past-cases-in-one-form-and-the-present-one-last": [
+  {
+   "find": "he-who-answered-then",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:4",
+   "account": "Seven closings run: Abraham at Moriah, the fathers at the Sea, Joshua at Gilgal, Samuel at Mitzpah, Elijah at Carmel, Jonah in the fish, David and Solomon in Jerusalem. Each ends with its own blessing.",
+   "quote": "He who answered Jonah in the belly of the fish, He shall answer you and hear the voice of your cry on this day.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-one-case-he-cannot-bear": [
+  {
+   "find": "if-so-objection",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:1",
+   "account": "Rabbi Eliezer has the mention of rain start on the first day of Sukkot, Rabbi Joshua on the last. Joshua asks why mention it when rain on the feast is a sign of a curse; Eliezer replies that he said to mention it 'in its due season', not to request it. Joshua answers that if so one should mention it at all times. No ruling is given.",
+   "quote": "He replied to him: if so one should at all times make mention of it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "begin-with-the-second-half-of-yesterday": [
+  {
+   "find": "each-day-repeats-half-of-yesterday",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:3",
+   "account": "On Sunday they read 'In the beginning' and the firmament, on Monday the firmament and the gathered waters, on Tuesday the waters and the lights, and so on to Friday, when the heavens and the earth were completed. For a long section two people read, for a short one one.",
+   "quote": "On Monday, “Let there be a firmament,” and, “Let the waters be gathered together;”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finish-what-runs-start-nothing-new": [
+  {
+   "find": "begun-runs-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:10",
+   "account": "A public fast is not set on the new month, Hanukkah or Purim. If the series has begun, they do not interrupt it, says Rabban Gamaliel. Rabbi Meir adds that Gamaliel agrees that those fasts are not completed.",
+   "quote": "but if they had already begun [a series of fasts and one of these days intervened] they do not interrupt",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "begun-runs-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:9",
+   "account": "If rain falls before sunrise they do not complete the fast; after sunrise they do. Rabbi Eliezer sets the line at noon. In Lod rain fell before noon, and Rabbi Tarfon told them to go, eat, drink and make a holiday; at evening they came and recited the great Hallel.",
+   "quote": "if before noon they do not complete the fast, if after noon they do complete it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stop-comes-in-dated-steps": [
+  {
+   "find": "closing-in-by-steps",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:6-7",
+   "account": "When Av begins rejoicing is limited. In the week of the ninth, hair is not cut nor clothes washed, but on Thursday it is allowed for Shabbat's sake. On the eve one does not eat two cooked dishes, meat or wine; Rabban Shimon ben Gamaliel says only to make a change. Rabbi Judah would have beds turned over, and the sages do not agree.",
+   "quote": "During the week in which the ninth of Av falls it is forbidden to cut the hair and to wash clothes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "asked-for-only-when-the-farthest-is-home": [
+  {
+   "find": "wait-until-the-last-one-is-home",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:3",
+   "account": "They begin to ask for rain on the third of Marheshvan. Rabban Gamaliel says the seventh, fifteen days after the feast, so that the last of the Jews reaches the Euphrates.",
+   "quote": "fifteen days after the Festival [of Sukkot] so that the last of the Jews reaches the river Euphrates",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mentioned-early-asked-for-later": [
+  {
+   "find": "mention-is-not-request",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:1-2",
+   "account": "The dispute is over when to mention rain. Rabbi Eliezer says he did not mean to request it, only to mention it. After that it is said that rain is prayed for only close to the rainy season, and the end of the asking is disputed too.",
+   "quote": "I also did not say to request [rain] but to make mention",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "start-day-chosen-for-what-the-news-sets-off": [
+  {
+   "find": "do-not-start-on-market-eve",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:9",
+   "account": "A public fast is not started on a Thursday, so as not to raise market prices. The first three run Monday, Thursday, Monday, and the next three Thursday, Monday, Thursday. Rabbi Yose says that no set should start on a Thursday.",
+   "quote": "in order not to cause a rise in the market prices",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-hard-day-next-to-the-day-of-rest": [
+  {
+   "find": "no-jump-from-rest-to-strain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:3",
+   "account": "The men of the ma'amad fast Monday to Thursday. They do not fast on Friday out of respect for Shabbat, nor on Sunday, so as not to pass from rest and delight to weariness and fasting and die.",
+   "quote": "in order not to switch from the rest and delight [of Shabbat] to weariness and fasting",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-extra-duty-names-the-one-it-drops": [
+  {
+   "find": "the-added-load-drops-the-standing-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:4",
+   "account": "On a day with Hallel there is no ma'amad at the morning prayer. For the days of Musaf and of the wood-offering Rabbi Akiva and Ben Azzai differ on which session drops.",
+   "quote": "On any day when there is Hallel there was no maamad at Shaharit",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "the-added-load-drops-the-standing-one",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:5",
+   "account": "On the first of Tevet there is Hallel, Musaf and the wood-festival all at once, and so no ma'amad.",
+   "quote": "On the first of Tevet there was no maamad for there was Hallel, Musaf and the wood-festival.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-day-eased-for-what-comes-next": [
+  {
+   "find": "relief-for-what-comes-next",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:6",
+   "account": "In the last seven fasts they lock the shops. On Mondays the shutters are opened a little when it gets dark. On Thursdays it is permitted, because of Shabbat.",
+   "quote": "On Mondays the shutters [of the shops] are opened a little when it gets dark, but on Thursdays they are permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "relief-for-what-comes-next",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:7",
+   "account": "The men of the guard and of the ma’amad may not cut their hair or wash their clothes. On Thursday they may, in honor of Shabbat.",
+   "quote": "but on Thursday they may [do so] in honor of Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "relief-for-what-comes-next",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:7",
+   "account": "In the week of the ninth of Av cutting hair and washing clothes are forbidden. On Thursday it is permitted in honor of Shabbat.",
+   "quote": "but on Thursday it is permitted in honor of Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-addition-belongs-to-one-of-two-leaders": [
+  {
+   "find": "two-leaders-split-the-service",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:2",
+   "account": "Rabbi Judah says that on the last day of Sukkot the last leader mentions rain and the first does not. On the first day of Pesah the first does and the last does not.",
+   "quote": "on the first day of Pesah, the first mentions, the last does not",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "pleader-who-will-bear-the-outcome": [
+  {
+   "find": "spokesman-with-something-to-lose",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:2",
+   "account": "They bring down before the ark an old man who knows the prayers, who has children and whose house is empty, so that his heart is complete. He says twenty-four blessings, the daily eighteen and six more.",
+   "quote": "one who has children and whose house is empty [of food], so that his heart is complete prayer",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "those-on-duty-bear-less-by-grade": [
+  {
+   "find": "crew-on-duty-is-spared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:6",
+   "account": "Rabbi Joshua says that in the first three fasts the men of the guard fast in part and the men of the father's house not at all; in the second the guard in full and the house in part; in the last seven both in full. The sages are lighter: at first neither group fasts, then only the guard in part, and at the last the guard in full and the house in part.",
+   "quote": "On the first three fasts the men of the guard fast but do not complete their fast, and the men of the father’s house do not fast at all.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-in-their-name-so-some-must-attend": [
+  {
+   "find": "the-owners-stand-by-in-shifts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:2",
+   "account": "How can a man's offering be offered and he not be there? So the former prophets set up twenty-four guards, each with a ma'amad in Jerusalem of priests, Levites and Israelites. When its time came the priests and Levites went up, and the Israelites of that guard gathered in their cities and read the story of creation.",
+   "quote": "Now how can a man’s offering be offered and he is not present?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-day-for-each-supplier-and-one-for-the-unlisted": [
+  {
+   "find": "a-day-for-each-giver-and-one-for-the-unsure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:5",
+   "account": "Nine times are listed for the wood of the priests and the people, each with a family. On the fifteenth of Av the family of Zattu comes with priests, Levites and all who are not certain of their tribe. The family of Parosh comes a second time on the first of Tevet.",
+   "quote": "all those who were not certain of their tribe",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mark-put-on-the-leaders-by-others": [
+  {
+   "find": "leaders-are-marked-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:1",
+   "account": "The ark is taken to the open space of the city. Ashes are put on it, on the head of the Nasi and on the head of the court's head. Everyone else puts ashes on his own head.",
+   "quote": "And everyone [else] puts ashes on his own head.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "many-losses-gathered-on-one-day": [
+  {
+   "find": "many-losses-on-one-date",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 4:6",
+   "account": "On the seventeenth of Tammuz the tablets were broken, the daily offering stopped, the city breached, the Torah burned and an idol set up. On the ninth of Av it was decreed that the fathers not enter the land, both Temples fell, Betar was taken and the city plowed.",
+   "quote": "There were five events that happened to our ancestors on the seventeenth of Tammuz and five on the ninth of Av.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "closed-period-has-margins": [
+  {
+   "find": "fence-of-a-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:8",
+   "account": "Where the Scroll of Fasts says one may not eulogize, the day before is barred too and the day after is not; Rabbi Yose bars both. Where it says one may not fast, both are free; Rabbi Yose bars the day before.",
+   "quote": "on the preceding day it is prohibited but on the following day it is permitted",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "override-covers-the-whole-chain": [
+  {
+   "find": "skip-the-ladder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:7",
+   "account": "Some alarms are sounded even on Shabbat: a city besieged or by a river in flood, or a ship foundering. Rabbi Yose says it is to call for help and not for prayer. Shimon the Yemenite adds plague; the sages do not agree.",
+   "quote": "For these matters they sound a blast even on Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "skip-the-ladder": [
+  {
+   "find": "skip-the-ladder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:1",
+   "account": "The order of fasts above is for the lack of the first rain. If the crops have undergone a change, or if rain has stopped for forty days between one rainfall and the next, they sound a blast at once.",
+   "quote": "if the crops have undergone [an unusual] change they sound a blast immediately",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "skip-the-ladder",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:2",
+   "account": "If rain is enough for crops and not for trees, or for trees and not for crops, or for both and not for cisterns, they sound a blast at once.",
+   "quote": "for both of these but not for cisterns, ditches and caves they sound a blast immediately",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "alarm-scoped-by-spread": [
+  {
+   "find": "alarm-scoped-by-spread",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:3-4",
+   "account": "A city with no rain, or with plague or falling buildings, fasts and sounds the alarm. Those around it fast and do not sound. Rabbi Akiva says that they sound and do not fast.",
+   "quote": "that city fasts and they sound a blast, but those [in the places] around it fast but do not sound the alarm",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "alarm-scoped-by-spread",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:5",
+   "account": "For crop blight, plant disease, locusts, wild beasts and the sword they sound it in all places, for these are plagues likely to spread.",
+   "quote": "for these are plagues likely to spread",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "alarm-scoped-by-spread",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:6",
+   "account": "Elders in their own cities set a fast because blight, as much as would fill an oven with loaves, was seen in Ashkelon, and because wolves ate two children beyond the Jordan. Rabbi Yose says it was not that they ate them but that they were seen.",
+   "quote": "not because they devoured [the children] but [merely] because they were seen",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-vague-word-is-given-a-number": [
+  {
+   "find": "how-many-deaths-make-a-plague",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:4",
+   "account": "In a city that can supply five hundred foot-soldiers, three deaths on three consecutive days are a plague. Less than this is not.",
+   "quote": "If in a city that can supply five hundred foot-soldiers and three deaths occurred on three consecutive days, behold this constitutes a plague",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-alarm-for-too-much-good": [
+  {
+   "find": "no-alarm-for-too-much-good",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:8",
+   "account": "For every trouble that comes on the community they sound a blast, except for too much rain. The story of Honi follows: he prays for rain, and it comes until people must go up to the Temple Mount. Asked to pray that it stop, he sends them to see whether the stone of lost objects has washed away. Rabbi Shimon ben Shetah then rebukes him. The text does not say that the rain stopped.",
+   "quote": "For every trouble that should not come upon the community they sound a blast except on account of too much rain.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "elder-says-first-what-the-rite-is-for": [
+  {
+   "find": "deeds-not-sackcloth",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:1",
+   "account": "The elder says words of admonition. Of Nineveh it is not written that God saw their sackcloth and fasting, but that God saw their deeds. He adds from the prophets: rend your heart and not your garments.",
+   "quote": "And God saw their deeds, for they turned from their evil way.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "asked-for-and-come-too-late-is-a-harm": [
+  {
+   "find": "too-late-is-a-bad-sign",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 1:7",
+   "account": "The individuals fast until the end of Nisan. If Nisan passes and then rain falls, it is a sign of a curse, for it is the time of the wheat harvest.",
+   "quote": "If Nisan passes and then rain falls this is a sign of a curse",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "asked-without-measure-manner-or-stop": [
+  {
+   "find": "asked-too-loosely",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 3:8",
+   "account": "Honi is asked to pray for rain, and no rain falls. He draws a circle and swears not to move. It drips, and he asks for rain to fill cisterns; it pours, and he asks for rain of blessing; it falls normally until Jerusalem's people must go up to the Temple Mount. Asked to pray that it stop, he sends them to see if the stone of lost objects has washed away.",
+   "quote": "I did not request this but rain [which can fill] cisterns, ditches and caves.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-so-only-at-that-one-place": [
+  {
+   "find": "precedent-with-a-missing-fact",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:5",
+   "account": "In the days of Rabbi Halafta and Rabbi Hanina ben Tradyon a man leads the fast-day service. He ends the whole blessing, nobody answers \"amen\", and blasts are called for between the pleas. When it comes before the sages, they say it was done so only at the eastern gates on the Temple Mount.",
+   "quote": "they said: they only practiced in this way at the eastern gates on the Temple Mount",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "on-duty-an-extra-ban-by-grade": [
+  {
+   "find": "crew-on-duty-is-spared",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Ta'anit 2:7",
+   "account": "The men of the guard may drink wine in the evenings but not by day. The men of the father’s house may drink neither by day nor on the evening before. Neither the guard nor the men of the ma’amad may cut hair or wash clothes, but on Thursday they may, in honor of Shabbat. No reason is given for the wine.",
+   "quote": "The men of the guard are permitted to drink wine in the evenings but not during the day",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Ta'anit.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

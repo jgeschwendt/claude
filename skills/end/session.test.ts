@@ -1,5 +1,5 @@
-// End-to-end checks on session.ts against a scratch HOME: stub `ps`, `claude` and `sandman` on a scratch PATH, and a
-// `sleep` standing in for each session's CLI. macOS only, where the script runs.
+// End-to-end checks on session.ts against a scratch HOME: stub `ps`, `agent-tap`, `claude` and `sandman` on a scratch
+// PATH, and a `sleep` standing in for each session's CLI. macOS only, where the script runs.
 import { expect, test } from 'bun:test';
 
 const fs = process.getBuiltinModule('node:fs');
@@ -34,8 +34,8 @@ const rig = async (): Promise<string> => {
   const ps =
     'echo "$PPID" >>"$HOME/pids-$CLI"; [ "$4" = "$CLI" ] && [ "$(wc -l <"$HOME/pids-$CLI")" -le "$SEEN" ] && echo "$ARGS"';
   await Promise.all(
-    Object.entries({ claude: log, osascript: log, ps, sandman: log }).map(async ([stub, body]) =>
-      Bun.write(`${home}/bin/${stub}`, `#!/bin/sh\n${body}\n`),
+    Object.entries({ 'agent-tap': log, 'claude': log, 'osascript': log, ps, 'sandman': log }).map(
+      async ([stub, body]) => Bun.write(`${home}/bin/${stub}`, `#!/bin/sh\n${body}\n`),
     ),
   );
   await Bun.$`chmod -R 755 ${home}/bin`;
@@ -119,7 +119,7 @@ const pastesAndLines = (home: string): string =>
 The whole of an erasure, as it is left to a person
 */
 const everything = (home: string, sid: string): string =>
-  `run: sandman forget ${sid}; delete what has ${sid} in its name in ${home}/.claude; delete what has ${sid} in its name in ${home}/tmp/${TEMPORARY}; delete its lines in ${home}/${LOGS}; ${pastesAndLines(home)}`;
+  `run: sandman forget ${sid}; delete what has ${sid} in its name in ${home}/.claude; delete what has ${sid} in its name in ${home}/tmp/${TEMPORARY}; delete its lines in ${home}/${LOGS}; ${pastesAndLines(home)}; run: agent-tap forget ${sid}`;
 const files = (sid: string): string[] => [
   `.claude/debug/${sid}.txt`,
   `.claude/dev-mods/${sid}/x`,
@@ -270,19 +270,63 @@ macos(
   TIMEOUT_MS,
 );
 
-// A second forget that fails, after the session that could report it has gone, is a notification.
+// A forget that fails, after the session that could report it has gone, is a notification.
 macos(
   'an erase that fails after the exit says so',
   async () => {
     const home = await rig();
-    // the rest of the erase has what it needs, so the forget alone fails
+    // the rest of the erase has what it needs, so the two forgets alone fail
     await write(home, { [HISTORY]: pasted(FG, OWN) });
     await erased(home, { meanwhile: async () => write(home, { broken: '' }) });
     const forget = `sandman forget ${FG}`;
+    const tap = `agent-tap forget ${FG}`;
     expect([await calls(home), await list(home), await read(`${home}/${HISTORY}`)]).toEqual([
-      [`${ALARM}run: ${forget}`, forget, forget],
+      [tap, `${ALARM}run: ${forget}; run: ${tap}`, forget, forget],
       [HISTORY],
       '',
+    ]);
+  },
+  TIMEOUT_MS,
+);
+
+// agent-tap's lines go last, once the rest has; one that fails or hangs is owed and stops nothing, and one not installed owes only a ledger that is there.
+macos(
+  'forgets in agent-tap last, and names what that leaves',
+  async () => {
+    const ledger = '.local/state/agent-tap/events.jsonl';
+    const done = `[ ! -s "$HOME/${HISTORY}" ] && [ ! -e "$HOME/.claude/tasks/$2" ]`;
+    const cases: { body?: string; kept?: string; limit?: string }[] = [
+      { body: done },
+      { body: 'exit 1' },
+      { body: 'exec sleep 60', limit: '3000' },
+      {},
+      { kept: ledger },
+    ];
+    const left = await Promise.all(
+      cases.map(async ({ body, kept, limit = '60000' }) => {
+        const home = await rig();
+        const stub = `${home}/bin/agent-tap`;
+        await (body === undefined
+          ? Bun.file(stub).delete()
+          : Bun.write(stub, `#!/bin/sh\n${body}\n`));
+        await write(home, {
+          [HISTORY]: pasted(FG, OWN),
+          [`.claude/tasks/${FG}/x`]: '',
+          ...(kept !== undefined && { [kept]: '' }),
+        });
+        await erased(home, { extra: { END_EXIT_LIMIT_MS: limit } });
+        const tasks = await owed(home);
+        const named = tasks.map((task) => task.replace(home, '~'));
+        return [named, await list(home), await read(`${home}/${HISTORY}`)];
+      }),
+    );
+    const tap = [`run: agent-tap forget ${FG}`];
+    expect(left).toEqual([
+      [[], [HISTORY], ''],
+      [tap, [HISTORY], ''],
+      [tap, [HISTORY], ''],
+      [[], [HISTORY], ''],
+      [[`delete its lines in ~/${ledger}`], [HISTORY, ledger], ''],
     ]);
   },
   TIMEOUT_MS,
@@ -608,7 +652,12 @@ macos(
       Object.values(stay),
       sorted([pastesAndLines(home), `delete its lines in ${home}/${LOGS}`]),
     ]);
-    expect(made.filter((call) => call === `sandman forget ${FG}`)).toHaveLength(2);
+    const forget = `sandman forget ${FG}`;
+    expect(made.filter((call) => !call.startsWith(ALARM))).toEqual([
+      `agent-tap forget ${FG}`,
+      forget,
+      forget,
+    ]);
   },
   TIMEOUT_MS,
 );
@@ -671,7 +720,7 @@ macos(
         [0, `▸ erasing ${FG}; the rest goes once it has exited\n`],
       ],
       'SIGINT',
-      want,
+      [`agent-tap forget ${BG}`, `agent-tap forget ${FG}`, ...want],
       sorted([...files(KEEP), ...Object.keys(shared)]),
       ['sessionId', 'session', 'session', 'session'].map((key) => holding(key)),
     ]);

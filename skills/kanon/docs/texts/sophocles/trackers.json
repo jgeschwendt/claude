@@ -1,0 +1,242 @@
+{
+ "gap-in-the-record-admitted": [
+  {
+   "find": "fragment-with-its-gaps-shown",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 1, the note before the play",
+   "account": "The note says some 400 lines are left of about 800, found at Oxyrhynchus in 1907. The translation is adapted from Walker's of 1919, who filled in many of the gaps; this one has at times adopted his supplements but basically follows Hunt's first publication. It says the plot is that of the Homeric Hymn to Hermes.",
+   "quote": "I have occasionally adopted his supplements, but have basically translated the text of the first publication of the play,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "fragment-with-its-gaps-shown",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 402-412",
+   "account": "At the end the lines are single words with gaps. The editor's stage notes say that Silenus has come back, Cyllene has presumably left, and Apollo probably enters in answer to the calls. Of Apollo's last line three words are left, about cows, reward and freedom; how the hunt ends is not in this text.",
+   "quote": "(Apollo probably enters in response to the chorus’s calls.)",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "poke-each-part-and-watch": [
+  {
+   "find": "noise-brings-out-the-wrong-one",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 213-242",
+   "account": "The satyrs call to whoever is making the sound and he does not come out. They say they will force him out by making the ground rumble with leaps and kicks. The nymph Cyllene comes from the cave and asks what this craziness is, having heard orders as to hunting dogs, stamping and confused sounds.",
+   "quote": "so you’ll listen, even if you’re altogether deaf.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "two-see-before-one": [
+  {
+   "find": "two-halves-check-each-other",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 99-123",
+   "account": "The satyrs split into two groups and sniff about. One says they have it, the other points to the marks; one asks whether the cattle are in here, the other says all the signs say so and that the marks measure to the same size. They do not yet hear the cattle clearly. Then one half sees that the tracks turn round and go backward, and concludes that the cowherd must have been confused.",
+   "quote": "I don’t yet hear their voices clearly. But these tracks and footprints are obviously those of the cattle.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refusal-with-an-end-point": [
+  {
+   "find": "charge-with-a-stated-end",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 395-403",
+   "account": "Cyllene asks where the cattle are; the satyrs say the boy has shut them up inside. She tells them to stop saying bad things about Zeus's son. They say they would stop if someone would bring out the cattle. She says that they and their cows are choking her; after that the text is in pieces and Loxias is called.",
+   "quote": "I would stop, if someone would bring out the cattle.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reward-for-whoever-does-it": [
+  {
+   "find": "reward-cried-to-all",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 1-44",
+   "account": "Apollo tells all gods and men that he will give a golden basin to whoever brings back his cattle. He lists the lands he has searched without seeing them, so that no one can be unaware of the deed. Then he calls to any shepherd, rustic, charcoal-burner or satyr near, and says the reward stands here for whoever captures the thief. Silenus comes running.",
+   "quote": "Whoever can capture the one who stole the cattle of Apollo Paean, his is the reward that stands here.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "soft-answer-sets-the-course": [
+  {
+   "find": "answer-comes-when-the-tone-drops",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 243-261",
+   "account": "Cyllene has come out angry at the noise. The satyrs sing that no one is starting a war with her and ask her kindly who speaks in that wonderful voice below the earth. She says that is better, that she will not put up with loud, quarrelsome words, and asks what they need. They put off their reason for coming and ask about the sound first.",
+   "quote": "That’s better: you sound gentler now.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "short-taste-of-the-others-hardship": [
+  {
+   "find": "come-and-see-it-yourself",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 169-216",
+   "account": "After Silenus' scolding the satyrs ask their father to walk beside them, so he will know first hand and not by rumour whether they are cowards. He agrees, sets them three by three and goes along. At the next noise it is he who is asked why he is so quiet; the satyrs say they are getting out, and he says he will not leave.",
+   "quote": "so you’ll know whether I’m really a coward. If you’re here, you’ll know first hand, not through rumors.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "said-shown-and-written-before-it-counts": [
+  {
+   "find": "terms-confirmed-by-both-before-work",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 45-78",
+   "account": "Silenus says he will set his children to look if Apollo means to do what he promised. Apollo says he will and asks him to confirm his promise; Silenus promises the cattle and asks him to confirm the reward, which Apollo says is ready at hand. After some lost lines Apollo adds that Silenus and all his children will be free. The satyrs come in and start; the text breaks off before we see the prize paid.",
+   "quote": "I will bring you back your cattle; but you confirm the reward.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "takes-the-job-and-others-do-it": [
+  {
+   "find": "takes-the-job-others-do-it",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 45-168",
+   "account": "Silenus runs to Apollo's call, speaks of \"my golden reward\" and says he will tell his children to look carefully. Apollo offers freedom to him and all his children. Silenus sets the satyrs to track by scent and leaves; when they stop in fear he comes and scolds them, naming the gold and the freedom offered to them and to him.",
+   "quote": "I will tell my children to look carefully, if you really do mean to do what you’ve promised.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "scholar": "That he leaves is the editor's stage note.",
+   "checked": "opened"
+  }
+ ],
+ "the-side-detail-of-the-comfort-is-the-clue": [
+  {
+   "find": "secret-that-gives-the-clue",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 258-342",
+   "account": "Cyllene warns the satyrs to say no word of it, as Hera must not hear: she is raising a son of Zeus in the cave, a child not six days old and already tall as a young man. The sound comes from a box he made in one day from a dead animal. The satyrs ask about it, then say that whoever contrived this is none other than the thief. She asks what delusion has come over them.",
+   "quote": "First of all, understand this: if you say one word of what I’m about to tell you, you’ll be in trouble.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asks-all-who-know-before-the-digging-starts": [
+  {
+   "find": "tell-what-you-know-or-else",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 79-98",
+   "account": "Silenus prays for luck, then says anyone who has seen or heard of the cattle would become his friend by telling and would help Phoebus. Anyone who does not tell what he knows will have the god's disapproval. He asks once more whether anyone knows, says it seems he must begin, and sets the satyrs to track by scent.",
+   "quote": "But if someone does not tell what he knows, his reward will be the god’s disapproval.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-sound-that-scares-them-is-the-lead": [
+  {
+   "find": "the-frightening-sign-is-the-lead",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 131-168",
+   "account": "A lyre sounds from out of sight and the satyrs fall silent in terror. Silenus at first hears nothing. He calls them cowards, boasts of his own deeds when young, and says they are giving up gold and freedom for some new sound from the shepherds. He orders them back to tracking the cows and their cowherd, with a threat.",
+   "quote": "Listen just a moment, will you? When we went over there we were assaulted by a noise like no one ever heard before.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "the-frightening-sign-is-the-lead",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 205-337",
+   "account": "When the noise comes again the satyrs want to leave, and Silenus says he will not go before they know for sure what is going on in there. They ask Cyllene who makes the sound. From her account of the child and his instrument they conclude that whoever contrived this is the thief.",
+   "quote": "No, I won’t leave you, nor sneak away from the work, before we know for sure what’s going on in there.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "offers-likenesses-and-is-told-nearer-or-not": [
+  {
+   "find": "closing-in-by-comparison",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 298-328",
+   "account": "The satyrs do not believe a dead animal can roar so. They ask whether it was long, curved or short, like a cat or a leopard, a ferret or a crab, a horned beetle. Cyllene answers that it is in between, then that they should try something else, then that they are getting closer. When they ask its name she says the boy calls the animal a tortoise and the instrument a lyre.",
+   "quote": "No, that’s not it; try something else.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "he-would-never-against-what-was-found": [
+  {
+   "find": "judged-by-family-or-by-deed",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 338-370",
+   "account": "Cyllene says the child has no thief's nature from his father or his mother's family. If there is a theft, they should look for a poor man, for this house is hardly poor, and fit bad deeds to bad men. She calls the satyrs childish and warns that they will soon be crying if they think the gods foolish.",
+   "quote": "If there is any theft here, look for a poor man as your thief; but this boy’s house is hardly poor. Consider his family, and fit bad deeds to bad men;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "judged-by-family-or-by-deed",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 371-384",
+   "account": "The satyrs sing that she may twist the words as she likes: she will not convince them that the sewn hides come from any cows but the stolen ones of Loxias. She says the child is no thief. They answer that if he does bad things he is bad, and that if it is the truth they have to say it.",
+   "quote": "If he does bad things, then he is bad.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "claim-said-again-in-the-same-form-after-the-reply": [
+  {
+   "find": "song-with-a-later-twin",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 329-337",
+   "account": "The editor notes that this strophe has its antistrophe at line 371. In it the satyrs sing of the loud voice spreading over the place and tell the goddess that whoever contrived this is the thief. They ask her not to be angry. Her spoken defence follows.",
+   "quote": "(Singing; this strophe has an antistrophe at 371.)",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "song-with-a-later-twin",
+   "work": "Trackers",
+   "author": "Sophocles",
+   "date": "5th century BC",
+   "place": "Trackers 371-377",
+   "account": "After Cyllene's long defence comes the song the editor marks as answering the one at 329. The satyrs tell her to twist the words as she wants; they keep to the claim they made in the first song, now with the hides as its ground, and ask her not to turn them aside.",
+   "quote": "(Singing; this is the antistrophe corresponding to the strophe at 329.)",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0011/tlg008/tlg0011.tlg008.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

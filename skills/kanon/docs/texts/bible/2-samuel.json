@@ -1506,18 +1506,6 @@
    "checked": "opened"
   }
  ],
- "too-dear-to-be-enjoyed": [
-  {
-   "find": "gift-too-dear-to-drink",
-   "work": "2 Samuel",
-   "date": "about 7th to 6th century BC",
-   "place": "2 Samuel 23:16-17",
-   "account": "The three bring the water from Bethlehem's well. David will not drink it and pours it out to Yahweh. He says it is the blood of the men who risked their lives to go.",
-   "quote": "Isn’t this the blood of the men who risked their lives to go?",
-   "source": "https://ebible.org/eng-web/2SA23.htm",
-   "checked": "opened"
-  }
- ],
  "beaten-left-in-place-under-watch": [
   {
    "find": "beaten-side-kept-under-by-garrison-and-tribute",
@@ -1561,6 +1549,16 @@
    "place": "2 Samuel 23:13-17",
    "account": "David is in the stronghold and Bethlehem is held by Philistines. He says longingly, oh that someone would give me water from the well of Bethlehem. Three mighty men break through the army, draw it and bring it to him. He will not drink it.",
    "quote": "Oh that someone would give me water to drink from the well of Bethlehem, which is by the gate!",
+   "source": "https://ebible.org/eng-web/2SA23.htm",
+   "checked": "opened"
+  },
+  {
+   "find": "gift-too-dear-to-drink",
+   "work": "2 Samuel",
+   "date": "about 7th to 6th century BC",
+   "place": "2 Samuel 23:16-17",
+   "account": "The three bring the water from Bethlehem's well. David will not drink it and pours it out to Yahweh. He says it is the blood of the men who risked their lives to go.",
+   "quote": "Isn’t this the blood of the men who risked their lives to go?",
    "source": "https://ebible.org/eng-web/2SA23.htm",
    "checked": "opened"
   }

@@ -1,0 +1,759 @@
+{
+ "own-fault-first": [
+  {
+   "find": "confession-in-widening-rings",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:8",
+   "account": "The high priest lays both hands on his bull and confesses: I have sinned, I and my house. He asks forgiveness and cites the verse. The people answer with a blessing.",
+   "quote": "I have done wrong, I have transgressed, I have sinned before You, I and my house.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "confession-in-widening-rings",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 4:2",
+   "account": "After the lots he comes to the bull a second time and confesses again in the same words. This time he adds the sons of Aaron.",
+   "quote": "I and my house and the sons of Aaron Your holy people",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "confession-in-widening-rings",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:2",
+   "account": "He lays his hands on the scapegoat and confesses in the same form, now for the people and not for himself. When the priests and people in the court hear the name, they bow and fall on their faces.",
+   "quote": "They have done wrong, they have transgressed, they have sinned before You, Your people the House of Israel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "five-books-into-one": [
+  {
+   "find": "says-what-he-left-out",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 7:1",
+   "account": "He reads two passages from Leviticus, rolls the scroll, and puts it in his bosom. He says that more than what he read is written here. The passage from Numbers he recites by heart.",
+   "quote": "More than what I have read out before you is written here.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-qualify-then-lot": [
+  {
+   "find": "race-becomes-lottery",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 2:1-2",
+   "account": "Priests who want to clear the altar run up the ramp and the first within four cubits gets the task. A tie goes to a count of fingers. One day a runner is pushed and breaks his leg, and the tie-breaker becomes the whole method: four draws a day assign the work.",
+   "take": "Do not let workers race to claim a task. Assign by a draw or a stable hash, and look at your tie-break rule first: it may be the better main rule.",
+   "quote": "one of them shoved another and he fell and his leg was broken",
+   "source": "https://www.sefaria.org/Mishnah_Yoma.2.1-2",
+   "checked": "opened",
+   "also": [
+    "Doctrine and Covenants 102:12, councillors cast lots for the order of speaking"
+   ]
+  }
+ ],
+ "tie-rule-before-the-count": [
+  {
+   "find": "tie-goes-to-a-finger-count",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 2:1",
+   "account": "Runners race up the ramp for the right to clear the ashes. If two are even, the officer tells them to raise the finger. They may put out one or two, but no thumb.",
+   "quote": "If two were even, the officer would say to them [all:] raise the finger!",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "standby-and-rehearsal": [
+  {
+   "find": "standby-and-rehearsal",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 1:1-3",
+   "account": "A week before the one day only he can serve, the high priest is moved out of his house. A replacement is named. He does the ordinary daily tasks all week to get his hands used to them, elders read him the order aloud, and he is asked to say it himself in case he forgot or never learned.",
+   "take": "For a run that happens once and cannot be repeated: isolate the operator early, name the substitute, rehearse with the real tools, and have him say the steps back. Offer 'perhaps you forgot' so that not knowing is safe to admit.",
+   "quote": "Read the order of the service with your own mouth, as perhaps you forgot this reading or perhaps you did not learn to read.",
+   "source": "https://www.sefaria.org/Mishnah_Yoma.1.1-3",
+   "checked": "opened"
+  }
+ ],
+ "leader-varies-crowd-holds": [
+  {
+   "find": "leader-speaks-people-answer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:8",
+   "account": "The high priest confesses over his bull for himself and his house. They answer after him with a blessing of the name. The same answer follows the lots and the second confession.",
+   "quote": "And they answered after him: “Blessed be the name of His glorious kingdom for ever and ever!”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "leader-speaks-people-answer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:2",
+   "account": "He confesses over the scapegoat for the people. When the priests and the people in the court hear the name from his mouth, they bend, bow, fall on their faces and say the blessing.",
+   "quote": "would bend their knees, bow down and fall on their faces",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cite-and-state-the-difference": [
+  {
+   "find": "other-days-this-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 4:4-6",
+   "account": "On other days the coals go from a silver pan into a gold one; today one gold pan is used throughout. On other days the pan is heavy and its handle short; today it is light and long. The ramp, the washing vessel and the number of wood-piles are told the same way, and Rabbi Judah says that two of these are no change, since the high priest always does so.",
+   "quote": "On other days the pan was heavy, today it was light. On other days its handle was short, today it was long.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-under-fixed-heads": [
+  {
+   "find": "one-lapse-one-debt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:3",
+   "account": "If he ate and drank in one state of unawareness, he brings one sin-offering. If he ate and did labor in one such state, he brings two. For things unfit to eat or drink he is not liable.",
+   "quote": "If he ate and drank in one state of unawareness, he is not obligated to bring more than one sin-offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-ready-before-each-entry": [
+  {
+   "find": "wash-even-if-clean",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:3",
+   "account": "A man may not enter the Temple court or serve there, even if he is clean, until he immerses.",
+   "quote": "even if he was clean until he immerses himself",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "arms-held-up-by-two": [
+  {
+   "find": "keep-the-watcher-awake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 1:4",
+   "account": "For the seven days they withhold no food or drink from him. Near nightfall on the eve of the day they do not let him eat much, because food brings sleep.",
+   "quote": "they would not let him eat much because food brings about sleep",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "keep-the-watcher-awake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 1:6-7",
+   "account": "If he is a sage he expounds, and if not, the disciples of the sages expound before him; the same with reading Scripture. If he wants to sleep, young priests snap a finger and tell him to stand on the floor and drive sleep away. They keep him busy until the time of slaughtering.",
+   "quote": "They would keep him busy until the time for the slaughtering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-off-the-gear-of-the-other-role": [
+  {
+   "find": "reset-between-roles",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:3-4, 3:6",
+   "account": "The high priest makes five immersions and ten washings of hands and feet that day. He strips, goes down, comes up, dries himself, and is given golden garments; later the same again, and he is given white ones. Rabbi Meir differs only on whether he strips before or after the washing.",
+   "quote": "Five immersions and ten sanctifications did the high priest perform on that day.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "reset-between-roles",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 7:3-4",
+   "account": "After the reading he goes from linen to gold for the rams, to white to bring out the ladle and pan, to gold for the incense and lamps. Each time he washes hands and feet, strips, immerses, dries and dresses. At the end they bring him his own clothes and go with him to his house.",
+   "quote": "They brought him his own clothes and he put them on.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "drawer-seen-not-to-look": [
+  {
+   "find": "lots-part-a-matched-pair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 4:1",
+   "account": "The high priest shakes the urn and brings up two lots, 'For the Name' and 'For Azazel'. The deputy at his right or the family head at his left tells him to raise the hand that holds the Name. He puts the lots on the goats and says 'A sin-offering for the Lord'; Rabbi Ishmael says only 'for the Lord' is needed.",
+   "quote": "If the lot “For the Name” came up in his right hand, the deputy high priest would say to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stand-in-labelled-as-one": [
+  {
+   "find": "stone-in-place-of-the-ark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:2",
+   "account": "After the Ark was taken away there was a stone there from the days of the earlier prophets, three fingers above the ground. On it he would place the pan of coals.",
+   "quote": "After the Ark had been taken away, there was a stone from the days of the earlier prophets",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "the-one-case-he-cannot-bear": [
+  {
+   "find": "if-so-objection",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 1:1",
+   "account": "Rabbi Judah wants a second wife made ready in case the high priest's wife dies. They say to him that if so, there would be no end to the matter. No answer from him is given.",
+   "quote": "They said to him: if so there would be no end to the matter.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "as-much-as-his-own-hand-holds": [
+  {
+   "find": "measure-by-his-own-hand",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:1",
+   "account": "The high priest takes two hands full of incense and puts it in the ladle. A large man takes by his size and a small one by his.",
+   "quote": "a large [high priest] according to his size, a small one according to his size and thus was its measure",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "own-road-past-the-impatient": [
+  {
+   "find": "raised-way-past-the-crowd",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:4",
+   "account": "They make a ramp for the man with the goat because of the Babylonians. These would pull its hair and shout to it to take it and go out.",
+   "quote": "And they made a ramp for him because of the Babylonians, who would pull its hair",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "too-far-apart-to-see-both": [
+  {
+   "find": "two-rites-at-once",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 7:2",
+   "account": "Whoever sees the high priest read does not see the bull and goat burned, and the other way round. It is not that he was not permitted. The distance was great and both were done at the same time.",
+   "quote": "not because he was not permitted but because the distance apart was great and both rites were performed at the same time",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "senior-role-is-the-common-one-plus-four": [
+  {
+   "find": "higher-rank-is-lower-plus",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 7:5",
+   "account": "The common priest serves in four pieces: tunic, breeches, headdress and sash. The high priest serves in eight, and adds the breastpiece, the ephod, the robe and the frontlet.",
+   "quote": "The high priest adds the breastpiece, the ephod, the robe and the frontlet.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "start-counted-back-from-the-fixed-end": [
+  {
+   "find": "start-earlier-on-busy-days",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 1:8",
+   "account": "On ordinary days the ashes are cleared from the altar at about cock's crow. On festivals it is at the end of the first watch, and on Yom Kippur from midnight. Before the cock crows the court is already full of people.",
+   "quote": "But on Yom HaKippurim from midnight",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "round-with-start-turn-and-last-place": [
+  {
+   "find": "walk-round-or-stand-still",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:5",
+   "account": "He begins at the northeast horn and goes to the northwest, southwest and southeast. Rabbi Eliezer says he stays in his place and sprinkles. He works from below upward on each horn, except the one where he stands, which is done from above downward.",
+   "quote": "Rabbi Eliezer says: he remained in his place and sprinkled.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "crew-is-a-base-plus-named-extras": [
+  {
+   "find": "crew-size-by-job",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 2:5-7",
+   "account": "The daily offering takes nine priests, and up to twelve when water, wood or incense must also be carried. A ram takes eleven and a bull twenty-four, with the hands for each part listed. This holds for communal offerings; for an individual's offering one priest may do it all if he wants.",
+   "quote": "The tamid was offered up by nine, ten, eleven or twelve [priests], neither by more, nor by less.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "step-stays-its-harshness-is-softened": [
+  {
+   "find": "ease-for-the-frail",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:5",
+   "account": "If the high priest is old or of delicate health, they heat water for him and pour it into the cold water to soften its chill. He still immerses.",
+   "quote": "they would heat some water for him and pour into the cold [water], to temper its coldness",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trainees-beside-the-crew-not-in-the-count": [
+  {
+   "find": "trained-before-bound",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:4",
+   "account": "Children are not made to fast on Yom Kippur. A year or two before, they are trained, so that they become used to the commandments.",
+   "quote": "But they train them a year or two before in order that they become accustomed to the commandments.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lots-drawn-for-each-round-of-tasks": [
+  {
+   "find": "several-draws-for-the-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 2:2-4",
+   "account": "There are four counts. The second gives out thirteen tasks of the daily offering, from slaughtering to carrying the wine. The third calls new priests to the count for the incense, and the fourth calls new and old together for carrying the limbs up to the altar.",
+   "quote": "New [priests] come up and submit to the count for the incense.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "principal-makes-the-necessary-touch": [
+  {
+   "find": "principal-cuts-other-finishes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:4",
+   "account": "The high priest is brought the daily offering. He makes the required cut and someone else finishes it for him. He then receives the blood and sprinkles it.",
+   "quote": "He made the required cut and some one else finished it for him.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-step-in-when-he-likes": [
+  {
+   "find": "first-claim-when-he-wants",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 1:2",
+   "account": "During the seven days the high priest does the daily service. On all other days he offers if he wants to. The reason given is that he is first in offering a portion and first in taking a portion.",
+   "quote": "for the high priest is first in offering a portion and has first place in taking a portion",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "common-fund-pays-the-standard-he-adds": [
+  {
+   "find": "set-budget-own-top-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:7",
+   "account": "Rabbi Meir and the sages give different prices for the high priest's morning and dusk linen; the sages' total is thirty minas. This is at the community's charge. If he wants to add, he adds from his own pocket.",
+   "quote": "These [costs] were at the charge of the community and if he wanted to add, he adds more out of his own pocket.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "waste-that-still-carries-the-rule": [
+  {
+   "find": "waste-still-under-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:6",
+   "account": "The rest of the blood is poured at the bases of the two altars. It mixes in the channel, flows into the Kidron, and is sold to gardeners as manure. By using it one breaks the law of trespass.",
+   "quote": "they were sold to gardeners as manure and by using them one transgresses the law of trespass",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "allowed-to-all-kept-by-some": [
+  {
+   "find": "open-by-law-closed-by-habit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:3",
+   "account": "All are fit to lead the goat away, but the priests made a fixed rule not to let an Israelite do it. Rabbi Yose says that once Arsela led it, although he was an Israelite.",
+   "quote": "All were fit to lead it away, but the priests made a fixed rule not to permit an Israelite to lead it away.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "top-source-only-for-named-askers": [
+  {
+   "find": "high-channel-few-askers",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 7:5",
+   "account": "The high priest serves in eight garments and the common priest in four. In the eight the Urim and Tummim are inquired of. Only the king, the head of the court, or one whom the community needs may have them asked.",
+   "quote": "But they were not inquired of except by the king, by the head of the court or by one whom the community needs.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sworn-as-he-is-handed-on": [
+  {
+   "find": "oath-at-the-handover",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 1:5",
+   "account": "The elders of the court hand the high priest to the elders of the priesthood, who take him to an upper chamber. They tell him they are the court's messengers and he is their messenger and the court's, and adjure him to change nothing of what they said. He turns aside and weeps, and they turn aside and weep.",
+   "quote": "We adjure you by the one that caused His name dwell in this house that you do not change anything of what we said to you.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "someone-keeps-it-fresh-while-it-waits": [
+  {
+   "find": "keep-it-moving-till-wanted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 4:3",
+   "account": "The high priest receives the bull's blood in a bowl and gives it to one who stirs it, so that it does not set. He himself goes up to the altar for the coals.",
+   "quote": "he gave it to the one who stirs it up on the fourth terrace within the sanctuary so that it should not congeal",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "keep-it-moving-till-wanted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:3",
+   "account": "After the incense he takes the blood back from the one who was stirring it and goes in again to sprinkle.",
+   "quote": "He would take the blood from the one who was stirring it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "companions-by-stages-and-a-watcher-at-the-end": [
+  {
+   "find": "escort-in-stages",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:4-6",
+   "account": "Important people of Jerusalem go with him to the first of ten booths. At every booth they offer food and water and walk with him to the next, except from the last, where they stand far off and watch. He pushes the goat from the rock, comes back, and sits under the last booth until dark.",
+   "quote": "except the last one, who would not go with him up to Zuk, but rather stand from afar, and see what he was doing",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "up-through-every-office-to-the-reader": [
+  {
+   "find": "scroll-up-the-ranks",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 7:1",
+   "account": "The attendant takes the Torah scroll and gives it to the head of the synagogue, who gives it to the deputy, who gives it to the high priest. The high priest stands, receives it and reads.",
+   "quote": "the high priest stands and receives it, and reads",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "skill-kept-to-oneself-named-for-shame": [
+  {
+   "find": "named-for-praise-named-for-shame",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:9-10",
+   "account": "Ben Gamala makes the lots of gold, Ben Katin adds spigots and a mechanism to the laver, King Monbaz gives gold handles, Helena a candelabrum and a tablet, and miracles happen to Nicanor's doors. All are mentioned for praise.",
+   "quote": "And they were all mentioned for praise.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "named-for-praise-named-for-shame",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:11",
+   "account": "The house of Garmu will not teach the making of the showbread, nor the house of Avtinas the incense. Hugros will not teach his chapter of song, nor Ben Kamtzar his art of writing. A verse is set against them: the name of the wicked shall rot.",
+   "quote": "Hugros, a Levite knew a chapter [concerning] the song but did not want to teach it.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-one-said-again-in-every-count": [
+  {
+   "find": "count-that-carries-the-first",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:3-4",
+   "account": "He sprinkles once upward and seven times downward, with the motion of one who cracks a whip. He counts 'one, one and one, one and two' up to 'one and seven'. He does the same with the goat's blood.",
+   "quote": "And thus would he count: one, one and one, one and two, one and three",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "ought-but-still-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:1",
+   "account": "The two goats are required to be alike in looks, size and value, and bought together. If they are not alike they are still valid. If one is bought today and one tomorrow they are valid.",
+   "quote": "But if they are not alike they are still valid.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lookout-asked-twice": [
+  {
+   "find": "lookout-asked-twice",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:1-2",
+   "account": "The officer sends men to see if the time for slaughter has come. The one who sees it says it is daylight; Matitya ben Shmuel gives a fuller call, with the question 'Even unto Hebron?' and the answer 'Yes'. This is needed because once moonlight was taken for dawn, the offering was slaughtered, and it had to be taken out to be burned.",
+   "quote": "Because once the light of the moon rose and they thought that the east was lit up",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "say-which-act-starts-the-status": [
+  {
+   "find": "when-the-state-begins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:6",
+   "account": "The clothes of the man who leads the goat are unclean from when he has gone outside the walls of Jerusalem. Rabbi Shimon says from when he pushes it at Tzuk.",
+   "quote": "From the moment he has gone outside the walls of Jerusalem.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "when-the-state-begins",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:7",
+   "account": "Those who burn the bull and goat: their clothes are unclean once outside the walls of the Temple court. Rabbi Shimon says from when the fire has taken hold of most of them.",
+   "quote": "Rabbi Shimon says: from the moment the fire has taken hold of most of them.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "narrow-leave-for-named-people": [
+  {
+   "find": "narrow-leave-for-named-people",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:1",
+   "account": "On Yom Kippur eating, drinking, washing, anointing, sandals and relations are forbidden. Rabbi Eliezer lets a king or a bride wash the face, and a woman after childbirth wear sandals. The sages forbid it.",
+   "quote": "A king or bride may wash their face, and a woman after childbirth may put on sandals, the words of Rabbi Eliezer.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-falls-to-life": [
+  {
+   "find": "doubt-falls-to-life",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:6",
+   "account": "One seized by ravenous hunger is fed even unclean things until his eyes light up. Rabbi Matia ben Harash allows medicine for a sore throat on Shabbat, since it may be a danger to life and any possible danger overrides Shabbat.",
+   "quote": "every potential danger to human life overrides Shabbat",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "doubt-falls-to-life",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:7",
+   "account": "A building collapse may have buried someone: it is doubtful if he is there, if he is alive, if he is an Israelite. They clear the debris all the same. If he is alive they go on; if dead they leave him.",
+   "quote": "they remove the debris from above him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "washing-graded-by-act": [
+  {
+   "find": "washing-graded-by-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 3:2",
+   "account": "The high priest is led down to immerse. The rule in the Temple is told: whoever covers his feet needs an immersion, and whoever passes water needs to wash his hands and feet.",
+   "quote": "whoever covers his feet required an immersion, and whoever passed water required sanctification",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "\"Covers his feet\" is a polite word for relieving oneself (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "danger-granted-cure-disputed": [
+  {
+   "find": "danger-granted-cure-disputed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:6",
+   "account": "One seized by ravenous hunger is fed even unclean things. One bitten by a mad dog is not fed the lobe of its liver; Rabbi Matia ben Harash permits it. The text gives no reason for either view.",
+   "quote": "If one was bit by a mad dog, they do not feed him the lobe of its liver.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That the ban rests on doubt whether the liver heals is a reader’s inference (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "three-ways-to-know-it-arrived": [
+  {
+   "find": "three-ways-to-know-it-arrived",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:8",
+   "account": "The high priest is told that the goat has reached the wilderness. Scouts are set up and wave scarves. Rabbi Judah says they had a great sign, for they could walk a mil, return, and wait a mil's time; Rabbi Ishmael says a crimson thread on the Temple door turned white.",
+   "quote": "They used to set up scouts and they would wave scarves, and they would know that the goat had reached the wilderness.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "what-adds-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:2",
+   "account": "On Yom Kippur one is liable for food the size of a large date, or a mouthful of drink. All foods add up to the date and all liquids to the mouthful. Food and drink do not add up together.",
+   "quote": "Food and drink do not add up.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "exception-by-the-expert-or-else-by-the-one-at-risk": [
+  {
+   "find": "experts-else-himself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:5",
+   "account": "A pregnant woman who smells food is fed until she feels restored. A sick person is fed at the word of experts. If there are no experts, he is fed at his own request until he says enough.",
+   "quote": "And if no experts are there, they feed him upon his own request until he says: enough.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stand-in-starts-the-unit-again": [
+  {
+   "find": "redo-the-block-or-resume",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:7",
+   "account": "An act done before its turn is as if not done. If the blood is spilled before the sprinklings inside are finished, he brings other blood and starts those over; the same holds for the Hekhal and for the golden altar, since each is a separate atonement. Rabbi Elazar and Rabbi Shimon say that where he stopped, there he begins again.",
+   "quote": "wherever he stopped, there he may begin again",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-paired-replace-the-pair": [
+  {
+   "find": "death-of-one-of-a-pair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 6:1",
+   "account": "If one goat dies before the lot, another is bought for it. If it dies after, a new pair is brought and lots are cast again, and the new one stands in place of the dead. The left-over goat grazes until it has a blemish, is sold, and its value goes to freewill offerings; Rabbi Judah says it is left to die.",
+   "quote": "But [if one of them died] after the lot was cast another pair must be bought and he must cast lots for them over again.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-act-holds-it-until-the-second-clears-it": [
+  {
+   "find": "remedy-by-weight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:8",
+   "account": "A sin-offering and the certain guilt-offering atone. Death and Yom Kippur atone together with repentance. Repentance alone atones for light faults; for severe ones it suspends until Yom Kippur comes and atones.",
+   "quote": "[repentance] suspends [the divine punishment], until Yom HaKippurim arrives and effects atonement",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whoever-counts-on-the-pardon-does-not-get-it": [
+  {
+   "find": "no-planned-forgiveness",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:9",
+   "account": "If one says 'I shall sin and repent, sin and repent', he is not given the chance to repent. If he says 'I shall sin and Yom Kippur will atone', it does not atone.",
+   "quote": "I shall sin and Yom HaKippurim will atone for me, Yom HaKippurim does not effect atonement.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-one-hurt-can-close-it": [
+  {
+   "find": "settle-with-the-one-hurt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 8:9",
+   "account": "For wrongs between a man and God, Yom Kippur atones. For wrongs between a man and his fellow it does not, until he has pacified his fellow. Rabbi Elazar ben Azariah draws this from the words 'from all your sins before the Lord'.",
+   "quote": "for transgressions between man and his fellow Yom HaKippurim does not effect atonement, until he has pacified his fellow",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "finished-before-they-met-or-still-drawn-apart": [
+  {
+   "find": "apart-first-then-mixed",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:4",
+   "account": "The high priest sprinkles the bull’s blood toward the curtain, sets it down, takes up the goat’s and does the same. Then he pours the bull’s blood into the goat’s, the full vessel into the empty one. Rabbi Judah says there was only one stand for the bowls.",
+   "quote": "Then he would pour the blood of the bull into the blood of the goat emptying the full vessel into the empty one.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "scramble-ended-after-someone-is-hurt": [
+  {
+   "find": "harm-ends-the-race",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 2:1-2",
+   "account": "At first anyone who wants may clear the ashes. When they are many they run up the ramp, and the first within four cubits wins; a finger count settles a tie. Once two are even and one pushes the other, who breaks his leg. The court sees the danger and decrees that the task goes only by count.",
+   "quote": "one of them pushed his fellow who fell and broke his leg",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "kept-short-so-those-outside-do-not-fear": [
+  {
+   "find": "short-stay-out-of-sight",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 5:1",
+   "account": "He heaps incense on the coals, and the house fills with smoke. He comes out the way he entered and says a short prayer in the outer house. He does not make it long, so as not to frighten Israel.",
+   "quote": "He did not make the prayer long so as not to frighten Israel.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "marked-and-stood-at-its-own-exit": [
+  {
+   "find": "lots-part-a-matched-pair",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Yoma 4:2",
+   "account": "He ties a crimson thread on the head of the goat to be sent away and stands it at the gate it will leave by. For the goat to be slaughtered the text names the place of slaughter; that a thread is put on its neck is in the translator’s brackets.",
+   "quote": "he placed it at the gate where it was later to be sent away",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Yoma.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

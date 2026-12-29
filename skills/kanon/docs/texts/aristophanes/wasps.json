@@ -1,0 +1,1471 @@
+{
+ "rules-agreed-before-battle": [
+  {
+   "find": "open-challenge-draws-rivals",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the sons of Carcinus come to dance",
+   "account": "Philocleon calls on any tragic poet who claims to dance to come and contest with him. The son announces one son of Carcinus, then a second, then a third, the smallest, and tells his father that he must now measure himself against them. The chorus makes room for the dancers and leaves; no victor is named.",
+   "quote": "If there be a tragic poet who pretends to be a skilful dancer, let him come and contest the matter with me.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "you-are-the-man": [
+  {
+   "find": "real-case-replayed-small",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the case of Laches and the case of Labes",
+   "account": "On the way to court the jurors say that the case of Laches comes on that day and that all say he has embezzled a pot of money; Cleon has told them to come angry. At home the father then tries the dog Labes, charged by another dog with eating a Sicilian cheese alone. The charge speaks of a wrong to the seamen, and a kitchen tool is questioned as having been paymaster to the soldiers. Labes is acquitted by a trick; what becomes of Laches is not told.",
+   "quote": "A dog of Cydathenea doth hereby charge Labes of Aexonia with having devoured a Sicilian cheese by himself without accomplices.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The text never says that Labes stands for Laches; that is a reader's inference from the names, the seamen and the paymaster. That the accusing dog stands for Cleon is a common reading (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "judge-who-pays-his-own-way": [
+  {
+   "find": "bound-before-the-debate",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the sword and the juror's pay",
+   "account": "The son has his father released and calls for a sword, saying he will fall on it if his arguments do not win. He asks whether the father accepts the verdict, and the father swears by the pleasure of drinking his juror's pay. The chorus, who are his own colleagues, give the verdict to the son; the father then says he will do anything but stop judging.",
+   "quote": "If my arguments do not prevail I will fall upon this blade. As for you, tell me whether you accept the verdict of the Court.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "bound-before-the-debate",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father's counter-threat lapses",
+   "account": "The father has spoken; before the son answers, the father says that the son must die by his hand if he does not quickly prove him a slave. After hearing the figures and how the jurors are used, he says that his hand is numb and he can no longer draw the sword. No one is killed, and the threat is not raised again.",
+   "quote": "Alas! my hand is benumbed; I can no longer draw my sword. What has become of my strength?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "situation-is-a-list-of-seats": [
+  {
+   "find": "makeshift-gear-counts-as-official",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, bar, urns and clock for the house court",
+   "account": "The father stops the first case because there is no bar, the most sacred thing of all to him; the son brings the pig-trough. Then tablets, urns and the water clock are missed in turn. The father says that these vases will do as urns and points out something at hand as the clock, and the son agrees.",
+   "quote": "Hold, hold! Here is a fine state of things! you had almost made me judge without a bar, and that is the thing of all others most sacred among us.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "step-out-of-the-play": [
+  {
+   "find": "step-out-of-the-play",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "lines 1009-1121 (the parabasis)",
+   "account": "With the trial over and the actors off, the chorus turns to the audience and speaks for the poet: what he has done for them, how badly they treated him, what he wants. Then it takes up its part again and the play goes on.",
+   "quote": "The poet has a reproach to make against his audience",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The rest of the play is not free of asides: near the start a slave explains the plot to the spectators.",
+   "checked": "opened",
+   "also": [
+    "Acharnians 626-718, Knights 498-610, Clouds 510-626, Peace 729-818, Birds 676-800: the same slot (from memory)",
+    "The Tempest, epilogue: the actor asks the audience to release him"
+   ]
+  },
+  {
+   "find": "chorus-steps-out-to-the-audience",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the first parabasis",
+   "account": "Father and son go in, and the chorus asks the crowd to listen. It says that the poet has a reproach to make: he fought monsters for them, and last year they betrayed him when his new ideas did not take root because they did not understand them. It asks them to honour poets who seek new thoughts and to store up those thoughts, then turns to its own old age and its sting.",
+   "quote": "The poet has a reproach to make against his audience; he says you have ill-treated him in return for the many services he has rendered you.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-last-word": [
+  {
+   "find": "song-line-finished-by-the-next",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the drinking songs are practised",
+   "account": "The son plays Cleon and begins the song of Harmodius: never was there seen in Athens. The father ends it: such a rogue or such a thief. The son warns that Cleon will seek his ruin; the father has a rude line ready for that threat and for each of the next two guests.",
+   "quote": "... such a rogue or such a thief.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "find-the-point-at-issue": [
+  {
+   "find": "debate-held-to-one-claim",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, a slave or a ruler",
+   "account": "The fight over the locked-in father turns into a debate when the son says that his father is a slave and does not know it, and the father answers that he lords it over all. The father's speech sets out to show that no king is mightier. The son answers with the income of the state and the gifts of the allies; the father grants it and says: but you told me I was a slave, prove it then. The son then tells how he is ordered to court, and the father is shaken.",
+   "quote": "But you told me I was a slave. Prove it then, for I am dying with impatience.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "planted-false-claims": [
+  {
+   "find": "full-court-for-a-dog",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "lines 760-1008 (the trial of the dog Labes)",
+   "account": "An old man cannot live without judging and always condemns. His son keeps him home and builds him a court with everything in it: water clock, prayers, charge, defence, urns. The case is a dog and a cheese. He gets to judge, no citizen is hurt, and the habit is seen at work; at last the son leads him to the wrong urn and he acquits for the first time.",
+   "take": "Try a reviewer on a planted case with the real forms before you give it power. If it condemns whatever it is shown, you learn that on a dog. Include a case where 'nothing wrong' is the right answer.",
+   "quote": "No, I know no more how to acquit than to play the lyre.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "fasts-that-climb-and-stop": [
+  {
+   "find": "cures-tried-in-rising-force",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the son's attempts to cure his father",
+   "account": "The slave tells how the son first tries gentle talk, then ritual washing, then the Corybantes, from whom the old man escapes with their drum into the court. He then takes him to Aegina and makes him lie a night in the temple of Asclepius; before daylight the old man is at the tribunal gate. After that he is no longer let out, and the slaves stand watch.",
+   "quote": "At first he tried him with gentleness, wanted to persuade him to wear the cloak no longer, to go out no more;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "a-court-for-the-deadlocked-only": [
+  {
+   "find": "undecided-case-sent-on",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the Senate sends culprits to the heliasts",
+   "account": "Philocleon says that when the Senate and the people have trouble in deciding some important case, it is decreed to send the culprits to the jurors. Public men then swear before them not to betray them and to fight for the people. He counts this among the proofs of his power.",
+   "quote": "And if the Senate and the people have trouble in deciding some important case, it is decreed to send the culprits before the heliasts;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "stopped-without-asking-what-it-held": [
+  {
+   "find": "small-pay-buys-standing",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the juror comes home with his pay",
+   "account": "Philocleon calls this the most pleasing thing of all. When he comes home with his pay, his daughter washes and kisses him and fishes out the coins with her tongue, and his wife brings him cake. He need not look to his son or the steward and wait for his dinner while they grumble.",
+   "quote": "When I return home with my pay, everyone runs to greet me because of my money.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "curb-needs-lure": [
+  {
+   "find": "argument-won-want-unmoved",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, anything except one",
+   "account": "The father has sworn to accept the verdict, and the chorus has given it to the son. After a silence he cries that what he loves is down there, where the herald calls for the last votes, and hopes to be in time to convict Cleon of theft. He tells his son to ask him anything but one thing, not to judge any more; he would die first.",
+   "quote": "Not to judge any more! Before I consent, I shall have appeared before Pluto.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "no-greeting-means-asleep": [
+  {
+   "find": "group-calls-its-missing-member",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the jurors sing before the house",
+   "account": "The son says that the jurors come in the night with lanterns and sing old songs to call his father. They arrive and are puzzled, since he used to march at their head and needed no fetching. They halt, sing, and guess at lost shoes, a hurt toe or grief; he answers from the window that he is locked in.",
+   "quote": "There used to be no need to haul him in our wake, for he would march at our head singing the verses of Phrynichus;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "put-his-debt-on-my-account": [
+  {
+   "find": "son-offers-surety",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the son begs the accuser",
+   "account": "The accuser summons the old man for outrage. The son begs him not to, says he will answer for him, and asks him to name the penalty. The father breaks in with his own offer and then mocks the man, and the son's offer comes to nothing.",
+   "quote": "I will be answerable for him; name the penalty and I will be more grateful still.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "speaker-hearer-proof": [
+  {
+   "find": "pleas-tried-in-turn",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father lists the tricks of the accused",
+   "account": "Philocleon says that great men bow to him before the court and that he goes in resolved to do nothing he promised. Inside, some plead poverty, some tell stories from Aesop, some joke; if that fails they bring forward their children to kneel and whine. Then, he says, the jurors ease their anger a little, and he calls this great power.",
+   "quote": "If we are not even then won over, why, then they drag forward their young children by the hand, both boys and girls, who prostrate themselves and whine with one accord,",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "pleas-tried-in-turn",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the puppies are called",
+   "account": "Defending the dog, the son asks for pity and calls for its puppies to beg and whine. The father feels his anger cool and finds himself weeping. He still will not say that the dog is acquitted, and the son has to get the vote by a trick.",
+   "quote": "Where are his puppies? Come, poor little beasties, yap, up on your haunches, beg and whine!",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "overrules-the-arrangement-knowingly": [
+  {
+   "find": "exit-names-its-own-novelty",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the last lines",
+   "account": "The chorus stands aside so that the sons of Carcinus can whirl, and cheers them on. It says that they may go on dancing if they like, but that the chorus will not join them. It asks to be led off, for never yet was a comedy seen where the chorus finished with a dance.",
+   "quote": "Lead us promptly off the stage, for never a Comedy yet was seen where the Chorus finished off with a dance.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "no-gain-for-the-punisher": [
+  {
+   "find": "judge-hurt-by-acquittal",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the oracle of consumption",
+   "account": "Shut in the chimney, the father shouts that he must go and judge or Dracontides will be acquitted. He claims that the god at Delphi foretold that he would die of consumption if an accused man escaped him. The son exclaims at the prophecy and still refuses to let him go.",
+   "quote": "Once at Delphi, the god, whom I was consulting, foretold, that if an accused man escaped me, I should die of consumption.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-hurt-by-acquittal",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the jurors guess why he is absent",
+   "account": "The old jurors wonder why their hardest colleague does not come out. They recall that an accused man got off the day before by a false claim of loving Athens, and suppose that this has put Philocleon to bed with fever. They are wrong; he is locked in.",
+   "quote": "Perhaps his acquittal has so distressed Philocleon that he is abed with fever--he is quite capable of such a thing.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-hurt-by-acquittal",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father after the dog's acquittal",
+   "account": "Told that the dog is acquitted, Philocleon calls for water and says it is all over with him. He asks the gods to forgive him and says he did it against his will. The son answers by promising him feasts and pleasure, and he agrees to go in.",
+   "quote": "And so I have charged my conscience with the acquittal of an accused being!",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "relief-ends-the-promise": [
+  {
+   "find": "promise-shrinks-on-delivery",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, Euboea and the five bushels",
+   "account": "The son says that when the leaders are afraid they promise to divide Euboea and give each man fifty bushels of wheat. What came was five bushels of barley, with great difficulty, measure by measure, after proof of not being an alien. He says this is why he kept his father shut in, to feed him himself.",
+   "quote": "When they are afraid, they promise to divide Euboea among you and to give each fifty bushels of wheat, but what have they given you?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "no-private-protectors": [
+  {
+   "find": "critic-takes-no-private-requests",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the chorus on the poet's conduct",
+   "account": "The chorus praises the poet to the audience. It says that if a lover runs up to him, furious that the one he loves was mocked on the stage, the poet takes no heed. The reason given is that he has only honest motives and that his Muse is no go-between.",
+   "quote": "he takes no heed of such reproaches, for he is only inspired with honest motives and his Muse is no go-between.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "asks-what-if-it-fails-before-he-swears": [
+  {
+   "find": "asks-what-if-i-am-caught",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the descent by the rope",
+   "account": "Philocleon asks the chorus what they will do if the guards haul him back in. They say that they will call up all their courage. He says that he trusts them, and asks to be buried under the bar of the court if it goes badly; they answer that nothing will happen to him. He is caught on the rope, they attack, and they are driven off.",
+   "quote": "But if these notice it and want to fish me up and drag me back into the house, what will you do? Tell me that.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-one-all-depend-on-threatens-to-stop": [
+  {
+   "find": "lamp-holder-has-leverage",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the boy struck over the lamp wick",
+   "account": "An old juror strikes the boy for wasting oil by pulling out the wick. The boy says that if they teach with fists again, the boys will put out the lamps and go home, and the men will flounder in the mud. The old man answers that he knows how to punish bigger offenders, then talks of mud and rain; the boys stay.",
+   "quote": "If you teach us again with your fists, we shall put out the lamps and go home;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "lamp-holder-has-leverage",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the boy who asks for figs",
+   "account": "The boy asks whether his father would give him something, and the father says yes, surely, and guesses at knuckle-bones. The boy wants figs, and the father refuses outright. The boy says that he will then lead him no further; the father pleads that his small pay must buy bread, wood and stew, and the talk turns to how they will eat at all.",
+   "quote": "Well then, I will lead you no father.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "bound-before-so-another-decides": [
+  {
+   "find": "let-off-once-known-to-the-judge",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the great men wait at the bar",
+   "account": "Philocleon boasts that the most illustrious men come forward to give him a hand and to beg for pity. He remarks that such a man would not know that he exists, had he not let him off on some former occasion. He tells it as a proof of his power, not as a fault.",
+   "quote": "Why, the man who thus speaks would not know of my existence, had I not let him off on some former occasion.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "guesses-offered-with-the-question": [
+  {
+   "find": "audience-guesses-first",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father's complaint is guessed",
+   "account": "Sosias tells the spectators that no one could guess the old man's complaint, and dares them to try. The slaves pretend to hear named spectators say gambling, drink, sacrifices or strangers, and turn each down with a joke, though Sosias grants that love of something is the main part of it. He then calls it a waste of time, asks for silence and tells them: of all men he is the fondest of the law court.",
+   "quote": "This father has a curious complaint; not one of you could hit upon or guess it, if I did not tell you.--Well then, try!",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "each-cry-brings-a-larger-crowd": [
+  {
+   "find": "attack-on-one-calls-the-swarm",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the fight before the door",
+   "account": "Philocleon, caught on the rope, calls for rescue. The chorus tell the boys to throw off their cloaks, run and tell Cleon, and advance themselves with stings out in close order. The slaves drive them away with sticks and smoke. The son then calls for a truce and a conference; the chorus at first refuse to talk with him.",
+   "quote": "Turn yourselves this way, all, with your stings out for attack and throw yourselves upon him in good and serried order,",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "bind-now-judge-later": [
+  {
+   "find": "carried-off-to-stop-new-claims",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father is carried in",
+   "account": "Two people have summoned the old man and he keeps on telling stories. The son says that he must stay there no longer and picks him up, or there will not be enough witnesses for all the accusers. The father goes on with a fable of Aesop and a beetle while he is carried in; the suits stay open.",
+   "quote": "I shall carry you to the house; else there would not be enough witnesses for the accusers.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "goodwill-is-not-cover": [
+  {
+   "find": "past-favours-claimed-from-the-guard",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the caps and the slippers",
+   "account": "The chorus says that the slaves have forgotten the coats, caps and slippers the old man once bought them. He himself reminds one that he caught him stealing grapes and flogged him, and calls him ungrateful. The son has just threatened the slaves with starving in chains if they let go, and they hold on.",
+   "quote": "they have forgotten all bygones, the fur-coats and the jackets and the caps he bought for them;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "outsiders-deal-with-him-as-the-holder": [
+  {
+   "find": "gifts-go-to-the-real-power",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, what the allies send and to whom",
+   "account": "The son says that the leaders force fifty talents at a time from the allies by threats. The allies see that the crowd lives poorly off the court, count it for nothing, and heap fish, wine, rugs and cups on those men. To the father, called their master, no one gives even garlic; he admits that he had to buy some.",
+   "quote": "They see that the Athenian mob lives on the tribunal in niggard and miserable fashion, and they count you for nothing,",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "day-told-to-one-who-knows-the-background": [
+  {
+   "find": "dream-read-by-the-other",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the two dreams",
+   "account": "Sosias dreams of an eagle that carries off a shield, which turns out to be Cleonymus throwing his away; he reads it himself as a bad omen, and Xanthias only calms him. Xanthias dreams of cloaked sheep in assembly, harangued by a whale that weighs fat; Sosias says that this is the Athenian people, whom the beast wants to cut up. Sosias also reads Theorus with a crow's head as a man who will go to the crows, and Xanthias says such reading deserves two obols.",
+   "quote": "Interpreting dreams so aptly certainly deserves two obols.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "full-penalty-then-the-credit-then-the-rest": [
+  {
+   "find": "service-weighed-against-theft",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the best of all our dogs",
+   "account": "The son says that Labes chases wolves and can guard a whole flock. The father asks what use that is if he eats the cheese. The son answers that he fights for them and guards the door, and asks that the theft be forgiven. He adds that Labes lives on bones and has no rest, while the other dog never leaves the house, demands a share of all that comes in and bites if refused.",
+   "quote": "The other is good only to guard the house; he never moves from here, but demands his share of all that is brought in and bites those who refuse.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "judge-says-both-claims-back": [
+  {
+   "find": "opponent-points-noted-down",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the son calls for his tablets",
+   "account": "The son asks for tablets and the chorus mocks him for putting on importance. He says he only wants to note his father's points. During the speech he names two for the record, the supplicants and the disdain of wealth, and asks for more; he objects once, about the heiress, and then tells him to talk on until he comes to a stop. His own reply starts from the state's income and does not go back to the noted titles.",
+   "quote": "I merely wish to note down my father's points.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "unasked-service-then-a-bill": [
+  {
+   "find": "rescue-billed-as-a-debt",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the old man and the flute-girl on the way home",
+   "account": "The old man has taken the flute-girl away from the other guests. He points out how well timed it was, since they were pressing her, and says that she therefore owes him a favour in return. He says he knows that she will not pay but will laugh at him, and then offers more: to buy her free when his son is dead. The son calls the taking a rascally trick and wants to lead her away.",
+   "quote": "But will you pay the debt? Oh! I know well you will not even try;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "mark-of-success-before-anyone-checked": [
+  {
+   "find": "chorus-praises-as-it-goes-wrong",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the chorus envies the old man",
+   "account": "Just after the father has been carried in with two suits against him, the chorus envies his happiness and the change from his hard life. They say he may jib, since second nature is hard to give up, but that many have changed. They praise the son's tact and his triumph in the debate; at once Xanthias comes out to tell of unbearable disorder in the house.",
+   "quote": "Perhaps he will jib at it, for indeed 'tis difficult to renounce what has become one's second nature. However, many have done it,",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "grant-the-record-deny-that-it-applies": [
+  {
+   "find": "old-feat-no-longer-fits",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the wall at Naxos",
+   "account": "The chorus reminds Philocleon that at the taking of Naxos he climbed down the wall on stolen spits. He answers that he was then young, strong and unwatched, while now armed men stand at every way out and two wait at the door. He chooses to gnaw the net instead.",
+   "quote": "I remember that well enough, but what connection is there with present circumstances?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "judge-holds-a-second-part": [
+  {
+   "find": "judge-is-his-own-witness",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the smell of cheese",
+   "account": "Xanthias charges the dog with eating a big Sicilian cheese in a dark corner. The father breaks in: the crime is clear, for the brute has just belched a smell of cheese under his nose. Soon after he says that the fact speaks for itself. The defence does not deny the eating; it asks for forgiveness.",
+   "quote": "Why, the crime is clear; the foul brute this very moment belched forth a horrible odour of cheese right under my nose.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "crowd-turns-once-both-are-heard": [
+  {
+   "find": "both-speeches-before-the-verdict",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the chorus hears both speeches",
+   "account": "After the father's speech the chorus says he has left nothing out, and that they felt themselves grow taller. After the son's answer they quote the saying that nothing should be decided before both sides are heard, give him the complete victory and throw away their sticks. They then urge their old comrade to yield.",
+   "quote": "He was right who said, \"Decide nothing till you have heard both sides,\" for it seems to me, that 'tis you who now gain the complete victory.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "both-speeches-before-the-verdict",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, no hurried verdict on the dog",
+   "account": "Midway through the charge against the dog, the father takes the case as proved. The son begs him not to give a verdict before he has heard the other side, and the father answers that the fact speaks for itself. The defence is heard all the same, and at the plea the father says that his anger is cooling; the vote for acquittal is still got by a trick.",
+   "quote": "In the name of the gods, father! No hurried verdict without hearing the other side!",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "no-one-above-to-ask": [
+  {
+   "find": "judge-answers-to-no-one",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the will and the heiress",
+   "account": "Philocleon boasts that a flute-player who wins his case plays the jurors out in return. A dying father names a husband for his heiress, but the jurors care little for the will or the cover over its seal and give her to the man who best won their favour. The son says that this is the only privilege he can congratulate him on, but that to break the will is to wrong the heiress.",
+   "quote": "Name me another duty that is so important and so irresponsible.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "speak-for-the-one-who-cannot": [
+  {
+   "find": "speaker-for-the-silent-accused",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the son speaks for the dog",
+   "account": "The father orders the dog to defend himself and is met with silence. Sosias says that no doubt he has nothing to say. The son answers that his jaws have set fast, as once happened to Thucydides when he was accused, and undertakes the defence himself.",
+   "quote": "Not so, but I think he has got what happened once to Thucydides, when accused; his jaws suddenly set fast. Get away! I will undertake your defence.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "enforcer-on-the-same-list": [
+  {
+   "find": "late-rule-binds-the-low",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the stripling who orders the jurors to court",
+   "account": "The son says that what he can least stomach is that his father goes to judge by order. A youth comes to the house and tells him to be there at daybreak, to the minute, because no one who comes after the opening gets the three obols. The youth himself comes late and still draws his drachma as public advocate.",
+   "quote": "But he himself, though he arrives late, will nevertheless get his drachma as a public advocate.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "early-sign-says-near-and-gives-no-date": [
+  {
+   "find": "small-sign-read-for-the-weather",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the thieves in the lamps",
+   "account": "Treading in mud, the old juror says that it is certain to rain in torrents for at least four days. He points to the 'thieves' in the lamps, which he says are always a sign of heavy rain. He adds that rain and the north wind will be good for the crops still standing, and then turns to his missing comrade.",
+   "quote": "look, what thieves are in our lamps; that is always a sign of heavy rain;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "some-signs-explained-and-the-rest-left-open": [
+  {
+   "find": "costume-explained-part-by-part",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the sting explained",
+   "account": "The chorus offers to clear up the ignorance of any spectator who wonders at the wasp waist and the sting. Those who wear it, they say, are the true Attic men, who fought the Barbarian with lance and buckler when he came with fire and smoke to seize their nests. The barbarians, they say, still tell each other that nothing is more to be feared than the Attic wasp.",
+   "quote": "Should any among you spectators look upon me with wonder, because of this wasp waist, or not know the meaning of this sting, I will soon dispel his ignorance.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "costume-explained-part-by-part",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the habits of the swarm",
+   "account": "The chorus goes on through the likeness: quick to anger, gathered in swarms, some judging with the Archon, some with the Eleven, some at the Odeon, some stuck to the walls like grubs. They sting whoever comes first in order to live at his expense. They also have drones without a sting, who eat up the revenues.",
+   "quote": "Look well at us, and you will see that we have all the character and habits of the wasp.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "judge-who-has-already-said-the-end": [
+  {
+   "find": "verdict-before-the-hearing",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, three days' rage for Laches",
+   "account": "On the way to court the jurors remind each other that Laches is up that day and that everyone says he has embezzled money. Cleon, whom they call their protector, told them the day before to come early with three days' stock of anger to punish him. They hurry on so as to be there before light.",
+   "quote": "Hence Cleon, our protector, advised us yesterday to come early and with a three days' stock of fiery rage so as to chastise him for his crimes.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "verdict-before-the-hearing",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the house court is still being set up",
+   "account": "While the son is still fetching the gear, the father presses him to call the case, since his verdict is settled. Only later does he ask who the defendant is, and when the charge is read he at once raises the penalty to death. In the end the plea softens him, he still will not acquit, and he is tricked into doing so.",
+   "quote": "Put an end to delay by calling up the case. My verdict is already settled.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "advice-taken-and-a-penalty-added": [
+  {
+   "find": "judge-raises-the-penalty",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the collar of fig-wood",
+   "account": "The indictment against Labes ends with the penalty demanded, a collar of fig-tree wood. The father at once says that it should be a dog's death if he is convicted. In the end the dog is acquitted and no penalty is laid.",
+   "quote": "Nay, a dog's death, if convicted.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "says-it-need-not-be-said": [
+  {
+   "find": "left-alone-in-the-preamble-hit-in-the-piece",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, Cleon in the opening and after",
+   "account": "Sosias tells the spectators that they will not go out of their way to belabour Cleon again. Later the jurors tell how Cleon advised them to come to court with three days' rage. The father hopes to be in time to convict Cleon of theft. When the son plays Cleon in the practice for the feast, the father ends the song with a rogue and a thief. The chorus, speaking as the poet, says that he only played the wheedler with Cleon for a while.",
+   "quote": "despite the happy chance that gave Cleon his fame we shall not go out of our way to belabour him again.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "That the promise is a joke is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "ask-rests-on-what-is-already-there": [
+  {
+   "find": "patron-asked-by-shared-taste",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the prayer to Lycus",
+   "account": "On the way down, Philocleon prays to the hero Lycus, whose image stands near the court. He says that both of them enjoy the tears of the accused, and asks him to save a neighbour. He swears never again to foul the railing of the statue; just after this the son wakes and catches him.",
+   "quote": "thou, like myself, takest pleasure in the tears and the groans of the accused.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "help-goes-to-whoever-is-fastest": [
+  {
+   "find": "sleeps-at-the-gate-to-be-first",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the old man before the court opens",
+   "account": "Sosias says that the old man groans if he is not sitting on the first seat. As soon as he has had supper he calls for his shoes and hurries to the court before dawn, to sleep there beforehand against the column. It is told as part of his madness.",
+   "quote": "As soon as he rises from supper he bawls for his shoes and away he rushes down there before dawn to sleep beforehand, glued fast to the column like an oyster.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "That seats go by arrival is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "share-tied-to-taking-up-work": [
+  {
+   "find": "no-sting-no-pay",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the drones among the jurors",
+   "account": "The chorus says what grieves them most is men who never held lance or oar and grow rich at their expense. They give it as their view that in future no citizen without a sting should get the three obols. It is a proposal in a speech; nothing in the play acts on it.",
+   "quote": "In short, I give it as my deliberate opinion that in future every citizen not possessed of a sting shall not receive the triobolus.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "inventory-whose-last-item-is-people": [
+  {
+   "find": "praise-list-turns-at-the-third",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the three sons of Automenes",
+   "account": "The chorus calls Automenes blessed in his three sons. The first is the best of lyre-players and the second an actor beyond praise. The third, Ariphrades, is called by far the most gifted, and his gift turns out to be a lewd habit that he taught himself.",
+   "quote": "Oh! blessed, oh! fortunate Automenes, how enviable is your fortune! You have three sons, the most industrious in the world;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "brief-opens-with-what-is-out-of-bounds": [
+  {
+   "find": "preamble-lists-what-is-left-out",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the slave explains the play",
+   "account": "Sosias stops the dream talk to explain the matter to the spectators. He tells them to expect nothing high-flown, no stolen jokes, no nuts thrown, no robbed Heracles, no abuse of Euripides and no fresh attack on Cleon. He then says who sleeps upstairs, who is locked in and why.",
+   "quote": "But first a few words of preamble: expect nothing very high-flown from us, nor any jests stolen from Megara;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "same-condition-so-no-looking-down": [
+  {
+   "find": "plea-by-the-judges-own-like-fault",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the great men wait at the bar",
+   "account": "Philocleon tells how powerful men, whose hands have stolen public funds, wait for him at the court and bow. They ask for pity by the profit that he himself was able to make in public service, or in the army when he dealt with the victuals. He says that this calms his anger, and that he goes in resolved to do nothing he has promised.",
+   "quote": "\"pity me, I adjure you by the profit _you_ were able to make in the public service or in the army, when dealing with the victuals.\"",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The words are what Philocleon says that they say; whether he did make such a profit is not told here.",
+   "checked": "opened"
+  }
+ ],
+ "one-skill-taught-and-each-son-uses-it-otherwise": [
+  {
+   "find": "lesson-turned-on-the-teacher",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the old boxer, first in the lesson and then at the quarrel",
+   "account": "Drilling his father for good company, the son tells him to say that he has seen Ephudion, old and white-haired, hold his own against Ascondas. The father mocks it as nonsense. Later, when the son wants to take the flute-girl from him, the father tells how at Olympia old Euphudion knocked down his young opponent with a blow, and warns the son to beware for his own eyes. The son remarks that he has Olympia at his finger-ends.",
+   "quote": "he was already aged, and yet with a blow from his fist he knocked down his young opponent. So beware lest I blacken _your_ eyes.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The text spells the name Ephudion in the lesson and Euphudion in the quarrel. The knock-down blow is the father's own addition.",
+   "checked": "opened"
+  }
+ ],
+ "way-checked-before-the-protected-one-walks-it": [
+  {
+   "find": "way-searched-with-lanterns",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the jurors on the road before dawn",
+   "account": "The old jurors walk to court in the dark, and their leader calls the slow ones on by name. He tells them to hurry and to search every nook with their lanterns, to see whether those who wish them ill have set a trap. They find mud, and then a house where their comrade does not come out.",
+   "quote": "come, let us search every nook with our lanterns to see whether those who wish us ill have not set us some trap.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "witness-heard-before-the-doer-returns": [
+  {
+   "find": "beaten-slave-reports-the-feast",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, Xanthias tells of the dinner",
+   "account": "Xanthias comes in beaten and envies the tortoise its shell. He tells the chorus that the old man was the most drunk of the guests, leapt about, beat him, traded insults with Lysistratus, abused each guest in turn and set out for home striking all he met. He sees him coming and runs from the blows.",
+   "quote": "At last, when he was thoroughly drunk, he started towards here, striking everyone he met.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "told-what-his-win-gives-his-own-people": [
+  {
+   "find": "champion-for-the-whole-class",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the chorus sends its champion in",
+   "account": "Philocleon asks what the chorus will say if his son wins. They say that old men will be thought good for nothing and laughed at in the streets. They name him the champion of all their rights and tell him to use all his wit; after both speeches they urge him to give way.",
+   "quote": "You are to be the champion of all our rights and sovereignty.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "watchers-keep-each-other-awake": [
+  {
+   "find": "guards-keep-each-other-awake",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the slaves on night guard",
+   "account": "Sosias finds Xanthias resting after a whole night on watch and warns him that they are guarding a dangerous animal. He then admits that sleep is on his own eyes too; both have nodded and dreamed. They tell each other the dreams, Sosias explains the matter to the spectators, and then the master calls from inside to ask whether they are asleep.",
+   "quote": "Beware what you do. I too feel soft sleep spreading over my eyes.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "first-works-under-anothers-name": [
+  {
+   "find": "worked-under-other-names-first",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the poet's early years",
+   "account": "The chorus says that at first the poet stayed in the background and secretly helped other poets, like a spirit that speaks from another's belly. Later he took the risks of the theatre on his own account, with his face uncovered. The chorus says that he won more honours than any other poet and still does not think that he has reached his goal.",
+   "quote": "At first he kept himself in the background and lent help secretly to other poets,",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "hoards-the-cheap-thing-his-role-needs": [
+  {
+   "find": "own-stock-of-voting-tools",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the pebbles kept at home",
+   "account": "Among the signs of the old man's mania Sosias tells that he fears he might run short of voting pebbles. So he keeps enough of them at home to cover a beach, in order to have the means of recording his sentence.",
+   "quote": "Fearing he might run short of pebbles he keeps enough at home to cover a sea-beach, so that he may have the means of recording his sentence.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "judges-kept-short-so-that-they-bite": [
+  {
+   "find": "kept-poor-to-be-set-on-foes",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, pay by the drop",
+   "account": "The son tells his father that countless towns obey the Athenians and that he gets only this pay, given drop by drop, enough not to starve. He says that the leaders want him poor, so that he knows only those who feed him and leaps on whatever foe they loose him at. The father, who had boasted of ruling, is shaken and cannot draw his sword.",
+   "quote": "'Tis so that you may know only those who nourish you, and so that, if it pleases them to loose you against one of their foes, you shall leap upon him with fury.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "hands-himself-over-and-still-makes-promises": [
+  {
+   "find": "father-becomes-the-ward",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the old man promises to free the girl",
+   "account": "The father tells the flute-girl that he would buy her freedom and keep her once his son is dead. For now, he says, he is not his own master: he is very young and closely watched by a stingy son, who fears for his only father. He then plays the son a young man's trick with the torches.",
+   "quote": "At present I am not my own master; I am very young and am watched very closely.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "takes-money-for-holding-back-our-force": [
+  {
+   "find": "private-toll-on-common-power",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, fifty talents at a time",
+   "account": "The son says where the rest of the income goes: to those who swear that they will always fight for the people. The people give them power over themselves. These men then extort fifty talents at a time from the allied towns by threatening to destroy them, while the father is content with the crumbs of his own might. It is the son's charge in the debate; none of the men is there to answer.",
+   "quote": "\"Pay tribute to me,\" they say, \"or I shall loose the lightning on your town and destroy it.\" And you, you are content to gnaw the crumbs of your own might.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "judge-calls-on-those-he-will-judge": [
+  {
+   "find": "help-called-from-those-who-will-need-him",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the call from the rope",
+   "account": "Caught halfway down, Philocleon cries for rescue to all who are going to have lawsuits this year, and names four men. He says that they must help now or never, before he is forced back in. None of the four is heard; the chorus of jurors attacks in his defence.",
+   "quote": "To the rescue! all you, who are going to have lawsuits this year--Smicythion, Tisiades, Chremon and Pheredipnus.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "Why those with lawsuits should help is not said; that they will need his vote is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "one-coin-for-two-changed-out-of-sight": [
+  {
+   "find": "one-coin-for-two",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the mullet scales",
+   "account": "Philocleon tells how Lysistratus took a drachma for the two of them, changed it at the fish-market and gave him three mullet scales. He took them for obols, put them in his mouth and spat them out for the smell. He dragged Lysistratus to court, who laughed that he had a cock's stomach and had soon digested the money.",
+   "quote": "He received a drachma for the two of us and went on the fish-market to get it changed and then brought me back three mullet scales.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "stops-answering-and-has-it-witnessed": [
+  {
+   "find": "insult-taken-down-as-evidence",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the accuser and his witness",
+   "account": "The struck man offers to settle and gets a story about a bad driver. He tells his witness to make a note of the reply, and at the next story asks him again to witness it. The father turns the witnessing itself into a joke about a broken box; the man leaves it to the Archon.",
+   "quote": "At all events, make a note of his reply.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "insult-taken-down-as-evidence",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the baker's wife names her witness",
+   "account": "Mocked with a story, the baker's wife summons the old man before the market inspectors for damage to her business. She says that she does not care who he is, and names Chaerephon, who is with her, as witness. The father tells another story and makes fun of the witness.",
+   "quote": "Be you who you like, I shall summons you before the market inspectors for damage done to my business. Chaerephon here shall be my witness.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "each-gap-closed-after-it-was-used": [
+  {
+   "find": "each-escape-shows-the-next-gap",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, drains, skylights, sticks and nets",
+   "account": "Sosias tells how the old man got out by drains and skylights, so they stuffed every opening with rags. He then drove sticks into the wall and hopped from one to the next, so nets now surround the court. When the son calls, the old man is in the stove-chamber; the son warns of the bath drain, then hears him in the chimney and calls for its cover and another cross-bar.",
+   "quote": "Since then we let him go out no more, but he escaped us by the drains or by the skylights, so we stuffed up every opening with old rags and made all secure;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "each-escape-shows-the-next-gap",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, stones at the door and a brick from the roof",
+   "account": "After the trick with the ass the son has stones, a bolt, a beam and a mortar put against the door. At once a brick falls: the old man is under the roof tiles. They scare him back like a sparrow, and Sosias then thinks him safely shut in and asks for a little sleep.",
+   "quote": "A rat? 'tis surely our gutter-judge, who has crept beneath the tiles of the roof.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "each-escape-shows-the-next-gap",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the net is gnawed through",
+   "account": "The old man tells the chorus that not even a gnat could get out. He then gnaws through the net, ties a rope to the window as they advise, and starts down while the son sleeps in front of the house. The son wakes because he hears talking, sees him on the rope and orders a slave to strike him with boughs so that he turns back; the old man calls for help and a fight begins.",
+   "quote": "There! 'tis gnawed through! But no shouting! let Bdelycleon notice nothing!",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "do-the-errand-instead-of-opening-the-door": [
+  {
+   "find": "do-the-errand-for-him",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the ass to be sold at market",
+   "account": "The father says he only wants to go out and sell his ass, since it is the first of the month. The son asks whether he could not sell it just as well, says that he has seen the trick, and fetches the ass himself. The ass comes out moaning, because the father is clinging under its belly; he is found and put back.",
+   "quote": "Could I not sell it just as well?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "no-judge-let-in-after-the-opening": [
+  {
+   "find": "doors-shut-once-begun",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the son opens the sitting",
+   "account": "After the prayers the son calls for any judge near at hand to come in. He says that once the proceedings have opened no more will be admitted. No other judge comes in, and the charge is read.",
+   "quote": "If there be any judge near at hand, let him enter; once the proceedings have opened, we shall admit him no more.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "way-out-taught-and-the-restraint-is-gone": [
+  {
+   "find": "way-out-taught-before-the-harm",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, a good story pays for the damage",
+   "account": "The father does not want to go drinking: afterwards one breaks doors, comes to blows and has to pay. The son says not among decent people; either they calm the injured man, or you tell a witty story and all is over. The father says that it is then worth learning many stories, if you are not punished for the ill you do, and urges him to go at once.",
+   "quote": "'tis worth while learning many stories then, if you are thus not punished for the ill you do.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "way-out-taught-before-the-harm",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, stories for the baker's wife",
+   "account": "The drunken father has knocked down a baker's loaves. The son says it means a lawsuit; the father says that pretty talk and tales will settle it. She wants no anecdotes; he tells one of Aesop and a barking bitch, she says that he mocks her and summons him before the market inspectors with a witness.",
+   "quote": "Oh, no, no! a little pretty talk and pleasant tales will soon settle the matter and reconcile her with me.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "way-out-taught-before-the-harm",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, stories for the man he struck",
+   "account": "A man whom he struck and stoned is willing to settle without a suit. The father, instead of naming a sum, tells of a man of Sybaris who fell from his chariot, and sends him to the doctor. He goes on with a second story; the man has it witnessed and says that the Archon will call the case.",
+   "quote": "A man of Sybaris fell from his chariot and wounded his head most severely; he was a very poor driver.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "another-answers-for-the-one-who-was-asked": [
+  {
+   "find": "silence-misread-as-assent",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father says nothing",
+   "account": "The son offers to feed and clothe his father, but the old man is silent, and the son calls it a bad sign. The chorus explains that he has seen his folly, blames himself and will now believe only his son. The father then cries out that what he loves is down there, at the court.",
+   "quote": "He has thought the thing over and has recognized his folly; he reproaches himself for not having followed your advice always.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-verdict-first-then-a-past-to-fit-it": [
+  {
+   "find": "oracle-fitted-to-the-case",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, a court in every porch",
+   "account": "The father has just told his son to do as he likes about the house court. While the son fetches the gear, he says that the oracles are coming true: he once heard that each citizen would have a small court in his porch. The son comes back with his arms full and pays no heed.",
+   "quote": "You see, the oracles are coming true; I have heard it foretold, that one day the Athenians would dispense justice in their own houses,",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "a-yes-or-no-question-past-the-interpreter": [
+  {
+   "find": "witness-heard-through-the-advocate",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the kitchen knife gives evidence",
+   "account": "The witnesses are kitchen things: a plate, a pestle, a knife, a brazier, a pot. The son asks the knife whether, as paymaster, it grated out to the soldiers what was given it, and reports that it says yes. The father says at once that it lies, and the son moves on to pity.",
+   "quote": "Did you grate out to the soldiers what was given you?--He says he did so.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-cover-story-tested-by-yesterday-and-by-touch": [
+  {
+   "find": "false-name-questioned",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the smoke in the chimney",
+   "account": "The son hears a noise in the chimney and asks who is there. The father says he is the smoke going up; asked of what wood, he says fig. The son plays along that this is the sharpest smoke of all, and has the chimney covered and barred.",
+   "quote": "Smoke? smoke of what wood?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "false-name-questioned",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, Nobody under the ass",
+   "account": "The son brings the ass out, asks why it groans and says that it might be carrying another Odysseus; Xanthias sees someone under its belly. Asked his name and country, the father says that he is Nobody, of Ithaca, and gives a father's name. The son is not taken in, has him pulled out and sends him and the ass back inside.",
+   "quote": "Nobody? Of what country?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "The text names Odysseus and Ithaca only; the tale behind it, the escape from the Cyclops under a ram, is in the Odyssey (from memory, not checked).",
+   "checked": "opened"
+  },
+  {
+   "find": "false-name-questioned",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the flute-girl called a torch",
+   "account": "The father has stolen a flute-girl from the party and tells her to stand still with torches. When the son comes, he says that she is a torch lit for the gods, and explains each part of her that the son points at as part of the torch. The son calls her to come to him and says that he will take her away.",
+   "quote": "Nonsense. This is a torch that I have lit in the public square in honour of the gods.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-share-set-beside-the-whole": [
+  {
+   "find": "share-against-the-whole",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the income of the state is counted",
+   "account": "The son has his father count on his fingers the tribute, taxes, fees, mines, markets, harbours, lands and confiscations: near two thousand talents. The pay of six thousand jurors comes to one hundred and fifty. The father is shocked that it is not a tenth and asks where the rest goes; the son says, to those who swear always to fight for the people.",
+   "quote": "What! our pay is not even a tithe of the State revenue?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-accuser-is-angry-that-he-got-no-share": [
+  {
+   "find": "accuser-wants-his-share",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, dog accuses dog",
+   "account": "The dog of Cydathenea charges Labes with eating a Sicilian cheese alone. The father remarks that the accuser is a second Labes, a barker and licker of dishes. Xanthias, speaking for the accuser, stresses that Labes refused to share with him, his comrade, and says that one house cannot keep two thieves.",
+   "quote": "And he refused to share with me. And yet can anyone style himself your benefactor, when he does not cast a morsel to your poor dog?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "judge-brings-his-own-bad-day": [
+  {
+   "find": "judge-comfort-sways-sentence",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, fire, lentils and a cock",
+   "account": "The son argues that at home a long-winded pleader will not find the judge fasting, chafing and seeking revenge on the accused. He sets out a pot, a fire, lentils to eat, and a cock to wake him if he dozes. The father finds it admirably arranged, and is pleased that he will draw his pay even with a fever.",
+   "quote": "Moreover, if a pleader is long-winded, you will not be fasting and chafing and seeking vengeance on the accused.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "judge-comfort-sways-sentence",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, tears put down to lentils",
+   "account": "At the plea for the dog the father says that he feels his anger cooling and is softening. When he then finds himself crying, he blames the lentils: he would not weep if he were not blown out with them. Asked whether the dog is then acquitted, he says he did not say so.",
+   "quote": "Ah! I certainly should not be weeping, if I were not blown out with lentils.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "small-gain-empties-the-hearing": [
+  {
+   "find": "votes-won-by-a-shorter-day",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, dismissal after the first verdict",
+   "account": "In praise of the jurors' power, Philocleon asks whether any orator ever carried his opinion without first saying that the jury should be let go after its first verdict. It stands in his list of those who court the jurors. He adds that they are the only ones whom Cleon does not badger; he protects and strokes them.",
+   "quote": "Did ever an orator carry the day with his opinion if he had not first declared that the jury should be dismissed for the day as soon as they had given their first verdict?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "pleasing-word-grants-everything": [
+  {
+   "find": "hearers-praised-into-listening",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the slave on the subject of the play",
+   "account": "Before he tells the situation, Sosias warns the spectators to expect nothing high-flown and no stolen jests. He then says that their small subject does not lack sense: it is within the hearers' grasp and yet cleverer than many vulgar comedies.",
+   "quote": "it is well within your capacity and at the same time cleverer than many vulgar Comedies.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "hearers-praised-into-listening",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the chorus on last year's comedy",
+   "account": "The chorus asks the crowd not to lose its counsel, as vulgar spectators would and such an audience would not. It then says that last year they did not understand the poet's new ideas, and that it is a disgrace to them not to have caught their drift at once. The poet, it adds, is thought no less of by the enlightened judges.",
+   "quote": "'Tis a disgrace to you not to have caught their drift at once; as for the poet, he is none the less appreciated by the enlightened judges.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "end-signal-taken-for-a-win": [
+  {
+   "find": "cue-that-sounds-like-winning",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, descend, descend",
+   "account": "At the plea with the puppies the father cries 'descend' four times. The son says that the word has too often raised false hope, but that he will step down. He asks whether the dog is then acquitted, and the father says that he did not say so.",
+   "quote": "I will descend, although that word, \"descend,\" has too often raised false hope.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "vote-cast-into-the-wrong-urn": [
+  {
+   "find": "voter-led-to-the-wrong-urn",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the vote on the dog",
+   "account": "The son begs his father to go to the second urn with closed eyes and acquit; the father refuses, for he does not know how to acquit. The son leads him, and when the father asks whether this is the first urn, says yes. The father votes, the son says aside that he has fooled him, the urns are turned out, and the dog is acquitted.",
+   "quote": "I have fooled him and he has acquitted in spite of himself.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "second-opinion-that-could-not-say-no": [
+  {
+   "find": "agreement-taken-from-one-who-cannot-object",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father asks the cock",
+   "account": "The charge against the dog has just been read and argued, and the defence has not spoken. The father calls the deeds black and the dog a shameless thief. He asks the cock, which the son had set there to wake him, whether that is not its opinion too, and says that it thinks as he does.",
+   "quote": "Say, cock, is not that your opinion too? Ha, ha! He thinks as I do.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "watcher-will-never-report-again": [
+  {
+   "find": "accuser-threatens-to-fall-silent",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the end of the charge against the dog",
+   "account": "Xanthias speaks for the accusing dog. After the eaten cheese and the refused share he gives a last reason: one house cannot keep two thieves. He asks that he may not have barked in vain, or he will never bark again. The father is roused by it, but the accused is acquitted by a trick.",
+   "quote": "Let me not have barked in vain, else I shall never bark again.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "cost-divided-by-payer-to-show-it-is-light": [
+  {
+   "find": "burden-divided-to-show-it-is-light",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, twenty Athenians to each town",
+   "account": "The son argues that if the leaders wished to help the people, nothing would be easier. A thousand towns pay tribute; let each feed twenty Athenians, and twenty thousand would live on hare and milk. It helps to win the debate, but nothing in the play is done about it.",
+   "quote": "We have now a thousand towns that pay us tribute; let them command each of these to feed twenty Athenians;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "the-one-who-does-not-clap-is-next": [
+  {
+   "find": "insults-by-likeness-before-a-crowd",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the likenesses at the dinner",
+   "account": "Xanthias reports that Lysistratus likened the old man to scum playing the rich man, or an ass loose from its stable. The old man shouted back that Lysistratus was like a grasshopper with a threadbare cloak. All applauded except Theophrastus, who made a face; the old man turned on him as one who licks up to the rich. He insulted each guest in turn and then left, striking those he met.",
+   "quote": "All applauded excepting Theophrastus, who made a grimace as behoved a well-bred man like him.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "finds-the-culprit-he-always-finds": [
+  {
+   "find": "bribery-explains-every-failure",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the cock that crowed in the evening",
+   "account": "Among the signs of the old man's madness, Sosias tells how his cock crowed one evening. The old man said that it had taken money from the accused to wake him too late. Sosias takes this as one more proof that he is mad; no one shows that any bribe was paid.",
+   "quote": "He has had money from the accused to awaken me too late.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "no-case-no-dinner-for-the-judge": [
+  {
+   "find": "judge-lives-off-the-sitting",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the boy asks about dinner",
+   "account": "The old juror says that his small pay must cover bread, wood and stew. His boy asks what they will eat if the Archon does not form a court that day. The father has no idea, and both lament.",
+   "quote": "But, father, if the Archon should not form a court to-day, how are we to buy our dinner?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "same-practice-where-it-harms-nobody": [
+  {
+   "find": "habit-moved-to-a-harmless-place",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the offer to judge at home",
+   "account": "The father will die before he stops judging. The son then stops asking him to stop and proposes that he stay at home and deal out justice to the slaves. The father at first asks what there is to judge there, and whether his son is mad.",
+   "quote": "Very well then, since you find so much pleasure in it, go down there no more, but stay here and deal out justice to your slaves.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "habit-moved-to-a-harmless-place",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, everything as in a tribunal",
+   "account": "The son promises that all will be as in court: fines for a servant who opens a door secretly, a seat by the fire in snow, no officer to shut him out if he rises late, and pay from the son. The father likes the idea. The first case is a dog that ate a cheese, and a single trial is held.",
+   "quote": "Everything as in a tribunal. If a servant opens a door secretly, you inflict upon him a simple fine; 'tis what you have repeatedly done down there.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "new-role-drilled-from-the-outside-in": [
+  {
+   "find": "party-rehearsed-in-advance",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the father is dressed and drilled for dinner",
+   "account": "The son takes off his father's old cloak and clogs, against complaint at each step, and puts him in a costly pelisse and Laconian slippers. He drills him in gait, in stories fit for good company, and in how to lie at table; the father offers cats and rats and stolen vine-props. The son then plays Cleon and other guests in the singing, is told at last that his father seems at home, and takes him out.",
+   "quote": "Now recline there, and practise the bearing that is fitting at table in society.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "cured-of-one-excess-and-has-the-next": [
+  {
+   "find": "cure-moves-the-excess",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, down with the urns",
+   "account": "The old man comes home drunk with a torch and threatens those who follow him. He is told that they will come in a body to summon him. He laughs that he can no longer bear even to hear of suits, and shouts down with the urns and the dicasts. The son warns him soon after that his drunkenness is bringing lawsuits on him.",
+   "quote": "Know that I can no longer bear to hear even the name of suits.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "This text prints the son's name before the threat to summon him, though the father sees the son arrive only later; that one of the followers speaks it is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "cure-moves-the-excess",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the night of dancing",
+   "account": "Carried indoors, the old man does not rest. Xanthias reports that, full of wine and stirred by the flute, he spends the night on the old dances of Thespis and offers to beat the modern tragedians. He comes out dancing, and the son asks whether it is downright madness.",
+   "quote": "The old man, full up with wine and excited by the sound of the flute, is so delighted, so enraptured, that he spends the night executing the old dances",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "old-thing-defended-by-its-history": [
+  {
+   "find": "old-garment-kept-for-its-battle",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the old cloak",
+   "account": "The father says that he will never give up his cloak as long as he lives, for he wore it in the battle when Boreas saved them. The son says that he does not know what is good for him, and reminds him that he has handed over the care for his well-being. The father grumbles, and in the end the son puts the costly new garment round him.",
+   "quote": "As long as I live, I will never give up this cloak; 'tis the one I wore in that battle when Boreas delivered us from such fierce attacks,",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "goes-for-the-strongest-and-spares-the-small": [
+  {
+   "find": "strongest-target-first",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the poet and the monster",
+   "account": "The chorus says that from the outset the poet scorned to attack mere men. He went at the beginning straight for the beast with sharp teeth, surrounded by a hundred flatterers. He did not tremble and did not think of winning it over, and he still fights for the audience today. The beast is not named here.",
+   "quote": "Our poet did not tremble at the sight of this horrible monster, nor did he dream of gaining him over; and again this very day he is fighting for your good.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "That the beast is Cleon is a common reading (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "judges-leaning-named-before-him-at-the-opening": [
+  {
+   "find": "opened-with-prayer-for-a-mild-judge",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the prayer to Apollo at the door",
+   "account": "Fire, myrtle and incense are brought and the chorus prays to Apollo. The son asks the god to soften his father's excessive severity, to make him care more for the accused than for the accusers and to take away his sting. The father's next words are to ask who the defendant is and to exult over the sentence he will get.",
+   "quote": "Let him become gentle like other men, let him take more interest in the accused than in the accusers, may he allow himself to be softened by entreaties;",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "losers-own-friends-ask-him-to-yield": [
+  {
+   "find": "won-over-judges-press-the-loser",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the chorus speaks to its old comrade after the debate",
+   "account": "The jurors had told Philocleon that he was their champion. After the son's speech they give the son the victory, throw away their sticks and ask their contemporary not to be too stubborn. They wish that they had a relation who spoke so to them, and say that a god is now protecting him. He is silent, and then cries that he wants to be at the court.",
+   "quote": "come, do not be too obstinate or too perverse. Why have I no relation, no ally to speak to me like this?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "who-names-the-sum-once-the-act-is-admitted": [
+  {
+   "find": "wronged-man-may-name-the-price",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the indemnity for the blows",
+   "account": "Philocleon says that he wants to be reconciled, and admits that he struck the man and threw stones at him. He asks whether he is to name the indemnity himself or the man will. The man tells him to fix it, since he likes neither lawsuits nor disputes; he gets a story and is told to go and see Pittalus.",
+   "quote": "Will you leave it in my hands to name the indemnity I must pay, if I promise you my friendship as well, or will you fix it yourself?",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "gravest-word-used-for-everything": [
+  {
+   "find": "worn-out-charge-of-tyranny",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the offer to confer is refused",
+   "account": "The son asks for a truce and a talk. The chorus answers that he is the people's foe, a royalist and accomplice of Brasidas, and points to the fringes on his cloak and his beard. They threaten him with the day when an advocate will bring these same arguments against him and call his accomplices.",
+   "quote": "with you, who wear woollen fringes on your cloak and let your beard grow!",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  },
+  {
+   "find": "worn-out-charge-of-tyranny",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, tyranny at the fish stall",
+   "account": "The son says that he had not heard the word in fifty years and that it is now more common than salt fish. If you buy one fish and not another, the next seller says your kitchen smells of tyranny; ask for onions and you are asked the same. He says he himself is accused of it for wanting his father to live well.",
+   "quote": "Everything is now tyranny with us, no matter what is concerned, whether it be large or small.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ],
+ "opponents-who-share-one-gift": [
+  {
+   "find": "opposed-advocates-in-league",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the two sawyers",
+   "account": "The son says that if an accused man gives the advocate a present, he shares it with a colleague. The two agree to arrange the case like two men at a saw, one pulling and one pushing. The father has eyes only for the pay-clerk and sees nothing of it.",
+   "quote": "he shares it with a colleague and the pair agree to arrange the matter like two sawyers, one of whom pulls and the other pushes.",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "scholar": "That the two stand on opposite sides of the case is a reader's inference; the text says only 'a colleague'.",
+   "checked": "opened"
+  }
+ ],
+ "makes-peace-for-a-while-and-turns-again": [
+  {
+   "find": "false-peace-then-the-blow",
+   "work": "Wasps",
+   "author": "Aristophanes",
+   "date": "422 BC",
+   "place": "Wasps, the truth about the peace with Cleon",
+   "account": "The chorus speaks as the poet: some have said that he and Cleon were reconciled. In truth Cleon was harassing him, and the public laughed at his cries and only waited to see if he would throw back some taunt. Seeing this he flattered a little, but now the prop is deceiving the vine.",
+   "quote": "Noticing this, I have played the wheedler a bit; but now, look! the prop is deceiving the vine!",
+   "source": "https://www.gutenberg.org/cache/epub/8689/pg8689.txt",
+   "checked": "opened"
+  }
+ ]
+}

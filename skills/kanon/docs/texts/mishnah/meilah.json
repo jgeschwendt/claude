@@ -1,0 +1,628 @@
+{
+ "sky-sign-starts-the-task": [
+  {
+   "find": "readiness-opens-partner-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:6",
+   "account": "The two loaves are under sacrilege from dedication. When they have formed a crust in the oven they can be disqualified by touch, and the festival offerings can then be slaughtered. The sprinkling of the lambs' blood then takes the loaves out of sacrilege.",
+   "quote": "Once they have formed a crust in the oven they become susceptible to be disqualified through contact with a tevul yom or one who still requires atonement, and the [festival] offerings can then be slaughtered",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "readiness-opens-partner-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:7",
+   "account": "The showbread too becomes open to disqualification once it has a crust. From then it may be set on the table. When the dishes of incense are offered, piggul, notar and defilement apply and sacrilege ends.",
+   "quote": "Once it has formed a crust in the oven it becomes susceptible to be disqualified through contact with a tevul yom or one who still requires atonement, and it may be arranged upon the table",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "obeyed-or-disobeyed-choose-one": [
+  {
+   "find": "sender-or-agent-by-the-order",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:1",
+   "account": "If the agent did his errand, the sender is guilty of sacrilege; if not, the agent. Told to give the guests meat he gave liver, so he is guilty. The host says one piece each, the agent says take two, the guests take three: all of them are guilty.",
+   "quote": "If an agent has fulfilled his agency, the sender is guilty of sacrilege, but if he has not carried out his agency, he himself is guilty of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "sender-or-agent-by-the-order",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:3",
+   "account": "A man is told to bring lamps for half a perutah from one place and wicks for the other half from another. He brings the lamps from the wicks' place and the wicks from the lamps' place. The goods are right and the places are swapped, and the agent is guilty.",
+   "quote": "he went and brought the lamps from the place where the wicks [were to be bought] and the wicks from the place where the lamps [were to be bought], the agent is guilty of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "said-again-with-only-the-change": [
+  {
+   "find": "same-sentence-only-the-difference-changes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:1",
+   "account": "The bird hatat opens the chapter. It is under sacrilege from its dedication, can be disqualified from the pinching of its neck, and comes under piggul, notar and defilement when the blood is sprinkled. The sentence ends: sacrilege no longer applies.",
+   "quote": "The law of sacrilege applies to the hatat of a bird from the moment of its dedication",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-sentence-only-the-difference-changes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:2",
+   "account": "The bird olah is told in the same words up to the blood. Two things change: the blood is squeezed out and not sprinkled, and sacrilege goes on until the ashes have been removed to the place of the ashes.",
+   "quote": "The law of sacrilege applies to the olah of a bird from the moment of its dedication",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "same-sentence-only-the-difference-changes",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:4",
+   "account": "The olah of a beast is told in the same frame, with slaughter in place of pinching. After the sprinkling its hide is out of sacrilege, but the flesh stays in it until the ashes are removed.",
+   "quote": "The law of sacrilege applies to an olah from the moment of its dedication",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "harder-part-done-so-the-easier-follows": [
+  {
+   "find": "if-it-frees-another-then-itself",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 1:2",
+   "account": "Rabbi Eliezer and Rabbi Akiba differ on flesh that was taken out before the blood was sprinkled. Akiba puts a case: a hatat was lost, another was set aside, the first was found, and both stand before us. The blood of the one exempts its own flesh and the flesh of the other. If it can exempt the other, how much more its own. No answer of Rabbi Eliezer is given.",
+   "quote": "if the sprinkling of its blood can exempt the flesh of the other from the laws of sacrilege, how much more must it exempt its own flesh",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "once-taken-other-rules-hold": [
+  {
+   "find": "one-act-loosens-and-tightens",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 1:4",
+   "account": "With most holy offerings, sacrilege covers innards and flesh before the sprinkling, and only innards after it, so the act is both lenient and stringent. With offerings of lesser holiness, sacrilege covers neither before and the innards after, so the act is only stringent. After it, in both classes, guilt for leftover, piggul and defilement applies to innards and flesh.",
+   "quote": "The act of [sprinkling the] blood of most holy sacrifices may have either a lenient or a stringent effect, but with sacrifices of a lesser degree of holiness it has only a stringent effect",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cases-and-the-line-that-sorts-them": [
+  {
+   "find": "rule-then-which-is-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 1:1",
+   "account": "Rabbi Joshua's rule parts what was once permitted to the priests from what never was. The text asks which is the first, and names what was left overnight, defiled or taken out. Then it asks which is the second, and names what was slaughtered with a wrong intention or had its blood received by the unfit.",
+   "quote": "Which is that which has at some time been permitted to the priests? [Sacrifices] which remained overnight or became defiled or were taken out",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "short-rule-then-how-so": [
+  {
+   "find": "rule-then-which-is-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 5:1",
+   "account": "The sages part what deteriorates through use from what does not. The text asks how this is so. A necklace, a ring and a golden cup stand on one side; a shirt, a cloak and an axe on the other.",
+   "quote": "How is this so? If [a woman] puts a necklace round her neck or a ring on her finger, or if she drank from a golden cup, she is liable",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "every-combination-gets-its-line": [
+  {
+   "find": "rule-by-every-combination",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:6",
+   "account": "Sacrilege applies to what is fit for the altar and not for repair, for repair and not for the altar, and for neither. The fourth case, fit for both, is not named. Then come cases such as a cistern of water, a dump of manure and a tree with fruit.",
+   "quote": "Whatever is fit for the altar and not for Temple repair, for Temple repair and not for the altar, neither for the altar nor for Temple repair is subject to the law of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "rule-by-every-combination",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:3",
+   "account": "Rabbi Joshua's rule has two properties, length of uncleanness and minimum measure. He says that likeness in both lets things combine. Then he goes through the other three cases, the first only, the second only and neither, and says that they do not.",
+   "quote": "in respect of minimum measure but not in respect [of duration] of uncleanness, or [if they are alike] neither in respect [of duration] of uncleanness nor in respect of measure, cannot combine with one another",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-changes-where-it-crosses-the-point": [
+  {
+   "find": "status-changes-at-the-crossing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:3",
+   "account": "Rabbi Ishmael sets two flows side by side. Blood is not under sacrilege at first, but is once it has flowed to the Wadi Kidron. Libations are under it at first, but not once they have gone down into the shitin.",
+   "quote": "Blood at the beginning is not subject to the law of sacrilege, but is subject to it after it has flowed away to the Wadi Kidron",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "status-changes-at-the-crossing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:7",
+   "account": "Spring water that comes out of a dedicated field may not be used, without sacrilege; when it has left the field it may be used. The water in the golden jar may not be used, without sacrilege. Once poured into the flask it is under the law of sacrilege.",
+   "quote": "When it has been poured into the flask, it is subject to the law of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-table-of-stages-for-every-kind": [
+  {
+   "find": "life-cycle-of-duties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:1",
+   "account": "A bird hatat is under sacrilege from its dedication. From the pinching of its neck it can be disqualified by touch or by staying overnight. Once its blood is sprinkled, piggul, notar and defilement apply and sacrilege does not.",
+   "quote": "Once its blood has been sprinkled it is subject to [the laws of] piggul, notar and defilement, but the law of sacrilege no longer applies to it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "life-cycle-of-duties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:3",
+   "account": "The bullocks and goats that are to be burned pass the same stages: dedication, slaughter, sprinkling. For them sacrilege does not end at the sprinkling. It holds even at the place of the ashes, so long as the flesh has not been charred.",
+   "quote": "And the law of sacrilege applies to them even while they are at the place of the ashes so long as the flesh has not been charred",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "life-cycle-of-duties",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:8",
+   "account": "A grain offering is under sacrilege from dedication, and can be disqualified once it is put in the vessel. When the handful is offered, sacrilege leaves the remnants but stays on the handful. It stays there until its ashes are taken to the place of the ashes.",
+   "quote": "the law of sacrilege no longer applies to the remnants, but it applies to the handful until its ashes have been removed to the place of the ashes",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "workers-may-not-live-off-the-guarded-stock": [
+  {
+   "find": "workers-fed-from-another-source",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:6",
+   "account": "Young tithe cattle may not nurse from tithe cattle, and young consecrated cattle may not nurse from consecrated cattle, but others consecrate for such use. Workers may not eat dry figs dedicated to the Temple. A cow may not eat of the Temple's vetch.",
+   "quote": "The young of consecrated cattle may not nurse from consecrated cattle, but others consecrate for such use",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "agent-that-cannot-answer-is-skipped": [
+  {
+   "find": "agent-who-cannot-answer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:2",
+   "account": "A man sends a deaf-mute, an imbecile or a minor. If they did the errand, the employer is guilty. If they did not, the shopkeeper is guilty. The messenger is never named as guilty.",
+   "quote": "If they carried out their agency the employer is guilty, If they did not carry out their appointed errand, the shopkeeper is guilty",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-was-there-and-what-comes-later": [
+  {
+   "find": "what-comes-with-the-grant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:6",
+   "account": "One consecrates a full cistern, a full dove-cote, a laden tree: sacrilege covers them and their contents. If they filled or bore fruit afterwards, Rabbi Judah says it covers the things but not their contents. Rabbi Shimon says that for a field or a tree the produce is covered too, since it grew from consecrated property.",
+   "quote": "if one consecrated a field or a tree, the law of sacrilege applies to it and to its produce for it is the growth of consecrated property",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-comes-with-the-grant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:5",
+   "account": "Milk and eggs of consecrated animals may not be used, but there is no sacrilege in them. That is for things dedicated to the altar. If a chicken or a she-donkey was dedicated for Temple upkeep, the eggs and the milk are under sacrilege like the animal.",
+   "quote": "if one consecrated a chicken both it and its eggs are subject to the law of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "what-comes-with-the-grant",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:8",
+   "account": "If someone dedicates a forest, sacrilege covers the whole of it. If the Temple treasurers bought trees, the lumber is covered, but not the chips and the fallen leaves.",
+   "quote": "If the treasurers [of the Temple] bought trees, the lumber is subject to the law of sacrilege but not the chips and not the fallen leaves",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "protection-used-up-by-the-first-breach": [
+  {
+   "find": "first-breach-ends-the-guard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 5:3",
+   "account": "There is no sacrilege after sacrilege by another, except with domesticated animals and vessels of ministry. Three men ride one beast in turn, or drink from one gold cup, or pluck one hatat: all are guilty. Rabbi says it so: whatever cannot be redeemed stays under the law even after sacrilege was done with it.",
+   "quote": "anything that cannot be redeemed is subject to the law of sacrilege even after sacrilege has been already committed with it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "sealed-means-keep-and-open-means-may-use": [
+  {
+   "find": "tied-or-loose-tells-the-right",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:5",
+   "account": "Money left with a moneychanger: if tied up he may not use it, and if he spends it he is guilty of sacrilege. If loose he may use it, and is not guilty. A private person may use it in neither case. Rabbi Meir counts a shopkeeper as a private person, Rabbi Judah as a money-changer.",
+   "quote": "If it was loose he may use it and therefore if he spent it he is not guilty of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ever-permitted-ends-protection": [
+  {
+   "find": "ever-permitted-ends-protection",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 1:1",
+   "account": "Most holy offerings that were slaughtered on the wrong side, or whose slaughter and sprinkling fell one by day and one by night, or that were slaughtered with a wrong intention, are still under the law of sacrilege. Rabbi Joshua gives the general rule: what was at some time permitted to the priests is out of that law, what was never permitted is in it. Offerings left overnight, defiled or taken out had been permitted; those slaughtered with intent to eat them too late or outside, or whose blood was received and sprinkled by the unfit, never were.",
+   "quote": "whatever has at some time been permitted to the priests is not subject to the law of sacrilege, and whatever has at no time been permitted to the priests is subject to the law of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "clock-starts-at-the-release-act": [
+  {
+   "find": "clock-starts-at-the-release-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 2:9",
+   "account": "The handful, the frankincense, the incense and some grain offerings become subject to notar and defilement when put in the vessel, and never to piggul. The general rule follows: what has something else that permits it is not under piggul, notar and defilement until that act is done. What has no such thing is under notar and defilement as soon as the vessel makes it sacred.",
+   "quote": "whatever has something else which renders it permissible [for the altar or for the use of the priests] is not subject to [the laws of] piggul, nothar and defilement until that act has been performed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "new-giving-brings-back-the-guard": [
+  {
+   "find": "new-giving-brings-back-the-guard",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:4",
+   "account": "The ashes of the inner altar and of the menorah may not be used, but there is no sacrilege in them. If someone dedicates ashes, they are under the law of sacrilege.",
+   "quote": "If one dedicates ashes they are subject to the law of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "what-he-had-in-mind-changes-nothing": [
+  {
+   "find": "words-over-later-meaning",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:1",
+   "account": "The sender says: bring me something from the window or from the chest. The agent brings it from one of them, and the sender says he meant only the other. The sender is guilty. If he had named the window alone and it came from the chest, the agent would be.",
+   "quote": "even though the employer says, “I meant only from that place” and he brought it from the other place, the employer is guilty of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "add-up-only-the-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:3",
+   "account": "All kinds of piggul combine, all kinds of notar, all kinds of carrion, all kinds of sheratzim, and a sheretz's blood with its flesh. Rabbi Joshua states the rule: things alike both in length of uncleanness and in minimum measure combine. Alike in one only, or in neither, they do not.",
+   "quote": "all things that are alike both in respect of [duration of] uncleanness and in respect of their minimum measure can combine with one another",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "add-up-only-the-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:4",
+   "account": "Piggul and remnant do not combine, because they are of two different names. Sheretz with carrion, and carrion with flesh of a corpse, do not combine to make impure, not even for the lighter of the two grades.",
+   "quote": "Piggul and remnant do not combine with one another because they are of two different names",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-question-has-its-own-pool": [
+  {
+   "find": "question-sets-the-pool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:5",
+   "account": "All kinds of food combine, each time to a different measure: half a peras to make the body unfit, two meals for an eruv, an egg's volume to contaminate food, a dry fig for carrying on Shabbat, a date for Yom Kippur. All drinks combine too, to a quarter log or a mouthful.",
+   "quote": "To make up the volume of a dry fig with regard to carrying on Shabbat; And the volume of a date with regard to Yom Kippur",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "question-sets-the-pool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:6",
+   "account": "Cloth, sack-cloth, leather and matting combine with one another. Rabbi Shimon asks the reason and gives it: all can take the uncleanness that comes by sitting. In the same mishnah he denies that orlah and kilayim of the vineyard combine, against the view that they do.",
+   "quote": "Because these are all susceptible to the uncleanness caused by sitting",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "question-sets-the-pool",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:2",
+   "account": "Five things in an olah combine: flesh, fat, fine flour, wine and oil. In a todah there are six, with the bread. The several kinds of terumah, hallah and first-fruits also combine to reach the size that forbids other things and makes one liable for the added fifth.",
+   "quote": "Five things in an olah combine with one another: the flesh, the fat, the fine flour, the wine and the oil",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "add-up-only-the-like",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:1",
+   "account": "Things dedicated for the altar combine with each other for sacrilege, piggul, notar and defilement. Things for Temple repair combine with each other. Altar things and repair things combine with each other for sacrilege.",
+   "quote": "Things dedicated for the altar combine with things dedicated for Temple repair with regard to the law of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "mixed-sum-takes-the-lower-grade": [
+  {
+   "find": "mixed-grades-count-as-the-lower",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 4:4",
+   "account": "Some food was made unclean by a primary defilement and some by a secondary one. The two may be joined to bring uncleanness. The effect is that of the lower degree of the two.",
+   "quote": "Food contaminated through contact with a primary defilement can combine with that contaminated by a secondary defilement to affect uncleanness according to the lower degree of defilement of the two",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "slow-takings-are-never-reset": [
+  {
+   "find": "small-takings-add-up-over-time",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 5:5",
+   "account": "The portion a person ate and the one he gave his friend to eat, or what he used and what he gave his friend to use, combine in every pairing. They combine even after a long time.",
+   "quote": "the portion which he has made use of himself and that which he has given his friend to eat can combine with one another even after the lapse of a lot of time",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "both-halves-on-the-same-thing": [
+  {
+   "find": "gain-and-loss-on-one-thing",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 5:2",
+   "account": "Someone has half a perutah of benefit and does half a perutah of damage, or benefits from one thing and damages another. He has not committed sacrilege. He must benefit by a perutah and diminish by a perutah the same thing.",
+   "quote": "until he benefits a perutah's worth and diminishes the value of a perutah of the same thing",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "open-to-you-counts-as-used": [
+  {
+   "find": "open-door-counts-as-received",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 5:4",
+   "account": "If a man gives the Temple's perutah to the bathhouse keeper, he is guilty of sacrilege even though he has not bathed. The keeper can tell him that the bath is ready and he may go in.",
+   "quote": "he is guilty of sacrilege even though he has not bathed, for he can say to him, “Behold the bath is ready for you, go in and bathe.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-bad-coin-at-the-first-or-the-last": [
+  {
+   "find": "one-bad-coin-in-the-bag",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:6",
+   "account": "A Temple perutah fell into a man's bag, or he said that one perutah in this bag shall be dedicated. Rabbi Akiva: he is guilty as soon as he spends the first. The sages: only when he has spent all. Akiva agrees that if he said 'out of this bag', he may go on spending and is guilty only at the end.",
+   "quote": "Rabbi Akiva agrees if he says, “A perutah out of this bag shall be dedicated,” he is permitted to keep on spending",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "no-that-blocks-and-no-that-also-charges": [
+  {
+   "find": "forbidden-without-the-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:4",
+   "account": "Ashes of the inner altar and the menorah, and birds under or over the right age, may not be used, but there is no sacrilege in them. If someone dedicates ashes, there is. Rabbi Shimon splits the birds: doves still too young are under sacrilege, pigeons past the age are not to be used but are exempt.",
+   "quote": "The ashes of the inner altar and [of the wicks of] the menorah may not be used but they are not subject to the law of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "forbidden-without-the-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:7",
+   "account": "Roots of a private tree spread into dedicated ground, or roots of a dedicated tree spread into private ground. In both directions they may not be used, and in both there is no sacrilege. The same is said of the willow branch, though Rabbi Elazar son of Rabbi Zadok says the elders used to put it with their palm branches.",
+   "quote": "If the roots of a privately owned tree spread onto dedicated ground, or those of a tree in dedicated ground spread onto private ground, they may not be used, but the law of sacrilege does not apply to them",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "forbidden-without-the-penalty",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:8",
+   "account": "A nest sits on top of a dedicated tree. No one may have benefit from it, but the law of sacrilege does not apply to it.",
+   "quote": "A nest which is built on the top of a dedicated tree, one may not derive benefit from it, but the law of sacrilege does not apply to it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "approval-on-an-item-out-of-place": [
+  {
+   "find": "release-act-on-misplaced-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 1:2",
+   "account": "Flesh of a most holy offering is taken out before the blood is sprinkled. Rabbi Eliezer says it is still under sacrilege and there is no guilt for leftover, piggul or defilement; Rabbi Akiba says the reverse on both. Akiba argues from a lost hatat that is found after another was set aside: if the blood of one frees the flesh of the other, how much more its own flesh. No ruling is given.",
+   "quote": "just as [the sprinkling of] the blood [of the one] exempts its own flesh [from the laws of sacrilege] so it exempts the flesh of the other one",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "release-act-on-misplaced-item",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 1:3",
+   "account": "The same dispute is put for the innards of offerings of lower holiness, taken out before the sprinkling. Here Rabbi Eliezer says they are not under sacrilege and bring no guilt for the other three laws, and Rabbi Akiva says both apply. Each keeps his view of the act, though for this class the sprinkling puts sacrilege on and does not take it off.",
+   "quote": "If the innards of sacrifices of that have a lower degree of holiness were taken out [of the Temple court] before the blood was sprinkled",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "gain-or-wear-as-the-measure": [
+  {
+   "find": "use-or-wear-as-the-measure",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 5:1",
+   "account": "Rabbi Akiva: whoever had a perutah's worth of benefit from a sacred thing is guilty, though he did not lessen its value. The sages: for what can deteriorate, only after it has; for what cannot, as soon as it is used. So a gold cup or a ring counts at once, a shirt or an axe only when worn. A living hatat that is sheared must lose value; a dead one counts at once.",
+   "quote": "Anything that can deteriorate [through use], the law of sacrilege applies to it only after it has suffered deterioration",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "put-to-pasture-until-time-settles-it": [
+  {
+   "find": "wait-until-unfit-then-convert",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:1",
+   "account": "The owner of an overage or blemished hatat has not yet been atoned for. The animal goes to pasture until it becomes unfit for sacrifice. Then it is sold and another is bought with the money, and through all this it can make a substitute and is under sacrilege.",
+   "quote": "it must go to pasture until it becomes unfit for sacrifice. It is then sold and another is bought with the money",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "lost-one-turns-up-after-its-replacement": [
+  {
+   "find": "spare-after-need-is-met",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:1",
+   "account": "A hatat passes its year, or is lost and found with a blemish. If the owner has already been atoned for by another animal, it is left to die: no benefit from it, no substitute, but no sacrilege. If he has not, it goes to pasture, is sold, and another is bought with the money.",
+   "quote": "If the owners obtained atonement [afterwards, through another animal], is left to die, and it does not make a substitute; it is forbidden to derive benefit from it, but the law of sacrilege does not apply",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "useful-thing-knocked-off-with-a-stick": [
+  {
+   "find": "remove-at-arms-length",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:8",
+   "account": "After the nest on a dedicated tree, from which no benefit may be had, comes the one on top of an asherah. That one is flicked off with a reed. The text gives no reason for the difference.",
+   "quote": "That which is on the top of an asherah, one flicks [it] off with a reed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "made-harmless-wherever-it-is-now": [
+  {
+   "find": "defuse-it-wherever-it-is",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:2",
+   "account": "Someone sent a messenger of sound senses, and it is remembered that the money is the Temple's before it has reached the shopkeeper; the shopkeeper will then be guilty when he spends it. What should he do? He takes a perutah or a vessel and says that the Temple's perutah, wherever it may be, is redeemed with this. Consecrated things can be redeemed with money or with money's worth.",
+   "quote": "“The perutah that is Temple property, wherever it may be, is redeemed with this;”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text says only 'he': whether the sender or the shopkeeper speaks the formula is left open.",
+   "checked": "opened"
+  }
+ ],
+ "passing-it-on-completes-the-wrong": [
+  {
+   "find": "guilt-at-the-passing-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 5:4",
+   "account": "A man removes a stone, a beam or a perutah of the Temple: he is not guilty. If he gives it to his friend he is guilty and the friend is not. If he builds the stone into his house he is guilty only when he lives under it and benefits by a perutah.",
+   "quote": "But if he gave it to his friend he is guilty of sacrilege, but his fellow is not guilty",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "half-done-as-told-half-not": [
+  {
+   "find": "half-by-order-half-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:3",
+   "account": "One perutah is given for half lamps, half wicks, and the agent brings all wicks or all lamps. Or it is given for one kind and he brings half and half. Neither man is guilty of sacrilege.",
+   "quote": "“Bring me for the whole lamps or for the whole wicks,” and he went and brought for half [a perutah] lamps and for the other half wicks, neither is guilty of sacrilege",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "half-by-order-half-not",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 6:4",
+   "account": "Two perutahs are given for an etrog; he brings an etrog for one and a pomegranate for the other. Both are guilty. Rabbi Judah says the employer is not, for he can say that he wanted a large etrog and got a small and bad one. The same is argued over a gold denar, a shirt and a cloak.",
+   "quote": "the employer is not guilty of sacrilege for he could say, “I wanted a large etrog and you brought me a small and bad one.”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-place-gone-so-it-is-retired": [
+  {
+   "find": "purpose-gone-left-to-end",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:1",
+   "account": "Three kinds of hatat are left to die: the offspring of a hatat, the substitute of a hatat, and a hatat whose owner has died. Only after these does the text split other cases by whether the owner has been atoned for. No reason is given.",
+   "quote": "The offspring of a hatat, the substitute of a hatat, and a hatat whose owner has died, are left to die",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason. That they are left to die because the one purpose is gone is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "wind-up-by-owner-tag-and-use": [
+  {
+   "find": "earmarks-decide-the-leftover",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Meilah 3:2",
+   "account": "Money set aside for a nazirite's offerings may not be used, but there is no sacrilege, as it may all be used for the shelamim. If he dies and it is unspecified, it goes to the fund for voluntary offerings. If specified, the hatat money goes to the Dead Sea, the olah money buys an olah, and the shelamim money buys a shelamim, eaten within a day and without bread.",
+   "quote": "If unspecified it shall go to the fund for voluntary offerings; If specified: The money designated for the hatats shall be taken to the Dead Sea",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Meilah.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

@@ -3168,17 +3168,6 @@
    "checked": "opened"
   }
  ],
- "missing-question-written-out": [
-  {
-   "find": "the-question-nobody-stops-to-ask",
-   "work": "Isaiah",
-   "place": "Isaiah 44:18-20",
-   "account": "Their eyes and hearts are shut. No one thinks to say: I burned part of it and baked bread on its coals, shall I bow down to a tree trunk? He cannot ask whether there is a lie in his right hand.",
-   "quote": "A deceived heart has turned him aside; and he can’t deliver his soul, nor say, “Isn’t there a lie in my right hand?”",
-   "source": "https://ebible.org/eng-web/ISA44.htm",
-   "checked": "opened"
-  }
- ],
  "who-carries-whom-in-trouble": [
   {
    "find": "who-carries-whom",
@@ -3367,17 +3356,6 @@
    "account": "It is said that the ruthless and those alert to do evil will be cut off. They have a person indicted by a word, lay a snare for one who reproves in the gate, and deprive the innocent of justice with false testimony.",
    "quote": "lay a snare for one who reproves in the gate",
    "source": "https://ebible.org/eng-web/ISA29.htm",
-   "checked": "opened"
-  }
- ],
- "tell-us-pleasant-things": [
-  {
-   "find": "tell-us-pleasant-things",
-   "work": "Isaiah",
-   "place": "Isaiah 30:9-14",
-   "account": "They tell the seers not to see and the prophets not to prophesy right things, but pleasant things and deceits. They want the Holy One to cease from before them. He answers that because they despise this word, their fault will come down like a high wall, in an instant.",
-   "quote": "Tell us pleasant things. Prophesy deceits.",
-   "source": "https://ebible.org/eng-web/ISA30.htm",
    "checked": "opened"
   }
  ],
@@ -5140,6 +5118,17 @@
    "checked": "opened"
   }
  ],
+ "question-that-nobody-asked": [
+  {
+   "find": "the-question-nobody-stops-to-ask",
+   "work": "Isaiah",
+   "place": "Isaiah 44:18-20",
+   "account": "Their eyes and hearts are shut. No one thinks to say: I burned part of it and baked bread on its coals, shall I bow down to a tree trunk? He cannot ask whether there is a lie in his right hand.",
+   "quote": "A deceived heart has turned him aside; and he can’t deliver his soul, nor say, “Isn’t there a lie in my right hand?”",
+   "source": "https://ebible.org/eng-web/ISA44.htm",
+   "checked": "opened"
+  }
+ ],
  "go-to-those-you-chose": [
   {
    "find": "let-your-helpers-save-you-now",
@@ -5686,6 +5675,17 @@
    "account": "Judah's strong city opens its gates to the righteous nation. The lofty city is laid low to the ground, and the feet of the poor and the needy tread it.",
    "quote": "The foot shall tread it down, even the feet of the poor and the steps of the needy.",
    "source": "https://ebible.org/eng-web/ISA26.htm",
+   "checked": "opened"
+  }
+ ],
+ "judged-ones-pick-their-judges": [
+  {
+   "find": "tell-us-pleasant-things",
+   "work": "Isaiah",
+   "place": "Isaiah 30:9-14",
+   "account": "They tell the seers not to see and the prophets not to prophesy right things, but pleasant things and deceits. They want the Holy One to cease from before them. He answers that because they despise this word, their fault will come down like a high wall, in an instant.",
+   "quote": "Tell us pleasant things. Prophesy deceits.",
+   "source": "https://ebible.org/eng-web/ISA30.htm",
    "checked": "opened"
   }
  ]

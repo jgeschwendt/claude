@@ -1,0 +1,900 @@
+{
+ "three-graves-make-a-graveyard": [
+  {
+   "find": "three-finds-make-a-pattern",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:3",
+   "account": "One corpse or two found lying in the usual position are removed with their soil. If three are found with four to eight cubits from first to last, it is a graveyard site, and he checks twenty cubits on. If he finds one there he checks another twenty from it, although that one alone, found first, would have been removed.",
+   "quote": "If he finds one twenty cubits away, he must check from it another twenty cubits, for there are grounds [that it is a graveyard].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-men": [
+  {
+   "find": "ruling-enters-by-named-testimony",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:2",
+   "account": "The rule for one who vows two terms is given first. Then it is said that this was Rabbi Papias's testimony: one who shaved on the thirtieth day shaves again on the sixtieth, and the day before the sixtieth will also serve.",
+   "quote": "For this was the testimony that Rabbi Papias testified concerning one who vows two naziriteships",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "rule-with-its-history": [
+  {
+   "find": "rule-kept-with-its-revisions",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:1",
+   "account": "The text gives an olive's worth of grapes as the measure and sets beside it what the earlier mishnah said: a quarter-log of wine.",
+   "quote": "According to the earlier mishnah, until he drinks a quarter [of a log] of wine.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "act-on-what-holds-either-way": [
+  {
+   "find": "overlap-of-two-testimonies",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:7",
+   "account": "One pair of witnesses says a man vowed two naziriteships, another says five. Beth Shammai say the evidence conflicts and there is no naziriteship at all. Beth Hillel say five includes two, so he is a nazirite for two.",
+   "quote": "But Beth Hillel says: “five” includes “two”, so that he becomes a nazirite for two [naziriteships].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "take-one-clause-owe-the-whole": [
+  {
+   "find": "part-word-takes-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:2",
+   "account": "A man says he is a nazir only from grape seeds, or grape skins, or shaving, or defilement. He is a nazirite, and all the regulations of the status apply to him.",
+   "quote": "he is a nazirite and all the regulations of naziriteship apply to him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "part-word-takes-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:4",
+   "account": "A man says he is a nazirite on condition that he may drink wine or have contact with the dead. He becomes a nazirite, and the very things he tried to keep are forbidden him.",
+   "quote": "he becomes a nazirite, and all these things are forbidden him",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "part-word-takes-whole",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:1",
+   "account": "Substitute words have the force of the vow: altered forms such as 'nazik', and phrases such as 'I shall be comely' or 'I shall grow my hair long', make him a nazirite. The line is disputed at 'I shall bring birds': Rabbi Meir says he is one, the sages say he is not.",
+   "quote": "All the substitutes for vows have the validity of vows.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "count-what-it-is-stricter-in-both-ways": [
+  {
+   "find": "stricter-in-this-looser-in-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:5",
+   "account": "Three things are forbidden to a nazirite. Defilement and shaving undo days served and wine does not; wine has no exception and the other two have one. Defilement undoes the whole and needs a sacrifice; shaving undoes only thirty days and needs none.",
+   "quote": "Products of the vine have a stringency that defilement or shaving do not have",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "stricter-in-this-looser-in-that",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:1",
+   "account": "The vow is more stringent for women than slaves, since a man can compel his slave but not his wife to break it. It is more stringent for slaves than women, since he can void his wife's vows but not his slave's.",
+   "quote": "for he can void the vows of his wife, but he cannot void the vows of his slaves",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-threshold-used-by-many-rules": [
+  {
+   "find": "one-line-serves-two-rules",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 7:4",
+   "account": "In Rabbi Joshua's name Rabbi Eliezer says: a corpse defilement for which a nazirite must shave makes one liable for entering the sanctuary, and one for which he does not shave does not. Rabbi Meir objects that such defilement should not be less serious than a dead creeping thing.",
+   "quote": "for every defilement [conveyed] by a corpse on account of which a nazirite must shave, people are liable for entering the sanctuary",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "name-the-case-that-is-neither": [
+  {
+   "find": "in-between-case-fulfils-both",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:7",
+   "account": "Nine people see a koy and stake vows on its being a wild beast, not wild, domesticated, not domesticated, both, neither, and on each other's vows. All of them are nazirites.",
+   "quote": "Behold, I am a nazirite if that is neither a wild beast nor a domesticated beast",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The text gives no reason. That a koy may count as both or as neither is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "same-as-him-on-whose-terms": [
+  {
+   "find": "bound-by-a-known-example",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:2",
+   "account": "A man says 'I shall be like Samson', or like the son of Manoah, the husband of Delilah, the one who uprooted the doors of Gaza, or the one whose eyes the Philistines put out. He is a nazirite like Samson. A life-nazirite may thin heavy hair with a razor and then brings three animals, and he brings a sacrifice if he is defiled. A nazirite like Samson may not thin his hair, and brings no sacrifice for defilement.",
+   "quote": "like the one whose eyes the Philistines put out,” he is a nazirite like Samson",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "thirty-days-if-he-named-no-term": [
+  {
+   "find": "default-term-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:3",
+   "account": "An unspecified vow is for thirty days, and 'one long' or 'one short' period, or 'to the end of the earth', is thirty days too. 'A nazirite plus an hour' makes two periods, but 'thirty days plus an hour' makes thirty-one days, since there is no naziriteship for hours.",
+   "quote": "since there is no naziriteship for hours",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "default-term-floor",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:6",
+   "account": "A man vows for as long as the way from here to a named place. They estimate the days of the journey: under thirty, he is a nazirite for thirty; otherwise for that number.",
+   "quote": "If this is less than thirty days, he becomes a nazirite for thirty days; Otherwise he becomes a nazirite for that number of days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-long-term-or-many-short-ones": [
+  {
+   "find": "one-long-or-many-short",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:4",
+   "account": "'A nazirite as the hairs of my head' makes a life-nazirite who shaves every thirty days. Rabbi disagrees: that man does not shave every thirty days; the one who does is he who says 'upon me are naziriteships as the hair on my head'. No ruling is given.",
+   "quote": "The one who shave his head every thirty days is the one who says, “Behold, upon me are naziriteships as the hair on my head”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "one-long-or-many-short",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:7",
+   "account": "A man vows 'as the number of days in a solar year' and must count as many naziriteships as the year has days. Rabbi Judah says such a case once occurred, and when the man had completed them, he died.",
+   "quote": "he must count as many naziriteships as there are days in the solar year",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "can-it-be-eased-and-can-a-breach-be-mended": [
+  {
+   "find": "permanent-with-or-without-relief",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:2",
+   "account": "If a life-nazirite's hair becomes burdensome he may thin it and bring three animals, and if defiled he brings the sacrifice for defilement. A nazirite like Samson may not thin his hair, and if defiled he does not bring that sacrifice.",
+   "quote": "The nazirite like Samson if his hair becomes burdensome, he may not thin it. And if he becomes ritually defiled, he does not offer the sacrifice [prescribed] for defilement.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "all-who-said-me-too-fall-with-the-first": [
+  {
+   "find": "me-too-chain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:1",
+   "account": "One says 'I am a nazirite', another 'I too', another 'I too': all are nazirites. If the first is released, all are released. If the last is released, he alone goes free and the others remain bound.",
+   "quote": "If the first one is released [from his vow], all are released. If the last one is released, he alone is released",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-goes-to-the-only-slot-it-fits": [
+  {
+   "find": "untagged-goods-by-fit",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:8",
+   "account": "A nazirite brings three animals without saying what each is for. Rabban Shimon ben Gamaliel says the one suitable for each of the three offerings is offered as that.",
+   "quote": "the one suitable for a sin offering is sacrificed as a sin offering, for a burnt offering as a burnt offering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "edge-day-counts-for-both-terms": [
+  {
+   "find": "shared-boundary-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:1",
+   "account": "One who said only 'I am a nazirite' shaves on the thirty-first day, but if he shaved on the thirtieth he has fulfilled his duty. One who said 'for thirty days' and shaved on the thirtieth has not.",
+   "quote": "If he shaved on the thirtieth day, he has fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "shared-boundary-day",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:2",
+   "account": "With two terms, he shaves on day thirty-one and day sixty-one. If he shaved for the first on the thirtieth he may shave for the second on the sixtieth, and even the day before serves. This was the testimony of Rabbi Papias: the thirtieth day counts towards the number.",
+   "quote": "the thirtieth day counting towards the required number",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "first-named-duty-is-the-one-that-breaks-in": [
+  {
+   "find": "order-of-vows-sets-priority",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:9",
+   "account": "'A nazirite now, and when I have a son': if a son is born midway he completes his own term and then counts the son's. 'When I have a son, and on my own account': he interrupts his own, counts the son's, and then completes his own.",
+   "quote": "he interrupts his own [naziriteship], counts the one on account of his son, and then complete his own",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "refused-plea-and-the-clock-ran-all-along": [
+  {
+   "find": "refused-appeal-backdates",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:3",
+   "account": "A man who vowed asks a sage for release. If the sage holds him bound, he counts from the time the vow was made. If the sage releases him, an animal he had set aside goes to pasture with the herd.",
+   "quote": "he counts [the naziriteship] from the time that the vow was made",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "two-open-pledges-settle-each-other": [
+  {
+   "find": "mutual-pledges-settle",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:5",
+   "account": "A man vows to be a nazirite and to bring another nazirite's hair offering, and his friend says 'I too' and takes on the same. If they are clever they bring each other's; otherwise they must bring for other nazirites.",
+   "quote": "if they are clever they will bring the other’s hair offering",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "whose-stain-costs-least": [
+  {
+   "find": "who-takes-the-necessary-stain",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 7:1",
+   "account": "A high priest and a nazirite, who may not defile themselves even for relatives but may for a neglected corpse, find one on the path. Rabbi Eliezer says the priest should do it, since he brings no sacrifice for it and the nazirite does. The Sages say the nazirite should, for his holiness is not permanent and the priest's is.",
+   "quote": "the nazirite should defile himself, for his holiness is not permanent, and the priest should not defile himself, for his holiness is permanent",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ban-yields-where-nobody-else-will": [
+  {
+   "find": "one-with-nobody-comes-before-kin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 7:1",
+   "account": "A high priest and a nazirite may not defile themselves for their dead relatives, but they may for a neglected corpse. If both come upon one, Rabbi Eliezer says the high priest should do it, for he brings no sacrifice for his defilement. The Sages say the nazirite should, for his holiness is not permanent.",
+   "quote": "may not defile themselves with their [dead] relatives, but they may defile themselves with a neglected corpse",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "That 'neglected' means there is nobody else to bury him, and that he may be a stranger, is a reader's inference.",
+   "checked": "opened"
+  },
+  {
+   "find": "one-with-nobody-comes-before-kin",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:5",
+   "account": "In comparing the three bans of a nazirite, the text says that defilement and shaving have an exception: where shaving is a religious duty, or where there is a neglected corpse. Products of the vine have none.",
+   "quote": "or where there is a neglected corpse",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "Relatives are not named here; that the ban holds even for them stands in 7:1.",
+   "checked": "opened"
+  }
+ ],
+ "joining-gives-up-the-veto": [
+  {
+   "find": "joining-gives-up-the-veto",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:1",
+   "account": "If the husband vows and his wife says 'I too', he can annul hers but his own holds. If she vows and he adds 'I too', he cannot annul her vow.",
+   "quote": "If a woman says,] “Behold, I am a nazirite”, and her husband overhears and adds, “I too,” he cannot annul her vow.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "joining-gives-up-the-veto",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:2",
+   "account": "He says 'I am a nazirite, what about you?' and she answers 'Amen': he can annul hers, and his own remains. If she asks and he answers 'Amen', he cannot annul hers.",
+   "quote": "and he answers, “Amen,” he cannot annul her vow",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "duty-imposed-falls-at-his-protest": [
+  {
+   "find": "imposed-duty-falls-to-protest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:6",
+   "account": "A man may impose a nazirite vow on his son; a woman may not. If the boy shaves or is shaved by relatives, or he or they protest, the offerings set aside are wound up class by class.",
+   "quote": "[If the boy] shaves himself or is shaved by his relatives, or if he protests or his relatives protest on his behalf",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "voided-is-gone-suppressed-comes-back": [
+  {
+   "find": "voided-for-good-or-suspended",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:1",
+   "account": "If a man voids his wife's vow it is void for ever. If he voids his slave's and the slave goes free, the slave must complete it. If the slave merely passes from his presence, Rabbi Meir says he may not drink wine and Rabbi Yose says he may.",
+   "quote": "If he voids his wife’s [vow], it is void for ever, but if he voids his slave’s vow, [if] the slave becomes free he must complete his naziriteship.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "leftover-fund-to-one-already-at-the-work": [
+  {
+   "find": "who-may-use-the-leftover-fund",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:7",
+   "account": "A father set aside a lump sum for his nazirite offerings and died. Rabbi Yose says that a son who then vows on condition of using it cannot; the money goes to freewill offerings. The son who can is the one who was a nazirite together with his father.",
+   "quote": "He who was a nazirite together with his father, and whose father had set apart a lump sum of money for his nazirite [sacrifices] and died.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "disputed-term-fixed-by-a-common-thing": [
+  {
+   "find": "term-tied-to-a-household-object",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:2",
+   "account": "They dispute which of two words means grape-skins and which means seeds. Rabbi Judah says one way. Rabbi Yose, so that you may not err, points to an animal's bell: the outer part is the zug, the inner part the clapper.",
+   "quote": "that you may not err, [think of] the zug [bell] of an animal, the outer part is called the zug [hood] and the inner part the inbal [clapper]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "may-not-and-does-not-count-are-two-rules": [
+  {
+   "find": "best-order-but-any-counts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:7",
+   "account": "Rabbi Judah has the nazirite shave after the peace-offering is slaughtered; Rabbi Elazar after the sin-offering, since that always comes first. But if he shaved after any one of the three he has fulfilled his duty.",
+   "quote": "But if he shaved after [the slaughter] of any one of the three he has fulfilled his obligation.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "vague-is-read-strictly": [
+  {
+   "find": "ask-then-read-largest",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 1:5",
+   "account": "A man vows 'as the capacity of this house' or 'this basket', and they check him. If he says he meant one long period, he is a nazirite for thirty days. If he vowed without specification, the basket is regarded as full of mustard seed and he is a nazirite for life.",
+   "quote": "we regard the basket as though it were full of mustard seed, and he becomes a nazirite for life",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.1?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "trigger-as-worded": [
+  {
+   "find": "trigger-as-worded",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:7",
+   "account": "A man will be a nazirite 'when I shall have a son'. If a daughter, a tumtum or a hermaphrodite is born he does not become one. Had he said 'a child', any of these would make him a nazirite.",
+   "quote": "If the child is a daughter, or a tumtum, or an hermaphrodite, he does not become a nazirite.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "time-in-wrong-place": [
+  {
+   "find": "time-in-wrong-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:5",
+   "account": "A man vows in a graveyard: even thirty days there do not count, and he brings no offering for impurity. If he leaves and re-enters, the period counts and he must bring it; Rabbi Eliezer says not if he re-enters on the same day, for there must first be former days.",
+   "quote": "even if he remains there for thirty days, these do not count",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "time-in-wrong-place",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:6",
+   "account": "One who finished a long term abroad and comes to the land: Beth Shammai say thirty days more, Beth Hillel say he begins again. Queen Helena vowed seven years if her son returned from war, served them, came up, and was told by Beth Hillel to serve seven more; near their end she was defiled, and so served twenty-one in all. Rabbi Judah says only fourteen.",
+   "quote": "she went up to the land [of Israel] and Beth Hillel instructed her to be a nazirite for a further seven years",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "by-days-or-by-act": [
+  {
+   "find": "by-days-or-by-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:6",
+   "account": "A defiled nazirite is sprinkled on days three and seven, shaves on seven and brings offerings on eight; Rabbi Akiva says that if he shaves on eight he brings them the same day. Rabbi Tarfon asks how he differs from one with scale disease. Akiva answers: this one's cleansing hangs on his days, the other's on his shaving, and that one cannot bring a sacrifice until the sun has set.",
+   "quote": "the purification of this one depends on his days, whereas the purification of one with scale disease depends on his shaving",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "only-the-sure-case-overrides": [
+  {
+   "find": "only-certainty-overrides",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 8:2",
+   "account": "A nazirite may have been defiled and may have been a confirmed leper. He may eat consecrated food after sixty days, and drink wine and touch the dead after a hundred and twenty, since the leper's shaving overrides the nazirite's ban only when the leprosy is certain.",
+   "quote": "when it is doubtful it does not override it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "cancel-until-the-first-act-that-uses-it-up": [
+  {
+   "find": "veto-closes-at-first-irreversible-act",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:5",
+   "account": "Once one kind of blood has been sprinkled for her the husband can no longer annul; Rabbi Akiba says once one animal is slaughtered. That is for shaving in purity; after defilement he can still annul, since he may say he does not want a disgraced woman. Rabbi says he can annul even in purity, since he may say he does not want a shaved one.",
+   "quote": "If one of the kinds of blood has been sprinkled on her behalf, [the husband] can no longer annul [the vow].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-warning-starts-a-new-count": [
+  {
+   "find": "count-by-warnings",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:4",
+   "account": "A nazirite who drinks wine all day is liable for one penalty. If they told him 'do not drink, do not drink' and he drank, he is liable for each time. The same is said of shaving and of defiling himself.",
+   "quote": "If they said to him, “do not drink,” “do not drink” and he drank, he is liable for a penalty for each time [they warned him].",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "a-case-really-done-against-the-rule": [
+  {
+   "find": "case-brought-against-a-view",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:11",
+   "account": "Rabbi Eliezer says that a nazirite who becomes unclean after one blood was sprinkled loses everything. The Sages say that he brings the rest later, and tell him of Miriam the Tadmorite, whom the sages told to do just that.",
+   "quote": "They said to him: it happened that Miriam the Tadmorite had one kind of blood sprinkled on her behalf",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-act-declared-for-both-cases": [
+  {
+   "find": "declare-both-branches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:8",
+   "account": "A man vowed to be a nazirite on having a child, and his wife miscarries; the first view is that he does not become one, and does when she later bears a child. Rabbi Shimon says he should declare himself obliged if it was viable, and a voluntary nazirite if not. When she later bears a child, he declares the second term with the two labels exchanged.",
+   "quote": "otherwise, the first one was voluntary, and the present one is obligatory",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "declare-both-branches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 8:1",
+   "account": "Two nazirites are told that one of them, unknown which, was defiled. Both shave and together bring one set of offerings for defilement and one for purity, one of them stating whose is whose in either case. After thirty more days they bring another purity set with a matching statement.",
+   "quote": "If I am unclean, the sacrifices for defilement are mine, and the sacrifices in purity are yours, whereas if I am the one who is clean, the sacrifices in purity are mine and the sacrifices for defilement are yours.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "declare-both-branches",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:6",
+   "account": "Men staked vows on who an approaching person is, and he turns away unidentified. The first view: he is not a nazirite. Rabbi Shimon says he should declare himself a nazirite by obligation if it was as he said, and a voluntary one if not.",
+   "quote": "If it was as I said, behold I am a nazirite by obligation; and if not, behold I am a voluntary nazirite.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "tolerance-holds-only-inside-its-band": [
+  {
+   "find": "error-holds-only-beside-the-mark",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:3",
+   "account": "Beth Shammai argue that if a man in error calls the ninth animal the tenth, or the tenth the ninth, or the eleventh the tenth, each is consecrated. Beth Hillel answer that the staff does not do this: on the eighth or twelfth it would do nothing. Scripture, which consecrated the tenth, also declared the ninth and eleventh consecrated.",
+   "quote": "For suppose that by mistake he placed the staff upon the eighth or upon the twelfth, would this have any effect?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "which-small-amounts-add-up": [
+  {
+   "find": "small-parts-add-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:1",
+   "account": "All products of the vine join together to a minimum, and he is not liable until he eats an olive's worth of grapes. The earlier mishnah had a quarter-log of wine; Rabbi Akiba holds him liable even for bread soaked in wine if there is an olive's worth.",
+   "quote": "All products of the vine join together [to add up to a minimum measure]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "small-parts-add-up",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:2",
+   "account": "He is liable for wine alone, grapes alone, skins alone and seeds alone. Rabbi Elazar ben Azariah says there is no penalty until he eats two skins and one seed.",
+   "quote": "there is no penalty unless he eats two grape-skins and one seed",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "doubt-follows-the-last-settled-state": [
+  {
+   "find": "stays-as-last-known",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:2",
+   "account": "A corpse is found embedded in the floor of a cavern where a man bathed. If he went in to cool himself he stays clean; if he went to purify himself after contact with the dead he stays unclean. Each keeps the state he came with.",
+   "quote": "the assumption concerning an unclean person is that he is unclean and the assumption concerning a clean person is that he is clean",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "hunt-for-other-causes-until-the-label-holds": [
+  {
+   "find": "ruling-flips-the-doubt",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:4",
+   "account": "In leprous affliction, doubt is clean until a decision of unclean is made, and unclean after it. A flux is examined for seven other causes before it is established, such as food, drink, jumping or sickness; afterwards he is no longer examined and doubtful flux is unclean.",
+   "quote": "Once a decision has been made [to declare it] unclean, any matter of doubt is regarded as unclean.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "one-word-for-one-thing-everywhere": [
+  {
+   "find": "same-word-links-two-texts",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:5",
+   "account": "Rabbi Nehorai says Samuel was a nazirite, since 'razor' is said of him as it is of Samson. Rabbi Yose asks if the word does not mean fear of flesh and blood. Nehorai answers that Scripture elsewhere shows Samuel was afraid of Saul.",
+   "quote": "just as “razor [morah]” in the case of Samson [teaches that he was] a nazirite, so “razor [morah]” in the case of Samuel [teaches that he was] a nazirite",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "did-not-know-the-rule-or-expected-leave": [
+  {
+   "find": "which-ignorance-releases",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:4",
+   "account": "One who did not know that a nazirite may not drink wine is bound; Rabbi Shimon releases him. One who knew, but imagined the sages would permit him since he cannot do without wine or his work is burying the dead, is released; Rabbi Shimon binds him.",
+   "quote": "I knew that a nazirite is forbidden to drink wine, but I imagined that the sages would give me permission",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "broke-a-rule-that-no-longer-held": [
+  {
+   "find": "breach-of-a-rule-already-lifted",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:3",
+   "account": "A woman who breaks her nazirite vow gets forty lashes. If her husband annulled it without her knowing and she then drinks wine or is defiled, she does not get the forty. Rabbi Judah says she should get lashes for disobedience.",
+   "quote": "If her husband annuls [her vow] and she did not know that he annulled it",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "malformed-order-round-up-reread-or-refuse": [
+  {
+   "find": "odd-words-word-or-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:1",
+   "account": "A man says he is a nazirite from dried and pressed figs. Beth Shammai say he is a nazirite, Beth Hillel say he is not. Rabbi Judah says that Beth Shammai meant only one who says the figs are to him as a sacrifice.",
+   "quote": "Beth Shammai says: he is an [ordinary] nazirite. Beth Hillel says: he is not a nazirite.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "odd-words-word-or-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:2",
+   "account": "A man speaks of a cow or a door as saying 'I am a nazirite if I get up' or 'if I open'. Bet Shammai say he is a nazirite, Bet Hillel say he is not, and Rabbi Judah again narrows what Bet Shammai meant to making the cow forbidden like a sacrifice.",
+   "quote": "This door is saying ‘Behold, I am a nazirite if I open”",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "odd-words-word-or-intent",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:3",
+   "account": "A man offered a cup of wine who says he is a nazirite in regard to it becomes a nazirite. But an intoxicated woman once said the same words over a cup mixed for her, and the sages ruled that she only meant to forbid that cup to herself.",
+   "quote": "The sages ruled that she only meant to forbid it to herself as a sacrifice.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "half-pledge",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:6",
+   "account": "One man takes on the hair offering of half a nazirite, and his friend says he too. Rabbi Meir says each brings a full hair offering; the Sages say each brings half.",
+   "quote": "But the Sages say: each brings half a hair offering.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "grant-follows-the-item-or-the-description": [
+  {
+   "find": "dedication-by-mistake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:1",
+   "account": "He says 'the black bull that leaves my house first shall be consecrated', and a white one comes out. Beth Shammai say it is consecrated; Beth Hillel say it is not.",
+   "quote": "Beth Shammai says: something consecrated in error is consecrated; But Beth Hillel says: it is not consecrated.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "dedication-by-mistake",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:2",
+   "account": "The first gold denar turns out silver, the first cask of wine turns out oil. Again Beth Shammai say consecrated and Beth Hillel say not. No ruling is given.",
+   "quote": "The gold denar that comes into my hand first shall be consecrated",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "settle-the-base-fact-before-the-claims-about-claims": [
+  {
+   "find": "stakes-on-one-unknown",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:5",
+   "account": "Walkers see a man coming and stake vows: if it is so-and-so, if it is not, if one of you is a nazirite, if neither, if both, if all. Beth Shammai say all are nazirites. Beth Hillel hold only some of them, by whether their words were fulfilled; Rabbi Tarfon says not one is. No ruling is given.",
+   "quote": "Beth Shammai says: all of them are nazirites.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "good-argument-and-the-rule-stands": [
+  {
+   "find": "sound-argument-against-settled-rule",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 7:4",
+   "account": "Rabbi Akiba argues to Rabbi Eliezer that if a barley-corn of bone makes a nazirite shave, a quarter-log of blood, which defiles more widely, surely should. He is told that no such argument is made here. He tells Rabbi Joshua, who says he spoke well, but thus they have ruled.",
+   "quote": "You spoke well, but thus they have ruled the halakhah.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "stand-in-starts-the-unit-again": [
+  {
+   "find": "resume-from-what-is-done",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:11",
+   "account": "A nazirite for whom one kind of blood was sprinkled becomes unclean. Rabbi Eliezer says all is annulled; the Sages say he brings the rest after purification. They tell him of Miriam the Tadmorite, called away to a dying daughter whom she found dead, whom the sages told to bring the remaining sacrifices later.",
+   "quote": "She went and found her dead and the sages told her to offer her remaining sacrifices after purification.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "plan-that-needs-someone-to-say-yes": [
+  {
+   "find": "plan-needing-a-volunteer",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 8:1",
+   "account": "One of the two doubtful nazirites dies. Rabbi Joshua says the other should ask someone from the marketplace to take a vow with him; Ben Zoma asks who would listen, and has him bring a bird and an animal with a two-way declaration, then the rest after thirty days. Rabbi Joshua says he then brings his sacrifices half at a time, but the Sages agreed with Ben Zoma.",
+   "quote": "Ben Zoma said to him: Who will listen to him and take a nazirite vow together with him?",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.8?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "last-point-at-which-a-pause-costs-nothing": [
+  {
+   "find": "remainder-below-minimum",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 2:10",
+   "account": "A man owes a hundred days of his own and a term on the birth of a son. If the son is born before seventy days have passed he loses nothing; if after, it voids what is over the seventy, since there can be no shaving for a period of less than thirty days.",
+   "quote": "since there can be no shaving for a period of less than thirty days",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.2?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "each-slip-has-its-own-rollback": [
+  {
+   "find": "breach-resets-how-much",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:3",
+   "account": "A nazirite of unstated length becomes impure on the thirtieth day: the whole is void; Rabbi Eliezer says only seven days. If he had said 'for thirty days', the whole is void.",
+   "quote": "and becomes impure on the thirtieth day, he renders void the whole period. Rabbi Eliezer says: only seven days are void.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "breach-resets-how-much",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 3:4",
+   "account": "In a hundred-day vow, impurity on day one hundred voids all; Rabbi Eliezer says only thirty days. On day one hundred and one it voids thirty; Rabbi Eliezer says only seven.",
+   "quote": "If he becomes impure on the hundred and first day, thirty days are void.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.3?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "breach-resets-how-much",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:3",
+   "account": "If a nazirite shaved himself, or bandits shaved him, thirty days are overturned. So the loss comes even when the act was done to him by force.",
+   "quote": "If [the nazirite] shaved himself or bandits shaved him, it overturns thirty days.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "reset-pause-or-run-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 7:2",
+   "account": "For a corpse, an olive's bulk of one, a spine, a skull, a limb and the like, the nazirite shaves and is sprinkled. Days served are annulled, and he does not start again until he is clean and has brought his sacrifices.",
+   "quote": "he does not begin to count a new [naziriteship] until he has become clean and brought his sacrifices",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "reset-pause-or-run-on",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 7:3",
+   "account": "For overhanging branches, a doubtful field, land of the Gentiles, smaller amounts and the like he is sprinkled but does not shave. Days served stand, he resumes at once after purification, and brings no sacrifice. Days of gonorrhea or of being shut up as a leper even count.",
+   "quote": "[the defilement] does not annul the formerly served period, and he begins to resume counting",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.7?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "close-after-all-supports-not-after-the-first": [
+  {
+   "find": "void-step-voids-what-leaned-on-it",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:10",
+   "account": "He shaves after one sacrifice and it is found invalid: the shaving is invalid and none of his sacrifices count. Rabbi Shimon says only that one does not count. If he shaved after all three and one was valid, the shaving is valid and he only brings the others.",
+   "quote": "If he shaved after all three sacrifices and one of them was found to valid, his shaving is valid",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "ban-the-trigger-and-name-the-safe-act": [
+  {
+   "find": "care-that-could-cause-the-breach",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:3",
+   "account": "A nazirite who cuts or singes even a minimal amount of hair is liable. He may shampoo his hair and part it, but not comb it. Rabbi Ishmael adds that he may not cleanse it with dirt, because that makes the hair fall out.",
+   "quote": "he is not to cleanse it with dirt because it causes the hair to fall out",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "scholar": "The reason is given only for dirt; that combing is barred for the same reason is a reader's inference.",
+   "checked": "opened"
+  }
+ ],
+ "false-at-the-time-or-changed-since": [
+  {
+   "find": "false-then-or-changed-later",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 5:4",
+   "account": "A man vows and finds that his animal was stolen. If he vowed before the theft he is still a nazirite; if after, he is not.",
+   "quote": "if he had taken the nazirite vow after his animal was stolen, he is not a nazirite",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.5?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "better-then-worse-is-it-the-same-fault": [
+  {
+   "find": "cause-through-a-partial-recovery",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:4",
+   "account": "A man strikes his fellow, and they expect him to die; he partly recovers, then worsens and dies. The striker is liable. Rabbi Nehemiah exempts him, for there are grounds for this assumption.",
+   "quote": "they expected him to die and he partially recovered and then grew worse and died [the other] is liable [for murder]",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "wind-up-by-owner-tag-and-use": [
+  {
+   "find": "wind-up-of-earmarked-goods",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:4",
+   "account": "A husband annuls his wife's vow after she set animals aside. If the animal was his it goes to pasture; if hers, the sin-offering is left to die and the other two are offered as ordinary ones, the peace-offering without loaves. A lump sum goes to voluntary offerings; the money marked for the sin-offering goes to the Dead Sea.",
+   "quote": "If she has a lump sum of money [set aside for the purchase of these sacrifices] it is to be used for voluntary offerings",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  },
+  {
+   "find": "wind-up-of-earmarked-goods",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 4:6",
+   "account": "A father's vow on his son falls because the son or relatives protested. The animals and moneys he had set aside go the same separate ways: lump sum to voluntary offerings, sin-offering money to the Dead Sea, the others to plain offerings of their kind.",
+   "quote": "If he had a lump sum of money [set aside for the purchase of these sacrifices] it is to be used for voluntary offerings",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.4?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "deeply-hidden-flaw-does-not-reopen-finished-work": [
+  {
+   "find": "hidden-flaw-found-after-close",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 9:2",
+   "account": "A nazirite shaves and then learns he had been defiled. If the defilement was certain his term is void; if it was a 'defilement of the depth' it is not. Learned before shaving, either kind voids it. The example given is a corpse embedded in the floor of a cavern: one who went in to cool himself stays clean, one who went to purify himself stays unclean.",
+   "quote": "If the defilement was certain, it voids [the naziriteship], But if it is a defilement of the depth, it is not rendered void.",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.9?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ],
+ "done-at-the-first-step-or-only-at-the-last": [
+  {
+   "find": "released-at-first-or-last-step",
+   "work": "Mishnah",
+   "date": "about 200",
+   "place": "Nazir 6:9",
+   "account": "After the boiling, the priest lays the shoulder and breads on the nazirite's hands and waves them; then he may drink wine and be defiled for the dead. Rabbi Shimon says he may as soon as one kind of blood is sprinkled for him.",
+   "quote": "as soon as one kind of blood had been sprinkled on his behalf the nazirite could drink wine and defile himself for the dead",
+   "source": "https://www.sefaria.org/api/v3/texts/Mishnah_Nazir.6?version=english%7CMishnah%20Yomit%20by%20Dr.%20Joshua%20Kulp",
+   "checked": "opened"
+  }
+ ]
+}

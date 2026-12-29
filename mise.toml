@@ -21,3 +21,7 @@ run = "bun fmt"
 [tasks.lint]
 description = "Lint with oxlint, type-aware"
 run = "bun --bun oxlint"
+
+[tasks.quick]
+description = "The loop between edits: format check, lint and types, then the tests of the paths given (quick [path]...)"
+run = "scripts/test.ts --quick"

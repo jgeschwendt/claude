@@ -1,0 +1,958 @@
+{
+ "blank-promise": [
+  {
+   "find": "bound-before-the-deed-is-told",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 756-763",
+   "account": "With the oath sworn, Medea tells Aegeus she will come when she has worked her purpose and got her wish. He leaves without asking what it is. The chorus wishes him well as a generous man. In the next speech she tells the chorus that she will kill the bride and her own children.",
+   "quote": "when I have wrought my purpose and obtained my wish.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "bound-before-the-deed-is-told",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 846-855",
+   "account": "After its praise of Athens the chorus asks Medea how that city can receive her, the murderess of her children, whose presence pollutes others. It begs her not to do it. The oath stands all the same: at the end she says that she is going to live with Aegeus.",
+   "quote": "How then shall the city of sacred streams, the land that welcomes those it loves, receive thee, the murderess of thy children,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "verse-then-how-was-that": [
+  {
+   "find": "headline-then-the-fate-of-ones-own-then-the-tale",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1121-1141",
+   "account": "Jason's servant runs in and tells Medea to flee. Asked why, he says in one line that the princess and Creon are dead by her drugs. She is glad and asks how they died. Then he tells it from the moment the children entered the palace.",
+   "quote": "The princess is dead, a moment gone, and Creon too, her sire, slain by those drugs of thine.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "all-the-facts-are-now-in": [
+  {
+   "find": "report-closed-with-a-general-rule",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1222-1230",
+   "account": "Having told of the two deaths, the servant says he leaves Medea's own case aside; she must find her own way to escape punishment. Then he says that human life is a shadow and that those who pretend to wisdom are guilty of folly. Wealth may make one man luckier than another, but none is happy.",
+   "quote": "one luckier than another, but none can happy be.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "take-the-horns-off-first": [
+  {
+   "find": "one-more-day",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "lines 340-356",
+   "account": "Creon orders Medea out at once because he fears her. She asks for one day to pack. He says he sees he is making a mistake and grants it, reasoning that a day is too short for the harm he fears. The day is all she needs.",
+   "take": "When you withdraw access, take the powers away first and grant time second. Give a grace period only with what the leaver can still do cut down to leaving.",
+   "quote": "And now I see that I am doing wrong, O lady, but nevertheless thou shalt obtain thy request",
+   "source": "https://www.gutenberg.org/cache/epub/15081/pg15081.txt",
+   "checked": "opened"
+  }
+ ],
+ "keep-the-saying-for-one-who-can-read-it": [
+  {
+   "find": "answer-carried-to-an-interpreter",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 663-688",
+   "account": "Aegeus tells Medea that he asked Phoebus' oracle how he might have children and got words too subtle to understand. She asks to hear them, and he repeats them: he is not to loose the wineskin's neck until he is home. He is on his way to lay the oracle before Pittheus, who is skilled in such things. Medea calls Pittheus shrewd and wishes him luck, but does not explain it.",
+   "quote": "To him I fain would impart the oracle of the god.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "not-given-back-what-was-thrown-away": [
+  {
+   "find": "late-claim-refused-on-past-conduct",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1376-1414",
+   "account": "Jason asks for the dead children, to bury and mourn them. Medea refuses: she will bury them herself where no foe can pull down their tombs. He asks for one last kiss, then only to touch them. She says that he wants embraces now but gave them a cold repulse before. He calls Zeus to witness that she killed his sons and will not let him embrace or bury them.",
+   "quote": "Embraces now, and fond farewells for them; but then a cold repulse!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "trading-faults": [
+  {
+   "find": "blame-handed-back-line-for-line",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 446-458",
+   "account": "Jason opens by telling Medea that her own words have got her banished. He says he tried to calm the angry king and would have had her stay, but she kept reviling the rulers. She answers with his betrayal.",
+   "quote": "I ever tried to check the outbursts of the angry monarch, and would have had thee stay",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-handed-back-line-for-line",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 605-609",
+   "account": "Jason says exile was her own choice and she should blame no one else. She asks whether it was she who married and betrayed him. He points to her curses on the king, she says she may bring the curse on his house too, and he breaks off the argument.",
+   "quote": "Thy own free choice was this; blame no one else.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "blame-handed-back-line-for-line",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1363-1375",
+   "account": "Over the dead children Jason blames so vile a mother and Medea blames his lust. He says that his hand did not kill them; she says it was his ill treatment and new marriage. She says the gods know who began it. Each declares that he or she is weary of the other's tongue.",
+   "quote": "The gods know, whoso of them began this troublous coil.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shelter-holds-only-inside-the-line": [
+  {
+   "find": "shelter-only-if-you-arrive-yourself",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 719-730",
+   "account": "Aegeus agrees to help for the gods' sake and for the children she promises him. But he warns her that he will not take her from Corinth: if she reaches his halls by herself she shall be safe and he will give her up to nobody. He does not want his allies to blame him.",
+   "quote": "I will not from this land bear thee away, yet if of thyself thou reach my halls, there shalt thou bide in safety",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "claimant-asks-judges-allow": [
+  {
+   "find": "judge-is-the-threatened-party",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 271-276",
+   "account": "Creon comes to Medea and orders her into exile with both children, without delay. He says he is judge in this sentence and will not go home until she is over the border. Yet in the same scene he grants her a day and leaves.",
+   "quote": "for I am judge in this sentence,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "known-warning-not-obeyed": [
+  {
+   "find": "exact-warning-to-those-without-power",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 36-48",
+   "account": "The Nurse, alone on the stage, says that Medea now hates her children and feels no joy in seeing them. She fears some scheme: a sword in the bridal chamber, or the killing of king and bridegroom. She says that she knows her mistress well. Nobody is there to act on it; then the children come in from play.",
+   "quote": "And she hates her children now and feels no joy at seeing them; I am afeard she may contrive some untoward scheme",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "exact-warning-to-those-without-power",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 89-118",
+   "account": "The Nurse tells the Attendant to keep the children away from their mother, since she has seen her eye them savagely. From inside, Medea curses the children and their father. The Attendant takes them in. Later Medea calls them out herself, sends them to the palace, and in the end kills them in the house.",
+   "quote": "Do thou keep them as far away as may be, and bring them not near their mother in her evil hour.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "all-other-ties-spent-on-one": [
+  {
+   "find": "each-favour-closed-a-door",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 475-515",
+   "account": "Medea tells Jason how she saved him from the bulls, killed the dragon, left her father, and brought about the death of Pelias by his daughters. Then she asks where she can go: to the father she deserted, or to those daughters? She has made enemies of people she need not have wronged, to please him.",
+   "quote": "those whom I need ne’er have wronged I have made mine enemies to pleasure thee.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "test-that-can-change-nothing": [
+  {
+   "find": "questions-asked-to-show-not-to-learn",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 499-515",
+   "account": "Medea tells Jason that she will deal with him as if he were a friend. She expects no kindness, but the questions will show him baser still. Where can she turn: to the father she deserted, to the daughters of Pelias? She answers both with scorn. In his reply Jason argues about her favours and his marriage.",
+   "quote": "but yet I will do it, for my questioning will show thee yet more base.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "refusal-that-stops-nothing": [
+  {
+   "find": "those-who-object-may-leave",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1053-1056",
+   "account": "As she sends the children into the house Medea says that whoever feels he must not be present at her sacrifice must see to that himself. She will not spoil her handiwork. In the very next words she begs her own heart not to do it.",
+   "quote": "whoso feels he must not be present at my sacrifice,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "give-up-the-whole-ask-for-one": [
+  {
+   "find": "give-up-the-large-ask-then-ask-small",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 313-350",
+   "account": "Medea asks to stay in the land and Creon says no, in a run of single lines, until he threatens force. She then says she will go and does not ask for that. She asks for one day instead and reminds him that he too has children. He says his nature is not harsh and yields.",
+   "quote": "I will begone; I ask thee not this boon to grant.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "alarm-not-passed-on-to-spare-him": [
+  {
+   "find": "news-held-from-the-one-it-concerns",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 59-81",
+   "account": "The Attendant lets slip that there are newer evils, then takes it back. The Nurse promises silence, and he tells her that he overheard, while pretending not to listen, that Creon means to drive out Medea and the children; he does not know if it is true. He tells the Nurse to say nothing, as it is no time for their mistress to learn of it. Medea later hears it from Creon himself.",
+   "quote": "Hold thou thy peace, say not a word of this; ’tis no time for our mistress to learn hereof.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "what-comes-after-we-succeed": [
+  {
+   "find": "no-strike-before-the-way-out",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 375-394",
+   "account": "Medea weighs fire, the sword and poison before the chorus. If she is caught on her way into the bridal chamber she will be killed and mocked, so she picks poison. Then she supposes them dead and finds no city that would take her. She will wait a little for a refuge; if she is driven out first, she will use the sword, even if she dies for it.",
+   "quote": "Well, well, suppose them dead; what city will receive me?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "no-strike-before-the-way-out",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 764-773",
+   "account": "After Aegeus has sworn to shelter her, Medea says victory is now under way. The stranger appeared where they were most at a loss, and she will tie her cables to him at Athens. Only now does she tell the plan in full.",
+   "quote": "For where we were in most distress this stranger hath appeared, to be a haven in my counsels;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "stop-in-the-hands-of-a-party": [
+  {
+   "find": "wrongdoer-in-the-gods-place",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1314-1322",
+   "account": "Jason orders the slaves to loose the bolts so that he can see his sons and kill their mother. Medea appears in mid-air on a chariot drawn by dragons, with the bodies beside her. She asks why he shakes the doors: he may speak, but shall never lay a hand on her.",
+   "quote": "but never shalt thou lay hand on me, so swift the steeds the sun, my father’s sire, to me doth give",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "scholar": "The dragons stand only in the translator's stage direction; the verses speak of swift steeds given by the Sun.",
+   "checked": "opened"
+  },
+  {
+   "find": "wrongdoer-in-the-gods-place",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1377-1388",
+   "account": "Medea says she will bury the children herself in Hera's sacred field so that no foe can pull down their tombs. She ordains a feast and rites in Corinth to atone for the murder. She will live with Aegeus, and she foretells that Jason will die with his head crushed by a relic of the Argo.",
+   "quote": "I will ordain hereafter a solemn feast and mystic rites to atone for this impious murder.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "says-what-she-would-have-borne-in-silence": [
+  {
+   "find": "the-one-case-that-would-have-excused-it",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 488-491",
+   "account": "Medea charges Jason with taking another wife although children have been born to them. Had he been childless, she says, she could have pardoned his wish for the new marriage. Jason later agrees that the children they have are enough, and claims that he married for the family's comfort and rank.",
+   "quote": "Hadst thou been childless still, I could have pardoned thy desire for this new union.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "unknowing-ruler-gives-the-order": [
+  {
+   "find": "request-routed-to-the-one-who-yields",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 934-975",
+   "account": "Medea asks Jason to beg Creon to let the children stay. He doubts that he can persuade him, so she proposes that his wife should ask her father. He is sure of her. Medea will help by sending gifts in the children's hands; he says the palace needs none, but she insists.",
+   "quote": "At least do thou bid thy wife ask her sire this boon",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "request-routed-to-the-one-who-yields",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1144-1158",
+   "account": "In the messenger's account the bride turns away in disgust when the children come in. Jason asks her to count his friends as hers, take the gifts, and beg her father to lift the exile. As soon as she sees the ornaments she yields to him in everything. The Attendant has already told Medea, earlier in the play, that the children are freed from exile.",
+   "quote": "Soon as she saw the ornaments, no longer she held out, but yielded to her lord in all;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "hoped-for-and-got-in-one-form": [
+  {
+   "find": "closing-lines-on-the-unexpected",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1415",
+   "account": "The chorus closes the play. Zeus dispenses many fates and the gods bring much to pass beyond expectation. What men thought would be is not fulfilled, and for the unlooked-for a god finds a way; such was the issue here.",
+   "quote": "that, which we thought would be, is not fulfilled, while for the unlooked-for god finds out a way",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "scholar": "Nearly the same lines close several other plays of Euripides (from memory, not checked).",
+   "checked": "opened"
+  }
+ ],
+ "why-not-stopped-here-either": [
+  {
+   "find": "wish-back-to-first-link",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1-19",
+   "account": "The Nurse opens the play alone. She wishes the Argo had never sailed and the pine for its oars never been felled. Then Medea would not have sailed to Iolcos in love with Jason, led the daughters of Pelias to kill their father, or come to live in Corinth. From there she comes to the present: love has turned to hate, and Jason has married the king's daughter.",
+   "quote": "for then would my own mistress Medea never have sailed to the turrets of Iolcos, her soul with love for Jason smitten",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "likeness-that-says-where-it-ends": [
+  {
+   "find": "searching-for-a-precedent",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1282-1292",
+   "account": "While the children are being killed the chorus sings that it knows of only one woman of old who laid hands on her children, Ino. In the song the gods had driven her mad, and she leapt into the sea and died with her two children. The chorus asks if any deed of horror can be left after this.",
+   "quote": "Of all the wives of yore I know but one who laid her hand upon her children dear",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "rejected-on-tests-that-contradict": [
+  {
+   "find": "known-skill-counts-against-you",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 292-309",
+   "account": "Medea answers Creon that her reputation has harmed her often before. The clever are called useless by dullards and disliked by those who pretend to knowledge. Some think her clever and hate her, some too reserved, others hard to please and not so clever. She argues that he need not fear her; he trusts her less than before.",
+   "quote": "Some think me clever and hate me, others say I am too reserved, and some the very reverse;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "he-agrees-with-the-rule-and-breaks-it": [
+  {
+   "find": "knows-it-is-wrong-and-does-it",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1042-1080",
+   "account": "Medea says farewell to her plan at the sight of the children's eyes, calls that cowardice, then begs her own heart not to do it, and returns to it again. She kisses them and sends them in. She closes by saying that she understands how awful the deed is, but passion has won over her sober thoughts.",
+   "quote": "At last I understand the awful deed I am to do; but passion, that cause of direst woes to mortal man,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "quiet-until-the-helpers-stop": [
+  {
+   "find": "calm-is-the-worse-sign",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 316-323",
+   "account": "After Medea has said that she will keep still and yield, Creon answers that her words are soft but he trusts her less than ever. A quick-tempered person is easier to guard against than a silent one. He repeats the order to leave, but grants her a day soon after.",
+   "quote": "is easier to guard against when quick-tempered than when taciturn.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "known-only-by-the-cries": [
+  {
+   "find": "voice-before-the-person",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 96-213",
+   "account": "Medea cries out several times from within that she wants to die, curses the children, and calls on Themis. The Nurse reads the cries to the children and the chorus as signs of a coming storm. The chorus of Corinthian women has come because it heard the voice.",
+   "quote": "For ’tis plain she will soon redouble her fury; that cry is but the herald of the gathering storm-cloud whose lightning soon will flash",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "voice-before-the-person",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 214-229",
+   "account": "Medea then comes out and speaks to the women in an ordered speech. She says she has come so that they will not blame her, since people judge a neighbour before they know his heart. She tells them her husband has ruined her.",
+   "quote": "From the house I have come forth, Corinthian ladies,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-short-question-until-the-answer-is-plain": [
+  {
+   "find": "case-drawn-out-by-questions",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 689-718",
+   "account": "Aegeus asks why Medea looks so wasted. By short questions he learns that Jason has a new wife, that she is the king's daughter, and that Creon is banishing Medea. He says he can pardon her grief and blames Jason for allowing it. Then she kneels and asks for shelter, promising to end his childlessness.",
+   "quote": "What hath he done? tell me more clearly.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "paid-at-every-stage-and-known-only-at-the-end": [
+  {
+   "find": "cost-at-each-stage-outcome-unknown",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1090-1115",
+   "account": "The chorus holds that those without children are happier than parents. Parents wear away with thought, first how to raise them well, then how to leave them a living, and still do not know if they toil for good children or bad. The last woe it names is that Death takes children who have turned out well.",
+   "quote": "and after all this ’tis far from clear whether on good or bad children they bestow their toil.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plan-told-aloud-then-watched-step-by-step": [
+  {
+   "find": "plan-told-in-full-then-seen-carried-out",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 772-975",
+   "account": "Medea tells the chorus that she will send for Jason, speak softly, praise the marriage, ask that the children stay, and send them with a poisoned robe and crown to the bride. After that she will kill the children. The chorus begs her not to. The Nurse is told to fetch Jason. He comes, and she says and does each of these things in turn. The chorus, which knows it all, does not warn him, and sings that all hope for the children is gone once they have left.",
+   "quote": "But now will I explain to thee my plans in full; do not expect to hear a pleasant tale.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "counsel-taken-while-the-harm-runs": [
+  {
+   "find": "resolved-aloud-but-outside",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1270-1292",
+   "account": "The children cry out inside the house. The chorus asks if it should enter and says it is resolved to ward off the murder. Both sons call for help, as the sword is closing in. The chorus goes on to call the mother hard as stone and to sing of Ino. When Jason comes he finds the women standing near the house.",
+   "quote": "Shall I enter the house? For the children’s sake I am resolved to ward off the murder.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "seldom-obeys-so-cannot-turn": [
+  {
+   "find": "who-never-obeys-cannot-turn",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 119-130",
+   "account": "After hearing Medea curse her children, the Nurse calls the tempers of princes strange. She says that perhaps they change mood with difficulty because they seldom obey and mostly command. She prefers a life on equal terms and says that overreaching greatness pays with greater ruin.",
+   "quote": "and maybe because they seldom have to obey, and mostly lord it over others, change they their moods with difficulty.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "promise-with-witnesses-and-no-enforcer": [
+  {
+   "find": "oath-with-witness-but-no-enforcer",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 20-23",
+   "account": "The Nurse reports that Medea appeals to the oaths Jason swore and the pledge of his right hand, and calls heaven to witness what return she gets from him. Meanwhile she lies fasting and in tears, and does not listen to her friends.",
+   "quote": "appeals to the oaths he swore, recalls the strong pledge his right hand gave, and bids heaven be witness",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "oath-with-witness-but-no-enforcer",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 155-172",
+   "account": "The chorus tells Medea, still inside, not to be angry over her lord's new love, for Zeus will judge between them. Medea calls on Themis, by whose oaths she bound her husband, and prays to see him and his bride destroyed. The Nurse remarks that she will not spend her rage on a trifle.",
+   "quote": "Zeus will judge ’twixt thee and him herein.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "oath-with-witness-but-no-enforcer",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 439-445",
+   "account": "The chorus sings that the grace of oaths is gone and honour has left Hellas for heaven. It sets this beside Medea's own case: no father's house is open to her and another woman rules her home.",
+   "quote": "Gone is the grace that oaths once had.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "oath-with-witness-but-no-enforcer",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 492-498",
+   "account": "To Jason's face Medea says her trust in oaths is gone. She asks whether he thinks the old gods no longer rule or that new decrees now hold, since his own conscience must tell him he has not kept faith. Jason's answer defends his motives and does not deal with the oath.",
+   "quote": "I cannot even understand whether thou thinkest that the gods of old no longer rule, or that fresh decrees are now in vogue amongst mankind",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "oath-with-witness-but-no-enforcer",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1389-1392",
+   "account": "At the end Jason calls down on Medea the curse of the children's avenging spirit and of Justice. She answers that no god hears a man who broke his oaths and the law of hospitality. She leaves; within the play no god answers him.",
+   "quote": "What god or power divine hears thee, breaker of oaths and every law of hospitality?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "only-one-of-the-two-can-leave": [
+  {
+   "find": "bond-only-one-side-can-leave",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 230-251",
+   "account": "Medea tells the women of Corinth that a wife buys a husband at a high price and gets a tyrant over herself. Divorce brings her discredit and she must guess how to treat him. A vexed man goes out to his friends; a woman must look to one person. She would rather stand in battle three times than give birth once.",
+   "quote": "For divorce is discreditable to women, nor can we disown our lords.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "oath-that-covers-the-one-who-swears": [
+  {
+   "find": "oath-spelled-out-as-a-shield-for-the-swearer",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 731-758",
+   "account": "Medea says she trusts Aegeus, but Pelias' house and Creon have wealth and will ask for her. He finds this far-sighted and safer for himself too, as he will have a pretext to give her foes. She names Earth, Helios and all the gods, and has him swear never to expel her nor let any foe take her. She asks what curse he accepts for breaking it; he says that which falls on the impious.",
+   "quote": "For I shall feel secure and safe if I have some pretext to offer to thy foes,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "strikes-what-both-love": [
+  {
+   "find": "strike-what-he-loves",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 790-819",
+   "account": "Medea first counted Jason among those she would kill. Now she tells the chorus that she will kill the children, so that he never sees them alive again, and the bride, so that he gets no others. Asked if she can do it, she says it will stab her husband to the heart. The chorus says that she will be the saddest wife alive; she says it does not matter.",
+   "quote": "I will, for that will stab my husband to the heart.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "strike-what-he-loves",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1351-1370",
+   "account": "With both children dead, Jason says that she shares the grief. She agrees, but says it eases her pain that he cannot mock her. She says he was not to scorn her love and lead a life of joy.",
+   "quote": "Be well assured I am; but it relieves my pain to know thou canst not mock at me.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "reaction-that-does-not-fit-the-news": [
+  {
+   "find": "news-means-the-opposite-to-the-receiver",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1002-1020",
+   "account": "The Attendant reports happily that the children are freed from exile and that the bride took the gifts in her own hands. Medea groans three times. He asks whether he has announced something bad without knowing it. She says that the news is as it is and that she and the gods devised these schemes; he takes it for grief at parting and comforts her.",
+   "quote": "Have I unwittingly announced some evil tidings?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "news-means-the-opposite-to-the-receiver",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1121-1135",
+   "account": "One of Jason's servants runs in, tells Medea to flee and says that the princess and Creon are dead by her drugs. She calls it the fairest news and ranks him among her benefactors. He asks if she is sane. She bids him tell slowly how they died, as a painful death would double her joy.",
+   "quote": "Tidings most fair are thine! Henceforth shalt thou be ranked amongst my friends and benefactors.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "record-made-by-one-side-only": [
+  {
+   "find": "record-made-by-one-side",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 410-430",
+   "account": "The chorus sings that rivers run backwards: it is men whose counsels are treacherous now. The old songs about women's faithlessness will cease. Phoebus did not give women the gift of song, or they would have sung an answer against men, for time holds as much matter on that sex as on theirs.",
+   "quote": "else had I sung an answering strain to the race of males",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "short-extension-is-all-the-danger-needs": [
+  {
+   "find": "risk-named-then-one-day-granted",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 282-291",
+   "account": "Creon tells Medea openly that he fears she will do his child a harm past cure. He gives his grounds: her skill in sorcery, her anger, and reports of her threats. He says it is better to be hated now than to soften and repent.",
+   "quote": "For ’tis better for me to incur thy hatred now, lady, than to soften my heart and bitterly repent it hereafter.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "risk-named-then-one-day-granted",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 340-356",
+   "account": "Medea asks for a single day to plan her exile and provide for her children. Creon says that pity has often wrecked him and that he sees his error even now, yet he grants it, on pain of death if she is there at the next sunrise. He holds that she can do none of the things he fears in one day.",
+   "quote": "stay this one day only, for in it thou canst not do any of the fearful deeds I dread.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "risk-named-then-one-day-granted",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 364-375",
+   "account": "When he has gone, Medea tells the chorus that she fawned on him only to gain her end. He could have stopped her plot by banishing her, she says, but has given her this day. In it she means to kill father, daughter and husband. The father and daughter do die that day; Jason she leaves alive.",
+   "quote": "though he might have checked my plot by banishing me from the land, he hath allowed me to abide this day",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "harm-in-a-gift-reaches-the-helper": [
+  {
+   "find": "poison-in-the-gift",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 784-789",
+   "account": "Medea explains the trap to the chorus: the children will bring a fine robe and a gold chaplet to the bride. If she puts them on, she will die, and so will everyone who touches her.",
+   "quote": "miserably shall she die, and likewise everyone who touches her;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "poison-in-the-gift",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 946-989",
+   "account": "Medea tells Jason that the robe and crown came from the Sun-god, and has the children carry them. Jason objects that the palace has robes and gold enough and that his wife will value his word above wealth. Medea answers that gifts move even gods, and tells the children that the bride must take them in her own hands. The chorus sings that their beauty will tempt her to put them on.",
+   "quote": "for it is most needful that she receive the gifts in her own hand.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "poison-in-the-gift",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1156-1202",
+   "account": "The messenger reports that the bride put on robe and crown at once and smiled at her mirror. She turned pale and fell. An old attendant took it for a fit sent by a god and prayed. Then fire ran from the crown, and shaking it made it burn more, until she lay past knowing.",
+   "quote": "but the gold held firm to its fastenings, and the flame, as she shook her locks, blazed forth the more with double fury.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "poison-in-the-gift",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1203-1221",
+   "account": "Those present are afraid to touch the body, having learnt from what they saw. Creon comes in knowing nothing, falls on his daughter and kisses her. When he tries to rise the robe holds him, and he dies beside her.",
+   "quote": "And all were afraid to touch the corpse, for we were warned by what had chanced.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "no-mark-on-a-person-shows-that-he-is-true": [
+  {
+   "find": "no-mark-to-test-people",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 516-519",
+   "account": "Medea ends her speech to Jason with a question to Zeus. Why did he give men clear signs to know false gold, but put no stamp on a man's brow by which to know the villain's heart?",
+   "quote": "no brand is stamped whereby to gauge the villain’s heart?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened",
+   "simile": true
+  }
+ ],
+ "a-polished-defence-makes-the-wrong-weigh-more": [
+  {
+   "find": "skill-in-a-bad-cause-pays-most",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 576-587",
+   "account": "The chorus says Jason's speech is arranged with specious art, yet he sinned. Medea says that she differs from most people: the man who can fence with words in an unjust cause deserves the heaviest penalty, since confidence in his veil of words makes him dare the wrong.",
+   "quote": "for such an one, confident that he can cast a decent veil of words o’er his injustice, dares to practise it",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "speaks-without-office-and-says-so",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 576-578",
+   "account": "After Jason's long speech the chorus tells him that he has arranged it with art. It adds that it may be indiscreet to say so, but it thinks he did wrong in casting off his wife. Jason does not answer it, and the quarrel goes on.",
+   "quote": "albeit in saying so I betray indiscretion",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-objector-comes-back-with-your-own-arguments": [
+  {
+   "find": "false-surrender-in-his-own-words",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 774-789",
+   "account": "Medea tells the chorus beforehand what she will do. She will send for Jason, use soft words, call the marriage well thought out and ask that the children may stay. She says this is not because she wants them left there but so that she may kill the king's daughter by guile.",
+   "quote": "I will address him with soft words, say, this pleases me, and, that is well, even the marriage with the princess",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "false-surrender-in-his-own-words",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 866-931",
+   "account": "Jason comes at her bidding. She asks pardon, says that she has scolded herself, and calls him wise in making this tie for them. She has the children take his hand, as a truce has been made. Jason praises her for turning to the better course and asks why she weeps. She says her thoughts were on the children, and that woman is a weak creature given to tears.",
+   "quote": "So now I do commend thee and think thee most wise in forming",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "false-surrender-in-his-own-words",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1136-1143",
+   "account": "The messenger tells how the false peace worked in the palace. When the children came with their father, word ran from ear to ear that the old quarrel was made up. The servants kissed the children, and he himself went with them for joy to the women's rooms.",
+   "quote": "for instantly from ear to ear a rumour spread",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "broke-faith-with-others-for-your-sake": [
+  {
+   "find": "warning-ignored-while-it-served-him",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1329-1355",
+   "account": "Jason says he now sees what he missed when he brought Medea from her home: she had betrayed her father and her land and killed her brother before she boarded the Argo. He chose her over all the women of Hellas. She answers that Zeus knows what she did for him and how he treated her.",
+   "quote": "I now perceive what then I missed",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "scholar": "That he passed over the sign because it served him is a reader's inference from what Medea did for him (475-489); Jason says only that he did not see it then.",
+   "checked": "opened"
+  }
+ ],
+ "full-speeches-short-lines-and-no-judge": [
+  {
+   "find": "two-speeches-no-judge",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 465-626",
+   "account": "Medea says it will ease her to revile Jason, and goes through what she did for him from the beginning. Jason says he must turn orator, and answers on her favours, then on his marriage. The chorus says his speech is well arranged but that he sinned in casting off his wife. In the lines that follow he says he will dispute no further and offers money, which she refuses; he leaves.",
+   "quote": "Know this, I will no further dispute this point with thee.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "debtor-writes-the-account-of-the-help": [
+  {
+   "find": "debtor-rewrites-the-account",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 526-544",
+   "account": "Jason says he owes his safe voyage to Cypris alone, since Love forced Medea to save him, though he will not press the point. Then he claims she got more than she gave: she lives in Hellas, under law, and is famous for her cleverness. Medea calls this a decent veil of words over an injustice.",
+   "quote": "hast thou received more than ever thou gavest, as I will show.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "promised-silence-before-the-plan-grew": [
+  {
+   "find": "listeners-bound-to-silence-first",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 173-187",
+   "account": "The chorus wants Medea to come out so that its counsel may make her lay aside her wrath, before she harms those in the house. It sends the Nurse to fetch her. The Nurse doubts that she will persuade her mistress but goes.",
+   "quote": "listen to the words of counsel we might give, if haply she might lay aside the fierce fury of her wrath",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "listeners-bound-to-silence-first",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 252-268",
+   "account": "Medea says that she has no city, mother, brother or kinsman, and asks the women for one favour only: silence, if she finds a way to take revenge on her husband, the king and the bride. The chorus agrees at once and says that vengeance on her husband is just.",
+   "quote": "thy silence, if haply I can some way or means devise to avenge me on my husband for this cruel treatment",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "listeners-bound-to-silence-first",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 811-823",
+   "account": "Once Medea has told them she will kill the children, the chorus bids her stop, for her own good and for the laws men make. She says it cannot be otherwise and that all words until then are wasted. Later Jason comes to the house and the chorus does not warn him.",
+   "quote": "I bid thee hold thy hand, both from a wish to serve thee and because I would uphold the laws men make.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "for-your-good-and-not-told": [
+  {
+   "find": "hidden-good-turn-test",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 548-597",
+   "account": "Jason argues that he married the princess for the safety of Medea and the sons. Medea says one word will floor him: were he no villain, he would have got her consent first and not hidden the match. He answers that she would no doubt have helped, when even now she cannot hold her fury. She says his true reason was that a foreign wife had come to look discreditable. He denies it and repeats his own reason.",
+   "quote": "thou shouldst have gained my consent, then made this match, instead of hiding it from those who loved thee.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "aid-from-the-one-who-did-the-harm": [
+  {
+   "find": "help-refused-because-of-the-giver",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 610-626",
+   "account": "Jason offers Medea and the children part of his fortune and tokens to friends elsewhere. She will take nothing, as a villain's gifts bring no blessing. He calls the gods to witness that he was ready to serve her and says her lot will be the more bitter. She sends him back to his bride with a threat.",
+   "quote": "At least I call the gods to witness,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "well-reasoned-rescue-from-the-wrong-threat": [
+  {
+   "find": "rescue-from-the-wrong-danger",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1293-1316",
+   "account": "Jason comes to the house asking whether Medea is still inside. He leaves her punishment to those she wronged, and wants to save the children from the revenge of the victims' kin. The chorus tells him he does not know the whole of his misery, and then that their mother has killed them. He orders the doors opened to see the bodies and to take vengeance.",
+   "quote": "but I am come to save the children’s life, lest the victim’s kin visit their wrath on me",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "help-spent-where-all-is-well": [
+  {
+   "find": "remedy-spent-where-not-needed",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 190-203",
+   "account": "Before she goes in to fetch Medea, the Nurse says one could rightly call the men of old uncultured boors: they made songs for feasts and banquets. Nobody has found a way to allay grief by music, though grief brings slaughter and the fall of houses. The banquet, she says, already gives delight by itself.",
+   "quote": "but no man hath found a way to allay hated grief by music and the minstrel’s varied strain",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "own-step-taken-for-necessity": [
+  {
+   "find": "own-step-makes-the-next-one-forced",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1040-1069",
+   "account": "Alone with the children, Medea gives up her plan and says that she will take them away with her. Then she fears mockery and turns back, then pleads with herself to spare them. She says they must die in any case, so she who bore them will strike. She points out that the bride is dying already, in the robe that she sent with them.",
+   "quote": "Die they must in any case, and since ’tis so, why I, the mother who bore them, will give the fatal blow.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "own-step-makes-the-next-one-forced",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 1236-1250",
+   "account": "After the messenger's report Medea says she will act at once, lest delay hand the children to a more savage killer. They must die in any case, she repeats. She tells her hand to take the sword and herself to forget for one day that they are dear, and to lament after that.",
+   "quote": "without delaying long enough to hand them over to some more savage hand to butcher.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "who-will-take-you-in-after-this": [
+  {
+   "find": "held-to-its-own-good-name",
+   "work": "Medea",
+   "author": "Euripides",
+   "date": "431 BC",
+   "place": "Medea 824-855",
+   "account": "Medea has said that she will kill her children and go to Athens. The chorus sings the praise of Athens, a holy land where the Loves sit beside wisdom. Then it asks how such a city can receive a woman who has murdered her children, and begs her not to do it. Medea is not moved.",
+   "quote": "children of the blessed gods, fed on wisdom’s glorious food in a holy land ne’er pillaged by its foes",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg003/tlg0006.tlg003.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

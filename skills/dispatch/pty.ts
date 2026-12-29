@@ -58,7 +58,8 @@ const poll = async <T>(read: () => Promise<T | undefined>, ms: number): Promise<
 };
 
 /**
-`keys` sent, then the screen once `isMet` holds of it
+`keys` sent, then the screen once `isMet` holds of it: keys sent before the last are drawn can arrive as one, no key the
+program knows
 */
 const step = async (keys: string, isMet: Check): Promise<string[] | undefined> => {
   await call('send', keys);
@@ -67,10 +68,6 @@ const step = async (keys: string, isMet: Check): Promise<string[] | undefined> =
     const lines = screen.split('\n');
     return isMet(lines) ? lines : undefined;
   }, SETTLE_MS);
-};
-const cancel = async (reason: string): Promise<never> => {
-  await call('send', ESC);
-  return fail(reason);
 };
 
 /**
@@ -83,6 +80,10 @@ A row's session name: the text after the cursor column and the status glyph, up 
 */
 const name = (row: string): string => row.replace(/^.\s*\S+\s+/u, '').replace(/\s{2}.*/u, '');
 const isEditing: Check = (lines) => lines.some((line) => line.includes('enter to save'));
+const cancel = async (reason: string): Promise<never> => {
+  await step(ESC, (lines) => !isEditing(lines));
+  return fail(reason);
+};
 
 /**
 The screen once the cursor row is on `prefix`, pressing `key` while each press brings a row not `seen` before
@@ -152,10 +153,10 @@ const verbs: Record<string, (...argv: string[]) => Promise<string>> = {
   },
   rename: async (prefix, next) => {
     const was = name(cursor(await select(prefix)));
-    if (!(await step(CTRL_R, isEditing))) {
-      fail(`ctrl+r opened no edit field on ${was}`);
-    }
-    await call('send', CTRL_U);
+    const editing =
+      (await step(CTRL_R, isEditing)) ?? fail(`ctrl+r opened no edit field on ${was}`);
+    // a field that never clears still ends below, as one that does not read `next`
+    await step(CTRL_U, (lines) => name(cursor(lines)) !== name(cursor(editing)));
     if (!(await step(next, (lines) => name(cursor(lines)) === next))) {
       await cancel(`the field does not read ${next}`);
     }

@@ -1,0 +1,494 @@
+{
+ "hand-in-the-mouth": [
+  {
+   "find": "liar-named-by-accepting-the-curse",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 253-274",
+   "account": "Odysseus tells the Cyclops that Silenus sold him the lambs for wine. Silenus wishes perdition on him. Odysseus says yes, if he is lying. Silenus then swears by the sea powers and puts the penalty on his sons. The sons swear the opposite and put the penalty on their father. The Cyclops believes Silenus all the same.",
+   "quote": "If I am lying, yes.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "my-name-is-noman": [
+  {
+   "find": "nobody-blinded-me",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Lines 548-551 and 672-675",
+   "account": "On the stage as in the poem Odysseus gives his name as Noman. As a favour he will be eaten last. When the giant is blinded he shouts that Noman has done it, and the chorus answers that then he is not blind. He notices that they are mocking him and has to say it another way: it was the stranger.",
+   "take": "Check that a name put in a report cannot be read as 'none'.",
+   "quote": "Noman is blinding me. Chorus Then art thou not blind.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "scholar": "In the poem the neighbours are misled; here the chorus knows and plays on the name.",
+   "checked": "opened"
+  }
+ ],
+ "watch-this-and-write-it-down": [
+  {
+   "find": "trophy-settles-a-doubted-memory",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 5-9",
+   "account": "Silenus claims he killed Enceladus while fighting beside the Bacchic god. He asks himself whether it was all a dream, and answers no, since he showed the spoils to the god. No one else on stage confirms it.",
+   "quote": "must I confess ’twas all a dream? No, by Zeus! since I really showed his spoils to the Bacchic god.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "asked-how-far-will-you-come": [
+  {
+   "find": "volunteers-fall-off-at-the-door",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 469-486",
+   "account": "The chorus asks Odysseus if it can help hold the brand and says it could lift the load of a hundred wagons. He says it must help, for the brand is large. Once he has gone in, the first half-chorus asks who will be first and who next on the list to take hold.",
+   "quote": "Come, who will be the first and who the next to him upon the list to grip the handle of the brand,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "volunteers-fall-off-at-the-door",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 630-662",
+   "account": "Odysseus calls them in, the brand red-hot. They ask him to set the order, then one half stands too far off, the other has just gone lame, the first has a sprained ankle too, and the other has dust in its eyes; they offer a spell to move the brand by itself. He says he always knew it, takes his own friends, and asks them to cheer. They do that, and the eye is burned.",
+   "quote": "I must employ my own friends; but, though thou bring no active aid, cheer us on at any rate,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-line-each-in-turn": [
+  {
+   "find": "line-for-line-exchange",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 102-141",
+   "account": "Odysseus and Silenus trade single lines: name and country, the route, the land, the food, the price. By the end each knows what the other has and wants. Odysseus wants food, Silenus wants wine.",
+   "quote": "But tell me, how much gold wilt thou give me in exchange?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "line-for-line-exchange",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 521-540",
+   "account": "The Cyclops asks Odysseus who Bacchus is, then whether he should share the wine with his brothers. Each short reason of the one is met by a short reason of the other. The exchange ends when the Cyclops turns to Silenus, who is for staying.",
+   "quote": "Must I not give my brethren a share in this liquor?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "newcomer-asks-from-wide-to-narrow": [
+  {
+   "find": "questions-in-order-on-landing",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 113-131",
+   "account": "Odysseus asks Silenus about the land, line by line. He learns that there are no walls, that no one obeys another, that they live on milk, cheese and sheep, and that they have no wine. Asked about strangers, Silenus says every arrival has been butchered. Odysseus then asks where the Cyclops is, hears he is out hunting, and asks what to do to get away. Silenus does not know, and Odysseus asks to buy food.",
+   "quote": "Obedient unto whom? or is the power in the people’s hands?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-from-the-judges-own-stake": [
+  {
+   "find": "prayer-that-stakes-the-god",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 350-355",
+   "account": "About to follow the Cyclops into the cave, Odysseus calls on Pallas and then on Zeus as the strangers' god. If Zeus does not look at this, he says, he is wrongly held to be great. He then goes in, and two of his men are eaten.",
+   "quote": "for, if thou regard them not, in vain art thou esteemed the great god Zeus, though but a thing of naught.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "prayer-that-stakes-the-god",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 599-607",
+   "account": "Before the blinding, Odysseus asks Hephaestus to rid himself of a bad neighbour and Sleep to come with full power. If he and his crew are destroyed, he says, men must count Chance a goddess above heaven. The blinding then succeeds.",
+   "quote": "else must we reckon Chance a goddess, and Heaven’s wall inferior to hers.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "surety-that-falls-on-the-promiser": [
+  {
+   "find": "oath-staked-on-another",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 262-272",
+   "account": "Silenus swears by Poseidon and many sea powers that he did not sell the goods; if he lies, may his children come to an evil end. The satyrs tell him to keep that for himself. They say they saw the sale, and if they lie, may their father perish. The Cyclops believes Silenus all the same.",
+   "quote": "with my own eyes I saw thee sell the goods to the strangers; and if I lie, perdition catch my sire!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "you-know-the-ground-so-share-in-it": [
+  {
+   "find": "ally-won-by-his-own-longing",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 426-468",
+   "account": "Odysseus slips out and tells the satyrs he would save them and himself. He asks if they wish to flee and live with the Bacchic god again. Their father approves, he says, but is fuddled with wine. They say they long for that day. He tells them the plan and promises to carry them off in his ship. When the time comes they find excuses not to hold the brand, and only cheer (635-655).",
+   "quote": "so save thyself with my help and regain thy old friend Dionysus, so little like the Cyclops.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "standing-order-to-hold-until-the-nod": [
+  {
+   "find": "silence-ordered-until-it-is-done",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 624-629",
+   "account": "The satyrs are singing while the Cyclops sleeps inside. Odysseus comes out and tells them to close their lips and not to breathe, wink or cough until the eye has gone through the fire. They say they stand silent. Soon after, when they will not hold the brand, he asks them to cheer while his own men do the work, so the silence ends before the term he set.",
+   "quote": "close your lips; make not a sound!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "taken-while-the-keeper-was-away-for-it": [
+  {
+   "find": "guard-of-the-door-drawn-off",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 663-690",
+   "account": "The blinded Cyclops says none shall escape: he will stand in the entrance and fit his hands into it. He asks the chorus where the men are, and it says close against the rock on his right. He goes for them and cracks his skull, and the chorus says they are escaping him. Odysseus then speaks from some way off.",
+   "quote": "I will stand in the entrance of the cleft and fit my hands into it thus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "scholar": "That he leaves the entrance to chase them is a reader's inference from the lines.",
+   "checked": "opened"
+  }
+ ],
+ "worth-more-to-him-if-it-never-arrives": [
+  {
+   "find": "steward-sells-what-is-not-his",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 163-192",
+   "account": "Silenus says he cares little for any master and would give the flocks of every Cyclops for one cup. He goes in and brings out lambs and cheeses. He tells Odysseus to take them and leave at once, after giving him the drink. The Cyclops arrives before they are gone.",
+   "quote": "I will do so, with small thought of any master.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "released-and-stays-by-his-own-choice": [
+  {
+   "find": "free-man-goes-back-in",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 476-482",
+   "account": "Odysseus has slipped out while the Cyclops sings. He tells the satyrs to be silent and obey the author of the plan. He says he could escape now, but that to save only himself and desert his friends is not right. He goes back into the cave, and he and his men later get out.",
+   "quote": "And yet I might escape; I am clear of the cavern’s depths already; but no!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "led-by-a-guide-they-cannot-check": [
+  {
+   "find": "blind-man-asks-the-other-side",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 666-690",
+   "account": "The blinded Cyclops blocks the cave mouth with his hands and asks the chorus where the men are. They say on the right, against the rock; he cracks his skull on it. Then they say on the left. He sees that he is mocked. By then Odysseus answers him from some way off.",
+   "quote": "They are getting round thee on the left.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "ask-those-who-are-just-leaving": [
+  {
+   "find": "inside-known-by-who-comes-out",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 375-436",
+   "account": "Odysseus comes out of the cave in horror. The chorus asks whether his men have been eaten, and he tells it step by step: the fire, the bowl, the two men killed and cooked, the wine he then gave. He ends with a question: will the satyrs flee with him or not?",
+   "quote": "Tell me then, is it your wish, or is it not, to fly from this unsocial wretch",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "told-one-thing-and-sees-another": [
+  {
+   "find": "master-returns-and-checks",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 203-225",
+   "account": "The Cyclops asks the satyrs about the newborn lambs, the milk for cheese, his breakfast, the bowls. They answer that the meal is laid and beg him not to swallow them. Then he catches sight of the strangers and his own lambs tied up with osiers.",
+   "quote": "Is the full amount of milk for cheeses milked out in baskets of rushes?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "right-form-still-does-the-harm": [
+  {
+   "find": "word-kept-thing-broken",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 342-346",
+   "account": "The Cyclops tells Odysseus he will give the stranger's gift so as to be free of blame. The gift is fire, sea water and a cauldron to boil him in. Then he sends the men into the cave.",
+   "quote": "and thou shalt receive this stranger’s gift, that I may be free of blame,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "word-kept-thing-broken",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 548-551",
+   "account": "Odysseus gives his name as Noman and asks what boon he will receive. The Cyclops says he will eat him last, after all his comrades. Odysseus calls it a fair honour for a guest. The boon is never used, because the Cyclops is blinded first.",
+   "quote": "I will feast on thee last, after all thy comrades.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "accuser-and-accused-in-one-room": [
+  {
+   "find": "sentence-before-the-hearing",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 228-260",
+   "account": "Silenus tells the Cyclops that the strangers beat him because he would not let them plunder, and adds threats he says they made. The Cyclops at once orders cleavers sharpened and a fire lit. Only then does Odysseus ask to be heard, and says that Silenus sold the lambs for wine and was caught at it.",
+   "quote": "Hear the strangers too in turn, Cyclops.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "sentence-before-the-hearing",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 270-276",
+   "account": "The chorus says it saw Silenus sell the goods and asks that the strangers not be harmed. The Cyclops says they lie and that he trusts Silenus more than Rhadamanthus. He then asks the strangers where they come from, and in the end still sends them in to be eaten.",
+   "quote": "Ye lie; for my part I put more faith in him than Rhadamanthus, declaring him more just.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "small-real-sample-before-the-commitment": [
+  {
+   "find": "taste-before-the-sale",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 137-162",
+   "account": "Odysseus wants the food brought out, since a man should see his purchases. Silenus asks how much gold; Odysseus offers wine and a taste of it unmixed. Silenus smells it, drinks, and wants to dance. Offered money besides, he says to undo the skin and never mind the money.",
+   "quote": "A reasonable offer; for of a truth a taste invites the purchase.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "closes-on-what-the-onlookers-said": [
+  {
+   "find": "chorus-closes-the-play",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 701-708",
+   "account": "Odysseus says he will sail home. The Cyclops says he will not: he will climb the hill and crush ship and crew with a rock. The text ends there with the satyrs, who will sail with Odysseus and serve Bacchus from now on. Whether the rock hits is not told.",
+   "quote": "As for us, henceforth will we be the servants of Bacchus, sharing the voyage of this hero Odysseus.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "one-voice-tells-how-things-stand": [
+  {
+   "find": "opening-speaker-gives-the-state",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 1-36",
+   "account": "Silenus, before the cave, addresses the absent Bromius. He tells of past toils, the search for the god taken by pirates, the wind that drove them to Aetna, and their slavery to Polyphemus. He names each one's task: his sons herd, he fills troughs and rakes the cave. Then he sees his sons coming with the flocks.",
+   "quote": "Captured by one of them we are slaves in his house; Polyphemus they call him whom we serve;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "those-present-name-each-newcomer": [
+  {
+   "find": "arrival-announced-from-the-stage",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 85-95",
+   "account": "Silenus sees a Greek ship at the shore and men coming to the cave with a chieftain. He notes their empty vessels and says they need food. He does not know who they are and tells his sons to be quiet until they can ask. Odysseus then enters and speaks.",
+   "quote": "About their necks they carry empty vessels and pitchers for water; they are in want of food.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "song-while-it-happens-behind-the-door": [
+  {
+   "find": "song-covers-the-unseen-deed",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 356-376",
+   "account": "The Cyclops has gone into the cave, and Odysseus has followed. The satyrs sing of the meal to come and refuse a share in it. Then Odysseus comes out in horror and tells what was done.",
+   "quote": "for strangers’ limbs, both boiled and grilled, are ready from off the coals",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "song-covers-the-unseen-deed",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 654-663",
+   "account": "Odysseus goes in with his own men. The satyrs, who would not help hold the brand, shout to those inside to thrust, burn and twirl it. The song ends when the Cyclops bellows that his eye is burnt.",
+   "quote": "twirl the brand and drag it round",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "checks-invented-by-the-one-who-gains-from-them": [
+  {
+   "find": "server-takes-a-cut-at-each-check",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 545-568",
+   "account": "Silenus sets the bowl behind the Cyclops, he says so that no passer-by takes it. He drinks on the sly, tests how it is mixed, wants to see a crown on the Cyclops first, makes him wipe his lips, and shows him how to drink by drinking. The Cyclops calls him a cheat and makes the stranger his cup-bearer instead. That stranger is Odysseus, who means to blind him.",
+   "quote": "Oh, no! I really cannot, till I see thee with a crown on, and have another taste myself.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "plea-to-one-who-needs-nothing": [
+  {
+   "find": "plea-finds-no-hold",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 285-346",
+   "account": "Odysseus tells the Cyclops that the Greeks kept his father's temples safe, that he shares in Hellas, that custom protects shipwrecked men, that Troy has killed enough, and that unjust gain is paid for. The Cyclops answers that he does not fear Zeus, has a snug rock, milk, meat, hides and fire, and sacrifices only to his belly. He tells lawgivers to go hang and orders the men inside to be eaten.",
+   "quote": "I shudder not at Zeus’s thunder, nor know I wherein Zeus is a mightier god than I, sir stranger;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "keep-it-for-yourself-says-the-plotter": [
+  {
+   "find": "target-kept-from-his-friends",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 445-453",
+   "account": "Odysseus explains to the chorus that the Cyclops wants to go and revel with his brothers. He will keep him from it by saying he must have the drink for himself alone and be happy. The blinding is to follow once he sleeps.",
+   "quote": "I mean to keep him from this revel, saying he must not give this drink to his brethren but keep it for himself alone and lead a happy life.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "target-kept-from-his-friends",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 530-544",
+   "account": "The Cyclops asks if he must not share. Odysseus says he will have more honour if he keeps it; the Cyclops says he will be of more use if he gives it. Odysseus warns of blows and strife. The Cyclops then asks Silenus, who says they need no others to share the drink, and the Cyclops lies down to stay.",
+   "quote": "That I am; for what need have we of others to share our drink, Cyclops?",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "feeds-him-what-he-likes-until-he-sleeps": [
+  {
+   "find": "beaten-through-his-own-pleasure",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 409-426",
+   "account": "Odysseus tells the chorus that the idea came to him when the Cyclops lay full of meat. He offered a cup of wine as the glad gift of Dionysus. The Cyclops thanked him as his dearest guest. Seeing his delight, Odysseus kept on filling, knowing he would rue it.",
+   "quote": "Now when I saw his delight, I gave him another cup, knowing the wine would make him rue it,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "beaten-through-his-own-pleasure",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 445-463",
+   "account": "The chorus guesses an ambush or a push from a cliff. Odysseus says no, the plan is subtle. He will let the Cyclops drink until he sleeps, sharpen an olive branch, heat it and burn out the eye. This is told as a plan; it is done later in the cave.",
+   "quote": "Then when he falls asleep, o’ermastered by the Bacchic god,",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  },
+  {
+   "find": "beaten-through-his-own-pleasure",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 566-607",
+   "account": "The Cyclops makes Odysseus his cup-bearer. Odysseus tells him to leave none, or the god will parch him, and that much wine on a full meal will bring sleep. The Cyclops empties the cup, sees heaven and earth whirling, and drags Silenus into the cave. The brand is already smoking inside.",
+   "quote": "and if thou but swallow plenty of it after a plentiful meal, moistening thy belly till its thirst is gone, it will throw thee into slumber;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "the-warning-matched-only-on-the-name": [
+  {
+   "find": "oracle-known-only-by-the-name",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 689-700",
+   "account": "Odysseus, out of reach, gives his real name and says he has avenged his comrades. The Cyclops says an old oracle is coming true: Odysseus would blind him on the way home from Troy. He adds the other half, that Odysseus would pay for it by long tossing on the sea.",
+   "quote": "yes, it said I should have my eye put out by thee on thy way home from Troy;",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "shelter-inside-the-danger-refused": [
+  {
+   "find": "refuge-refused",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 193-202",
+   "account": "The chorus sees the Cyclops coming. Silenus tells Odysseus to hide in the rock, where he says there are plenty of ways out. Odysseus first calls it running into the net, then refuses because Troy would groan if he fled from one man. He stays. Later the Cyclops orders him and his men into the same cave, and two of the men are eaten there.",
+   "quote": "Dangerous advice of thine, to run into the net!",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ],
+ "search-party-caught-elsewhere": [
+  {
+   "find": "searchers-lost-in-the-search",
+   "work": "Cyclops",
+   "author": "Euripides",
+   "date": "about 412 BC",
+   "place": "Cyclops 10-26, 110-112",
+   "account": "Silenus tells that he sailed with his sons to look for Bacchus, whom pirates were to carry off. Near Malea an east wind drove them to Aetna, and a Cyclops made them slaves. He tells Odysseus the same when they meet. At the end the satyrs leave with Odysseus to serve Bacchus.",
+   "quote": "I was, as I pursued the pirates who carried Bromius off.",
+   "source": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0006/tlg001/tlg0006.tlg001.perseus-eng2.xml",
+   "checked": "opened"
+  }
+ ]
+}

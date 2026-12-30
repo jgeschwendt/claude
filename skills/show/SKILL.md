@@ -18,17 +18,18 @@ S=~/.claude/skills/show/show   # every verb; `show` alone prints them
 1. `$S open plan.json [--slug s]` validates the plan, each problem naming its question and field, prints the URL and opens a tab in his browser only when none is showing that plan, `--quiet` never; `update` never opens one. ⁅since 2026-12-09 · hud-rebuild ⑲: "show update never opens a tab; show open only when none is open"⁆
 2. Look at it headless: `agent-browser` under your own `AGENT_BROWSER_SESSION`, desktop and `set viewport 420 900`; zero console errors, nothing clipped, no sideways scroll. The plan renders in a frame inside `<hud-link>`, so the top document's body is empty by design: probe `document.querySelector("hud-link").view.document`, and click through the snapshot's iframe ref.
 3. Tell him one line and the link.
-4. `$S wait <slug>` in the background blocks until his next event, prints it as one JSON line and exits. Re-arm it after every event; each arrives exactly once.
+4. `$S wait <slug>` in the background blocks until his next event, prints it as one JSON line and exits. Re-arm it after every event; each arrives exactly once. A resumed or compacted session's waits died with the old process: re-arm every open plan's wait first thing, before anything else, and run it in the foreground once to drain what he picked meanwhile; a `version` error means `$S setup` before the wait ⁅since 2026-12-30 · bsd-second-leg pick went unseen across a session restart: "my pick didn't take?"⁆.
 5. Act on each event, `[kind, props]` with `at` and `n` (its place in the log) among the props:
    - `["answer", {question, picks?, notes?, message?}]`: what he sent, at least one of the three, also drawn as his line in the question's thread. `picks` is `{"<choice id>": ["<value>", …]}` in authored order; `notes` is `{"<choice id>": {"<value>": "text"}}`, his comment on a picked option. Each control sends only its part:
      - a pick-one option's ↵ (shown on hover or pick; picking opens its comment): that option and its comment;
      - a pick-many's tall ↵ (live once one is ticked): that choice's ticks and their comments;
      - Send ↵, under a question with two or more choices: every pick and the message;
-     - the message box's ↵: the words alone, as his own option; Ask: every pick and the words, as a question;
+     - the message box's ↵: the words alone, as his own option;
      - a ⋯ reply (More context, Deep compare, Show me a picture, Your call): its words alone as `message`, a request to act on.
 
      Every choice stays drawn under the thread, answered or not, on his latest picks or else the ★ leans; each Send adds a new line to the thread and arrives as a new `answer`: the newest answer on a choice wins. ⁅since 2026-12-09 · bsd-next: "form isn't showing options"⁆ ⁅since 2026-12-09 · hud-rebuild: "i dont see new options"⁆ ⁅since 2026-12-09 · local-models, twice: "i don't have choices on that form"⁆ ⁅since 2026-12-09 · hud-rebuild: "i need the options again they are gone, we need to fix this"⁆
 
+   - `["ask", {question, message}]`: his Ask, the words alone, never a pick: answer it, and nothing on the question is decided by it. ⁅since 2026-12-30 · "show form is sending inputs when i click ask"⁆
    - `["comment", {question?, text, thread}]`: a comment he left through hud.
    - `["resolve", {question}]`: his own Resolve, its threads already closed; note it and move on.
 
@@ -100,7 +101,7 @@ A plan is the tuple `[title, overview, questions]`, a question `[title, body]` u
 | `note`    | `text`                                                                       |
 | `tabs`    | `tabs` of `[label, code]` or `[label, code, lang]`                           |
 
-`options` is `{"<value>": {label, lean?: true, hint?}}` in display order. A question starts on its `lean` options (★), so an Ask sends them unless he moves a pick-one's pick to another option or unticks a pick-many's; `lang` is a shiki language id (`rust`, `sh`, `ts`…); a `machine` lights its `walk`, by default the longest simple path. `example.json` beside this file uses every kind.
+`options` is `{"<value>": {label, lean?: true, hint?}}` in display order. A question starts on its `lean` options (★), so a Send ↵ sends them unless he moves a pick-one's pick to another option or unticks a pick-many's; `lang` is a shiki language id (`rust`, `sh`, `ts`…); a `machine` lights its `walk`, by default the longest simple path. `example.json` beside this file uses every kind.
 
 **A new component** when none explains the thing well: its verax part in `contexts` and `KINDS`, its body beside them (all `catalog.tsx`), its kind in `partOf` (`part.tsx`), a use of it in `example.json`, then a daemon restart.
 

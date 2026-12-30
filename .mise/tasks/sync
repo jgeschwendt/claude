@@ -7,9 +7,8 @@
 #   created    origin/main is anything else and main equals it: a new commit on top
 #   unchanged  the paths hold nothing new; an unpublished commit is still pushed
 # One line on stdout: `<outcome>: <sha> <pushed | not pushed | nothing to commit>`. Any other shape of main against
-# origin/main (behind, diverged) stops before anything is staged: nothing here resets or rebases. When `stele check`
-# fails once the paths are staged, `stele build` stamps .stele/graph.lock and the lock rides the commit. A refused
-# push leaves the commit local, prints the owner's line on stderr and exits 1. STELE redirects the stele binary.
+# origin/main (behind, diverged) stops before anything is staged: nothing here resets or rebases. A refused
+# push leaves the commit local, prints the owner's line on stderr and exits 1.
 set -euo pipefail
 # shellcheck disable=SC2046
 unset $(git rev-parse --local-env-vars)
@@ -20,7 +19,6 @@ subject="sync: $(date +%m/%d/%y)"
 die() { echo "sync: $*" >&2; exit 1; }
 g() { git -C "$repo" "$@"; }
 parent() { g rev-parse -q --verify "$1^" || true; } # $1=commit
-stele() { if [[ -n "${STELE:-}" ]]; then (cd "$repo" && "$STELE" "$@"); else mise x -C "$repo" -- stele "$@"; fi; }
 
 (($#)) || { echo "usage: sync <path>..." >&2; exit 2; }
 paths=("$@")
@@ -47,12 +45,6 @@ fi
 present=()
 for path in "${paths[@]}"; do [[ -e "$repo/$path" || -n "$(g ls-files -- "$path")" ]] && present+=("$path"); done
 ((${#present[@]} == 0)) || g add -- "${present[@]}"
-if [[ -d "$repo/.stele" ]] && ! stele check >/dev/null 2>&1; then
-	stele build >/dev/null
-	stele check >&2 || die "stele check fails after stele build; the paths stay staged"
-	g add -- .stele/graph.lock
-	paths+=(.stele/graph.lock)
-fi
 
 if g diff --cached --quiet HEAD -- "${paths[@]}"; then
 	verb=unchanged

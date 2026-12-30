@@ -1,6 +1,8 @@
 declare module 'claude-code' {
   interface PluginState {
     subether: {
+      /** `<session> <agent> <root>` of each atlas a loop has in its context, the agent "" on the main loop */
+      atlas: string[];
       /** the gauge's effort flag: the main loop's last `turn.step` effort, "" on a model without one */
       effort: string;
       /** the gauge's last usage reading, `window` 0 until the first */

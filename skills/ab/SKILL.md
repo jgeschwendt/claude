@@ -11,7 +11,7 @@ $ARGUMENTS
 A saving is measured end to end per task — turns × the cached context each turn re-sends, success held — never per artifact. ⁅measured 2026-12-14 · bones A/B, 24 runs: a hook that cut whole-file Reads to a tree-sitter skeleton, claimed to save 44–73 % per file, cost +49.5 % total tokens per task (165,181 → 246,896 mean) at the same 12/12 success, as the model came back for the bodies the skeleton dropped (turns 2.5 → 3.9)⁆
 
 ```sh
-bun "${CLAUDE_SKILL_DIR}/ab.ts" <spec.json> <out>   # re-runs itself under run-loaded; a rerun on the same out resumes
+bun "${CLAUDE_SKILL_DIR}/ab.ts" <spec.json> <out>   # a rerun on the same out resumes
 ```
 
 ## Procedure
@@ -36,7 +36,6 @@ bun "${CLAUDE_SKILL_DIR}/ab.ts" <spec.json> <out>   # re-runs itself under run-l
     }
   ],
   "concurrency": 4,
-  "minutes": 30,
   "model": "opus",
   "name": "…",
   "repeats": 2,
@@ -54,7 +53,7 @@ bun "${CLAUDE_SKILL_DIR}/ab.ts" <spec.json> <out>   # re-runs itself under run-l
 }
 ```
 
-Unknown keys are refused. `minutes` is the `run-loaded` declaration, at most 30 (run-loaded refuses more); `timeout` bounds, in seconds, each claude and each check: one that reaches it is sent SIGTERM, itself and not what it started, and leaves its run no row, and in preflight refuses the batch. `examples/bones/` is the worked example: the spec and its three edit checks.
+Unknown keys are refused. `timeout` bounds, in seconds, each claude and each check: one that reaches it is sent SIGTERM, itself and not what it started, and leaves its run no row, and in preflight refuses the batch. `examples/bones/` is the worked example: the spec and its three edit checks.
 
 ## Output
 

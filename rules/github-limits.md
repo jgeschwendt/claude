@@ -1,3 +1,10 @@
+---
+paths:
+  - '**/.github/**'
+  - '**/hk.pkl'
+  - '**/mise.toml'
+---
+
 # Actions minutes
 
 - **Private repos spend as few GitHub Actions minutes as possible.** Their minutes are metered, macOS at ten times the rate; the account hit its limit on 2026-10-21 with bifrost's macOS job. A private repo's `ci.yaml` and release workflow run on `workflow_dispatch` only, never on push, pull_request or a tag push; release artifacts and gates run on this machine, and merges go through floodgate, the local merge queue (`jgeschwendt/floodgate`, daemon `dev.gigantic.floodgate`, page 127.0.0.1:1709): never open or merge a private repo's PR expecting the cloud to gate it. Public repos, and private repos in a paid org with its own minutes (imcs-solutions), keep their CI: push and pull_request triggers and their rulesets' required checks. ⁅since 2026-11-02 · paid-org carve-out, imcs#104: "revert for imcs this is a paid org, it has minutes to use"⁆

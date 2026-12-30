@@ -41,13 +41,12 @@
       the runner's, one command: <code>ab.ts &lt;spec.json&gt; &lt;out&gt;</code>.</p>
   </header>
   <figure class="figure fig">
-    <ol class="fig-rail" style="--stations: 6">
+    <ol class="fig-rail" style="--stations: 5">
       <li class="fig-box"><span class="fig-when">① spec</span><code>spec.json</code><span class="fig-does">arm A is today, arm B is today plus the change; tasks with their checks, and the pass rule</span><span class="fig-leaves">the question</span></li>
-      <li class="fig-box"><span class="fig-when">② load</span><code>run-loaded</code><span class="fig-does">the runner starts itself again under a declared load of at most 30 minutes</span><span class="fig-leaves">or exit 75: nothing ran</span></li>
-      <li class="fig-box fig-accent"><span class="fig-when">③ pin</span><code>out/spec.json</code><span class="fig-does">the spec is copied before any run; resuming with a different one is refused</span><span class="fig-leaves">a rule set before data</span></li>
-      <li class="fig-box"><span class="fig-when">④ preflight</span><code>probe-A, probe-B</code><span class="fig-does">the marker must show under B alone, and each edit check must fail on unedited code</span><span class="fig-leaves">or no batch</span></li>
-      <li class="fig-box"><span class="fig-when">⑤ runs</span><code>claude -p</code><span class="fig-does">tasks × arms × repeats, each in its own session and, on a repo, its own worktree</span><span class="fig-leaves">one row a run</span></li>
-      <li class="fig-box"><span class="fig-when">⑥ verdict</span><code>summary.md</code><span class="fig-does">B's means against A's, under the pinned rule</span><span class="fig-leaves">PASS, FAIL or INCOMPLETE</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">② pin</span><code>out/spec.json</code><span class="fig-does">the spec is copied before any run; resuming with a different one is refused</span><span class="fig-leaves">a rule set before data</span></li>
+      <li class="fig-box"><span class="fig-when">③ preflight</span><code>probe-A, probe-B</code><span class="fig-does">the marker must show under B alone, and each edit check must fail on unedited code</span><span class="fig-leaves">or no batch</span></li>
+      <li class="fig-box"><span class="fig-when">④ runs</span><code>claude -p</code><span class="fig-does">tasks × arms × repeats, each in its own session and, on a repo, its own worktree</span><span class="fig-leaves">one row a run</span></li>
+      <li class="fig-box"><span class="fig-when">⑤ verdict</span><code>summary.md</code><span class="fig-does">B's means against A's, under the pinned rule</span><span class="fig-leaves">PASS, FAIL or INCOMPLETE</span></li>
     </ol>
     <figcaption>One batch. The same command on the same output directory resumes it: preflight runs again, finished runs
       do not. Four runs go at once, claude and then the check each with 600 s, unless the spec sets
@@ -118,9 +117,9 @@
   <table data-table>
     <thead><tr><th>caught at</th><th>refused</th><th>because</th></tr></thead>
     <tbody>
-      <tr><td>reading the call and the spec</td><td>an unknown argument or key, a probe on A, no task, or
-        <code>minutes</code> over 30</td><td>a typo would run as a default; B's probe runs under both arms; no data would
-        read as a verdict; <code>run-loaded</code> takes no longer load</td></tr>
+      <tr><td>reading the call and the spec</td><td>an unknown argument or key, a probe on A, or no
+        task</td><td>a typo would run as a default; B's probe runs under both arms; no data would read as a
+        verdict</td></tr>
       <tr><td>before preflight</td><td><code>--safe-mode</code> on an arm, no probe on B, two tasks with one id, or a spec
         that differs from the pinned one</td><td>safe mode drops the hooks under test; an unproven change measures nothing;
         the two would share runs and rows; a rule edited after data is no rule</td></tr>

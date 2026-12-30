@@ -48,15 +48,15 @@ The stop on a main `ahead` commits past, and one behind, an origin/main at the s
 const refusal = (ahead: number, sha: string): string =>
   `1\nsync: main is ${ahead} ahead of and 1 behind origin/main (${sha}), which an amend cannot resolve; nothing staged\n`;
 
-type Options = { files?: Record<string, string>; subject?: string };
+type Options = { subject?: string };
 
 /**
-At `root`, a bare origin whose `main` holds one commit of `subject` (a.txt, b.txt and `files`) and its two clones, the
-first carrying the sync task; each clone names origin by a relative path, so a copy of `root` is a rig of its own
+At `root`, a bare origin whose `main` holds one commit of `subject` (a.txt and b.txt) and its two clones, the first
+carrying the sync task; each clone names origin by a relative path, so a copy of `root` is a rig of its own
 */
 const build = async (
   root: string,
-  { files = {}, subject = 'sync: 01/01/26' }: Options = {},
+  { subject = 'sync: 01/01/26' }: Options = {},
 ): Promise<string> => {
   const [checkout, origin, other] = [`${root}/checkout`, `${root}/origin.git`, `${root}/other`];
   await git(scratch, 'init', '-q', '--bare', '-b', 'main', origin);
@@ -67,7 +67,6 @@ const build = async (
       '.mise/tasks/sync': Bun.file(`${import.meta.dir}/sync`),
       'a.txt': 'a\n',
       'b.txt': 'b\n',
-      ...files,
     }).map(async ([path, text]) => Bun.write(`${checkout}/${path}`, text)),
   );
   await git(checkout, 'add', '-A');
@@ -98,7 +97,7 @@ const rig = async (
   const [checkout, origin, other] = [`${root}/checkout`, `${root}/origin.git`, `${root}/other`];
   const sync = async (...argv: string[]): Promise<string> => {
     const run = await Bun.$`bash ${checkout}/.mise/tasks/sync ${argv}`
-      .env({ ...environment, STELE: `${checkout}/.mise/tasks/stele` })
+      .env(environment)
       .nothrow()
       .quiet();
     return `${run.exitCode}\n${run.stdout.toString()}${run.stderr.toString()}`;
@@ -204,33 +203,4 @@ test('an unpublished commit is amended', async () => {
   await git(checkout, 'commit', '-qm', TODAY, 'a.txt');
   expect(await sync('b.txt')).toMatch(/^0\namended: \w+ pushed\n$/u);
   expect(await git(origin, 'log', '--format=%s', 'main')).toBe(`${TODAY}\nsync: 01/01/26`);
-});
-
-// With a .stele directory, a `stele check` that fails once the paths are staged gets `stele build`, and the lock
-// rides the commit; a check that passes leaves the lock alone; one that still fails after the build stops before the
-// commit. The stub stele is fresh while the lock equals a.txt, and its build copies a.txt there unless a.txt is `bad`.
-test('stamps the stele lock when the check fails', async () => {
-  const { checkout, origin, sync } = await rig({ files: { '.stele/graph.lock': 'a\n' } });
-  const stub = `${checkout}/.mise/tasks/stele`;
-  await Bun.write(
-    stub,
-    '#!/bin/sh\ncase $1 in\ncheck) cmp -s a.txt .stele/graph.lock || { echo stale; exit 1; } ;;\nbuild) grep -q bad a.txt || cp a.txt .stele/graph.lock ;;\nesac\n',
-  );
-  await Bun.$`chmod +x ${stub} && echo b2 > ${checkout}/b.txt`;
-  await sync('b.txt');
-  expect(await git(origin, 'show', '--format=', '--name-only', 'main')).toBe('b.txt');
-  await Bun.$`echo a2 > ${checkout}/a.txt`;
-  expect(await sync('a.txt')).toMatch(/^0\namended: \w+ pushed\n$/u);
-  expect(await git(origin, 'show', '--format=', '--name-only', 'main')).toBe(
-    '.stele/graph.lock\na.txt\nb.txt',
-  );
-  expect(await git(origin, 'show', 'main:.stele/graph.lock')).toBe('a2');
-  expect(await git(checkout, 'status', '--short')).toBe('');
-  await Bun.$`echo bad > ${checkout}/a.txt`;
-  const head = await git(checkout, 'rev-parse', 'HEAD');
-  expect(await sync('a.txt')).toBe(
-    '1\nstale\nsync: stele check fails after stele build; the paths stay staged\n',
-  );
-  expect(await git(checkout, 'rev-parse', 'HEAD')).toBe(head);
-  expect(await git(origin, 'rev-parse', 'main')).toBe(head);
 });

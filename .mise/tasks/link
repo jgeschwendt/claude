@@ -63,7 +63,7 @@ for src in "$repo"/{rules/*.md,skills/*/,workflows/*.js,user/*}; do
 	dest="$home/$rel"
 	if ours "$dest" && [[ "$(readlink "$dest")" == "$src" ]]; then
 		echo "ok: $rel"
-	elif ! ours "$dest" && [[ -e "$dest" || -L "$dest" ]]; then # ※ link-never-overwrites
+	elif ! ours "$dest" && [[ -e "$dest" || -L "$dest" ]]; then # never overwritten
 		echo "drift: $rel"
 		status=1
 	elif ((check)); then

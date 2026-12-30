@@ -1,7 +1,6 @@
-// End-to-end checks on the runner against a scratch HOME: fake.ts stands in for `claude` and a pass-through stub for
-// `run-loaded`, both on a scratch PATH, and each edit task works in a repository laid out bare, as grove's are. The
-// runner runs in-process through `run`, its argv and io, so coverage reaches it; ab.ts, its entry, runs as `run-loaded`
-// re-runs it.
+// End-to-end checks on the runner against a scratch HOME: fake.ts stands in for `claude` on a scratch PATH, and each edit
+// task works in a repository laid out bare, as grove's are. The runner runs in-process through `run`, its argv and io, so
+// coverage reaches it; one rerun goes through ab.ts, its entry.
 import { expect, onTestFinished, test } from 'bun:test';
 import { list, parse, string } from 'verax';
 import { rowShape, specShape } from './rows';
@@ -19,15 +18,12 @@ const CUT = 0.15;
 const LOOSER_CUT = 0.05;
 const RISE = 0.1;
 const QUALITY = { kind: 'quality', rise: RISE };
-const OVER_LOAD_LIMIT = 31;
 // a time limit in seconds, which binds the probes too, and a cap that the runs reaching it fill
 const LIMIT = 3;
 const CAP = 4;
 // every fraction to a thousandth, and what makes its percentage of the thousandths
 const THOUSAND = 1000;
 const TENTH = 10;
-// run-loaded's exit code when it runs nothing
-const NOTHING_RAN = 75;
 // the scratch repository's own worktrees: the bare root and main
 const WORKTREES = 2;
 const argvShape = list(string());
@@ -47,7 +43,7 @@ const isolated = (root: string): Record<string, string> => ({
   PATH: `${root}/bin:/usr/bin:/bin`,
 });
 /**
-a scratch HOME with the stubs on its bin/ and a bare-layout repository at repo/main, removed as its test ends
+a scratch HOME with the stub on its bin/ and a bare-layout repository at repo/main, removed as its test ends
 */
 const rig = async (): Promise<string> => {
   const made = await Bun.$`mktemp -d`.text();
@@ -57,11 +53,7 @@ const rig = async (): Promise<string> => {
     await Bun.$`rm -rf ${root}`;
   });
   await Bun.write(`${root}/bin/claude`, `#!/bin/sh\nexec "${process.execPath}" "${FAKE}" "$@"\n`);
-  await Bun.write(
-    `${root}/bin/run-loaded`,
-    '#!/bin/sh\nwhile [ "$1" != -- ]; do shift; done\nshift\nexec "$@"\n',
-  );
-  await Bun.$`chmod 755 ${root}/bin/claude ${root}/bin/run-loaded`;
+  await Bun.$`chmod 755 ${root}/bin/claude`;
   await Bun.$`git init -q --bare ${root}/repo/bare && git -C ${root}/repo/bare worktree add -q --orphan ${root}/repo/main`.env(
     isolated(root),
   );
@@ -110,7 +102,7 @@ const invoke = async (root: string, argv: readonly string[]): Promise<[number, s
   return [code, streams.stdout, streams.stderr];
 };
 /**
-the runner on `spec` with `overrides`, written as `<out>.json` in `root`, into `out`, as `run-loaded` re-runs it
+the runner on `spec` with `overrides`, written as `<out>.json` in `root`, into `out`
 */
 const ab = async (
   root: string,
@@ -120,7 +112,7 @@ const ab = async (
   const outPath = `${root}/${out}`;
   const specPath = `${outPath}.json`;
   await Bun.write(specPath, JSON.stringify(spec(overrides)));
-  return invoke(root, [specPath, outPath, '--loaded']);
+  return invoke(root, [specPath, outPath]);
 };
 const jsonLines = async (path: string): Promise<unknown[]> => {
   const text = await Bun.file(path).text();
@@ -177,9 +169,11 @@ test('a rerun on the same out runs only its probes and the missing runs, and ref
   const [first] = await ab(root);
   expect(first).toBe(0);
   const before = await calls(root);
-  // as its owner starts it, without --loaded: the runner re-runs its entry under run-loaded
-  const [again] = await invoke(root, [`${root}/out.json`, `${root}/out`]);
-  expect(again).toBe(0);
+  // as its owner starts it, through its entry
+  const again = Bun.spawnSync([process.execPath, ENTRY, `${root}/out.json`, `${root}/out`], {
+    env: isolated(root),
+  });
+  expect(again.exitCode).toBe(0);
   expect(await calls(root)).toHaveLength(before.length + PROBES);
 
   // a run without its row is missing, and the rerun fills it, from an empty scratch
@@ -200,20 +194,6 @@ test('a rerun on the same out runs only its probes and the missing runs, and ref
   const [edited, , error] = await ab(root, { rule: { cut: LOOSER_CUT, kind: 'tokens' } });
   expect(edited).toBe(1);
   expect(error).toContain('differs from the spec pinned');
-});
-
-test('a batch is declared to run-loaded, whose own exit code comes through when it runs nothing', async () => {
-  const root = await rig();
-  const stub = `#!/bin/sh\necho "$*" >"$HOME/loaded"\nexit ${NOTHING_RAN}\n`;
-  await Bun.write(`${root}/bin/run-loaded`, stub);
-  await Bun.write(`${root}/out.json`, JSON.stringify(spec()));
-  const [code] = await invoke(root, [`${root}/out.json`, `${root}/out`]);
-  expect(code).toBe(NOTHING_RAN);
-  expect(await Bun.file(`${root}/loaded`).text()).toBe(
-    '--reason ab: t --for 30 -- ' +
-      `${process.execPath} ${ENTRY} ${root}/out.json ${root}/out --loaded\n`,
-  );
-  expect(await Bun.file(`${root}/calls`).exists()).toBe(false);
 });
 
 test('a quality rule fails when B does not raise success, and B runs on its own model', async () => {
@@ -357,9 +337,6 @@ test('refuses an invalid call or spec, and a batch whose change or checks prove 
     );
   };
   // a call or a spec that is wrong as written is refused before any model call
-  await expect(ab(root, { minutes: OVER_LOAD_LIMIT }, 'over')).rejects.toThrow(
-    'run-loaded refuses more',
-  );
   await expect(ab(root, { repeat: 2 }, 'typo')).rejects.toThrow('repeat: Unknown field');
   await expect(ab(root, { tasks: [] }, 'none')).rejects.toThrow('at least one task');
   // B's probe runs under both arms, so one on A would never run

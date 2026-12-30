@@ -384,7 +384,20 @@ async function serve({ port }: { port?: number } = {}): Promise<{
       : fail('hud', String(field(reply, 'error')), CONFLICT);
   }
   /**
-  his Send or Ask on a question: recorded, or refused when the answer is wrong
+  his Ask on a question: his words alone, recorded, or refused when there are none
+  */
+  function inquire({ body, held, question, slug }: Act): Response {
+    const { message } = answerOf(question, { message: body.message });
+    if (message === '') {
+      return fail('invalid', 'write a question', BAD_REQUEST);
+    }
+    const at = now();
+    expected.add(`/${slug} ${selectorOf(question)} ${message}`);
+    record(slug, held, ['ask', { at, message, question: question.id }]);
+    return Response.json({ at });
+  }
+  /**
+  his Send on a question: recorded, or refused when the answer is wrong
   */
   function answer({ body, held, question, slug }: Act): Response {
     // `picks` and `notes` are keyed by choice id, each a list of option values: one at most unless the choice picks many
@@ -444,6 +457,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   */
   const ACTIONS = new Map<string, Action>([
     ['answer', answer],
+    ['ask', inquire],
     [
       'resolve',
       async ({ held, question: { id }, slug }): Promise<Response> => {

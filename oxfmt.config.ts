@@ -1,6 +1,6 @@
 import { defineConfig } from '@jlg/oxfmt';
 
 export default defineConfig({
-  ignorePatterns: ['**/docs/**', '.stele/**', 'AGENTS.md', 'plugins/*/.claude-plugin/types/**'],
+  ignorePatterns: ['**/docs/**', 'AGENTS.md', 'plugins/*/.claude-plugin/types/**'],
   quoteProps: 'consistent',
 });

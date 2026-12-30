@@ -1,6 +1,6 @@
 ---
 name: riff
-description: Stretch a thing of any size—a name, a sentence, a paragraph, a file, files that load together, code—to its breaking point, then fold back to the edge: the fewest tokens that still say everything, or for code, the very best of many solutions laid out as a landscape. Use on "/riff", "riff on this", "find the floor", "how short can this get", "what's the best way to write this"; the argument is the target ("/riff operation").
+description: Stretch a thing of any size—a name, a sentence, a paragraph, a file, files that load together, code—to its breaking point, past the model's first answers, then fold back to the edge: for a name, the one whose picture says it all; for text, the fewest tokens that still say everything; for code, the very best of many solutions laid out as a landscape. Use on "/riff", "riff on this", "find the floor", "how short can this get", "what's the best way to write this", "riff me some names"; the argument is the target ("/riff operation").
 argument-hint: '<target>'
 ---
 
@@ -8,7 +8,7 @@ argument-hint: '<target>'
 
 $ARGUMENTS
 
-Exploit the model: stretch the target to the breaking point to find its edge, then fold back down. Nothing is applied; his word lands it.
+Exploit the model's intelligence: its first answers are everyone's, its best lie past them. Stretch the target to the breaking point to find that edge, then fold back down to what holds. Short is what is left after the fold, never the aim. Nothing is applied; his word lands it. ⁅since 2026-12-30 · "seems to have drifted from its original design of stretching a model's intelligence"⁆
 
 ## 1. Hold the meaning
 
@@ -19,7 +19,7 @@ Exploit the model: stretch the target to the breaking point to find its edge, th
 
 The target's own size is the scale: the riff stays at it. One writer plays version after version, each from the best intact one, cut past the floor on purpose until the meaning breaks, then folded back to the last version that held.
 
-- **A name**: the versions are candidate names, each a sharper fit; the edge is the shortest one a reader recognizes as this thing and no other. Coin one when no existing word fits.
+- **A name**: the clauses are what the thing does that its neighbours do not. Spend the words for its category first (`scheduler`, `ticker`): no one of them can win. Then go field by field through whatever already does the same work (a body, a trade, a rite, a tale, a machine), each name tried against every clause, on past real words into coined ones until they stop meaning anything. The edge is the one whose picture does all the clauses; length only breaks a tie.
 - **A sentence, a paragraph, a file**: the moves are small and literal: drop a word, merge two clauses, reorder so one word does two jobs, let structure say what a word said. No analogy, relabelling or change of register.
 - **Files that load together**: each to its own floor, then one pass as one text, a rule stated twice keeping one home ⁅since 2026-12-13 · "we need to look at them all together to cut too, not just per file"⁆.
 
@@ -35,7 +35,7 @@ For code the versions are solutions, and they differ. A comparison is fair only 
 
 ## 4. Read cold
 
-The floor, or the pick, gets one cold reader on the tier below: `claude -p --safe-mode`, from a scratch directory, no tools, given a few scenarios written from the clauses. A guess or a misread is a blur: fold back until it reads clear.
+The floor, or the pick, gets one cold reader on the tier below: `claude -p --safe-mode`, from a scratch directory, no tools, given a few scenarios written from the clauses. A guess or a misread is a blur: fold back until it reads clear. For names, every survivor goes to one reader in two calls, first the names alone (what does each do?), then the clauses (which fits, what misleads?): asked at once, the answer leaks into the guess. Where it ranks another above your pick and its reason names a clause, it wins.
 
 ## 5. Show
 

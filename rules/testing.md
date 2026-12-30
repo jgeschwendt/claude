@@ -29,9 +29,10 @@ A test earns its place by failing when a behaviour someone relies on breaks. Cov
 - **Wait on events, assert counts and order, never elapsed time.** A deadline bounds a failure; it never measures success, and widening one is never the fix.
 - **One exception, the `claude` repo's gate; widen nowhere else.** The hard limit there is 30 s, and 5 s still binds on a quiet machine: a test past it passes only because the machine was busy (1-minute load above the core count), and is named and recorded. This repo first. ⁅since 2026-12-24 · busy-mac form: "higher limit under pressure"⁆
 - **No flakes.** A flake is a bug, root-caused in the task that notices it, on its own branch if the change did not cause it; a PR red on one waits for that fix, never merged or requeued past it. ⁅since 2026-12-26 · sandman-review form: "no flakes should merge, they must be fixed before merging - a flake is a bug"⁆
-- **Deliberate load runs under `run-loaded`**, and no timing is measured there.
+- **Deliberate load, a soak or a repeated suite, runs bare with its jobs capped**, and no timing is measured there. ⁅since 2026-12-30 · run-loaded dropped: "can't our machine handle this?"⁆
 
 ## Gate
 
 - **`mise run check` runs every test, instrumented, in under 60 s quiet.** Steps run at once where independent. A repo over 60 s states its measured budget beside `check` in `mise.toml`; only a run past the budget bounces, and the budget is debt worked back to 60 s, slowest step first, never by a skipped step or a longer timeout. ⁅since 2026-12-09 · testing-manifesto form: "we can lift bifrost and hyperdrive, but we need to work them back to 60s or faster"⁆
+- **The gate runs from a pre-push hook, never from memory**: an `hk.pkl` step, hk pinned in `mise.toml` and installed per clone with `hk install --mise`. Its command opens with `unset $(git rev-parse --local-env-vars)`, or git's exported `GIT_DIR` aims a test's fixtures at the host repo.
 - **Live UI iteration with the owner runs no tests per change**; they catch up when he calls the UI done, before commit.

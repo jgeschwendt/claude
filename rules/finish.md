@@ -2,7 +2,7 @@
 
 Run before any `result:` that follows a change; every item is a miss that reached the owner, the unstamped ones during the typescript cleanup (2026-10-10 → 14). A checklist, not a judgment: skip none, report any that fails.
 
-- **Reference sweep** for every name renamed, moved or deleted, by `rules/documentation.md`'s rename rule, with `rg --hidden`: plain rg skips `.changeset/`, `.stele/`, `.github/` (the `@jlg/lint` revert left three files behind).
+- **Reference sweep** for every name renamed, moved or deleted, by `rules/documentation.md`'s rename rule, with `rg --hidden`: plain rg skips `.changeset/`, `.github/` (the `@jlg/lint` revert left three files behind).
 - **Order in config.** No linter checks the alpha-sort in JSON, TOML, Pkl, YAML: read the diff for every key or list touched (`glob` above `check` in hk.pkl).
 - **Pinned runtime only.** Probe under `mise x -C <repo>`, gate with `mise run -C <repo> check`; a global bun called a real Bun 1.3 failure "non-reproducible", a global oxfmt reformatted commits. Hooks and CI call `bunx <tool>` or `mise x`, never a bare binary name.
 - **Scripts and their callers agree.** After editing package.json scripts, rg hk.pkl, the workflows and AGENTS `commands:` for the old names (`fmt:check` vanished under a live gate).

@@ -1,13 +1,11 @@
-// run(argv, io): the A/B runner behind `ab.ts <spec.json> <out>`. It parses the spec (an unknown key, a probe on A, no
-// task or more than `MAX_MINUTES` rejects) and re-runs itself under `run-loaded`. That run refuses `--safe-mode`, no probe
-// on B, two tasks with one id and a spec changed since pinning, proves every edit check fails on unedited code and B's
-// probe marker shows under B alone, then runs tasks × arms × repeats under the concurrency cap, each run on a repo in its
-// own detached worktree, and writes `runs.jsonl` and `summary.md` with the verdict. A finished run leaves
-// `raw/<run>.row.json`, so a rerun on the same out resumes. Resolves 0: a verdict; 1: refused or a run failed; else the
-// code `run-loaded` ended with (75: nothing ran).
+// run(argv, io): the A/B runner behind `ab.ts <spec.json> <out>`. It parses the spec (an unknown key, a probe on A or no
+// task rejects), refuses `--safe-mode`, no probe on B, two tasks with one id and a spec changed since pinning, proves
+// every edit check fails on unedited code and B's probe marker shows under B alone, then runs tasks × arms × repeats
+// under the concurrency cap, each run on a repo in its own detached worktree, and writes `runs.jsonl` and `summary.md`
+// with the verdict. A finished run leaves `raw/<run>.row.json`, so a rerun on the same out resumes. Resolves 0: a
+// verdict; 1: refused or a run failed.
 import { type Infer, parse } from 'verax';
 import {
-  MAX_MINUTES,
   type Row,
   SIDES,
   type Side,
@@ -23,16 +21,14 @@ import { summarize } from './summary';
 
 const DEFAULT_CAP = 4;
 const DEFAULT_TIMEOUT_S = 600;
-const ENTRY = `${import.meta.dir}/ab.ts`;
 const ERROR_TAIL = 300;
 const MS = 1000;
 const fs = process.getBuiltinModule('node:fs/promises');
 const path = process.getBuiltinModule('node:path');
 
 /**
-what `run` takes of its process: the environment its children inherit (PATH finds `claude`, `git`, `jq` and
-`run-loaded`; HOME or CLAUDE_CONFIG_DIR the transcripts), and where its own text goes; the re-run under
-`run-loaded` inherits the process's streams instead
+what `run` takes of its process: the environment its children inherit (PATH finds `claude`, `git` and `jq`; HOME or
+CLAUDE_CONFIG_DIR the transcripts), and where its own text goes
 */
 type Io = {
   env: Record<string, string | undefined>;
@@ -41,7 +37,7 @@ type Io = {
 };
 
 /**
-one invocation, `[<spec.json>, <out>, '--loaded'?]`: its exit code
+one invocation, `[<spec.json>, <out>]`: its exit code
 */
 const run = async (argv: readonly string[], io: Io): Promise<number> => {
   const { env } = io;
@@ -49,24 +45,12 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     io.stderr.write(`ab: ${text}\n`);
     return 1;
   };
-  const [specPath = '', outArgument = '', ...flags] = argv;
-  const flag = flags.join(' ');
-  if (specPath === '' || outArgument === '' || !['', '--loaded'].includes(flag)) {
+  const [specPath = '', outArgument = '', extra] = argv;
+  if (specPath === '' || outArgument === '' || extra !== undefined) {
     return refuse('usage: ab.ts <spec.json> <out>');
   }
   const specText = await Bun.file(specPath).text();
   const spec = parse(JSON.parse(specText), specShape);
-  if (flag === '') {
-    // the batch loads this Mac on purpose, so it is declared
-    const self = [process.execPath, ENTRY, specPath, outArgument, '--loaded'];
-    const minutes = String(spec.minutes ?? MAX_MINUTES);
-    const wrapped = Bun.spawnSync(
-      ['run-loaded', '--reason', `ab: ${spec.name}`, '--for', minutes, '--', ...self],
-      { env, stdio: ['inherit', 'inherit', 'inherit'] },
-    );
-    // null is a run a signal ended, which must not read as success
-    return wrapped.exitCode ?? 1;
-  }
   if (spec.arms.some(({ args }) => args.includes('--safe-mode'))) {
     return refuse('--safe-mode drops --settings hooks: both arms run without it');
   }

@@ -143,7 +143,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
 <header class="stack">
   <p class="eyebrow">the harness's Claude Code mod</p>
   <p class="lead docs-lead"><code class="code">subether</code> is built on mod events: the gauge row
-    under the prompt, the recall seed and its pane, the Bash and <code class="code">.yml</code> guards, the
+    under the prompt, the recall seed and its pane, the atlas of a repository, the Bash and <code class="code">.yml</code> guards, the
     agent brief, the hold on open errors and the notice of those an ended session leaves, the daily tool log and
     the session-end take. The shift band is planned. Its
     contract is
@@ -156,6 +156,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
     <a class="pill" href="#screen">screen</a>
     <a class="pill" href="#gauge">gauge</a>
     <a class="pill" href="#pane">pane</a>
+    <a class="pill" href="#atlas">atlas</a>
     <a class="pill" href="#guards">guards</a>
     <a class="pill" href="#hold">hold</a>
     <a class="pill" href="#notice">notice</a>
@@ -223,7 +224,7 @@ claude plugin test plugins/subether</pre>
       <li class="fig-box"><span class="fig-when">① at start</span><code>session.start</code><span class="fig-does">the gauge's first reading and 15 s poll; the pane opens; a line tells of errors left open</span></li>
       <li class="fig-box"><span class="fig-when">② first prompt</span><code>prompt.submit</code><span class="fig-does"><code>sandman recall</code> → one context block</span></li>
       <li class="fig-box"><span class="fig-when">③ each typed prompt</span><code>prompt.submit</code><span class="fig-does">a <code>prompt</code> line in the tool log</span></li>
-      <li class="fig-box fig-accent"><span class="fig-when">④ each tool call</span><code>tool.call</code><span class="fig-does">log → guard → tool</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">④ each tool call</span><code>tool.call</code><span class="fig-does">log → guard → tool → atlas, once a repository</span></li>
       <li class="fig-box"><span class="fig-when">⑤ each reading</span><code>session.measure</code><span class="fig-does">the gauge; the window → <code>window.json</code></span></li>
       <li class="fig-box"><span class="fig-when">⑥ each stop</span><code>classic.Stop</code><span class="fig-does"><code>nociceptor open</code> → held while an error is open</span></li>
       <li class="fig-box"><span class="fig-when">⑦ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason</span></li>
@@ -426,6 +427,42 @@ claude plugin test plugins/subether</pre>
   </ul>
 </section>
 
+<section class="docs-section" id="atlas" data-component="atlas">
+  <header>
+    <h2 class="h2">Atlas</h2>
+    <p class="docs-note">What each source file of a repository says it is, shown to an agent the first time it touches that repository:
+      <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/atlas.ts">plugins/subether/hooks/atlas.ts</a>.</p>
+  </header>
+<pre class="snippet">11 source files · 11 say what they are
+src/
+  …
+  serve.rs — `floodgate serve`: the queue's daemon.
+  setup.rs — `floodgate setup [--print | --remove]`: writes and loads the daemon's agent on the running binary.
+  sys.rs — The helpers every verb shares: floodgate's breakage, the environment, child processes, state files.
+  …</pre>
+  <ul class="stack claims" role="list">
+    <li><strong>when</strong> — beside the first result of a <code class="code">Bash</code>, <code class="code">Edit</code>, <code class="code">Glob</code>, <code class="code">Grep</code>, <code class="code">Read</code> or <code class="code">Write</code> that names a path in it, unseen by the person.</li>
+    <li><strong>how often</strong> — once a repository, for the main loop and for each subagent, and again after a compaction. Three repositories at most.</li>
+    <li><strong>not at the start</strong> — of 1,182 sessions 2 began inside a repository and 135 reached one later ⁅measured 2026-12-30 · four days of the tool log⁆.</li>
+    <li><strong>the words</strong> — the first sentence of the file's first comment, in Elixir of its <code class="code">@moduledoc</code>. License lines and tool directives are passed over; a silent file is listed by name.</li>
+    <li><strong>the files</strong> — git's, tracked or new, never ignored: Elixir, JavaScript, Kotlin, Python, Rust, shell, Swift and TypeScript. Tests, benches, fixtures, vendored and built files are left out.</li>
+    <li><strong>it always fits</strong> — 9,000 bytes at most: descriptions shorten together, from 220 characters down to 40, then the deepest folders fold into a count. Past 1,000 files, none.</li>
+    <li><strong>never stale</strong> — the files are read each time and nothing is kept, so it is as true as the comments are.</li>
+    <li><strong>no outline of a file</strong> — it used 3 % more tokens: an agent that knows the file searches it by word ⁅measured 2026-12-29 · 36 runs⁆.</li>
+  </ul>
+  <div class="table-wrap">
+    <table data-table>
+      <thead><tr><th>task</th><th class="table-num">runs</th><th class="table-num">tokens without</th><th class="table-num">with</th><th class="table-num">change</th><th class="table-num">cost</th></tr></thead>
+      <tbody>
+        <tr><td>find three files by what they do, in repositories of 49 and 55 sources</td><td class="table-num">18</td><td class="table-num">151,728</td><td class="table-num">94,611</td><td class="table-num">−38 %</td><td class="table-num">−9 %</td></tr>
+        <tr><td>the same, in one of 147 sources, its descriptions cut short to fit</td><td class="table-num">18</td><td class="table-num">169,429</td><td class="table-num">158,435</td><td class="table-num">−6 %</td><td class="table-num">−6 %</td></tr>
+        <tr><td>read two files the prompt names</td><td class="table-num">18</td><td class="table-num">139,103</td><td class="table-num">148,382</td><td class="table-num">+7 %</td><td class="table-num">−11 %</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="docs-note">Means per task, cached tokens counted, half the runs without it; every answer was right ⁅measured 2026-12-30 · /ab, 54 runs⁆. Changing code is not measured.</p>
+</section>
+
 <section class="docs-section" id="guards" data-component="guards">
   <header>
     <h2 class="h2">Guards</h2>
@@ -597,7 +634,7 @@ claude --resume &lt;id&gt;</pre>
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/types/index.d.ts">plugins/subether/types/index.d.ts</a>.</p>
   </header>
   <ul class="stack claims" role="list">
-    <li><strong>in use</strong> — <code class="code">effort</code> (the gauge's flag),
+    <li><strong>in use</strong> — <code class="code">atlas</code> (the atlases each loop has seen), <code class="code">effort</code> (the gauge's flag),
       <code class="code">gauge</code> (the last usage reading), <code class="code">opened</code>
       (whether a composer prompt was seen, to tell a <code class="code">--bg</code> brief apart),
       <code class="code">recalls</code> (the seed and the pulls, failures too),

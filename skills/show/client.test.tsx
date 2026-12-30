@@ -265,15 +265,19 @@ what the page POSTed, a body a call
 function bodiesOf(calls: readonly Parameters<typeof fetch>[]): unknown[] {
   return calls.map(([, init]) => readJson(parse(init?.body, string())));
 }
-function write(id: string, message: string): void {
-  find(question(id), 'textarea', HTMLTextAreaElement).value = message;
+function box(id: string): HTMLTextAreaElement {
+  return find(question(id), 'textarea', HTMLTextAreaElement);
 }
-function send(id: string, message: string, choice?: string): void {
-  if (choice !== undefined) {
-    pick(id, choice);
-  }
+function write(id: string, message: string): void {
+  Reflect.set(HTMLTextAreaElement.prototype, 'value', message, box(id));
+  box(id).dispatchEvent(new Event('input', { bubbles: true }));
+}
+/**
+write `message` in a question's box and press `name` there: Ask, unless told another button's label
+*/
+function send(id: string, message: string, name = 'Ask'): void {
   write(id, message);
-  buttonIn(question(id), 'button[value=answer]').click();
+  buttonIn(question(id), `button[aria-label="${name}"]`).click();
 }
 /**
 what a `wait` printed, as its kind and the props of the event it carries
@@ -437,7 +441,7 @@ test('an answered choice stays drawn on his picks, and each Send adds its own li
   // a reply hud refuses (its thread gone) settles the Send at once: nothing more will come of it
   refusing.isOn = true;
   await answer('why');
-  await until(() => !buttonIn(question('duo'), 'button[value=answer]').disabled);
+  await until(() => !buttonIn(question('duo'), 'button[value=ask]').disabled);
   expect(heard).toEqual([
     { id: 'thread-duo', text: 'first: Why' },
     { id: 'thread-duo', text: 'first: Zed' },
@@ -489,7 +493,7 @@ test('a second tap leaves a pick-one pick and its comment as they are, and takes
   unmount();
 });
 
-test('Enter and ↵ send the picked option with its comment, and Ask no draft of an unpicked one', async () => {
+test('Enter and ↵ send the picked option with its comment, and Ask his words alone, every draft kept', async () => {
   const posted = spyOn(globalThis, 'fetch').mockImplementation(
     Object.assign(accept, { preconnect: fetch.preconnect }),
   );
@@ -531,15 +535,25 @@ test('Enter and ↵ send the picked option with its comment, and Ask no draft of
     question: 'land',
   });
   await until(() => resets === 2);
-  type(note('land', 'land'), 'a draft');
-  send('land', 'look first', 'hold');
+  // the option sent leaves his comment on the other one
+  pick('land', 'hold');
+  expect(note('land', 'hold').value).toBe('kept back');
+  send('land', ' why hold? ');
   expect(await body(THREE)).toEqual({
-    message: 'look first',
+    message: 'why hold?',
     notes: {},
-    picks: { land: ['hold'] },
+    picks: {},
     question: 'land',
   });
+  expect(posted.mock.calls.at(-1)?.[0]).toEndWith('/ask');
   await until(() => resets === THREE);
+  expect([box('land').value, note('land', 'hold').value]).toEqual(['', 'kept back']);
+  expect(checked('land')).toEqual(['hold']);
+  // an option's own ↵ leaves the words in the box, still his to send
+  write('land', 'half a thought');
+  buttonIn(question('land'), 'button[name=only][value="land:hold"]').click();
+  await until(() => resets === THREE + 1);
+  expect(box('land').value).toBe('half a thought');
   unmount();
   posted.mockRestore();
 });
@@ -564,7 +578,7 @@ test('the ↵ of an unpicked option sends that option alone, with no comment and
   expect(inputIn(question('land'), 'input:checked').value).toBe('land');
   // the send over before the view goes, or its say lands on the next test's hud
   await Bun.sleep(SETTLE_MS);
-  await until(() => !buttonIn(question('land'), 'button[value=answer]').disabled);
+  await until(() => !buttonIn(question('land'), 'button[value=ask]').disabled);
   unmount();
   posted.mockRestore();
 });
@@ -642,7 +656,7 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   // his own words alone answer an option question with every pick taken back, and the resolved line reads them
   pick('allow', 'numeric');
   pick('allow', 'ascii');
-  send('allow', 'both, staged');
+  send('allow', 'both, staged', 'Send as your own option');
   const alone = await waited();
   expect(alone).toMatchObject({ kind: 'answer', message: 'both, staged', question: 'allow' });
   expect(alone).not.toHaveProperty('picks');
@@ -657,30 +671,35 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
 
   // hud back on the page
   document.body.append(host);
-  send('land', 'look first', 'hold');
-  expect(await waited()).toMatchObject({
-    message: 'look first',
-    picks: { land: ['hold'] },
+  // an Ask with an option picked and commented is a question, never that pick: his words alone, as an event of its own
+  pick('land', 'hold');
+  type(note('land', 'hold'), 'not yet');
+  send('land', 'still there?');
+  expect(await waitedBare()).toEqual({
+    at: expect.any(String),
+    kind: 'ask',
+    message: 'still there?',
     question: 'land',
   });
   await until(() =>
-    question('land')
-      .querySelector('.thread')
-      ?.textContent.includes('land: hold, I want to look — look first'),
+    question('land').querySelector('.thread')?.textContent.includes('still there?'),
   );
-  send('land', 'still there?');
-  expect(await waited()).toMatchObject({ message: 'still there?' });
-  await until(() => question('land').querySelectorAll(':scope .thread li').length === 2);
-  // the choice he answered stays drawn, on his pick
-  expect(checked('land')).toEqual(['hold']);
+  expect(question('land').querySelector('.thread')?.textContent).not.toContain('I want to look');
 
-  // the question he last spoke on waits below the untouched ones; the agent's reply lifts it to the top
-  expect(document.querySelector('.waiting article')?.id).toBe('question-land');
+  // the question he last spoke on waits below the untouched ones; the agent's reply lifts it to the top, and neither move takes the pick, the comment or the words he has not sent
+  await until(() => document.querySelector('.waiting + article')?.id === 'question-land');
+  write('land', 'half a thought');
+  expect(checked('land')).toEqual(['hold']);
   await run(['reply', 'lints-canon', 'land', 'on it']);
   const threads = await native.fetch(`${door}__hud/threads`);
   draw(host, parse(await threads.json(), list(fieldsOf)));
   await until(() => document.querySelector('main > article')?.id === 'question-land');
   expect(document.querySelector('.waiting')).toBeNull();
+  expect([checked('land'), note('land', 'hold').value, box('land').value]).toEqual([
+    ['hold'],
+    'not yet',
+    'half a thought',
+  ]);
 
   // a pick-many question: picks toggle on and off, and Enter in a ticked option's comment presses its one ↵, which sends them all
   pick('allow', 'docs');
@@ -698,7 +717,7 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
       ?.textContent.includes('Allowed rules: default_numeric_fallback, non_ascii_literal'),
   );
 
-  // a question with two choices: a pick-one's ↵ sends just that option and its comment, a pick-many's tall ↵ just that choice's picks, Ask every choice's picks with the message
+  // a question with two choices: a pick-one's ↵ sends just that option and its comment, a pick-many's tall ↵ just that choice's picks, Send all every choice's picks with the message
   pick('attribute', 'drop');
   type(note('attribute', 'drop'), 'why keep it');
   buttonIn(question('attribute'), 'button[name=only][value="keep:drop"]').click();
@@ -713,7 +732,7 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   // pick, and the pick-many's ↵ waits on a tick
   // (the question is drawn anew as it moves to the agent's turn, so its buttons are found each time)
   function isIdle(): boolean {
-    return !buttonIn(question('attribute'), 'button[value=answer]').disabled;
+    return !buttonIn(question('attribute'), 'button[value=ask]').disabled;
   }
   function tall(): HTMLButtonElement {
     return buttonIn(question('attribute'), '[aria-label="Send Where it applies"]');
@@ -731,9 +750,9 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
     picks: { where: ['canon', 'tests'] },
     question: 'attribute',
   });
-  // every choice answered stays drawn, so Ask sends his words with its picks again; the comment went with its own ↵
+  // every choice answered stays drawn, so Send all sends his words with its picks again; the comment went with its own ↵
   await until(isIdle);
-  send('attribute', 'all of it');
+  send('attribute', 'all of it', 'Send all');
   const all = await waited();
   expect(all).toMatchObject({
     message: 'all of it',
@@ -746,7 +765,7 @@ test('hydrates, sends, says it on hud and follows both sockets', async () => {
   send('else', ' ');
   await until(
     () =>
-      question('else').querySelector('[role=alert]')?.textContent === 'not sent: write a message',
+      question('else').querySelector('[role=alert]')?.textContent === 'not sent: write a question',
   );
   expect(refused.mock.calls.join('\n')).toContain('400 (Bad Request)');
   refused.mockRestore();

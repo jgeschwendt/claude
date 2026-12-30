@@ -94,7 +94,7 @@
   </ul>
   <h3 class="h3">Mods</h3>
   <ul class="stack" role="list">
-    <li><a class="link" href="plugins/subether/"><strong>subether</strong></a> — recall, guards, agent brief, hold on open errors, notice of those left, gauge and tool log</li>
+    <li><a class="link" href="plugins/subether/"><strong>subether</strong></a> — recall, atlas, guards, agent brief, hold on open errors, notice of those left, gauge and tool log</li>
   </ul>
 </section>
 
@@ -155,7 +155,7 @@
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/README.md">plugins/subether/README.md</a>.</p>
   </header>
   <p><code class="code">subether</code> seeds a session's first prompt with <code class="code">sandman recall</code>,
-    which also marks its start, and shows that and the agent's later pulls in a pane; guards Bash and
+    which also marks its start, and shows that and the agent's later pulls in a pane; shows an agent what each source file of a repository it touches says it is; guards Bash and
     <code class="code">*.yml</code> writes by the house rules and appends them to each new agent's brief; logs
     every tool call and typed prompt; keeps the gauge row and five-hour window clock; holds a session that has an error open in nociceptor; tells the person of those that ended sessions left open; and hands each ending
     session to <code class="code">sandman take</code>. The shift band is planned. The repo is the local marketplace <code class="code">jgeschwendt</code>
@@ -183,14 +183,12 @@
   <ul class="stack claims" role="list">
     <li><strong>hk</strong>
       (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/hk.pkl">hk.pkl</a>) —
-      pre-commit checks fmt and oxlint, check-only; pre-push runs the gate, then
-      <code class="code">stele check</code> and <code class="code">stele emit --check</code>; commit-msg holds
+      pre-commit checks fmt and oxlint, check-only; pre-push runs the gate; commit-msg holds
       <code class="code">main</code> to one <code class="code">sync: MM/DD/YY</code> commit a day.</li>
     <li><strong>CI</strong>
       (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.github/workflows/ci.yaml">ci.yaml</a>)
       — the <code class="code">check</code> job on push to main, pull requests and the merge queue: the claude CLI
-      pinned, the gate, then the stele gate; never <code class="code">stele build</code>, the lock's sole
-      writer.</li>
+      pinned, then the gate.</li>
   </ul>
 </section>
 

@@ -1,5 +1,6 @@
 {
   "atoms": [
+    { "doc": "each atlas a loop has in its context, by session, agent and repository", "file": "atlas.ts", "name": "atlas", "resetBy": "/clear · /resume · /branch · a compaction" },
     { "doc": "the gauge's effort flag: the main loop's last turn.step effort", "file": "gauge.tsx", "name": "effort", "resetBy": "/clear · /resume · /branch" },
     { "doc": "the gauge's last usage reading", "file": "gauge.tsx", "name": "gauge", "resetBy": "/clear · /resume · /branch" },
     { "doc": "planned · chunk 8: the band's last trail event; no atom yet", "file": null, "name": "last", "resetBy": "/clear · /resume · /branch" },
@@ -16,6 +17,7 @@
     { "doc": "the main loop is about to stop", "kind": "turn", "name": "classic.Stop" },
     { "doc": "a slash command runs", "kind": "prompt", "name": "command.run" },
     { "doc": "a prompt is submitted, before the model sees it", "kind": "prompt", "name": "prompt.submit" },
+    { "doc": "a loop's transcript is compacted", "kind": "lifecycle", "name": "session.compact" },
     { "doc": "the session ends, under the end budget", "kind": "lifecycle", "name": "session.end" },
     { "doc": "the engine reports a usage reading", "kind": "lifecycle", "name": "session.measure" },
     { "doc": "the session starts", "kind": "lifecycle", "name": "session.start" },
@@ -24,6 +26,18 @@
     { "doc": "a part of the interface is drawn", "kind": "render", "name": "ui.render" }
   ],
   "hooks": [
+    {
+      "catch": "pass", "chunk": 12, "does": "a loop's first result that touches a repository carries what each of its source files says it is, three repositories at most",
+      "effects": [{ "kind": "process", "target": "git ls-files" }, { "kind": "reply", "target": "result context" }, { "kind": "ui", "target": "log line" }],
+      "event": "tool.call", "file": "atlas.ts", "fn": "atlas", "id": "atlas.atlas", "matcher": { "tool": "/^(?:Bash|Edit|Glob|Grep|Read|Write)$/u" },
+      "reads": ["atlas"], "status": "live", "writes": ["atlas"]
+    },
+    {
+      "catch": "pass", "chunk": 12, "does": "a compacted loop's atlases may be shown again",
+      "effects": [],
+      "event": "session.compact", "file": "atlas.ts", "fn": "forget", "id": "atlas.forget", "matcher": null,
+      "reads": ["atlas"], "status": "live", "writes": ["atlas"]
+    },
     {
       "catch": "pass", "chunk": 10, "does": "append the house rules to the prompt of a new agent that is not a fork",
       "effects": [{ "kind": "reply", "target": "spawn prompt" }],
@@ -67,7 +81,7 @@
     {
       "catch": "pass", "chunk": 5, "does": "sandman take on every reason under the end bound",
       "effects": [{ "kind": "process", "target": "sandman take" }, { "kind": "ui", "target": "log line" }],
-      "event": "session.end", "file": "take.ts", "fn": "take", "id": "take.take", "matcher": null,
+      "event": "session.end", "file": "context.ts", "fn": "take", "id": "context.take", "matcher": null,
       "reads": [], "status": "live", "writes": []
     },
     {

@@ -6,7 +6,7 @@ content cannot be rewritten (claude-code.d.ts 2.1.331, AgentSpawnInput `resume`)
 import type { Hook } from 'claude-code';
 
 /**
-the rules a subagent broke most in the tool log (2026-11-24, 2026-11-28, 2026-12-04, 2026-12-10, 2026-12-22, 2026-12-26 and 2026-12-29 evals), each from ~/.claude/CLAUDE.md
+the rules a subagent broke most in the tool log (2026-11-24, 2026-11-28, 2026-12-04, 2026-12-10, 2026-12-22, 2026-12-26, 2026-12-29 and 2026-12-30 evals), most from ~/.claude/CLAUDE.md
 */
 const RULES = `House rules:
 - Edit files with Edit/Write, never a \`python3 - <<EOF\`, \`sed -i\` or \`perl -i\` read-replace-write; Read a file before its first Edit.
@@ -18,6 +18,7 @@ const RULES = `House rules:
 - Search with \`rg\`, never \`grep\`; read JSON with \`jq\`, never \`python3 -c 'import json…'\`.
 - Force-push only with \`--force-with-lease=<ref>:<literal sha>\`; the guard denies a \`$VAR\` lease.
 - A repo's state is \`mise run git-where <repo>\`, never \`git status\` then \`git log\`.
+- Page a long file with Read and its \`offset\`/\`limit\`, never \`head -c\`/\`tail -c\`: Bash returns at most 30,000 characters a call, Read several times that.
 - A PDF's text is \`mise run fetch-pdf <url|file> [-o <file>]\`, never \`curl\` + \`pdftotext\`.
 - Write an \`rm\` target as a literal absolute path or \`"\${VAR:?}"/<path>\`, never a bare \`$VAR/…\` and never inside \`sh -c\`: the safety check blocks the whole command. A removal it has blocked stays undone: say so in your report.
 - Return your report as your final message; write no report file unless the brief names one.`;

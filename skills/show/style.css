@@ -282,7 +282,7 @@ textarea {
   margin-right: 112px;
   width: 32px;
 }
-.compose > button[value='answer'] {
+.compose > button[value='ask'] {
   margin-right: 48px;
 }
 .compose > .more {
@@ -452,8 +452,7 @@ button:disabled {
   width: 12px;
 }
 .resolved > h2,
-.waiting > h2,
-.working > h2 {
+.turn {
   color: var(--dim);
   margin: 28px 0 10px;
 }

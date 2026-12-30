@@ -8,7 +8,7 @@
     {
       "name": "subether",
       "source": "./plugins/subether",
-      "description": "The harness's first-prompt recall seed, recall pane, house-rule guards, agent brief, hold on open errors, notice of those an ended session leaves, tool log, gauge and window clock."
+      "description": "The harness's first-prompt recall seed, recall pane, atlas of each repository touched, house-rule guards, agent brief, hold on open errors, notice of those an ended session leaves, tool log, gauge and window clock."
     }
   ]
 }

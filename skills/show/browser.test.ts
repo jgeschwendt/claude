@@ -116,7 +116,7 @@ test.skipIf(isSkipped)(
       expect(count(`#question-untouched input[value=${value}]:checked`)).toBe('1');
     }
     expect(count('#question-untouched .pick:has(:checked)')).toBe('1');
-    browse('click', '#question-untouched button[value=answer]');
+    browse('click', '#question-untouched button[value=ask]');
     await until(() =>
       browse('get', 'text', '#question-untouched [role=alert]').includes('records nothing'),
     );
@@ -155,23 +155,31 @@ test.skipIf(isSkipped)(
     );
     enter();
     browse('click', '#question-land input[value=hold]');
-    browse('fill', '#question-land textarea', 'look first');
-    browse('click', '#question-land button[value=answer]');
+    // an Ask beside a picked option is his words alone
+    browse('fill', '#question-land textarea', 'what lands?');
+    browse('click', '#question-land button[value=ask]');
+    const asked = await said('wait', 'lints-canon');
+    expect(JSON.parse(asked)).toMatchObject(['ask', { message: 'what lands?', question: 'land' }]);
+    expect(asked).not.toContain('picks');
+    await until(() => browse('get', 'text', '#question-land .thread').includes('what lands?'));
+    browse('click', '#question-land button[value="land:hold"]');
     expect(JSON.parse(await said('wait', 'lints-canon'))).toMatchObject([
       'answer',
-      { message: 'look first', picks: { land: ['hold'] }, question: 'land' },
+      { picks: { land: ['hold'] }, question: 'land' },
     ]);
     await until(() =>
-      browse('get', 'text', '#question-land .thread').includes(
-        'land: hold, I want to look — look first',
-      ),
+      browse('get', 'text', '#question-land .thread').includes('land: hold, I want to look'),
     );
+    // the agent's reply moves the question back to his turn, the words he is typing with it
+    browse('fill', '#question-land textarea', 'half a thought');
     await said('reply', 'lints-canon', 'land', 'holding until you have looked');
     await until(() =>
       browse('get', 'text', '#question-land .thread').includes('holding until you have looked'),
     );
     // the choice he answered stays drawn on his pick; on another question ⋯ opens the one-click replies, and one click sends its words
     expect(count('#question-land input[value="hold"]:checked')).toBe('1');
+    expect(count('main > .turn')).toBe('0');
+    expect(browse('get', 'value', '#question-land textarea')).toBe('half a thought');
     browse('click', '#question-else .more');
     expect(count('#replies-else:popover-open')).toBe('1');
     browse('click', '#replies-else button[value="Your call"]');

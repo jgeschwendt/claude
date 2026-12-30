@@ -11,6 +11,7 @@ paths:
 - **A README is `# <name>` and one sentence.** No link, license, commands or install: operations live in AGENTS.md, the design on the page. An npm landing keeps its full README; HexDocs reads the module docs, so a Hex package's README is the cover too. ⁅since 2026-12-09 · docs-collapse form: pty README cut to the cover, "go ahead with all of them"⁆
 - **Thousands take a comma**: `10,000`, never `10 000` or `10000`, in prose, tooltips, plans and CLI output alike ⁅since 2026-12-20 · nociceptor page: "10 000 is missing the , - 10,000"⁆.
 - **Present tense only.** Docs describe what exists; migrations, predecessors and retired designs live in git. Repoint or delete a dead reference, never leave a note saying where it went.
+- **A source file's first comment says what it is**, in one sentence: subether's atlas shows an agent those sentences the first time it touches the repo. Nothing generated or hand-kept lists the tree, and no repo carries stele; what must stay true is a test, else a line under AGENTS.md's `## Invariants`. ⁅since 2026-12-30 · "remove stele at this point yank it everywhere"⁆
 - **Machine-neutral.** Docs carry no host-local facts (absolute paths, local ports, launchd wiring, one machine's setup); a tracked `~/.claude` file points at the owning repo, whose AGENTS.md carries the wiring.
 
 ## Pages

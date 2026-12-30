@@ -46,7 +46,7 @@
     <ol class="fig-rail" style="--stations: 6">
       <li class="fig-box"><span class="fig-when">① open</span><code>show open</code><span class="fig-does">the daemon checks the plan, saves it and draws it; a browser tab opens only when none is showing it</span><span class="fig-leaves">the plan's url</span></li>
       <li class="fig-box"><span class="fig-when">② the page</span><code>/&lt;slug&gt;</code><span class="fig-does">the owner picks, writes, asks, comments through hud or resolves, on any question at any time</span><span class="fig-leaves">one post, or one hud comment</span></li>
-      <li class="fig-box"><span class="fig-when">③ the record</span><code>answers.jsonl</code><span class="fig-does">the daemon checks the picks against the plan and appends one event</span><span class="fig-leaves">answer | comment | resolve</span></li>
+      <li class="fig-box"><span class="fig-when">③ the record</span><code>answers.jsonl</code><span class="fig-does">the daemon checks the picks against the plan and appends one event</span><span class="fig-leaves">answer | ask | comment | resolve</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">④ the wait</span><code>show wait</code><span class="fig-does">blocks in the background until there is an event past its cursor, marks the thread read, prints the event and exits, which wakes the agent</span><span class="fig-leaves">one JSON line</span></li>
       <li class="fig-box"><span class="fig-when">⑤ the answer</span><code>reply · status · update</code><span class="fig-does">the agent acts, then answers on the question; the open page changes with no reload</span><span class="fig-leaves">the question's next turn</span></li>
       <li class="fig-box"><span class="fig-when">⑥ settled</span><code>resolve · close</code><span class="fig-does">a settled question folds away; a finished plan leaves the index and is moved aside</span><span class="fig-leaves">.closed/&lt;slug&gt;-&lt;ms&gt;</span></li>
@@ -56,7 +56,8 @@
   </figure>
   <ul class="stack claims" role="list">
     <li><strong>a question is a thread, not a ballot</strong> — a message is a full answer without a pick, every choice
-      stays on the page after it is answered, and the newest answer on a choice wins.</li>
+      stays on the page after it is answered, and the newest answer on a choice wins. Ask sends the words alone, never a
+      pick, and what is picked or typed but not sent stays as the question changes turn.</li>
     <li><strong>one event, one exit</strong> — a background command wakes an agent by ending, so <code>wait</code> ends
       on each event. Its cursor moves only once the event is in hand: a wait cut off by a restart asks again from the
       same place.</li>

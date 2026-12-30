@@ -1,15 +1,15 @@
 // subether: the first prompt's recall seed (the session's start mark too) and the recall pane, guards and the tool log,
 // the agent brief, the hold on open errors and the notice of those left, the gauge and window clock and the session-end
-// take; the shift band is to come.
+// take, and the atlas of each repository a loop touches; the shift band is to come.
 import type { Register } from 'claude-code';
+import { atlas, forget } from './atlas';
 import { brief } from './brief';
-import { context, pull } from './context';
+import { context, pull, take } from './context';
 import { hint, measure, start, step } from './gauge';
 import { bash, bashFailed, yml, ymlFailed } from './guard';
 import { hold, leave } from './hold';
 import { notice } from './notice';
 import { command, opening, pane } from './pane';
-import { take } from './take';
 import { log, prompt } from './toollog';
 
 export const register: Register = (on) => {
@@ -34,6 +34,8 @@ export const register: Register = (on) => {
   on('prompt.submit', { origin: { kind: 'composer' } }, prompt).catch(async ($, e, next) =>
     next(e),
   );
+  // a compacted loop has lost its atlases, so each may be shown again
+  on('session.compact', forget).catch(async ($, e, next) => next(e));
   // `sandman take` on every reason, under the end bound
   on('session.end', take).catch(async ($, e, next) => next(e));
   // the gauge reading; the five-hour window → window.json
@@ -58,6 +60,10 @@ export const register: Register = (on) => {
   // each recall the agent pulls → the pane, the result passed on as it came; a pattern, since a tool name the mod's types have not met yet fails the matcher's type
   on('tool.call', { tool: /^(?:Bash|mcp__sandman__recall)$/u }, pull).catch(async ($, e, next) =>
     next(e),
+  );
+  // a loop's first result that touches a repository → its atlas beside it; inside the guards, so never on a denied call
+  on('tool.call', { tool: /^(?:Bash|Edit|Glob|Grep|Read|Write)$/u }, atlas).catch(
+    async ($, e, next) => next(e),
   );
   // the gauge's effort flag
   on('turn.step', step);

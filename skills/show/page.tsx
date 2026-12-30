@@ -51,6 +51,7 @@ an event of his, as `show wait` prints it and answers.jsonl stores it: its kind,
 */
 type Entry =
   | ['answer', Answer]
+  | ['ask', { at: string; message: string; question: string }]
   | ['comment', { at: string; question?: string; text: string; thread: string }]
   | ['resolve', { at: string; question: string }];
 type Status = {
@@ -252,15 +253,22 @@ function Time({ at }: Readonly<{ at: string }>): ReactNode {
 }
 
 /**
-a button that sends: Ask sends the whole question, picks, option comments and message; with `only` (a choice id) the
-tall ↵ beside a pick-many choice's options sends just that choice's picks and comments
+a button that sends: Send all the whole question, picks, option comments and message; Ask (`verb`) the message alone, as
+a question; with `only` (a choice id) the tall ↵ beside a pick-many choice's options just that choice's picks and comments
 */
 function Send({
   glyph,
   label,
   off = false,
   only,
-}: Readonly<{ glyph?: ReactNode; label: string; off?: boolean; only?: string }>): ReactNode {
+  verb = 'answer',
+}: Readonly<{
+  glyph?: ReactNode;
+  label: string;
+  off?: boolean;
+  only?: string;
+  verb?: 'answer' | 'ask';
+}>): ReactNode {
   const { pending } = useFormStatus();
   return (
     <button
@@ -268,7 +276,7 @@ function Send({
       disabled={pending || off}
       name={only === undefined ? 'verb' : 'only'}
       type="submit"
-      value={only ?? 'answer'}
+      value={only ?? verb}
     >
       {pending ? '…' : (glyph ?? label)}
     </button>
@@ -372,17 +380,19 @@ function fieldOf(data: FormData, name: string): string {
 
 /**
 what a submit of the question's form says: a pick-one option's own ↵ sends `<choice id>:<value>`, a pick-many choice's tall ↵
-its choice id, just that much; Ask sends every choice
+its choice id, just that much; Send all sends every choice, Ask none
 */
 function saidOf(question: Asked, data: FormData): Said {
   const quick = fieldOf(data, 'quick');
-  // a one-click reply targets no choice, so it carries its words alone
-  const only = quick === '' ? fieldOf(data, 'only') : 'quick';
+  // a one-click reply and an Ask target no choice, so each carries its words alone
+  const isWords = quick !== '' || fieldOf(data, 'verb') === 'ask';
+  const only = isWords ? 'message' : fieldOf(data, 'only');
   const [target = ''] = only.split(':', 1);
   const value = only.slice(target.length + 1);
   const sent = choicesOf(question).filter((one) => target === '' || one.id === target);
   return {
-    message: quick || fieldOf(data, 'message').trim(),
+    // a choice's own ↵ leaves what he is typing in the box
+    message: ['', 'message'].includes(only) ? quick || fieldOf(data, 'message').trim() : '',
     // each option's own comment, only the ones he wrote
     notes: byChoice(sent, (one) =>
       Object.fromEntries(
@@ -532,7 +542,9 @@ function QuestionView({
   const answers = events.flatMap((entry) =>
     entry[0] === 'answer' && entry[1].question === question.id ? [entry[1]] : [],
   );
-  const answer = answers.at(-1);
+  const sent = events.findLast(
+    ([kind, own]) => ['answer', 'ask'].includes(kind) && own.question === question.id,
+  )?.[1];
   const [chosen, setChosen] = useState(
     () =>
       preset?.chosen ?? {
@@ -542,6 +554,8 @@ function QuestionView({
   );
   // each pick-one option's comment, by `<choice id>:<value>`, so it outlives its pick
   const [notes, setNotes] = useState(preset?.notes ?? {});
+  // held here, since React resets a form after every send, a refused one and another control's included
+  const [draft, setDraft] = useState('');
   const [problem, action] = useActionState(async (_previous: string, data: FormData) => {
     const said = saidOf(question, data);
     // the button pressed names the verb; a ↵, which names what it sends instead, is an answer
@@ -550,10 +564,18 @@ function QuestionView({
     if (why !== '') {
       return why;
     }
-    // sent, the comments go as the message does
-    setNotes({});
+    // what was sent goes, and only that: the rest stays his draft
+    setNotes((held) =>
+      Object.fromEntries(
+        Object.entries(held).filter(([key]) => {
+          const [choice = '', value = ''] = key.split(':', 2);
+          return said.notes[choice]?.[value] === undefined;
+        }),
+      ),
+    );
+    setDraft((held) => (held.trim() === said.message ? '' : held));
     // a resolve says nothing on hud: it closes the question's threads instead
-    if (verb === 'answer') {
+    if (verb !== 'resolve') {
       await say(question, thread, spoken(question, said));
     }
     return '';
@@ -599,16 +621,20 @@ function QuestionView({
             />
           </div>
         ))}
-        {/* ↵ sends the words as his own option, Ask as a question with the picks */}
+        {/* ↵ sends the words as his own option, Ask as a question; neither carries a pick */}
         <div className="compose">
           <textarea
             aria-label={`Message about ${question.title}`}
             name="message"
+            onInput={(event) => {
+              setDraft(event.currentTarget.value);
+            }}
             placeholder="Your own option, or a question"
             rows={2}
+            value={draft}
           />
           <Send glyph="↵" label="Send as your own option" only="message" />
-          <Send label="Ask" />
+          <Send label="Ask" verb="ask" />
           {/* ⋯ opens the one-click replies: each sends its words alone, no picks */}
           <button
             aria-label="More replies"
@@ -638,10 +664,10 @@ function QuestionView({
           >
             {'✓'}
           </button>
-          {answer ? (
+          {sent ? (
             <span>
               {'sent '}
-              <Time at={answer.at} />
+              <Time at={sent.at} />
               {' · send again any time'}
             </span>
           ) : undefined}
@@ -663,6 +689,20 @@ function QuestionView({
       </form>
     </article>
   );
+}
+
+/**
+the questions of one of the agent's turns under their heading, nothing when there are none
+*/
+function headed(name: string, heading: string, views: ReactElement[]): ReactElement[] {
+  return views.length === 0
+    ? []
+    : [
+        <h2 className={`turn ${name}`} key={`# ${name}`}>
+          {`${heading} · ${views.length}`}
+        </h2>,
+        ...views,
+      ];
 }
 
 function App({ initial }: Readonly<{ initial: State }>): ReactNode {
@@ -717,9 +757,9 @@ function App({ initial }: Readonly<{ initial: State }>): ReactNode {
   }
   const {
     resolved = [],
-    waiting,
-    working,
-    yours,
+    waiting = [],
+    working = [],
+    yours = [],
   } = Object.groupBy(questions, (question) => turnOf(question, status, thread(question)));
   return (
     <main>
@@ -759,21 +799,23 @@ function App({ initial }: Readonly<{ initial: State }>): ReactNode {
           ))}
         </ul>
       </section>
-      {/* his turn first, a fresh reply on top; then the questions that are the agent's, either way */}
-      {yours?.toSorted((one, two) => replied(two) - replied(one)).map((question) => view(question))}
-      {(
-        [
-          ['working', 'Agent working', working],
-          ['waiting', 'Waiting on the agent', waiting],
-        ] as const
-      ).map(([name, heading, group]) =>
-        group === undefined ? undefined : (
-          <section className={name} key={name}>
-            <h2>{`${heading} · ${group.length}`}</h2>
-            {group.map((question) => view(question))}
-          </section>
+      {/* his turn first, a fresh reply on top; then the questions that are the agent's, either way: one list, so a
+          question that changes turn moves with what he has picked and typed on it, never drawn anew */}
+      {[
+        ...yours
+          .toSorted((one, two) => replied(two) - replied(one))
+          .map((question) => view(question)),
+        ...headed(
+          'working',
+          'Agent working',
+          working.map((question) => view(question)),
         ),
-      )}
+        ...headed(
+          'waiting',
+          'Waiting on the agent',
+          waiting.map((question) => view(question)),
+        ),
+      ]}
       {resolved.length > 0 ? (
         <section className="resolved">
           <h2>{`Resolved · ${resolved.length}`}</h2>

@@ -18,7 +18,6 @@ import {
 } from 'verax';
 import { loose } from '#loose';
 
-const MAX_MINUTES = 30;
 const SIDES = ['A', 'B'] as const;
 const TURN_PLACES = 2;
 const COST_PLACES = 3;
@@ -27,11 +26,6 @@ type Side = (typeof SIDES)[number];
 const words = list(string());
 const atLeastOne = refine(int(), 'at least 1', (value) => value >= 1);
 const fraction = refine(float(), 'a fraction in [0, 1]', (value) => value >= 0 && value <= 1);
-const loadMinutes = refine(
-  int(),
-  `1 to ${MAX_MINUTES}: run-loaded refuses more`,
-  (value) => value >= 1 && value <= MAX_MINUTES,
-);
 const jqCheck = object('jq', { jq: string() });
 const runCheck = object('run', { run: words });
 const probeShape = object('probe', { marker: string(), prompt: string(), tools: words });
@@ -55,7 +49,6 @@ const specShape = object('spec', {
   // [A, B]: today, and today plus the change
   arms: tuple([armA, armB]),
   concurrency: optional(atLeastOne),
-  minutes: optional(loadMinutes),
   model: optional(string()),
   name: string(),
   repeats: atLeastOne,
@@ -213,7 +206,6 @@ export {
   type Spec,
   type Task,
   COLUMNS,
-  MAX_MINUTES,
   SIDES,
   claudeCommand,
   fill,

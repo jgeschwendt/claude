@@ -12,6 +12,7 @@ const answer = loose('answer', {
   picks: optional(record(lines)),
   question: string(),
 });
+const ask = loose('ask', { at: string(), message: string(), question: string() });
 const comment = loose('comment', {
   at: string(),
   question: words,
@@ -20,10 +21,11 @@ const comment = loose('comment', {
 });
 const resolve = loose('resolve', { at: string(), question: string() });
 /**
-an event of his: an answer is his picks, option comments and message; the kind comes first
+an event of his: an answer is his picks, option comments and message, an ask his words alone; the kind comes first
 */
 const entryShape = union('entry', [
   tuple([literal('answer'), answer]),
+  tuple([literal('ask'), ask]),
   tuple([literal('comment'), comment]),
   tuple([literal('resolve'), resolve]),
 ]);

@@ -1,11 +1,11 @@
 /**
-The recall's two entries (contract: the sandman repo's AGENTS.md `### sandman recall`). The seed: a session's first
+What a session takes from sandman and gives back: the recall's two entries (contract: the sandman repo's AGENTS.md `### sandman recall`) and, at its end, the take. The seed: a session's first
 prompt, and the first under a new id (after `/clear`), runs `sandman recall`, which writes the session's start mark
 and prints the instructions, the due work, the always-set and the prompt's ranked lines, attached as one context block under
 perpetual's 10,000 cap. The pull: each recall the agent runs, by Bash or MCP, kept beside it for the pane
 */
 import { type EngineInterface, type Hook, type MatchedHook, atom, read, update } from 'claude-code';
-import { mark } from './sandman';
+import { mark, run } from './sandman';
 
 const recalls = atom({ key: 'recalls', plugin: 'subether' } as const, []);
 
@@ -30,6 +30,11 @@ const CAP = 10_000;
 a Bash command that pulls
 */
 const PULL = /\bsandman(?:-next)? recall\b/u;
+/**
+the session end's one short wall-clock bound, `$` waits and core included (claude-code.d.ts 2.1.318, SessionEndInput,
+lines 11919–11926)
+*/
+const TAKE = 1500;
 /**
 the seed bounds itself at 4 s; 5 s covers its start
 */
@@ -125,4 +130,20 @@ const pull: MatchedHook<'tool.call', { tool: RegExp }> = async ($, e, next) => {
   return result;
 };
 
-export { context, pull };
+/**
+The session-end take: `sandman take` on every reason, since the binary decides (no start mark, `resume`, a session
+a background job still names) and records the end in sandman's ledger; contract: the sandman repo's AGENTS.md
+`### sandman take`. Awaited, since the session is ending, then the engine's end step with `e` as it came; a failure is
+`run`'s log line
+*/
+const take: Hook<'session.end'> = async ($, e, next) => {
+  const stdin = JSON.stringify({
+    cwd: await $.session.cwd(),
+    reason: e.reason,
+    session: e.sessionId,
+  });
+  await run($, ['sandman', 'take'], { stdin, timeoutMs: TAKE });
+  return next(e);
+};
+
+export { context, pull, take };

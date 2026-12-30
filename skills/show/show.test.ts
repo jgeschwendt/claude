@@ -709,8 +709,8 @@ test('the catalog shows every kind beside its source and every state of a questi
   expect(KINDS.filter((kind) => bare.includes(`<h2>${kind}`))).toEqual([]);
   expect(bare).toContain('<section class="overview"></section><section class="tasks">');
   expect<string[] | null>(bare.match(cards)).toEqual(states);
-  expect(page).toContain('<section class="working"><h2>Agent working · 1</h2>');
-  expect(page).toContain('<section class="waiting"><h2>Waiting on the agent · 1</h2>');
+  expect(page).toContain('<h2 class="turn working">Agent working · 1</h2>');
+  expect(page).toContain('<h2 class="turn waiting">Waiting on the agent · 1</h2>');
   expect(page).toContain('<summary>✓ Resolved<!-- --> · land as it is</summary>');
   // an answered choice is a plain line of the thread, and stays drawn under it on his pick
   expect(page).toContain('</small>land: land as it is</li><li class="agent">');
@@ -771,7 +771,7 @@ test('a hud comment on the catalog is waited for, replied to and resolved as on 
   // his comment rides the page's state beside the states it draws, which stay as authored
   const page = await textOf(fetch(`${url}ui`));
   expect(page).toContain('"text":"tighter cards"');
-  expect(page).toContain('<section class="waiting"><h2>Waiting on the agent · 1</h2>');
+  expect(page).toContain('<h2 class="turn waiting">Waiting on the agent · 1</h2>');
   // a comment pinned on a card names its question, and the card's own thread still shows
   await pin(url, '#question-waiting', 'this one');
   expect(await parsed('wait', 'ui')).toMatchObject([
@@ -876,6 +876,20 @@ test('answers are checked, recorded, waited for once each, and pushed over the s
     'answer',
     { [POSITION]: 2, at: anyString, message: 'both, staged', question: 'land' },
   ]);
+  // an Ask is his words alone, whatever picks and comments its body carries, and nothing without words
+  const ask = async (body: object): Promise<Response> => fetch(`${url}/ask`, json(body, origin));
+  expect(await jsonOf(ask({ picks: { land: ['land'] }, question: 'land' }))).toEqual({
+    error: { code: 'invalid', message: 'write a question' },
+  });
+  await ask({
+    message: ' why hold? ',
+    notes: { land: { hold: 'x' } },
+    picks: { land: ['hold'] },
+    question: 'land',
+  });
+  const asked = await parsed('wait', 'lints-canon');
+  expect(asked).toMatchObject(['ask', { message: 'why hold?', question: 'land' }]);
+  expect(JSON.stringify(asked)).not.toMatch(/notes|picks/u);
   // a pick-many choice: picks in authored order, and only the option comments he wrote, for options and choices the question has
   await answer({
     notes: { elsewhere: { other: 'y' }, rules: { ascii: ' ', docs: ' later ', zzz: 'x' } },
@@ -972,14 +986,14 @@ test('threads: the owner speaks on hud, the agent replies and resolves', async (
   expect(await said('list')).toContain('· 5 his turn · 1 waiting on the agent · 0 agent working ·');
   // the question he last spoke on waits below the untouched ones, on a reload too
   expect(await textOf(fetch(url))).toMatch(
-    /<article class="question" id="question-allow"[^]*<section class="waiting"><h2>Waiting on the agent · 1<\/h2><article class="question" id="question-land"/u,
+    /<article class="question" id="question-allow"[^]*<h2 class="turn waiting">Waiting on the agent · 1<\/h2><article class="question" id="question-land"/u,
   );
   expect(await show('reply', 'lints-canon', 'land', '--working', 'landing', 'now')).toEqual([
     0,
     `replied ${thread.id.slice(0, ID_SHORT)}`,
   ]);
   expect(await said('list')).toContain('· 5 his turn · 0 waiting on the agent · 1 agent working ·');
-  expect(await textOf(fetch(url))).toContain('<section class="working"><h2>Agent working · 1</h2>');
+  expect(await textOf(fetch(url))).toContain('<h2 class="turn working">Agent working · 1</h2>');
   expect(await show('reply', 'lints-canon', pinned.id.slice(0, THREAD_PREFIX), 'thanks')).toEqual([
     0,
     `replied ${pinned.id.slice(0, ID_SHORT)}`,

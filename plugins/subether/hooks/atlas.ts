@@ -1,5 +1,5 @@
 /**
-The atlas: what each source file of a repository says it is, read from the files and attached to the first tool result by which a loop touches that repository. Nothing is kept but which were shown
+What a loop is shown once. The atlas: what each source file of a repository says it is, read from the files and attached to the first tool result by which the loop touches that repository. And each skill in `NEEDED`, before its first edit of the code that skill is for. Nothing is kept but which were shown
 */
 import {
   type EngineInterface,
@@ -7,13 +7,14 @@ import {
   type MatchedHook,
   type ToolCallInput,
   atom,
+  read,
   update,
 } from 'claude-code';
 import { type Row, fit } from './draw';
 import { says } from './says';
 
 /**
-`<session> <agent> <root>` of each atlas a loop has in its context
+`<session> <agent> <root>` of each atlas a loop has in its context, `<session> <agent> skill:<name>` of each skill
 */
 const shown = atom({ key: 'atlas', plugin: 'subether' } as const, []);
 
@@ -38,6 +39,28 @@ const LISTING = ['ls-files', '-z', '--cached', '--others', '--exclude-standard']
 const SOURCE = /\.(?:bash|[cm]?[jt]sx?|exs?|kts?|py|rs|sh|swift|zsh)$/u;
 const LEFT_OUT =
   /(?:^|\/)(?:__tests__|bench|benches|dist|fixtures|test|tests|vendor)\/|\.(?:bench|spec|test)\.[^/]+$|\.d\.[cm]?ts$/u;
+
+/**
+The skills an edit does not go without, each with what marks the code it is for, in the file's path or its text: a file's name alone misses most of it
+*/
+const NEEDED: [string, RegExp][] = [
+  [
+    'agent-cli',
+    /\b(?:args_os|argv|clap|env::args|IO\.puts|println!|(?:Bun|process)\.stdout)|--help\b/u,
+  ],
+  ['daemons', /daemon|flock|keepalive|launchagents|launchctl|sigterm|unixlistener/iu],
+];
+/**
+files that talk about code and are none
+*/
+const PROSE = /\.(?:css|html|jsonl?|lock|md|svg|txt)$/iu;
+const FRONTMATTER = /^---\n.*?\n---\n/su;
+const UNREAD =
+  'subether: not written yet. This code falls under a skill you have not loaded; hold the change to it, then send the same call again.';
+/**
+Edit's new text, by the tool's own name
+*/
+const TO = 'new_string';
 
 /**
 The places a call names: each absolute path in its arguments, `~/` read as the home, and where the session stands
@@ -101,8 +124,8 @@ The atlas of the repository at `root` as the agent reads it; none where it has n
 */
 const atlasOf = async ($: EngineInterface, root: string): Promise<string[]> => {
   const files = await filesOf($, root);
-  const read = files.length > FILES ? [] : files.map(async (file) => rowOf($, root, file));
-  const found = await Promise.all(read);
+  const reading = files.length > FILES ? [] : files.map(async (file) => rowOf($, root, file));
+  const found = await Promise.all(reading);
   const rows = found.flat().toSorted((one, other) => (keyOf(one) < keyOf(other) ? -1 : 1));
   return rows.length === 0
     ? []
@@ -122,14 +145,18 @@ const freshOf = async ($: EngineInterface, e: ToolCallInput): Promise<string[]> 
   ]);
   const roots = await Promise.all(placesOf(e, cwd, home).map(async (place) => rootOf($, place)));
   const loop = `${session} ${e.agentId ?? ''} `;
-  let fresh: string[] = [];
-  await update($, shown, (was) => {
-    const left = REPOSITORIES - was.filter((key) => key.startsWith(loop)).length;
-    fresh = [...new Set(roots)]
+  const unshown = (was: readonly string[]): string[] =>
+    [...new Set(roots)]
       .filter((root) => root !== '' && root !== home && !was.includes(loop + root))
-      .slice(0, left);
-    return [...was, ...fresh.map((root) => loop + root)];
-  });
+      .slice(0, REPOSITORIES - was.filter((key) => key.startsWith(`${loop}/`)).length);
+  let fresh = unshown(await read($, shown));
+  // most calls show nothing: a write for each would have calls at once undo one another's until one gives up
+  if (fresh.length > 0) {
+    await update($, shown, (was) => {
+      fresh = unshown(was);
+      return [...was, ...fresh.map((root) => loop + root)];
+    });
+  }
   return fresh;
 };
 
@@ -148,7 +175,59 @@ const atlas: MatchedHook<'tool.call', { tool: RegExp }> = async ($, e, next) => 
 };
 
 /**
-A compacted loop's atlases went with its transcript, so each may be shown again
+Marks `names` shown to the loop of `e`; the ones it had not been shown
+*/
+const unseen = async ($: EngineInterface, e: ToolCallInput, names: string[]): Promise<string[]> => {
+  const loop = `${await $.session.id()} ${e.agentId ?? ''} skill:`;
+  let fresh: string[] = [];
+  await update($, shown, (was) => {
+    fresh = names.filter((name) => !was.includes(loop + name));
+    return [...was, ...fresh.map((name) => loop + name)];
+  });
+  return fresh;
+};
+
+/**
+The text of the skill `name`, its frontmatter off; none when it does not read, which is one log line
+*/
+const skillOf = async ($: EngineInterface, name: string): Promise<string[]> => {
+  const home = (await $.env.get('HOME')) ?? '';
+  return $.fs
+    .read(`${home}/.claude/skills/${name}/SKILL.md`)
+    .then((skill) => [`the ${name} skill:\n${skill.replace(FRONTMATTER, '')}`])
+    .catch((error: unknown) => {
+      $.ui.log(`skill ${name}: ${String(error)}`);
+      return [];
+    });
+};
+
+/**
+A loop's first edit of code a skill is for is denied with that skill's text, so the loop has read it before the edit it sends again; a loop that loaded the skill itself is not stopped, nor is any edit by a skill that does not read
+*/
+const skilled: MatchedHook<'tool.call', { tool: ['Edit', 'Skill', 'Write'] }> = async (
+  $,
+  e,
+  next,
+) => {
+  if (e.tool === 'Skill') {
+    const result = await next(e);
+    await unseen($, e, result.deny === undefined ? [e.skill] : []);
+    return result;
+  }
+  const held = await $.fs.read(e.file_path).catch(() => '');
+  const text = [e.file_path, held, e.tool === 'Write' ? e.content : e[TO]].join('\n');
+  const needed = NEEDED.filter(([, mark]) => mark.test(text) && !PROSE.test(e.file_path));
+  const fresh = await unseen(
+    $,
+    e,
+    needed.map(([name]) => name),
+  );
+  const skills = await Promise.all(fresh.map(async (name) => skillOf($, name)));
+  return skills.flat().length === 0 ? next(e) : { deny: [UNREAD, ...skills.flat()].join('\n\n') };
+};
+
+/**
+A compacted loop's atlases and skills went with its transcript, so each may be shown again
 */
 const forget: Hook<'session.compact'> = async ($, e, next) => {
   const result = await next(e);
@@ -157,4 +236,4 @@ const forget: Hook<'session.compact'> = async ($, e, next) => {
   return result;
 };
 
-export { atlas, forget };
+export { atlas, forget, skilled };

@@ -39,7 +39,11 @@ const THREE = 3;
 
 // the daemon here runs the hud the package resolves, no SHOW_HUD; the files after this one find it as it was
 const { SHOW_HUD } = Bun.env;
-Object.assign(Bun.env, { SHOW_NO_BROWSER: '1', XDG_STATE_HOME: mkdtempSync('/tmp/show-') });
+Object.assign(Bun.env, {
+  SHOW_NO_BROWSER: '1',
+  SHOW_READER: '',
+  XDG_STATE_HOME: mkdtempSync('/tmp/show-'),
+});
 Reflect.deleteProperty(Bun.env, 'CLAUDE_CODE_SESSION_ID');
 Reflect.deleteProperty(Bun.env, 'SHOW_HUD');
 const daemon = await serve({ port: 0 });

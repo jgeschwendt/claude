@@ -7,21 +7,19 @@ description: Information architecture — where things live and what they are ca
 
 $ARGUMENTS
 
-`references/playbook.md` is the corpus: 18 sections, about 600 lines. Do not read it whole. Start at its decision guide, then read only the sections that guide names:
+`references/playbook.md` holds the structures, in 18 sections. Never read it whole: read its decision guide, §17, then only the sections that names.
 
 ```sh
-rg -n '^## §17' "${CLAUDE_SKILL_DIR}/references/playbook.md"   # problem → structure; Read from that line
-rg -n '^## §' "${CLAUDE_SKILL_DIR}/references/playbook.md"     # every section, to jump by number
+rg -n '^## §' "${CLAUDE_SKILL_DIR}/references/playbook.md"   # every section and its line; Read from there
 ```
 
-Name the structure you chose and the section it came from when you propose a layout, so the choice can be argued with.
+When you propose a layout, name the structure and its section, so the choice can be argued with.
 
 These hold even when the playbook stays closed:
 
-- One organizing principle per level. A list that mixes "by topic" with "by audience" is the commonest defect; a hybrid is fine only when its layers are visibly separate.
-- Agree what the terms mean before arranging them.
-- Take labels from the words users type, not from internal vocabulary.
-- When the model is still uncertain, prefer metadata and facets over a tree: a hierarchy is the expensive commitment.
-- Partition by lifecycle first: immutable from derived, config from cache from state; a unit one consumer takes whole (a process handed one dir) stays one subtree, lifecycle sorting only the levels above it. ⁅since 2026-12-16 · bifrost state dir: "do you agree with the skill? or do we need to ammend there?" → amend⁆
-- A layout that people, links and tooling have built on is costly to reverse. Decide a migration before starting it, and treat a new structure as a hypothesis until someone other than its author has found things in it.
-- At project scale people navigate rather than search, so the tree is the interface; at catalog scale (thousands of items) metadata and search take over.
+- **One organizing principle per level.** A list that mixes "by topic" with "by audience" is the commonest defect; a hybrid works only when its layers are visibly separate.
+- **Meaning before arrangement**: agree what the terms mean, and label with the words users type, not the internal ones.
+- **Partition by lifecycle first**: immutable from derived, config from cache from state. What one consumer takes whole, as a process handed one directory, stays one subtree; lifecycle sorts only the levels above it. ⁅since 2026-12-16 · bifrost state dir: "do you agree with the skill? or do we need to ammend there?" → amend⁆
+- **Unsure of the model, use metadata and facets, not a tree**: a hierarchy is the expensive commitment.
+- **Scale decides the way in**: in a project people navigate, so the tree is the interface; over thousands of items they search, so metadata is.
+- **A layout others have built on is costly to reverse**: decide the migration before starting it, and call the new one a guess until someone who did not make it has found things in it.

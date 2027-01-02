@@ -46,7 +46,7 @@ const git = async (directory: string, ...argv: string[]): Promise<string> => {
 The stop on a main `ahead` commits past, and one behind, an origin/main at the short `sha`
 */
 const refusal = (ahead: number, sha: string): string =>
-  `1\nsync: main is ${ahead} ahead of and 1 behind origin/main (${sha}), which an amend cannot resolve; nothing staged\n`;
+  `1\nsync: main is ${ahead} ahead of and 1 behind origin/main (${sha}), which an amend cannot resolve; nothing committed\n`;
 
 type Options = { subject?: string };
 
@@ -151,32 +151,38 @@ test('amends the day’s commit', async () => {
   expect(await git(checkout, 'status', '--short')).toBe('');
 });
 
-// Origin moves between the fetch and the push (a pre-commit hook moves it): the lease refuses, the commit stays
-// local, stderr hands the owner the line with origin's new sha, exit 1. The next run finds main diverged and stops
-// before staging anything.
-test('a refused lease hands over the line, and a diverged main stops', async () => {
+// A push that does not land leaves main, its index and its files as they were, exit 1.
+// The pre-push hook fails as the gate does, then moves origin, so the lease refuses and stderr has the owner's line.
+// Once that line has published the commit the next run brings main to it, as after a kill between push and move.
+test('main moves only once the push lands', async () => {
   const { checkout, origin, other, sync } = await rig();
   await git(other, 'commit', '-q', '--allow-empty', '-m', 'side');
   await git(other, 'push', '-q', 'origin', 'main:side');
   const side = await git(other, 'rev-parse', 'HEAD');
-  const hook = `${checkout}/.git/hooks/pre-commit`;
-  await Bun.write(
-    hook,
-    `#!/bin/sh\nunset $(git rev-parse --local-env-vars)\ngit -C ${origin} update-ref refs/heads/main refs/heads/side\n`,
-  );
-  await Bun.$`chmod +x ${hook} && echo a2 > ${checkout}/a.txt && echo b2 > ${checkout}/b.txt`;
-  const refused = await sync('a.txt');
-  expect(refused).toMatch(/^1\ncreated: \w+ not pushed\n/u);
-  expect(refused).toEndWith(
-    `\ngit -C ${checkout} push --force-with-lease=main:${side} origin main\n`,
-  );
-  expect(await git(origin, 'rev-parse', 'main')).toBe(side);
-  expect(await git(checkout, 'log', '--format=%s')).toBe(`${TODAY}\nsync: 01/01/26`);
-  await Bun.$`rm ${hook}`;
   const head = await git(checkout, 'rev-parse', 'HEAD');
-  expect(await sync('b.txt')).toBe(refusal(1, await git(other, 'rev-parse', '--short', 'HEAD')));
-  expect(await git(checkout, 'rev-parse', 'HEAD')).toBe(head);
-  expect(await git(checkout, 'status', '--short')).toBe('M b.txt');
+  const hook = `${checkout}/.git/hooks/pre-push`;
+  await Bun.$`echo a2 > ${checkout}/a.txt && echo b2 > ${checkout}/b.txt`;
+  const refuse = async (body: string): Promise<string> => {
+    await Bun.write(hook, `#!/bin/sh\n${body}\n`);
+    await Bun.$`chmod +x ${hook}`;
+    const said = await sync('a.txt');
+    expect(said).toMatch(/^1\ncreated: \w+ not pushed\n/u);
+    expect(await git(checkout, 'rev-parse', 'HEAD')).toBe(head);
+    expect(await git(checkout, 'status', '--short')).toBe('M a.txt\n M b.txt');
+    return said;
+  };
+  expect(await refuse('exit 1')).toContain('\nsync: the gate or the connection failed');
+  const moves = `unset $(git rev-parse --local-env-vars)\ngit -C ${origin} update-ref refs/heads/main ${side}`;
+  const refused = await refuse(moves);
+  const line = refused.trimEnd().split('\n').at(-1) ?? '';
+  expect(line).toStartWith(`git -C ${checkout} push --force-with-lease=main:${side} origin `);
+  await Bun.$`rm ${hook} && ${{ raw: line }}`.env(environment).quiet();
+  expect(await sync('b.txt')).toMatch(/^0\namended: \w+ pushed\n$/u);
+  expect(await git(origin, 'log', '--format=%s', '--name-only', 'main')).toBe(
+    `${TODAY}\n\na.txt\nb.txt\nsync: 01/01/26\n\na.txt\nb.txt`,
+  );
+  expect(await git(checkout, 'rev-parse', 'HEAD')).toBe(await git(origin, 'rev-parse', 'main'));
+  expect(await git(checkout, 'status', '--short')).toBe('');
 });
 
 // main behind origin stops, and so does a local amend of today's sync beside one another clone published (origin's

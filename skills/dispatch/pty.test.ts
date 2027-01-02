@@ -29,11 +29,10 @@ const pty = async (
   const [stdout, stderr] = await Promise.all([run.stdout.text(), run.stderr.text()]);
   return [await run.exited, stdout, stderr];
 };
-const fake = (lapse: string, max: string, ...names: string[]): string[] => [
+const fake = (max: string, ...names: string[]): string[] => [
   '--',
   process.execPath,
   FAKE,
-  lapse,
   max,
   ...names,
 ];
@@ -96,17 +95,16 @@ const cleared = async (sock: string, held: number[]): Promise<void> => {
 };
 
 macos(
-  'drives the list: open, select both ways, remove, rename, send, screen, close',
+  'drives the list: open, select both ways, rename, send, screen, close',
   async () => {
     const directory = await scratch();
     const sock = `${directory}/p.sock`;
     const flag = `--sock=${sock}`;
-    const fixture = fake('1000', '9', 'alpha', 'beta', 'gamma');
+    const fixture = fake('9', 'alpha', 'beta', 'gamma');
     const runs = [
       await pty(plain, 'open', flag, '--rows=8', ...fixture),
       await pty(plain, 'select', flag, 'gam'),
       await pty(plain, 'select', flag, 'alp'),
-      await pty(plain, 'remove', flag, 'beta'),
       await pty(plain, 'rename', flag, 'gam', 'delta'),
       await send(flag, String.raw`\x12`),
       await send(flag, String.raw`\x15`),
@@ -122,7 +120,6 @@ macos(
       [0, `${sock}\n`, ''],
       [0, 'gamma\n', ''],
       [0, 'alpha\n', ''],
-      [0, 'removed beta\n', ''],
       [0, 'renamed gamma → delta\n', ''],
       OK,
       OK,
@@ -130,7 +127,7 @@ macos(
       OK,
       ['600'],
       [
-        `pid ${held.join(' ')}\n · alpha stopped\n❯ · a\\b stopped\n\n❯ describe a task for a new session\nctrl+x to remove\n\n\n`,
+        `pid ${held.join(' ')}\n · alpha stopped\n · beta stopped\n❯ · a\\b stopped\n\n❯ describe a task for a new session\nctrl+r to rename\n\n`,
       ],
       OK,
     ]);
@@ -138,23 +135,22 @@ macos(
   TIMEOUT_MS,
 );
 
-// A lapse of 0 refuses every second ctrl+x, a field of 3 characters truncates a longer name, a listed name is refused.
+// A field of 3 characters truncates a longer name, a listed name is refused.
 macos(
   'reports what it cannot do or verify, exit 1',
   async () => {
     const directory = await scratch();
     const sock = `${directory}/p.sock`;
     const flag = `--sock=${sock}`;
-    await pty(plain, 'open', flag, ...fake('0', '3', 'ab', 'cd'));
+    await pty(plain, 'open', flag, ...fake('3', 'ab', 'cd'));
     const held = await pids(sock);
     const runs = [
       await pty(plain, 'open', flag),
       await pty(plain, 'select', flag, 'zz'),
-      await pty(plain, 'remove', flag, 'ab'),
       await pty(plain, 'rename', flag, 'ab', 'long'),
       await pty(plain, 'rename', flag, 'ab', 'cd'),
       await pty(plain, 'nonsense', flag),
-      await pty(plain, 'remove', flag),
+      await pty(plain, 'rename', flag, 'ab'),
     ];
     await pty(plain, 'close', flag);
     await cleared(sock, held);
@@ -162,11 +158,10 @@ macos(
       await pty(plain, 'screen', flag),
       await pty(plain, 'open', flag, '--', `${directory}/none`),
     );
-    const usage = 'usage: pty.ts open|screen|send|select|remove|rename|close [--sock <path>] …\n';
+    const usage = 'usage: pty.ts open|screen|send|select|rename|close [--sock <path>] …\n';
     expect(runs).toEqual([
       [1, '', `a holder already answers on ${sock}\n`],
       [1, '', "no row's name starts with zz\n"],
-      [1, '', 'ab is still listed: the confirm lapsed or was refused\n'],
       [1, '', 'the field does not read long\n'],
       [1, '', 'cd was not saved\n'],
       [1, '', usage],
@@ -185,7 +180,7 @@ macos(
   async () => {
     const directory = await scratch();
     const stub = `${directory}/bin/claude`;
-    await Bun.write(stub, `#!/bin/sh\nexec ${fake('0', '0').slice(1).join(' ')} "$@"\n`);
+    await Bun.write(stub, `#!/bin/sh\nexec ${fake('0').slice(1).join(' ')} "$@"\n`);
     await Bun.$`chmod +x ${stub}`;
     const temporary = { HOME: home, PATH: `${directory}/bin:${path}`, TMPDIR: directory };
     const job = { ...temporary, CLAUDE_JOB_DIR: `${directory}/job` };
@@ -219,7 +214,7 @@ macos(
     const ends = ['SIGHUP', 'SIGINT', 'SIGKILL', 'SIGTERM', 'q'];
     const socks = ends.map((end) => `${directory}/${end}.sock`);
     const holders = socks.map((sock) =>
-      Bun.spawn([process.execPath, SCRIPT, 'hold', `--sock=${sock}`, ...fake('0', '0', 'one')]),
+      Bun.spawn([process.execPath, SCRIPT, 'hold', `--sock=${sock}`, ...fake('0', 'one')]),
     );
     const held = await Promise.all(socks.map(async (sock) => pids(sock)));
     await Promise.all(

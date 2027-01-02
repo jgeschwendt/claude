@@ -92,7 +92,7 @@ afterAll(() => {
   Object.assign(Bun.env, SHOW_HUD === undefined ? {} : { SHOW_HUD });
 });
 Reflect.deleteProperty(Bun.env, 'CLAUDE_CODE_SESSION_ID');
-Object.assign(Bun.env, { SHOW_NO_BROWSER: '1' });
+Object.assign(Bun.env, { SHOW_NO_BROWSER: '1', SHOW_READER: '' });
 
 /**
 the scratch state directory the next daemon and CLI use
@@ -344,11 +344,11 @@ test('validate names the question and the field of every problem', () => {
 
 test('validate holds a plan to the rules its fields cannot say alone', () => {
   const idle = machine({ machine: IDLE });
-  const noQuestions =
-    'Expected at least one question, each id a letter, then letters, digits, - or _';
-  expect(validate(['t', [], {}])).toEqual([`questions: ${noQuestions}`]);
-  expect(validate(['t', [], { 1: ['t', []] }])).toEqual([`questions: ${noQuestions}`]);
-  expect(validate(['t', [], { 'a b': ['t', []] }])).toEqual([`questions: ${noQuestions}`]);
+  const badId = 'questions: Expected each id a letter, then letters, digits, - or _';
+  // every question settled and taken off: the findings stand alone
+  expect(validate(['t', [], {}])).toEqual([]);
+  expect(validate(['t', [], { 1: ['t', []] }])).toEqual([badId]);
+  expect(validate(['t', [], { 'a b': ['t', []] }])).toEqual([badId]);
   expect(
     validate([
       't',
@@ -603,10 +603,10 @@ test('open validates, registers and lists; the page renders it; Host and Origin 
     'show: exists: lints-canon is open: show update lints-canon <plan.json>, or open with --slug',
   ]);
   const bad = `${stateHome()}/bad.json`;
-  writeFileSync(bad, JSON.stringify(['t', [], {}]));
+  writeFileSync(bad, JSON.stringify(['t', [], { 1: ['t', []] }]));
   expect(await show('open', bad, '--slug', 'Bad Slug')).toEqual([
     1,
-    'show: invalid: questions: Expected at least one question, each id a letter, then letters, digits, - or _\nslug "Bad Slug": lowercase letters, digits and -',
+    'show: invalid: questions: Expected each id a letter, then letters, digits, - or _\nslug "Bad Slug": lowercase letters, digits and -',
   ]);
   expect(await show('list')).toEqual([
     0,
@@ -1071,6 +1071,54 @@ test('update, status, close and the routes that refuse', async () => {
   expect(await waiting).toEqual([1, 'show: not_found: lints-canon was closed']);
   expect(await show('list')).toEqual([0, 'no open plans']);
   expect(await show('open', EXAMPLE)).toEqual([0, url]);
+});
+
+test('a new question is read a second time before he sees it, and only once', async () => {
+  const { root, url } = await boot();
+  const reader = `${root}/reader`;
+  const file = `${root}/plan.json`;
+  // what the reader answers for each question, by the first word of its title
+  writeFileSync(
+    reader,
+    `#!/bin/sh
+case "$(cat)" in
+*Rival*) echo '{"structured_output":{"add":[{"how":"no lock at all","label":"one file each"}],"missing":["who writes?"],"star":"one file each"},"total_cost_usd":1}';;
+*Holds*) echo '{"structured_output":{"add":[],"missing":[],"star":""}}';;
+*) echo 'out of tokens' >&2; exit 3;;
+esac
+`,
+  );
+  chmodSync(reader, EXECUTABLE);
+  const write = (questions: Record<string, unknown>): void => {
+    writeFileSync(file, JSON.stringify(['Reads', [], questions]));
+  };
+  Object.assign(Bun.env, { SHOW_READER: reader });
+  try {
+    write({
+      holds: ['Holds?', [choice('go')]],
+      many: ['Broken, but a pick of many', [choice('go', { pick: 'many' })]],
+      rival: ['Rival?', [choice('go')]],
+    });
+    expect(await show('open', file)).toEqual([
+      1,
+      `show: read: not sent yet. A second reader worked each new question out for itself. Look up what is missing, take in or drop each option by the facts, then run this again:
+rival · Rival?
+  add · one file each: no lock at all
+  star · one file each
+  missing · who writes?`,
+    ]);
+    expect(await said('list')).toBe('no open plans');
+    expect(await show('open', file)).toEqual([0, `${url}reads`]);
+    // one that cannot be read never holds the plan up, and is tried again
+    write({ broken: ['Broken?', [choice('go')]], rival: ['Rival?', [choice('go')]] });
+    const unread = `${url}reads\nbroken had no second read: `;
+    const ended = `${unread}${reader} ended on 3 out of tokens`;
+    expect(await show('update', 'reads', file)).toEqual([0, ended]);
+    Object.assign(Bun.env, { SHOW_READER: `${root}/missing` });
+    expect(await show('update', 'reads', file)).toEqual([0, expect.stringContaining(unread)]);
+  } finally {
+    Object.assign(Bun.env, { SHOW_READER: '' });
+  }
 });
 
 test('open shows the plan in the browser when no tab has it, update never', async () => {

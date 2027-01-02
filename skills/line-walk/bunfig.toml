@@ -1,8 +1,0 @@
-# the line-walk step of the gate (scripts/test.ts) runs here with --coverage: below every line and function, it fails
-[test]
-# a linked package resolves outside node_modules, so it is ignored by path: verax, in a checkout whose node_modules
-# links it; and rig.ts, the end-to-end tests' harness, test code like the test files bun already skips
-coveragePathIgnorePatterns = ["**/packages/verax/**", "**/rig.ts"]
-coverageThreshold = 1
-# cuts each test process off from this machine before a test file loads
-preload = ["./scratch.ts"]

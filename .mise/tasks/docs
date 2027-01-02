@@ -48,7 +48,7 @@ cat >"$plist" <<PLIST
 </dict>
 </plist>
 PLIST
-# bootout, then bootstrap once print fails: kickstart -k can strand the job (rules/daemons.md)
+# bootout, then bootstrap once print fails: kickstart -k can strand the job (skills/daemons)
 if loaded; then
 	launchctl bootout "$domain/$label"
 	tries=0

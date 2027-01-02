@@ -21,8 +21,8 @@
 
 <header class="stack">
   <p class="eyebrow">a skill · /dispatch [what to do with which sessions]</p>
-  <p class="lead docs-lead">An agent with only a shell works the background-sessions list as a person would: reads it,
-    removes finished sessions, renames them. A session closing itself is <a href="/skills/end/">/end</a>.</p>
+  <p class="lead docs-lead">An agent judges the background sessions from their records, closes those the owner
+    approves and renames the rest. A session closing itself is <a href="/skills/end/">/end</a>.</p>
   <nav class="row docs-toc" aria-label="sections">
     <a class="pill" href="#flow">flow</a>
     <a class="pill" href="#holder">holder</a>
@@ -35,18 +35,19 @@
   <header>
     <h2 class="h2">Flow</h2>
     <p class="docs-note">Which sessions may go, and what to call the rest, is
-      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/SKILL.md">SKILL.md</a>'s; the screen and
-      the keys are <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/pty.ts">pty.ts</a>'s.</p>
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/SKILL.md">SKILL.md</a>'s.
+      <code>claude</code> lists and removes sessions itself. It has no command that renames another one, so
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/dispatch/pty.ts">pty.ts</a> types that into the
+      list as a person would.</p>
   </header>
   <figure class="figure fig">
-    <ol class="fig-rail" style="--stations: 5">
-      <li class="fig-box"><span class="fig-when">① open</span><code>pty.ts open</code><span class="fig-does">starts <code>claude agents</code> in a terminal no one sees, held by a detached process</span><span class="fig-leaves">a socket</span></li>
-      <li class="fig-box"><span class="fig-when">② judge</span><code>claude agents --json</code><span class="fig-does">decides from the records: each session's state, its transcript, its pull requests</span><span class="fig-leaves">safe · owner's call · keep</span></li>
-      <li class="fig-box"><span class="fig-when">③ ask</span><code>three groups</code><span class="fig-does">the owner approves removals by name or by list</span><span class="fig-leaves">no word: nothing removed</span></li>
-      <li class="fig-box fig-accent"><span class="fig-when">④ act</span><code>remove · rename</code><span class="fig-does">finds the row, types the keys, and reads the screen until it shows the change</span><span class="fig-leaves">removed &lt;name&gt;, or exit 1</span></li>
-      <li class="fig-box"><span class="fig-when">⑤ close</span><code>pty.ts close</code><span class="fig-does">ends the list and its holder</span><span class="fig-leaves">no process, no socket</span></li>
+    <ol class="fig-rail" style="--stations: 4">
+      <li class="fig-box"><span class="fig-when">① judge</span><code>claude agents --json</code><span class="fig-does">decides from the records: each session's state, its transcript, its pull requests</span><span class="fig-leaves">safe · owner's call · keep</span></li>
+      <li class="fig-box"><span class="fig-when">② ask</span><code>three groups</code><span class="fig-does">the owner approves closing by name or by list</span><span class="fig-leaves">no word: nothing closed</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">③ close</span><code>claude rm</code><span class="fig-does">takes the session off the list, or refuses while its worktree holds unsaved work</span><span class="fig-leaves">the transcript</span></li>
+      <li class="fig-box fig-accent"><span class="fig-when">④ rename</span><code>pty.ts rename</code><span class="fig-does">finds the row, types the name, and reads the screen until it shows it</span><span class="fig-leaves">renamed &lt;old&gt; → &lt;new&gt;, or exit 1</span></li>
     </ol>
-    <figcaption>One clean-up. The records decide and the screen acts; a removed session leaves the list and keeps its transcript.</figcaption>
+    <figcaption>One clean-up. The records decide; a closed session leaves the list and keeps its transcript.</figcaption>
   </figure>
 </section>
 
@@ -89,8 +90,6 @@
       <tr><td>screen</td><td>—</td><td>the screen is printed</td><td>—</td></tr>
       <tr><td>select</td><td>up to the top, then down</td><td>the row's name starts with the prefix</td>
         <td><code>no row's name starts with &lt;prefix&gt;</code></td></tr>
-      <tr><td>remove</td><td>select, then ctrl+x twice</td><td>one row fewer has that name</td>
-        <td><code>&lt;name&gt; is still listed: the confirm lapsed or was refused</code></td></tr>
       <tr><td>rename</td><td>select, ctrl+r, ctrl+u, the name, enter</td><td>the field reads exactly the new
         name, then closes</td><td><code>ctrl+r opened no edit field on &lt;name&gt;</code>, <code>the field does not read
         &lt;new&gt;</code> or <code>&lt;new&gt; was not saved</code>; the last two press escape first</td></tr>
@@ -112,11 +111,8 @@
   <ul class="stack claims" role="list">
     <li><strong>names, not ids</strong> — a row shows only its name, cut with <code>…</code> when long. A prefix two rows
       share takes the first one met going up from the cursor, then down.</li>
-    <li><strong>the list's own words</strong> — it looks for <code>❯</code>, <code>ctrl+x again to remove</code> and
-      <code>enter to save</code>. A release that rewords them makes <code>remove</code> and <code>rename</code> unreliable;
-      ⁅verified 2026-11-22⁆ on Claude Code 2.1.330.</li>
-    <li><strong>no approval in the program</strong> — <code>remove</code> asks nothing. The owner's word at ③ is the only
-      guard.</li>
+    <li><strong>the list's own words</strong> — it looks for <code>❯</code> and <code>enter to save</code>. A release that
+      rewords them makes <code>rename</code> unreliable; ⁅verified 2026-11-22⁆ on Claude Code 2.1.330.</li>
     <li><strong>where new sessions start</strong> — one dispatched from the held list starts in the directory
       <code>open</code> ran in.</li>
   </ul>

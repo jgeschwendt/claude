@@ -1,14 +1,13 @@
 #!/usr/bin/env bun
 // session.ts [--erase] — the last call of /end and /forget: close THIS session from a detached child, so the tool call
-// returns before the CLI dies. A background job is removed from the sessions list, which stops it. `--erase` runs
-// `sandman forget` first, and the child, once the CLI is gone, forgets again (an exit regrows the transcript, verified
-// 2026-11-19 on a `claude stop`) and removes what forget leaves, the session's own pastes and plans included, and last
-// its lines in agent-tap's ledger. A CLI that outlives 60 s, or a step that fails, is a macOS notification that names
-// what is left: by then no session can say it.
+// returns before the CLI dies. `--erase` runs `sandman forget` first, and the child, once the CLI is gone, forgets again
+// (an exit regrows the transcript, verified 2026-11-19 on a `claude stop`) and removes what forget leaves, the session's
+// own pastes and plans included, and last its lines in agent-tap's ledger. A CLI that outlives the exit limit, or a step
+// that fails, is a macOS notification that names what is left: by then no session can say it.
 // Exit 0: armed, the rest is the child's; 1: no safe identity; 2: forget failed. Both close nothing.
 // session.ts --plans — only prints the plan files that the session created and `--erase` leaves, one per line, in JSON
 // when a name needs it; exit 1: a transcript or a folder cannot be read, or the session has no transcript.
-import { unknown as anything, is, parse, record } from 'verax';
+import { is, parse, record, unknown } from 'verax';
 
 const POLL_MS = 300;
 const SHORT_ID = 8;
@@ -16,7 +15,7 @@ const SHORT_ID = 8;
 const {
   CLAUDE_CODE_SESSION_ID: sid = '',
   CLAUDE_CODE_TMPDIR: tmpdir = '/tmp',
-  CLAUDE_JOB_DIR: job,
+  CLAUDE_JOB_DIR: job = '',
   CLAUDE_PID: cli,
   CLAUDE_TOOL_LOG_DIR: toolLog,
   END_EXIT_LIMIT_MS: limit = '60000',
@@ -29,8 +28,9 @@ const {
 const pid = Number(cli);
 const short = sid.slice(0, SHORT_ID);
 const isErase = Bun.argv.includes('--erase');
+// through env, a command that is not installed is a failed one, where Bun would throw
 const run = (...command: string[]): number | null =>
-  Bun.spawnSync(command, { stderr: 'ignore', stdout: 'ignore' }).exitCode;
+  Bun.spawnSync(['/usr/bin/env', ...command], { stderr: 'ignore', stdout: 'ignore' }).exitCode;
 const say = async (line: string): Promise<number> => Bun.write(Bun.stdout, `${line}\n`);
 const hasSignalled = (name: NodeJS.Signals | 0): boolean => {
   try {
@@ -39,14 +39,14 @@ const hasSignalled = (name: NodeJS.Signals | 0): boolean => {
     return false;
   }
 };
-const attempt = async <T>(read: () => Promise<T>, fallback: T): Promise<T> => {
+const attempt = async (reading: Promise<string>, fallback: string): Promise<string> => {
   try {
-    return await read();
+    return await reading;
   } catch {
     return fallback;
   }
 };
-const object = record(anything());
+const object = record(unknown());
 const field = (line: string, key: string): unknown => {
   try {
     // a line that is not an object throws on the read, which is the miss
@@ -68,7 +68,7 @@ const hasExited = async (deadline: number): Promise<boolean> => {
 };
 
 const fs = process.getBuiltinModule('node:fs/promises');
-const claude = await attempt(async () => fs.realpath(`${home}/.claude`), `${home}/.claude`);
+const claude = await attempt(fs.realpath(`${home}/.claude`), `${home}/.claude`);
 const history = `${claude}/history.jsonl`;
 // the override's composition is read from the CLI's strings only ⁅unverified 2026-11-19⁆
 const temporary = `${tmpdir}/claude-${process.getuid?.()}`;
@@ -124,9 +124,7 @@ const createdPlans = async (): Promise<string[]> => {
     .filter(({ type }) => type === 'create')
     .map(({ filePath }) => String(filePath));
   // only compared: what is printed was found in the folder
-  const real = await Promise.all(
-    created.map(async (path) => attempt(async () => fs.realpath(path), '')),
-  );
+  const real = await Promise.all(created.map(async (path) => attempt(fs.realpath(path), '')));
   return plans
     .filter((path) => real.includes(path) && !path.includes(sid))
     .toSorted((left, right) => left.localeCompare(right));
@@ -135,8 +133,8 @@ const createdPlans = async (): Promise<string[]> => {
 const isNamed = /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/u.test(sid);
 if (isNamed && Bun.argv.includes('--plans')) {
   const plans = await createdPlans();
-  const lines = plans.map((path) => (/^[\w./-]+$/u.test(path) ? path : JSON.stringify(path)));
-  await Bun.write(Bun.stdout, lines.map((line) => `${line}\n`).join(''));
+  const lines = plans.map((path) => `${/^[\w./-]+$/u.test(path) ? path : JSON.stringify(path)}\n`);
+  await Bun.write(Bun.stdout, lines.join(''));
   process.exit(0);
 }
 
@@ -147,7 +145,6 @@ CLI runs as `…/claude/versions/<version>` and the pty host as `claude --bg-pty
 */
 const [argv0 = '', sub = ''] = Bun.spawnSync(['ps', '-o', 'args=', '-p', String(pid)])
   .stdout.toString()
-  .trim()
   .split(/\s+/u, 2);
 const isCli =
   /(?:^|\/)claude(?:\/versions\/[^/]+)?$/u.test(argv0) &&
@@ -157,7 +154,7 @@ const isChild = Bun.argv.includes('--child');
 if (!isNamed || !(isCli || isChild)) {
   // a sandbox that denied `ps` still read as erased (2026-10-26)
   await say(
-    '✻ cannot identify this session safely: nothing closed. Type /exit (background job: claude stop <id>).',
+    `✻ cannot identify this session safely: nothing closed. Type /exit (background job: claude stop <id>)${isErase && isNamed ? `, then ${ALL}` : ''}.`,
   );
   process.exit(1);
 }
@@ -177,7 +174,7 @@ if (!isChild) {
 // a background job is removed, which stops it ⁅verified 2026-11-23 · claude rm on a running background session stopped
 // it, removed it and the transcript was archived at once⁆; an interactive CLI gets Ctrl-C twice, then TERM ⁅verified
 // 2026-11-23 · a probe session in a held pty exited on the interrupts and its transcript was archived a second later⁆
-if (job !== undefined && job !== '') {
+if (job !== '') {
   run('claude', 'rm', short);
 } else if (isCli) {
   const INT_GAP_MS = 400;
@@ -185,24 +182,23 @@ if (job !== undefined && job !== '') {
   await Bun.sleep(INT_GAP_MS);
   hasSignalled('SIGINT');
   await Bun.sleep(Number(grace));
-  if (hasSignalled(0)) {
-    hasSignalled('SIGTERM');
-  }
+  hasSignalled('SIGTERM');
 }
 
 // what is left for a person to do, for the notification
 const owed: string[] = [];
-const attend = async (task: string, act: () => Promise<unknown>): Promise<void> => {
+const attend = async (task: string, act: () => Promise<void>): Promise<void> => {
   try {
     await act();
   } catch {
     owed.push(task);
   }
 };
+const deletion = (path: string): string => `delete ${path}`;
 const remove = async (path: string): Promise<void> =>
-  attend(`delete ${path}`, async () => {
+  attend(deletion(path), async () => {
     const folder = path.replace(/\/[^/]*$/u, '');
-    const real = await attempt(async () => fs.realpath(folder), folder);
+    const real = await attempt(fs.realpath(folder), folder);
     if (real !== folder && path.startsWith(`${claude}/`)) {
       throw new Error(`${folder} is a link`);
     }
@@ -236,7 +232,7 @@ const removePastes = async (own: string, kept: string): Promise<void> => {
     .map((hash) => `${claude}/paste-cache/${hash}.txt`);
   await Promise.all(pastes.map(async (path) => remove(path)));
   const isOdd = own.split('"contentHash"').length - 1 > hashes.length;
-  if (isOdd || pastes.some((path) => owed.includes(`delete ${path}`))) {
+  if (isOdd || pastes.some((path) => owed.includes(deletion(path)))) {
     throw new Error('a paste is left');
   }
 };
@@ -270,7 +266,7 @@ const hasLock = (): boolean => {
   // a bare descriptor: a FileHandle closes, and so unlocks, once it is collected
   const directory = process.getBuiltinModule('node:fs').openSync(claude, 'r');
   // given a descriptor, lockf leaves the lock on the open file it shares with this process
-  return Bun.spawnSync(['lockf', '-s', '-t', lockLimit, '3'], {
+  return Bun.spawnSync(['lockf', '-t', lockLimit, '3'], {
     stdio: ['ignore', 'ignore', 'ignore', directory],
   }).success;
 };
@@ -282,7 +278,7 @@ const removeFiles = async (): Promise<void> => {
   const [keys, projects] = await Promise.all([entries(temporary), entries(`${claude}/projects`)]);
   const transcripts = await Promise.all(projects.map(async (project) => entries(project)));
   // Claude Code sets a transcript aside under these names
-  const aside = new RegExp(`/${sid}\\.(?:jsonl\\.superseded|orphaned)-[^/]*$`, 'u');
+  const aside = new RegExp(`/${sid}\\.(?:jsonl\\.superseded|orphaned)-`, 'u');
   await Promise.all(
     [
       `${claude}/debug/${sid}.txt`,
@@ -295,11 +291,14 @@ const removeFiles = async (): Promise<void> => {
       ...transcripts.flat().filter((path) => aside.test(path)),
     ].map(async (path) => remove(path)),
   );
-  // a plan is `<words>-of-<id>.md`, a subagent's `…-agent-<agent>.md` ⁅since 2.1.335⁆
-  await attend(filesIn(`${claude}/plans`), async () => {
-    const plans = await scan(`plans/**/*${sid}*`);
-    await Array.fromAsync(plans, async (path) => remove(path));
-  });
+  // a plan is `<words>-of-<id>.md`, a subagent's `…-agent-<agent>.md` ⁅since 2.1.335⁆; telemetry that could not be sent,
+  // `1p_failed_events.<id>.<uuid>.json`, holds the session's id and use, no words of it ⁅verified 2027-01-01 · 150 files⁆
+  await Array.fromAsync(['plans/**', 'telemetry'], async (folder) =>
+    attend(filesIn(`${claude}/${folder.replace('/**', '')}`), async () => {
+      const named = await scan(`${folder}/*${sid}*`);
+      await Array.fromAsync(named, async (path) => remove(path));
+    }),
+  );
 };
 
 /**
@@ -314,9 +313,12 @@ const removeLines = async (): Promise<void> => {
   await Promise.all(
     [history, ...days].map(async (path) =>
       attend(linesIn(path), async () => {
-        const target = await attempt(async () => fs.readlink(path), '');
-        // the rename would put a file in the link's place
-        return target === '' ? scrub(path) : Promise.reject(new Error('a link'));
+        const target = await attempt(fs.readlink(path), '');
+        if (target !== '') {
+          // the rename would put a file in the link's place
+          throw new Error(`${path} is a link`);
+        }
+        await scrub(path);
       }),
     ),
   );
@@ -337,23 +339,19 @@ const forgetTap = async (): Promise<void> => {
   }
 };
 
-/**
-Everything the exit left of this session goes, and what does not is `owed`
-*/
-const erase = async (): Promise<void> => {
-  await Bun.sleep(Number(flush));
-  if (run('sandman', 'forget', sid) !== 0) {
-    owed.push(FORGET);
-  }
-  await removeFiles();
-  await removeLines();
-  // last: a hook may still be emitting as the CLI exits
-  await forgetTap();
-};
-if (isErase) {
-  await attend(ALL, async () =>
-    (await hasExited(Date.now() + Number(limit))) ? erase() : Promise.reject(new Error('still up')),
-  );
+if (!(await hasExited(Date.now() + Number(limit)))) {
+  owed.push(isErase ? ALL : `type /exit in it (background job: claude rm ${short})`);
+} else if (isErase) {
+  await attend(ALL, async () => {
+    await Bun.sleep(Number(flush));
+    if (run('sandman', 'forget', sid) !== 0) {
+      owed.push(FORGET);
+    }
+    await removeFiles();
+    await removeLines();
+    // last: a hook may still be emitting as the CLI exits
+    await forgetTap();
+  });
 }
 if (owed.length > 0) {
   run(
@@ -361,9 +359,10 @@ if (owed.length > 0) {
     '-e',
     'on run argv',
     '-e',
-    'display notification (item 1 of argv) with title "/forget did not finish"',
+    'display notification (item 2 of argv) with title (item 1 of argv)',
     '-e',
     'end run',
-    `Once the session has exited, ${owed.join('; ')}`,
+    `/${isErase ? 'forget' : 'end'} did not finish`,
+    `${isErase ? 'Once the session has exited, ' : 'The session is still open: '}${owed.join('; ')}`,
   );
 }

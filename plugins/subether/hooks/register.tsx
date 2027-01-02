@@ -1,12 +1,12 @@
 // subether: the first prompt's recall seed (the session's start mark too) and the recall pane, guards and the tool log,
 // the agent brief, the hold on open errors and the notice of those left, the gauge and window clock and the session-end
-// take, and the atlas of each repository a loop touches; the shift band is to come.
+// take, the atlas of each repository a loop touches and the skills its edits need; the shift band is to come.
 import type { Register } from 'claude-code';
-import { atlas, forget } from './atlas';
+import { atlas, forget, skilled } from './atlas';
 import { brief } from './brief';
 import { context, pull, take } from './context';
 import { hint, measure, start, step } from './gauge';
-import { bash, bashFailed, yml, ymlFailed } from './guard';
+import { bash, bashFailed, linebreak, yml, ymlFailed } from './guard';
 import { hold, leave } from './hold';
 import { notice } from './notice';
 import { command, opening, pane } from './pane';
@@ -34,7 +34,7 @@ export const register: Register = (on) => {
   on('prompt.submit', { origin: { kind: 'composer' } }, prompt).catch(async ($, e, next) =>
     next(e),
   );
-  // a compacted loop has lost its atlases, so each may be shown again
+  // a compacted loop has lost its atlases and skills, so each may be shown again
   on('session.compact', forget).catch(async ($, e, next) => next(e));
   // `sandman take` on every reason, under the end bound
   on('session.end', take).catch(async ($, e, next) => next(e));
@@ -57,6 +57,12 @@ export const register: Register = (on) => {
   on('tool.call', { tool: 'Bash' }, bash).catch(bashFailed);
   // deny an Edit/Write to a `.yml` path, trail the denial; fail closed too
   on('tool.call', { tool: ['Edit', 'Write'] }, yml).catch(ymlFailed);
+  // an Edit that would take a line's newline with its last words keeps it; one this hook cannot read goes on as it came
+  on('tool.call', { tool: 'Edit' }, linebreak).catch(async ($, e, next) => next(e));
+  // a loop's first edit of code a skill is for → denied with the skill's text, to be sent again
+  on('tool.call', { tool: ['Edit', 'Skill', 'Write'] }, skilled).catch(async ($, e, next) =>
+    next(e),
+  );
   // each recall the agent pulls → the pane, the result passed on as it came; a pattern, since a tool name the mod's types have not met yet fails the matcher's type
   on('tool.call', { tool: /^(?:Bash|mcp__sandman__recall)$/u }, pull).catch(async ($, e, next) =>
     next(e),

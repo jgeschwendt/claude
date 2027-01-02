@@ -14,7 +14,7 @@ const MANY = ['/r', '/s', '/t', '/u'];
 /**
 how many files with long descriptions only shorten, fold, and are not read at all
 */
-const [SHORTENED, FOLDED, UNREAD] = ['100', '400', '1001'].map(Number);
+const [SHORTENED, FOLDED, UNREAD] = ['100', '200', '1001'].map(Number);
 
 /**
 The engine beneath: a repository at each of `roots` holding `files`, an undefined one listed yet gone, the listing exiting
@@ -179,9 +179,9 @@ test('past its bytes, every description shortens', async ($, on) => {
 
 test('past them still, the deepest folders fold into a count', async ($, on) => {
   expect(await long($, on, FOLDED)).toEqual([
-    '400 source files · 400 say what they are',
+    '200 source files · 200 say what they are',
     'src/',
-    '  … 400 more in folders below',
+    '  … 200 more in folders below',
   ]);
 });
 

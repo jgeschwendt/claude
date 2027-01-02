@@ -1,6 +1,6 @@
 {
   "atoms": [
-    { "doc": "each atlas a loop has in its context, by session, agent and repository", "file": "atlas.ts", "name": "atlas", "resetBy": "/clear · /resume · /branch · a compaction" },
+    { "doc": "each atlas and skill a loop has in its context, by session, agent and repository or skill","file": "atlas.ts", "name": "atlas", "resetBy": "/clear · /resume · /branch · a compaction" },
     { "doc": "the gauge's effort flag: the main loop's last turn.step effort", "file": "gauge.tsx", "name": "effort", "resetBy": "/clear · /resume · /branch" },
     { "doc": "the gauge's last usage reading", "file": "gauge.tsx", "name": "gauge", "resetBy": "/clear · /resume · /branch" },
     { "doc": "planned · chunk 8: the band's last trail event; no atom yet", "file": null, "name": "last", "resetBy": "/clear · /resume · /branch" },
@@ -33,9 +33,15 @@
       "reads": ["atlas"], "status": "live", "writes": ["atlas"]
     },
     {
-      "catch": "pass", "chunk": 12, "does": "a compacted loop's atlases may be shown again",
+      "catch": "pass", "chunk": 12, "does": "a compacted loop's atlases and skills may be shown again",
       "effects": [],
       "event": "session.compact", "file": "atlas.ts", "fn": "forget", "id": "atlas.forget", "matcher": null,
+      "reads": ["atlas"], "status": "live", "writes": ["atlas"]
+    },
+    {
+      "catch": "pass", "chunk": 12, "does": "deny a loop's first edit of code a skill is for with that skill's text; the same edit sent again passes",
+      "effects": [{ "kind": "reply", "target": "tool deny" }, { "kind": "ui", "target": "log line" }],
+      "event": "tool.call", "file": "atlas.ts", "fn": "skilled", "id": "atlas.skilled", "matcher": { "tool": ["Edit", "Skill", "Write"] },
       "reads": ["atlas"], "status": "live", "writes": ["atlas"]
     },
     {
@@ -130,6 +136,12 @@
       "catch": "deny", "chunk": 4, "does": "deny an Edit/Write to a .yml path, marked in sandman's ledger first; fail closed",
       "effects": [{ "kind": "process", "target": "sandman mark" }, { "kind": "reply", "target": "tool deny" }, { "kind": "ui", "target": "log line" }],
       "event": "tool.call", "file": "guard.ts", "fn": "yml", "id": "guard.yml", "matcher": { "tool": ["Edit", "Write"] },
+      "reads": [], "status": "live", "writes": []
+    },
+    {
+      "catch": "pass", "chunk": 4, "does": "keep the newline of a line whose last words an Edit removes, which Edit would take with them",
+      "effects": [{ "kind": "reply", "target": "edit strings" }],
+      "event": "tool.call", "file": "guard.ts", "fn": "linebreak", "id": "guard.linebreak", "matcher": { "tool": "Edit" },
       "reads": [], "status": "live", "writes": []
     },
     {

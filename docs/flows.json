@@ -1,0 +1,309 @@
+{
+  "execute-plan": {
+    "columns": [
+      ["Read", { "kind": "agent", "name": "read", "note": "what is built" }],
+      ["Execute", { "kind": "agent", "name": "build", "note": "one stage" }],
+      ["", { "kind": "ask", "name": "gate green?", "no": ["no: one repair,", "then it stops"], "yes": "yes" }],
+      ["Review", { "kind": "skeptic", "name": "review", "note": "diff and plan" }],
+      ["Settle", { "kind": "agent", "name": "settle", "note": "mend or keep" }],
+      ["", { "kind": "skeptic", "name": "recheck", "note": "what was mended" }],
+      ["", { "kind": "end", "name": "BUILT", "note": "or what is open" }]
+    ],
+    "label": "execute-plan: a plan is read and held against the repository; each stage is built, gated and repaired once if red; then the whole diff is reviewed against the plan and each deviation is mended, which another agent checks, or kept with its reason.",
+    "loops": [["gate green?", "build", "next stage"]]
+  },
+  "gigadebug": {
+    "columns": [
+      ["Reproduce", { "kind": "agent", "name": "reproduce", "no": ["cannot: stops,", "changes nothing"] }],
+      [
+        "Investigate",
+        { "kind": "agent", "name": "data" },
+        { "kind": "agent", "name": "dependency" },
+        { "kind": "agent", "name": "environment" },
+        { "kind": "agent", "name": "recent change" },
+        { "kind": "agent", "name": "timing" }
+      ],
+      ["", { "kind": "bar" }],
+      ["", { "kind": "agent", "name": "merge", "note": "echoes are one" }],
+      [
+        "",
+        { "kind": "skeptic", "name": "cause 1" },
+        { "kind": "skeptic", "name": "cause 2" },
+        { "kind": "skeptic", "name": "cause N" }
+      ],
+      ["", { "kind": "ask", "name": "one left?", "no": ["no: stops,", "names them all"], "yes": "yes" }],
+      ["Fix", { "kind": "agent", "name": "fix", "note": "its test first" }],
+      ["", { "kind": "skeptic", "name": "verify", "note": "runs it all" }],
+      ["", { "kind": "end", "name": "cause and fix", "note": "with its test" }]
+    ],
+    "label": "gigadebug: a symptom is reproduced, five agents, or two where it is small and shows at every run, propose causes from five angles, one merges those that are the same, a tester tries to kill each cause, and only a sole survivor is fixed and verified."
+  },
+  "gigadecide": {
+    "columns": [
+      ["Frame", { "kind": "agent", "name": "frame", "note": "premises, crux" }],
+      [
+        "Advocate",
+        { "kind": "agent", "name": "option 1" },
+        { "kind": "agent", "name": "option 2" },
+        { "kind": "agent", "name": "option N" }
+      ],
+      [
+        "Attack",
+        { "kind": "skeptic", "name": "blind 1" },
+        { "kind": "skeptic", "name": "blind 2" },
+        { "kind": "skeptic", "name": "blind N" }
+      ],
+      [
+        "",
+        { "kind": "agent", "name": "compare 1" },
+        { "kind": "agent", "name": "compare 2" },
+        { "kind": "agent", "name": "compare N" }
+      ],
+      ["", { "kind": "bar" }],
+      [
+        "Judge",
+        { "kind": "agent", "name": "judge 1" },
+        { "kind": "agent", "name": "judge 2" },
+        { "kind": "agent", "name": "judge 3" }
+      ],
+      ["", { "kind": "ask", "name": "majority?", "no": ["no: names", "the probe to run"], "yes": "yes" }],
+      ["", { "kind": "end", "name": "advice", "note": "votes, dissent" }]
+    ],
+    "label": "gigadecide: the decision is framed, each option gets an advocate, an investigator who never sees the claims answers them as open questions, a third agent compares the two, and three judges vote on the tables."
+  },
+  "gigahunt": {
+    "columns": [
+      ["Scout", { "kind": "agent", "name": "scout", "note": "cuts into units" }],
+      [
+        "Hunt",
+        { "kind": "agent", "name": "correctness", "note": "each unit" },
+        { "kind": "agent", "name": "robustness", "note": "each unit" },
+        { "kind": "agent", "name": "security", "note": "each unit" }
+      ],
+      ["", { "kind": "bar" }],
+      [
+        "Verify",
+        { "kind": "skeptic", "name": "findings 1–6" },
+        { "kind": "skeptic", "name": "findings 7–12" }
+      ],
+      ["", { "kind": "end", "name": "what stands", "note": "shown or not" }]
+    ],
+    "label": "gigahunt: a scout cuts the code into units, each unit is hunted through three lenses, and its findings go six at a time to a checker who tries to reproduce and to disprove each; what stands is reported."
+  },
+  "gigamigrate": {
+    "columns": [
+      ["Survey", { "kind": "agent", "name": "survey", "no": ["gate red:", "repo left out"], "note": "counts places" }],
+      ["Prove", { "kind": "agent", "name": "hardest first", "no": ["fails: stops,", "says why"], "note": "writes a recipe" }],
+      [
+        "Change",
+        { "kind": "agent", "name": "files 1–6" },
+        { "kind": "agent", "name": "files 7–12" },
+        { "kind": "agent", "name": "the rest" }
+      ],
+      ["", { "kind": "bar" }],
+      ["Close", { "kind": "ask", "name": "green, none left?", "no": ["no: mend,", "three times at most"], "yes": "yes" }],
+      ["Review", { "kind": "skeptic", "name": "review", "note": "the whole diff" }],
+      ["", { "kind": "end", "name": "a patch per repo", "note": "and what was left" }]
+    ],
+    "label": "gigamigrate: every place that needs the change is counted by a command, the hardest are changed first and yield a recipe, the rest follow in parallel, and it closes when the gate is green and the count is zero; a skeptic then reads the whole diff."
+  },
+  "gigarank": {
+    "columns": [
+      ["Frame", { "kind": "agent", "name": "frame", "note": "what is better" }],
+      [
+        "Make",
+        { "kind": "agent", "name": "angle 1", "note": "if no items" },
+        { "kind": "agent", "name": "angle 5", "note": "if no items" }
+      ],
+      ["", { "kind": "bar" }],
+      [
+        "Compare",
+        { "kind": "agent", "name": "ten by ten" },
+        { "kind": "agent", "name": "dealt again" }
+      ],
+      ["", { "kind": "ask", "name": "few left?", "yes": "yes" }],
+      ["Vet", { "kind": "skeptic", "name": "vet", "note": "every must" }],
+      [
+        "Final",
+        { "kind": "agent", "name": "judge 1" },
+        { "kind": "agent", "name": "judge 2" },
+        { "kind": "agent", "name": "judge 3" }
+      ],
+      ["", { "kind": "end", "name": "the best few", "note": "and the order" }]
+    ],
+    "label": "gigarank: what better means is fixed first, items are made if there are none, each is ranked in two different groups of ten and the better half goes on until few are left, those are held against every must, and three judges rank them.",
+    "loops": [["few left?", "ten by ten", "no: the better half goes on"]]
+  },
+  "gigaredesign": {
+    "columns": [
+      ["Map", { "kind": "agent", "name": "scout", "no": ["gate red: stops"] }],
+      [
+        "",
+        { "kind": "agent", "name": "component 1" },
+        { "kind": "agent", "name": "component 2" },
+        { "kind": "agent", "name": "component N" }
+      ],
+      ["", { "kind": "bar" }],
+      [
+        "Design",
+        { "kind": "agent", "name": "smallest" },
+        { "kind": "agent", "name": "ideal" },
+        { "kind": "agent", "name": "by the data" }
+      ],
+      ["", { "kind": "bar" }],
+      [
+        "Judge",
+        { "kind": "skeptic", "name": "fit" },
+        { "kind": "skeptic", "name": "migration" },
+        { "kind": "skeptic", "name": "coherence" }
+      ],
+      ["Plan", { "kind": "agent", "name": "commit", "note": "to one, whole" }],
+      ["", { "kind": "ask", "name": "new shape?", "no": ["no: it holds,", "/gigarefine"], "yes": "yes" }],
+      ["", { "kind": "end", "name": "the plan", "note": "for /execute-plan" }]
+    ],
+    "label": "gigaredesign: one agent reads each component, three designers each propose a whole design from another stance, three judges score all of them on one criterion each, and one design is taken whole and written as a staged plan."
+  },
+  "gigarefine": {
+    "columns": [
+      ["Baseline", { "kind": "agent", "name": "measure", "no": ["gate red: stops"], "note": "gate, size" }],
+      [
+        "Hunt",
+        { "kind": "agent", "name": "deletion" },
+        { "kind": "agent", "name": "efficiency" },
+        { "kind": "agent", "name": "idiom" },
+        { "kind": "agent", "name": "naming" },
+        { "kind": "agent", "name": "structure" },
+        { "kind": "agent", "name": "tests" }
+      ],
+      ["", { "kind": "bar" }],
+      ["Judge", { "kind": "skeptic", "name": "judge", "note": "rules on each" }],
+      ["Apply", { "kind": "agent", "name": "apply", "note": "all, then the gate" }],
+      ["", { "kind": "ask", "name": "anything new?", "yes": "no" }],
+      ["Check", { "kind": "skeptic", "name": "check", "note": "all that changed" }],
+      ["", { "kind": "end", "name": "the ledger", "note": "faults and bugs" }]
+    ],
+    "label": "gigarefine: after a green baseline six hunters each look through one lens, a judge rules on every proposal, one agent applies what was accepted, and it goes round while a pass finds something new, three passes at most; then an agent that made none of it checks the whole change.",
+    "loops": [["anything new?", "deletion", "yes: another pass, three at most"]]
+  },
+  "gigaresearch": {
+    "columns": [
+      ["Scope", { "kind": "agent", "name": "scope", "note": "the crux first" }],
+      [
+        "Discover",
+        { "kind": "agent", "name": "open web" },
+        { "kind": "agent", "name": "primary" },
+        { "kind": "skeptic", "name": "counter" }
+      ],
+      ["", { "kind": "bar" }],
+      ["Verify", { "kind": "agent", "name": "merge", "note": "same claim, once" }],
+      [
+        "",
+        { "kind": "skeptic", "name": "page 1" },
+        { "kind": "skeptic", "name": "page 2" },
+        { "kind": "skeptic", "name": "page N" }
+      ],
+      ["Critique", { "kind": "ask", "name": "gaps left?", "yes": "no" }],
+      ["Synthesize", { "kind": "agent", "name": "write" }],
+      ["", { "kind": "end", "name": "report, ledger", "note": "every claim cited" }]
+    ],
+    "label": "gigaresearch: the question is scoped, searchers take the open web, primary sources and counter-evidence, the same claim is merged into one, one verifier per page checks what rests on it, and gaps start another round before the report is written.",
+    "loops": [["gaps left?", "open web", "yes: the gaps are the next round"]]
+  },
+  "gigareview": {
+    "columns": [
+      ["Scout", { "kind": "agent", "name": "scout", "note": "files, gate" }],
+      [
+        "Find",
+        { "kind": "agent", "name": "correctness" },
+        { "kind": "agent", "name": "fit" },
+        { "kind": "agent", "name": "premises" },
+        { "kind": "agent", "name": "references" },
+        { "kind": "agent", "name": "rules" },
+        { "kind": "agent", "name": "tests" }
+      ],
+      ["", { "kind": "bar" }],
+      [
+        "Verify",
+        { "kind": "skeptic", "name": "findings 1–6" },
+        { "kind": "skeptic", "name": "findings 7–12" }
+      ],
+      ["Fix", { "kind": "agent", "name": "fix", "note": "file by file" }],
+      ["", { "kind": "skeptic", "name": "recheck", "note": "does it hold?" }],
+      ["Gate", { "kind": "ask", "name": "green, all fixed?", "no": ["no: NO-GO,", "says what holds it"], "yes": "yes" }],
+      ["", { "kind": "end", "name": "GO" }]
+    ],
+    "label": "gigareview: six finders each read the change along one dimension, their findings go six at a time to a checker who tries to show and to disprove each, the confirmed are fixed file by file, another agent checks that each fix holds, and the gate decides between GO and NO-GO."
+  },
+  "gigaverify": {
+    "columns": [
+      ["Read", { "kind": "agent", "name": "find the texts" }],
+      [
+        "",
+        { "kind": "agent", "name": "text 1", "note": "every claim" },
+        { "kind": "agent", "name": "text N", "note": "every claim" }
+      ],
+      ["", { "kind": "bar" }],
+      [
+        "Check",
+        { "kind": "skeptic", "name": "source 1" },
+        { "kind": "skeptic", "name": "source 2" },
+        { "kind": "skeptic", "name": "source N" }
+      ],
+      ["Doubt", { "kind": "skeptic", "name": "save it?", "note": "each false one" }],
+      ["Fix", { "kind": "agent", "name": "correct", "note": "only if asked" }],
+      ["", { "kind": "skeptic", "name": "read again" }],
+      ["", { "kind": "end", "name": "true or false", "note": "claim by claim" }]
+    ],
+    "label": "gigaverify: every claim of a text is drawn out with the place that can settle it, one checker per source tests all that rests on it, a second agent tries to save each claim ruled false, and the false ones are corrected if asked, then read again by another."
+  },
+  "gigawalk": {
+    "columns": [
+      ["Ready", { "kind": "agent", "name": "clone", "no": ["checks red: stops"] }],
+      ["Map", { "kind": "agent", "name": "map", "note": "file into parts" }],
+      [
+        "Attack",
+        { "kind": "skeptic", "name": "each part" },
+        { "kind": "skeptic", "name": "each file" }
+      ],
+      ["Defend", { "kind": "agent", "name": "defend", "note": "folds or holds" }],
+      ["Land", { "kind": "agent", "name": "land", "note": "what won" }],
+      ["", { "kind": "skeptic", "name": "each folder" }],
+      ["", { "kind": "agent", "name": "make", "note": "what crosses" }],
+      ["", { "kind": "ask", "name": "all closed?", "yes": "yes" }],
+      ["Hand back", { "kind": "end", "name": "the patch", "note": "a why for each" }]
+    ],
+    "label": "gigawalk: in a clone every part and file is attacked by one agent and defended by another, what wins is landed and checked, folders are attacked last, and each part gets a second look with another question before one patch is handed back.",
+    "loops": [["all closed?", "each part", "no: a second look, another question"]]
+  },
+  "map": {
+    "columns": [
+      [
+        "A question",
+        { "kind": "flow", "name": "gigaresearch", "note": "what is known?" },
+        { "kind": "flow", "name": "gigarank", "note": "which are best?" }
+      ],
+      ["A choice", { "kind": "flow", "name": "gigadecide", "note": "which one?" }],
+      [
+        "A way",
+        { "kind": "flow", "name": "gigaredesign", "note": "new structure" },
+        { "kind": "flow", "name": "gigamigrate", "note": "one change, all over" }
+      ],
+      [
+        "The work",
+        { "kind": "flow", "name": "execute-plan", "note": "stage by stage" },
+        { "kind": "gap" }
+      ],
+      ["A check", { "kind": "flow", "name": "gigareview", "note": "GO or NO-GO" }]
+    ],
+    "edges": [
+      ["gigaresearch", "gigadecide"],
+      ["gigarank", "gigadecide"],
+      ["gigadecide", "gigaredesign"],
+      ["gigadecide", "gigamigrate"],
+      ["gigaredesign", "execute-plan"],
+      ["execute-plan", "gigareview"],
+      ["gigamigrate", "gigareview"]
+    ],
+    "label": "How the workflows hand on: gigaresearch and gigarank feed a choice made with gigadecide; that leads to a new structure by gigaredesign, built by execute-plan, or to one change in many places by gigamigrate; gigareview checks either before it is relied on."
+  }
+}

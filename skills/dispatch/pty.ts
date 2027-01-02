@@ -2,7 +2,7 @@
 // pty.ts <verb> …: hold a TUI (default `claude agents`) in a pty behind a Unix socket, so an agent with only a shell
 // can read its screen and type into it. Exit 1 with one line on stderr when a verb cannot do or verify its work.
 import { hold } from './hold';
-import { CTRL_R, CTRL_U, CTRL_X, DOWN, ESC, UP } from './keys';
+import { CTRL_R, CTRL_U, DOWN, ESC, UP } from './keys';
 
 const POLL_MS = 50;
 const PRIVATE_DIR = 0o700;
@@ -141,16 +141,6 @@ const verbs: Record<string, (...argv: string[]) => Promise<string>> = {
       ? fail(`no holder answered on ${sock}`)
       : `${sock}\n`;
   },
-  remove: async (prefix) => {
-    const before = await select(prefix);
-    const target = name(cursor(before));
-    const count = (lines: string[]): number => lines.filter((line) => name(line) === target).length;
-    // a confirm that never shows still ends below, as the row still listed
-    await step(CTRL_X, (lines) => cursor(lines).includes('ctrl+x again to remove'));
-    return (await step(CTRL_X, (lines) => count(lines) < count(before)))
-      ? `removed ${target}\n`
-      : fail(`${target} is still listed: the confirm lapsed or was refused`);
-  },
   rename: async (prefix, next) => {
     const was = name(cursor(await select(prefix)));
     const editing =
@@ -182,7 +172,7 @@ const verbs: Record<string, (...argv: string[]) => Promise<string>> = {
   },
 };
 const usage = (): never =>
-  fail('usage: pty.ts open|screen|send|select|remove|rename|close [--sock <path>] …');
+  fail('usage: pty.ts open|screen|send|select|rename|close [--sock <path>] …');
 const run = verbs[verb] ?? usage;
 const output = words.length < run.length ? usage() : run(...words);
 try {

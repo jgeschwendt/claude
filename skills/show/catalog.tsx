@@ -48,20 +48,6 @@ function isDistinct(values: unknown[]): boolean {
   const seen = new Set(values);
   return seen.size === values.length;
 }
-/**
-a record of at least one, its keys all passing `isFit`
-*/
-function keyed<T extends Schema>(
-  of: T,
-  message: string,
-  isFit: (key: string) => boolean,
-): Schema<Record<string, Infer<T>>> {
-  return refine(
-    record(of),
-    message,
-    (all) => Object.keys(all).length > 0 && Object.keys(all).every((key) => isFit(key)),
-  );
-}
 
 const words = refine(string(), 'Expected a non-empty string', (value) => value.trim() !== '');
 const maybe = optional(words);
@@ -146,10 +132,12 @@ are keyed by value, so a value is never repeated
 const choice = refine(
   props('choice', {
     id,
-    options: keyed(
-      optionShape,
+    options: refine(
+      record(optionShape),
       'Expected at least one option, each value not a whole number (JS orders those first)',
-      (value) => /^(?!\d+$).+$/u.test(value),
+      (all) =>
+        Object.keys(all).length > 0 &&
+        Object.keys(all).every((value) => /^(?!\d+$).+$/u.test(value)),
     ),
     pick: optional(enums(['many', 'one'])),
   }),
@@ -180,10 +168,9 @@ const questionShape = refine(
 const planShape = tuple([
   words,
   list(overviewShape),
-  keyed(
-    questionShape,
-    'Expected at least one question, each id a letter, then letters, digits, - or _',
-    (name) => NAME.test(name),
+  // none once every question is settled and taken off
+  refine(record(questionShape), 'Expected each id a letter, then letters, digits, - or _', (all) =>
+    Object.keys(all).every((name) => NAME.test(name)),
   ),
 ]);
 

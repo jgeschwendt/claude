@@ -21,8 +21,9 @@
 
 <header class="stack">
   <p class="eyebrow">a skill · /ab &lt;the change&gt;</p>
-  <p class="lead docs-lead">Runs the same tasks with and without one Claude Code config change, and passes or fails it by
-    a rule fixed before the first run. For a choice no batch of tasks can measure, a design or a library, use
+  <p class="lead docs-lead">Measures the same cases with and without one change, and passes or fails it by a rule fixed
+    before the first run. The method fits anything that can be measured; the runner on this page is for one kind of change,
+    to what Claude Code loads. For a choice no batch of cases can measure, a design or a library, use
     <a href="https://github.com/jgeschwendt/claude/blob/main/workflows/gigadecide.js">/gigadecide</a>.</p>
   <nav class="row docs-toc" aria-label="sections">
     <a class="pill" href="#flow">flow</a>
@@ -36,9 +37,11 @@
 <section class="docs-section" id="flow" data-component="flow">
   <header>
     <h2 class="h2">Flow</h2>
-    <p class="docs-note">The agent writes the spec and explains the result, by
-      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/SKILL.md">SKILL.md</a>; everything between is
-      the runner's, one command: <code>ab.ts &lt;spec.json&gt; &lt;out&gt;</code>.</p>
+    <p class="docs-note">The agent follows the method in
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/SKILL.md">SKILL.md</a>, and for Claude Code
+      writes the spec by
+      <a href="https://github.com/jgeschwendt/claude/blob/main/skills/ab/references/claude.md">references/claude.md</a>;
+      everything from there to the verdict is the runner's, one command: <code>ab.ts &lt;spec.json&gt; &lt;out&gt;</code>.</p>
   </header>
   <figure class="figure fig">
     <ol class="fig-rail" style="--stations: 5">

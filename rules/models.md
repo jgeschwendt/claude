@@ -1,11 +1,22 @@
 # Models
 
-Delegated work sets `model` by what it leaves to judgement; an unset one inherits the session's.
+The top tier is `fable`, the everyday tier `opus`, the tier below it `sonnet`. Delegated work sets both `model` and `effort`; unset, either can come from the session.
 
-- **`fable` → only when he names it for the work,** never picked by an agent, a workflow or a skill: hard thinking (a design, a diagnosis, a plan, a synthesis) and visual design are `opus`'s too. ⁅since 2026-12-26 · sandman-review form: "opus 5.6 should be used for most everything, i will specify when fabel is to be used - opus 5.6 is better than fabel and fabel burns too many tokens"⁆
-- **All code, tests, docs and prose → `opus`,** however subtle: an implementation, a fix, a plan stage, a page rewrite, a doc pass. Never `sonnet` or lower for code. ⁅since 2026-12-03 · "don't use sonnet for codeing"⁆ ⁅since 2026-12-17 · bifrost gpui plan: "opus should build code not fable"⁆
-- **No judgement left → `sonnet`.** Only work any run would finish the same way, at any scale: a rename, a reference sweep, a mass edit specified to the line; one that decides anything per site is code. ⁅since 2026-12-03 · "sonnet should be given tasks where there is no judgement left - it would always produce the same output - a rename is a good example"⁆
-- **Read-only search → `sonnet`,** unless a miss matters: a sweep behind a "complete", "nothing unread" or coverage claim is verification. ⁅since 2026-12-03 · "as long as it won't miss"⁆
-- **Research, review, verification, judging → `opus`, pinned,** never inherited: a fan-out inheriting a `fable` session spends the week's `fable` (4 quick gigaresearch runs, 294 agents, half of 2026-12-07 → 08). Sessions default to `opus` (`user/settings.json`). ⁅since 2026-12-08 · fable-burn form: pin by role, opus session default; was inherit since 2026-12-03⁆
-- **A session a tool or routine spawns to run unattended → `opus`,** code or not: hud's and bifrost's standing sessions and forks, a routine's headless worker. The spawn site passes `--model opus`; the roles above are for work an attended session delegates. ⁅since 2026-11-25 · "opus is a better bg agent"; routines 2026-12-09 · senses-absorb's worker started on fable: "it should use opus instead"⁆
-- **Local model work → oMLX, driven by pi, only**: LM Studio and ollama models are for probes, never a walker, worker or fleet. cortex is rift's, never a dependency of other work; once our tools are stable on pi, a Rust harness of our own replaces it. ⁅since 2026-12-19 · line-walk: "only use omlx the others are for probes"⁆ ⁅since 2026-12-20 · recruiter form: "i don't want to lean on cortex anymore … cortex is for rift, we should use pi to start then we roll our own rust harness after we are stable on pi"⁆
+**Model is how much it knows.**
+
+- **`opus` by default**: code, tests, docs, design, research, review, judging, and every session that runs unattended.
+- **`sonnet` when no judgement is left**: an edit specified to the line, or a read-only search where a miss costs nothing.
+- **`haiku` for many small, alike jobs something else checks**: classify, extract, route, or summarize one item each.
+- **`fable` only when he asks or you are stuck**: the same problem unsolved after two different attempts, each checked. Hand that one question to one agent, at `high`, with what was tried, and say so.
+- **Local models run on oMLX, driven by pi**; LM Studio and ollama are for probes.
+
+**Effort is how much it reads, runs and checks.**
+
+- **`medium` by default**: work with a clear scope, a feature or a page.
+- **`low` when something else checks the result**: a command run and reported, an edit specified to the line, a first sketch.
+- **`high` when a mistake would pass unseen**: a bug in existing code, a review, a verdict, security, a migration.
+- **`xhigh` only after `high` fell short; `max` only on his word**: it costs far more, often for nothing.
+
+**When a result falls short**, change the first that is true, for that task only: it lacked context, give it; it skipped files or checks, raise effort one level; it read everything, tried and is still wrong, raise the model.
+
+You cannot change your own effort: hand the hard part to an agent, or ask him for `/effort`. Fast mode and ultracode are his to turn on.

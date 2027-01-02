@@ -1,5 +1,5 @@
 // What each level of kanōn prints, as lines: its count and fields first, long lists cut with how much was cut, and last
-// the command that most often follows (rules/agent-cli.md).
+// the command that most often follows (skills/agent-cli).
 import { choiceRow, choicesBy, choicesOf, otherSides } from './choice';
 import type { Family, Index, Question, Shown, Structure, Text } from './corpus';
 

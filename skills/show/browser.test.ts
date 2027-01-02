@@ -22,7 +22,7 @@ const BROWSER = String(Bun.which('agent-browser'));
 const SESSION = `show-test-${process.pid}`;
 const root = mkdtempSync('/tmp/show-');
 const children: Bun.Subprocess[] = [];
-Object.assign(Bun.env, { SHOW_NO_BROWSER: '1', XDG_STATE_HOME: root });
+Object.assign(Bun.env, { SHOW_NO_BROWSER: '1', SHOW_READER: '', XDG_STATE_HOME: root });
 
 const browse = (...argv: string[]): string =>
   Bun.spawnSync([BROWSER, ...argv], { env: { ...process.env, AGENT_BROWSER_SESSION: SESSION } })

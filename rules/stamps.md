@@ -1,17 +1,14 @@
 ---
 paths:
-  - '**/*.{js,md,ts,tsx}'
+  - '**/*.{css,exs,html,js,md,rs,sh,toml,ts,tsx,yaml}'
 ---
 
 # Stamps
 
-Stamp what a future editor must re-ground—rules, standing claims, incident-derived exceptions—never prose whose truth doesn't age.
+A stamp dates a claim that can go stale, so the next editor knows what to check again. Its brackets let one search for `⁅` find them all.
 
-Wrap each stamp in quill brackets, `⁅ ⁆`, so one grep finds them all, every unchecked claim included.
+- `⁅measured 2026-07-19 · <what was counted>⁆`: a number we worked out.
+- `⁅since 2026-07-19 · <source>⁆`: when a rule began, and on whose word; never git's.
+- `⁅unverified 2026-07-19 · <why>⁆`: not checked yet; `⁅verified 2026-07-19⁆` replaces it.
 
-Dates are ISO (`2026-07-19`), never the `MM/DD/YY` commit-subject format.
-
-- `⁅measured <date> · <source>⁆`—an analytical result: a count, ratio, or benchmark derived rather than read; the source names what was counted, so the next editor can re-derive it.
-- `⁅since <date> · <source>⁆`—when a rule or claim began or changed meaning; the source is external—a vendor doc, API behavior, a decision thread—never git.
-- `⁅unverified <date> · <reason>⁆`—a claim that couldn't be checked.
-- `⁅verified <date>⁆`—the last live check; replaces `⁅unverified …⁆` once checked.
+They go in a docs page, a skill's body or a source comment; never in a CLAUDE.md, an AGENTS.md, a rule or a description, where every session pays for them.

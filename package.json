@@ -6,7 +6,8 @@
   "repository": "git@github.com:jgeschwendt/claude.git",
   "type": "module",
   "imports": {
-    "#loose": "./scripts/loose.ts"
+    "#loose": "./scripts/loose.ts",
+    "#runs": "./scripts/runs.ts"
   },
   "scripts": {
     "test": "scripts/test.ts"

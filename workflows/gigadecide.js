@@ -20,29 +20,29 @@ export const meta = {
 };
 
 const a = typeof args === 'string' ? { decision: args.trim() } : (args ?? {});
+const KEYS = ['context', 'criteria', 'decision', 'options'];
+const odd = Object.keys(a).filter((k) => !KEYS.includes(k));
+if (odd.length || !a.decision)
+  throw new Error(`gigadecide takes the decision as text, or {${KEYS}}; got ${odd}`);
 const arr = (items) => ({ items, type: 'array' });
-const list = (x) => [x].flat().filter(Boolean).join('; ');
+const list = (x) =>
+  [x]
+    .flat()
+    .filter(Boolean)
+    .map((each) => (typeof each === 'string' ? each : JSON.stringify(each)))
+    .join('; ');
 const name = (o) => o.split(':')[0].trim();
 const obj = (properties) => ({ properties, required: Object.keys(properties), type: 'object' });
-const out = (reason, rest) => ({
-  crux: null,
-  options: [],
-  premisesUnchecked: [],
-  probe: null,
-  reason,
-  split: false,
-  verdict: null,
-  votes: [],
-  ...rest,
-});
+// an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const run = (phase, label, prompt, schema) =>
-  agent(prompt, { label, model: 'opus', phase, schema });
+  agent(prompt, { effort: 'high', label, model: 'opus', phase, schema }).catch((e) =>
+    log(`${label}: ${e.message}`),
+  );
 const str = { type: 'string' };
 const JUDGES = 3;
 const READ_ONLY =
-  'Change nothing in the repo or its checkout: probes, prototypes and benchmarks go in a fresh directory from mktemp -d.';
+  'Change nothing in the repo or its checkout: probes, prototypes and benchmarks go in a fresh directory from mktemp -d. Others probe this machine at the same moment: run anything heavy or timed (a build, a suite, a benchmark) only as `lockf -k -t 1800 "$TMPDIR/heavy.lock" sh -c \'<command>\'`, in the background, since it may wait for others, and hold your turn with a blocking wait until it ends: answering before then kills it. Exit 75 means the turn never came: run it without, and say so. Stop a run of yours that hangs: it holds up the rest.';
 const STATUS = { enum: ['contradicted', 'unverified', 'verified'], type: 'string' };
-if (!a.decision) return out('no decision given');
 const CASE = [
   `Decision: ${a.decision}`,
   a.options && `Options the caller has: ${list(a.options)}`,
@@ -56,7 +56,7 @@ phase('Frame');
 const fr = await run(
   'Frame',
   'frame',
-  `${CASE}\n\nFrame this decision before anyone argues for an option. Restate it in your own words, stripped of any causal or preferential vocabulary it arrived in: a question that names a favourite has half-answered itself. List every premise the request hands down, stated or not; check the cheap ones live, and mark one checked only when you observed it, with the observation as evidence. Widen the options past incumbent versus challenger: keep any the caller listed, and always include the boring option and doing nothing. Each option is a short distinct name, a colon, then one line. State the criteria, the caller's first, each with the observable that would distinguish the options on it. Name the crux: the one fact that, once known, would flip the choice. ${READ_ONLY}`,
+  `${CASE}\n\nFrame this decision before anyone argues for an option. Restate it in your own words, stripped of any causal or preferential vocabulary it arrived in: a question that names a favourite has half-answered itself. List every premise the request hands down, stated or not; check the cheap ones live, and mark one checked only when you observed it, with the observation as evidence. Widen the options past incumbent versus challenger: keep any the caller listed, and always include the boring option and doing nothing. At most five beyond the caller's own: each is argued, attacked and judged at full cost, so options that differ only in degree are one option, and one that a premise you checked already rules out is left out and named among the premises. Each option is a short distinct name, a colon, then one line. State the criteria, the caller's first, each with the observable that would distinguish the options on it. Name the crux: the one fact that, once known, would flip the choice. ${READ_ONLY}`,
   obj({
     criteria: arr(obj({ criterion: str, observable: str })),
     crux: str,
@@ -65,9 +65,12 @@ const fr = await run(
     premises: arr(obj({ checked: { type: 'boolean' }, evidence: str, premise: str })),
   }),
 );
-if (!fr) return out('frame agent failed');
+if (!fr) return { stopped: 'the first agent died: nothing was framed' };
 const FRAME = `Decision: ${fr.decision}\nOptions:\n${fr.options.join('\n')}\nCriteria:\n${fr.criteria.map((c) => `${c.criterion}, distinguished by ${c.observable}`).join('\n')}\nCrux: ${fr.crux}${a.context ? `\nRead: ${list(a.context)}` : ''}`;
-const premisesUnchecked = fr.premises.filter((p) => !p.checked).map((p) => p.premise);
+// an option a checked one rules out is named only here
+const premises = fr.premises.map(
+  (p) => `${p.checked ? 'checked' : 'unchecked'}: ${p.premise} (${p.evidence || 'no evidence'})`,
+);
 
 const weighed = await pipeline(
   fr.options,
@@ -75,7 +78,7 @@ const weighed = await pipeline(
     run(
       'Advocate',
       name(o),
-      `${FRAME}\n\nBuild the strongest honest case for one option, as if you held it: ${o}\nGather the evidence live: run it, measure it, read the actual source or docs; recall counts for nothing. Return each load-bearing claim separately, with its evidence and an open question whose answer settles it, worded so it neither reveals nor leans toward your answer ("which versions does it support?", never "does it support v3?"). State its real costs, how reversible it is once adopted, and the observation that would kill it. ${READ_ONLY}`,
+      `${FRAME}\n\nBuild the strongest honest case for one option, as if you held it: ${o}\nGather the evidence live: run it, measure it, read the actual source or docs; recall counts for nothing. Return the claims the choice would turn on, six at most, each separately, with its evidence and an open question whose answer settles it, worded so it neither reveals nor leans toward your answer ("which versions does it support?", never "does it support v3?"). State its real costs, how reversible it is once adopted, and the observation that would kill it. ${READ_ONLY}`,
       obj({
         claims: arr(obj({ claim: str, evidence: str, question: str })),
         costs: str,
@@ -87,7 +90,7 @@ const weighed = await pipeline(
     adv,
     att: await run(
       'Attack',
-      name(o),
+      `attack ${name(o)}`,
       `${FRAME}\n\nOption under scrutiny: ${o}\nAnswer each open question below, in order, from evidence you gather yourself: run it, measure it, read the source or docs; recall counts for nothing. Say plainly when you could not find out.\n${adv.claims.map((c, i) => `${i + 1}. ${c.question}`).join('\n')}\nThen run a premortem: this option was chosen and had failed six months on; give the most likely reasons. Last, try to trip this kill observation and report whether it occurred: ${adv.kill}\n${READ_ONLY}`,
       obj({
         answers: arr(obj({ answer: str, evidence: str })),
@@ -118,12 +121,10 @@ const weighed = await pipeline(
     };
   },
 );
-fr.options.forEach(
-  (o, i) =>
-    weighed[i] || log(`${name(o)}: its advocate, attacker or checker died; excluded from judging`),
-);
+// its advocate, attacker or checker died, so no judge could choose it: no verdict stands over its head
+const lost = fr.options.filter((_, i) => !weighed[i]).map(name);
 const options = weighed.filter(Boolean);
-if (!options.length) return out('every option lost an agent', { crux: fr.crux, premisesUnchecked });
+if (!options.length) return { stopped: 'every option lost an agent', crux: fr.crux, premises };
 const status = Object.fromEntries(options.flatMap((o) => o.claims.map((c) => [c.id, c.status])));
 const table = (o) =>
   `${o.name}\nCosts: ${o.costs}\nReversibility: ${o.reversibility}\nKill observation: ${o.kill}\nPremortem: ${o.premortem.join('; ')}\nClaims:\n${o.claims.map((c) => `[${c.id}] ${c.status}: ${c.claim} (investigator: ${c.answer})`).join('\n')}`;
@@ -149,28 +150,41 @@ const votes = (
     ),
   )
 ).filter(Boolean);
+const dead = JUDGES - votes.length;
 const count = (n) => votes.filter((v) => v.choice === n).length;
 const top = options.map((o) => o.name).sort((x, y) => count(y) - count(x))[0];
-const open = votes.find((v) => status[v.crux] === 'unverified');
 const majority = count(top) * 2 > JUDGES;
+// what an outvoted judge leaned on does not hold back the rest: it stands in the dissent
+const open = votes.find((v) => status[v.crux] === 'unverified' && (!majority || v.choice === top));
 const dissent = votes.filter((v) => v.choice !== top).map((v) => `${v.choice}: ${v.change}`);
-return out(
-  open
-    ? `the crux rests on unverified claim ${open.crux}: run the probe`
-    : !majority
+const verdict = majority && !open && !lost.length ? top : null;
+// the outcome leads: a caller is shown only the head of a long result
+return {
+  verdict,
+  reason: [
+    lost.length && `never judged, an agent of theirs died: ${lost.join(', ')}`,
+    open && `the crux rests on unverified claim ${open.crux}`,
+    dead && `${dead} of ${JUDGES} judges died`,
+    !majority
       ? 'no majority'
-      : dissent.length
-        ? `split; dissent: ${dissent.join(' · ')}`
-        : count(top) === JUDGES
-          ? 'unanimous'
-          : 'majority of the judges that returned',
-  {
-    crux: fr.crux,
-    options,
-    premisesUnchecked,
-    probe: (open ?? votes.find((v) => v.choice === top))?.probe ?? null,
-    split: majority && count(top) < JUDGES,
-    verdict: majority && !open ? top : null,
-    votes,
-  },
-);
+      : `${count(top)} of ${JUDGES} judges chose ${top}${dissent.length ? `; dissent: ${dissent.join(' · ')}` : ''}`,
+  ]
+    .filter(Boolean)
+    .join('; '),
+  next: verdict
+    ? 'the choice is the owner’s; one that reshapes the code goes to /gigaredesign, one change made in many places to /gigamigrate'
+    : open
+      ? 'run the probe, then decide again with its result in `context`'
+      : lost.length
+        ? 'run it again: the choice is not among all the options'
+        : dead
+          ? 'run it again: too few judges were left to agree'
+          : 'the judges do not agree: run the probe, or the owner chooses on the dissent',
+  probe: (open ?? votes.find((v) => v.choice === top))?.probe ?? null,
+  scale: { size: fr.options.length, unit: 'options', found: verdict ? 1 : 0 },
+  crux: fr.crux,
+  lost,
+  premises,
+  options,
+  votes,
+};

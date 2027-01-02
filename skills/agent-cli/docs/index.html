@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>agent-cli</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="agent-cli">
+
+<header class="appbar">
+  <h1 class="appbar-title">agent-cli</h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /agent-cli</p>
+  <p class="lead docs-lead">A CLI is a program run by typing its name and some words after it. Ours are run mostly by
+    agents, which pay for every word printed and every extra run, so this skill says what each should print:
+    <a href="https://github.com/jgeschwendt/claude/blob/main/skills/agent-cli/SKILL.md">SKILL.md</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#loads">when it loads</a>
+    <a class="pill" href="#axi">what comes from AXI</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="loads" data-component="loads">
+  <header>
+    <h2 class="h2">When it loads</h2>
+    <p class="docs-note">Two ways, so that no work on a CLI goes without it.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>by the task</strong> — asked to design or review a CLI, the agent loads it from its description.</li>
+    <li><strong>by the code</strong> — the first edit of code that reads its arguments or prints is stopped once and
+      answered with the skill's text (<a href="/plugins/subether/#skills">subether, Skills</a>).</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="axi" data-component="axi">
+  <header>
+    <h2 class="h2">What comes from AXI</h2>
+    <p class="docs-note"><a href="https://github.com/kunchenguid/axi">AXI</a> is ten published principles for CLIs that
+      agents use. Seven are taken as they are; three differ.</p>
+  </header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>AXI</th><th>ours</th><th>why, and what would change it</th></tr></thead>
+    <tbody>
+      <tr><td>1 · print TOON, a compact form of JSON</td><td>plain lines</td><td>TOON is short beside JSON, and plain lines
+        are as short: one list of ours took 1,226 bytes as JSON, 1,029 as TOON and 1,019 as lines ⁅measured
+        2026-12-13⁆. A list that TOON prints much shorter would change it.</td></tr>
+      <tr><td>6 · errors on stdout</td><td>the channel is left to the tool</td><td>Claude Code shows an agent both
+        channels. An agent that saw stdout alone would change it.</td></tr>
+      <tr><td>7 · the tool adds its state to each session's start</td><td>left out</td><td>Every session would pay for
+        every tool. subether already brings what a session needs; a tool needed in most sessions would change it.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/agent-cli">source · skills/agent-cli</a>
+</nav>
+
+</main>
+</body>
+</html>

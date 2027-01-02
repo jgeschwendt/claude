@@ -98,12 +98,14 @@ summary .work { display: block; }
   <p class="eyebrow">a skill · /kanōn</p>
   <p class="lead docs-lead">How a story or a text decides when a thing is finished, who judges the judges, how the
     loser's view is kept: structures from the world's epics, scripture, drama, tales, novels, argument and verse, for
-    whoever designs how work moves and is judged. A <em>kanōn</em> is Greek for the measuring rod. Where things live is
-    its sister's subject, <a href="/skills/taxonomy/">taxonomy</a>.</p>
+    any engineering question that one look at the code, the docs or a test will not settle. A <em>kanōn</em> is Greek for the
+    measuring rod. Its sister, <a href="/skills/taxonomy/">taxonomy</a>, goes deeper on where things live.</p>
   <nav class="row docs-toc" aria-label="sections">
     <a class="pill" href="#questions">questions</a>
     <a class="pill" href="#choices">choices</a>
     <a class="pill" href="#making">how it was made</a>
+    <a class="pill" href="#changing">changing it</a>
+    <a class="pill" href="#adding">adding to it</a>
   </nav>
 </header>
 
@@ -149,6 +151,78 @@ summary .work { display: block; }
       an opened text.</li>
     <li><strong>hardly touched</strong> — the largest gaps: Manas, Antar, Kamban, most epics after 1700, Strindberg, Racine,
       Chikamatsu's plays, Caribbean drama, and the texts of Bascom's dilemma tales.</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="changing" data-component="changing">
+  <header>
+    <h2 class="h2">Changing how it is found</h2>
+    <p class="docs-note">A change to the questions, the families or the search goes live only when it beats what is there on
+      real problems: two runs of the old and one of the new, five answers to each problem, every answer graded blind and by
+      itself.</p>
+  </header>
+  <p>On 40 real problems the 15 questions found something useful for each, and two runs of them differed by as much as these
+    gained or lost ⁅measured 2026-12-29 · two blind judges, the same grade on four answers in five⁆:</p>
+  <ul class="stack claims" role="list">
+    <li><strong>six questions more</strong> (safety, rule, telling, promise, stamina, help) — 133 useful answers of 200,
+      against 144 and 144.</li>
+    <li><strong>ranked words over three troubles written for each structure, beside the questions</strong> — 142 against 130,
+      for more calls. In use its lists were mostly beside the point.</li>
+    <li><strong>search by meaning</strong> (embeddings) on the problem as written — 52 against 130.</li>
+    <li><strong><code>find</code> over the advice and the families' questions too</strong>, tried together with the
+      <code>also in</code> lines, the way back from a passage and each core's <code>not</code> — 127 against 134 and 135. Kept
+      all the same: they are no better way to an answer, but a <code>find</code> that says 0 of a word kanōn holds is false.</li>
+    <li><strong>one or two more families for each of 3,915 structures that stood in one</strong>, by what its
+      <code>take</code> answers and not only by what happens in the tale — 147 against 136, no more than chance, and 40 families
+      show 82 % of all that fits against 67 %. Kept for the second.</li>
+  </ul>
+  <p>A change to SKILL.md, its header included, is tested too before it goes live: someone who did not write it lays the two
+    texts side by side and names every rule lost or altered, then the same problems are answered from each, and it must do no
+    worse. ⁅since 2027-01-01 · "this is our engineering manual no mistakes here"⁆ The first such reading found seven rules lost
+    or blurred in a draft its writer thought whole, and three statements false in the text it was to replace. Mended and a third
+    shorter, it gave 97 useful answers of 100, against 91 of 97 from the old ⁅measured 2027-01-01 · 20 real problems, one blind
+    judge each⁆.</p>
+  <p>What opens it is the header and one line in the owner's <code>CLAUDE.md</code>, and the line does most of it: of 28
+    questions it should open on, the header before opened none, the one in use 5, and with the line 20; on 6 plain lookups none
+    did ⁅measured 2027-01-01 · each question once under each, 102 runs⁆.</p>
+</section>
+
+<section class="docs-section" id="adding" data-component="adding">
+  <header>
+    <h2 class="h2">Adding to it</h2>
+    <p class="docs-note">The index by question is <code>docs/kanon.json</code>; the sources are in <code>docs/texts/</code>: a
+      file for each text read whole (<code>iliad.json</code>), a folder for a long work (<code>bible/job.json</code>,
+      <code>divine-comedy/inferno.json</code>), <code>searched.json</code> for the rest.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>each text is worked on by itself</strong> — its file holds a structure's sources there under the structure's
+      id, and only a new structure or a changed count of sources or list of works touches the index. A text read whole gets its
+      own file and <code>whole</code> in the index's <code>texts</code>; a book of the Bible has its own file even where it was
+      only searched. <code>scripts/charts.ts</code> holds the files and the index to each other. ⁅since 2026-12-28 · "split so we
+      can work each text independently, a folder for long works like the bible, each book deserves its own file too"⁆</li>
+    <li><strong>nothing found is left out</strong> — a weak or common structure is ranked low, never dropped; two with one
+      mechanism become one entry that keeps every source, each with its own place and account; and each opens down to the passage
+      itself. ⁅since 2026-12-27 · "i want all the structures of these texts i want nothing left out, it should be deduped but all
+      sources should exist … it should be able to unravel fully into these texts"⁆</li>
+    <li><strong>read a work whole</strong>, every section accounted for; never search it for likely places. Searching found one
+      in fifty of what a whole reading does.</li>
+    <li><strong>three readers, and no step can be left out</strong> — someone who did not find it reads the text whole too,
+      checks each source against it (the account, the quote, and whether it shows the mechanism it stands under), and adds what
+      the first missed, about one in seven; a third checks those. The second reader mended 36 % of 5,934 sources, the third 62 %
+      of 847, most often for a motive told as if the text said it, an ending left out, or a detail from another book that tells
+      the same story. ⁅measured 2026-12-28 · the checks of Job to Revelation⁆</li>
+    <li><strong>a new one joined to a held one gets a second look</strong> — one join in fifteen hid a structure or stood under
+      the wrong one.</li>
+    <li><strong>where it stands</strong> — a new structure's <code>family</code> is what happens in it; <code>alsoIn</code> is
+      every other question its <code>take</code> answers, one or two as a rule. A family over 16 is split into narrower questions
+      (<code>under</code>), which <code>scripts/charts.ts</code> checks.</li>
+    <li><strong><code>opened</code> is for the text itself</strong> — an article or a study guide about it is
+      <code>recalled</code>.</li>
+    <li><strong>choices hold the structures that oppose each other</strong> — only where one situation leaves a choice, not
+      where both can be done, in turn or in different parts; on a side stand those whose <code>take</code> gives its advice, not
+      all that touch it. <code>decides</code> stands only where the sources of both sides show it, else what a reader thinks goes
+      in <code>reader</code>. Whoever finds an opposed pair does not judge it: someone else opens both and tries to break
+      it.</li>
   </ul>
 </section>
 

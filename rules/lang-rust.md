@@ -7,18 +7,10 @@ paths:
 
 # Rust
 
-## Lints
-
-- **Every crate carries `jgeschwendt/rust`'s `lints.toml` verbatim in its `Cargo.toml`, and its `clippy.toml` keys**; the `lints` binary there checks and syncs them. Everything is on: a drift hit is fixed in code, and an opt-out is one rule with its reason, never a blanket one.
-- **Unsafe code is denied with a reason**; a crate that needs FFI gathers every unsafe block into one file named for the system it calls (`src/macos.rs`) behind safe wrappers, under one `#![expect(unsafe_code, reason = "…")]`. ⁅since 2026-12-26 · "should we shift to macos.rs"; was `src/sys.rs`⁆
-- **Integration tests are one binary**: `tests/main.rs` with one `mod` per file, and `autotests = false`, so shared helpers compile once and `dead_code` and `single_call_fn` see every caller. Never add a helper just to give a lint a second caller.
-
-## Shape
-
-- **Rust meets another runtime at a CLI boundary, never a NIF.**
-- **A declaration's comment is a `///` docblock.**
-- **A Rust choice left to the owner is taught on a hud page**, with real before/after code from the repo in plain terms, then the choice.
-
-## Async
-
-- **Await an aborted tokio task before notifying its `Notify`**: `abort()` leaves its parked `notified()` waiter in place until the task is next polled, so an immediate `notify_one` wakes the dead waiter instead of storing a permit.
+- **A new repo starts from the lint tables in `gigantic-code/tools`' root `Cargo.toml` and its `clippy.toml`**, and owns its copy from then on. A hit is fixed in the code, never by a helper that only feeds the lint; an opt-out is one lint with its reason.
+- **Unsafe code lives in one file named for the system it calls** (`src/macos.rs`), behind safe wrappers, under one `#![expect(unsafe_code, reason = "…")]`; the crate's `forbid` becomes `deny`, with its reason.
+- **A declaration's comment is a `///` docblock**, a private one's too.
+- **Two or more integration test files are one binary**: `tests/main.rs` with a `mod` per file, and `autotests = false`, so helpers compile once and the lints see every caller.
+- **A test of closed output writes to a socket shut for writing, never a pipe with its reader dropped**: on macOS another test's child can inherit the reader, and the write succeeds.
+- **Elixir runs our Rust as a separate program**, never loaded into its own process (a NIF).
+- **A scratch `CARGO_HOME` or `RUSTUP_HOME` under mise needs a scratch `HOME` and `MISE_DATA_DIR` too**, or mise re-points the toolchain for every session on the machine.

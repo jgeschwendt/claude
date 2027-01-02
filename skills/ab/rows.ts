@@ -29,13 +29,9 @@ const fraction = refine(float(), 'a fraction in [0, 1]', (value) => value >= 0 &
 const jqCheck = object('jq', { jq: string() });
 const runCheck = object('run', { run: words });
 const probeShape = object('probe', { marker: string(), prompt: string(), tools: words });
-// A takes no probe of its own: B's runs under both
-const armA = object('arm A', { args: words, model: optional(string()) });
-const armB = object('arm B', {
-  args: words,
-  model: optional(string()),
-  probe: optional(probeShape),
-});
+const arm = { args: words, model: optional(string()) };
+const armA = object('arm A', arm);
+const armB = object('arm B', { ...arm, probe: optional(probeShape) });
 const tokensRule = object('tokens', { cut: fraction, kind: enums(['tokens']) });
 const qualityRule = object('quality', { kind: enums(['quality']), rise: fraction });
 const taskShape = object('task', {
@@ -46,7 +42,6 @@ const taskShape = object('task', {
   tools: words,
 });
 const specShape = object('spec', {
-  // [A, B]: today, and today plus the change
   arms: tuple([armA, armB]),
   concurrency: optional(atLeastOne),
   model: optional(string()),
@@ -118,16 +113,15 @@ type Invocation = {
 /**
 the `claude -p` argv of one run under `arm`, whose own model, if set, replaces the spec's
 */
-const claudeCommand = (call: Invocation): string[] => {
-  const {
-    arm: { args, model = call.model },
-    prompt,
-    session,
-    specDirectory,
-    tools,
-    wt,
-  } = call;
-  // `{dir}` is the spec's directory: a run's cwd is its own scratch, so a relative path would miss
+const claudeCommand = ({
+  arm: { args, model: own },
+  model,
+  prompt,
+  session,
+  specDirectory,
+  tools,
+  wt,
+}: Invocation): string[] => {
   const resolved = args.map((word) => word.replaceAll('{dir}', () => specDirectory));
   const where = wt === '' ? [] : ['--add-dir', wt];
   // the prompt after `--`, or a variadic tool flag swallows it; no tools is `--tools ""`, since an empty
@@ -139,7 +133,7 @@ const claudeCommand = (call: Invocation): string[] => {
     'claude',
     '-p',
     '--model',
-    model,
+    own ?? model,
     '--output-format',
     'json',
     ...resolved,
@@ -153,9 +147,8 @@ const claudeCommand = (call: Invocation): string[] => {
 };
 
 /**
-tool uses by name, failed tool results, and uses of a tool outside `allowed`, run or denied: `--allowedTools` lets one
-run whenever the owner's own permissions allow it. A scoped grant, `Bash(git diff:*)`, counts as its tool's name, so a use
-outside its scope is not in `stray`
+tool uses by name, failed tool results, and uses of a tool outside `allowed`, run or denied, where a scoped grant,
+`Bash(git diff:*)`, counts as its tool's name
 */
 const tally = (
   text: string,
@@ -181,8 +174,10 @@ const tally = (
   };
 };
 
+const sum = (group: readonly Row[], pick: (row: Row) => number): number =>
+  group.reduce((total, row) => total + pick(row), 0);
 const mean = (group: readonly Row[], pick: (row: Row) => number): number =>
-  group.length === 0 ? 0 : group.reduce((sum, row) => sum + pick(row), 0) / group.length;
+  group.length === 0 ? 0 : sum(group, pick) / group.length;
 const signed = (value: number): string => `${value >= 0 ? '+' : ''}${value.toFixed(1)} %`;
 /**
 the summary table's columns after task and arm: each heading with its figure for a group of runs
@@ -197,7 +192,7 @@ const COLUMNS: readonly { cell: (group: readonly Row[]) => string; label: string
   { cell: (group) => mean(group, (row) => row.turns).toFixed(TURN_PLACES), label: 'turns' },
   { cell: (group) => mean(group, (row) => row.cost).toFixed(COST_PLACES), label: 'cost $' },
   { cell: (group) => mean(group, (row) => row.seconds).toFixed(1), label: 'seconds' },
-  { cell: (group) => String(group.reduce((sum, row) => sum + row.stray, 0)), label: 'stray' },
+  { cell: (group) => String(sum(group, (row) => row.stray)), label: 'stray' },
 ];
 
 export {
@@ -214,5 +209,6 @@ export {
   rowShape,
   signed,
   specShape,
+  sum,
   tally,
 };

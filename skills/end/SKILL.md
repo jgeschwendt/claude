@@ -6,9 +6,7 @@ argument-hint: '[condition]'
 
 # /end
 
-$ARGUMENTS
-
-The owner is done with this session and wants it closed for him once the work is. An argument names what must hold first; none means what is already in flight.
+Condition: $ARGUMENTS
 
 ## Before closing
 
@@ -18,16 +16,16 @@ The owner is done with this session and wants it closed for him once the work is
 - A background job that owes a `result:` line writes it now.
 - If the condition cannot be met, say why and do not close.
 
-Then give the final report, only what changed since this session's last report: nothing changed is one line, "nothing owed", and the close; otherwise three buckets, a line apiece: **done**, **parked**, **needs you**.
+Then the final report: **done** since the last report, and all that is still **parked** or **needs you**, reported before or not, a line apiece. None of the three: "nothing owed".
 
 ## Close
 
-The last action of the turn; write nothing after it.
+The last action of the turn:
 
 ```sh
 bun "${CLAUDE_SKILL_DIR}/session.ts"
 ```
 
-`▸ ending <id>` means the close is underway: a background job is removed from the sessions list with `claude rm`, which also stops it, as ctrl+x twice does there, and keeps the conversation, an interactive CLI interrupted, and the exit archives the transcript ⁅verified 2026-11-23 · both, each by a probe session⁆. Any other line is a fallback to relay as it stands: the session is still open.
+`▸ ending <id>`: the close is underway; write nothing after it. Any other line: the session is still open; relay the line as it stands.
 
-A message from him before the close lands wins: the ending is cancelled unless he repeats it.
+A message from him before that call cancels the ending, unless he repeats it.

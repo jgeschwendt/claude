@@ -84,11 +84,13 @@ test('busy at one sample while the step ran is busy', async () => {
   const { argv, home } = suite(
     `const seen = process.env.HOME + '/seen'; await Bun.write(seen, ''); while (await Bun.file(seen).exists()) await Bun.sleep(1);`,
   );
-  // the scratch test ends only once a sample has found it running
+  // the scratch test ends only once a sample has found it running: removed unseen, it would end with no sample busy
   const load = (): number => {
-    const isRunning = fs.existsSync(`${home}/seen`);
-    fs.rmSync(`${home}/seen`, { force: true });
-    return isRunning ? BUSY : 0;
+    if (!fs.existsSync(`${home}/seen`)) {
+      return 0;
+    }
+    fs.rmSync(`${home}/seen`);
+    return BUSY;
   };
   // a sample at once ends it within half a millisecond, 0 ms in the report: past a limit below that alone
   const { isOk, text } = await run(['unit', argv], {

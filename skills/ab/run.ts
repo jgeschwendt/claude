@@ -1,9 +1,5 @@
-// run(argv, io): the A/B runner behind `ab.ts <spec.json> <out>`. It parses the spec (an unknown key, a probe on A or no
-// task rejects), refuses `--safe-mode`, no probe on B, two tasks with one id and a spec changed since pinning, proves
-// every edit check fails on unedited code and B's probe marker shows under B alone, then runs tasks × arms × repeats
-// under the concurrency cap, each run on a repo in its own detached worktree, and writes `runs.jsonl` and `summary.md`
-// with the verdict. A finished run leaves `raw/<run>.row.json`, so a rerun on the same out resumes. Resolves 0: a
-// verdict; 1: refused or a run failed.
+// run(argv, io): the A/B runner behind `ab.ts <spec.json> <out>`. Resolves 0 with the verdict in
+// `summary.md`, or 1 when it refused or a run failed; a spec that cannot be read or parsed rejects.
 import { type Infer, parse } from 'verax';
 import {
   type Row,
@@ -36,9 +32,6 @@ type Io = {
   stdout: { write: (text: string) => unknown };
 };
 
-/**
-one invocation, `[<spec.json>, <out>]`: its exit code
-*/
 const run = async (argv: readonly string[], io: Io): Promise<number> => {
   const { env } = io;
   const refuse = (text: string): number => {
@@ -71,6 +64,7 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   const specDirectory = path.dirname(path.resolve(specPath));
   await fs.mkdir(outArgument, { recursive: true });
   const out = await fs.realpath(outArgument);
+  const raw = `${out}/raw`;
   const pin = `${out}/spec.json`;
   const pinned = Bun.file(pin);
   const writeWhole = async (file: string, text: string): Promise<void> => {
@@ -86,28 +80,27 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     );
   }
 
-  const { CLAUDE_CONFIG_DIR: configHome, HOME: userHome } = env;
-  const home = configHome ?? `${userHome}/.claude`;
+  const home = env['CLAUDE_CONFIG_DIR'] ?? `${env['HOME']}/.claude`;
   const cap = spec.concurrency ?? DEFAULT_CAP;
   const model = spec.model ?? 'opus';
   const timeout = spec.timeout ?? DEFAULT_TIMEOUT_S;
-  const sh = (command: readonly string[]): { code: number | null; text: string } => {
-    const done = Bun.spawnSync([...command], { cwd: specDirectory, env });
-    return { code: done.exitCode, text: `${done.stdout.toString()}${done.stderr.toString()}` };
+  const git = (tree: string, ...words: string[]): { success: boolean; text: string } => {
+    const done = Bun.spawnSync(['git', '-C', tree, ...words], { cwd: specDirectory, env });
+    return { success: done.success, text: `${done.stdout.toString()}${done.stderr.toString()}` };
   };
   type Timed = {
     command: string[];
     cwd: string;
     log: string;
-    stdin?: string;
+    stdin?: Buffer;
     stdout?: string;
     what: string;
   };
   /**
   a new file in raw/, so one a killed batch left still writing keeps its own
   */
-  const opened = async (name: string): Promise<Awaited<ReturnType<typeof fs.open>>> => {
-    const file = `${out}/raw/${name}`;
+  const opened = async (name: string): ReturnType<typeof fs.open> => {
+    const file = `${raw}/${name}`;
     await fs.mkdir(path.dirname(file), { recursive: true });
     await fs.rm(file, { force: true });
     return fs.open(file, 'w');
@@ -126,7 +119,7 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
       env,
       signal: limit,
       stderr: file.fd,
-      stdin: stdin === undefined ? 'ignore' : Buffer.from(stdin),
+      stdin,
       stdout: (own ?? file).fd,
     }).exited;
     await file.write(`exit=${code}\n`);
@@ -137,42 +130,34 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   };
 
   /**
-  a fresh detached worktree of `source` at HEAD, a stale one of a killed run removed first
+  a fresh detached worktree of `repository` at HEAD, a stale one of a killed run removed first, and itself removed as its
+  holder's scope ends; one still in the repository's list after that is reported on stderr, and fails nothing. No
+  repository, no worktree: `wt` is empty
   */
-  const addWorktree = async (source: string, wt: string): Promise<void> => {
-    await fs.rm(wt, { force: true, recursive: true });
-    const added = sh(['git', '-C', source, 'worktree', 'add', '--force', '--detach', wt, 'HEAD']);
-    if (added.code !== 0) {
-      throw new Error(`worktree add ${wt}: ${added.text.trim()}`);
-    }
-  };
-  /**
-  the worktree removed; one still in `source`'s list after that is reported on stderr, and fails nothing
-  */
-  const removeWorktree = (source: string, wt: string): void => {
-    sh(['git', '-C', source, 'worktree', 'remove', '--force', wt]);
-    const { text } = sh(['git', '-C', source, 'worktree', 'list', '--porcelain']);
-    if (text.includes(`worktree ${wt}\n`)) {
-      io.stderr.write(`ab: worktree ${wt} of ${source} was not removed\n`);
-    }
-  };
-  type Scope = { name: string; repository?: string; work: (wt: string) => Promise<void> };
-  /**
-  `work` in its own worktree of `repository`, removed after it even when it throws; no repository, no worktree
-  */
-  const inWorktree = async ({ name, repository, work }: Scope): Promise<void> => {
+  const worktree = async (
+    name: string,
+    repository?: string,
+  ): Promise<Disposable & { wt: string }> => {
     if (repository === undefined) {
-      await work('');
-      return;
+      return { [Symbol.dispose]: (): void => undefined, wt: '' };
     }
     const source = path.resolve(specDirectory, repository);
     const wt = `${out}/wt/${name}`;
-    await addWorktree(source, wt);
-    try {
-      await work(wt);
-    } finally {
-      removeWorktree(source, wt);
+    await fs.rm(wt, { force: true, recursive: true });
+    const added = git(source, 'worktree', 'add', '--force', '--detach', wt, 'HEAD');
+    if (!added.success) {
+      throw new Error(`worktree add ${wt}: ${added.text.trim()}`);
     }
+    return {
+      [Symbol.dispose]: (): void => {
+        git(source, 'worktree', 'remove', '--force', wt);
+        const { text } = git(source, 'worktree', 'list', '--porcelain');
+        if (text.includes(`worktree ${wt}\n`)) {
+          io.stderr.write(`ab: worktree ${wt} of ${source} was not removed\n`);
+        }
+      },
+      wt,
+    };
   };
   /**
   what the run left unstaged in `wt`, a file it created included: intent-to-add first, or only tracked ones show;
@@ -182,8 +167,8 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     if (wt === '') {
       return '';
     }
-    sh(['git', '-C', wt, 'add', '-N', '.']);
-    return sh(['git', '-C', wt, 'diff']).text;
+    git(wt, 'add', '-N', '.');
+    return git(wt, 'diff').text;
   };
 
   type Call = { name: string; prompt: string; side: Side; tools: readonly string[]; wt: string };
@@ -218,9 +203,9 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
       stdout: `${name}.json`,
       what: `${name}: claude`,
     });
-    const stdout = await Bun.file(`${out}/raw/${name}.json`).text();
+    const stdout = await Bun.file(`${raw}/${name}.json`).text();
     if (stdout.trim() === '') {
-      const stderr = await Bun.file(`${out}/raw/${name}.err`).text();
+      const stderr = await Bun.file(`${raw}/${name}.err`).text();
       throw new Error(
         `${name}: claude exited ${code} with no result: ${stderr.trim().slice(-ERROR_TAIL)}`,
       );
@@ -246,42 +231,35 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   with `{wt}` filled; its output and exit code are kept in raw/<name>.check
   */
   const isPassing = async ({ answer, name, task, wt }: Judged): Promise<boolean> => {
-    const bare = answer.replaceAll(/^\s*```(?:json)?\s*|\s*```\s*$/gu, '');
     const code = await timed({
       cwd: specDirectory,
       log: `${name}.check`,
       what: `${name}: its check`,
       ...('jq' in task.check
-        ? { command: ['jq', '-e', task.check.jq], stdin: bare }
+        ? {
+            command: ['jq', '-e', task.check.jq],
+            stdin: Buffer.from(answer.replaceAll(/^\s*```(?:json)?\s*|\s*```\s*$/gu, '')),
+          }
         : { command: task.check.run.map((word) => fill(word, wt)) }),
     });
     return code === 0;
   };
 
   /**
-  `work` over `items`, `cap` at a time; each failure is reported and the rest run on; how many failed
+  `jobs` run, `cap` at a time; each failure is reported and the rest run on; how many failed
   */
-  const pool = async <T>(
-    items: readonly T[],
-    work: (item: T) => Promise<void>,
-  ): Promise<number> => {
+  const pool = async (jobs: readonly (() => Promise<void>)[]): Promise<number> => {
     let failures = 0;
-    let cursor = 0;
-    const next = async (): Promise<void> => {
-      const item = items[cursor];
-      cursor += 1;
-      if (item === undefined) {
-        return;
-      }
+    const queue = jobs.values();
+    const attempt = async (job: () => Promise<void>): Promise<void> => {
       try {
-        await work(item);
+        await job();
       } catch (error) {
         failures += 1;
         io.stderr.write(`✘ ${String(error)}\n`);
       }
-      await next();
     };
-    await Promise.all(Array.from({ length: cap }, next));
+    await Promise.all(Array.from({ length: cap }, async () => Array.fromAsync(queue, attempt)));
     return failures;
   };
 
@@ -290,15 +268,10 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   */
   const checkFailsUnedited = async (task: Task): Promise<void> => {
     const name = `pre-${task.id}`;
-    await inWorktree({
-      name,
-      repository: task.repo,
-      work: async (wt) => {
-        if (await isPassing({ answer: '', name, task, wt })) {
-          throw new Error(`task ${task.id}: its check passes on unedited code`);
-        }
-      },
-    });
+    using tree = await worktree(name, task.repo);
+    if (await isPassing({ answer: '', name, task, wt: tree.wt })) {
+      throw new Error(`task ${task.id}: its check passes on unedited code`);
+    }
   };
   /**
   B's change is what is measured only when its marker shows under B and not under A, in a probe that did not fail
@@ -319,11 +292,10 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
     }
   };
   const edits = spec.tasks.filter((task) => task.repo !== undefined && 'run' in task.check);
-  const checks = [
+  const preflight = await pool([
     ...edits.map((task) => async (): Promise<void> => checkFailsUnedited(task)),
     ...SIDES.map((side) => async (): Promise<void> => probeArm(side)),
-  ];
-  const preflight = await pool(checks, async (check) => check());
+  ]);
   if (preflight > 0) {
     return refuse(`preflight refused the batch: ${preflight} failed`);
   }
@@ -335,57 +307,61 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
       SIDES.map((side) => ({ name: `${task.id}-${side}-${rep}`, rep, side, task })),
     ),
   );
-  const rowPath = (name: string): string => `${out}/raw/${name}.row.json`;
+  const rowPath = (name: string): string => `${raw}/${name}.row.json`;
 
   /**
   one planned run: claude, its transcript's tallies, its check (skipped, as failed, when claude reports an error), written
   whole as its row, last, since a rerun skips a run that has one; its diff is kept in raw/<name>.diff
   */
-  const runOne = async ({ name, rep, side, task }: Planned): Promise<void> =>
-    inWorktree({
+  const runOne = async ({ name, rep, side, task }: Planned): Promise<void> => {
+    using tree = await worktree(name, task.repo);
+    const [session, result] = await spawnClaude({
       name,
-      repository: task.repo,
-      work: async (wt) => {
-        const prompt = fill(task.prompt, wt);
-        const [session, result] = await spawnClaude({ name, prompt, side, tools: task.tools, wt });
-        const tallies = tally(await transcript(name, session), task.tools);
-        const diff = diffOf(wt);
-        const isSuccess =
-          !result.is_error && (await isPassing({ answer: result.result ?? '', name, task, wt }));
-        const {
-          cache_creation_input_tokens: creation,
-          cache_read_input_tokens: read,
-          input_tokens: input,
-          output_tokens: output,
-        } = result.usage;
-        const row: Row = {
-          arm: side,
-          cacheCreation: creation,
-          cacheRead: read,
-          cost: result.total_cost_usd,
-          input,
-          isError: result.is_error,
-          output,
-          rep,
-          run: name,
-          seconds: result.duration_ms / MS,
-          session,
-          success: isSuccess,
-          task: task.id,
-          total: input + creation + read + output,
-          turns: result.num_turns,
-          ...tallies,
-        };
-        await Bun.write(`${out}/raw/${name}.diff`, diff);
-        await writeWhole(rowPath(name), JSON.stringify(row));
-        io.stdout.write(`${isSuccess ? '✔' : '✘'} ${name} ${row.total}\n`);
-      },
+      prompt: fill(task.prompt, tree.wt),
+      side,
+      tools: task.tools,
+      wt: tree.wt,
     });
-  const failures = await pool(plan, async (planned) => {
-    if (!(await Bun.file(rowPath(planned.name)).exists())) {
-      await runOne(planned);
-    }
-  });
+    const tallies = tally(await transcript(name, session), task.tools);
+    const diff = diffOf(tree.wt);
+    const isSuccess =
+      !result.is_error &&
+      (await isPassing({ answer: result.result ?? '', name, task, wt: tree.wt }));
+    const {
+      cache_creation_input_tokens: creation,
+      cache_read_input_tokens: read,
+      input_tokens: input,
+      output_tokens: output,
+    } = result.usage;
+    const row: Row = {
+      arm: side,
+      cacheCreation: creation,
+      cacheRead: read,
+      cost: result.total_cost_usd,
+      input,
+      isError: result.is_error,
+      output,
+      rep,
+      run: name,
+      seconds: result.duration_ms / MS,
+      session,
+      success: isSuccess,
+      task: task.id,
+      total: input + creation + read + output,
+      turns: result.num_turns,
+      ...tallies,
+    };
+    await Bun.write(`${raw}/${name}.diff`, diff);
+    await writeWhole(rowPath(name), JSON.stringify(row));
+    io.stdout.write(`${isSuccess ? '✔' : '✘'} ${name} ${row.total}\n`);
+  };
+  const failures = await pool(
+    plan.map((planned) => async (): Promise<void> => {
+      if (!(await Bun.file(rowPath(planned.name)).exists())) {
+        await runOne(planned);
+      }
+    }),
+  );
 
   const loaded = await Promise.all(
     plan.map(async ({ name }): Promise<Row[]> => {
@@ -398,7 +374,6 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   const summary = summarize({ planned: plan.length, rows, spec });
   await writeWhole(`${out}/summary.md`, summary);
   io.stdout.write(`${summary}\n`);
-  // a planned run without a row has failed, so this covers the missing ones too
   return failures > 0 ? 1 : 0;
 };
 

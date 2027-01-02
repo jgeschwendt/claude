@@ -40,7 +40,7 @@
   <figure class="figure fig">
     <ol class="fig-rail" style="--stations: 5">
       <li class="fig-box"><span class="fig-when">① owed</span><code>/end [condition]</code><span class="fig-does">finish what is in flight, or what the condition names; a push, a send or a deletion is parked for the owner's word</span><span class="fig-leaves">unmet: says why, stays open</span></li>
-      <li class="fig-box"><span class="fig-when">② report</span><code>done · parked · needs you</code><span class="fig-does">only what changed since the last report</span><span class="fig-leaves">the last words</span></li>
+      <li class="fig-box"><span class="fig-when">② report</span><code>done · parked · needs you</code><span class="fig-does">what was done since the last report, and all that is still parked or needs the owner</span><span class="fig-leaves">the last words</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">③ the last call</span><code>session.ts</code><span class="fig-does">proves which process is this session, then starts a detached child and returns</span><span class="fig-leaves">▸ ending &lt;id&gt;</span></li>
       <li class="fig-box"><span class="fig-when">④ the child</span><code>claude rm</code><span class="fig-does">a background job is stopped and taken off the list; an interactive one is interrupted twice, then terminated</span><span class="fig-leaves">the CLI exits</span></li>
       <li class="fig-box"><span class="fig-when">⑤ the exit</span><code>session.end</code><span class="fig-does"><a href="/plugins/subether/#events">subether</a> hands the transcript to <code>sandman take</code>; an error left open stays so, and the <a href="/plugins/subether/#notice">notice</a> tells of it</span><span class="fig-leaves">the archived transcript</span></li>
@@ -59,6 +59,8 @@
     <li><strong>two kinds of session</strong> — <code>CLAUDE_JOB_DIR</code> set is a background job, removed with
       <code>claude rm</code>; otherwise the CLI gets <code>SIGINT</code> twice, 400 ms apart, and <code>SIGTERM</code> if
       it is still up 2 s later.</li>
+    <li><strong>a close that fails is heard</strong> — a CLI still up after 60 s is a macOS notification that says how to
+      close it by hand, since the session has already said <code>▸ ending</code>.</li>
     <li><strong>shared with /forget</strong> — <code>--erase</code> adds the erasure
       (<a href="/skills/forget/#erase">forget, Erase</a>); the identity check and the close are the same code.</li>
   </ul>
@@ -75,8 +77,9 @@
     <tbody>
       <tr><td><code>1</code></td><td>the session id is not a UUID, or <code>CLAUDE_PID</code> is not a live
         <code>claude</code>, or it is the daemon or its pty host</td><td>type <code>/exit</code>, or
-        <code>claude stop &lt;id&gt;</code> for a background job</td></tr>
-      <tr><td><code>2</code></td><td><code>--erase</code> alone: <code>sandman forget</code> failed</td><td>type
+        <code>claude stop &lt;id&gt;</code> for a background job; under <code>--erase</code> with a sound id, then the steps
+        of exit 2</td></tr>
+      <tr><td><code>2</code></td><td><code>--erase</code> alone: <code>sandman forget</code> failed, or is not installed</td><td>type
         <code>/exit</code>, then run <code>sandman forget</code>, delete the rest and run
         <code>agent-tap forget</code>, as the line says</td></tr>
     </tbody>

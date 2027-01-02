@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 //MISE description="Check the live Claude Code setup, read-only: parse, link, version, memory, hooks, install, mcp, plugins, skills"
-// A deterministic health check of ~/.claude and ~/.claude.json, with no model calls and no writes; a weekly routine
+// A deterministic health check of ~/.claude and ~/.claude.json, with no model calls and no writes; a daily routine
 // parses its output, one line per finding:
 //   ok: <check>                      broken: <what> — <why>
 //   unused: <kind> <name> — <why>    note: <text>

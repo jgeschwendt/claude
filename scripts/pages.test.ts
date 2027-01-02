@@ -16,6 +16,7 @@ const files = {
   'plugins/mod/docs/index.html': '<body>mod</body>',
   'skills/walk/docs/index.html': '<body>walk</body>',
   'user/settings.json': 'secret',
+  'workflows/flow.js': '',
 };
 await Promise.all(
   Object.entries(files).map(async ([path, text]) => Bun.write(join(root, path), text)),
@@ -23,7 +24,7 @@ await Promise.all(
 const script = join(import.meta.dir, 'pages.ts');
 const server = Bun.spawn(
   [process.execPath, script, '--port', '0', '--store', join(root, 'threads.json')],
-  { cwd: root, stderr: 'inherit', stdout: 'pipe' },
+  { cwd: root, env: { ...process.env, HOME: root }, stderr: 'inherit', stdout: 'pipe' },
 );
 const { value } = await server.stdout.getReader().read();
 const decoder = new TextDecoder();
@@ -51,6 +52,8 @@ test("docs/ at the root and each page beside its source at the source's path, hu
     [true, files['plugins/mod/docs/data/a.json']],
     [true, files['skills/walk/docs/index.html']],
   ]);
+  // what each row holds is the runs task's test
+  expect(await get('runs.json')).toEqual([true, '[]']);
   const [, shell] = await get('plugins/mod/', 'document');
   expect(shell).toContain('<hud-link');
 });

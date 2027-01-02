@@ -167,6 +167,26 @@ const plan = (file: string): unknown => {
 };
 
 /**
+`file`'s plan, and the lines on any question that went without its second read; a question's first reading, when it
+has something to say, goes to the agent in place of the verb, which the same command run again carries out
+*/
+const readPlan = async (file: string): Promise<{ body: unknown; failed: string[] }> => {
+  const body = plan(file);
+  const { secondRead } = await import('./reader.ts');
+  const { failed, said } = await secondRead(body, `${home()}/read.json`);
+  must(
+    said.length === 0,
+    'read',
+    [
+      'not sent yet. A second reader worked each new question out for itself. Look up what is missing, take in or drop each option by the facts, then run this again:',
+      ...said,
+      ...failed,
+    ].join('\n'),
+  );
+  return { body, failed };
+};
+
+/**
 the launchd job: KeepAlive and RunAtLoad, the repo's pinned bun through mise, which execs in place; `hud`, a
 SHOW_HUD that setup ran under, is fixed into the job, which launchd starts with none of the shell's environment;
 without one the daemon resolves `@jlg/hud` itself at every boot
@@ -258,9 +278,10 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
   // a platform without one skips silently
   open: async ([file = '', ...rest]) => {
     const { CLAUDE_CODE_SESSION_ID, SHOW_NO_BROWSER, SHOW_OPENER } = Bun.env;
+    const { body, failed } = await readPlan(file);
     const { shown, url } = await call(loose('opened', { shown: boolean(), url: string() }), {
       body: {
-        plan: plan(file),
+        plan: body,
         session: CLAUDE_CODE_SESSION_ID ?? '',
         slug: rest[rest.indexOf('--slug') + 1],
       },
@@ -275,7 +296,7 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
         // a browser that will not open never fails the verb
       }
     }
-    return url;
+    return [url, ...failed].join('\n');
   },
   reply: async ([slug, target, ...text]) => {
     const { id } = await call(loose('replied', { id: string() }), {
@@ -325,12 +346,13 @@ const verbs: Record<string, (arguments_: string[]) => Promise<string> | string> 
     return `status ${slug}: ${lines.length} lines`;
   },
   update: async ([slug, file = '']) => {
+    const { body, failed } = await readPlan(file);
     const { url } = await call(loose('updated', { url: string() }), {
-      body: { plan: plan(file) },
+      body: { plan: body },
       method: 'PUT',
       path: `/plans/${slug}`,
     });
-    return url;
+    return [url, ...failed].join('\n');
   },
   wait: async ([slug]) => {
     const cursor = `${home()}/${slug}/cursor`;
@@ -390,4 +412,4 @@ const run = async ([verb = '', ...verbArguments]: string[]): Promise<[number, st
   }
 };
 
-export { DIR, FailError, FIX, home, hudPath, must, plist, run, VERSION };
+export { DIR, FailError, FIX, home, hudPath, messageOf, must, plist, run, VERSION };

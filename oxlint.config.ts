@@ -9,14 +9,10 @@ Claude Code's hook payload fields, a snake_case wire format the mod matches on
 */
 const wireFields = '^(file_path|tool_use_id)$';
 /**
-the fields /ab, /gigawalk and /line-walk read of a `claude -p` JSON result, and /ab of a transcript's content parts
+the fields /ab reads of a `claude -p` JSON result and of a transcript's content parts
 */
 const claudeFields =
-  '^(cache_creation_input_tokens|cache_read_input_tokens|duration_ms|input_tokens|is_error|num_turns|output_tokens|structured_output|total_cost_usd)$';
-/**
-the fields /line-walk writes to its own oMLX: the warm's chat request and oMLX's settings.json
-*/
-const omlxFields = '^(cors_origins|idle_timeout|idle_timeout_seconds|max_tokens)$';
+  '^(cache_creation_input_tokens|cache_read_input_tokens|duration_ms|input_tokens|is_error|num_turns|output_tokens|total_cost_usd)$';
 
 /**
 the engine writes the mod's types where a session loaded it; a checkout without them (CI) cannot type the hooks or
@@ -40,30 +36,10 @@ export default defineConfig({
   options: { denyWarnings: true },
   overrides: [
     {
-      // /ab parses `claude -p --output-format json` and its transcripts, /line-walk the former, snake_case wire formats
-      // they read, and /line-walk writes oMLX's; options replace the base's, so the global allow list is restated.
-      // (2026-12-14)
+      // it parses `claude -p --output-format json` and its transcripts, snake_case wire formats; options replace
+      // the base's, so the global allow list is restated. (2026-12-14)
       files: ['skills/ab/**'],
       rules: { 'names/case': ['error', { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields] }] },
-    },
-    {
-      files: ['skills/line-walk/**'],
-      rules: {
-        'names/case': [
-          'error',
-          { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields, omlxFields] },
-        ],
-      },
-    },
-    {
-      // /gigawalk parses `claude -p --output-format json` too. (2026-12-26)
-      files: ['skills/gigawalk/**'],
-      rules: { 'names/case': ['error', { allow: ['[A-Z][A-Z0-9]*(_[A-Z0-9]+)+', claudeFields] }] },
-    },
-    {
-      // pi loads an extension by its default export. (2026-12-23)
-      files: ['skills/line-walk/confine.ts'],
-      rules: { 'import/no-default-export': 'off' },
     },
     {
       files: ['plugins/**/*.{ts,tsx}'],

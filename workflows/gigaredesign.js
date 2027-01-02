@@ -3,7 +3,7 @@ export const meta = {
   description:
     'Map a codebase whole, commit to the one structure it should have, and write an always-green migration plan for /execute-plan',
   whenToUse:
-    'The structure itself is the problem — components should be added, removed, merged or rearranged: "gigaredesign X", "rearchitect this", "this grew wrong". It plans; /execute-plan rebuilds on the plan it writes. Polish within the existing structure is /gigarefine.',
+    'The structure itself is the problem — components should be added, removed, merged or rearranged: "gigaredesign X", "rearchitect this", "this grew wrong". args: the repo or a path in it, or {target, goal, slug}; goal is the trouble that drives it, slug names the plan. It plans; /execute-plan rebuilds on the plan it writes. Polish within the existing structure is /gigarefine.',
   phases: [
     { title: 'Map', detail: 'scout, then one reader per component' },
     { title: 'Design', detail: 'three designers from different stances' },
@@ -12,20 +12,34 @@ export const meta = {
   ],
 };
 
-const A = typeof args === 'string' ? { scope: args } : (args ?? {});
-const O = (phase, schema, x) => ({ phase, schema, ...x });
+const A = typeof args === 'string' ? { target: args.trim() } : (args ?? {});
+const KEYS = ['goal', 'slug', 'target'];
+const odd = Object.keys(A).filter((k) => !KEYS.includes(k));
+if (odd.length || !A.target)
+  throw new Error(`gigaredesign takes the path to redesign as text, or {${KEYS}}; got ${odd}`);
+// an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
+const ask = (prompt, x) =>
+  agent(prompt, x).catch((e) => log(`${x.label ?? x.phase}: ${e.message}`));
+const O = (phase, schema, x) => ({
+  effort: phase === 'Map' ? 'medium' : 'high',
+  model: 'opus',
+  phase,
+  schema,
+  ...x,
+});
 const str = { type: 'string' },
   strs = { type: 'array', items: str };
 const obj = (properties) => ({ type: 'object', properties, required: Object.keys(properties) });
 const INVARIANT =
   'External behaviour is the invariant: public API, CLI surface, wire and file formats, persisted schemas, observable behaviour.';
 
-const scout = await agent(
-  `Scout ${A.scope ?? 'the current repository'} for a redesign${A.goal ? ` driven by this concern: ${A.goal}` : ''}. Partition every tracked file in scope into components by responsibility, so each file lands in exactly one; list any file you cannot place under unassigned. Find the gate (\`mise run check\` where the repo defines it, else \`hk run pre-push\`, else its test command), run it, and enumerate the external contract with the test or probe covering each item, noting items nothing covers. Propose a short kebab-case slug for the plan if none is given${A.slug ? ` (given: ${A.slug})` : ''}.`,
+const scout = await ask(
+  `Scout ${A.target} for a redesign${A.goal ? ` driven by this concern: ${A.goal}` : ''}. Partition every tracked file in scope into components by responsibility, so each file lands in exactly one, at most 20 components, since each gets a reader of its own; list any file you cannot place under unassigned. Find the gate (\`mise run check\` where the repo defines it, else \`hk run pre-push\`, else its test command), run it, and enumerate the external contract with the test or probe covering each item, noting items nothing covers. Propose a short kebab-case slug for the plan if none is given${A.slug ? ` (given: ${A.slug})` : ''}. \`concern\`: the trouble the words above say drives the redesign, whole and as they put it, since those who design and judge see only this; "" where they name none.`,
   O(
     'Map',
     obj({
       components: { type: 'array', items: obj({ files: strs, name: str }) },
+      concern: str,
       contract: strs,
       gate: str,
       gateTail: str,
@@ -41,12 +55,12 @@ if (!scout) return { stopped: 'the scout died — nothing was mapped or measured
 const slug = String(A.slug ?? scout.slug).replace(/[^A-Za-z0-9-]+/g, '-');
 if (!scout.green)
   return { stopped: 'red baseline — no stage can promise green on a red gate', scout };
-if (scout.unassigned.length) log(`unassigned files: ${scout.unassigned.join(', ')}`);
+if (!scout.components.length) return { stopped: `no component was found in ${A.target}`, scout };
 
 const map = await parallel(
   scout.components.map(
     (c) => () =>
-      agent(
+      ask(
         `Read component ${c.name} of ${scout.repo} whole: ${c.files.join(', ')}. Describe what is, not what should be — report bugs you meet as smells, never fix them.`,
         O(
           'Map',
@@ -68,10 +82,11 @@ const map = await parallel(
 const unread = scout.components.filter((_, i) => !map[i]).map((c) => c.name);
 if (unread.length)
   return {
-    stopped: `unread components — a design over a partial map is a guess: ${unread.join(', ')}`,
+    stopped: `readers died, and a design over a partial map is a guess; unread:${unread.join(', ')}`,
     scout,
   };
-const MAP = `Repository ${scout.repo}${A.goal ? `, concern: ${A.goal}` : ''}.\n${INVARIANT}\nContract:\n${scout.contract.join('\n')}\nComponent map:\n${JSON.stringify(map)}`;
+const concern = A.goal || scout.concern;
+const MAP = `Repository ${scout.repo}${concern ? `, concern: ${concern}` : ''}.\n${INVARIANT}\nContract:\n${scout.contract.join('\n')}\nComponent map:\n${JSON.stringify(map)}${scout.unassigned.length ? `\nFiles no component took, and nobody read: open them yourself, and give each a place or a reason to go:\n${scout.unassigned.join('\n')}` : ''}`;
 
 const DESIGN = obj({
   components: { type: 'array', items: obj({ name: str, responsibility: str }) },
@@ -101,7 +116,7 @@ const designs = (
   await parallel(
     STANCES.map(
       (s, i) => () =>
-        agent(
+        ask(
           `${MAP}\nPropose one whole design for this codebase from this stance: ${s}. Whole means every component and boundary named, and a disposition for every mapped component — kept, moved, merged, split, or deleted with its reason. Resolve each smell in the map or say why it stands.`,
           O('Design', DESIGN, { label: `design:${i + 1}` }),
         ),
@@ -120,7 +135,7 @@ const scores = (
   await parallel(
     CRITERIA.map(
       (c, i) => () =>
-        agent(
+        ask(
           `${MAP}\nScore every design below from 1 to 10 on one criterion only — ${c} — with the evidence from the map for each score.\n${JSON.stringify(designs.map((_, j) => designs[(i + j) % designs.length]))}`,
           O(
             'Judge',
@@ -139,7 +154,7 @@ const scores = (
 if (scores.length < CRITERIA.length)
   return { stopped: 'a judge died — the designs are scored on too few criteria', designs, scores };
 
-const chosen = await agent(
+const chosen = await ask(
   `${MAP}\nDesigns:\n${JSON.stringify(designs)}\nScores by criterion:\n${JSON.stringify(scores)}\nCommit to one design whole. Where designs differ in kind, pick a winner and never average them; graft an idea from a runner-up only where it leaves the winner's shape unchanged. If the winner keeps the current structure, set restructure false. Say why each losing design lost, and the risks the winner carries.`,
   O(
     'Plan',
@@ -156,18 +171,22 @@ if (!chosen.design.restructure)
     design: chosen.design,
     rejected: chosen.rejected,
     risks: chosen.risks,
-    next: '/gigarefine — the structure holds',
+    next: '/gigarefine: the structure holds',
+    scale: { size: scout.components.length, unit: 'components', found: 0 },
+    unassigned: scout.unassigned,
   };
 
-const planned = await agent(
-  `${MAP}\nGate: ${scout.gate}.\nChosen design:\n${JSON.stringify(chosen.design)}\nWrite the migration from today's structure to this design as ordered stages to ~/.claude/plans/${slug}.md, the shape /execute-plan reads: the repo and gate at the top, then per stage an id, a title, the files it owns, the stage ids it depends on, a brief that stands alone for an implementer, its verification, its rollback, and whether it ends in a commit. Every stage leaves the gate green and the system shippable; dependencies precede dependents; stages without an ordering edge own disjoint files. Contract items nothing covers get boundary tests in the first stage — boundary only, since internal tests pin the structure being demolished. The last stage wires the design's rules as executable guards and proves each fails once against a deliberate violation. Write only the plan file; change nothing in the repo.`,
-  O('Plan', obj({ planPath: str, stages: { type: 'number' } }), { model: 'opus' }),
+const planned = await ask(
+  `${MAP}\nGate: ${scout.gate}.\nChosen design:\n${JSON.stringify(chosen.design)}\nWrite the migration from today's structure to this design as ordered stages to ~/.claude/plans/${slug}.md (where that file exists it is another plan: leave it, and add -2 or the next free number to the name), the shape /execute-plan reads: the repo and gate at the top, then per stage an id, a title, the files it owns, the stage ids it depends on, a brief that stands alone for an implementer, its verification, its rollback, and whether it ends in a commit. Every stage leaves the gate green and the system shippable; dependencies precede dependents; stages without an ordering edge own disjoint files. Contract items nothing covers get boundary tests in the first stage — boundary only, since internal tests pin the structure being demolished. The last stage wires the design's rules as executable guards and proves each fails once against a deliberate violation. Write only the plan file; change nothing in the repo.`,
+  O('Plan', obj({ planPath: str, stages: { type: 'number' } })),
 );
 // the outcome leads: a caller is shown only the head of a long result
 return {
   ...(!planned && {
-    stopped: `the planner died — the design stands; ~/.claude/plans/${slug}.md may be missing or partly written, so do not execute it`,
+    stopped: `the planner died — the design stands; the newest ~/.claude/plans/${slug}*.md may be its plan, half written: finish it or delete it first, since /execute-plan with no path takes the newest`,
   }),
+  ...(planned && { next: `read the plan, then /execute-plan ${planned.planPath}` }),
+  scale: { size: scout.components.length, unit: 'components', found: planned?.stages ?? 0 },
   planPath: planned?.planPath,
   design: chosen.design,
   rejected: chosen.rejected,

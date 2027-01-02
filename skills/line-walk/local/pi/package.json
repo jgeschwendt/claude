@@ -1,7 +1,0 @@
-{
-  "name": "line-walk-pi",
-  "private": true,
-  "dependencies": {
-    "@earendil-works/pi-coding-agent": "1.11.0"
-  }
-}

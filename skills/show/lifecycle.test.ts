@@ -43,7 +43,7 @@ the field that tells an event its place in the plan's log
 */
 const POSITION = 'n';
 const spawned: Bun.Subprocess[] = [];
-Object.assign(Bun.env, { SHOW_NO_BROWSER: '1' });
+Object.assign(Bun.env, { SHOW_NO_BROWSER: '1', SHOW_READER: '' });
 
 /**
 what a daemon answers on its health route, or nothing while it is not up

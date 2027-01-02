@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>daemons</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<link rel="icon" href="/icon.svg" />
+</head>
+<body data-page="daemons">
+
+<header class="appbar">
+  <h1 class="appbar-title">daemons</h1>
+  <span class="spacer"></span>
+</header>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow">a skill · /daemons</p>
+  <p class="lead docs-lead">A daemon is a program that keeps running in the background, started by the system and not by
+    a person. This skill holds the nine rules each of ours follows:
+    <a href="https://github.com/jgeschwendt/claude/blob/main/skills/daemons/SKILL.md">SKILL.md</a>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#loads">when it loads</a>
+    <a class="pill" href="#why">why a skill</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="loads" data-component="loads">
+  <header>
+    <h2 class="h2">When it loads</h2>
+    <p class="docs-note">Two ways, so that no work on a daemon goes without it.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>by the task</strong> — asked to design, review or debug a daemon, the agent loads it from its
+      description, before there is any file.</li>
+    <li><strong>by the code</strong> — the first edit of code that names a daemon's parts is stopped once and answered
+      with the skill's text (<a href="/plugins/subether/#skills">subether, Skills</a>).</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="why" data-component="why">
+  <header>
+    <h2 class="h2">Why a skill</h2>
+    <p class="docs-note">A rule loads when a file whose name matches is read.</p>
+  </header>
+  <ul class="stack claims" role="list">
+    <li><strong>names do not tell</strong> — whether code is a daemon's depends on what it does: as a rule this loaded for
+      every Rust, TypeScript, Elixir and Swift file.</li>
+    <li><strong>a new daemon has no file to read</strong> — a rule stays silent at the one moment the whole list is
+      needed.</li>
+    <li><strong>what would change it</strong> — a rule that could load by a file's text, and on a write.</li>
+  </ul>
+</section>
+
+<nav class="row link-row" aria-label="links">
+  <a class="pill" href="/">claude · design</a>
+  <a class="pill" href="https://github.com/jgeschwendt/claude/tree/main/skills/daemons">source · skills/daemons</a>
+</nav>
+
+</main>
+</body>
+</html>

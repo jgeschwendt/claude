@@ -143,7 +143,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
 <header class="stack">
   <p class="eyebrow">the harness's Claude Code mod</p>
   <p class="lead docs-lead"><code class="code">subether</code> is built on mod events: the gauge row
-    under the prompt, the recall seed and its pane, the atlas of a repository, the Bash and <code class="code">.yml</code> guards, the
+    under the prompt, the recall seed and its pane, the atlas of a repository, the skills an edit needs, the Bash and <code class="code">.yml</code> guards, the
     agent brief, the hold on open errors and the notice of those an ended session leaves, the daily tool log and
     the session-end take. The shift band is planned. Its
     contract is
@@ -157,6 +157,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
     <a class="pill" href="#gauge">gauge</a>
     <a class="pill" href="#pane">pane</a>
     <a class="pill" href="#atlas">atlas</a>
+    <a class="pill" href="#skills">skills</a>
     <a class="pill" href="#guards">guards</a>
     <a class="pill" href="#hold">hold</a>
     <a class="pill" href="#notice">notice</a>
@@ -463,6 +464,32 @@ src/
   <p class="docs-note">Means per task, cached tokens counted, half the runs without it; every answer was right ⁅measured 2026-12-30 · /ab, 54 runs⁆. Changing code is not measured.</p>
 </section>
 
+<section class="docs-section" id="skills" data-component="skills">
+  <header>
+    <h2 class="h2">Skills</h2>
+    <p class="docs-note">A skill is a page of instructions an agent loads when its description fits the task, and it can miss that moment.
+      For the skills listed here it cannot: the first edit of their code is stopped until they are read
+      (<code class="code">skilled</code>, in <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/atlas.ts">plugins/subether/hooks/atlas.ts</a>).</p>
+  </header>
+  <div class="table-wrap">
+    <table data-table>
+      <thead><tr><th>skill</th><th>its code names, in the file, its path or the new text</th></tr></thead>
+      <tbody>
+        <tr><td><a class="link" href="/skills/agent-cli/">agent-cli</a></td><td><code class="code">args_os</code>, <code class="code">argv</code>, <code class="code">Bun.stdout</code>, <code class="code">clap</code>, <code class="code">env::args</code>, <code class="code">--help</code>, <code class="code">IO.puts</code>, <code class="code">println!</code>, <code class="code">process.stdout</code></td></tr>
+        <tr><td><a class="link" href="/skills/daemons/">daemons</a></td><td><code class="code">daemon</code>, <code class="code">flock</code>, <code class="code">KeepAlive</code>, <code class="code">LaunchAgents</code>, <code class="code">launchctl</code>, <code class="code">SIGTERM</code>, <code class="code">UnixListener</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="stack claims" role="list">
+    <li><strong>what happens</strong> — an agent edits <code class="code">quit.rs</code>, which handles <code class="code">SIGTERM</code>. The edit is denied, and the reason is the daemons skill's whole text. The agent sends the edit again, and it goes through.</li>
+    <li><strong>by what the code says, not its file name</strong> — signal handling lives in files called <code class="code">quit.rs</code> or <code class="code">group.rs</code> as often as <code class="code">serve.rs</code>. A rule's or a skill's <code class="code">paths</code> sees names alone.</li>
+    <li><strong>once</strong> — for the main loop and for each subagent, and again after a compaction. An agent that loaded the skill itself is never stopped.</li>
+    <li><strong>errs toward stopping</strong> — code that only mentions a daemon is stopped once too: one call sent twice costs less than a daemon built without the rules.</li>
+    <li><strong>not seen</strong> — a file written by a shell command, prose and data (<code class="code">.md</code>, <code class="code">.html</code>, <code class="code">.json</code>), and the other edits an agent sends in the same step as the stopped one.</li>
+    <li><strong>a skill that does not read</strong> — stops nothing, and is one dim log line.</li>
+  </ul>
+</section>
+
 <section class="docs-section" id="guards" data-component="guards">
   <header>
     <h2 class="h2">Guards</h2>
@@ -493,6 +520,12 @@ src/
       and the call is still denied.</li>
     <li><strong>not seen</strong> — a saved alias, variable indirection, arguments fed from a pipe,
       <code class="code">env -S</code>, package runners.</li>
+    <li><strong>mended, not denied</strong> — an Edit that removes the last words of a line. Claude Code's Edit,
+      given an empty <code class="code">new_string</code>, also takes the newline after the text, so removing
+      <code class="code"> two</code> from <code class="code">one two</code> joins that line to the next, and it
+      reports success ⁅verified 2027-01-01⁆. The guard
+      puts the character before the text in both strings, so the words go and the newline stays. A whole line
+      removed, a <code class="code">replace_all</code> and text found twice go on as they came.</li>
   </ul>
   <figure class="figure">
     <div class="chart" id="call-machine"><noscript><p class="docs-note">This chart needs JavaScript; its data is <a class="link" href="data/call.json">docs/data/call.json</a>.</p></noscript></div>
@@ -634,7 +667,7 @@ claude --resume &lt;id&gt;</pre>
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/types/index.d.ts">plugins/subether/types/index.d.ts</a>.</p>
   </header>
   <ul class="stack claims" role="list">
-    <li><strong>in use</strong> — <code class="code">atlas</code> (the atlases each loop has seen), <code class="code">effort</code> (the gauge's flag),
+    <li><strong>in use</strong> — <code class="code">atlas</code> (the atlases and skills each loop has seen), <code class="code">effort</code> (the gauge's flag),
       <code class="code">gauge</code> (the last usage reading), <code class="code">opened</code>
       (whether a composer prompt was seen, to tell a <code class="code">--bg</code> brief apart),
       <code class="code">recalls</code> (the seed and the pulls, failures too),

@@ -13,7 +13,7 @@ permissions:
 # job renames the check and stalls every PR and the merge queue.
 jobs:
   check:
-    # macOS, as line-walk is: its libc.ts opens libSystem, so on Linux its tests cannot load.
+    # macOS, as the harness is: its tasks and tests run launchctl, lsof and Apple's own binaries.
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

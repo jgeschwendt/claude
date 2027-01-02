@@ -1,5 +1,5 @@
 // summarize: a batch's `summary.md`, its table per task and arm, B against A, and the verdict under the spec's rule.
-import { COLUMNS, type Row, SIDES, type Side, type Spec, mean, signed } from './rows';
+import { COLUMNS, type Row, SIDES, type Side, type Spec, mean, signed, sum } from './rows';
 
 const PERCENT = 100;
 // the digits a double keeps of any decimal: rounded to them, 0.07 × 100 is 7, not 7.000000000000001
@@ -43,7 +43,7 @@ const summarize = ({ planned, rows, spec }: Batch): string => {
     }
     return isPass ? 'PASS' : 'FAIL';
   };
-  const stray = rows.reduce((sum, row) => sum + row.stray, 0);
+  const stray = sum(rows, (row) => row.stray);
   const groups = [...spec.tasks.map((task) => task.id), undefined];
   const table = groups.flatMap((task) =>
     SIDES.map((side) => {

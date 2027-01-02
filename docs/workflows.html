@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en" class="ui">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>workflows</title>
+<link rel="stylesheet" href="https://gigantic.dev/ui/ui.css" />
+<link rel="stylesheet" href="https://gigantic.dev/ui/docs.css" />
+<script src="https://gigantic.dev/ui/theme.js"></script>
+<style>
+  .flow { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: var(--ui-radius-lg); overflow-x: auto; padding: var(--ui-space-4); }
+  .flow svg { display: block; height: auto; width: 100%; }
+  .flow text { text-anchor: middle; }
+  .flow-name { fill: var(--ui-fg); font: 600 13px var(--ui-font-sans); }
+  .flow-note { fill: var(--ui-fg-muted); font: 12px var(--ui-font-sans); }
+  .flow text.flow-stage { fill: var(--ui-fg-muted); font: 12px var(--ui-font-mono); letter-spacing: var(--ui-tracking-caps); text-anchor: start; text-transform: uppercase; }
+  .flow-rule { stroke: var(--ui-border-strong); }
+  .flow-agent, .flow-ask, .flow-flow { fill: var(--ui-surface-raised); stroke: var(--ui-fg); stroke-width: 1.75; }
+  .flow-skeptic { fill: var(--ui-info-soft); stroke: var(--ui-info); stroke-dasharray: 4 3; stroke-width: 1.75; }
+  .flow-bar, .flow-end { fill: var(--ui-accent); }
+  .is-on-end { fill: var(--ui-accent-fg); }
+  .flow-arrow { fill: none; stroke: var(--ui-fg-muted); stroke-width: 1.5; }
+  .flow-arrow.skeptic { stroke: var(--ui-info); stroke-dasharray: 4 3; }
+  .flow-arrow.no { stroke: var(--ui-fg-faint); stroke-dasharray: 3 3; }
+  .flow-arrow.loop { stroke: var(--ui-warn); stroke-width: 2; }
+  .flow-head { fill: var(--ui-fg-muted); }
+  .flow-head.skeptic { fill: var(--ui-info); }
+  .flow-head.no { fill: var(--ui-fg-faint); }
+  .flow-head.loop, .flow-note.loop { fill: var(--ui-warn-ink); }
+</style>
+</head>
+<body>
+
+<main class="docs-shell" data-container>
+
+<header class="stack">
+  <p class="eyebrow"><a href="/">claude</a> · workflows</p>
+  <p class="lead docs-lead">A workflow is a script that starts many agents and decides, in code, what each is asked and
+    what happens with its answer. Start one by its name in Claude Code: <code class="code">/gigahunt src</code>.</p>
+  <nav class="row docs-toc" aria-label="sections">
+    <a class="pill" href="#which">which one</a>
+    <a class="pill" href="#read">how to read a figure</a>
+    <a class="pill" href="#decide">find out and decide</a>
+    <a class="pill" href="#faults">find what is wrong</a>
+    <a class="pill" href="#change">change the code</a>
+    <a class="pill" href="#cost">cost</a>
+  </nav>
+</header>
+
+<section class="docs-section" id="which">
+  <header><h2 class="h2">Which one</h2></header>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>You have</th><th>Run</th><th>You get</th></tr></thead>
+    <tbody>
+      <tr><td>a question that needs many sources</td><td><a class="link" href="#gigaresearch">gigaresearch</a></td><td>a cited report</td></tr>
+      <tr><td>many things to put in order, or a taste to satisfy</td><td><a class="link" href="#gigarank">gigarank</a></td><td>the best few</td></tr>
+      <tr><td>a few options and no way back</td><td><a class="link" href="#gigadecide">gigadecide</a></td><td>advice and its weak spot</td></tr>
+      <tr><td>code, and no complaint yet</td><td><a class="link" href="#gigahunt">gigahunt</a></td><td>bugs, each shown or marked as not</td></tr>
+      <tr><td>a change you are about to rely on</td><td><a class="link" href="#gigareview">gigareview</a></td><td>GO or NO-GO</td></tr>
+      <tr><td>a failure, cause unknown</td><td><a class="link" href="#gigadebug">gigadebug</a></td><td>the cause, fixed</td></tr>
+      <tr><td>a text that has to be true</td><td><a class="link" href="#gigaverify">gigaverify</a></td><td>each claim, true or false</td></tr>
+      <tr><td>a thing worth polishing</td><td><a class="link" href="#gigarefine">gigarefine</a></td><td>the same thing, better</td></tr>
+      <tr><td>code worth arguing over, part by part</td><td><a class="link" href="#gigawalk">gigawalk</a></td><td>one patch, a why for each change</td></tr>
+      <tr><td>the wrong structure</td><td><a class="link" href="#gigaredesign">gigaredesign</a></td><td>a plan in stages</td></tr>
+      <tr><td>a plan</td><td><a class="link" href="#execute-plan">execute-plan</a></td><td>the work, built</td></tr>
+      <tr><td>one change, needed in many places</td><td><a class="link" href="#gigamigrate">gigamigrate</a></td><td>a patch per repo</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Each result says in <code class="code">next</code> what follows, or in <code class="code">stopped</code> why it ended
+    before its work was done. Big work runs through several:</p>
+  <figure class="figure"><div class="flow" data-flow="map"></div></figure>
+  <p>The others stand alone: what they give back goes to you, and a fix you make from it goes to
+    <code class="code">/gigareview</code>.</p>
+</section>
+
+<section class="docs-section" id="read">
+  <header><h2 class="h2">How to read a figure</h2></header>
+  <ul class="list">
+    <li><strong>circle</strong>: an agent, with a context of its own</li>
+    <li><strong>dashed blue circle</strong>: an agent told to break what another made</li>
+    <li><strong>diamond</strong>: a decision; the faint arrow under it is the way out</li>
+    <li><strong>thick bar</strong>: all before it must end before any after it starts</li>
+    <li><strong>orange arc</strong>: it goes round again</li>
+    <li><strong>filled box</strong>: what you get</li>
+  </ul>
+</section>
+
+<section class="docs-section" id="decide">
+  <header><h2 class="h2">Find out and decide</h2></header>
+
+  <h3 class="h3" id="gigaresearch">/gigaresearch</h3>
+  <p>Answers an open question from many sources. A claim the answer rests on is checked at its primary source, by an
+    agent that did not find it. The same <code class="code">slug</code> again takes up where the last run ended.</p>
+  <figure class="figure"><div class="flow" data-flow="gigaresearch"></div></figure>
+
+  <h3 class="h3" id="gigarank">/gigarank</h3>
+  <p>Orders many things by laying ten side by side, since comparing is surer than scoring, and no agent has to hold them
+    all. Each is ranked twice among different neighbours, so one strong group does not sink it. Twelve or fewer go
+    straight to the three judges.</p>
+  <figure class="figure"><div class="flow" data-flow="gigarank"></div></figure>
+
+  <h3 class="h3" id="gigadecide">/gigadecide</h3>
+  <p>Advises on a choice that is hard to undo. The one who checks an advocate never sees the claims, only open questions,
+    so a shared mistake cannot pass from one to the other. It changes nothing.</p>
+  <figure class="figure"><div class="flow" data-flow="gigadecide"></div></figure>
+</section>
+
+<section class="docs-section" id="faults">
+  <header><h2 class="h2">Find what is wrong</h2></header>
+
+  <h3 class="h3" id="gigahunt">/gigahunt</h3>
+  <p>Looks for bugs in code as it stands. It changes nothing; a CONFIRMED finding comes with the
+    command that shows it, a PLAUSIBLE one could be neither shown nor disproved.
+    One run takes twelve units, the riskiest first, and names what it left.</p>
+  <figure class="figure"><div class="flow" data-flow="gigahunt"></div></figure>
+
+  <h3 class="h3" id="gigareview">/gigareview</h3>
+  <p>Reviews a change before it is relied on, and fixes what it confirms unless told <code class="code">fix: false</code>.
+    An agent that dies counts as not reviewed, and that alone is a NO-GO.</p>
+  <figure class="figure"><div class="flow" data-flow="gigareview"></div></figure>
+
+  <h3 class="h3" id="gigadebug">/gigadebug</h3>
+  <p>Finds the cause of one failure. It fixes only a cause that is alone in surviving the test made to kill it; with two
+    left it stops and names both.</p>
+  <figure class="figure"><div class="flow" data-flow="gigadebug"></div></figure>
+
+  <h3 class="h3" id="gigaverify">/gigaverify</h3>
+  <p>Checks a text, claim by claim, against what it speaks of: the code, a run, the primary page. It reports; with
+    <code class="code">fix: true</code> it also corrects. Claims are grouped by the source that settles them, so one look
+    serves all.</p>
+  <figure class="figure"><div class="flow" data-flow="gigaverify"></div></figure>
+</section>
+
+<section class="docs-section" id="change">
+  <header><h2 class="h2">Change the code</h2></header>
+
+  <h3 class="h3" id="gigarefine">/gigarefine</h3>
+  <p>Makes one thing as good as it can be within its structure: a module, a page, a prompt. Behaviour stays, so a bug it
+    meets is reported and left.</p>
+  <figure class="figure"><div class="flow" data-flow="gigarefine"></div></figure>
+
+  <h3 class="h3" id="gigawalk">/gigawalk</h3>
+  <p>Argues over every part of a folder, in a clone. A change has to beat a defender, and a tie keeps what stands.</p>
+  <figure class="figure"><div class="flow" data-flow="gigawalk"></div></figure>
+
+  <h3 class="h3" id="gigaredesign">/gigaredesign</h3>
+  <p>Finds the structure a codebase should have and writes the way there. One design is taken whole: a mix of two has the
+    faults of both.</p>
+  <figure class="figure"><div class="flow" data-flow="gigaredesign"></div></figure>
+
+  <h3 class="h3" id="execute-plan">/execute-plan</h3>
+  <p>Builds a written plan, by default the newest in <code class="code">~/.claude/plans/</code>. It works in your
+    checkout, skips a stage that is already built, and stops at the first it cannot get green.</p>
+  <figure class="figure"><div class="flow" data-flow="execute-plan"></div></figure>
+
+  <h3 class="h3" id="gigamigrate">/gigamigrate</h3>
+  <p>Makes the same change everywhere it is needed, in one repo or several, in clones. A command counts what is left, and
+    it is done when that count is zero.</p>
+  <figure class="figure"><div class="flow" data-flow="gigamigrate"></div></figure>
+</section>
+
+<section class="docs-section" id="cost">
+  <header>
+    <h2 class="h2">Cost</h2>
+    <p class="docs-note">Read from the runs saved on this machine each time the page opens.</p>
+  </header>
+  <p>A flow sizes itself to what it is asked. Its first agent says how large the work is, and the script starts as many
+    as that needs: a change of up to 200 lines gets two finders, a larger one six; a failure that shows at every run, on a path of up to 200 lines, gets two
+    agents to propose its cause, any other five. What several finders
+    saw is put together first, and checked once. Who checks a finding is never
+    the one who made it, however small the work.</p>
+  <p>The table holds the last two versions of each script, the older one in grey, each number the median of its
+    whole runs: one that was killed or ended early, lost more than a tenth of its agents or was resumed is left out, since its file
+    does not hold what the work costs.
+    <em>Ask</em> is how large the work was, <em>Found</em> what came of it, and <em>Cost</em> every request its agents made,
+    at today’s list price for each tier of model. That is how a change to a flow is judged: it has to find as much for less, or more for as much, on asks of the
+    same size. <code class="code">mise run runs</code> lists every version with a whole run, and with a flow’s name every run.</p>
+  <div class="table-wrap">
+  <table data-table>
+    <thead><tr><th>Workflow</th><th>Since</th><th class="num">Runs</th><th class="num">Ask</th><th class="num">Found</th><th class="num">Agents</th><th class="num">Cost</th><th class="num">Minutes</th></tr></thead>
+    <tbody id="runs"></tbody>
+  </table>
+  </div>
+  <p>Every agent pays before it has looked at anything: it reads the tools, the rules and its brief anew. So a flow gives one agent several things to do when they share a source, and one alone when
+    it must not know what another thinks.</p>
+</section>
+
+</main>
+
+<script type="module">
+  import { draw } from './flow.js';
+  const flows = await (await fetch('./flows.json')).json();
+  for (const frame of document.querySelectorAll('[data-flow]')) draw(frame, flows[frame.dataset.flow]);
+  const cost = document.querySelector('#runs');
+  const row = (cells, isOld) => {
+    const tr = cost.insertRow();
+    if (isOld) tr.style.opacity = '0.55';
+    cells.forEach((text, at) => {
+      const td = tr.insertCell();
+      td.textContent = text;
+      td.style.whiteSpace = 'nowrap';
+      if (at > 1) td.className = 'num';
+    });
+  };
+  const answer = await fetch('/runs.json');
+  if (answer.ok)
+    for (const versions of Object.values(Object.groupBy(await answer.json(), ({ flow }) => flow)))
+      versions.slice(-2).toReversed().forEach((v, at) => {
+        const size = v.size === undefined ? '–' : `${v.size.toLocaleString('en-US')} ${v.unit}`;
+        row([v.flow, v.from, v.runs, size, v.found ?? '–', v.agents, v.dollars === undefined ? '–' : `$${v.dollars.toFixed(2)}`, v.minutes], at > 0);
+      });
+  else row([`the runs could not be read: ${answer.status}`]);
+  // the figures push the sections down after the browser has gone to the hash
+  if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+</script>
+</body>
+</html>

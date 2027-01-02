@@ -63,38 +63,39 @@
   </header>
   <h3 class="h3">Skills</h3>
   <ul class="stack" role="list">
-    <li><a class="link" href="skills/ab/"><strong>ab</strong></a> — measures whether a config change earns its
-      place, by an A/B of headless runs</li>
-    <li><a class="link" href="skills/artifacts/"><strong>artifacts</strong></a> — draws a docs figure in the page
-      itself</li>
+    <li><a class="link" href="skills/ab/"><strong>ab</strong></a> — decides between two ways by measurement,
+      under a rule set before any data</li>
+    <li><a class="link" href="skills/agent-cli/"><strong>agent-cli</strong></a> — how a command-line tool's output is
+      shaped for the agent that reads it</li>
     <li><a class="link" href="skills/collapse/"><strong>collapse</strong></a> — restructures code so whole paths fall
       away, every feature kept</li>
     <li><a class="link" href="skills/connect/"><strong>connect</strong></a> — hands connector and artifact work to a
       worker that has them</li>
-    <li><a class="link" href="skills/dispatch/"><strong>dispatch</strong></a> — drives the background-sessions list
-      from a shell</li>
+    <li><a class="link" href="skills/daemons/"><strong>daemons</strong></a> — how a long-running process is built,
+      launched, stopped and tested</li>
+    <li><a class="link" href="skills/dispatch/"><strong>dispatch</strong></a> — judges, closes and renames the
+      background sessions</li>
     <li><a class="link" href="skills/end/"><strong>end</strong></a> — finishes what is owed, reports, then closes the
       session</li>
     <li><a class="link" href="skills/forget/"><strong>forget</strong></a> — erases the conversation, then closes the
       session</li>
-    <li><a class="link" href="skills/gigawalk/"><strong>gigawalk</strong></a> — drives a folder of code to its best form
-      by argument, one agent attacking each part and another defending it</li>
-    <li><a class="link" href="skills/kanon/"><strong>kanōn</strong></a> — a reference of structures from literature and
-      scripture for how work ends, is judged and is handed on</li>
-    <li><a class="link" href="skills/line-walk/"><strong>line-walk</strong></a> — walks code from the line to the
-      directory, proposing reductions</li>
+    <li><a class="link" href="skills/kanon/"><strong>kanōn</strong></a> — the engineering manual: what literature and
+      scripture found to work, for any question one look will not settle</li>
     <li><a class="link" href="skills/riff/"><strong>riff</strong></a> — finds the fewest tokens that still say
       everything</li>
     <li><a class="link" href="skills/show/"><strong>show</strong></a> — puts a decision in front of the owner as a
       live page and talks it through</li>
     <li><a class="link" href="skills/taxonomy/"><strong>taxonomy</strong></a> — a playbook for grouping, naming and
       laying things out</li>
-    <li><a class="link" href="skills/thinking/"><strong>thinking</strong></a> — works a problem as checked, numbered
-      thoughts</li>
   </ul>
   <h3 class="h3">Mods</h3>
   <ul class="stack" role="list">
     <li><a class="link" href="plugins/subether/"><strong>subether</strong></a> — recall, atlas, guards, agent brief, hold on open errors, notice of those left, gauge and tool log</li>
+  </ul>
+  <h3 class="h3">Workflows</h3>
+  <ul class="stack" role="list">
+    <li><a class="link" href="workflows.html"><strong>workflows</strong></a> — which one to run for what, a figure of
+      each, and how they hand on</li>
   </ul>
 </section>
 
@@ -126,7 +127,7 @@
 <section class="docs-section" id="doctor" data-component="doctor">
   <header>
     <h2 class="h2">Doctor</h2>
-    <p class="docs-note">Read-only and deterministic, no model calls; the weekly routine runs it and parses
+    <p class="docs-note">Read-only and deterministic, no model calls; a daily routine runs it and parses
       its lines.</p>
   </header>
   <p><code class="code">mise run doctor</code> (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.mise/tasks/doctor.ts">.mise/tasks/doctor.ts</a>)
@@ -170,10 +171,10 @@
   </header>
   <p><code class="code">mise run check</code> is <code class="code">bun run test</code>
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/test.ts">scripts/test.ts</a>):
-    every step at once — the chart data against the source, kanōn's ids and links, every page listed
+    as many steps at once as there are cores — the chart data against the source, kanōn's ids and links, every page listed
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/charts.ts">scripts/charts.ts</a>),
-    fmt check, oxlint, tsc at the root, in the mod and in show, the unit tests, those of ab, gigawalk, kanōn,
-    line-walk and show under 100 % coverage, subether's <code class="code">claude plugin validate</code> and
+    fmt check, oxlint, tsc at the root, in the mod and in show, the unit tests, those of ab, kanōn
+    and show under 100 % coverage, subether's <code class="code">claude plugin validate</code> and
     <code class="code">claude plugin test</code> — printing a step's output only when it fails. The mod's tsc
     needs the types the engine writes when a session loads the mod, so a checkout no session has loaded
     skips it and says so.</p>

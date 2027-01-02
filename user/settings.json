@@ -10,16 +10,13 @@
   },
   "permissions": {
     "allow": [
-      "Bash(cmake --build *)",
       "Bash(gh pr edit *)",
       "Bash(gh pr merge *)",
       "Bash(git push --force-with-lease*)",
       "Bash(mise run -C * check)",
       "Bash(mise run stop *)",
       "Bash(sandman *)",
-      "Bash(stele *)",
       "Bash(swift build *)",
-      "Bash(xattr -l *)",
       "Edit(~/.grove/code/**)"
     ],
     "defaultMode": "auto"
@@ -46,7 +43,8 @@
     "subether@synced": false,
     "typesafe@typesafe-ai": true,
     "typescript-lsp@claude-plugins-official": true,
-    "vercel@claude-plugins-official": false
+    "vercel@claude-plugins-official": false,
+    "rust-analyzer-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "agent-browser": {
@@ -75,8 +73,6 @@
       "Reversing curse"
     ]
   },
-  "effortLevel": "high",
-  "askUserQuestionTimeout": "never",
   "tui": "fullscreen",
   "voice": {
     "enabled": true,
@@ -86,9 +82,6 @@
   "skipDangerousModePermissionPrompt": false,
   "skipWorkflowUsageWarning": true,
   "theme": "auto",
-  "editorMode": "normal",
-  "verbose": false,
-  "preferredNotifChannel": "auto",
   "switchModelsOnFlag": true,
   "autoContinueAtUsageLimit": false,
   "remoteControlAtStartup": false,
@@ -99,13 +92,9 @@
   "autoMode": {
     "allow": [
       "$defaults",
-      "editing ~/.grove/code/jgeschwendt/main/ is allowed",
       "git push --force-with-lease to my non-default branches under ~/.grove/code is routine",
       "stopping a process this session started, by its pid or with `mise run stop`, is routine"
     ]
   },
-  "defaultToAgentsView": false,
-  "feedbackSurveyState": {
-    "lastShownTime": 1754086909438
-  }
+  "defaultToAgentsView": false
 }

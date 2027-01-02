@@ -1219,6 +1219,31 @@ const yml: MatchedHook<'tool.call', { tool: ['Edit', 'Write'] }> = async ($, e, 
     : next(e);
 
 /**
+Edit's two strings, by the tool's own names
+*/
+const FROM = 'old_string';
+const TO = 'new_string';
+
+/**
+Edit with an empty `new_string` takes the newline after the text it removes, which joins two lines when that text only
+ended its line, and reports success. Such an edit goes on with the character before the text in both strings, so the
+text goes and the newline stays
+*/
+const linebreak: MatchedHook<'tool.call', { tool: 'Edit' }> = async ($, e, next) => {
+  const gone = e[FROM];
+  if (gone === '' || e[TO] !== '' || e.replace_all === true || gone.endsWith('\n')) {
+    return next(e);
+  }
+  const text = await $.fs.read(e.file_path);
+  const at = text.indexOf(gone);
+  // text found twice is Edit's to refuse: with one more character it could match once and go through
+  const isOnce = at === text.lastIndexOf(gone);
+  const isLineEnd = isOnce && at !== -1 && text[at + gone.length] === '\n';
+  const kept = isLineEnd ? /.$/u.exec(text.slice(0, at))?.[0] : undefined;
+  return next(kept === undefined ? e : { ...e, [FROM]: `${kept}${gone}`, [TO]: kept });
+};
+
+/**
 Fail closed: a guard that threw or timed out before it called `next` denies the call (`Caught.called`, `Caught.error`:
 d.ts 1218–1229, `HookFailure` 5370–5386); one that failed after keeps what `next` settled to
 */
@@ -1228,4 +1253,4 @@ const bashFailed: CatchHandler<typeof bash> = async ($, e, next) =>
 const ymlFailed: CatchHandler<typeof yml> = async ($, e, next) =>
   next.called ? next(e) : unread($, e.tool, next.error.message ?? next.error.kind);
 
-export { bash, bashFailed, decide, yml, ymlFailed };
+export { bash, bashFailed, decide, linebreak, yml, ymlFailed };

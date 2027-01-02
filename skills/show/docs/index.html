@@ -22,8 +22,8 @@
 <header class="stack">
   <p class="eyebrow">a skill · /show</p>
   <p class="lead docs-lead">An agent puts a decision, findings or a table in front of the owner as a live page, and the
-    two talk through it question by question until each is settled. An answer that fits in a line stays in the terminal;
-    a figure for a docs page is <a href="/skills/artifacts/">/artifacts</a>'s.</p>
+    two talk through it question by question until each is settled. An answer that fits in a line stays in the
+    terminal.</p>
   <nav class="row docs-toc" aria-label="sections">
     <a class="pill" href="#flow">flow</a>
     <a class="pill" href="#turns">turns</a>
@@ -58,6 +58,11 @@
     <li><strong>a question is a thread, not a ballot</strong> — a message is a full answer without a pick, every choice
       stays on the page after it is answered, and the newest answer on a choice wins. Ask sends the words alone, never a
       pick, and what is picked or typed but not sent stays as the question changes turn.</li>
+    <li><strong>read twice before he sees it</strong> — the first time a plan brings a question with a pick-one choice,
+      <code>open</code> or <code>update</code> has a clean session, which knows only the page, work it out for itself.
+      What it would add, star or ask goes to the agent as a <code>read</code> refusal, and the same command run again
+      sends the plan. Each question is read once; one that cannot be read never holds the plan up, and the verb says
+      why. <code>SHOW_READER</code> names another reader, or none when empty.</li>
     <li><strong>one event, one exit</strong> — a background command wakes an agent by ending, so <code>wait</code> ends
       on each event. Its cursor moves only once the event is in hand: a wait cut off by a restart asks again from the
       same place.</li>
@@ -181,6 +186,7 @@
       <tr><td><code>&lt;slug&gt;/cursor</code></td><td>how many of those events a wait has taken</td><td><code>show wait</code></td></tr>
       <tr><td><code>&lt;slug&gt;/plan.json</code></td><td>the plan as the agent wrote it</td><td>the daemon, on <code>open</code> and <code>update</code></td></tr>
       <tr><td><code>&lt;slug&gt;/status.json</code></td><td>the status lines, the session that opened the plan, the questions resolved and in work</td><td>the daemon</td></tr>
+      <tr><td><code>read.json</code></td><td>the last 1,000 questions read a second time, each a hash of its plan's title, its id and its own title</td><td><code>show open</code> and <code>show update</code></td></tr>
       <tr><td><code>threads.json</code></td><td>every plan's threads</td><td>hud</td></tr>
       <tr><td><code>.closed/</code></td><td>each closed plan's directory, whole</td><td>the daemon; nothing prunes it</td></tr>
     </tbody>
@@ -218,6 +224,13 @@
   <ul class="stack claims" role="list">
     <li><strong>the version is a hash of the source</strong> — an edited skill and a daemon still running the old code
       disagree at the next verb, and the error names the fix.</li>
+    <li><strong>hud comes from its own checkout</strong> — <code>@jlg/hud</code> is bun's global link to
+      <code>packages/hud</code> in the <code>typescript</code> repo, made once by running <code>bun link</code> there.
+      The daemon runs hud's source; show's type check reads hud's built <code>dist</code>, so run <code>bun run
+      build</code> there after a change to hud. <code>SHOW_HUD=&lt;a serve.ts&gt;</code> names another hud, and
+      <code>show setup</code> run under it keeps it in the job.</li>
+    <li><strong>a daemon for a test is its own</strong> — <code>show serve</code> with its own <code>SHOW_PORT</code> and
+      <code>XDG_STATE_HOME</code>, never beside the live one on the same state.</li>
   </ul>
 </section>
 
@@ -240,6 +253,7 @@
       <tr><td><code>invalid</code></td><td>a plan, slug or text that fails its check</td></tr>
       <tr><td><code>no_thread</code></td><td>a reply on a question the owner has not written on: the agent never speaks first there</td></tr>
       <tr><td><code>not_found</code></td><td>no such plan, question or thread, or the plan was closed under a wait</td></tr>
+      <tr><td><code>read</code></td><td>the second reader has something to say on a new question: nothing was sent, and the same command run again sends it</td></tr>
       <tr><td><code>running</code></td><td><code>serve</code> while another daemon holds the lock</td></tr>
       <tr><td><code>setup</code></td><td>launchd did not take the job, after 20 tries 250 ms apart</td></tr>
       <tr><td><code>unknown</code></td><td>the connection was cut mid-request; it is never retried but by <code>wait</code>, which changes nothing</td></tr>

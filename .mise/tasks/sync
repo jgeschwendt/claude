@@ -7,26 +7,44 @@
 #   created    origin/main is anything else and main equals it: a new commit on top
 #   unchanged  the paths hold nothing new; an unpublished commit is still pushed
 # One line on stdout: `<outcome>: <sha> <pushed | not pushed | nothing to commit>`. Any other shape of main against
-# origin/main (behind, diverged) stops before anything is staged: nothing here resets or rebases. A refused
-# push leaves the commit local, prints the owner's line on stderr and exits 1.
+# origin/main (behind, diverged) stops before anything is made: nothing here resets or rebases.
+# The commit is made beside main, in an index of its own, and main moves to it once origin has it: while the gate runs,
+# and after a push that fails, main and its index are as they were. refs/sync/sent names what was sent, so a run killed
+# between the push and the move is finished by the next.
 set -euo pipefail
 # shellcheck disable=SC2046
 unset $(git rev-parse --local-env-vars)
+# the gate runs while the connection waits, longer than GitHub keeps a silent one
+export GIT_SSH_COMMAND="${GIT_SSH_COMMAND:-ssh} -o ServerAliveInterval=15"
 
 repo="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/../.." && pwd -P)"
 subject="sync: $(date +%m/%d/%y)"
+scratch="$(mktemp -d)"
+trap 'rm -rf "$scratch"' EXIT
 
 die() { echo "sync: $*" >&2; exit 1; }
 g() { git -C "$repo" "$@"; }
+aside() { GIT_INDEX_FILE="$scratch/index" g "$@"; }
 parent() { g rev-parse -q --verify "$1^" || true; } # $1=commit
+# main moves from $head to $1, which origin has; the index follows in the paths that differ, the files stay as they are
+land() { # $1=commit
+	g diff --name-only --no-renames -z "$head" "$1" >"$scratch/paths"
+	[[ ! -s "$scratch/paths" ]] ||
+		g --literal-pathspecs reset -q --pathspec-from-file="$scratch/paths" --pathspec-file-nul "$1"
+	printf 'update refs/heads/main %s %s\ndelete refs/sync/sent\n' "$1" "$head" | g update-ref --stdin
+}
 
 (($#)) || { echo "usage: sync <path>..." >&2; exit 2; }
-paths=("$@")
 [[ "$(g branch --show-current)" == main ]] || die "not on main"
 
 g fetch -q origin main
 remote="$(g rev-parse refs/remotes/origin/main)"
 head="$(g rev-parse HEAD)"
+if [[ "$head" != "$remote" && "$(g rev-parse -q --verify refs/sync/sent)" == "$remote" ]] &&
+	[[ "$(parent "$remote")" == "$head" || "$(parent "$remote")" == "$(parent "$head")" ]]; then
+	land "$remote"
+	head="$remote"
+fi
 # base: the commit the day's sync sits on
 base="$remote"
 [[ "$(g log -1 --format=%s "$remote")" != "$subject" ]] || base="$(parent "$remote")"
@@ -37,31 +55,31 @@ elif [[ "$(g log -1 --format=%s HEAD)" == "$subject" && "$(parent HEAD)" == "$ba
 	verb=amended
 else
 	read -r ahead behind < <(g rev-list --left-right --count "HEAD...$remote")
-	die "main is $ahead ahead of and $behind behind origin/main ($(g rev-parse --short "$remote")), which an amend cannot resolve; nothing staged"
+	die "main is $ahead ahead of and $behind behind origin/main ($(g rev-parse --short "$remote")), which an amend cannot resolve; nothing committed"
 fi
 
-# a path already removed by `git rm` matches neither the tree nor the index, which `git add` refuses: its deletion is
-# staged, and `commit --only` takes it from HEAD
-present=()
-for path in "${paths[@]}"; do [[ -e "$repo/$path" || -n "$(g ls-files -- "$path")" ]] && present+=("$path"); done
-((${#present[@]} == 0)) || g add -- "${present[@]}"
-
-if g diff --cached --quiet HEAD -- "${paths[@]}"; then
+aside read-tree "$head"
+aside add -- "$@"
+tree="$(aside write-tree)"
+sha="$head"
+if [[ "$tree" == "$(g rev-parse "$head^{tree}")" ]]; then
 	verb=unchanged
-	[[ "$head" != "$remote" ]] || { echo "$verb: $(g rev-parse --short HEAD) nothing to commit"; exit 0; }
-elif [[ "$verb" == amended ]]; then
-	g commit -q --amend --no-edit --only -- "${paths[@]}"
+	[[ "$head" != "$remote" ]] || { echo "$verb: $(g rev-parse --short "$head") nothing to commit"; exit 0; }
 else
-	g commit -q -m "$subject" --only -- "${paths[@]}"
+	sha="$(g commit-tree ${base:+-p "$base"} -m "$subject" "$tree")"
 fi
 
-sha="$(g rev-parse --short HEAD)"
-if g push -q --force-with-lease="main:$remote" origin main; then
-	echo "$verb: $sha pushed"
+short="$(g rev-parse --short "$sha")"
+g update-ref refs/sync/sent "$sha"
+if g push -q --force-with-lease="main:$remote" origin "$sha:refs/heads/main"; then
+	land "$sha"
+	echo "$verb: $short pushed"
 else
-	echo "$verb: $sha not pushed"
+	echo "$verb: $short not pushed"
 	now="$(g ls-remote origin refs/heads/main | cut -f1)"
+	[[ "$now" != "$remote" ]] ||
+		die "the gate or the connection failed, above; main and origin/main are as they were, so run it again once that is mended"
 	echo "sync: push refused; origin/main is ${now:0:7}, read as ${remote:0:7}. The owner's line, which replaces it:" >&2
-	echo "git -C $repo push --force-with-lease=main:$now origin main" >&2
+	echo "git -C $repo push --force-with-lease=main:$now origin $sha:refs/heads/main" >&2
 	exit 1
 fi

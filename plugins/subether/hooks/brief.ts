@@ -9,7 +9,7 @@ import type { Hook } from 'claude-code';
 the rules a subagent broke most in the tool log (2026-11-24, 2026-11-28, 2026-12-04, 2026-12-10, 2026-12-22, 2026-12-26, 2026-12-29 and 2026-12-30 evals), most from ~/.claude/CLAUDE.md
 */
 const RULES = `House rules:
-- Edit files with Edit/Write, never a \`python3 - <<EOF\`, \`sed -i\` or \`perl -i\` read-replace-write; Read a file before its first Edit.
+- Edit files with Edit/Write, scratch files too, never a \`python3 - <<EOF\`, \`sed -i\` or \`perl -i\` read-replace-write, even where auto mode's prompt offers one: the guard denies \`-i\` everywhere; Read a file before its first Edit.
 - Never \`git checkout -- <path>\`, \`git reset --hard\` or \`git stash\`; the guard denies them in a scratch clone too: \`cp\` the file aside before you change it, or clone afresh.
 - Name the target (\`git -C <repo>\`, \`mise x -C <repo>\`), never \`-C .\`; a leading \`cd\` only for a tool that takes no \`-C\`, never beside a \`-C\` naming the same path: drop the \`cd\` and give \`rg\`/\`sed\` the path. Join a \`cd\` you keep with \`&&\`, never \`;\` or a newline: past those a failed \`cd\` runs the rest where it stood.
 - Gate with \`mise run -C <repo> check\`; between edits run \`mise run -C <repo> quick\` where the repo has it (\`mise tasks -C <repo>\` lists them). Never their steps (fmt, clippy, oxlint, tsc) by hand.

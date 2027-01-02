@@ -33,7 +33,6 @@
 .chart-legend { color: var(--ui-fg-muted); display: flex; flex-wrap: wrap; gap: 4px 14px; list-style: none; margin: 0; padding: 0; }
 .chart-legend li { align-items: center; display: flex; gap: 6px; }
 .chart-key { display: block; flex: none; }
-.chart-keystub { fill: none; stroke: var(--ui-fg-faint); stroke-dasharray: 3 2; }
 .chart-keyline { stroke-width: 2; }
 .chart-keyline.is-dash { stroke-dasharray: 3 2; }
 .chart-icon { color: var(--ui-fg-muted); }
@@ -73,10 +72,8 @@ svg.is-focus .chart-edge:not(.is-lit) { opacity: 0.25; }
 .chart-col.is-lit .chart-colhead { fill: var(--ui-fg); font-weight: 600; }
 .chart-band { fill: transparent; }
 .chart-row.is-lit .chart-band { fill: var(--ui-accent-soft); }
-.chart-row.is-stub .chart-band { stroke: var(--ui-fg-faint); stroke-dasharray: 4 3; }
 .chart-name { fill: var(--ui-fg); }
 .chart-dim { fill: var(--ui-fg-muted); font-family: var(--ui-font-sans); }
-.chart-row.is-stub text { fill: var(--ui-fg-faint); }
 svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
 .chart-cell, .chart-col, .chart-edge, .chart-mark, .chart-seg, .chart-strip { outline: none; }
 .chart-cell:focus-visible .chart-hit, .chart-mark:focus-visible .chart-hit { stroke: var(--ui-accent); stroke-width: 2; }
@@ -145,7 +142,7 @@ svg.is-focus .chart-row:not(.is-lit) { opacity: 0.35; }
   <p class="lead docs-lead"><code class="code">subether</code> is built on mod events: the gauge row
     under the prompt, the recall seed and its pane, the atlas of a repository, the skills an edit needs, the Bash and <code class="code">.yml</code> guards, the
     agent brief, the hold on open errors and the notice of those an ended session leaves, the daily tool log and
-    the session-end take. The shift band is planned. Its
+    the session-end take. Its
     contract is
     <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/README.md">plugins/subether/README.md</a>;
     its gate is the repo's (<a class="link" href="/#gate">claude · design, Gate</a>).</p>
@@ -226,7 +223,7 @@ claude plugin test plugins/subether</pre>
       <li class="fig-box"><span class="fig-when">② first prompt</span><code>prompt.submit</code><span class="fig-does"><code>sandman recall</code> → one context block</span></li>
       <li class="fig-box"><span class="fig-when">③ each typed prompt</span><code>prompt.submit</code><span class="fig-does">a <code>prompt</code> line in the tool log</span></li>
       <li class="fig-box fig-accent"><span class="fig-when">④ each tool call</span><code>tool.call</code><span class="fig-does">log → guard → tool → atlas, once a repository</span></li>
-      <li class="fig-box"><span class="fig-when">⑤ each reading</span><code>session.measure</code><span class="fig-does">the gauge; the window → <code>window.json</code></span></li>
+      <li class="fig-box"><span class="fig-when">⑤ each reading</span><code>session.measure</code><span class="fig-does">the gauge</span></li>
       <li class="fig-box"><span class="fig-when">⑥ each stop</span><code>classic.Stop</code><span class="fig-does"><code>nociceptor open</code> → held while an error is open</span></li>
       <li class="fig-box"><span class="fig-when">⑦ at end</span><code>session.end</code><span class="fig-does"><code>sandman take</code> on every reason</span></li>
     </ol>
@@ -301,7 +298,7 @@ claude plugin test plugins/subether</pre>
             <span class="fig-when">prompt</span>
             <ul>
               <li class="se-site is-redraw"><code>Spinner</code><span class="fig-does">the line that animates while a turn runs</span></li>
-              <li class="se-site"><code>AbovePrompt</code><span class="fig-does">the band, a row a mod; <code>AbovePromptList</code> orders the rows. subether's shift row, planned</span></li>
+              <li class="se-site"><code>AbovePrompt</code><span class="fig-does">the band, a row a mod; <code>AbovePromptList</code> orders the rows</span></li>
             </ul>
             <ul class="se-row">
               <li class="se-site is-engine"><span class="fig-does">the prompt box</span></li>
@@ -362,22 +359,17 @@ claude plugin test plugins/subether</pre>
       beneath:
       <a class="link" href="https://github.com/jgeschwendt/claude/blob/main/plugins/subether/hooks/gauge.tsx">plugins/subether/hooks/gauge.tsx</a>.</p>
   </header>
-  <pre class="snippet">Fable 5 (low) ██████████▎░░░░░░░░░░░ 52% ≈46m · $1.20 · 5h 31%† ↻ 10:50pm</pre>
+  <pre class="snippet">Fable 5 (low) ██████████▎░░░░░░░░░░░ 52% ≈46m · $1.20 · 7d 83%† ↻ Tue 6:00pm</pre>
   <ul class="stack claims" role="list">
     <li><strong>the row</strong> — model, the main loop's last <code class="code">turn.step</code>
       effort, an ⅛-block bar against <code class="code">autoCompactThreshold</code> (else the window)
-      toned at 50/75/90, an ETA from 15 s token samples, session cost, the five-hour limit with its
-      local reset, <code class="code">†</code> past 200k tokens. Each segment only with its data; the
+      toned at 50/75/90, an ETA from 15 s token samples, session cost, the account's limit nearest its
+      end with its local reset (<code class="code">7d</code> the weekly one, <code class="code">5h</code> the
+      five-hour one on plans that have it),<code class="code">†</code> past 200k tokens. Each segment only with its data; the
       bar takes the columns the rest leaves, less a 4-column margin.</li>
     <li><strong>the reading</strong> — <code class="code">session.measure</code> and, in interactive
       sessions, a 15 s <code class="code">$.session.usage()</code> poll; until the first reading the
       row yields to the engine's hint.</li>
-    <li><strong>the window clock</strong> — each reading with a five-hour window writes
-      <code class="code">window.json</code> (<code class="code">$CLAUDE_WINDOW_FILE</code>, else
-      <code class="code">$XDG_STATE_HOME/claude/window.json</code>) for
-      <code class="code">sandman shift clock</code>, through a temp file moved into place: only a
-      window resetting within 6 h, never behind the stored live one, a percentage outside 0–100 logged
-      and not written.</li>
   </ul>
 </section>
 
@@ -485,7 +477,8 @@ src/
     <li><strong>by what the code says, not its file name</strong> — signal handling lives in files called <code class="code">quit.rs</code> or <code class="code">group.rs</code> as often as <code class="code">serve.rs</code>. A rule's or a skill's <code class="code">paths</code> sees names alone.</li>
     <li><strong>once</strong> — for the main loop and for each subagent, and again after a compaction. An agent that loaded the skill itself is never stopped.</li>
     <li><strong>errs toward stopping</strong> — code that only mentions a daemon is stopped once too: one call sent twice costs less than a daemon built without the rules.</li>
-    <li><strong>not seen</strong> — a file written by a shell command, prose and data (<code class="code">.md</code>, <code class="code">.html</code>, <code class="code">.json</code>), and the other edits an agent sends in the same step as the stopped one.</li>
+    <li><strong>never stopped</strong> — a script in a temp folder (<code class="code">/tmp</code>, <code class="code">/var/folders</code>, a job's <code class="code">tmp</code>), which is run once and thrown away; a test; built or vendored code; prose and data (<code class="code">.md</code>, <code class="code">.html</code>, <code class="code">.json</code>). A tool drafted in a temp folder is stopped when it is saved into its repository.</li>
+    <li><strong>not seen</strong> — a file written by a shell command, and the other edits an agent sends in the same step as the stopped one.</li>
     <li><strong>a skill that does not read</strong> — stops nothing, and is one dim log line.</li>
   </ul>
 </section>
@@ -507,10 +500,10 @@ src/
       <code class="code">subether: &lt;house rule&gt;.</code> as the reason; the full table is the
       README's.</li>
     <li><strong>read as Bash reads it</strong> — quotes removed; each <code class="code">$(…)</code>,
-      backtick, <code class="code">sh -c</code>, <code class="code">eval</code> string and
+      backtick, <code class="code">sh -c</code> string and
       <code class="code">find -exec</code> a command of its own; argv read past assignments, keywords and
       wrappers (<code class="code">sudo</code>, <code class="code">env</code>, <code class="code">mise
-      x</code>, …). Quoted text never trips it; quoting never hides a command.</li>
+      x</code>, …). Quoted text never trips it.</li>
     <li><strong>fail closed</strong> — a command nested past 16 levels or 64 groups, or one it cannot
       read, is denied as unreadable; a hook that throws or times out before passing the call on denies
       it through its <code class="code">.catch</code>.</li>
@@ -518,8 +511,17 @@ src/
       <code class="code">{"kind":"guard","rationale":"&lt;rule&gt;: &lt;first 200 chars&gt;","session","tool"}</code>,
       5 s, one <code class="code">guard</code> line in sandman's ledger; a failed mark is one dim log line
       and the call is still denied.</li>
-    <li><strong>not seen</strong> — a saved alias, variable indirection, arguments fed from a pipe,
-      <code class="code">env -S</code>, package runners.</li>
+    <li><strong>not seen</strong> — an alias, saved or set by <code class="code">git -c</code>; variable
+      indirection; arguments fed from a pipe; <code class="code">eval</code>; a
+      <code class="code">$'…'</code> string's escapes; a command inside a heredoc's text; the command after
+      <code class="code">mise x node@22</code> or after a wrapper's long option with a value of its own
+      (<code class="code">sudo --prompt x</code>); <code class="code">env -S</code>; package runners. The guard
+      stops a habit, not someone hiding a command.</li>
+    <li><strong>read loosely</strong> — <code class="code">case</code>, <code class="code">((…))</code>,
+      <code class="code">a=(…)</code> and <code class="code">${…}</code> have no reading of their own, so an unusual
+      line may be refused, as <code class="code">a=(git reset --hard)</code> is, or passed. No command in 57 days of
+      the tool log met it ⁅measured 2027-01-02 · 155,813 commands read with and without⁆; one that does brings its
+      construct back, with that command as the test.</li>
     <li><strong>mended, not denied</strong> — an Edit that removes the last words of a line. Claude Code's Edit,
       given an empty <code class="code">new_string</code>, also takes the newline after the text, so removing
       <code class="code"> two</code> from <code class="code">one two</code> joins that line to the next, and it
@@ -675,15 +677,13 @@ claude --resume &lt;id&gt;</pre>
       <code class="code">/exit</code> was last refused over),
       <code class="code">samples</code> (the token trend for the ETA), <code class="code">toggled</code>
       (the pane's rows pressed from their default).</li>
-    <li><strong>declared, planned</strong> — <code class="code">last</code> and
-      <code class="code">shift</code> (the band, chunk 8).</li>
     <li><strong>reset</strong> — <code class="code">/clear</code>, <code class="code">/resume</code>
       and <code class="code">/branch</code> reset every atom to its default: the next prompt seeds
       again, the pane empties and the gauge waits for its next reading.</li>
   </ul>
   <figure class="figure">
     <div class="chart" id="atom-matrix"><noscript><p class="docs-note">This chart needs JavaScript; its data is <a class="link" href="data/hooks.json">docs/data/hooks.json</a>.</p></noscript></div>
-    <figcaption>Every <code class="code">$.state</code> atom against the hooks that read or write it, what resets it and whether it is live. Data: <a href="data/hooks.json">docs/data/hooks.json</a>, checked by the gate.</figcaption>
+    <figcaption>Every <code class="code">$.state</code> atom against the hooks that read or write it, and what resets it. Data: <a href="data/hooks.json">docs/data/hooks.json</a>, checked by the gate.</figcaption>
   </figure>
 </section>
 
@@ -701,11 +701,6 @@ claude --resume &lt;id&gt;</pre>
       the end instead of on the fly"⁆: Jev judges the <a class="link" href="#log">tool log</a>'s call and
       prompt lines in one pass at the end rather than per call, and becomes the classifier that selects context for
       <code class="code">sandman recall</code>.</li>
-    <li><strong>Context</strong> (chunk 7): the other first-prompt source,
-      <code class="code">sandman report --hook</code>, beside the seed.</li>
-    <li><strong>Band</strong> (chunk 8): the shift row above the prompt — the <code class="code">last</code>
-      and <code class="code">shift</code> atoms, a 15 s timer, the <code class="code">AbovePrompt</code> render,
-      <code class="code">/shift</code> and <code class="code">/trail</code>.</li>
     <li><strong>README and cutover</strong>: below.</li>
   </ol>
   <h3 class="h3">Cutover</h3>

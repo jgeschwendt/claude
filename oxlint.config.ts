@@ -14,21 +14,12 @@ the fields /ab reads of a `claude -p` JSON result and of a transcript's content 
 const claudeFields =
   '^(cache_creation_input_tokens|cache_read_input_tokens|duration_ms|input_tokens|is_error|num_turns|output_tokens|total_cost_usd)$';
 
-/**
-the engine writes the mod's types where a session loaded it; a checkout without them (CI) cannot type the hooks or
-their tests, so it leaves them unlinted as `scripts/test.ts` leaves their tsc unrun
-*/
-const engineTyped = process
-  .getBuiltinModule('node:fs')
-  .existsSync(`${import.meta.dirname}/plugins/subether/.claude-plugin/types/tsconfig.json`);
-
 export default defineConfig({
   ignorePatterns: [
     '**/*.d.ts',
     '**/docs/**',
     'node_modules',
     'plugins/*/.claude-plugin/types/**',
-    ...(engineTyped ? [] : ['plugins/subether/hooks/**', 'plugins/subether/tests/**']),
     // workflow scripts run in Claude Code's workflow runtime (injected globals, top-level return), not as modules
     'workflows/**',
   ],
@@ -49,6 +40,8 @@ export default defineConfig({
         'func-style': ['error', 'expression'],
         // a hook is `($, e, next) =>` and JSX compiles against the global `h`; options replace the base's, so its checkGeneric is restated. (2026-11-05)
         'id-length': ['error', { checkGeneric: false, exceptions: ['$', 'e', 'h'] }],
+        // native ESM: a path names its file. At the root tsc holds this, by `nodenext`; the engine's config for a mod resolves a bare one. (2027-01-02)
+        'import/extensions': ['error', 'ignorePackages', { checkTypeImports: true }],
         // a hook's `.catch` handler is `($, e, next) =>`, not a promise rejection handler: its first parameter is the context. (2026-11-05)
         'unicorn/catch-error-name': ['error', { ignore: [String.raw`^\$$`] }],
         // `$.clock.every(ms, fn)` is the mods API timer, not an array method taking thisArg. (2026-11-05)
@@ -114,11 +107,6 @@ export default defineConfig({
       // a verax schema is its call tree (tuple of literal and object of refine of record…), nested by construction. (2026-11-25)
       files: ['skills/show/catalog.tsx'],
       rules: { 'unicorn/max-nested-calls': 'off' },
-    },
-    {
-      // the page hydrates in the owner's browser, where Temporal is not in every engine: Date stays. (2026-11-23)
-      files: ['skills/show/page.tsx'],
-      rules: { 'unicorn-js/prefer-temporal': 'off' },
     },
     {
       // the daemon is where show's parts meet, and hud's wire (`@jlg/hud/protocol`) is one more of them. (2026-12-04)

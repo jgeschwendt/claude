@@ -1,7 +1,7 @@
-// What the agents of one workflow run cost in dollars, from the usage of every request in their transcripts: the run's own file has only how large each agent's context was at its end.
+// What the agents of one workflow run cost in dollars, from the usage of every request in their transcripts, which leave out what a web search or fetch costs on top: the run's own file has only how large each agent's context was at its end.
 import { float, is, literal, parse, record, string, unknown } from 'verax';
 import { loose } from '#loose';
-import prices from './prices.json';
+import prices from './prices.json' with { type: 'json' };
 
 const fs = process.getBuiltinModule('node:fs');
 const MILLION = 1e6;

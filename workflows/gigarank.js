@@ -23,8 +23,9 @@ if (odd.length || !(A.ask || A.items) || !(Number.isInteger(A.top ?? 3) && (A.to
   throw new Error(
     `gigarank takes the ask as text, or {${KEYS}} with an ask or items, and top a whole number; got ${odd}`,
   );
-// the items one judge compares
+// the items one judge compares, and those one run takes
 const GROUP = 10;
+const MOST = 300;
 // the most a final judge orders at once: up to here there are no rounds, and places past it come from them
 const FINAL = 12;
 const JUDGES = 3;
@@ -35,8 +36,13 @@ const obj = (properties) => ({ properties, required: Object.keys(properties), ty
 const str = { type: 'string' };
 // an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const run = (phase, label, prompt, schema, effort = 'medium') =>
-  agent(prompt, { effort, label, model: 'opus', phase, schema }).catch((e) =>
-    log(`${label}: ${e.message}`),
+  agent(prompt, { effort, label, model: 'opus', phase, schema })
+    .then(trimmed)
+    .catch((e) => log(`${label}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
   );
 const ASK = `The ask: ${A.ask ?? 'put these items in order, best first'}${A.by ? `\nWhat makes one better: ${A.by}` : ''}`;
 const READ_ONLY = 'Change nothing.';
@@ -46,7 +52,7 @@ const given =
 const frame = await run(
   'Frame',
   'frame',
-  `${ASK}\n${given ? `The items:\n${given.map((x, i) => `${i + 1}. ${x}`).join('\n')}` : A.items ? `The items: ${A.items}` : 'If the ask names items or where they are, those are the items; otherwise there are none, and others will make them.'}\n\nSet up a fair comparison; rank nothing yourself. \`items\`: every item, each \`name\` unique and \`face\` what a judge needs to weigh it without looking further, in at most 60 words, from the item itself and in even wording that favours none; for a long item also say where it is; \`number\` is its number in the list above, 0 where that has none. \`better\`: two to four tests that tell a better item from a worse one when two are laid side by side, the weightiest first. \`musts\`: what an item has to meet to count at all, each checkable by looking or running, none if none. \`angles\`: when there are no items, five ways of making them that differ in kind, so that their results differ; otherwise none. \`problem\`: items were named, or a place to read them, and you could not find them: say what is missing, and give no angles; else "". \`top\`: how many the ask wants back, 0 when it does not say. ${READ_ONLY}`,
+  `${ASK}\n${given ? `The items:\n${given.map((x, i) => `${i + 1}. ${x}`).join('\n')}` : A.items ? `The items: ${A.items}` : 'If the ask names items or where they are, those are the items; otherwise there are none, and others will make them.'}\n\nSet up a fair comparison; rank nothing yourself. \`items\`: every item, a place to read them counted first and read to its end, since a listing command stops at a limit of its own (past ${MOST} items, list none: \`problem\` says how many there are, and that one run compares ${MOST}); each \`name\` unique and \`face\` what a judge needs to weigh it without looking further, in at most 60 words, from the item itself and in even wording that favours none; for a long item also say where it is; \`number\` is its number in the list above, 0 where that has none. \`better\`: two to four tests that tell a better item from a worse one when two are laid side by side, the weightiest first. \`musts\`: what an item has to meet to count at all, each checkable by looking or running, none if none. \`angles\`: when there are no items, five ways of making them that differ in kind, so that their results differ; otherwise none. \`problem\`: items were named, or a place to read them, and you could not find them: say what is missing, and give no angles; else "". \`top\`: how many the ask wants back, 0 when it does not say. ${READ_ONLY}`,
   obj({
     angles: arr(str),
     better: arr(str),
@@ -97,13 +103,20 @@ for (const x of pool) {
 }
 pool = [...byName.values()];
 const entered = pool.length;
+// with no order to give: what to do about it, unless a death is why
+const halt = (stopped, next, more) => ({
+  stopped,
+  next: lost.length ? 'run it again: `lost` names who died' : next,
+  lost,
+  ...more,
+});
 if (entered < 2)
-  return {
-    stopped: `only ${entered} to compare`,
-    next: lost.length ? 'run it again: `lost` names who died' : 'name more items to compare',
-    lost,
-    items: pool,
-  };
+  return halt(`only ${entered} to compare`, 'name more items to compare', { items: pool });
+if (entered > MOST)
+  return halt(
+    `${entered} items, and one run compares ${MOST}, at about two agents for every five`,
+    'leave out what plainly cannot win, or rank it in parts and then the best of each',
+  );
 
 const shown = (items) =>
   items
@@ -155,7 +168,7 @@ while (pool.length > FINAL) {
     }),
   );
   if (![...score.values()].some((s) => s.length))
-    return { stopped: `no judge of round ${stage} gave an order`, items: pool.map((x) => x.name) };
+    return halt(`no judge of round ${stage} gave an order`, '', { items: pool.map((x) => x.name) });
   // one no judge ranked stands in the middle: a dead judge neither drops nor lifts it
   const mean = (x) => {
     const s = score.get(x);
@@ -194,7 +207,12 @@ for (let look = 1; frame.musts.length && pool.length; look++) {
 if (frame.musts.length) pool = passed.slice(0, FINAL);
 // what comes after the final's places: where there are musts, only what was held against them
 const after = frame.musts.length ? passed.slice(FINAL) : out;
-if (!pool.length) return { stopped: 'none that was vetted meets every must', failedAMust: failed };
+if (!pool.length)
+  return halt(
+    'none that was vetted meets every must',
+    `ease a must, or name more items${out.length ? `: ${out.length} that ranked lower were never held against them` : ''}`,
+    { failedAMust: failed },
+  );
 
 const votes = (
   await parallel(
@@ -206,10 +224,10 @@ const votes = (
     }),
   )
 ).filter(Boolean);
-if (pool.length > 1 && !votes.length)
-  return { stopped: 'every final judge failed', finalists: pool.map((x) => x.name) };
 if (pool.length > 1 && votes.length < JUDGES)
   lost.push(`${JUDGES - votes.length} of the ${JUDGES} final judges died`);
+if (pool.length > 1 && !votes.length)
+  return halt('every final judge failed', '', { finalists: pool.map((x) => x.name) });
 const place = (x) => votes.reduce((sum, v) => sum + v.names.indexOf(x.name), 0);
 const final = pool.toSorted((x, y) => place(x) - place(y));
 const top = [...final, ...after].slice(0, TOP);

@@ -4,7 +4,8 @@
 // by flock; every stop signal drains inside BUDGET_MS, under launchd's 20 s, and takes hud with it.
 import { type AgentMove, type AgentRequest, routes, token } from '@jlg/hud/protocol';
 import { renderToReadableStream } from 'react-dom/server';
-import { parse as decode, list } from 'verax';
+import { parse as decode } from 'verax';
+import { casebook } from './cases.ts';
 import {
   type Asked,
   type Plan,
@@ -15,7 +16,7 @@ import {
   validate,
 } from './catalog.tsx';
 import { DIR, FIX, FailError, VERSION, home, hudPath, must } from './cli.ts';
-import { flock, now, readAs, save } from './disk.ts';
+import { eventsOf, flock, now, readAs, save, statusOf } from './disk.ts';
 import { lit } from './lit.ts';
 import {
   App,
@@ -42,8 +43,8 @@ import {
   field,
   isRefused,
   refusal,
+  threadsIn,
 } from './request.ts';
-import { entryShape, statusShape, threadShape } from './shapes.ts';
 import { UI, catalogOf } from './ui.ts';
 
 const fs = process.getBuiltinModule('node:fs');
@@ -112,14 +113,15 @@ the routes of `wait`, `reply` and `resolve`, which talk on a page's threads: the
 const TALK = /\/(?:events|reply|resolve)$/u;
 const TEMP_FILES = new Bun.Glob('*/*.tmp');
 
+type ServeOptions = { port?: number };
 /**
-boot the daemon; resolves once it serves, with the handle a test (or the CLI's `serve`) holds
+the handle a test (or the CLI's `serve`) holds
 */
-async function serve({ port }: { port?: number } = {}): Promise<{
-  inner: string;
-  stop: (reason: string) => Promise<void>;
-  url: string;
-}> {
+type Daemon = { inner: string; stop: (reason: string) => Promise<void>; url: string };
+/**
+boot the daemon; resolves once it serves
+*/
+async function serve({ port }: ServeOptions = {}): Promise<Daemon> {
   type Held = { events: Entry[]; plan: Plan; status: Status };
   type Call = { body: Body; held: Held; slug: string; url: URL };
   type Handler = (call: Call) => Promise<Response> | Response;
@@ -150,6 +152,13 @@ async function serve({ port }: { port?: number } = {}): Promise<{
 
   const plans = new Map<string, Held>();
   const waiters = new Set<() => void>();
+  const cases = casebook(root);
+  /**
+  what its questions' cases are kept under: a slug opened again is another plan
+  */
+  function underOf(slug: string, { status }: Held): string {
+    return `${slug} ${status.opened}`;
+  }
   /**
   `gone`: hud has exited; `settle`: the pending restart on hud's changed source; `source`: the watch on that source;
   `synced`: the last read of hud's threads, which the next one follows; `threads`: that read; `token`: this boot's
@@ -202,12 +211,6 @@ async function serve({ port }: { port?: number } = {}): Promise<{
   function heldOf(slug: string): Held | undefined {
     return slug === UI ? talk : plans.get(slug);
   }
-  function eventsOf(directory: string): Entry[] {
-    return readFileSync(`${directory}/answers.jsonl`, 'utf8')
-      .split('\n')
-      .filter(Boolean)
-      .map((line) => decode(JSON.parse(line), entryShape));
-  }
   const building = Bun.build({
     define: { 'process.env.NODE_ENV': '"production"' },
     entrypoints: [`${DIR}/client.tsx`],
@@ -251,7 +254,12 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     }
     return held
       ? { ...held, slug, version: VERSION }
-      : { plans: summaries(), ...(slug && { missing: slug }), version: VERSION };
+      : {
+          plans: summaries(),
+          ...(slug && { missing: slug }),
+          tally: cases.tally(),
+          version: VERSION,
+        };
   }
   /**
   the state a page is drawn from: its threads, and `bare` (`?states`, for the catalog's state cards alone) to leave
@@ -291,11 +299,16 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     commit(slug, held);
   }
   /**
-  an owner event: logged for `show wait`, and a question he speaks on is no longer resolved
+  an owner event: logged for `show wait` and put on its question's case, and a question he speaks on is no longer
+  resolved
   */
   function record(slug: string, held: Held, entry: Entry): void {
     held.events.push(entry);
     appendFileSync(`${root}/${slug}/answers.jsonl`, `${JSON.stringify(entry)}\n`);
+    const question = asked(held, entry[1].question);
+    if (question) {
+      cases.hear({ asked: question, under: underOf(slug, held) }, entry);
+    }
     held.status.resolved = held.status.resolved.filter((id) => id !== entry[1].question);
     held.status.working = held.status.working.filter((id) => id !== entry[1].question);
     commit(slug, held);
@@ -340,7 +353,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     live.synced = (async (before): Promise<void> => {
       await before;
       const response = await fetch(new URL(routes.threads, live.url));
-      const threads = decode(await response.json(), list(threadShape));
+      const threads = await threadsIn(response);
       Object.assign(live, { threads });
       heard(threads);
     })(live.synced);
@@ -589,6 +602,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     writeFileSync(`${root}/${slug}/answers.jsonl`, '');
     plans.set(slug, held);
     save(`${root}/${slug}/plan.json`, plan);
+    cases.meet(underOf(slug, held), plan);
     log(`open ${slug}`);
     commit(slug, held);
     return Response.json({
@@ -673,6 +687,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
       }
       held.plan = await lit(decode(plan, planShape));
       save(`${root}/${slug}/plan.json`, plan);
+      cases.meet(underOf(slug, held), held.plan);
       publish(slug);
       return Response.json({ slug, url: `${live.url}${slug}` });
     },
@@ -748,10 +763,14 @@ async function serve({ port }: { port?: number } = {}): Promise<{
       plans.set(slug, {
         events: eventsOf(directory),
         plan: await lit(readAs(`${directory}/plan.json`, planShape)),
-        status: readAs(`${directory}/status.json`, statusShape),
+        status: statusOf(directory),
       });
     }),
   );
+  // a plan opened before its cases were kept is met as it stands now
+  for (const [slug, held] of plans) {
+    cases.meet(underOf(slug, held), held.plan);
+  }
   // the catalog's directory holds his comments and `wait`'s cursor, and no plan.json: no boot reads it as a plan
   mkdirSync(`${root}/${UI}`, { recursive: true });
   appendFileSync(`${root}/${UI}/answers.jsonl`, '');
@@ -876,7 +895,7 @@ async function serve({ port }: { port?: number } = {}): Promise<{
     });
   }
   for (const panic of PANICS) {
-    listeners.set(panic, (error: Error) => {
+    listeners.set(panic, (error) => {
       log(`panic ${error.stack ?? error}`);
       process.exitCode = 1;
       void stop('panic');
@@ -932,3 +951,4 @@ async function serve({ port }: { port?: number } = {}): Promise<{
 }
 
 export { serve };
+export type { Daemon, ServeOptions };

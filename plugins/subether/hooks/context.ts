@@ -5,7 +5,7 @@ and prints the instructions, the due work, the always-set and the prompt's ranke
 perpetual's 10,000 cap. The pull: each recall the agent runs, by Bash or MCP, kept beside it for the pane
 */
 import { type EngineInterface, type Hook, type MatchedHook, atom, read, update } from 'claude-code';
-import { mark, run } from './sandman';
+import { mark, run } from './sandman.ts';
 
 const recalls = atom({ key: 'recalls', plugin: 'subether' } as const, []);
 

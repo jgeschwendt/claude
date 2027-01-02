@@ -170,12 +170,14 @@
     as that needs: a change of up to 200 lines gets two finders, a larger one six; a failure that shows at every run, on a path of up to 200 lines, gets two
     agents to propose its cause, any other five. What several finders
     saw is put together first, and checked once. Who checks a finding is never
-    the one who made it, however small the work.</p>
+    the one who made it, however small the work. Faults that gigawalk and gigarefine meet on the way to something else are
+    the exception: they are handed back unchecked, and said to be.</p>
   <p>The table holds the last two versions of each script, the older one in grey, each number the median of its
     whole runs: one that was killed or ended early, lost more than a tenth of its agents or was resumed is left out, since its file
     does not hold what the work costs.
     <em>Ask</em> is how large the work was, <em>Found</em> what came of it, and <em>Cost</em> every request its agents made,
-    at today’s list price for each tier of model. That is how a change to a flow is judged: it has to find as much for less, or more for as much, on asks of the
+    at today’s list price for each tier of model. What a web search or a fetched page costs on top is not in it, since Claude Code
+    does not write that down: a few percent of a gigaresearch run. That is how a change to a flow is judged: it has to find as much for less, or more for as much, on asks of the
     same size. <code class="code">mise run runs</code> lists every version with a whole run, and with a flow’s name every run.</p>
   <div class="table-wrap">
   <table data-table>
@@ -204,14 +206,17 @@
       if (at > 1) td.className = 'num';
     });
   };
-  const answer = await fetch('/runs.json');
-  if (answer.ok)
-    for (const versions of Object.values(Object.groupBy(await answer.json(), ({ flow }) => flow)))
+  // on a busy machine the server can be too slow to answer, and the connection is dropped
+  const answer = await fetch('/runs.json').catch(({ message }) => ({ status: `${message}; load the page again` }));
+  if (answer.ok) {
+    const { unread, versions: all } = await answer.json();
+    for (const versions of Object.values(Object.groupBy(all, ({ flow }) => flow)))
       versions.slice(-2).toReversed().forEach((v, at) => {
         const size = v.size === undefined ? '–' : `${v.size.toLocaleString('en-US')} ${v.unit}`;
         row([v.flow, v.from, v.runs, size, v.found ?? '–', v.agents, v.dollars === undefined ? '–' : `$${v.dollars.toFixed(2)}`, v.minutes], at > 0);
       });
-  else row([`the runs could not be read: ${answer.status}`]);
+    for (const why of unread) row([`left out, it could not be read: ${why}`]);
+  } else row([`the runs could not be read: ${answer.status}`]);
   // the figures push the sections down after the browser has gone to the hash
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
 </script>

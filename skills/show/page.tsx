@@ -30,6 +30,7 @@ import {
   type Asked,
   type Choice,
   type Plan,
+  REPLIES,
   type Said,
   asking,
   byChoice,
@@ -40,7 +41,7 @@ import {
   spoken,
 } from './catalog.tsx';
 import { partOf } from './part.tsx';
-import { entryShape, statusShape, summaryShape, threadShape } from './shapes.ts';
+import { entryShape, statusShape, summaryShape, tallyShape, threadShape } from './shapes.ts';
 
 /**
 what he sent on a question: an answer is his picks, option comments and message
@@ -67,11 +68,15 @@ the fields of hud's thread that show reads: one hud renames or retypes fails the
 */
 type Thread = Pick<HudThread, 'context' | 'id' | 'messages' | 'page' | 'read' | 'status' | 'turn'>;
 /**
+where on an element a thread is pinned, from its left and top, in percent of its box
+*/
+type Aim = { left: number; top: number };
+/**
 what the page uses of hud's `<hud-link>`: its writes, each resolving once the server took it, and the page's threads,
 announced by a `threads` event
 */
 type Link = Element & {
-  open: (element: Element, text: string, aim: { left: number; top: number }) => Promise<string>;
+  open: (element: Element, text: string, aim: Aim) => Promise<string>;
   reply: (id: string, text: string) => Promise<string>;
   threads: ReadonlyMap<string, unknown>;
 };
@@ -87,7 +92,11 @@ type Summary = Record<Exclude<Turn, 'resolved'>, number> & {
   url: string;
 };
 /**
-where a Send pins its hud thread on the question, from its left and top, in percent of its box
+his answers, by what they took: an option added later, one from the page he first saw, or none, his words alone
+*/
+type Tally = { added: number; first: number; words: number };
+/**
+where a Send pins its hud thread on the question
 */
 const HUD_LEFT = 98;
 const HUD_TOP = 2;
@@ -104,10 +113,6 @@ const UNAVAILABLE = 503;
 how long a Send waits for hud's threads to carry what it said
 */
 const SETTLE_MS = 3000;
-/**
-the one-click replies under a question's ⋯, each sent as his whole message
-*/
-const REPLIES = ['More context', 'Deep compare', 'Show me a picture', 'Your call'];
 /**
 what a question starts with, its picks, option comments (by `<choice id>:<value>`) and thread: the component catalog
 sets them, a plan never
@@ -130,7 +135,7 @@ type State = Shared &
         slug: string;
         status: Status;
       }
-    | { missing?: string; plans: Summary[] }
+    | { missing?: string; plans: Summary[]; tally: Tally }
   );
 
 const shared = {
@@ -158,6 +163,7 @@ const indexFrame = loose('index state', {
   ...shared,
   missing: optional(string()),
   plans: list(summaryShape),
+  tally: tallyShape,
 });
 /**
 a frame of the server's state: a plan's (drawn on, so only its three parts), the index's or a close frame
@@ -201,9 +207,10 @@ function threadsOf(host: Link): Thread[] {
   return structuredClone(host.threads.values().toArray()).filter((one) => is(one, threadShape));
 }
 /**
-replace the page's state (a frame from the socket) or merge hud's threads into it
+a frame from the socket, which replaces the page's state, or hud's threads, which merge into it
 */
-function publish(next: State | { threads: Thread[] }): void {
+type Update = State | { threads: Thread[] };
+function publish(next: Update): void {
   // a frame from the socket carries no threads or `bare`, and a close frame no plan, so what the page last had stays
   const merged = { ...live.state, ...next };
   if ('version' in merged) {
@@ -244,10 +251,10 @@ function turnOf(question: Asked, status: Status, thread?: Thread): Turn {
 a clock time in the reader's zone; the server's render may differ by zone, so the text is not hydrated
 */
 function Time({ at }: Readonly<{ at: string }>): ReactNode {
-  const date = new Date(at);
+  const time = Temporal.Instant.from(at);
   return (
     <time dateTime={at} suppressHydrationWarning>
-      {date.toLocaleTimeString([], { hour: '2-digit', hour12: false, minute: '2-digit' })}
+      {time.toLocaleString([], { hour: '2-digit', hour12: false, minute: '2-digit' })}
     </time>
   );
 }
@@ -705,7 +712,20 @@ function headed(name: string, heading: string, views: ReactElement[]): ReactElem
       ];
 }
 
-function App({ initial }: Readonly<{ initial: State }>): ReactNode {
+/**
+where his answers came from, nothing before the first
+*/
+function Tallied({ tally: { added, first, words } }: Readonly<{ tally: Tally }>): ReactNode {
+  const all = added + first + words;
+  return all === 0 ? undefined : (
+    <p className="meta">
+      {`Your answers: ${all} · ${first} picked from the first page · ${added} from an option added later · ${words} in your own words`}
+    </p>
+  );
+}
+
+type AppProps = Readonly<{ initial: State }>;
+function App({ initial }: AppProps): ReactNode {
   const state = useSyncExternalStore(
     subscribe,
     () => live.state ?? initial,
@@ -733,6 +753,7 @@ function App({ initial }: Readonly<{ initial: State }>): ReactNode {
           ))}
         </ul>
         {state.plans.length === 0 ? <p>{'No open plans.'}</p> : undefined}
+        <Tallied tally={state.tally} />
       </main>
     );
   }
@@ -835,4 +856,19 @@ function App({ initial }: Readonly<{ initial: State }>): ReactNode {
 }
 
 export { App, linkOf, publish, selectorOf, stateShape, threadOf, threadsOf, turnOf };
-export type { Entry, Preset, State, Status, Summary, Thread, Turn };
+export type {
+  Aim,
+  Answer,
+  AppProps,
+  Entry,
+  Link,
+  Preset,
+  Shared,
+  State,
+  Status,
+  Summary,
+  Tally,
+  Thread,
+  Turn,
+  Update,
+};

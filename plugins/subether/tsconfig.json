@@ -1,5 +1,5 @@
 {
-  "compilerOptions": { "lib": ["es2023", "esnext.temporal"] },
+  // the mod runs inside Claude Code, not Bun: the engine's own globals and JSX, which it writes beside the types
   "extends": "./.claude-plugin/types/tsconfig.json",
-  "include": [".claude-plugin/types", "hooks", "tests", "types"]
+  "compilerOptions": { "allowImportingTsExtensions": true, "lib": ["esnext"] }
 }

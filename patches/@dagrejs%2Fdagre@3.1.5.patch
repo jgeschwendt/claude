@@ -1,0 +1,65 @@
+diff --git a/dist/types/index.d.ts b/dist/types/index.d.ts
+index f216bafb48a08daa0efb498ff4e6e92b2af84da8..3979908a3bb5cd23b5175961fdd6c4a68611eaa1 100644
+--- a/dist/types/index.d.ts
++++ b/dist/types/index.d.ts
+@@ -1,17 +1,17 @@
+-import * as graphlib from './lib/graph-lib';
+-import { notime, time } from './lib/util';
+-import { layout } from './lib/layout';
+-import { debugOrdering as debug } from './lib/debug';
++import * as graphlib from './lib/graph-lib.js';
++import { notime, time } from './lib/util.js';
++import { layout } from './lib/layout.js';
++import { debugOrdering as debug } from './lib/debug.js';
+ export { graphlib };
+-export { Graph } from './lib/graph-lib';
+-export { version } from './lib/version';
+-export { layout } from './lib/layout';
+-export { debugOrdering as debug } from './lib/debug';
++export { Graph } from './lib/graph-lib.js';
++export { version } from './lib/version.js';
++export { layout } from './lib/layout.js';
++export { debugOrdering as debug } from './lib/debug.js';
+ export declare const util: {
+     time: typeof time;
+     notime: typeof notime;
+ };
+-export type { GraphLabel, NodeConfig, EdgeConfig, LayoutConfig, LayoutOptions, NodeLabel, EdgeLabel, Point, OrderConstraint, WeightFunction, RankerFunction, Edge } from './lib/types';
++export type { GraphLabel, NodeConfig, EdgeConfig, LayoutConfig, LayoutOptions, NodeLabel, EdgeLabel, Point, OrderConstraint, WeightFunction, RankerFunction, Edge } from './lib/types.js';
+ declare const dagre: {
+     graphlib: typeof graphlib;
+     version: string;
+diff --git a/dist/types/lib/debug.d.ts b/dist/types/lib/debug.d.ts
+index b7b2b393844e629b80a464d1174361da26486696..fdb2df7631df3072077bb14e3c13d5534cfcb568 100644
+--- a/dist/types/lib/debug.d.ts
++++ b/dist/types/lib/debug.d.ts
+@@ -1,3 +1,3 @@
+-import { Graph } from "./graph-lib";
++import { Graph } from "./graph-lib.js";
+ export declare function debugOrdering(graph: Graph): Graph;
+ //# sourceMappingURL=debug.d.ts.map
+\ No newline at end of file
+diff --git a/dist/types/lib/layout.d.ts b/dist/types/lib/layout.d.ts
+index 5ed39cf367b042d811925da03b33806e25fb6667..fe43b8ce58f25d121fb9d2ea35836aa967f87496 100644
+--- a/dist/types/lib/layout.d.ts
++++ b/dist/types/lib/layout.d.ts
+@@ -1,4 +1,4 @@
+-import { Graph } from "./graph-lib";
+-import type { LayoutOptions } from "./types";
++import { Graph } from "./graph-lib.js";
++import type { LayoutOptions } from "./types.js";
+ export declare function layout<G = any, N = any, E = any>(g: Graph<G, N, E>, opts?: LayoutOptions): Graph<G, N, E>;
+ //# sourceMappingURL=layout.d.ts.map
+\ No newline at end of file
+diff --git a/dist/types/lib/util.d.ts b/dist/types/lib/util.d.ts
+index 5278a8e41333da2a60db05fb9b36408286771f2c..cde3600e400fe4499f617d1b12b67301ca70226e 100644
+--- a/dist/types/lib/util.d.ts
++++ b/dist/types/lib/util.d.ts
+@@ -1,5 +1,5 @@
+-import { Graph } from "./graph-lib";
+-import type { EdgeLabel, GraphLabel, NodeCollection, NodeLabel, PartitionResult, Point } from "./types";
++import { Graph } from "./graph-lib.js";
++import type { EdgeLabel, GraphLabel, NodeCollection, NodeLabel, PartitionResult, Point } from "./types.js";
+ export { addBorderNode, addDummyNode, applyWithChunking, asNonCompoundGraph, buildLayerMatrix, compareByOldOrder, intersectRect, mapValues, maxRank, normalizeRanks, notime, partition, pick, predecessorWeights, range, removeEmptyRanks, simplify, successorWeights, time, uniqueId, zipObject, };
+ declare function addDummyNode(graph: Graph<GraphLabel, NodeLabel, EdgeLabel>, type: 'root' | "edge" | "border" | "edge-label" | "edge-proxy" | "selfedge", attrs: Partial<NodeLabel>, name: string): string;
+ declare function simplify(graph: Graph<GraphLabel, NodeLabel, EdgeLabel>): Graph<GraphLabel, NodeLabel, EdgeLabel>;

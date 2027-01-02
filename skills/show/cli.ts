@@ -173,7 +173,7 @@ has something to say, goes to the agent in place of the verb, which the same com
 const readPlan = async (file: string): Promise<{ body: unknown; failed: string[] }> => {
   const body = plan(file);
   const { secondRead } = await import('./reader.ts');
-  const { failed, said } = await secondRead(body, `${home()}/read.json`);
+  const { failed, said } = await secondRead(body, home());
   must(
     said.length === 0,
     'read',

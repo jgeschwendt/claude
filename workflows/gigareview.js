@@ -37,7 +37,14 @@ const run = (phase, label, prompt, schema, x) =>
     phase,
     schema,
     ...x,
-  }).catch((e) => log(`${label}: ${e.message}`));
+  })
+    .then(trimmed)
+    .catch((e) => log(`${label}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
+  );
 const str = { type: 'string' };
 const TURNS =
   'Others probe this machine at the same moment: run anything heavy (a build, the whole suite, a load test) only as `lockf -k -t 1800 "$TMPDIR/heavy.lock" sh -c \'<command>\'`, in the background, since it may wait for others, and hold your turn with a blocking wait until it ends: answering before then kills it. Exit 75 means the turn never came: run it without, and say so. Stop a run of yours that hangs: it holds up the rest.';
@@ -56,7 +63,7 @@ phase('Scout');
 const inv = await run(
   'Scout',
   'scout',
-  `${WORK}\n\nInventory the work: every file it adds or changes, and \`root\`, the checkout that holds it as it is to be reviewed. Fixes and the gate run there, so a branch or PR needs a checkout or worktree that stands at it. \`problem\`: what keeps this work from being reviewed there, else "": nothing by that name, no file in it, no checkout at it, or work in more than one repository, since one gate is run: each is its own review; never take a near name or another tree instead. \`lines\`: how many lines the work adds or removes, the whole file where there is no diff to take. Resolve the repo's gate: \`mise run check\` when mise config defines a check task, else \`hk run pre-push\` when hk.pkl exists, else the test command the repo's own config defines, else empty. \`mayFix\`: false only when the words of the ask want a report alone, with nothing fixed or changed. Change nothing.`,
+  `${WORK}\n\nInventory the work: every file it adds or changes, and \`root\`, the checkout that holds it as it is to be reviewed. Fixes and the gate run there, so a branch or PR needs a checkout or worktree that stands at it. \`problem\`: what keeps this work from being reviewed there, else "": nothing by that name, no file in it, no checkout at it, or work in more than one repository, since one gate is run: each is its own review; never take a near name or another tree instead. \`lines\`: how many lines the work adds or removes, the whole file where there is no diff to take. Resolve the repo's gate: \`mise run check\` when mise config defines a check task, else the test, lint, type and build commands it has, as one, else empty. \`mayFix\`: false only when the words of the ask want a report alone, with nothing fixed or changed. Change nothing.`,
   obj({
     artifacts: arr(str),
     gate: str,
@@ -90,16 +97,17 @@ const found = await parallel(
       run(
         'Find',
         named(ds),
-        `${SCOPE}\n\nReview this work as a skeptic who did not write it, along ${ds.length > 1 ? 'these dimensions, each to its end before the next' : 'one dimension'}:\n${ds.map((d) => `- ${d}`).join('\n')}\nReport only findings with a concrete failure scenario at the stated use, located at file and line. An empty list is a valid result. Change nothing: what writes beside itself is run in a copy, in a fresh directory from mktemp -d. ${TURNS}`,
+        `${SCOPE}\n\nReview this work as a skeptic who did not write it, along ${ds.length > 1 ? 'these dimensions, each to its end before the next' : 'one dimension'}:\n${ds.map((d) => `- ${d}`).join('\n')}\nReport only findings with a concrete failure scenario at the stated use, located at file and line. An empty list is a valid result. \`unread\`: each of the files you did not open though ${ds.length > 1 ? 'these dimensions' : 'this dimension'} could bear on it, by path, none if none: the verdict rests on it. Change nothing: what writes beside itself is run in a copy, in a fresh directory from mktemp -d. ${TURNS}`,
         obj({
           findings: arr(obj({ claim: str, file: str, line: { type: 'integer' }, scenario: str })),
+          unread: arr(str),
         }),
       ),
   ),
 );
 // several finders meet the same defect, at whichever end of it they stood: put together first, it is checked once
 const together = async (all) => {
-  if (all.length <= 2 * PACK) return all;
+  if (all.length <= PACK) return all;
   const got = await run(
     'Verify',
     'put together',
@@ -153,7 +161,11 @@ await parallel(
 );
 // a dead finder or checker is not a clean bill: named here, it holds the verdict at NO-GO
 const unreviewed = [
-  ...finders.filter((_, i) => !found[i]).map((ds) => `${named(ds)}: its finder died`),
+  ...finders.flatMap((ds, i) =>
+    found[i]
+      ? found[i].unread.map((file) => `${named(ds)}: ${file} was not read`)
+      : `${named(ds)}: its finder died`,
+  ),
   ...findings
     .filter((f) => !f.verdict)
     .map((f) => `${at(f)}: its checker died or passed over it: ${f.claim}`),
@@ -167,7 +179,7 @@ for (const file of new Set(confirmed.map((f) => f.file))) {
   const r = await run(
     'Fix',
     `fix ${file}`,
-    `${SCOPE}\n\nFix each of these confirmed findings at its cause, minimally:\n${mine.map((f, i) => `${i + 1}. ${at(f)}: ${f.claim}\n   Scenario: ${told(f)}\n   Evidence:${f.evidence}`).join('\n')}\nAdd a test that fails without the fix where the repo has a suite, run the affected tests${inv.gate ? ` and the format, lint and type checks that \`${inv.gate}\` will hold your edit to` : ''}, and leave unrelated files alone. One that lies outside the work under review stays as it is, with fixed false. Return one result per finding, in order.`,
+    `${SCOPE}\n\nFix each of these confirmed findings at its cause, minimally, and wherever else in the work the same fault stands:\n${mine.map((f, i) => `${i + 1}. ${at(f)}: ${f.claim}\n   Scenario: ${told(f)}\n   Evidence:${f.evidence}`).join('\n')}\nAdd a test that fails without the fix where the repo has a suite, run the affected tests${inv.gate ? ` and the format, lint and type checks that \`${inv.gate}\` will hold your edit to` : ''}, and leave unrelated files alone. One that lies outside the work under review stays as it is, with fixed false. Return one result per finding, in order.`,
     obj({ results: arr(obj({ fixed: bool, summary: str })) }),
   );
   mine.forEach((f, i) =>

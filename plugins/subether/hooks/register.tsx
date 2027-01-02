@@ -1,16 +1,16 @@
 // subether: the first prompt's recall seed (the session's start mark too) and the recall pane, guards and the tool log,
-// the agent brief, the hold on open errors and the notice of those left, the gauge and window clock and the session-end
-// take, the atlas of each repository a loop touches and the skills its edits need; the shift band is to come.
+// the agent brief, the hold on open errors and the notice of those left, the gauge and the session-end
+// take, the atlas of each repository a loop touches and the skills its edits need.
 import type { Register } from 'claude-code';
-import { atlas, forget, skilled } from './atlas';
-import { brief } from './brief';
-import { context, pull, take } from './context';
-import { hint, measure, start, step } from './gauge';
-import { bash, bashFailed, linebreak, yml, ymlFailed } from './guard';
-import { hold, leave } from './hold';
-import { notice } from './notice';
-import { command, opening, pane } from './pane';
-import { log, prompt } from './toollog';
+import { atlas, forget, skilled } from './atlas.ts';
+import { brief } from './brief.ts';
+import { context, pull, take } from './context.ts';
+import { hint, measure, start, step } from './gauge.tsx';
+import { bash, bashFailed, linebreak, yml, ymlFailed } from './guard.ts';
+import { hold, leave } from './hold.ts';
+import { notice } from './notice.ts';
+import { command, opening, pane } from './pane.tsx';
+import { log, prompt } from './toollog.ts';
 
 export const register: Register = (on) => {
   // a new agent that is not a fork gets the house rules appended to its prompt; a failed brief passes the spawn on
@@ -27,7 +27,7 @@ export const register: Register = (on) => {
   // `/subether` opens the recall pane asked
   on('command.run', { command: 'subether' }, command);
   // the first prompt with an ask, and the first under a new id (`/clear`), attaches the `sandman recall` seed, which
-  // writes the start mark, as capped context; chunk 7 · `sandman report --hook` beside it
+  // writes the start mark, as capped context
   on('prompt.submit', context).catch(async ($, e, next) => next(e));
   // each prompt the person typed → the day's tool log, unjudged, once it entered: a matcher of its own, since a second
   // unmatched `prompt.submit` fails the load
@@ -38,7 +38,7 @@ export const register: Register = (on) => {
   on('session.compact', forget).catch(async ($, e, next) => next(e));
   // `sandman take` on every reason, under the end bound
   on('session.end', take).catch(async ($, e, next) => next(e));
-  // the gauge reading; the five-hour window → window.json
+  // the gauge reading
   on('session.measure', measure);
   // the gauge's first reading and its 15 s usage poll in interactive sessions
   on('session.start', start);
@@ -47,8 +47,6 @@ export const register: Register = (on) => {
   on('session.start', { isInteractive: true }, opening);
   // the notice, to the person at a terminal, which a headless run has none of; a matcher of its own, for the same reason
   on('session.start', { surface: 'terminal' }, notice);
-  // chunk 8 · /shift /trail and the shift row's timer join `start`; perpetual, which registered those names,
-  // is uninstalled (2026-11-06), so subether may take them
   // every tool call → the day's tool log. First of the `tool.call` hooks, so outermost (hooks within one module run
   // in the order `register` called `on`): it sees each call the guards below deny
   on('tool.call', log).catch(async ($, e, next) => next(e));
@@ -73,8 +71,7 @@ export const register: Register = (on) => {
   );
   // the gauge's effort flag
   on('turn.step', step);
-  // the gauge row under the prompt, the engine's hint beneath; chunk 8 · the shift row in the band
-  // (AbovePrompt): shift · theme · repo · handoff · last trail event, the band left to the engine until then
+  // the gauge row under the prompt, the engine's hint beneath
   on('ui.render', { component: 'PromptHint' }, hint);
   // the recall pane's body
   on('ui.render', { component: 'Pane' }, pane);

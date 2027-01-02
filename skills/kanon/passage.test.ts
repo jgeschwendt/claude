@@ -1,8 +1,8 @@
 // `kanon text`, the way from a source to its passage, against a server here that stands in for every host: `fetch` is led
 // to it, so no test reaches the network. run is called in-process, its argv and io, so coverage reaches it.
 import { afterAll, expect, spyOn, test } from 'bun:test';
-import type { Io } from './passage';
-import { run } from './run';
+import type { Io } from './passage.ts';
+import { run } from './run.ts';
 
 const fs = process.getBuiltinModule('node:fs');
 const os = process.getBuiltinModule('node:os');

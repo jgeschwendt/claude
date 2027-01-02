@@ -1,7 +1,7 @@
 // What each level of kanōn prints, as lines: its count and fields first, long lists cut with how much was cut, and last
 // the command that most often follows (skills/agent-cli).
-import { choiceRow, choicesBy, choicesOf, otherSides } from './choice';
-import type { Family, Index, Question, Shown, Structure, Text } from './corpus';
+import { choiceRow, choicesBy, choicesOf, otherSides } from './choice.ts';
+import type { Family, Index, Question, Shown, Structure, Text } from './corpus.ts';
 
 /**
 what a view shows beside the index: the sources read for it, and whether its long lists stand whole
@@ -241,6 +241,7 @@ export {
   familyView,
   FOUND,
   numbers,
+  type Part,
   partView,
   questionView,
   type Sight,

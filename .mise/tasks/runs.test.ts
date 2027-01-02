@@ -4,8 +4,6 @@ import { expect, test } from 'bun:test';
 const AGENTS = 3;
 const LINES = 900;
 const TWO_MINUTES = 120_000;
-// the runs of the flow not marked resumed
-const WHOLE = 7;
 
 const run = (id: string, day: string, more: object): string =>
   JSON.stringify({
@@ -96,8 +94,20 @@ mise run runs <flow>
 runs: ${home}/.claude/projects/p/s2/workflows/wf_f.json: SyntaxError`,
   );
   const one = await runs('gigahunt');
-  expect(one).toMatch(/^wf_e.*resumed/mu);
-  expect(one.match(/^wf_[abdghij].*(?<!alone)$/gmu)).toHaveLength(WHOLE);
+  // whole, not whole or resumed, each told apart
+  const marks = one.matchAll(/^(?<id>wf_\w).*?(?<mark>not whole|resumed|$)/gmu);
+  expect(new Set(marks.map(([, id, mark]) => `${id} ${mark}`))).toEqual(
+    new Set([
+      'wf_a ',
+      'wf_b ',
+      'wf_d not whole',
+      'wf_e resumed',
+      'wf_g not whole',
+      'wf_h ',
+      'wf_i not whole',
+      'wf_j not whole',
+    ]),
+  );
   expect(await runs('--help')).toStartWith('0 runs [<flow>]');
   expect(await runs('nope')).toStartWith('2 runs: no workflow nope; there are execute-plan, ');
   await Bun.$`rm -rf ${home}`;

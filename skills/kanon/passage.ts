@@ -1,9 +1,9 @@
 // passageOf(find, options, io): the way from a source in docs/texts down to its text. It fetches the text once, keeps it as
 // plain text in the cache, whole or not at all, and gives the lines around the quote. The cache holds one file for each
 // address in docs/texts at most.
-import { type Shown, type Source, sourcesOf } from './corpus';
-import { plainOf } from './plain';
-import { type Marked, mark } from './quote';
+import { type Shown, type Source, sourcesOf } from './corpus.ts';
+import { plainOf } from './plain.ts';
+import { type Marked, mark } from './quote.ts';
 
 /**
 what a run reads of its process: `docs` the directory of the index and the texts, the environment (XDG_CACHE_HOME or HOME
@@ -155,12 +155,13 @@ const passage = async (source: Shown, around: number, io: Io): Promise<string[]>
   ];
 };
 
+type Reach = { around: number; place: string; whole: boolean };
 /**
 the lines of a source's passage, `around` it on either side; with `whole`, the path its text is kept at
 */
 const passageOf = async (
   find: string,
-  { around, place, whole }: { around: number; place: string; whole: boolean },
+  { around, place, whole }: Reach,
   io: Io,
 ): Promise<string[]> => {
   const source = pick(await sourcesOf(io.docs), find, place);
@@ -175,4 +176,4 @@ const passageOf = async (
   return [path];
 };
 
-export { type Io, messageOf, passageOf };
+export { type Io, type Reach, messageOf, passageOf };

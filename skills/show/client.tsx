@@ -2,6 +2,7 @@
 // `<hud-link>` (the page's threads, through its threads event). Never an EventSource or a streamed fetch: Chromium
 // allows six streams per host:port across every tab, and a seventh plan would hang.
 import { hydrateRoot } from 'react-dom/client';
+import { install } from 'temporal-polyfill/shim';
 import { parse } from 'verax';
 import { App, linkOf, publish, stateShape, threadsOf } from './page.tsx';
 
@@ -39,5 +40,7 @@ addEventListener('pagehide', () => {
   left.abort();
 });
 publish(initial);
+// Temporal, where the browser has none of its own
+install();
 hydrateRoot(document.querySelector('#root') ?? document.body, <App initial={initial} />);
 connect();

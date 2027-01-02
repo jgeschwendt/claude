@@ -18,14 +18,14 @@ import {
   unknown,
 } from 'verax';
 import { loose } from '#loose';
-import { flowErrors } from './flows';
+import { flowErrors } from './flows.ts';
 
 const HOOKS = 'plugins/subether/hooks';
 // the fields the checks below read, and no others
 const named = list(loose('named', { name: string() }));
 const writeShape = loose('write', { hook: string(), target: string() });
 const written = optional(list(writeShape));
-const atomShape = loose('atom', { file: nullable(string()), name: string() });
+const atomShape = loose('atom', { file: string(), name: string() });
 const effectShape = loose('effect', { kind: string(), target: string() });
 const hookShape = loose('hook', {
   catch: string(),
@@ -94,11 +94,10 @@ Each imported name's file
 */
 const imports = new Map(
   register
-    .matchAll(/import \{(?<names>[^}]*)\} from '\.\/(?<stem>\w+)'/gu)
-    .flatMap(({ groups: { names = '', stem = '' } = {} }) => {
-      const file = sources.has(`${stem}.ts`) ? `${stem}.ts` : `${stem}.tsx`;
-      return names.split(',').map((name): [string, string] => [name.trim(), file]);
-    }),
+    .matchAll(/import \{(?<names>[^}]*)\} from '\.\/(?<file>[^']+)'/gu)
+    .flatMap(({ groups: { file = '', names = '' } = {} }) =>
+      names.split(',').map((name): [string, string] => [name.trim(), file]),
+    ),
 );
 
 /**
@@ -462,11 +461,8 @@ const errors = [
     .filter((name) => data.hooks.every((hook) => hook.event !== name))
     .map((name) => `event ${name} has no hook`),
   ...data.atoms
-    .filter(
-      ({ file, name }) =>
-        typeof file === 'string' && sources.get(file)?.includes(`atom({ key: '${name}'`) !== true,
-    )
-    .map(({ file, name }) => `atom ${name}: ${file ?? ''} declares no atom`),
+    .filter(({ file, name }) => sources.get(file)?.includes(`atom({ key: '${name}'`) !== true)
+    .map(({ file, name }) => `atom ${name}: ${file} declares no atom`),
   ...data.hooks.flatMap((hook) => [
     ...(events.has(hook.event) ? [] : [`${hook.id}: event ${hook.event} is not listed`]),
     ...[...hook.reads, ...hook.writes]

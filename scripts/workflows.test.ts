@@ -1,7 +1,7 @@
 // Every workflow run whole against scripted agents: healthy, it walks every phase to its good end; with any one agent dead, it says so; and what should hold the good end back does.
 import { describe, expect, test } from 'bun:test';
 import { parse, scalar } from 'verax';
-import { flows } from './flows';
+import { flows } from './flows.ts';
 
 type Schema = {
   enum?: string[];
@@ -19,15 +19,17 @@ type Spot = { call: number; place: number; prompt: string };
 type Said = boolean | number | string | unknown[] | ((spot: Spot) => unknown);
 // by field, or by `agent.field`, where the plain answer would not do
 type Say = Record<string, Said>;
-// `dead`: the agents that die, `deaths`: at how many of their first calls, all unless it says; `fleet`: how many are started, where the size of the ask decides it
+// `dead`: the agents that die, `deaths`: at how many of their first calls, all unless it says, `lived`: how many of those they live through; `spentBy`: the phase that leaves the token target nearly spent; `fleet`: how many are started, where the size of the ask decides it
 type Case = {
   args?: object | string;
   dead?: RegExp;
   deaths?: number;
   end: RegExp;
   fleet?: number;
+  lived?: number;
   never?: string;
   say?: Say;
+  spentBy?: string;
 };
 type Flow = {
   args: object;
@@ -39,16 +41,20 @@ type Flow = {
 };
 
 const DENSE = 60;
+// eight to put together: in each of two units, or from two finders
+const FOUND = 8;
 // one more than the looks that close a part
 const ROUNDS = 3;
 const LARGE = 900;
 const TOP = 20;
 // the agents each starts on the work its case holds
+const ASKED = 16;
 const DEBUGGED = 20;
 const HUNTED = 9;
 const RANKED = 5;
 const REFINED = 10;
-const REVIEWED = 24;
+const RESEARCHED = 31;
+const REVIEWED = 25;
 const isAgain = ({ call }: Spot): boolean => call > 1;
 const UNITS = 13;
 const MANY = 25;
@@ -56,12 +62,28 @@ const unit = ({ place, prompt }: Spot): string =>
   Array.from(prompt.matchAll(/^- (?<id>.+)\n {2}needed for/gmu), ([, id = '']) => id)[place - 1] ??
   'none';
 
-// more findings than two checkers take, the first two the same one: checked once, and none of the rest is lost, whatever numbers come back
-const MET_TWICE: Case = {
-  // two finders' worth in one go, or in two units
-  end: /"found":4[98][,}].*"also":\["f:1: c s"\]/u,
+// each on a page of its own
+const manyClaims = (): unknown =>
+  Array.from({ length: DENSE }, (_claim, at) => ({
+    claim: 'c',
+    id: `C${at}`,
+    independent: 0,
+    loadBearing: true,
+    note: '',
+    sources: [],
+    status: 'unverified',
+    sub: '',
+  }));
+
+// a judge not told what the caller gave rests on a claim nobody verified
+const givenContext = ({ prompt }: Spot): string =>
+  prompt.includes('read /r') ? 'none' : 'frame.options1 #1';
+
+// more findings than one checker takes, the first two the same one: checked once, and none of the rest is lost, whatever numbers come back
+const metTwice = (each: number, end: RegExp): Case => ({
+  end,
   say: {
-    findings: Array.from({ length: MANY }, () => ({
+    findings: Array.from({ length: each }, () => ({
       claim: 'c',
       file: 'f',
       line: 1,
@@ -70,15 +92,31 @@ const MET_TWICE: Case = {
     })),
     groups: [[1, 2], [2, TOP * MANY], []],
   },
-};
+});
 
 const FLOWS: Record<string, Flow> = {
   'execute-plan': {
     args: { plan: 'p.md' },
     cases: {
+      'a limit, in words, for builder and reviewer': {
+        end: /"BUILT","limit":"only stage 1","next":"[^"]*limited to this: only stage 1/u,
+        never: 'Settle',
+        say: {
+          // what it rests on was built before, and is no stage of this run
+          dependsOn: ['0'],
+          deviations: ({ prompt }) => (prompt.includes('only stage 1') ? [] : ['stage 2']),
+          limit: 'only stage 1',
+          unfinished: ({ prompt }) => (prompt.includes('only stage 1') ? '' : 'why'),
+        },
+      },
       'a mend that does not hold': {
         end: /NOT BUILT","next":"settle what is open.*said to be mended, but/u,
         say: { holds: false },
+      },
+      'a question its repairer left': {
+        end: /NOT BUILT.*which token\?/u,
+        never: 'Review',
+        say: { 'repair:Read.stages1.id.unfinished': 'which token?' },
       },
       'a stage already built is not built again': {
         end: /"BUILT"/u,
@@ -86,9 +124,9 @@ const FLOWS: Record<string, Flow> = {
         say: { built: true, deviations: [] },
       },
       'a stage its builder gave up': {
-        end: /NOT BUILT/u,
+        end: /NOT BUILT","limit":"two stages","next":"[^"]*within the same `limit`/u,
         never: 'Review',
-        say: { unfinished: 'why' },
+        say: { 'implement:Read.stages1.id.unfinished': 'why', 'limit': 'two stages' },
       },
       'each stage in its own repo': {
         // one gate is run by each review, so each repo gets its own
@@ -134,6 +172,11 @@ const FLOWS: Record<string, Flow> = {
         end: /"next":"[^"]*each failure in `red`/u,
         say: { red: ['another'] },
       },
+      'each agent dead once': {
+        dead: /^(?!reproduce|fix|verify)/u,
+        deaths: 1,
+        end: /"verified":true/u,
+      },
       'more causes than one run tells apart': {
         end: /"next":"nothing was changed: gather.*so none was tested/u,
         never: 'Fix',
@@ -146,11 +189,16 @@ const FLOWS: Record<string, Flow> = {
         never: 'Fix',
         say: { 'test #2.verdict': 'inconclusive' },
       },
+      'the cause alone, in words': {
+        end: /"cause":"[^"]+","next":"nothing was changed, as asked/u,
+        never: 'Fix',
+        say: { mayFix: false },
+      },
       'two causes left': {
         // a hunt that fails counts as one that found nothing
-        end: /"found":0.*2 causes survived/u,
+        end: /each failure in `red`.*"red":\["another"\].*"found":0.*2 causes survived/u,
         never: 'Fix',
-        say: { 'test #2.verdict': 'supports' },
+        say: { 'red': ['another'], 'test #2.verdict': 'supports' },
       },
     },
     good: /"verified":true/u,
@@ -159,6 +207,11 @@ const FLOWS: Record<string, Flow> = {
   'gigadecide': {
     args: { decision: 'x' },
     cases: {
+      'an option never weighed': {
+        dead: /^attack /u,
+        end: /"stopped":"an agent died twice[^"]*","next":"run it again/u,
+        never: 'Judge',
+      },
       'an outvoted judge on an unverified crux': {
         end: /"verdict":"frame\.options1/u,
         say: {
@@ -172,6 +225,17 @@ const FLOWS: Record<string, Flow> = {
         end: /"verdict":null.*run the probe/u,
         say: { statuses: ['unverified'] },
       },
+      'each agent dead once': { dead: /./u, deaths: 1, end: /"verdict":"/u },
+      'what its words give, to every judge': {
+        end: /"verdict":"/u,
+        say: {
+          'context': 'read /r',
+          'judge 1.crux': givenContext,
+          'judge 2.crux': givenContext,
+          'judge 3.crux': givenContext,
+          'statuses': ['unverified'],
+        },
+      },
     },
     good: /"verdict":"frame/u,
     say: {},
@@ -179,13 +243,26 @@ const FLOWS: Record<string, Flow> = {
   'gigahunt': {
     args: { target: '/r' },
     cases: {
+      'a file its hunter passed over': {
+        end: /PARTIAL.*hunt again.*"uncovered":\["big\.ts × /u,
+        say: { unread: ['big.ts'] },
+      },
+      'all but one lens, as an option': {
+        args: { focus: 'everything but security' },
+        end: /"lenses":\["correctness","robustness and concurrency"\]/u,
+        say: {
+          focus: ({ prompt }) =>
+            prompt.includes('everything but security') ? ['correctness', 'robustness'] : [],
+        },
+      },
       'every lens by name': {
-        args: { focus: 'all' },
         end: /"lenses":\["correctness","robustness and concurrency","security"\]/u,
+        say: { focus: ['all'] },
       },
       'more units than one run takes': {
-        end: /^(?!.*"at":"u12).*PARTIAL.*past the 12/u,
+        end: /^(?!.*"at":"u12).*PARTIAL.*hunt again[^"]*`lenses`.*"scope":"\/r, no server".*past the 12/u,
         say: {
+          scope: '/r, no server',
           units: Array.from({ length: UNITS }, (_unit, at) => ({
             lines: 1,
             name: `u${at}`,
@@ -194,8 +271,12 @@ const FLOWS: Record<string, Flow> = {
         },
       },
       'one defect seen twice': { end: /"also":\[/u, say: { same: ({ place }) => place - 1 } },
-      'one defect seen twice among many': MET_TWICE,
-      'one lens': { args: { focus: 'security' }, end: /"lenses":\["security"\]/u },
+      'one defect seen twice among many': metTwice(FOUND, /"found":14[,}].*"also":\["f:1: c s"\]/u),
+      'one of two places not there': {
+        end: /"stopped":"[^"]*no such/u,
+        never: 'Hunt',
+        say: { problem: 'no such' },
+      },
       'two lenses, in words': {
         end: /"lenses":\["correctness","security"\]/u,
         say: { focus: ['correctness', 'security'] },
@@ -225,6 +306,10 @@ const FLOWS: Record<string, Flow> = {
           remaining: ['a:1:x', 'a:9:x'],
         },
       },
+      'a place passed over, then taken up': {
+        end: /^(?!.*does not fit).*"verdict":"CLOSED"/u,
+        say: { 'b +2.left': [{ file: 'b', why: 'does not fit' }] },
+      },
       'a repo with no place for it': {
         end: /"noPlace":\["survey/u,
         say: { 'survey /c.files': [] },
@@ -243,7 +328,8 @@ const FLOWS: Record<string, Flow> = {
       'red to the last': { end: /"verdict":"OPEN".*gate red/u, say: { green: false } },
     },
     good: /"verdict":"CLOSED"/u,
-    harmless: /^mend/u,
+    // what a changer of files left is done by who closes, or the repo stays open
+    harmless: /^(?:mend|[a-d])\b/u,
     say: {
       excused: [],
       faults: [],
@@ -261,7 +347,17 @@ const FLOWS: Record<string, Flow> = {
         never: 'Make',
         say: { problem: 'no list' },
       },
-      'a must none meets': { end: /meets every must/u, never: 'Final', say: { fails: 'it' } },
+      'a must none meets': {
+        end: /meets every must","next":"ease a must/u,
+        never: 'Final',
+        say: { fails: 'it' },
+      },
+      'a must none meets, and a maker dead': {
+        dead: /^make 1/u,
+        end: /meets every must","next":"run it again.*"lost":\["[^"]*its maker died/u,
+        never: 'Final',
+        say: { fails: 'it' },
+      },
       'an item the framer dropped': {
         args: { items: ['first', 'second', 'third'] },
         end: /"entered":3/u,
@@ -278,6 +374,12 @@ const FLOWS: Record<string, Flow> = {
         dead: /^make /u,
         end: /"stopped":"only 0 to compare","next":"run it again.*its maker died/u,
         never: 'Compare',
+      },
+      'more items than one run compares': {
+        args: { items: Array.from({ length: LARGE }, (_item, at) => `i${at}`) },
+        end: /"stopped":"900 items/u,
+        never: 'Compare',
+        say: { 'frame.items': [] },
       },
       'the top as asked, past one final': {
         args: { items: Array.from({ length: MANY }, (_item, at) => `i${at}`), top: TOP },
@@ -297,13 +399,32 @@ const FLOWS: Record<string, Flow> = {
   'gigaredesign': {
     args: { target: 'x' },
     cases: {
+      'a file its reader passed over': {
+        end: /"next":"read the plan.*"unopened":\[[^\]]*"big\.ts"/u,
+        say: {
+          restructure: ({ prompt }) => /nobody read[^]*^big\.ts$/mu.test(prompt),
+          unread: ['big.ts'],
+        },
+      },
+      'a path that is not there': {
+        end: /"stopped":"[^"]*no such/u,
+        never: 'Design',
+        say: { problem: 'no such' },
+      },
       'a red gate': { end: /red baseline/u, never: 'Design', say: { green: false } },
+      'a repo with no gate': {
+        end: /"stopped":"the repo has no gate/u,
+        never: 'Design',
+        say: { gate: '', green: false },
+      },
       'a structure that holds': { end: /gigarefine/u, say: { restructure: false } },
-      'the trouble, in words': {
+      'the trouble as an option, and a limit in words': {
+        args: { goal: 'auth is everywhere' },
         end: /"next":"read the plan/u,
         say: {
-          concern: 'auth is everywhere',
-          restructure: ({ prompt }) => prompt.includes('concern: auth is everywhere'),
+          concern: 'the API stays',
+          restructure: ({ prompt }) =>
+            prompt.includes('concern: auth is everywhere; the API stays.'),
         },
       },
     },
@@ -341,8 +462,15 @@ const FLOWS: Record<string, Flow> = {
       },
       'covered lines taken out': {
         // a lower percentage is told beside the good end, not in its place
-        end: /"ended":"converged.*read the diff and land it[^"]*, then mend the bugs.*coverage went 2 → 1/u,
+        end: /"ended":"converged.*read the diff and land it[^"]*, then check each of `bugs`.*coverage went 2 → 1/u,
         say: { coverage: ({ prompt }) => (prompt.includes('(baseline: ') ? 1 : 2) },
+      },
+      'files it added, read by the checker': {
+        end: /"faults":\[\].*"created":\["new\.ts"\]/u,
+        say: {
+          created: ['new.ts'],
+          faults: ({ prompt }) => (prompt.includes('added whole (new.ts)') ? [] : ['unread']),
+        },
       },
       'left red': {
         end: /"stopped":"the applier left/u,
@@ -414,6 +542,15 @@ const FLOWS: Record<string, Flow> = {
             prompt.includes('Queries run: []') ? 'no query kept.md' : 'r.md',
         },
       },
+      'a standard run, in words': {
+        end: /"depth":"standard"/u,
+        say: { depth: 'standard' },
+      },
+      'a token target nearly spent after one round': {
+        end: /"lost":\["the rounds after 1: the token target.*"rounds":\[\{[^{]*\}\]/u,
+        say: { depth: 'standard', gaps: [{ modes: ['web'], target: 't', why: 'w' }] },
+        spentBy: 'Critique',
+      },
       'context that comes to bear the answer, beside a new claim': {
         end: /"claims":\{"context":0,"contradicted":0,"unverified":0,"verified":2\}.*"id":"C8"/u,
         say: {
@@ -437,20 +574,34 @@ const FLOWS: Record<string, Flow> = {
           'reportPath': '',
         },
       },
+      'more gaps than one round searches': {
+        end: /"depth":"standard"/u,
+        fleet: RESEARCHED,
+        say: {
+          depth: 'standard',
+          gaps: Array.from({ length: MANY }, () => ({ modes: ['web'], target: 't', why: 'w' })),
+        },
+      },
       'more pages than one round checks': {
         end: /"lost":\["the check of C\d+[^"]*past the 40 pages/u,
+        say: { 'Scope.ledger': manyClaims },
+      },
+      'more pages than one round checks, and a round to come': {
+        // it checks those left over, and none a page was already read for
+        end: /"lost":\[\].*"checked":60.*"checked":20/u,
         say: {
-          'Scope.ledger': () =>
-            Array.from({ length: DENSE }, (_claim, at) => ({
-              claim: 'c',
-              id: `C${at}`,
-              independent: 0,
-              loadBearing: true,
-              note: '',
-              sources: [],
-              status: 'unverified',
-              sub: '',
-            })),
+          'Scope.ledger': manyClaims,
+          'claims': [],
+          'depth': 'standard',
+          'gaps': [{ modes: ['web'], target: 't', why: 'w' }],
+          'status': 'unverified',
+        },
+      },
+      'more questions than its depth takes': {
+        end: /"depth":"quick"/u,
+        fleet: ASKED,
+        say: {
+          subquestions: Array.from({ length: MANY }, () => 'q'),
         },
       },
       'no file written': { end: /"stopped":"the writer wrote no file/u, say: { reportPath: '' } },
@@ -475,13 +626,24 @@ const FLOWS: Record<string, Flow> = {
   'gigareview': {
     args: { target: 'x' },
     cases: {
+      'a file its finder passed over': {
+        end: /NO-GO.*"unreviewed":\["[^"]*: big\.ts was not read/u,
+        say: { unread: ['big.ts'] },
+      },
       'a fix that does not hold': { end: /NO-GO.*does not hold/u, say: { holds: false } },
       'a red gate': { end: /NO-GO/u, say: { passed: false } },
       'fix false': { args: { fix: false }, end: /NO-GO/u, never: 'Fix' },
       'no fix wanted, in words': { end: /NO-GO/u, never: 'Fix', say: { mayFix: false } },
       'one defect seen twice': { end: /"also":\[/u, say: { same: ({ place }) => place - 1 } },
-      'one defect seen twice among many': MET_TWICE,
-      'too large for two finders': { end: /"GO"/u, fleet: REVIEWED, say: { lines: LARGE } },
+      'one defect seen twice among many': metTwice(
+        FOUND / 2,
+        /"found":7[,}].*"also":\["f:1: c s"\]/u,
+      ),
+      'too large for two finders': {
+        end: /"GO"/u,
+        fleet: REVIEWED,
+        say: { groups: [], lines: LARGE },
+      },
       'what is not there': {
         end: /"stopped":"no such/u,
         never: 'Find',
@@ -503,22 +665,25 @@ const FLOWS: Record<string, Flow> = {
       'every checker dead': {
         // one reader a file for the next run, not one a line
         dead: /^check /u,
-        end: /PARTIAL.*"rest":\["[^"]* 1, 2","[^"]* 1, 2"\]/u,
+        end: /PARTIAL.*"target":\["[^"]* 1, 2","[^"]* 1, 2"\]/u,
       },
       'fixed against the repo named, both in words': {
         args: 'x against /r, and fix it',
         end: /"verdict":"TRUE","next":"read the corrections/u,
         say: {
           against: '/r',
-          fixed: ({ prompt }) => (prompt.includes('speaks of /r') ? [1] : []),
+          fixed: ({ prompt }) => (prompt.includes('on the check: /r.') ? [1] : []),
           mayFix: true,
         },
       },
       'more than one run takes': {
-        // four readers of sixty claims are enough, and no fifth is paid for
-        end: /PARTIAL.*"rest":\["f 1".*"size":240,.*past what one run takes/u,
+        args: 'x against /r, and fix it',
+        // four readers of sixty claims are enough, and no fifth is paid for; the next run is told what this one was
+        end: /PARTIAL.*"rest":\{"against":"\/r","fix":true,"target":\["f 1".*"size":240,.*past what one run takes/u,
         say: {
+          against: '/r',
           claims: Array.from({ length: DENSE }, () => ({ claim: 'c', line: 1, source: 's' })),
+          mayFix: true,
           ranges: Array.from({ length: MANY }, () => ({ file: 'f', lines: '1' })),
           verdict: 'TRUE',
         },
@@ -531,7 +696,23 @@ const FLOWS: Record<string, Flow> = {
           ranges: Array.from({ length: MANY }, () => ({ file: 'f', lines: '1' })),
         },
       },
-      'what nothing settles': { end: /UNSETTLED/u, say: { verdict: 'UNKNOWN' } },
+      'one of two texts not there': {
+        end: /"stopped":"[^"]*no such/u,
+        never: 'Check',
+        say: { problem: 'no such' },
+      },
+      'the truth’s place as an option, and a limit in words': {
+        args: { against: '/r' },
+        end: /"verdict":"TRUE"/u,
+        say: {
+          against: 'never deploy',
+          fixed: ({ prompt }) => (prompt.includes('/r; never deploy.') ? [1] : []),
+        },
+      },
+      'what nothing settles, beside a correction': {
+        end: /UNSETTLED","next":"give each[^"]*then read the corrections/u,
+        say: { verdict: ({ place }) => (place === 1 ? 'FALSE' : 'UNKNOWN') },
+      },
     },
     good: /"verdict":"TRUE","next":"read the corrections/u,
     say: {
@@ -543,6 +724,11 @@ const FLOWS: Record<string, Flow> = {
   'gigawalk': {
     args: { target: 'x' },
     cases: {
+      'a folder nothing checks': {
+        end: /"stopped":"nothing checks/u,
+        never: 'Map',
+        say: { checks: [] },
+      },
       'a folder too large for one walk': {
         end: /"stopped":"25 files/u,
         never: 'Map',
@@ -552,6 +738,18 @@ const FLOWS: Record<string, Flow> = {
         end: /"stopped":"no tracked/u,
         never: 'Map',
         say: { files: [] },
+      },
+      'a token target nearly spent after one round': {
+        end: /"stopped":"the token target[^"]*","next":"read the patch[^"]*then run it again/u,
+        spentBy: 'Attack',
+      },
+      'an edit reaches the lander letter for letter': {
+        end: /"ended":"2 rounds"/u,
+        say: {
+          'edits': [{ new: '""', old: '  x\n' }],
+          'land what won.green': ({ prompt }) =>
+            prompt.includes(JSON.stringify([{ new: '""', old: '  x\n' }])),
+        },
       },
       'every attacker dead': {
         dead: /^(?:part|file|folder) /u,
@@ -569,7 +767,7 @@ const FLOWS: Record<string, Flow> = {
         dead: /^defend /u,
         // it is asked again within a round
         deaths: 2,
-        end: /"next":"mend the faults.*"unruled":\[\]/u,
+        end: /"next":"check each of `faults`.*"unruled":\[\]/u,
         never: 'Hand back',
         say: { 'folder d.proposals': [], 'ruling': 'hold' },
       },
@@ -587,9 +785,20 @@ const FLOWS: Record<string, Flow> = {
         dead: /^file d\/b/u,
         end: /"next":"read the patch[^"]*then run it again: what stands/u,
       },
+      'one part’s attacker dead once, and a look of it still owed': {
+        args: { rounds: 1 },
+        dead: /^part /u,
+        deaths: 1,
+        end: /^(?!.*run it again).*"next":"read the patch/u,
+      },
+      'one part’s second look lost, and another changed': {
+        dead: /^part d\/b/u,
+        end: /"next":"read the patch[^"]*then run it again: what stands.*"d\/b#p: its last look was lost/u,
+        lived: 1,
+      },
       'one round, in words': { end: /"ended":"1 rounds"/u, say: { rounds: 1 } },
     },
-    good: /"ended":"2 rounds","next":"read the patch[^"]*then mend the faults".*"d: folder d\./u,
+    good: /"ended":"2 rounds","next":"read the patch[^"]*then check each of `faults`.*"d: folder d\./u,
     say: {
       changed: [],
       files: ['d/a', 'd/b'],
@@ -609,16 +818,20 @@ const FLOWS: Record<string, Flow> = {
 
 // what stands in no way unless a flow says otherwise
 const CLEAR: Say = {
-  against: '',
+  // an empty answer as real agents have given it, now and then: a line break, or two quotes
+  against: '""',
   built: false,
-  concern: '',
+  concern: '\n',
+  created: [],
   dependsOn: [],
-  fails: '',
+  fails: '\n',
   focus: [],
+  limit: '\n',
   passes: 0,
-  problem: '',
+  problem: '""\n',
   rounds: 0,
-  unfinished: '',
+  unfinished: '\n',
+  unread: [],
 };
 const nameOf = ({ label, phase }: Options): string => label ?? phase;
 
@@ -692,13 +905,13 @@ const loaded = scalar(
   'flow',
   (value: unknown): value is Loaded => typeof value === 'object' && 'run' in (value ?? {}),
 );
-const load = async (name: string): Promise<{ phases: string[]; run: Run }> => {
+const load = async (name: string, budget = {}): Promise<{ phases: string[]; run: Run }> => {
   const source = await Bun.file(`workflows/${name}.js`).text();
   const [meta = '', ...body] = source.split('\n};\n');
   const code = `${meta}\n};\nexport const run = (parallel, pipeline, log, phase, budget) => async (args, agent) => {${body.join('\n};\n')}\n}`;
   const module: unknown = await import(`data:text/javascript,${encodeURIComponent(code)}`);
   const { meta: about, run } = parse(module, loaded);
-  const start = run(parallel, pipeline, quiet, quiet, {});
+  const start = run(parallel, pipeline, quiet, quiet, budget);
   return {
     phases: about.phases.map(({ title }) => title),
     run: async (input, agent) =>
@@ -713,16 +926,6 @@ test('every workflow is walked here', () => {
   const glob = new Bun.Glob('*.js');
   const files = [...glob.scanSync('workflows')];
   expect(new Set(Object.keys(FLOWS).map((name) => `${name}.js`))).toEqual(new Set(files));
-});
-
-// its price is the depth's, settled before any agent reads the words
-test('gigaresearch refuses a depth in its words', async () => {
-  const { run } = await load('gigaresearch');
-  await Promise.all(
-    ['x, depth: deep', 'x, depth deep', 'x --depth deep', '{"x": 1, "depth": "deep"}'].map(
-      async (text) => expect(run(text, healthy({}))).rejects.toThrow('got depth'),
-    ),
-  );
 });
 
 describe.each(Object.entries(FLOWS))('%s', (name, { args, cases, good, harmless, say }) => {
@@ -772,17 +975,23 @@ describe.each(Object.entries(FLOWS))('%s', (name, { args, cases, good, harmless,
   });
 
   test.each(Object.entries(cases))('%s', async (_what, each) => {
-    const { run } = await load(name);
-    const agent = healthy({ ...say, ...each.say });
     const phases: string[] = [];
-    const died = new Map<string, number>();
+    // a target is nearly spent from the phase named on
+    const isSpent = (): boolean => each.spentBy !== undefined && phases.includes(each.spentBy);
+    const { run } = await load(name, {
+      remaining: () => (isSpent() ? 0 : Infinity),
+      total: 1,
+    });
+    const agent = healthy({ ...say, ...each.say });
+    const calls = new Map<string, number>();
     const input = typeof each.args === 'string' ? each.args : { ...args, ...each.args };
     const result = await run(input, (prompt, options) => {
       const called = nameOf(options);
-      const before = died.get(called) ?? 0;
-      const willDie = before < (each.deaths ?? Infinity) && each.dead?.test(called) === true;
+      const before = calls.get(called) ?? 0;
+      const isTime = before >= (each.lived ?? 0) && before < (each.deaths ?? Infinity);
+      const willDie = isTime && each.dead?.test(called) === true;
       phases.push(options.phase);
-      died.set(called, before + Number(willDie));
+      calls.set(called, before + 1);
       return willDie ? undefined : agent(prompt, options);
     });
     expect(JSON.stringify(result)).toMatch(each.end);

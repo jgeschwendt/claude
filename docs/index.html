@@ -158,8 +158,8 @@
   <p><code class="code">subether</code> seeds a session's first prompt with <code class="code">sandman recall</code>,
     which also marks its start, and shows that and the agent's later pulls in a pane; shows an agent what each source file of a repository it touches says it is; guards Bash and
     <code class="code">*.yml</code> writes by the house rules and appends them to each new agent's brief; logs
-    every tool call and typed prompt; keeps the gauge row and five-hour window clock; holds a session that has an error open in nociceptor; tells the person of those that ended sessions left open; and hands each ending
-    session to <code class="code">sandman take</code>. The shift band is planned. The repo is the local marketplace <code class="code">jgeschwendt</code>
+    every tool call and typed prompt; keeps the gauge row; holds a session that has an error open in nociceptor; tells the person of those that ended sessions left open; and hands each ending
+    session to <code class="code">sandman take</code>. The repo is the local marketplace <code class="code">jgeschwendt</code>
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/.claude-plugin/marketplace.json">.claude-plugin/marketplace.json</a>),
     listing <code class="code">subether</code>.</p>
 </section>
@@ -173,11 +173,12 @@
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/test.ts">scripts/test.ts</a>):
     as many steps at once as there are cores — the chart data against the source, kanōn's ids and links, every page listed
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/charts.ts">scripts/charts.ts</a>),
-    fmt check, oxlint, tsc at the root, in the mod and in show, the unit tests, those of ab, kanōn
+    fmt check, oxlint, tsc at the root and in the mod, the unit tests, those of ab, kanōn
     and show under 100 % coverage, subether's <code class="code">claude plugin validate</code> and
-    <code class="code">claude plugin test</code> — printing a step's output only when it fails. The mod's tsc
-    needs the types the engine writes when a session loads the mod, so a checkout no session has loaded
-    skips it and says so.</p>
+    <code class="code">claude plugin test</code> — printing a step's output only when it fails. The mod is linted
+    and type-checked against the types the engine writes when a session loads it; in a checkout no session has
+    loaded, as in CI, the gate first starts one, with no login, that writes them
+    (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/types.ts">scripts/types.ts</a>).</p>
   <p>Between edits, <code class="code">mise run quick [path]...</code> runs tsc, fmt check and oxlint on the
     folders of those paths, and only the test steps that read them
     (<a class="link" href="https://github.com/jgeschwendt/claude/blob/main/scripts/pick.ts">scripts/pick.ts</a>).</p>

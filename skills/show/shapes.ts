@@ -81,4 +81,29 @@ const statusShape = loose('status', {
   working: lines,
 });
 
-export { entryShape, statusShape, summaryShape, threadShape };
+/**
+an option as a case keeps it: its key is `<choice id>.<value>`
+*/
+const optionShape = loose('option', { hint: string(), key: string(), label: string() });
+/**
+a question and what he made of it, cases.json's item: `at` is his last answer's time, empty until he has answered;
+`id` its plan's slug and opening, then its own; `options`, `starred` and `title` are as he first saw them; `said` is
+his words on it, in order
+*/
+const casesShape = list(
+  loose('case', {
+    at: string(),
+    id: string(),
+    options: list(optionShape),
+    picked: list(optionShape),
+    said: lines,
+    starred: lines,
+    title: string(),
+  }),
+);
+/**
+his answers, by what they took: an option added later, one from the page he first saw, or none, his words alone
+*/
+const tallyShape = loose('tally', { added: int(), first: int(), words: int() });
+
+export { casesShape, entryShape, statusShape, summaryShape, tallyShape, threadShape };

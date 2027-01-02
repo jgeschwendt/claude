@@ -27,7 +27,7 @@ S=~/.claude/skills/show/show   # alone, it prints every verb
 
    Check a factual claim of his by a probe, not recall.
 
-6. **Answer** in a few short lines: `$S reply <slug> <question|thread> <text…>` gives him the turn, `--working` keeps it while you work. You cannot write first on a question: new content goes in by `$S update <slug> plan.json`, which keeps all he said. When a reply changes the picture, rewrite that question's lead and options with it. `$S status <slug> <line>…` shows progress.
+6. **Answer** in a few short lines: `$S reply <slug> <question|thread> <text…>` gives him the turn, `--working` keeps it while you work. You cannot write first on a question: new content goes in by `$S update <slug> plan.json`, which keeps all he said. When a reply changes the picture, rewrite that question's lead and options with it; a better idea, his or yours, goes in as an option under a value of its own, as show learns from which options came later. `$S status <slug> <line>…` shows progress.
 7. **Settle**: `$S resolve <slug> <question|thread>`, then take the question off the plan and add its outcome to an overview `list` titled "Done". `$S close <slug>` when all is done.
 
 **A question is a thread, not a ballot**: work it until you can state the proposal, then ask that as its own question.

@@ -13,8 +13,7 @@ import {
   read,
   update,
 } from 'claude-code';
-import { field } from './gauge';
-import { append, object } from './sandman';
+import { append, field, object } from './sandman.ts';
 
 const opened = atom({ key: 'opened', plugin: 'subether' } as const, false);
 
@@ -73,7 +72,7 @@ const argumentsOf = (e: ToolCallInput): unknown =>
 A Bash record's flags and stderr's size, as JSON `{ interrupted, background, stderr }`; undefined off a Bash record
 */
 const bashOf = (tool: string, result: ToolCallResult): string | undefined => {
-  const record: unknown = result.isError === true ? undefined : result.result;
+  const record = result.isError === true ? undefined : result.result;
   const stderr = field(record, 'stderr');
   if (tool !== 'Bash' || typeof stderr !== 'string') {
     return undefined;

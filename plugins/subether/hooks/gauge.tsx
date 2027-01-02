@@ -15,6 +15,7 @@ import {
 } from 'claude-code';
 
 type Gauge = PluginState['subether']['gauge'];
+type Limit = NonNullable<Gauge['limit']>;
 type Samples = PluginState['subether']['samples'];
 
 const effort = atom({ key: 'effort', plugin: 'subether' } as const, '');
@@ -29,8 +30,16 @@ const EIGHTHS = ['', '▏', '▎', '▍', '▌', '▋', '▊', '▉'];
 const BAR = 20;
 const CELL = 8;
 const CENT_HALF = 0.005;
+const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 const DIAL = 12;
 const ETA_AT = 50;
+/**
+a limit's kind as the row names it; any other goes by its own name
+*/
+const LIMITS = new Map([
+  ['five_hour', '5h'],
+  ['seven_day', '7d'],
+]);
 const LIVE_SECONDS = 21_600;
 const LONG_CONTEXT = 200_000;
 // src/statusline.rs MARGIN: the row's printable region is narrower than the terminal, or it clips with `…`
@@ -47,14 +56,16 @@ const YELLOW_AT = 50;
 const clamp = (pct: number): number => Math.min(PERCENT, Math.max(0, pct));
 
 /**
-Unix seconds → local wall clock `10:50pm`
+When a limit resets, by the local wall clock: `10:50pm`, a limit longer than five hours with its day, `Tue 6:00pm`
 */
-const clock = (at: number): string => {
-  const time = Temporal.Instant.fromEpochMilliseconds(at * MS).toZonedDateTimeISO(
-    Temporal.Now.timeZoneId(),
-  );
+const clock = ({ kind, resetsAt }: Limit): string => {
+  if (resetsAt === undefined) {
+    return '';
+  }
+  const time = Temporal.Instant.from(resetsAt).toZonedDateTimeISO(Temporal.Now.timeZoneId());
+  const day = kind === 'five_hour' ? '' : `${DAYS[time.dayOfWeek - 1]} `;
   const minute = String(time.minute).padStart(2, '0');
-  return `${time.hour % DIAL || DIAL}:${minute}${time.hour < DIAL ? 'am' : 'pm'}`;
+  return ` ↻ ${day}${time.hour % DIAL || DIAL}:${minute}${time.hour < DIAL ? 'am' : 'pm'}`;
 };
 
 /**
@@ -80,11 +91,6 @@ const etaOf = (trend: Samples, tokens: number, threshold: number): string => {
   return isProjected && left < LIVE_SECONDS ? ` ≈${dur(left)}` : '';
 };
 
-const isLive = (at: number, now: number): boolean => {
-  const left = at - Math.floor(now / MS);
-  return left >= 1 && left <= LIVE_SECONDS;
-};
-
 /**
 Muted green → yellow (50) → orange (75) → red (90): xterm-256 108/179/208/203
 */
@@ -99,12 +105,6 @@ const tone = (pct: number): string => {
 };
 
 /**
-`value[key]` of a parsed JSON value, `undefined` off an object
-*/
-const field = (value: unknown, key: string): unknown =>
-  typeof value === 'object' && value !== null ? Reflect.get(value, key) : undefined;
-
-/**
 `claude-haiku-5-5` → `Haiku 5.5`, `claude-opus-5-5[1m]` → `Opus 5.5[1m]`; any other id as is
 */
 const pretty = (model: string): string => {
@@ -116,9 +116,6 @@ const pretty = (model: string): string => {
   const name = `${family.charAt(0).toUpperCase()}${family.slice(1)} ${major}.${minor}`;
   return `${name}${model.slice(id[0].length)}`;
 };
-
-const present = (value: string | undefined): string | undefined =>
-  value === '' ? undefined : value;
 
 /**
 Payload text never reaches the row as an escape
@@ -133,38 +130,26 @@ const segments = (
   level: string,
   trend: Samples,
 ): { pct: number; text: Record<string, string>; used: number } => {
-  const { five, threshold, usd } = reading;
+  const { limit, threshold, usd } = reading;
   const tokens = reading.tokens ?? 0;
   const pct = clamp(Math.round((tokens / threshold) * PERCENT));
-  const used = clamp(Math.floor(five?.used ?? 0));
+  const used = clamp(Math.floor(limit?.percentUsed ?? 0));
   const flag = printable(level);
   const tier = tokens > LONG_CONTEXT ? '†' : '';
-  const reset = five?.resetsAt === undefined ? '' : ` ↻ ${clock(five.resetsAt)}`;
   return {
     pct,
     text: {
       eta: pct >= ETA_AT && tokens > 0 ? etaOf(trend, tokens, threshold) : '',
       flags: flag === '' || flag === 'high' ? ' ' : ` (${flag}) `,
-      lead: five === undefined ? '' : ' · 5h ',
+      lead: limit === undefined ? '' : ` · ${LIMITS.get(limit.kind) ?? printable(limit.kind)} `,
       model: printable(pretty(reading.model)),
       percent: ` ${pct}%`,
-      trail: five === undefined ? '' : tier + reset,
+      trail: limit === undefined ? '' : tier + clock(limit),
       usd: usd !== undefined && usd >= CENT_HALF ? ` · $${usd.toFixed(2)}` : '',
-      used: five === undefined ? '' : `${used}%`,
+      used: limit === undefined ? '' : `${used}%`,
     },
     used,
   };
-};
-
-/**
-The window file's `five_hour` as `[resets_at, used_percentage]`, unread or unparsable as absent
-*/
-const priorWindow = async ($: EngineInterface, path: string): Promise<unknown[]> => {
-  const five = await $.fs
-    .read(path)
-    .then((text) => field(JSON.parse(text), 'five_hour'))
-    .catch(() => ({}));
-  return [field(five, 'resets_at'), field(five, 'used_percentage')];
 };
 
 /**
@@ -176,71 +161,6 @@ the env, settings files, ~/.claude.json and per-model tables; none of that is po
 const thresholdOf = async ($: EngineInterface, window: number): Promise<number> => {
   const usage = await $.session.usage({ breakdown: 'summary' });
   return usage.context.breakdown?.autoCompactThreshold ?? window;
-};
-
-const windowPath = async ($: EngineInterface): Promise<string | undefined> => {
-  const home = present(await $.env.get('HOME'));
-  const state =
-    present(await $.env.get('XDG_STATE_HOME')) ??
-    (home === undefined ? undefined : `${home}/.local/state`);
-  const file = present(await $.env.get('CLAUDE_WINDOW_FILE'));
-  return file ?? (state === undefined ? undefined : `${state}/claude/window.json`);
-};
-
-/**
-Replace `path` with the window through a sibling temp file `mv`'d into place, since `$.fs.write`
-is not atomic
-*/
-const writeWindow = async (
-  $: EngineInterface,
-  path: string,
-  window: { at: number; resetsAt: number; used: number },
-): Promise<void> => {
-  const id = await $.session.id();
-  const temporary = `${path}.${id}.tmp`;
-  const at = Temporal.Instant.fromEpochMilliseconds(window.at).toString({ smallestUnit: 'second' });
-  // the wire format, keys in persist_window's order
-  const five = `"five_hour":{"resets_at":${window.resetsAt},"used_percentage":${window.used}}`;
-  await $.fs.write(temporary, `{"at":"${at}",${five},"session_id":${JSON.stringify(id)}}\n`);
-  const moved = await $.process.run(['/bin/mv', '-f', temporary, path]);
-  if (moved.exitCode !== 0) {
-    throw new Error(moved.stderr.trim());
-  }
-};
-
-/**
-Persist the five-hour window as `persist_window` does, for out-of-process readers (`sandman shift
-clock`): only a window resetting within (0, 6h], never behind the file's live one (a later reset,
-or more used of the same). Unlike the Rust there is no lock, so two sessions writing at once can
-race their read-to-rename.
-*/
-const persist = async (
-  $: EngineInterface,
-  now: number,
-  five: { resetsAt: number; used: number },
-): Promise<void> => {
-  if (!isLive(five.resetsAt, now)) {
-    return;
-  }
-  if (five.used < 0 || five.used > PERCENT) {
-    $.ui.log(`gauge: window: used_percentage ${five.used} is outside 0–100`);
-    return;
-  }
-  const path = await windowPath($);
-  const [at, was] = path === undefined ? [] : await priorWindow($, path);
-  const isAhead =
-    typeof at === 'number' &&
-    typeof was === 'number' &&
-    Number.isSafeInteger(at) &&
-    isLive(at, now);
-  if (
-    path !== undefined &&
-    !(isAhead && (at > five.resetsAt || (at === five.resetsAt && was > five.used)))
-  ) {
-    await writeWindow($, path, { at: now, ...five }).catch((error: unknown) => {
-      $.ui.log(`gauge: window: ${path}: ${String(error)}`);
-    });
-  }
 };
 
 /**
@@ -260,17 +180,13 @@ const sample = async ($: EngineInterface, tokens: number, now: number): Promise<
 type Usage = Pick<SessionUsage, 'context' | 'cost' | 'rateLimits'>;
 
 /**
-One usage reading as the gauge keeps it, the threshold carried over while the window holds
+One usage reading as the gauge keeps it: the limit nearest its end, the threshold carried over while the window holds
 */
 const readingOf = async ($: EngineInterface, usage: Usage, prior: Gauge): Promise<Gauge> => {
   const { tokens, window } = usage.context;
-  const five = usage.rateLimits.find(({ kind }) => kind === 'five_hour');
-  const resetsAt =
-    five?.resetsAt === undefined
-      ? undefined
-      : Math.floor(Temporal.Instant.from(five.resetsAt).epochMilliseconds / MS);
+  const [limit] = usage.rateLimits.toSorted((one, two) => two.percentUsed - one.percentUsed);
   return {
-    five: five && { resetsAt, used: five.percentUsed },
+    limit,
     model: await $.session.model(),
     threshold: prior.window === window ? prior.threshold : await thresholdOf($, window),
     tokens,
@@ -280,21 +196,15 @@ const readingOf = async ($: EngineInterface, usage: Usage, prior: Gauge): Promis
 };
 
 /**
-Write one usage reading: its samples, the gauge when it moved, then the five-hour window
+Write one usage reading: its samples, then the gauge when it moved
 */
 const take = async ($: EngineInterface, usage: Usage): Promise<void> => {
   const prior = await read($, gauge);
   const next = await readingOf($, usage, prior);
-  const now = await $.clock.now();
-  await sample($, next.tokens ?? 0, now);
-  if (JSON.stringify(next) === JSON.stringify(prior)) {
-    return;
+  await sample($, next.tokens ?? 0, await $.clock.now());
+  if (JSON.stringify(next) !== JSON.stringify(prior)) {
+    await update($, gauge, () => next);
   }
-  await update($, gauge, () => next);
-  const resetsAt = next.five?.resetsAt;
-  await (resetsAt === undefined || next.five === undefined
-    ? undefined
-    : persist($, now, { resetsAt, used: next.five.used }));
 };
 
 const poll = async ($: EngineInterface): Promise<void> => {
@@ -303,7 +213,7 @@ const poll = async ($: EngineInterface): Promise<void> => {
 };
 
 /**
-The gauge row, `<model> (<flags>) <bar> <pct>% ≈<eta> · $<cost> · 5h <used>%† ↻ <reset>`, its bar
+The gauge row, `<model> (<flags>) <bar> <pct>% ≈<eta> · $<cost> · <limit> <used>%† ↻ <reset>`, its bar
 taking what the rest leaves of the window (a 20-cell bar until it is measured), the engine's hint
 beneath. `fast` is never a flag: no session-level fast mode reaches a mod.
 */
@@ -374,4 +284,4 @@ const step: StreamHook<'turn.step'> = async function* step($, e, next) {
   return yield* next(e);
 };
 
-export { field, hint, measure, start, step };
+export { hint, measure, start, step };

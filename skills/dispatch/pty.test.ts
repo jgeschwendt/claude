@@ -26,7 +26,10 @@ const pty = async (
   ...argv: string[]
 ): Promise<(number | string)[]> => {
   const run = Bun.spawn([process.execPath, SCRIPT, ...argv], { env: variables, stderr: 'pipe' });
-  const [stdout, stderr] = await Promise.all([run.stdout.text(), run.stderr.text()]);
+  const streams = [new Response(run.stdout), new Response(run.stderr)];
+  const [stdout = '', stderr = ''] = await Promise.all(
+    streams.map(async (stream) => stream.text()),
+  );
   return [await run.exited, stdout, stderr];
 };
 const fake = (max: string, ...names: string[]): string[] => [

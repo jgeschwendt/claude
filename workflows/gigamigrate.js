@@ -32,8 +32,13 @@ const obj = (properties) => ({ properties, required: Object.keys(properties), ty
 const str = { type: 'string' };
 // an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const run = (phase, label, prompt, schema, effort = 'medium', model = 'opus') =>
-  agent(prompt, { effort, label, model, phase, schema }).catch((e) =>
-    log(`${label}: ${e.message}`),
+  agent(prompt, { effort, label, model, phase, schema })
+    .then(trimmed)
+    .catch((e) => log(`${label}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
   );
 const TURNS =
   'Several repos are worked at once and one machine runs them, so gates take turns: run one only as `lockf -k -t 1800 "$TMPDIR/heavy.lock" sh -c \'<the gate>\'`, in the background, since it may wait for others, and hold your turn with a blocking wait until it ends: answering before then kills it. Exit 75 means the turn never came: run it without, and say so. Stop a run of yours that hangs: it holds up the rest.';
@@ -47,7 +52,7 @@ const surveyed = await parallel(
       run(
         'Survey',
         `survey ${String(where).split('/').slice(-2).join('/')}`,
-        `${CHANGE}\n\nPrepare it for ${where}. Change nothing in the repository or its checkout.\n1. Make a fresh directory with mktemp -d and \`git clone --no-hardlinks\` the repository into it at HEAD; say in \`problem\` if the checkout has uncommitted changes to files this change would touch. Do the setup a fresh checkout needs; \`setup\` is what you had to add that the repo does not provide itself, kept out of the clone's diff, or "".\n2. Find the gate (\`mise run check\` where mise defines it, else \`hk run pre-push\`, else the repo's own test command) and run it in the clone. It is a \`problem\`, with its tail, only if it is still red after that setup. ${TURNS}\n3. Find every place the change is needed: code, tests, config, docs, hidden directories, and names built from parts.\n4. \`count\`: one command, run from the clone's root, that prints a line for each place still to do, as path:line:the whole text of that line, and nothing once all are done. Run it and hold its output against what you found by hand; what it cannot catch goes in \`unseen\`.\n5. \`files\`: each file with a place in it, by path from the clone's root. \`hard\`: the ${HARD} of them where the change is most likely to fail or differs most from the rest.\n\`problem\` is "" unless it keeps the change from being made here; ${where} naming no repository, or more than one, is a problem. A repository with no such place returns no files.`,
+        `${CHANGE}\n\nPrepare it for ${where}. Change nothing in the repository or its checkout.\n1. Make a fresh directory with mktemp -d and \`git clone --no-hardlinks\` the repository into it at HEAD; say in \`problem\` if the checkout has uncommitted changes to files this change would touch. Do the setup a fresh checkout needs; \`setup\` is what you had to add that the repo does not provide itself, kept out of the clone's diff, or "".\n2. Find the gate (\`mise run check\` where mise defines it, else the test, lint, type and build commands the repo has, as one) and run it in the clone. It is a \`problem\`, with its tail, only if it is still red after that setup; so is a repo with no such command at all, since nothing could tell a good change from a bad one. ${TURNS}\n3. Find every place the change is needed: code, tests, config, docs, hidden directories, and names built from parts.\n4. \`count\`: one command, run from the clone's root, that prints a line for each place still to do, as path:line:the whole text of that line, and nothing once all are done. Run it and hold its output against what you found by hand; what it cannot catch goes in \`unseen\`.\n5. \`files\`: each file with a place in it, by path from the clone's root. \`hard\`: the ${HARD} of them where the change is most likely to fail or differs most from the rest.\n\`problem\` is "" unless it keeps the change from being made here; ${named.length > 1 ? `these change in the same run, each in a clone of its own: ${named.join(', ')}, and where this one takes another by a published version, so that its gate stays red until that is released, it is a problem; ` : ''} ${where} naming no repository, or more than one, is a problem. A repository with no such place returns no files.`,
         obj({
           clone: str,
           count: str,
@@ -88,6 +93,7 @@ if (many > MOST)
     stopped: `${many} files need it, and one run changes ${MOST}: make the bulk of it with a codemod first, or name fewer repos`,
     clones: repos.map((r) => r.clone),
     notDone,
+    noPlace,
   };
 
 const WHERE = (r) => `The clone: ${r.clone}. Its gate: \`${r.gate}\`. What is left: \`${r.count}\``;
@@ -108,6 +114,7 @@ if (!proof?.works)
       : 'the first changer died',
     clones: repos.map((r) => r.clone),
     notDone,
+    noPlace,
   };
 const RECIPE = `${CHANGE}\n\nThe recipe, proved on the hardest places:\n${proof.recipe}`;
 
@@ -242,7 +249,8 @@ const done = await parallel(
       stat: wrote?.stat ?? '',
       files: r.files.length,
       setup: r.setup,
-      left: [...unmade, ...kept()],
+      // what the changers passed over, the closing agents took up: closed, only what is excused is left
+      left: [...(why ? unmade : []), ...kept()],
       reviewed: found,
     };
   }),

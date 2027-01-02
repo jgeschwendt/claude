@@ -115,12 +115,12 @@ test('code that is a CLI and a daemon is denied once, with both skills', async (
   ]);
 });
 
-test('other code and prose about a daemon go through', async ($, on) => {
+test('other code, prose, a test and a scratch file about a daemon go through', async ($, on) => {
   engine(on);
-  expect([await edit($, '/r/plain.rs'), await write($, '/r/a.md', 'launchctl')]).toEqual([
-    'ran',
-    'ran',
-  ]);
+  const paths = ['/r/a.md', '/r/a.test.ts', '/r/tests/a.rs', '/tmp/a.ts', '/var/folders/x/T/a.ts'];
+  const writes = paths.map(async (path) => write($, path, 'launchctl'));
+  const ran = await Promise.all([edit($, '/r/plain.rs'), ...writes]);
+  expect(ran).toEqual(['ran', ...paths.map(() => 'ran')]);
 });
 
 test('a loop that loaded the skill is not stopped, one whose load was refused is', async ($, on) => {

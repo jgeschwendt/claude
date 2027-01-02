@@ -19,7 +19,14 @@ if (odd.length || !A.target)
   throw new Error(`gigaredesign takes the path to redesign as text, or {${KEYS}}; got ${odd}`);
 // an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const ask = (prompt, x) =>
-  agent(prompt, x).catch((e) => log(`${x.label ?? x.phase}: ${e.message}`));
+  agent(prompt, x)
+    .then(trimmed)
+    .catch((e) => log(`${x.label ?? x.phase}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
+  );
 const O = (phase, schema, x) => ({
   effort: phase === 'Map' ? 'medium' : 'high',
   model: 'opus',
@@ -34,7 +41,7 @@ const INVARIANT =
   'External behaviour is the invariant: public API, CLI surface, wire and file formats, persisted schemas, observable behaviour.';
 
 const scout = await ask(
-  `Scout ${A.target} for a redesign${A.goal ? ` driven by this concern: ${A.goal}` : ''}. Partition every tracked file in scope into components by responsibility, so each file lands in exactly one, at most 20 components, since each gets a reader of its own; list any file you cannot place under unassigned. Find the gate (\`mise run check\` where the repo defines it, else \`hk run pre-push\`, else its test command), run it, and enumerate the external contract with the test or probe covering each item, noting items nothing covers. Propose a short kebab-case slug for the plan if none is given${A.slug ? ` (given: ${A.slug})` : ''}. \`concern\`: the trouble the words above say drives the redesign, whole and as they put it, since those who design and judge see only this; "" where they name none.`,
+  `Scout ${A.target} for a redesign${A.goal ? ` driven by this concern: ${A.goal}` : ''}. Partition every tracked file in scope into components by responsibility, so each file lands in exactly one, at most 20 components, since each gets a reader of its own; list any file you cannot place under unassigned. \`problem\`: each repo or path named above that is not there, never a near one in its place; else "". Find the gate (\`mise run check\` where the repo defines it, else the test, lint, type and build commands it has, as one; where it has none at all, \`gate\` is "" and \`green\` false), run it, and enumerate the external contract with the test or probe covering each item, noting items nothing covers. Propose a short kebab-case slug for the plan if none is given${A.slug ? ` (given: ${A.slug})` : ''}. \`concern\`: the trouble the words above say drives the redesign, whole and as they put it, with any limit they set, since those who design and judge see only this; "" where they name none.`,
   O(
     'Map',
     obj({
@@ -44,6 +51,7 @@ const scout = await ask(
       gate: str,
       gateTail: str,
       green: { type: 'boolean' },
+      problem: str,
       repo: str,
       slug: str,
       unassigned: strs,
@@ -51,17 +59,23 @@ const scout = await ask(
   ),
 );
 if (!scout) return { stopped: 'the scout died — nothing was mapped or measured', scout: null };
+if (scout.problem || !scout.components.length)
+  return { stopped: `not found, and nothing was mapped: ${scout.problem || A.target}`, scout };
 // the slug becomes a file name under ~/.claude/plans: nothing in it may leave that directory
 const slug = String(A.slug ?? scout.slug).replace(/[^A-Za-z0-9-]+/g, '-');
 if (!scout.green)
-  return { stopped: 'red baseline — no stage can promise green on a red gate', scout };
-if (!scout.components.length) return { stopped: `no component was found in ${A.target}`, scout };
+  return {
+    stopped: scout.gate
+      ? 'red baseline — no stage can promise green on a red gate'
+      : 'the repo has no gate to hold a stage to: give it one first',
+    scout,
+  };
 
 const map = await parallel(
   scout.components.map(
     (c) => () =>
       ask(
-        `Read component ${c.name} of ${scout.repo} whole: ${c.files.join(', ')}. Describe what is, not what should be — report bugs you meet as smells, never fix them.`,
+        `Read component ${c.name} of ${scout.repo} whole: ${c.files.join(', ')}. Describe what is, not what should be — report bugs you meet as smells, never fix them. Change nothing, and start no build or suite: others read beside you. \`unread\`: each of these files you did not open, none if none.`,
         O(
           'Map',
           obj({
@@ -73,6 +87,7 @@ const map = await parallel(
             smells: strs,
             stateOwned: strs,
             tests: strs,
+            unread: strs,
           }),
           { label: `read:${c.name}` },
         ),
@@ -85,8 +100,10 @@ if (unread.length)
     stopped: `readers died, and a design over a partial map is a guess; unread:${unread.join(', ')}`,
     scout,
   };
-const concern = A.goal || scout.concern;
-const MAP = `Repository ${scout.repo}${concern ? `, concern: ${concern}` : ''}.\n${INVARIANT}\nContract:\n${scout.contract.join('\n')}\nComponent map:\n${JSON.stringify(map)}${scout.unassigned.length ? `\nFiles no component took, and nobody read: open them yourself, and give each a place or a reason to go:\n${scout.unassigned.join('\n')}` : ''}`;
+const unopened = [...scout.unassigned, ...map.flatMap((c) => c.unread)];
+// the words may hold a limit beside what the option says
+const concern = [A.goal, scout.concern].filter(Boolean).join('; ');
+const MAP = `Repository ${scout.repo}${concern ? `, concern: ${concern}` : ''}.\n${INVARIANT}\nContract:\n${scout.contract.join('\n')}\nComponent map:\n${JSON.stringify(map)}${unopened.length ? `\nFiles nobody read, since no component took them or its reader passed them over: open them yourself, and give each a place or a reason to go:\n${unopened.join('\n')}` : ''}`;
 
 const DESIGN = obj({
   components: { type: 'array', items: obj({ name: str, responsibility: str }) },
@@ -173,7 +190,7 @@ if (!chosen.design.restructure)
     risks: chosen.risks,
     next: '/gigarefine: the structure holds',
     scale: { size: scout.components.length, unit: 'components', found: 0 },
-    unassigned: scout.unassigned,
+    unopened,
   };
 
 const planned = await ask(
@@ -191,5 +208,5 @@ return {
   design: chosen.design,
   rejected: chosen.rejected,
   risks: chosen.risks,
-  unassigned: scout.unassigned,
+  unopened,
 };

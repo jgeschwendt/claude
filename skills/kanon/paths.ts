@@ -1,8 +1,8 @@
 // The way each lookup went, kept in this machine's state as it is walked: the ids a session opened, never its words.
 // A question shows where those who began there ended, once two sessions agree.
 import { type Infer, float, list, object, parse, string } from 'verax';
-import type { Index } from './corpus';
-import { type Io, messageOf } from './passage';
+import type { Index } from './corpus.ts';
+import { type Io, messageOf } from './passage.ts';
 
 const fs = process.getBuiltinModule('node:fs');
 
@@ -127,4 +127,4 @@ const walk = async (opened: Opened): Promise<string[]> => {
   }
 };
 
-export { START, walk };
+export { type Opened, START, walk };

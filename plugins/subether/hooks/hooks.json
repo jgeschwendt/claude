@@ -1,4 +1,4 @@
 {
-  "description": "subether: first-prompt recall seed, recall pane, atlas, guards, agent brief, hold on open errors, notice of those left, tool log, gauge, window clock",
+  "description": "subether: first-prompt recall seed, recall pane, atlas, guards, agent brief, hold on open errors, notice of those left, tool log, gauge",
   "modules": ["./register.tsx"]
 }

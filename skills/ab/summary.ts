@@ -1,5 +1,5 @@
 // summarize: a batch's `summary.md`, its table per task and arm, B against A, and the verdict under the spec's rule.
-import { COLUMNS, type Row, SIDES, type Side, type Spec, mean, signed, sum } from './rows';
+import { COLUMNS, type Row, SIDES, type Side, type Spec, mean, signed, sum } from './rows.ts';
 
 const PERCENT = 100;
 // the digits a double keeps of any decimal: rounded to them, 0.07 × 100 is 7, not 7.000000000000001
@@ -72,4 +72,4 @@ const summarize = ({ planned, rows, spec }: Batch): string => {
   ].join('\n');
 };
 
-export { summarize };
+export { type Batch, summarize };

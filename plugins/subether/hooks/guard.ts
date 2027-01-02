@@ -1,19 +1,18 @@
 /**
-The Bash guard, lifted from perpetual 0.2.12 (origin/main `plugins/perpetual/hooks/perpetual.mjs`: `commands`, `judge`,
-`git`), typed, its logic unchanged: the command line tokenized as Bash would read it, each simple command's argv judged
-against the house rules. What it cannot read it denies, by returning a reason, never by throwing. The `tool.call` hooks
-deny a Bash command it judges, and an Edit/Write to a `.yml` path, marking each denial in sandman's ledger
+The Bash guard: the command line split into words as Bash would, each simple command's argv judged against the house
+rules. It stops a habit, not a disguise: what it does not see is listed in ../docs/index.html#guards, and a construct joins
+it only on a real command it misread. What it cannot read it denies, by returning a reason, never by throwing. The
+`tool.call` hooks deny a Bash command it judges, and an Edit/Write to a `.yml` path, marking each denial in sandman's ledger
 */
 import type { CatchHandler, EngineInterface, MatchedHook, ToolCallResult } from 'claude-code';
-import { field } from './gauge';
-import { mark } from './sandman';
+import { field, mark } from './sandman.ts';
 
 /**
 Bash commands the house rules forbid, by guard, each with the rule that forbids it
 */
 const DENY = {
   checkout:
-    'never mutate to inspect — `git checkout --`/`.`/`-f`/`<rev> <path>`/`--ours`/`--pathspec-from-file`, `git switch -f`, a worktree `git restore`, `git read-tree -u`/`--reset` and a `git -c alias.…` that can hide any of them discard every uncommitted change to the path, co-resident work included; undo your own edit by re-editing',
+    'never mutate to inspect — `git checkout --`/`.`/`-f`/`<rev> <path>`/`--ours`/`--pathspec-from-file`, `git switch -f`, a worktree `git restore` and `git read-tree -u`/`--reset` discard every uncommitted change to the path, co-resident work included; undo your own edit by re-editing',
   clean: 'never mutate to inspect — `git clean` deletes untracked files, co-resident work included',
   deep: 'the guard cannot read a command nested this deep — split it into plain commands',
   force:
@@ -44,10 +43,6 @@ one open group's reading: the command being built in it and how its next charact
 type Group = {
   argv: string[];
   /**
-  `case` statements open in it, whose patterns end in `)`
-  */
-  cases: number;
-  /**
   what ends it: `)`, a backtick, or nothing at the top
   */
   ender: '' | ')' | '`';
@@ -55,10 +50,6 @@ type Group = {
   inside `"…"`
   */
   isDq: boolean;
-  /**
-  every word of the current command so far is a keyword
-  */
-  isLead: boolean;
   /**
   the current word has a quoted part
   */
@@ -79,7 +70,6 @@ a heredoc awaiting its body, read at the next newline
 */
 type Heredoc = {
   delimiter: string;
-  isQuoted: boolean;
   isStripped: boolean;
 };
 
@@ -93,10 +83,6 @@ type Scan = {
   frames: Group[];
   group: Group;
   heredocs: Heredoc[];
-  /**
-  `source` is an unquoted heredoc's body
-  */
-  isBody: boolean;
   /**
   the commands a lone `&` ends, which the line does not wait for
   */
@@ -135,26 +121,7 @@ a wrapper's positional words before the command it runs (`timeout 5`, `script -q
 */
 const LEADS: Readonly<Record<string, number>> = { gtimeout: 1, script: 1, timeout: 1 };
 /**
-long options of a wrapper that take a separate value
-*/
-const LONG = [
-  '--adjustment',
-  '--cd',
-  '--chdir',
-  '--close-from',
-  '--env',
-  '--group',
-  '--host',
-  '--jobs',
-  '--kill-after',
-  '--prompt',
-  '--role',
-  '--signal',
-  '--type',
-  '--user',
-];
-/**
-how deep a command string may nest in another (`sh -c`, `eval`, `find -exec`, heredoc, `${…}`)
+how deep a command string may nest in another (`sh -c`, `find -exec`)
 */
 const NEST = 16;
 /**
@@ -191,32 +158,13 @@ const WRAPPERS: Readonly<Record<string, string>> = {
   xcrun: '',
 };
 
-const ALIAS_KEY = /^(?:alias|include(?:if)?)\./iu;
-const ANSI = /\\(?<escape>x[\da-fA-F]{1,2}|u[\da-fA-F]{1,4}|[0-7]{1,3}|.)/gsu;
-const BELL = '\u{7}';
-const ESC = '\u{1B}';
-const ANSI_LETTERS = new Map([
-  ['a', BELL],
-  ['b', '\b'],
-  ['e', ESC],
-  ['f', '\f'],
-  ['n', '\n'],
-  ['r', '\r'],
-  ['t', '\t'],
-  ['v', '\v'],
-]);
 const ASSIGNMENT = /^[A-Za-z_]\w*\+?=/u;
 const BLANKS = ' \t\r';
 const CAFFEINATE_WAIT = /^-[^-tw]*[tw]/u;
-const CASE_STEP = new Map([
-  ['case', 1],
-  ['esac', -1],
-]);
 const CHECKOUT_FLAG = /^--(?:f\w*|ours|theirs|pathspec-fr[\w-]*(?:=.*)?)$|^-[^-bB]*f/su;
 const CHECKOUT_PATH = /^\.|^:\/?$|\/$|[*?[]/u;
 const CLEAN_DRY = /^--d|^-[^-e]*n/u;
 const COMMAND = /^command$/iu;
-const CONFIG_FLAG = /^-c|^--config-env/u;
 const DIGITS = /^\d+$/u;
 const DQ_ESCAPES = '$`"\\\n';
 const EXEC = /^-(?:exec|ok)(?:dir)?$/u;
@@ -224,13 +172,9 @@ const FORCE = /^--forc(?:e(?:-w[\w-]*)?)?(?:=|$)|^-[^-o]*f/u;
 const GIT_VALUED =
   /^(?:-[Cc]|--(?:attr-source|config-env|git-dir|namespace|super-prefix|work-tree))$/u;
 const HARD = /^--ha(?:rd?)?(?:=|$)/u;
-const HEX = /^[xu]/u;
 const INDEX_FORCE = /^--f|^-[^-]*f/u;
 const KICKSTART_KILL = /^-[^-]*k/u;
 const LEASED = /^--force-with-lease=[^:]+:[\da-f]{7,40}$/u;
-const INLINE_ALIAS =
-  /^GIT_CONFIG_(?:KEY_\d+|PARAMETERS)=(?:.*[\s'"])?(?:alias|include(?:if)?)\./isu;
-const INLINE_CONFIG = /^(?:-c|--config-env=)(?<value>.*)/su;
 const LEADING_TABS = /^\t+/u;
 /**
 how a statement's leading word moves the loop depth: a loop opens, `done` closes it
@@ -244,7 +188,6 @@ const LOOP_STEP = new Map([
 ]);
 const NAMES_ONLY = /^-[^-]*[vV]/u;
 const NOTHING = /^$/u;
-const OCTAL = /^[0-7]/u;
 const OPERATOR = /^(?:<<<|<<-?|[<>&|]+)/u;
 const OPERATORS = ';&|()';
 const PERL_INPLACE = /^-[^-CDEFIMVdemx]*i/u;
@@ -262,7 +205,6 @@ const TARGETS = new Map<string, Target>([
   ['<<-', 'stripped'],
 ]);
 const TOOL = /^(?:x|exec)$/u;
-const TOOL_SPEC = /^[^-].*@/u;
 
 /**
 the option grammars: `mise`'s, and those of the Git subcommands, `perl`, `pkill` and `sed` the guard reads
@@ -270,7 +212,7 @@ the option grammars: `mise`'s, and those of the Git subcommands, `perl`, `pkill`
 const CHECKOUT: Grammar = { long: ['--orphan'], takes: 'bB' };
 const CHECKOUT_INDEX: Grammar = { long: ['--prefix'], takes: '' };
 const CLEAN: Grammar = { long: ['--exclude'], takes: 'e' };
-const MISE: Grammar = { long: LONG, takes: 'CEj' };
+const MISE: Grammar = { long: [], takes: 'CEj' };
 const PERL: Grammar = { long: [], takes: 'eE' };
 const PKILL: Grammar = { long: [], takes: 'FGgJPstUu' };
 const PUSH: Grammar = { long: ['--push-option', '--repo'], takes: 'o' };
@@ -279,44 +221,7 @@ const RESTORE: Grammar = { long: ['--source'], takes: 's' };
 const SED: Grammar = { long: ['--expression', '--file', '--line-length'], takes: 'efl' };
 const SWITCH: Grammar = { long: [], takes: 'cC' };
 
-const decodeEscape = (_match: string, escape: string): string => {
-  if (HEX.test(escape)) {
-    return String.fromCodePoint(Number.parseInt(escape.slice(1), 16));
-  }
-  if (OCTAL.test(escape)) {
-    return String.fromCodePoint(Number.parseInt(escape, 8));
-  }
-  return ANSI_LETTERS.get(escape) ?? escape;
-};
-
-/**
-Decodes a `$'…'` string's escapes.
-*/
-const ansi = (text: string): string =>
-  text.replaceAll(ANSI, (match: string, escape: string) => decodeEscape(match, escape));
-
 const basename = (word: string): string => word.slice(word.lastIndexOf('/') + 1).toLowerCase();
-
-/**
-the index of the `}` or `)` closing the group opened at `from`, or the end; only `${` nests a brace
-*/
-const closing = (source: string, from: number, pair: '()' | '{}'): number => {
-  const [left, right] = pair;
-  let depth = 0;
-  for (let index = from; index < source.length; index += 1) {
-    if (source[index] === '\\') {
-      index += 1;
-    } else if (source[index] === left && (left === '(' || source[index - 1] === '$')) {
-      depth += 1;
-    } else if (source[index] === right) {
-      depth -= 1;
-      if (depth === 0) {
-        return index;
-      }
-    }
-  }
-  return source.length;
-};
 
 /**
 the end of the line at `from`: its newline's index, or the end
@@ -342,12 +247,10 @@ const delimiterLine = (source: string, from: number, heredoc: Heredoc): number =
   return at;
 };
 
-const fresh = (ender: Group['ender'], isDq: boolean): Group => ({
+const fresh = (ender: Group['ender']): Group => ({
   argv: [],
-  cases: 0,
   ender,
-  isDq,
-  isLead: true,
+  isDq: false,
   isQuoted: false,
   parens: 0,
   target: '',
@@ -356,17 +259,6 @@ const fresh = (ender: Group['ender'], isDq: boolean): Group => ({
 
 const add = (scan: Scan, text: string): void => {
   scan.group.word = (scan.group.word ?? '') + text;
-};
-
-/**
-A command word: it counts a leading `case`/`esac`, and ends the lead once it is no keyword
-*/
-const keep = (group: Group, word: string): void => {
-  if (group.isLead) {
-    group.cases += CASE_STEP.get(word) ?? 0;
-  }
-  group.isLead &&= KEYWORDS.has(word);
-  group.argv.push(word);
 };
 
 /**
@@ -379,13 +271,9 @@ const end = (scan: Scan): void => {
     return;
   }
   if (target === 'heredoc' || target === 'stripped') {
-    scan.heredocs.push({
-      delimiter: word,
-      isQuoted: group.isQuoted,
-      isStripped: target === 'stripped',
-    });
+    scan.heredocs.push({ delimiter: word, isStripped: target === 'stripped' });
   } else if (target === '') {
-    keep(group, word);
+    group.argv.push(word);
   }
   group.target = '';
   group.isQuoted = false;
@@ -398,7 +286,6 @@ const flush = (scan: Scan): void => {
     scan.out.push(scan.group.argv);
   }
   scan.group.argv = [];
-  scan.group.isLead = true;
 };
 
 const open = (scan: Scan, by: Group['ender']): void => {
@@ -406,7 +293,7 @@ const open = (scan: Scan, by: Group['ender']): void => {
     throw new RangeError('nested too deep');
   }
   scan.frames.push({ ...scan.group, word: scan.group.word ?? '' });
-  scan.group = fresh(by, false);
+  scan.group = fresh(by);
 };
 
 /**
@@ -450,17 +337,28 @@ const backtick = (scan: Scan, index: number): number | undefined => {
 };
 
 /**
-Inside `"…"`, every character is the word's but the closing quote (in a heredoc's body, at the top, that too)
+`$(…)` opens a group, in `"…"` too
+*/
+const dollar = (scan: Scan, index: number): number | undefined => {
+  if (scan.source[index] !== '$' || scan.source[index + 1] !== '(') {
+    return undefined;
+  }
+  open(scan, ')');
+  return index + 1;
+};
+
+/**
+Inside `"…"`, every character is the word's but the closing quote
 */
 const doubled = (scan: Scan, index: number): number | undefined => {
   if (!scan.group.isDq) {
     return undefined;
   }
   const char = scan.source.charAt(index);
-  if (char !== '"' || (scan.isBody && scan.frames.length === 0)) {
-    add(scan, char);
-  } else {
+  if (char === '"') {
     scan.group.isDq = false;
+  } else {
+    add(scan, char);
   }
   return index;
 };
@@ -475,32 +373,15 @@ const opening = (scan: Scan, index: number): number | undefined => {
   return index;
 };
 
-/**
-the index of the `'` closing a quote whose text starts at `from`, or the end; in `$'…'` an escape can hide one
-*/
-const quoteEnd = (source: string, from: number, isAnsi: boolean): number => {
-  let at = from;
-  while (at < source.length && source[at] !== "'") {
-    at += isAnsi && source[at] === '\\' ? 2 : 1;
-  }
-  return at;
-};
-
-/**
-`'…'`, and `$'…'`, which decodes its escapes
-*/
 const single = (scan: Scan, index: number): number | undefined => {
-  const char = scan.source.charAt(index);
-  const isAnsi = char === '$' && scan.source[index + 1] === "'";
-  if (char !== "'" && !isAnsi) {
+  if (scan.source[index] !== "'") {
     return undefined;
   }
-  const from = index + (isAnsi ? 2 : 1);
-  const at = quoteEnd(scan.source, from, isAnsi);
-  const text = scan.source.slice(from, at);
-  add(scan, isAnsi ? ansi(text) : text);
+  const at = scan.source.indexOf("'", index + 1);
+  const close = at === -1 ? scan.source.length : at;
+  add(scan, scan.source.slice(index + 1, close));
   scan.group.isQuoted = true;
-  return at;
+  return close;
 };
 
 /**
@@ -556,7 +437,7 @@ const blank = (scan: Scan, index: number): number | undefined => {
 };
 
 /**
-`(` and `)` in a `$(…)`: a subshell opens or closes, a `case` pattern ends, else the group closes
+`(` and `)` in a `$(…)`: a subshell opens or closes, else the group closes
 */
 const subshell = (scan: Scan, index: number): number | undefined => {
   const char = scan.source.charAt(index);
@@ -564,16 +445,29 @@ const subshell = (scan: Scan, index: number): number | undefined => {
   if ((char !== '(' && char !== ')') || group.ender !== ')') {
     return undefined;
   }
-  // counts a pending `esac`
-  end(scan);
-  if (char === ')' && group.parens === 0 && group.cases <= 0) {
+  if (char === ')' && group.parens === 0) {
     shut(scan);
   } else {
-    // a `case` pattern's `)` closes no subshell
-    group.parens = Math.max(0, group.parens + (char === '(' ? 1 : -1));
+    group.parens += char === '(' ? 1 : -1;
     flush(scan);
   }
   return index;
+};
+
+/**
+A newline ends the command, and passes over the bodies of the heredocs it opened
+*/
+const newline = (scan: Scan, index: number): number | undefined => {
+  if (scan.source[index] !== '\n') {
+    return undefined;
+  }
+  flush(scan);
+  // where the next body starts
+  let body = index + 1;
+  for (const heredoc of scan.heredocs.splice(0)) {
+    body = lineEnd(scan.source, delimiterLine(scan.source, body, heredoc)) + 1;
+  }
+  return body - 1;
 };
 
 const plain = (scan: Scan, index: number): number => {
@@ -587,6 +481,41 @@ const plain = (scan: Scan, index: number): number => {
     add(scan, char);
   }
   return index;
+};
+
+/**
+reads the character at `index`, and resolves to the index of the last it consumed
+*/
+const step = (scan: Scan, index: number): number =>
+  escape(scan, index) ??
+  dollar(scan, index) ??
+  backtick(scan, index) ??
+  doubled(scan, index) ??
+  opening(scan, index) ??
+  single(scan, index) ??
+  substitution(scan, index) ??
+  redirect(scan, index) ??
+  blank(scan, index) ??
+  subshell(scan, index) ??
+  newline(scan, index) ??
+  plain(scan, index);
+
+/**
+Splits a Bash command line into the argv of every simple command it runs, each word after quote removal: a `$(…)`,
+backtick or `<(…)` group is a command of its own (its word keeps a NUL in its place), a redirection and its target
+drop out, a heredoc's body is skipped, a `#` comment ends the line. One pass, no backtracking; an unclosed quote or
+group runs to the end. `jobs` gains the commands a lone `&` ends.
+*/
+const commands = (source: string, jobs: Scan['jobs']): string[][] => {
+  const scan: Scan = { frames: [], group: fresh(''), heredocs: [], jobs, out: [], source };
+  for (let index = 0; index < source.length; index += 1) {
+    index = step(scan, index);
+  }
+  while (scan.frames.length > 0) {
+    shut(scan);
+  }
+  flush(scan);
+  return scan.out;
 };
 
 /**
@@ -648,39 +577,18 @@ const hasFlag = (words: readonly string[], grammar: Grammar, pattern: RegExp): b
   split(words, grammar).flags.some((word) => pattern.test(word));
 
 /**
-the index past `mise`'s global options from `from`
-*/
-const miseEnd = (argv: readonly string[], from: number): number => {
-  let at = from;
-  for (let word = argv[at]; word?.startsWith('-') === true; word = argv[at]) {
-    at += isValued(word, MISE) ? 2 : 1;
-  }
-  return at;
-};
-
-/**
-the index of the command `mise x`/`exec` runs, from past its `x`: its options, tool specs (`node@22`) and `--`
-*/
-const toolEnd = (argv: readonly string[], from: number): number => {
-  let at = optionsEnd(argv, from, MISE);
-  while (TOOL_SPEC.test(argv[at] ?? '')) {
-    at += 1;
-  }
-  return argv[at] === '--' ? at + 1 : at;
-};
-
-/**
-The index of the command a wrapper or `mise x`/`exec` runs, past its options (`sudo -u me`, `mise x node@22 --`,
+The index of the command a wrapper or `mise x`/`exec` runs, past its options (`sudo -u me`, `mise x -C /r --`,
 `timeout 5`); undefined when `name` is neither
 */
 const wrapped = (argv: readonly string[], at: number, name: string): number | undefined => {
-  const past = name === 'mise' ? miseEnd(argv, at + 1) : at + 1;
-  const isTool = name === 'mise' && TOOL.test(argv[past] ?? '');
-  if (!isTool && !Object.hasOwn(WRAPPERS, name)) {
+  if (name === 'mise') {
+    const tool = optionsEnd(argv, at + 1, MISE);
+    return TOOL.test(argv[tool] ?? '') ? optionsEnd(argv, tool + 1, MISE) : undefined;
+  }
+  if (!Object.hasOwn(WRAPPERS, name)) {
     return undefined;
   }
-  const grammar = { long: LONG, takes: WRAPPERS[name] ?? '' };
-  const next = isTool ? toolEnd(argv, past + 1) : optionsEnd(argv, at + 1, grammar);
+  const next = optionsEnd(argv, at + 1, { long: [], takes: WRAPPERS[name] ?? '' });
   return next + (Object.hasOwn(LEADS, name) ? (LEADS[name] ?? 0) : 0);
 };
 
@@ -696,30 +604,14 @@ const execEnd = (argv: readonly string[], from: number): number => {
 };
 
 /**
-`-c`/`--config-env` setting an alias or include, its value `value`
+where the Git subcommand starts, past its global options
 */
-const isAliasing = (word: string, value: string | undefined): boolean =>
-  CONFIG_FLAG.test(word) && ALIAS_KEY.test(value ?? '');
-
-/**
-Where the Git subcommand starts, past its global options, and whether an inline config (`-c`, `--config-env`) set an
-alias or include; undefined for `--exec-path`, which prints the path and exits
-*/
-const gitStart = (
-  words: readonly string[],
-  isAlias: boolean,
-): { at: number; isAlias: boolean } | undefined => {
+const gitStart = (words: readonly string[]): number => {
   let at = 0;
-  let isSet = isAlias;
   for (let word = words[at]; word?.startsWith('-') === true; word = words[at]) {
-    if (word === '--exec-path') {
-      return undefined;
-    }
-    const isValue = GIT_VALUED.test(word);
-    isSet ||= isAliasing(word, isValue ? words[at + 1] : INLINE_CONFIG.exec(word)?.groups?.value);
-    at += isValue ? 2 : 1;
+    at += GIT_VALUED.test(word) ? 2 : 1;
   }
-  return { at, isAlias: isSet };
+  return at;
 };
 
 const checkout = (rest: readonly string[]): Guard | undefined => {
@@ -777,18 +669,8 @@ const SUBCOMMANDS = new Map<string, (rest: readonly string[]) => Guard | undefin
   ],
 ]);
 
-/**
-The guard a Git invocation's arguments trip; `isAlias` when an inline config set an alias or include.
-*/
-const git = (words: readonly string[], isAlias: boolean): Guard | undefined => {
-  const start = gitStart(words, isAlias);
-  if (start === undefined) {
-    return undefined;
-  }
-  if (start.isAlias) {
-    return 'checkout';
-  }
-  const [sub = '', ...rest] = words.slice(start.at);
+const git = (words: readonly string[]): Guard | undefined => {
+  const [sub = '', ...rest] = words.slice(gitStart(words));
   if (rest[0] === '-h' || rest[0] === '--help') {
     return undefined;
   }
@@ -798,7 +680,7 @@ const git = (words: readonly string[], isAlias: boolean): Guard | undefined => {
 /**
 the commands judged by their arguments, each with its guard
 */
-const JUDGED = new Map<string, (words: readonly string[], isAlias: boolean) => Guard | undefined>([
+const JUDGED = new Map<string, (words: readonly string[]) => Guard | undefined>([
   ['git', git],
   [
     'launchctl',
@@ -841,14 +723,14 @@ const advance = (argv: readonly string[], at: number, word: string): number | un
 how far a statement's leading keywords move the loop depth
 */
 const loopStep = (argv: readonly string[]): number => {
-  let step = 0;
+  let moved = 0;
   for (const word of argv) {
     if (!KEYWORDS.has(word) && !LOOP_STEP.has(word)) {
-      return step;
+      return moved;
     }
-    step += LOOP_STEP.get(word) ?? 0;
+    moved += LOOP_STEP.get(word) ?? 0;
   }
-  return step;
+  return moved;
 };
 
 /**
@@ -866,38 +748,11 @@ class Reader {
   }
 
   /**
-  Splits a Bash command line into the argv of every simple command it runs, each word after quote removal: a `$(…)`,
-  backtick or `<(…)` group is a command of its own (its word keeps a NUL in its place), a redirection and its target
-  drop out, a heredoc's body is skipped (an unquoted one's groups still run), a `#` comment ends the line. `isBody`
-  reads `source` as an unquoted heredoc's body. One pass, no backtracking; an unclosed quote or group runs to the end.
-  */
-  public commands(source: string, isBody: boolean): string[][] {
-    const scan: Scan = {
-      frames: [],
-      group: fresh('', isBody),
-      heredocs: [],
-      isBody,
-      jobs: this.jobs,
-      out: [],
-      source,
-    };
-    let index = 0;
-    while (index < source.length) {
-      index = this.step(scan, index) + 1;
-    }
-    while (scan.frames.length > 0) {
-      shut(scan);
-    }
-    flush(scan);
-    return scan.out;
-  }
-
-  /**
   The first guard any command in a Bash command line trips, each judged inside the loops its statement's leading keywords leave open; a line read through leaves the depth it found.
   */
   public verdict(source: string): Guard | undefined {
     const { loops } = this;
-    for (const argv of this.commands(source, false)) {
+    for (const argv of commands(source, this.jobs)) {
       this.loops += loopStep(argv);
       const found = this.judge(argv);
       if (found !== undefined) {
@@ -909,52 +764,11 @@ class Reader {
   }
 
   /**
-  where the `((` at `index` ends if it is arithmetic (it closes with `))`, or never), its groups run; else -1
+  the guard the command at `at` trips: a `sh -c` or `find -exec` reads on, a foreground `sleep` in a loop polls,
+  `git`, `launchctl`, `perl`, `pkill` and `sed` judge
   */
-  private arithmetic(scan: Scan, index: number): number {
-    const at = closing(scan.source, index, '()');
-    if (at < scan.source.length && scan.source[at - 1] !== ')') {
-      return -1;
-    }
-    this.text(scan, index + 2, at - 1);
-    return at;
-  }
-
-  /**
-  an array literal, `a=(…)`, its groups run
-  */
-  private array(scan: Scan, index: number): number | undefined {
-    if (scan.source[index] !== '(' || scan.group.word?.endsWith('=') !== true) {
-      return undefined;
-    }
-    const at = closing(scan.source, index, '()');
-    this.text(scan, index + 1, at);
-    add(scan, '\0');
-    return at;
-  }
-
-  /**
-  `${…}`, its groups run
-  */
-  private brace(scan: Scan, index: number): number | undefined {
-    if (scan.source[index] !== '$' || scan.source[index + 1] !== '{') {
-      return undefined;
-    }
-    const at = closing(scan.source, index + 1, '{}');
-    this.text(scan, index + 2, at);
-    add(scan, scan.source.slice(index, at + 1));
-    return at;
-  }
-
-  /**
-  the guard the command at `at` trips: an `eval`, `sh -c` or `find -exec` reads on, a foreground `sleep` in a loop
-  polls, `git`, `launchctl`, `perl`, `pkill` and `sed` judge
-  */
-  private command(argv: readonly string[], at: number, isAlias: boolean): Guard | undefined {
+  private command(argv: readonly string[], at: number): Guard | undefined {
     const name = basename(argv[at] ?? '');
-    if (name === 'eval') {
-      return this.evaluated(argv, at);
-    }
     if (SHELL.test(name)) {
       return this.shell(argv, at);
     }
@@ -962,47 +776,7 @@ class Reader {
     if (found !== undefined) {
       return found;
     }
-    return JUDGED.get(name)?.(argv.slice(at + 1), isAlias);
-  }
-
-  /**
-  `$(…)`: `$((…))` arithmetic, or `$((cmd) …)`, a group opening a subshell
-  */
-  private dollar(scan: Scan, index: number): number | undefined {
-    if (scan.source[index] !== '$' || scan.source[index + 1] !== '(') {
-      return undefined;
-    }
-    const at = scan.source[index + 2] === '(' ? this.arithmetic(scan, index + 1) : -1;
-    if (at >= 0) {
-      add(scan, '\0');
-      return at;
-    }
-    open(scan, ')');
-    return index + 1;
-  }
-
-  /**
-  `((…))` arithmetic opening a command, whose `<<` is a shift
-  */
-  private doubleParen(scan: Scan, index: number): number | undefined {
-    const { group, source } = scan;
-    const isBare = group.word === undefined && group.argv.length === 0;
-    if (!isBare || source[index] !== '(' || source[index + 1] !== '(') {
-      return undefined;
-    }
-    return this.arithmetic(scan, index) >= 0 ? closing(source, index, '()') : undefined;
-  }
-
-  /**
-  `eval`'s words, past any further `eval`, read as a command line
-  */
-  private evaluated(argv: readonly string[], at: number): Guard | undefined {
-    let past = at + 1;
-    while (argv[past]?.toLowerCase() === 'eval') {
-      past += 1;
-    }
-    const line = argv.slice(past).join(' ');
-    return this.nested(() => this.verdict(line));
+    return JUDGED.get(name)?.(argv.slice(at + 1));
   }
 
   /**
@@ -1037,18 +811,14 @@ class Reader {
 
   /**
   The guard one command's argv trips: past `VAR=value` words, keywords and wrappers with their options, the command
-  word matched by basename (a case-insensitive filesystem runs `GIT` as Git). An inline
-  `GIT_CONFIG_KEY_<n>=alias.…` counts as `git -c alias.…`.
+  word matched by basename (a case-insensitive filesystem runs `GIT` as Git).
   */
   private judge(argv: string[]): Guard | undefined {
-    let isAlias = false;
     let at = 0;
     for (let word = argv[at]; word !== undefined; word = argv[at]) {
-      // only a `VAR=value` word matches
-      isAlias ||= INLINE_ALIAS.test(word);
       const past = advance(argv, at, word);
       if (past === undefined || past >= argv.length) {
-        return past === undefined ? this.command(argv, at, isAlias) : this.idle(argv, at);
+        return past === undefined ? this.command(argv, at) : this.idle(argv, at);
       }
       at = past;
     }
@@ -1082,62 +852,11 @@ class Reader {
   }
 
   /**
-  A newline ends the command; the heredocs it opened are read, an unquoted one's groups run.
-  */
-  private newline(scan: Scan, index: number): number | undefined {
-    if (scan.source[index] !== '\n') {
-      return undefined;
-    }
-    flush(scan);
-    // where the next body starts
-    let body = index + 1;
-    for (const heredoc of scan.heredocs.splice(0)) {
-      const at = delimiterLine(scan.source, body, heredoc);
-      if (!heredoc.isQuoted) {
-        this.text(scan, body, at);
-      }
-      body = lineEnd(scan.source, at) + 1;
-    }
-    return body - 1;
-  }
-
-  /**
   `sh -c`'s string (bash, dash, fish, ksh, zsh too), read as a command line; a shell running a file passes
   */
   private shell(argv: readonly string[], at: number): Guard | undefined {
     const flag = argv.findIndex((word, next) => next > at && SHELL_COMMAND.test(word));
     return flag === -1 ? undefined : this.nested(() => this.verdict(argv[flag + 1] ?? ''));
-  }
-
-  /**
-  reads the character at `index`, and resolves to the index of the last it consumed
-  */
-  private step(scan: Scan, index: number): number {
-    return (
-      escape(scan, index) ??
-      this.brace(scan, index) ??
-      this.dollar(scan, index) ??
-      backtick(scan, index) ??
-      doubled(scan, index) ??
-      opening(scan, index) ??
-      single(scan, index) ??
-      substitution(scan, index) ??
-      redirect(scan, index) ??
-      blank(scan, index) ??
-      this.array(scan, index) ??
-      this.doubleParen(scan, index) ??
-      subshell(scan, index) ??
-      this.newline(scan, index) ??
-      plain(scan, index)
-    );
-  }
-
-  /**
-  reads `source[from, to)` as text whose groups still run (`${…}`, an array literal, a heredoc's body)
-  */
-  private text(scan: Scan, from: number, to: number): void {
-    const body = scan.source.slice(from, to);
-    scan.out.push(...this.nested(() => this.commands(body, true)));
   }
 }
 
@@ -1147,13 +866,13 @@ const verdict = (command: string, isBackground: boolean): Guard | undefined => {
 };
 
 /**
-The house rule a Bash command line breaks, as the reason to deny it; what the guard cannot read it cannot pass.
-`isBackground` when the call runs with `run_in_background`, where a loop may sleep.
+`isBackground` when the call runs with `run_in_background`, where a loop may sleep
 */
-const decide = (
-  command: string,
-  { isBackground = false }: { isBackground?: boolean } = {},
-): string | undefined => {
+type Call = { isBackground?: boolean };
+/**
+The house rule a Bash command line breaks, as the reason to deny it; what the guard cannot read it cannot pass
+*/
+const decide = (command: string, { isBackground = false }: Call = {}): string | undefined => {
   let guard: Guard | undefined = 'deep';
   try {
     guard = verdict(command, isBackground);
@@ -1253,4 +972,4 @@ const bashFailed: CatchHandler<typeof bash> = async ($, e, next) =>
 const ymlFailed: CatchHandler<typeof yml> = async ($, e, next) =>
   next.called ? next(e) : unread($, e.tool, next.error.message ?? next.error.kind);
 
-export { bash, bashFailed, decide, linebreak, yml, ymlFailed };
+export { type Call, bash, bashFailed, decide, linebreak, yml, ymlFailed };

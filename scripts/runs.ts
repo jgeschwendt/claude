@@ -1,7 +1,7 @@
 // What each saved run of our workflows spent and found, from the files Claude Code writes of every run: read by `mise run runs` and by the workflows page's cost table.
 import { boolean, float, int, is, list, optional, parse, record, string, unknown } from 'verax';
 import { loose } from '#loose';
-import { spentIn } from './spent';
+import { spentIn } from './spent.ts';
 
 // a live session's runs, and those sandman archived when their session ended
 const SAVED = [
@@ -131,9 +131,13 @@ const flowsIn = (root: string): string[] => {
 };
 
 /**
-every saved run of `flows` under `home`, oldest first; a file that cannot be read is named on stderr and hides no other
+the saved runs, oldest first, and a line for each file that could not be read, which hides no other
 */
-const readRuns = async (home: string, flows: string[]): Promise<Run[]> => {
+type Saved = { runs: Run[]; unread: string[] };
+/**
+every saved run of `flows` under `home`
+*/
+const readRuns = async (home: string, flows: string[]): Promise<Saved> => {
   const paths: string[] = [];
   for (const place of SAVED) {
     const glob = new Bun.Glob(place);
@@ -141,6 +145,7 @@ const readRuns = async (home: string, flows: string[]): Promise<Run[]> => {
   }
   // one by its id: it stands in both places while its session is being archived
   const runs = new Map<string, Run>();
+  const unread: string[] = [];
   const read = async (path: string): Promise<void> => {
     const value: unknown = await Bun.file(path).json();
     if (!is(value, named) || !flows.includes(value.workflowName)) {
@@ -154,11 +159,11 @@ const readRuns = async (home: string, flows: string[]): Promise<Run[]> => {
     try {
       await read(path);
     } catch (error) {
-      process.stderr.write(`runs: ${path}: ${String(error)}\n`);
+      unread.push(`${path}: ${String(error)}`);
     }
   });
   const found = runs.values().toArray();
-  return found.toSorted((left, right) => left.at.localeCompare(right.at));
+  return { runs: found.toSorted((left, right) => left.at.localeCompare(right.at)), unread };
 };
 
 const middle = (runs: Run[], pick: (run: Run) => number | undefined): number | undefined => {
@@ -201,4 +206,4 @@ const versionsOf = (runs: Run[]): Version[] =>
       (left, right) => left.flow.localeCompare(right.flow) || left.to.localeCompare(right.to),
     );
 
-export { type Cost, flowsIn, readRuns, versionsOf };
+export { type Cost, type Run, type Saved, type Version, flowsIn, readRuns, versionsOf };

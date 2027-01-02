@@ -26,7 +26,8 @@ const answer = async (): Promise<string[]> => {
   if (flow === '--help') {
     return [HELP];
   }
-  const runs = await readRuns(Bun.env['HOME'] ?? '', flows);
+  const { runs, unread } = await readRuns(Bun.env['HOME'] ?? '', flows);
+  process.stderr.write(unread.map((why) => `runs: ${why}\n`).join(''));
   if (flow === undefined) {
     const versions = versionsOf(runs);
     const all = Map.groupBy(runs, (run) => `${run.flow} ${run.version}`).size;
@@ -47,6 +48,7 @@ const answer = async (): Promise<string[]> => {
         run.version,
         run.at,
         costs(run),
+        ...(run.short ? ['not whole: killed, ended early or short of its agents'] : []),
         ...(run.resumed ? ['resumed: the time is its last part’s alone'] : []),
       ].join(' · '),
     ),

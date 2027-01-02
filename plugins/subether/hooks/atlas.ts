@@ -10,8 +10,8 @@ import {
   read,
   update,
 } from 'claude-code';
-import { type Row, fit } from './draw';
-import { says } from './says';
+import { type Row, fit } from './draw.ts';
+import { says } from './says.ts';
 
 /**
 `<session> <agent> <root>` of each atlas a loop has in its context, `<session> <agent> skill:<name>` of each skill
@@ -54,6 +54,10 @@ const NEEDED: [string, RegExp][] = [
 files that talk about code and are none
 */
 const PROSE = /\.(?:css|html|jsonl?|lock|md|svg|txt)$/iu;
+/**
+where a script is run once and thrown away ⁅measured 2027-01-02 · 132 of the first 176 edits held were there, 13 in tests⁆
+*/
+const SCRATCH = /\/(?:tmp|var\/folders)\//u;
 const FRONTMATTER = /^---\n.*?\n---\n/su;
 const UNREAD =
   'subether: not written yet. This code falls under a skill you have not loaded; hold the change to it, then send the same call again.';
@@ -202,6 +206,14 @@ const skillOf = async ($: EngineInterface, name: string): Promise<string[]> => {
 };
 
 /**
+The skills that `text`, written to `path`, is the code of
+*/
+const neededBy = (path: string, text: string): string[] =>
+  [LEFT_OUT, PROSE, SCRATCH].some((mark) => mark.test(path))
+    ? []
+    : NEEDED.filter(([, mark]) => mark.test(text)).map(([name]) => name);
+
+/**
 A loop's first edit of code a skill is for is denied with that skill's text, so the loop has read it before the edit it sends again; a loop that loaded the skill itself is not stopped, nor is any edit by a skill that does not read
 */
 const skilled: MatchedHook<'tool.call', { tool: ['Edit', 'Skill', 'Write'] }> = async (
@@ -216,12 +228,7 @@ const skilled: MatchedHook<'tool.call', { tool: ['Edit', 'Skill', 'Write'] }> = 
   }
   const held = await $.fs.read(e.file_path).catch(() => '');
   const text = [e.file_path, held, e.tool === 'Write' ? e.content : e[TO]].join('\n');
-  const needed = NEEDED.filter(([, mark]) => mark.test(text) && !PROSE.test(e.file_path));
-  const fresh = await unseen(
-    $,
-    e,
-    needed.map(([name]) => name),
-  );
+  const fresh = await unseen($, e, neededBy(e.file_path, text));
   const skills = await Promise.all(fresh.map(async (name) => skillOf($, name)));
   return skills.flat().length === 0 ? next(e) : { deny: [UNREAD, ...skills.flat()].join('\n\n') };
 };

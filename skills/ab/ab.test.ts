@@ -3,9 +3,9 @@
 // coverage reaches it; one rerun goes through ab.ts, its entry.
 import { expect, onTestFinished, test } from 'bun:test';
 import { list, parse, string } from 'verax';
-import { rowShape, specShape } from './rows';
-import { run } from './run';
-import { summarize } from './summary';
+import { rowShape, specShape } from './rows.ts';
+import { run } from './run.ts';
+import { summarize } from './summary.ts';
 
 const RUNS = 8;
 const PROBES = 2;

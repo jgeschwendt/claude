@@ -1,5 +1,5 @@
-// What a request to the daemon says, the page's or the CLI's, and the refusals it can get back.
-import { type Infer, unknown as anything, boolean, optional, parse, string } from 'verax';
+// What a request to the daemon says, the page's or the CLI's, the refusals it can get back, and what hud answers the daemon.
+import { type Infer, unknown as anything, boolean, list, optional, parse, string } from 'verax';
 import { loose } from '#loose';
 import {
   type Asked,
@@ -11,6 +11,7 @@ import {
   spoken,
 } from './catalog.tsx';
 import type { Thread } from './page.tsx';
+import { threadShape } from './shapes.ts';
 
 /**
 the status of a request that could not be understood
@@ -64,6 +65,11 @@ const bodyOf = async (request: Request): Promise<Body> => {
   }
 };
 /**
+every page's threads, as hud answers them
+*/
+const threadsIn = async (response: Response): Promise<Thread[]> =>
+  parse(await response.json(), list(threadShape));
+/**
 the field of a request's loose value, nothing when it is not an object
 */
 const field = (value: unknown, key: string): unknown => Reflect.get(new Object(value), key);
@@ -71,10 +77,7 @@ const field = (value: unknown, key: string): unknown => Reflect.get(new Object(v
 what an answer body says of `question`, each pick and comment checked against the question's choices and kept in
 authored order: a value or a choice the question lacks is left out, so the count of picks differs from the count sent
 */
-const answerOf = (
-  question: Asked,
-  body: { message?: unknown; notes?: unknown; picks?: unknown },
-): Said => {
+const answerOf = (question: Asked, body: Body): Said => {
   const choices = choicesOf(question);
   return {
     message: typeof body.message === 'string' ? body.message.trim() : '',
@@ -97,27 +100,18 @@ const answerOf = (
 whether an answer body asks for more than the question allows or says nothing: a pick the question lacks (the counts
 differ), two on a pick-one choice, or nothing at all, his own words alone being a full answer
 */
-const isRefused = (question: Asked, body: { picks?: unknown }, answer: Said): boolean =>
+const isRefused = (question: Asked, body: Body, answer: Said): boolean =>
   Object.values(answer.picks).flat().length !==
     Object.values(new Object(body.picks)).flat().length ||
   choicesOf(question).some(
     (choice) => choice.pick !== 'many' && (answer.picks[choice.id]?.length ?? 0) > 1,
   ) ||
   spoken(question, answer) === '';
+type Reply = { found: Thread[]; question?: Asked; target: unknown; text: unknown };
 /**
 why a reply cannot go out, or nothing when exactly one thread is its target
 */
-const refusal = ({
-  found,
-  question,
-  target,
-  text,
-}: {
-  found: Thread[];
-  question?: Asked;
-  target: unknown;
-  text: unknown;
-}): Response | undefined => {
+const refusal = ({ found, question, target, text }: Reply): Response | undefined => {
   if (typeof text !== 'string' || text.trim() === '') {
     return fail('invalid', 'nothing to say', BAD_REQUEST);
   }
@@ -148,5 +142,6 @@ export {
   field,
   isRefused,
   refusal,
+  threadsIn,
 };
-export type { Body };
+export type { Body, Reply };

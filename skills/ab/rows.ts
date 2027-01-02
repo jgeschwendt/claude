@@ -196,6 +196,7 @@ const COLUMNS: readonly { cell: (group: readonly Row[]) => string; label: string
 ];
 
 export {
+  type Invocation,
   type Row,
   type Side,
   type Spec,

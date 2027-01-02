@@ -18,7 +18,14 @@ if (odd.length) throw new Error(`execute-plan takes the plan’s path or {plan},
 const path = A.plan?.trim() || 'the newest file in ~/.claude/plans/';
 // an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const ask = (prompt, x) =>
-  agent(prompt, x).catch((e) => log(`${x.label ?? x.phase}: ${e.message}`));
+  agent(prompt, x)
+    .then(trimmed)
+    .catch((e) => log(`${x.label ?? x.phase}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
+  );
 const O = (phase, schema, x) => ({ effort: 'medium', model: 'opus', phase, schema, ...x });
 const str = { type: 'string' },
   strs = { type: 'array', items: str };
@@ -47,11 +54,12 @@ const IMPL = obj(
 );
 
 const plan = await ask(
-  `Resolve and read ${path} in full (expand a relative path against the current directory). Return the absolute plan path, the repository it targets and whether that repository exists. Split it into its stages with stable ids, each stage's full instructions as its brief (the plan's own words, including whether it commits), the files it touches and the stage ids it depends on. A plan may span repositories, so each stage has its own \`where\`, the absolute path of the checkout it works in (the worktree the plan names for it, standing or still to be made, else its repository), and its own \`gate\`, the one the plan names for that repository, else \`mise run check\` where the repository defines it, else \`hk run pre-push\`, else its test command. Compare the plan with the repository as it stands: \`built\` is true for a stage only when you saw all of its work there, and \`drift\` lists what else has moved on: files moved or gone, APIs changed. \`uncommitted\`: the files in those checkouts with uncommitted changes that are not this plan's work. Then run each gate once. \`problem\`: what keeps this from being built, else "": the file is no plan to build but notes, a handoff or a report; the plan or the repository forbids it; or a gate is red, with its tail, and no stage still to build is there to mend it. Change nothing.`,
+  `Resolve and read ${path} in full (expand a relative path against the current directory). Return the absolute plan path, the repository it targets and whether that repository exists. \`limit\`: what the words above ask beside the plan's name, such as which stages to build or what not to do, else "". Split the plan into its stages, or those of them the limit leaves, with stable ids, each stage's full instructions as its brief (the plan's own words, including whether it commits and on which branch), the files it touches and the stage ids it depends on. A plan may span repositories, so each stage has its own \`where\`, the absolute path of the checkout it works in (the worktree the plan names for it, standing or still to be made, else its repository), and its own \`gate\`, the one the plan names for that repository, else \`mise run check\` where the repository defines it, else the test, lint, type and build commands it has, as one. Compare the plan with the repository as it stands: \`built\` is true for a stage only when you saw all of its work there, and \`drift\` lists what else has moved on: files moved or gone, APIs changed. \`uncommitted\`: the files in those checkouts with uncommitted changes that are not this plan's work. Then run each gate once. \`problem\`: what keeps this from being built, else "": the file is no plan to build but notes, a handoff or a report; the plan or the repository forbids it; a stage returned here depends on one the limit leaves out and the repository does not show as built; or a gate is red, with its tail, and no stage still to build is there to mend it; or a repository has no such command at all, so nothing could tell a good stage from a bad one. Change nothing.`,
   O(
     'Read',
     obj({
       drift: strs,
+      limit: str,
       planPath: str,
       problem: str,
       repo: str,
@@ -79,7 +87,9 @@ if (plan.problem) return { stopped: plan.problem, plan };
 if (!plan.stages.length) return { stopped: `${plan.planPath} has no stage to build`, plan };
 if (plan.drift.length) log(`drift: ${plan.drift.join('; ')}`);
 
-const UNDO = 'Never run git checkout, restore, reset, clean, stash or switch.';
+const LIMIT =
+  plan.limit && ` The owner limits this run, and that goes before the plan: ${plan.limit}.`;
+const UNDO = `Never run git checkout, restore, reset, clean or stash, nor git switch but for the branch the plan names, made with \`-c\` where it is not there yet and never with \`--discard-changes\`.${LIMIT}`;
 const RULES = `Work only on this stage's files; uncommitted changes elsewhere belong to the plan's other stages or to the owner and stay as they are. ${UNDO} Commit or push only if the stage's brief says so. Done means you ran its verification and report the output; if the brief is too vague to act on, ask in \`unfinished\` instead of guessing. If three edits to one file leave the result unchanged, stop and say there what you learned.${plan.drift.length ? `\nSince the plan was written the repository has moved on:\n${plan.drift.map((d) => `- ${d}`).join('\n')}` : ''}`;
 const gate = async (id, dir, command) => {
   const look = () =>
@@ -105,10 +115,16 @@ const run = async (s) => {
   moved.set(s.where, impl.dir);
   let g = await gate(s.id, impl.dir, s.gate);
   if (g && !g.green) {
-    await ask(
+    const repair = await ask(
       `Stage ${s.id} of the plan at ${plan.planPath}, worked in ${impl.dir}, leaves the gate \`${s.gate}\` red:\n${g.tail}\nRepair it in ${impl.dir} without widening the stage.\nBrief:\n${s.brief}\n${RULES}`,
       O('Execute', IMPL, { effort: 'high', label: `repair:${s.id}` }),
     );
+    if (repair?.unfinished)
+      return {
+        id: s.id,
+        status: 'blocked',
+        gate: `${repair.unfinished}\nThe gate, red before this:\n${g.tail}`,
+      };
     g = await gate(s.id, impl.dir, s.gate);
   }
   return {
@@ -122,8 +138,10 @@ const done = new Set(built.map((s) => s.id)),
   stages = built.map((s) => ({ gate: '', id: s.id, status: 'built before this run' }));
 let left = plan.stages.filter((s) => !s.built),
   stoppedAt = null;
+// one the limit leaves out was seen built, or the reader had named it as the problem
+const isMet = (d) => done.has(d) || (plan.limit && !plan.stages.some((s) => s.id === d));
 while (left.length && !stoppedAt) {
-  const s = left.find((x) => x.dependsOn.every((d) => done.has(d)));
+  const s = left.find((x) => x.dependsOn.every(isMet));
   if (!s) {
     stoppedAt = left[0].id;
     log(`unsatisfiable dependencies: ${left.map((x) => x.id).join(', ')}`);
@@ -142,7 +160,7 @@ const THEIRS = plan.uncommitted.join(', ') || 'nothing';
 const review = stoppedAt
   ? null
   : await ask(
-      `Review the work done in ${WHERE} against the plan at ${plan.planPath}: read the plan, then the whole diff (uncommitted changes and any commits the stages made). Stages and their outcomes: ${JSON.stringify(stages)}. Not this plan's work, and no deviation: what was uncommitted before it began (${THEIRS}). Report every deviation from the plan — missing, extra or different work — each with its file and what the plan said. Change nothing.`,
+      `Review the work done in ${WHERE} against the plan at ${plan.planPath}: read the plan, then the whole diff (uncommitted changes and any commits the stages made). Stages and their outcomes: ${JSON.stringify(stages)}. Not this plan's work, and no deviation: what was uncommitted before it began (${THEIRS}).${LIMIT && `${LIMIT} What it leaves out is no deviation.`} Report every deviation from the plan — missing, extra or different work — each with its file and what the plan said. Change nothing.`,
       O('Review', obj({ deviations: strs, review: { ...str, description: PLAIN } }), {
         effort: 'high',
       }),
@@ -199,10 +217,12 @@ const whole = review && !open.length && !red.length;
 // the outcome leads: a caller is shown only the head of a long result
 return {
   verdict: whole ? 'BUILT' : 'NOT BUILT',
+  // what was built is no more than this leaves of the plan
+  ...(plan.limit && { limit: plan.limit }),
   next: whole
-    ? `before it is relied on, ${[...dirs.keys()].map((dir) => `/gigareview what ${plan.planPath} built in ${dir}`).join(', then ')}`
+    ? `before it is relied on, ${[...dirs.keys()].map((dir) => `/gigareview what ${plan.planPath} built in ${dir}${plan.limit && `, which was limited to this: ${plan.limit}`}`).join(', then ')}`
     : stoppedAt
-      ? `stage ${stoppedAt} needs a decision or a repair; then run the plan again: it takes up what is not built and reviews the whole${WHERE && `. What is built stands in ${WHERE}: say so where the plan does not`}`
+      ? `stage ${stoppedAt} needs a decision or a repair; then run the plan again${plan.limit && ', within the same `limit`'}: it takes up what is not built and reviews the whole${WHERE && `. What is built stands in ${WHERE}: say so where the plan does not`}`
       : review
         ? `${[
             open.length && 'settle what is open',

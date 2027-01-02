@@ -10,7 +10,7 @@ import { lit } from './lit.ts';
 import { speak } from './owner.ts';
 import { serve } from './server.tsx';
 
-const { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } =
+const { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } =
   process.getBuiltinModule('node:fs');
 const { dirname } = process.getBuiltinModule('node:path');
 
@@ -1121,6 +1121,83 @@ rival · Rival?
   }
 });
 
+test('a question whose first page lacked what he wanted teaches the reader of the next, across plans and restarts', async () => {
+  const { root, stop, url } = await boot();
+  const file = `${root}/plan.json`;
+  const open = async (options: object, ...verb: string[]): Promise<void> => {
+    const questions = {
+      first: ['First?', [choice('go')]],
+      later: ['Later?', [['note', { text: 'why' }], choice('go', { options })]],
+      words: ['Words?', [choice('go')]],
+    };
+    writeFileSync(file, JSON.stringify(['Cases', [], questions]));
+    expect(await show(...verb, file)).toEqual([0, `${url}cases`]);
+  };
+  const post = async (verb: string, body: object): Promise<number> =>
+    statusOf(fetch(`${url}cases/${verb}`, json(body)));
+  const drafted = { lock: { hint: 'one holds it', label: 'a lock', lean: true } };
+  await open(drafted, 'open');
+  expect(await textOf(fetch(url))).not.toContain('Your answers:');
+  await post('ask', { message: 'what if nobody waits?', question: 'later' });
+  await open({ ...drafted, files: { label: 'a file each' } }, 'update', 'cases');
+  await post('answer', {
+    notes: { go: { files: 'yes' } },
+    picks: { go: ['lock'] },
+    question: 'later',
+  });
+  // his newest pick on a choice wins
+  await post('answer', { picks: { go: ['files'] }, question: 'later' });
+  await post('answer', { picks: { go: ['yes'] }, question: 'first' });
+  await post('resolve', { question: 'first' });
+  // a one-click reply is no answer
+  await post('answer', { message: 'Your call', question: 'words' });
+  expect(await textOf(fetch(url))).toContain('Your answers: 2 ·');
+  await post('answer', { message: 'neither', question: 'words' });
+  const counted =
+    'Your answers: 3 · 1 picked from the first page · 1 from an option added later · 1 in your own words';
+  expect(await textOf(fetch(url))).toContain(counted);
+  await stop('test');
+  const again = await serve({ port: 0 });
+  stops.push(async () => again.stop('test'));
+  expect(await textOf(fetch(again.url))).toContain(counted);
+  await show('close', 'cases');
+  expect(await textOf(fetch(again.url))).toContain(counted);
+  // the taught reader alone is given `before`, and only what it would add is taken
+  const reader = `${root}/reader`;
+  writeFileSync(
+    reader,
+    `#!/bin/sh
+page=$(cat)
+case "$page" in
+*before*) echo "$page" > ${root}/taught; echo '{"structured_output":{"add":[{"how":"h","label":"taught"}],"missing":["no"],"star":"no"}}';;
+*) echo '{"structured_output":{"add":[{"how":"h","label":"own"}],"missing":[],"star":""}}';;
+esac
+`,
+  );
+  chmodSync(reader, EXECUTABLE);
+  writeFileSync(file, JSON.stringify(['Next', [], { next: ['Next?', [choice('go')]] }]));
+  Object.assign(Bun.env, { SHOW_READER: reader });
+  try {
+    expect(await said('open', file)).toEndWith(
+      ':\nnext · Next?\n  add · own: h\n  add · taught: h',
+    );
+  } finally {
+    Object.assign(Bun.env, { SHOW_READER: '' });
+  }
+  expect(readJson(readFileSync(`${root}/taught`, 'utf8'))).toMatchObject({
+    before: [
+      {
+        chose: [{ hint: '', label: 'a file each' }],
+        options: [{ hint: 'one holds it', label: 'a lock' }],
+        question: 'Later?',
+        said: ['what if nobody waits?', 'yes'],
+        starred: ['a lock'],
+      },
+      { chose: [], question: 'Words?', said: ['neither'] },
+    ],
+  });
+});
+
 test('open shows the plan in the browser when no tab has it, update never', async () => {
   const { root } = await boot();
   const opener = `${root}/opener`;
@@ -1198,12 +1275,15 @@ test('state survives a restart, a wait rides through it, and every stop drains o
   const waiting = parsed('wait', 'lints-canon');
   await Bun.sleep(SHORT_MS);
   await Promise.all([stop('first'), stop('second')]);
+  rmSync(`${root}/cases.json`);
   const again = await serve({ port: 0 });
   stops.push(async () => again.stop('test'));
   expect(existsSync(`${root}/lints-canon/status.json.tmp`)).toBe(false);
   expect(await show('list')).toEqual([0, expect.stringContaining('Lints canon · 6 his turn')]);
-  await fetch(`${again.url}lints-canon/answer`, json({ message: 'still here?', question: 'else' }));
+  // the plan is from before its cases were kept: the boot met it, so his answer on a choice counts
+  await fetch(`${again.url}lints-canon/answer`, json({ message: 'still here?', question: 'land' }));
   expect(await waiting).toMatchObject(['answer', { [POSITION]: 1, message: 'still here?' }]);
+  expect(await textOf(fetch(again.url))).toContain('Your answers: 1 ·');
   expect(readFileSync(`${root}/show.log`, 'utf8')).toMatch(/exit first\n.*start /u);
 });
 

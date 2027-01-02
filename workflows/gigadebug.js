@@ -24,9 +24,16 @@ const bool = { type: 'boolean' };
 const obj = (properties) => ({ properties, required: Object.keys(properties), type: 'object' });
 // an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const run = (phase, label, prompt, schema) =>
-  agent(prompt, { effort: 'high', label, model: 'opus', phase, schema }).catch((e) =>
-    log(`${label}: ${e.message}`),
+  agent(prompt, { effort: 'high', label, model: 'opus', phase, schema })
+    .then(trimmed)
+    .catch((e) => log(`${label}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
   );
+// one lost investigator voids the run, so each is asked twice
+const insist = async (...call) => (await run(...call)) ?? run(...call);
 const str = { type: 'string' };
 const ANGLES = [
   'data or state: inputs, persisted state, caches, fixtures',
@@ -43,11 +50,19 @@ const READ_ONLY =
   'Do not edit the repo or its checkout: probes go in a fresh directory from mktemp -d, history is explored in a throwaway git worktree, and no fix is tried to see what happens.';
 const TURNS =
   'Others test its rivals on this machine at this moment. Run anything heavy (a build, the whole suite, a load test) only as `lockf -k -t 1800 "$TMPDIR/heavy.lock" sh -c \'<command>\'`, in the background, since it may wait for others, and hold your turn with a blocking wait until it ends: answering before then kills it. Exit 75 means the turn never came: run it without, and say so. Stop a run of yours that hangs: it holds up the rest. Start your own instance of a service, never stop or restart one you did not start.';
+// failures the suite had before this, which no one here looked into
+const others = () =>
+  rep.red.length
+    ? '; then find the cause of each failure in `red`, which the suite had before this'
+    : '';
 const none = (evidence, eliminated = [], lost = false, tried = false) => ({
   cause: null,
-  next: lost
-    ? 'nothing was changed: run it again, an agent died'
-    : 'nothing was changed: gather what the evidence says is missing, then run it again with that in the symptom',
+  next: `${
+    lost
+      ? 'nothing was changed: run it again, an agent died'
+      : 'nothing was changed: gather what the evidence says is missing, then run it again with that in the symptom'
+  }${others()}`,
+  red: rep.red,
   ...(tried
     ? { scale: { size: rep.lines, unit: 'lines', found: 0 } }
     : { stopped: 'no cause was tested' }),
@@ -62,13 +77,14 @@ phase('Reproduce');
 const rep = await run(
   'Reproduce',
   'reproduce',
-  `Reproduce this failure: ${symptom}\nFind the smallest deterministic command that shows it. An intermittent failure counts as reproduced when repeated runs give a measured failure rate; put the rate in observed. Record the test suite's command and its status before anything changes, pre-existing failures included: \`red\` names each of those that is not this failure. \`root\`: the absolute path of the checkout you reproduced it in, the one the symptom names, else this directory's. Gather the facts a diagnosis needs: the full error and stack, the failing path's code, recent history of the implicated files, environment details. If it will not reproduce, say in observed what you tried and what logging or state capture would make it reproducible. \`uncommitted\`: the files with uncommitted changes now. \`steady\`: it failed at every run. \`lines\`: how many lines of this repo's code stand on the failing path. ${READ_ONLY}`,
+  `Reproduce this failure: ${symptom}\nFind the smallest deterministic command that shows it. An intermittent failure counts as reproduced when repeated runs give a measured failure rate; put the rate in observed. Record the test suite's command and its status before anything changes, pre-existing failures included: \`red\` names each of those that is not this failure. \`root\`: the absolute path of the checkout you reproduced it in, the one the symptom names, else this directory's. Gather the facts a diagnosis needs: the full error and stack, the failing path's code, recent history of the implicated files, environment details. If it will not reproduce, say in observed what you tried and what logging or state capture would make it reproducible. \`uncommitted\`: the files with uncommitted changes now. \`steady\`: it failed at every run. \`lines\`: how many lines of this repo's code stand on the failing path. \`mayFix\`: false only when the words above say outright to fix or change nothing; a question of why it fails does not say so. ${READ_ONLY}`,
   obj({
     baseline: str,
     command: str,
     expected: str,
     facts: arr(str),
     lines: { type: 'integer' },
+    mayFix: bool,
     observed: str,
     red: arr(str),
     reproduced: bool,
@@ -93,7 +109,7 @@ const named = (angles) => angles.map((angle) => angle.split(':')[0]).join(', ');
 const proposed = await parallel(
   shares.map(
     (angles) => () =>
-      run(
+      insist(
         'Investigate',
         named(angles),
         `${CASE}\n\nPropose root-cause hypotheses for this failure from ${angles.length > 1 ? 'these angles, each to its end before the next' : 'one angle'}:\n${angles.map((angle) => `- ${angle}`).join('\n')}\nEach must name the observation that would kill it, one its rivals would not predict. Return none rather than a hypothesis that cannot be killed. ${TURNS} ${READ_ONLY}`,
@@ -102,9 +118,17 @@ const proposed = await parallel(
   ),
 );
 const claims = proposed.flatMap((r) => r?.hypotheses ?? []);
+// it may have held the rival cause, and then nothing can be fixed: no test is paid for
+const silent = shares.filter((_, i) => !proposed[i]).map(named);
+if (silent.length)
+  return none(
+    `no one proposed a cause from ${silent.join(', ')}: that agent died twice, so nothing was tested; proposed: ${claims.map((h) => h.claim).join(' · ') || 'none'}`,
+    [],
+    true,
+  );
 // angles meet at one cause: unmerged, its own echoes count as rivals and nothing is ever fixed
 const merge = () =>
-  run(
+  insist(
     'Investigate',
     'merge',
     `${CASE}\n\nHypotheses for this failure, proposed by agents who did not see each other's:\n${claims.map((h, i) => `${i}. ${h.claim}\nDies if: ${h.kill}`).join('\n')}\n\nReduce them to the distinct causes. Two are one cause when the same fix at the same site would end the failure for both, whatever part of the chain each describes. What only makes that cause show more often or sooner (load, a slow machine, an order of tests) is part of it, not a rival, unless the failure would be wrong behaviour there with the rest in order. Two that need different fixes stay apart: when unsure, keep them apart. Each cause has \`claim\`, the whole chain in one statement; \`kill\`, the observation that would rule out all of it and that the other causes do not predict; \`from\`, the numbers it holds. \`noCause\`: the numbers that name no cause (they say only what the failure is not). Every number goes in exactly one place. Judge from the text; test nothing. ${READ_ONLY}`,
@@ -113,7 +137,7 @@ const merge = () =>
       noCause: arr({ type: 'integer' }),
     }),
   );
-const merged = claims.length > 1 && ((await merge()) ?? (await merge()));
+const merged = claims.length > 1 && (await merge());
 if (claims.length > 1 && !merged)
   return none(
     `the merger died twice, so nothing was tested; proposed: ${claims.map((h) => h.claim).join(' · ')}`,
@@ -130,7 +154,7 @@ if (causes.length > MOST)
 const probed = await parallel(
   causes.map((h, i) => async () => ({
     ...h,
-    ...(await run(
+    ...(await insist(
       'Investigate',
       `test #${i + 1}`,
       `${CASE}\n\nTest one hypothesis: ${h.claim}\nIt dies if: ${h.kill}\nIts rivals:\n${
@@ -146,11 +170,8 @@ const probed = await parallel(
     )),
   })),
 );
-// a dead proposer or tester may have held the rival cause: with any gap, nothing is fixed
-const gaps = [
-  ...shares.filter((_, i) => !proposed[i]).map((angles) => `${named(angles)}: proposer died`),
-  ...probed.filter((h) => !h.verdict).map((h) => `untested: ${h.claim}`),
-];
+// a cause whose tester died may be the true one: with any gap, nothing is fixed
+const gaps = probed.filter((h) => !h.verdict).map((h) => `untested: ${h.claim}`);
 const tested = probed.filter((h) => h.verdict);
 const line = (h) => `${h.claim}: ${h.evidence}`;
 const eliminated = tested.filter((h) => h.verdict === 'refutes').map(line);
@@ -170,12 +191,24 @@ if (survivors.length !== 1 || undecided || gaps.length)
     true,
   );
 const [cause] = survivors;
+if (!rep.mayFix)
+  return {
+    cause: cause.claim,
+    next: `nothing was changed, as asked: mend the cause at its own site, behind a test that fails first${others()}`,
+    scale: { size: rep.lines, unit: 'lines', found: 1 },
+    red: rep.red,
+    eliminated,
+    evidence: cause.evidence,
+    fix: null,
+    regressionTest: null,
+    verified: false,
+  };
 
 phase('Fix');
 const fix = await run(
   'Fix',
   'fix',
-  `${CASE}\n\nRoot cause, established by differential evidence: ${line(cause)}\nFirst write a regression test named after the cause that reproduces the failure, and run it to show it failing. Then fix the cause at its own site, minimally, and show the regression test and the full suite (${rep.suite}) passing, with no existing test weakened. \`outcome\`: applied, the fix is in the tree, the regression test passes and the suite fails nothing its baseline did not; outside, the cause lies in a dependency or the platform rather than this repo, and you changed nothing, since a workaround is the owner's call; failed, you could not get there. \`fix\`: what you changed, or for the other two what you found and what you left in the tree.`,
+  `${CASE}\n\nRoot cause, established by differential evidence: ${line(cause)}\nFirst write a regression test named after the cause that reproduces the failure, and run it to show it failing. Then fix the cause at its own site, minimally, and show the regression test and the full suite (${rep.suite}) passing, with no existing test weakened. Leave it uncommitted, whatever the failure's own words say of landing it: another agent checks it first. \`outcome\`: applied, the fix is in the tree, the regression test passes and the suite fails nothing its baseline did not; outside, the cause lies in a dependency or the platform rather than this repo, and you changed nothing, since a workaround is the owner's call; failed, you could not get there. \`fix\`: what you changed, or for the other two what you found and what you left in the tree.`,
   obj({
     failingBefore: str,
     fix: str,
@@ -196,7 +229,7 @@ const check =
 return {
   cause: cause.claim,
   next: check?.passed
-    ? `read the diff and land it${rep.red.length ? '; then find the cause of each failure in `red`, which the suite had before this' : ''}`
+    ? `read the diff and land it${others()}`
     : applied
       ? `the fix is in the tree and ${check ? 'did not verify' : 'its verifier died'}: read the evidence before keeping it`
       : fix

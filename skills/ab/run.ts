@@ -12,8 +12,8 @@ import {
   rowShape,
   specShape,
   tally,
-} from './rows';
-import { summarize } from './summary';
+} from './rows.ts';
+import { summarize } from './summary.ts';
 
 const DEFAULT_CAP = 4;
 const DEFAULT_TIMEOUT_S = 600;
@@ -377,4 +377,4 @@ const run = async (argv: readonly string[], io: Io): Promise<number> => {
   return failures > 0 ? 1 : 0;
 };
 
-export { run };
+export { type Io, run };

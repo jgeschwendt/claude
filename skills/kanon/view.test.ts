@@ -1,8 +1,8 @@
 // The kanon command over a small docs/ of its own: what each level prints, whole.
 // kanon.ts, the entry, runs as a user runs it, over the docs beside it.
 import { afterAll, expect, test } from 'bun:test';
-import type { Io } from './passage';
-import { run } from './run';
+import type { Io } from './passage.ts';
+import { run } from './run.ts';
 
 const fs = process.getBuiltinModule('node:fs');
 const os = process.getBuiltinModule('node:os');
@@ -564,12 +564,14 @@ test('kanon.ts reads the docs beside it', async () => {
     env: { HOME: root },
     stdout: 'pipe',
   });
-  expect(await entry.stdout.text()).toStartWith('questions ');
+  const out = new Response(entry.stdout);
+  expect(await out.text()).toStartWith('questions ');
   expect(await entry.exited).toBe(0);
   const bad = Bun.spawn([process.execPath, `${import.meta.dir}/kanon.ts`, 'nope'], {
     env: { HOME: root },
     stderr: 'pipe',
   });
-  expect(await bad.stderr.text()).toStartWith('kanon: nothing has the id nope;');
+  const refused = new Response(bad.stderr);
+  expect(await refused.text()).toStartWith('kanon: nothing has the id nope;');
   expect(await bad.exited).toBe(1);
 });

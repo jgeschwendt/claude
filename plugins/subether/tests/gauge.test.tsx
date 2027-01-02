@@ -20,11 +20,12 @@ const PERCENT = 100;
 const POLL = 15_000;
 const THRESHOLD = 167_000;
 const TREND = 120_000;
-const FILE = '/s/window.json';
 const IN_5H = 18_000;
+const IN_5D = 432_000;
 const MARGIN = 4;
 const RESET = SECONDS + IN_5H;
-const USED = 31.4;
+const WEEK = SECONDS + IN_5D;
+const DAY = new Intl.DateTimeFormat('en-US', { weekday: 'short' });
 const WALL = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit' });
 
 /**
@@ -33,59 +34,24 @@ A typed fixture from JSON, which keeps the tables' figures and wire names in the
 const fixture: <T>(json: string) => T = JSON.parse;
 const iso = (seconds: number): string =>
   Temporal.Instant.fromEpochMilliseconds(seconds * MS).toString();
-const five = (resetsAt: number, used: number | string): string =>
-  `,"rateLimits":[{"kind":"five_hour","percentUsed":${used},"resetsAt":"${iso(resetsAt)}"}]`;
+const FIVE = `{"kind":"five_hour","percentUsed":31.4,"resetsAt":"${iso(RESET)}"}`;
 const wall = (seconds: number): string =>
   WALL.format(seconds * MS)
     .toLowerCase()
     .replaceAll(/\s/gu, '');
 
 /**
-The engine beneath: a clock, env, a file system `mv` moves within, and every call the gauge makes
+The engine beneath: a clock and every call the gauge makes
 */
 const engine = (
   on: On,
   {
     breakdown = `{"autoCompactThreshold":${THRESHOLD}}`,
-    environment = fixture<Record<string, string>>(`{"CLAUDE_WINDOW_FILE":"${FILE}"}`),
-    exitCode = 0,
     model = 'Fable 5.1',
-  }: {
-    breakdown?: string;
-    environment?: Record<string, string>;
-    exitCode?: number;
-    model?: string;
-  } = {},
-): {
-  files: Map<string, string>;
-  logs: string[];
-  time: ReturnType<typeof mock.clock>;
-  usages: () => number;
-} => {
-  const files = new Map<string, string>();
-  const logs: string[] = [];
+  }: { breakdown?: string; model?: string } = {},
+): { time: ReturnType<typeof mock.clock>; usages: () => number } => {
   let usages = 0;
   const time = mock.clock(on, { now: NOW });
-  mock.env(on, environment);
-  on('fs.read', ($, e) => {
-    const text = files.get(e.path);
-    if (text === undefined) {
-      throw new Error('ENOENT');
-    }
-    return { value: text };
-  });
-  on('fs.write', ($, e) => {
-    files.set(e.path, e.text);
-    return { value: undefined };
-  });
-  on('process.run', ($, e) => {
-    const [to = '', from = ''] = e.argv.toReversed();
-    files.set(to, files.get(from) ?? '');
-    files.delete(from);
-    const ran = { exitCode, isStderrTruncated: false, isStdoutTruncated: false };
-    return { value: { ...ran, stderr: 'denied', stdout: '' } };
-  });
-  on('session.id', () => ({ value: 's1' }));
   on('session.measure', ($, e) => ({ changed: e.changed }));
   on('session.model', () => ({ value: model }));
   on('session.usage', () => {
@@ -96,12 +62,8 @@ const engine = (
       ),
     };
   });
-  on('ui.log', ($, e) => {
-    logs.push(e.text);
-    return { value: undefined };
-  });
   on('ui.render', () => ({ children: [BENEATH], props: {}, type: 'Text' }));
-  return { files, logs, time, usages: () => usages };
+  return { time, usages: () => usages };
 };
 
 const measure = async ($: Engine, extra = '', tokens = '50000'): Promise<void> => {
@@ -192,7 +154,7 @@ test('the row yields before the first reading, then keeps the hint beneath: desk
 
 const BELL = '\u{7}';
 const ESC = '\u{1B}';
-const FULL = `,"cost":{"usd":1.2}${five(RESET, USED)}`;
+const FULL = `,"cost":{"usd":1.2},"rateLimits":[${FIVE}]`;
 const SEGMENTS: [string, string, number | string | undefined, string, (text: string) => void][] = [
   [
     'a sub-cent cost, high effort',
@@ -266,6 +228,24 @@ const SEGMENTS: [string, string, number | string | undefined, string, (text: str
     ',"rateLimits":[{"kind":"five_hour","percentUsed":101}]',
     (text): void => {
       expect(text).toEndWith(' 5h 100%');
+    },
+  ],
+  [
+    'the limit nearest its end, a long one with its day',
+    'm',
+    undefined,
+    `,"rateLimits":[${FIVE},{"kind":"seven_day","percentUsed":83.9,"resetsAt":"${iso(WEEK)}"}]`,
+    (text): void => {
+      expect(text).toEndWith(` · 7d 83% ↻ ${DAY.format(WEEK * MS)} ${wall(WEEK)}`);
+    },
+  ],
+  [
+    'a limit it has no short name for, inert',
+    'm',
+    undefined,
+    String.raw`,"rateLimits":[{"kind":"spend\u001b_limit","percentUsed":7}]`,
+    (text): void => {
+      expect(text).toEndWith(' · spend_limit 7%');
     },
   ],
   [
@@ -382,58 +362,4 @@ test('one reading at the start in every session; the 15 s poll in interactive on
   await $.session.start({ cwd: '/w', isInteractive: true, surface: 'terminal' });
   await time.advance(TREND);
   expect(usages()).toBe(atStart + 1 + polls);
-});
-
-test('window.json is persisted and never rolled back', async ($, on) => {
-  const earlierIn = 10_000;
-  const laterIn = 20_000;
-  const [earlier, later] = [SECONDS + earlierIn, SECONDS + laterIn];
-  const millisecondReset = 1_791_773_097_000;
-  const year2100 = 4_102_444_800;
-  const [over, under] = ['101', '-3'];
-  const { files, logs } = engine(on);
-  let tokens = 0;
-  const write = async (extra: string): Promise<unknown> => {
-    tokens += 1;
-    await measure($, extra, String(tokens));
-    return Reflect.get(fixture<object>(files.get(FILE) ?? '{}'), 'five_hour');
-  };
-  expect(await write('')).toBeUndefined();
-  expect(await write(',"rateLimits":[{"kind":"five_hour","percentUsed":10}]')).toBeUndefined();
-  expect(await write(five(SECONDS, '10'))).toBeUndefined();
-  expect(await write(five(millisecondReset, '10'))).toBeUndefined();
-  expect(await write(five(RESET, over))).toBeUndefined();
-  expect(await write(five(RESET, under))).toBeUndefined();
-  expect(logs).toEqual(
-    [over, under].map((used) => `gauge: window: used_percentage ${used} is outside 0–100`),
-  );
-  await write(five(RESET, String(USED)));
-  expect(Object.fromEntries(files)).toEqual({
-    [FILE]: `{"at":"2025-09-04T15:33:20Z","five_hour":{"resets_at":${RESET},"used_percentage":31.4},"session_id":"s1"}\n`,
-  });
-  files.set(FILE, `{"five_hour":{"resets_at":${year2100},"used_percentage":99}}`);
-  expect(await write(five(RESET, '92'))).toEqual(
-    fixture(`{"resets_at":${RESET},"used_percentage":92}`),
-  );
-  expect(await write(five(RESET, '40'))).toMatchObject(fixture('{"used_percentage":92}'));
-  expect(await write(five(earlier, '99'))).toMatchObject(fixture('{"used_percentage":92}'));
-  expect(await write(five(later, '3'))).toMatchObject(fixture('{"used_percentage":3}'));
-});
-
-for (const [environment, written] of [
-  ['{"XDG_STATE_HOME":"/x"}', '{"/x/claude/window.json":"…"}'],
-  ['{"HOME":"/h"}', '{"/h/.local/state/claude/window.json":"…"}'],
-  ['{}', '{}'],
-] as const) {
-  test(`window.json falls back to XDG_STATE_HOME, then HOME: ${environment}`, async ($, on) => {
-    const { files } = engine(on, { environment: fixture(environment) });
-    await measure($, FULL);
-    expect(Object.keys(Object.fromEntries(files))).toEqual(Object.keys(fixture<object>(written)));
-  });
-}
-
-test('a failed move is one log line', async ($, on) => {
-  const { logs } = engine(on, { exitCode: 1 });
-  await measure($, FULL);
-  expect(logs).toEqual([`gauge: window: ${FILE}: Error: denied`]);
 });

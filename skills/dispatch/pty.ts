@@ -1,8 +1,8 @@
 #!/usr/bin/env bun
 // pty.ts <verb> …: hold a TUI (default `claude agents`) in a pty behind a Unix socket, so an agent with only a shell
 // can read its screen and type into it. Exit 1 with one line on stderr when a verb cannot do or verify its work.
-import { hold } from './hold';
-import { CTRL_R, CTRL_U, DOWN, ESC, UP } from './keys';
+import { hold } from './hold.ts';
+import { CTRL_R, CTRL_U, DOWN, ESC, UP } from './keys.ts';
 
 const POLL_MS = 50;
 const PRIVATE_DIR = 0o700;

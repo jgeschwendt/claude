@@ -1,16 +1,14 @@
 // One step of the gate: its command run, and, for a `bun test`, its tests held to their time (slow.ts).
-import { type Machine, type Verdict, judge } from './slow';
+import { type Machine, type Verdict, judge } from './slow.ts';
 
 const fs = process.getBuiltinModule('node:fs');
 const os = process.getBuiltinModule('node:os');
 
 /**
-runs a step: whether it is green, and what the gate prints of it, its own output only when it is not
+whether a step is green, and what the gate prints of it, its own output only when it is not
 */
-const run = async (
-  [name, argv]: [string, string[]],
-  machine: Machine,
-): Promise<{ isOk: boolean; text: string }> => {
+type Outcome = { isOk: boolean; text: string };
+const run = async ([name, argv]: [string, string[]], machine: Machine): Promise<Outcome> => {
   const { env, limits } = machine;
   const directory = fs.mkdtempSync(`${os.tmpdir()}/claude-gate-`);
   const report = `${directory}/junit.xml`;
@@ -26,11 +24,8 @@ const run = async (
     stderr: 'pipe',
     stdout: 'pipe',
   });
-  const [stdout, stderr, code] = await Promise.all([
-    child.stdout.text(),
-    child.stderr.text(),
-    child.exited,
-  ]);
+  const [said, failed] = [new Response(child.stdout), new Response(child.stderr)];
+  const [stdout, stderr, code] = await Promise.all([said.text(), failed.text(), child.exited]);
   clearInterval(sampling);
   let verdict: Verdict = { isOk: code === 0, lines: [] };
   if (isTests && code === 0) {
@@ -46,4 +41,4 @@ const run = async (
   return { isOk, text: [...shown, ...lines].join('\n') };
 };
 
-export { run };
+export { type Outcome, run };

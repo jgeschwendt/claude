@@ -93,7 +93,8 @@
     "allow": [
       "$defaults",
       "git push --force-with-lease to my non-default branches under ~/.grove/code is routine",
-      "stopping a process this session started, by its pid or with `mise run stop`, is routine"
+      "stopping a process this session started, by its pid or with `mise run stop`, is routine",
+      "`storm-breaker reset` is routine once the session has found what tripped it and that has stopped"
     ]
   },
   "defaultToAgentsView": false

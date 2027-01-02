@@ -1,10 +1,10 @@
 // run(argv, io): the kanon command. The first word is a verb, or the id of whatever is to be opened. Resolves 0, or 1 with
 // what failed on stderr.
-import { choiceView, choicesView } from './choice';
-import { type Index, type Structure, type Text, indexOf, sourcesOf } from './corpus';
-import { findView, wordsOf } from './find';
-import { type Io, messageOf, passageOf } from './passage';
-import { START, walk } from './paths';
+import { choiceView, choicesView } from './choice.ts';
+import { type Index, type Structure, type Text, indexOf, sourcesOf } from './corpus.ts';
+import { findView, wordsOf } from './find.ts';
+import { type Io, messageOf, passageOf } from './passage.ts';
+import { START, walk } from './paths.ts';
 import {
   allView,
   familiesView,
@@ -15,7 +15,7 @@ import {
   textView,
   textsView,
   wholeView,
-} from './view';
+} from './view.ts';
 
 type Verb = (argv: string[], io: Io) => Promise<string[]> | string[];
 

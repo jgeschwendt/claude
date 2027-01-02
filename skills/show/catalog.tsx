@@ -34,6 +34,11 @@ installs it (machine.ts), so the client bundle carries no xstate
 */
 const MACHINE: { problems?: (props: MachineProps) => string[] } = {};
 
+/**
+the one-click replies under a question's ⋯, each sent as his whole message: a request to act on, no answer of his own
+*/
+const REPLIES = ['More context', 'Deep compare', 'Show me a picture', 'Your call'];
+
 // ─── schemas ─────────────────────────────────────────────────────────────────────────────────────
 /**
 a list of at least one
@@ -298,10 +303,11 @@ const GHOST = 0.18;
 const SHADES = [OPAQUE, STRONG, FAINT, GHOST];
 const WIDTH = 400;
 
+type RowsProps = Readonly<{ rows: Row[] }>;
 /**
 a two-column table, label then bar and count, so a row is one line high
 */
-function Bars({ rows }: Readonly<{ rows: Row[] }>): ReactNode {
+function Bars({ rows }: RowsProps): ReactNode {
   const x = scaleLinear([0, Math.max(...rows.map(([, value]) => value)) || 1], [0, 1]);
   return (
     <table className="bars">
@@ -321,7 +327,7 @@ function Bars({ rows }: Readonly<{ rows: Row[] }>): ReactNode {
   );
 }
 
-function Split({ rows }: Readonly<{ rows: Row[] }>): ReactNode {
+function Split({ rows }: RowsProps): ReactNode {
   const ends = rows.map((_row, index) =>
     rows.slice(0, index + 1).reduce((sum, [, value]) => sum + value, 0),
   );
@@ -351,10 +357,11 @@ function Split({ rows }: Readonly<{ rows: Row[] }>): ReactNode {
   );
 }
 
+type SampleProps = Readonly<{ code: string; html?: string | undefined }>;
 /**
 a code sample: the server's highlighted markup when it made one, else the plain text
 */
-function Sample({ code, html }: Readonly<{ code: string; html?: string | undefined }>): ReactNode {
+function Sample({ code, html }: SampleProps): ReactNode {
   return (html ?? '') === '' ? (
     <pre>
       <code>{code}</code>
@@ -364,13 +371,11 @@ function Sample({ code, html }: Readonly<{ code: string; html?: string | undefin
   );
 }
 
+type TabsProps = Readonly<{ html?: string[] | undefined; tabs: Tab[] }>;
 /**
 a tabs context: a tab bar over the selected tab's sample, the one piece of client state
 */
-function Tabs({
-  html,
-  tabs: all,
-}: Readonly<{ html?: string[] | undefined; tabs: Tab[] }>): ReactNode {
+function Tabs({ html, tabs: all }: TabsProps): ReactNode {
   const [at, setAt] = useState(0);
   const code = all[at]?.[1] ?? '';
   return (
@@ -397,10 +402,11 @@ function Tabs({
   );
 }
 
+type PairProps = Readonly<{ html?: string[]; pair: string[] }>;
 /**
 two samples side by side, today's and the alternative: the compare context
 */
-function Pair({ html, pair }: Readonly<{ html?: string[]; pair: string[] }>): ReactNode {
+function Pair({ html, pair }: PairProps): ReactNode {
   return (
     <div className="pair">
       {pair.map((code, index) => (
@@ -490,6 +496,7 @@ export {
   LANGUAGES,
   MACHINE,
   Pair,
+  REPLIES,
   Sample,
   Split,
   Tabs,
@@ -503,4 +510,21 @@ export {
   spoken,
   validate,
 };
-export type { Asked, Choice, Item, MachineProps, Option, Plan, Question, Said, Shown };
+export type {
+  Asked,
+  Choice,
+  Drawn,
+  Item,
+  MachineProps,
+  Option,
+  PairProps,
+  Plan,
+  Question,
+  Row,
+  RowsProps,
+  Said,
+  SampleProps,
+  Shown,
+  Tab,
+  TabsProps,
+};

@@ -1,7 +1,7 @@
 // The gate's own step over scratch suites under the real bun, load and limits handed in: no test waits out a limit or reads this machine's load.
 import { afterAll, expect, test } from 'bun:test';
-import type { Machine } from './slow';
-import { run } from './step';
+import type { Machine } from './slow.ts';
+import { run } from './step.ts';
 
 const fs = process.getBuiltinModule('node:fs');
 const os = process.getBuiltinModule('node:os');

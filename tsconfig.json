@@ -1,13 +1,15 @@
 {
   "extends": "@jlg/tsconfig",
   "compilerOptions": {
-    "lib": ["esnext"],
-    "module": "esnext",
-    "moduleDetection": "force",
-    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "jsx": "react-jsx",
+    "lib": ["dom", "esnext"],
+    "module": "nodenext",
     "noEmit": true,
     "types": ["bun"]
   },
-  "exclude": ["node_modules", "skills/show"],
-  "include": [".mise/tasks", "oxfmt.config.ts", "oxlint.config.ts", "scripts", "skills"]
+  // what runs in Bun is here; a mod runs inside Claude Code, so it has a tsconfig.json of its own
+  "exclude": ["plugins"],
+  // `**` passes by a folder whose name starts with a dot
+  "include": ["**/*", ".mise/**/*"]
 }

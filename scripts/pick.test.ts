@@ -1,5 +1,5 @@
 import { expect, test } from 'bun:test';
-import { type Step, pick } from './pick';
+import { type Step, pick } from './pick.ts';
 
 const STEPS: Step[] = [
   ['ab', ['bun', 'test', '--cwd', 'skills/ab']],
@@ -21,6 +21,8 @@ test('a folder adds the step that reads it, whether it is the folder, lies in it
   expect(names('skills/ab')).toEqual(['ab', 'fmt', 'lint', 'tsc']);
   expect(names('plugins/subether/hooks')).toEqual(['fmt', 'lint', 'test', 'tsc']);
   expect(names('scripts')).toEqual(['docs', 'fmt', 'lint', 'tsc', 'unit']);
+  // tested and checked from scripts
+  expect(names('workflows')).toEqual(names('scripts'));
   // a name's prefix is not its folder
   expect(names('skills/abacus')).toEqual(['fmt', 'lint', 'tsc', 'unit']);
 });

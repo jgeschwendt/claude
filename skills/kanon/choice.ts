@@ -1,5 +1,5 @@
 // The choices: a situation with two sides that cannot both be taken, the structures on each, and what decides.
-import type { Choice, Index } from './corpus';
+import type { Choice, Index } from './corpus.ts';
 
 const choiceRow = ({ ask, id }: Choice): string => `${id} · ${ask}`;
 

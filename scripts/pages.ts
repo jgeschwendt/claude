@@ -5,7 +5,7 @@ skills/<name>/docs/, at /plugins/<name>/ or /skills/<name>/, and /runs.json, wha
 nothing else of the repo. hud runs in this process in front of it, on the arguments
 given here (`--port`, `--store`), and reloads a page when its directory changes.
 */
-import { flowsIn, readRuns, versionsOf } from './runs';
+import { flowsIn, readRuns, versionsOf } from './runs.ts';
 
 const FORBIDDEN = 403;
 const MISSING = 404;
@@ -20,8 +20,8 @@ const pages = Bun.serve({
     const { pathname } = new URL(request.url);
     // read anew at each look: a run is there as soon as it ends
     if (pathname === '/runs.json') {
-      const runs = await readRuns(Bun.env['HOME'] ?? '', flowsIn('.'));
-      return Response.json(versionsOf(runs));
+      const { runs, unread } = await readRuns(Bun.env['HOME'] ?? '', flowsIn('.'));
+      return Response.json({ unread, versions: versionsOf(runs) });
     }
     const path = pathname.replace(/\/$/u, '/index.html');
     const { source, rest } =

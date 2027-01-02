@@ -2,7 +2,7 @@
 The notice: as a session starts at a terminal, dim lines, which the model never reads, of the errors that ended sessions left open in nociceptor and of the person's own; contract: ../docs/index.html#notice
 */
 import type { EngineInterface, MatchedHook } from 'claude-code';
-import { run } from './sandman';
+import { run } from './sandman.ts';
 
 /**
 nociceptor's exit when its ledger is damaged or does not read, having listed what it could

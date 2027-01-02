@@ -159,4 +159,4 @@ const catalogOf = (example: Plan, at: string): Catalog => {
   };
 };
 
-export { UI, catalogOf };
+export { type Catalog, UI, catalogOf };

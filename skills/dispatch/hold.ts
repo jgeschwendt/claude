@@ -5,11 +5,9 @@ import { Terminal } from '@xterm/headless';
 const PRIVATE_SOCKET = 0o177;
 const fs = process.getBuiltinModule('node:fs');
 
-const hold = async (
-  argv: string[],
-  size: { cols: number; rows: number },
-  sock: string,
-): Promise<void> => {
+type Size = { cols: number; rows: number };
+
+const hold = async (argv: string[], size: Size, sock: string): Promise<void> => {
   const term = new Terminal({ ...size, allowProposedApi: true, scrollback: 0 });
   const child = Bun.spawn(argv, {
     terminal: {
@@ -48,4 +46,4 @@ const hold = async (
   kill();
 };
 
-export { hold };
+export { type Size, hold };

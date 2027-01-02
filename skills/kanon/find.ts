@@ -1,9 +1,9 @@
 // kanon find: the questions, families and choices with every word given, then the structures, by where the words stand: in
 // what a structure is, in the advice it gives, or in what one of its sources tells. No text of docs/ is passed over, so a
 // 0 is true.
-import { choiceRow } from './choice';
-import type { Choice, Index, Shown, Structure } from './corpus';
-import { FOUND, type Sight, allRow, cut, familyRow, numbers } from './view';
+import { choiceRow } from './choice.ts';
+import type { Choice, Index, Shown, Structure } from './corpus.ts';
+import { FOUND, type Sight, allRow, cut, familyRow, numbers } from './view.ts';
 
 type IsIn = (...texts: (string | undefined)[]) => boolean;
 

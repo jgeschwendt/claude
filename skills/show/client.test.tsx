@@ -117,7 +117,7 @@ function inputIn(root: ParentNode, selector: string): HTMLInputElement {
 function question(id: string): HTMLElement {
   return find(document, `[id="question-${id}"]`, HTMLElement);
 }
-function labels(id: string): (string | null)[] {
+function labels(id: string): string[] {
   return [...question(id).querySelectorAll('button')].map((button) => button.textContent);
 }
 /**

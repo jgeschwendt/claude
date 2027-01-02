@@ -53,7 +53,7 @@ test("docs/ at the root and each page beside its source at the source's path, hu
     [true, files['skills/walk/docs/index.html']],
   ]);
   // what each row holds is the runs task's test
-  expect(await get('runs.json')).toEqual([true, '[]']);
+  expect(await get('runs.json')).toEqual([true, '{"unread":[],"versions":[]}']);
   const [, shell] = await get('plugins/mod/', 'document');
   expect(shell).toContain('<hud-link');
 });

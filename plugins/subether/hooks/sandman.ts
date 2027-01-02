@@ -1,5 +1,5 @@
 /**
-The `~/.local/bin` runner, the guard's ledger mark, the daily tool log's append and its line builder. Each is a
+The `~/.local/bin` runner, the guard's ledger mark, the daily tool log's append and its line builder, a parsed value's field. Each is a
 function declaration: past an import the engine follows `$` only into one (`claude plugin validate`)
 */
 import type { EngineInterface, ProcessRunInit } from 'claude-code';
@@ -14,6 +14,11 @@ how many words of argv a log line names it by: the binary and its verb
 const NAME_WORDS = 3;
 
 /**
+how a binary is run, `most` the highest exit code that still counts as an answer
+*/
+type RunOptions = ProcessRunInit & { most?: number };
+
+/**
 `$HOME/.local/bin/<argv[0]>` run on the rest; resolves its stdout, or undefined when it cannot start, times out or exits
 past `most`, one dim log line for each of these and for any other non-zero exit. Never rejects: no binary may break a
 session
@@ -21,7 +26,7 @@ session
 async function run(
   $: EngineInterface,
   argv: readonly string[],
-  { most = 0, ...init }: ProcessRunInit & { most?: number } = {},
+  { most = 0, ...init }: RunOptions = {},
 ): Promise<string | undefined> {
   const [bin = '', ...rest] = argv;
   const name = argv.slice(0, NAME_WORDS).join(' ');
@@ -79,4 +84,11 @@ function object(pairs: [string, string | undefined][]): string {
   return `{${pairs.map(([key, value]) => `"${key}":${value ?? 'null'}`).join(',')}}`;
 }
 
-export { append, mark, object, run };
+/**
+`value[key]` of a parsed JSON value, `undefined` off an object
+*/
+function field(value: unknown, key: string): unknown {
+  return typeof value === 'object' && value !== null ? Reflect.get(value, key) : undefined;
+}
+
+export { type RunOptions, append, field, mark, object, run };

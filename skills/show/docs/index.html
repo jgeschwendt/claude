@@ -63,6 +63,12 @@
       What it would add, star or ask goes to the agent as a <code>read</code> refusal, and the same command run again
       sends the plan. Each question is read once; one that cannot be read never holds the plan up, and the verb says
       why. <code>SHOW_READER</code> names another reader, or none when empty.</li>
+    <li><strong>his answers teach the next page</strong> — each question with a choice is kept as he first saw it, with
+      his words and picks added as they happen. When he picks an option that was added later, or answers in his own
+      words, the first page lacked what he wanted. The newest 14 such questions go to another clean session, which
+      reads each new question beside the first one. Only the options it would add are taken: with those examples it
+      finds his later pick more often, but it also moves the star off right answers. The index page counts where his
+      answers come from, so a growing share from the first page is the sign that this works.</li>
     <li><strong>one event, one exit</strong> — a background command wakes an agent by ending, so <code>wait</code> ends
       on each event. Its cursor moves only once the event is in hand: a wait cut off by a restart asks again from the
       same place.</li>
@@ -186,6 +192,7 @@
       <tr><td><code>&lt;slug&gt;/cursor</code></td><td>how many of those events a wait has taken</td><td><code>show wait</code></td></tr>
       <tr><td><code>&lt;slug&gt;/plan.json</code></td><td>the plan as the agent wrote it</td><td>the daemon, on <code>open</code> and <code>update</code></td></tr>
       <tr><td><code>&lt;slug&gt;/status.json</code></td><td>the status lines, the session that opened the plan, the questions resolved and in work</td><td>the daemon</td></tr>
+      <tr><td><code>cases.json</code></td><td>the last 500 questions with a choice, each with the options and stars he first saw, his words and his picks; closing a plan leaves them</td><td>the daemon</td></tr>
       <tr><td><code>read.json</code></td><td>the last 1,000 questions read a second time, each a hash of its plan's title, its id and its own title</td><td><code>show open</code> and <code>show update</code></td></tr>
       <tr><td><code>threads.json</code></td><td>every plan's threads</td><td>hud</td></tr>
       <tr><td><code>.closed/</code></td><td>each closed plan's directory, whole</td><td>the daemon; nothing prunes it</td></tr>

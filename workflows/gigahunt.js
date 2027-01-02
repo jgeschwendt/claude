@@ -35,7 +35,14 @@ const run = (phase, label, prompt, schema, x) =>
     phase,
     schema,
     ...x,
-  }).catch((e) => log(`${label}: ${e.message}`));
+  })
+    .then(trimmed)
+    .catch((e) => log(`${label}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
+  );
 let scope = A.target;
 const str = { type: 'string' };
 const LENSES = [
@@ -61,10 +68,11 @@ phase('Scout');
 const map = await run(
   'Scout',
   'scout',
-  `Map ${scope} for a defect hunt. Split it into reviewable units, each a cohesive group of source files one reviewer can hold at once, together covering every tracked source file, the ones where a defect would cost most first; only the first ${UNITS} are hunted in one run, so cut no finer than a reviewer needs. \`lines\`: how many lines a unit's files hold together. \`root\`: the absolute path of the repository's root. \`scope\`: what is to be hunted in, without what the words above say of how. \`focus\`: where they ask to hunt by some of correctness, robustness and security only, or to leave some out, each of the three that remains, and any other kind of defect they name instead; none where they say nothing of it, and a folder's name says nothing. Name the commands the repo's own config defines to build it and run its tests (empty when there is none). List under uncovered anything you left out (generated, vendored, binary) with the reason. ${READ_ONLY}`,
+  `Map ${scope} for a defect hunt${A.focus?.length ? `, by these lenses: ${[A.focus].flat().join(', ')}` : ''}. Split it into reviewable units, each a cohesive group of source files one reviewer can hold at once, together covering every source file \`git ls-files\` lists,the ones where a defect would cost most first; only the first ${UNITS} are hunted in one run, so cut no finer than a reviewer needs. \`lines\`: how many lines a unit's files hold together. \`root\`: the absolute path of the repository's root. \`problem\`: each repo or path named above that is not there, never a near one in its place; else "". \`scope\`: what is to be hunted in, without what the words above say of lenses but with any other limit they set, since the hunters see only this. \`focus\`: where they ask to hunt by some of correctness, robustness and security only, or to leave some out, each of the three that remains, and any other kind of defect they name instead; none where they say nothing of it, and a folder's name says nothing. Name the commands the repo's own config defines to build it and run its tests (empty when there is none). List under uncovered anything you left out (generated, vendored, binary) with the reason. ${READ_ONLY}`,
   obj({
     build: str,
     focus: arr(str),
+    problem: str,
     root: str,
     scope: str,
     test: str,
@@ -72,15 +80,16 @@ const map = await run(
     units: arr(obj({ lines: { type: 'integer' }, name: str, paths: arr(str) })),
   }),
 );
-if (!map?.units.length)
+if (!map?.units.length || map.problem)
   return {
-    stopped: map ? `no source file was found in ${scope}` : 'the scout died: nothing was hunted',
+    stopped: map
+      ? `no source file was found, and nothing was hunted: ${map.problem || scope}`
+      : 'the scout died: nothing was hunted',
     excluded: map?.uncovered ?? [],
   };
 // a bare name can fit more than one checkout: all look in the one the scout mapped
 scope = `${map.scope || scope}, in the checkout ${map.root}`;
-const focus = A.focus?.length ? A.focus : map.focus;
-const lenses = [...new Set([focus.length ? focus : ''].flat().flatMap(held))];
+const lenses = [...new Set((map.focus.length ? map.focus : ['']).flatMap(held))];
 
 const at = (f) => `${f.file}:${f.line}`;
 const uncovered = map.units
@@ -92,7 +101,7 @@ const told = (f) => [f.scenario, ...(f.also ?? [])].join('\n   And: ');
 const worst = (fs) => SEVERITY[Math.min(...fs.map((f) => SEVERITY.indexOf(f.severity)))];
 // several lenses meet the same defect, at whichever end of it they stood: put together first, it is checked once
 const together = async (unit, all) => {
-  if (all.length <= 2 * PACK) return all;
+  if (all.length <= PACK) return all;
   const got = await run(
     'Verify',
     `${unit} · put together`,
@@ -153,7 +162,7 @@ await pipeline(
           run(
             'Hunt',
             `${u.name} · ${named(mine)}`,
-            `Hunt unit "${u.name}" of ${scope} (${u.paths.join(', ')}) for real defects, under ${mine.length > 1 ? 'each of these lenses to its end before the next' : 'this lens'}:\n${mine.map((lens) => `- ${lens}`).join('\n')}\nReport only defects with a concrete triggering scenario, at the file and line where the defect lives; an empty list is a valid result. ${TURNS} ${READ_ONLY}`,
+            `Hunt unit "${u.name}" of ${scope} (${u.paths.join(', ')}) for real defects, under ${mine.length > 1 ? 'each of these lenses to its end before the next' : 'this lens'}:\n${mine.map((lens) => `- ${lens}`).join('\n')}\nReport only defects with a concrete triggering scenario, at the file and line where the defect lives; an empty list is a valid result. \`unread\`: each file of the unit you did not open, by path, none if none: they are hunted again. ${TURNS} ${READ_ONLY}`,
             obj({
               findings: arr(
                 obj({
@@ -164,12 +173,17 @@ await pipeline(
                   severity: { enum: SEVERITY, type: 'string' },
                 }),
               ),
+              unread: arr(str),
             }),
           ),
       ),
     );
     found.forEach((r, i) => {
-      if (!r) uncovered.push(`${u.paths.join(', ')} × ${named(finders[i])} (its finder died)`);
+      const left = r ? r.unread : u.paths;
+      if (left.length)
+        uncovered.push(
+          `${left.join(', ')} × ${named(finders[i])} (${r ? 'its finder did not open it' : 'its finder died'})`,
+        );
     });
     const mine = await together(
       u.name,
@@ -218,7 +232,8 @@ return {
         'mend the CONFIRMED ones, each at its cause with its repro as the test, then /gigareview the change',
       has('PLAUSIBLE') && 'rule on each PLAUSIBLE one, which nobody could show or disprove',
       unchecked && 'check the UNVERIFIED ones: their checker died',
-      uncovered.length && 'hunt again in what is `uncovered`',
+      uncovered.length &&
+        'hunt again in what is `uncovered`, with `lenses` as its focus and any limit `scope` holds',
     ]
       .filter(Boolean)
       .join('; ') || 'none: nothing was found that stands',
@@ -228,6 +243,7 @@ return {
     found: standing.filter((f) => f.verdict === 'CONFIRMED').length,
   },
   root: map.root,
+  scope: map.scope,
   lenses: lenses.map(lensName),
   uncovered,
   unchecked,

@@ -49,4 +49,4 @@ const speak = async (base: string, write: Write): Promise<Thread[]> => {
   return parse(await threads.json(), threadsShape);
 };
 
-export { speak };
+export { type Thread, type Write, speak };

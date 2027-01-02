@@ -35,15 +35,22 @@ const bool = { type: 'boolean' };
 const str = { type: 'string' };
 // an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const run = (phase, label, prompt, schema, effort = 'medium') =>
-  agent(prompt, { effort, label, model: 'opus', phase, schema }).catch((e) =>
-    log(`${label}: ${e.message}`),
+  agent(prompt, { effort, label, model: 'opus', phase, schema })
+    .then(trimmed)
+    .catch((e) => log(`${label}: ${e.message}`));
+// an empty answer can come as a line break; an edit's two sides are exact text of a file
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (k, v) =>
+    typeof v === 'string' && k !== 'new' && k !== 'old' ? v.trim().replace(/^""$/u, '') : v,
   );
 const under = (folder, file) => folder === '.' || file.startsWith(`${folder}/`);
 const lines = (items, show) => items.map(show).join('\n') || 'none';
 
 const ORDER = `You weigh FORM (is this the best shape for its job?) and PLACE (does it belong here, elsewhere, or nowhere?). What the code does is fixed, on every path and a failing one above all: behaviour, exit code, error text, command line, files written, documented promises. A fault you see goes in \`faults\`, one line, and is not fixed.
 A change must win by something you can name: a repeated fact gone, a branch or state gone, a concept or name gone, a falsehood removed, a dependency gone, or a better home. Reading a little nicer is a tie, and a tie keeps what stands; so does symmetry, and splitting what reads whole. WORDS (a comment, a doc, a page, a test's title) change only when a reader can be shown they are FALSE of the code as it is, or when they repeat a fact that has a home. A missing or weak test is a fault, never a change; a test's own code is weighed like any code, but what it asserts is fixed: an assertion goes, moves to another subject or is merged only when the change names the one that still fails once the same thing is broken, and that was tried.`;
-const ATTACK = `You attack part of a program; someone else defends it, so argue nothing in its favour. Read only: change no file. ${ORDER}`;
+const TURNS =
+  'Others work on this machine at the same moment: run anything heavy (a build, a suite, the checks) only as `lockf -k -t 1800 "$TMPDIR/heavy.lock" sh -c \'<command>\'`, in the background, since it may wait for others, and hold your turn with a blocking wait until it ends: answering before then kills it. Exit 75 means the turn never came: run it without, and say so. Stop a run of yours that hangs: it holds up the rest.';
+const ATTACK = `You attack part of a program; someone else defends it, so argue nothing in its favour. Read only: change no file; a break is tried in a copy, in a fresh directory from mktemp -d. ${TURNS} ${ORDER}`;
 const DEFEND = `You defend the code that stands. For each challenge you either fold, or answer with an argument that beats it. Fold when the change truly wins: being small, or costing an edit, is no defence. Never fold to be agreeable: a claim that is untrue, a gain that is only taste, a change that loses something or moves the cost elsewhere is held. ${ORDER}`;
 const LOOKS = [
   'Put these to each statement, name, type, parameter, comment and test, against its real users: who reads each thing it makes, and all of it or only a part? Does each guard or step stop anything another does not? Is each type or parameter as narrow as its use? Is any text, path, fact or name built more than once? Is each name and comment true where it stands? Does any expression hide an effect, or need decoding far from where it is made? Is there a plainer construct for the same job? Would it stand better elsewhere, or not at all?',
@@ -54,12 +61,12 @@ const ready = await run(
   'Ready',
   'clone and checks',
   `Prepare a walk over the folder ${A.target}. Change nothing in the repository or its checkout.
-1. Resolve it to its git root and its path from there ("." for the root). If \`git status --porcelain\` shows an uncommitted or untracked file in the folder, stop: \`problem\` names them.
+1. Resolve it to its git root and its path from there ("." for the root). If \`git status --porcelain\` shows an uncommitted or untracked file in the folder, stop: \`problem\` names them. So it does when nothing stands by that name: never take a near one instead.
 2. Make a fresh directory with mktemp -d and \`git clone --no-hardlinks\` the repository into it at the same HEAD.
 3. In the clone, run the setup: ${A.setup ? [A.setup].flat().join(' ; ') : 'what the repo’s own docs say a fresh checkout needs to run its checks, and no more'}.
-4. Name the checks: ${A.checks ? [A.checks].flat().join(' ; ') : 'the narrowest commands that still catch a break in this folder — its tests, types and lint — since they run after every batch'}. Each runs from the clone's root, needs no secret, and deploys or publishes nothing. Run them: if any is red, stop, and \`problem\` carries its tail.
-5. List the folder's tracked text files, by path from the clone's root, leaving out what is generated, vendored or a lock file; \`skipped\` names those, and \`small\` those of the list under 120 lines.
-\`whole\`: what the folder must give, in two sentences, from its docs and its users. \`rounds\`: how many rounds the words above ask for, 0 where they name no number. \`problem\` is "" when all went well.`,
+4. Name the checks: ${A.checks ? [A.checks].flat().join(' ; ') : 'the narrowest commands that still catch a break in this folder — its tests, types and lint — since they run after every batch'}. Each runs from the clone's root, needs no secret, and deploys or publishes nothing. Run them: if any is red, stop, and \`problem\` carries its tail; where nothing there could catch a break, stop too, and \`problem\` says so.
+5. List the folder's tracked text files, by path from the clone's root, leaving out what is generated, vendored, empty or a lock file; \`skipped\` names those, and \`small\` those of the list under 120 lines.
+\`whole\`: what the folder must give, in two sentences, from its docs and its users, with any limit the words above set, since the others see only this. \`rounds\`: how many rounds the words above ask for, 0 where they name no number. \`problem\` is "" when all went well.`,
   obj({
     checks: arr(str),
     clone: str,
@@ -77,6 +84,8 @@ const ready = await run(
 if (!ready || ready.problem) return { stopped: ready?.problem || 'the first agent died' };
 if (!ready.files.length)
   return { stopped: `no tracked text file is in ${A.target}`, skipped: ready.skipped };
+if (!ready.checks.length)
+  return { stopped: `nothing checks ${A.target}, so no change to it could be trusted` };
 if (ready.files.length > FILES)
   return {
     stopped: `${ready.files.length} files are in ${A.target}, and one walk takes ${FILES}, at about ten agents a file: name a folder within it`,
@@ -92,7 +101,8 @@ const cases = [];
 const faults = new Set();
 const ledger = [];
 const unmapped = new Set();
-// files and folders whose attacker died, and challenges no one ruled on
+// parts, files and folders whose last attacker died or passed over them, and challenges no one ruled on
+const silent = new Set();
 const unasked = new Set();
 const unruled = new Map();
 const isOpen = (id) => (looks.get(id) ?? 0) < LOOKS.length;
@@ -169,6 +179,7 @@ const face = (p) =>
 
 let halted = false;
 let dead = false;
+let cut = false;
 let stopped = `${ROUNDS} rounds`;
 for (let round = 1; round <= ROUNDS; round++) {
   const open = [...parts.values()].filter((p) => isOpen(p.id));
@@ -179,6 +190,7 @@ for (let round = 1; round <= ROUNDS; round++) {
   }
   if (budget.total && budget.remaining() < 100_000) {
     dead = round === 1;
+    cut = true;
     stopped = 'the token target is nearly spent';
     break;
   }
@@ -227,6 +239,7 @@ for (let round = 1; round <= ROUNDS; round++) {
           bring(file, answer.unit, { proposals: answer.proposals });
         }
         for (const fault of got?.faults ?? []) faults.add(`${file}: ${fault}`);
+        for (const { id } of pack) silent[ids.has(id) ? 'add' : 'delete'](id);
         const missed = pack.filter((p) => ids.has(p.id));
         if (missed.length && again) await attackPack({ look, pack: missed }, false);
       };
@@ -256,7 +269,7 @@ for (let round = 1; round <= ROUNDS; round++) {
         const got = await run(
           'Defend',
           `defend ${file}`,
-          `${DEFEND}\nRead only: change no file.\n\n${WHERE}\n\nYou defend ${file}. Read it, and whatever it meets, to check each claim against.\n\n${recalled((f) => f === file)}\n\nChallenges:\n${shown(asked)}\n\nRule on EVERY one by its id: \`land\` when you fold and its edits are right as written (of two that ask the same or touch the same text, land the better and hold the other as "same as <id>"); \`pass up\` when you fold but it needs other text than its edits, or has none; \`hold\` with the argument that beats it. \`reason\`: one or two sentences: why the new form stands, or why the old one does.`,
+          `${DEFEND}\nRead only: change no file. ${TURNS}\n\n${WHERE}\n\nYou defend ${file}. Read it, and whatever it meets, to check each claim against.\n\n${recalled((f) => f === file)}\n\nChallenges:\n${shown(asked)}\n\nRule on EVERY one by its id: \`land\` when you fold and its edits are right as written (of two that ask the same or touch the same text, land the better and hold the other as "same as <id>"); \`pass up\` when you fold but it needs other text than its edits, or has none; \`hold\` with the argument that beats it. \`reason\`: one or two sentences: why the new form stands, or why the old one does.`,
           RULINGS,
           'high',
         );
@@ -392,12 +405,10 @@ for (let round = 1; round <= ROUNDS; round++) {
 
 const made = cases.filter((c) => c.state === 'made');
 const still = [...parts.keys()].filter(isOpen);
-// where nothing was made, a part short of the looks it was to have lost one to a death; a change gives its part another look, so there only one never looked at tells
 const missed =
-  unruled.size ||
-  unasked.size ||
-  unmapped.size ||
-  still.some((id) => (looks.get(id) ?? 0) < (made.length ? 1 : Math.min(ROUNDS, LOOKS.length)));
+  cut || unruled.size || unasked.size || unmapped.size || still.some((id) => silent.has(id));
+const FAULTS =
+  'check each of `faults` and mend what stands: each is one agent’s word, some said twice, some gone with the patch';
 const back =
   made.length &&
   (await run(
@@ -409,7 +420,7 @@ const back =
   ));
 // the outcome leads: a caller is shown only the head of a long result
 return {
-  [halted || dead ? 'stopped' : 'ended']: stopped,
+  [halted || dead || cut ? 'stopped' : 'ended']: stopped,
   next:
     halted || (back && !back.green)
       ? 'run the checks in the clone first: the last change there may be half made or red. Mend it, or leave out what broke it, before the patch is used'
@@ -418,12 +429,12 @@ return {
         : back && !back.applies
           ? 'the patch does not apply to the repo as it stands: see what moved there, then read it against its whys'
           : back
-            ? `read the patch against its whys and its doubts, apply it and land it through the repo’s own gate, since only \`checks\` ran here, and delete it once it has landed; then mend the faults${missed ? '; then run it again: what stands in `open`, `unruled` and `unmapped` was not walked to its end' : ''}`
+            ? `read the patch against its whys and its doubts, apply it and land it through the repo’s own gate, since only \`checks\` ran here, and delete it once it has landed; then ${FAULTS}${missed ? '; then run it again: what stands in `open`, `unruled` and `unmapped` was not walked to its end' : ''}`
             : dead
               ? 'run it again: nothing was changed, and nothing was looked at'
               : missed
                 ? 'run it again: nothing was changed, but what stands in `open`, `unruled` and `unmapped` was never settled'
-                : 'mend the faults: nothing was changed, since a walk keeps behaviour',
+                : `${FAULTS}: nothing was changed, since a walk keeps behaviour`,
   scale: { size: parts.size, unit: 'parts', found: made.length },
   ledger,
   patch: back || null,
@@ -431,9 +442,11 @@ return {
   checks: ready.checks,
   open: [
     ...still.map((id) =>
-      looks.get(id)
-        ? id
-        : `${id}: no look at it ended: an agent died or passed over it, or the walk ended first`,
+      silent.has(id)
+        ? `${id}: its last look was lost: the agent died or passed over it`
+        : looks.get(id)
+          ? id
+          : `${id}: not looked at: the walk ended first`,
     ),
     ...[...unasked].map((unit) => `${unit}, as a whole: its attacker died`),
   ],

@@ -20,7 +20,14 @@ if (odd.length || !A.target || !((A.passes ?? 3) >= 1))
   throw new Error(`gigarefine takes what to refine as text, or {${KEYS}}; got ${odd}`);
 // an agent that dies, by null or by throwing, gives nothing: what follows says what was lost
 const ask = (prompt, x) =>
-  agent(prompt, x).catch((e) => log(`${x.label ?? x.phase}: ${e.message}`));
+  agent(prompt, x)
+    .then(trimmed)
+    .catch((e) => log(`${x.label ?? x.phase}: ${e.message}`));
+// an empty answer can come as a line break
+const trimmed = (got) =>
+  JSON.parse(JSON.stringify(got ?? null), (_, v) =>
+    typeof v === 'string' ? v.trim().replace(/^""$/u, '') : v,
+  );
 const TURNS =
   'Others work on this machine at the same moment: run anything heavy (a build, the whole suite) only as `lockf -k -t 1800 "$TMPDIR/heavy.lock" sh -c \'<command>\'`, in the background, since it may wait for others, and hold your turn with a blocking wait until it ends: answering before then kills it. Exit 75 means the turn never came: run it without, and say so. Stop a run of yours that hangs: it holds up the rest.';
 const LENSES = [
@@ -51,7 +58,7 @@ const strs = { type: 'array', items: { type: 'string' } };
 const obj = (properties) => ({ type: 'object', properties, required: Object.keys(properties) });
 
 const base = await ask(
-  `Prepare a behaviour-preserving refinement of ${[A.target].flat().join(', ')}. Resolve the target to its concrete file list; \`problem\` says so when nothing stands by that name, and is "" otherwise: never take a near name instead. Record the invariant — ${A.invariant ? `the caller states it: ${A.invariant}` : 'the observable behaviour of its public boundary (for docs, the truth of their claims; for prompts, the contract they promise)'}. Find the gate: \`mise run check\` where the repo defines it, else \`hk run pre-push\`, else the repo's test command; where there is none, \`gate\` is "", and \`green\` is true since nothing is red. Copy the target files and the tests that exercise them as they stand, by their paths from the repository's root, into a fresh directory from mktemp -d: \`copy\`. Then, if the target is code and nothing in the suite exercises the target's public boundary, write characterization tests in the repository, and where it has no gate, \`gate\` is the command that runs them: \`wrote\` names each file you added or changed for them, none if none. \`passes\`: how many passes the words above ask for, 0 where they name no number. Run the gate and report whether it is green with its output tail. Measure lines, and statements, functions and branches where a tool makes it cheap, and coverage if the repo reports it; null what you cannot measure. Return under measure the exact command that produced these metrics, runnable verbatim from the repository root; every later pass reruns it. This step only measures: apart from those characterization tests, change no file, and propose nothing.`,
+  `Prepare a behaviour-preserving refinement of ${[A.target].flat().join(', ')}. Resolve the target to its concrete file list; \`problem\` says so when nothing stands by that name, and is "" otherwise: never take a near name instead. Record the invariant — ${A.invariant ? `the caller states it: ${A.invariant}` : 'the observable behaviour of its public boundary (for docs, the truth of their claims; for prompts, the contract they promise)'}, with any limit the words above set, since the others see only this. Find the gate: \`mise run check\` where the repo defines it, else the test, lint, type and build commands the repo has, as one; where there is none, \`gate\` is "", and \`green\` is true since nothing is red. Copy the target files and the tests that exercise them as they stand, by their paths from the repository's root, into a fresh directory from mktemp -d: \`copy\`. Then, if the target is code and nothing in the suite exercises the target's public boundary, write characterization tests in the repository, and where it has no gate, \`gate\` is the command that runs them: \`wrote\` names each file you added or changed for them, none if none. \`passes\`: how many passes the words above ask for, 0 where they name no number. Run the gate and report whether it is green with its output tail. Measure lines, and statements, functions and branches where a tool makes it cheap, and coverage if the repo reports it; null what you cannot measure. Return under measure the exact command that produced these metrics, runnable verbatim from the repository root; every later pass reruns it. This step only measures: apart from those characterization tests, change no file, and propose nothing.`,
   O(
     'Baseline',
     obj({
@@ -111,6 +118,7 @@ const VERDICTS = obj({
   },
 });
 const APPLIED = obj({
+  created: strs,
   green: { type: 'boolean', description: 'the gate’s last run passed on the files as they stand' },
   metrics: METRICS,
   results: {
@@ -125,7 +133,8 @@ const APPLIED = obj({
 
 const history = [],
   ledger = [],
-  bugs = [];
+  bugs = [],
+  created = new Set();
 let after = base.metrics,
   // what has to happen before the files can be trusted, if anything
   first = '',
@@ -180,7 +189,7 @@ for (let pass = 1; pass <= PASSES; pass++) {
   const applied =
     accepted.length &&
     (await ask(
-      `${CONTEXT}\nApply these accepted changes, all of them, then run the gate once. When it is red, or a line the tests reached before is there still and reached no more (a percentage below the baseline’s ${base.metrics.coverage ?? ''} only because covered lines went is no loss), take out half of what you applied and run it again, until the one change that broke it is found; mark that one reverted and put the rest back. Undo by re-editing the files, never by git checkout, restore, stash or reset. End on a green gate. Then measure the metrics by running exactly the baseline's command, never another tool or scope — ${base.measure} — so before and after compare (baseline: ${JSON.stringify(base.metrics)}).\n${JSON.stringify(accepted)}`,
+      `${CONTEXT}\nApply these accepted changes, all of them, then run the gate once. Where one needs a file outside ${base.copy} edited or taken out, copy it there first as it stands, by its path from the repository's root: what you change is held against that copy. \`created\`: each file you added. When it is red, or a line the tests reached before is there still and reached no more (a percentage below the baseline’s ${base.metrics.coverage ?? ''} only because covered lines went is no loss), take out half of what you applied and run it again, until the one change that broke it is found; mark that one reverted and put the rest back. Undo by re-editing the files, never by git checkout, restore, stash or reset. End on a green gate. Then measure the metrics by running exactly the baseline's command, never another tool or scope — ${base.measure} — so before and after compare (baseline: ${JSON.stringify(base.metrics)}).\n${JSON.stringify(accepted)}`,
       O('Apply', APPLIED, { label: `apply:pass${pass}` }),
     ));
   if (accepted.length && !applied) {
@@ -191,6 +200,7 @@ for (let pass = 1; pass <= PASSES; pass++) {
   }
   const { results, metrics } = applied || { results: [], metrics: after };
   after = metrics;
+  for (const file of applied?.created ?? []) created.add(file);
   const count = (s) => results.filter((r) => r.status === s).length;
   const novel = proposals.filter((p) => by[p.id]?.novel);
   history.push(
@@ -260,7 +270,7 @@ const early = first;
 const check =
   touched && !halfMade
     ? await ask(
-        `${CONTEXT}\nAnother agent refined these files over ${ledger.length} passes, and says nothing changed but their form. Trust none of it. The files as they were are in ${base.copy}: diff them against the files as they stand${base.wrote.length ? ` (these tests were added before the first pass, to hold the behaviour: ${base.wrote.join(', ')})` : ''}, run the gate yourself, and hold every hunk to the invariant. \`faults\`: each place where behaviour, a promise or public surface changed, or a test asserts less than it did, with its file and line and what showed it; none if none. Change nothing.`,
+        `${CONTEXT}\nAnother agent refined these files over ${ledger.length} passes, and says nothing changed but their form. Trust none of it. Every file it changed, callers and config among them, is in ${base.copy} as it was: diff all of them against the files as they stand, and read what it added whole (${[...created].join(', ') || 'nothing, it says'}). A change \`git status\` shows beside these may be its own, untold, or the owner's from before: a fault only where it belongs to this work${base.wrote.length ? ` (these tests were added before the first pass, to hold the behaviour: ${base.wrote.join(', ')})` : ''}, run the gate yourself, and hold every hunk to the invariant. \`faults\`: each place where behaviour, a promise or public surface changed, or a test asserts less than it did, with its file and line and what showed it; none if none. Change nothing.`,
         O('Check', obj({ faults: strs, green: { type: 'boolean' } }), { effort: 'high' }),
       )
     : null;
@@ -278,13 +288,14 @@ if (touched && !halfMade) {
 return {
   [early ? 'stopped' : 'ended']: stopped,
   faults: check?.faults ?? [],
-  next: `${first || (touched ? 'read the diff and land it' : base.wrote.length ? 'nothing was changed but for the tests in `wrote`: read them and land them' : 'nothing was changed')}${touched || halfMade ? ' (the files as they were are in `copy`, which macOS clears away within days)' : ''}${bugs.length ? ', then mend the bugs: none was touched, since a refinement keeps behaviour' : ''}${blind}${fell}`,
+  next: `${first || (touched ? 'read the diff and land it' : base.wrote.length ? 'nothing was changed but for the tests in `wrote`: read them and land them' : 'nothing was changed')}${touched || halfMade ? ' (the files as they were are in `copy`, which macOS clears away within days)' : ''}${bugs.length ? ', then check each of `bugs` and mend what stands: each is one agent’s word, and none was touched, since a refinement keeps behaviour' : ''}${blind}${fell}`,
   scale: {
     size: base.metrics.lines ?? 0,
     unit: 'lines',
     found: history.filter((h) => h.disposition === 'applied').length,
   },
   copy: base.copy,
+  created: [...created],
   wrote: base.wrote,
   ledger,
   before: base.metrics,

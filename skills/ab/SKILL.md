@@ -27,6 +27,6 @@ Report the numbers of both arms, the verdict by the rule, and the two or three o
 - **A command's time**: `mise x hyperfine -- hyperfine '<A>' '<B>'`, or the language's own benchmark tool.
 - **Anything else**: a short script in a scratch directory that holds to the eight steps and can be resumed.
 
-**A batch that starts many `claude` processes stays under half of what `storm-breaker` allows an hour**, its own count printed by `storm-breaker`: past the limit every new `claude` on the machine is killed, other sessions' too, until he resets it. Put several cases in one call, or use a workflow's agents, which are no processes.
+**A batch that starts many `claude` processes stays under half of what `storm-breaker` allows an hour**, its own count printed by `storm-breaker`: past the limit every new `claude` on the machine is killed, other sessions' too, until it is reset. Count every batch of the hour together, retries too. Put several cases in one call, or plan the batch from the start as a workflow's agents, which are no processes; never move it there after a trip.
 
 A choice no set of cases can measure, a design or a library, is /gigadecide's.

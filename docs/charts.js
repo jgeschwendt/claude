@@ -5,7 +5,7 @@ export const d3 = globalThis.d3;
 // `from`: the chart's own import.meta.url, its data in the data/ beside its charts/
 export const load = async (name, from) => (await fetch(new URL(`../data/${name}`, from))).json();
 
-// a legend item: { label, color?, mark: "rect" | "ring" | "dot" | "both" | "line" | "dash" | "stub", icon?, doc? }
+// a legend item: { label, color?, mark: "rect" | "ring" | "dot" | "both" | "line" | "dash", icon?, doc? }
 const swatch = (li, { color, mark = "rect" }) => {
   const svg = li.append("svg").attr("class", "chart-key").attr("width", 16).attr("height", 12).attr("aria-hidden", "true");
   if (mark === "rect") svg.append("rect").attr("x", 4).attr("y", 2).attr("width", 8).attr("height", 8).attr("rx", 2).style("fill", color);
@@ -13,7 +13,6 @@ const swatch = (li, { color, mark = "rect" }) => {
   if (mark === "ring" || mark === "both") svg.append("circle").attr("cx", 8).attr("cy", 6).attr("r", mark === "both" ? 5 : 3.5).attr("class", "chart-ring").style("stroke", color);
   if (mark === "both") svg.append("circle").attr("cx", 8).attr("cy", 6).attr("r", 2.5).style("fill", color);
   if (mark === "line" || mark === "dash") svg.append("line").attr("x1", 1).attr("x2", 15).attr("y1", 6).attr("y2", 6).attr("class", `chart-keyline is-${mark}`).style("stroke", color);
-  if (mark === "stub") svg.append("rect").attr("x", 1).attr("y", 2).attr("width", 14).attr("height", 8).attr("rx", 2).attr("class", "chart-keystub");
 };
 
 // mounts the chrome into `root`: a legend, the table toggle (`view` names the drawn side), the frame, a tooltip, the

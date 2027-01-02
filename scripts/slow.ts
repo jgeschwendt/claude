@@ -67,12 +67,13 @@ const record = (tests: object[], machine: Machine): string[] => {
 };
 
 /**
-the verdict on a step whose tests all passed, `load` the highest while it ran; a report that is not whole throws
+a step whose tests all passed, `load` the highest while it ran
 */
-const judge = async (
-  { load, report, step }: { load: number; report: string; step: string },
-  machine: Machine,
-): Promise<Verdict> => {
+type Passed = { load: number; report: string; step: string };
+/**
+the verdict on a step; a report that is not whole throws
+*/
+const judge = async ({ load, report, step }: Passed, machine: Machine): Promise<Verdict> => {
   const { cores, limits, ownLimit } = machine;
   const tests = await testsIn(report);
   const slow = tests.filter(({ file, ms }) => ms > limits.softMs && !ownLimit.includes(file));
@@ -89,4 +90,4 @@ const judge = async (
   return { isOk: true, lines: [...lines, ...record(recorded, machine)] };
 };
 
-export { type Machine, type Verdict, judge };
+export { type Machine, type Passed, type Verdict, judge };

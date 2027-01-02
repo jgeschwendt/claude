@@ -3,6 +3,8 @@ type Step = [string, string[]];
 
 // a session's half-done edits elsewhere in the shared checkout are not this one's: format and lint read only the folders
 const READS = new Set(['fmt', 'lint']);
+// what the scripts' own tests and page check read, beside the scripts
+const READ_BY_SCRIPTS = ['docs', 'workflows'];
 const isWithin = (path: string, folder: string): boolean => `${path}/`.startsWith(`${folder}/`);
 
 /**
@@ -11,7 +13,9 @@ format and lint of the folders, or of everything when there are none, and types 
 */
 const pick = (steps: Step[], folders: string[], hasTests: (folder: string) => boolean): Step[] => {
   const targets = steps.filter(([name]) => name !== 'unit').map(([, argv]) => argv.at(-1) ?? '');
-  const loose = folders.filter(
+  const isRead = folders.some((folder) => READ_BY_SCRIPTS.some((top) => isWithin(folder, top)));
+  const tested = [...new Set(isRead ? [...folders, 'scripts'] : folders)];
+  const loose = tested.filter(
     (folder) => targets.every((target) => !isWithin(folder, target)) && hasTests(folder),
   );
   return steps.flatMap(([name, argv]): Step[] => {
@@ -26,8 +30,8 @@ const pick = (steps: Step[], folders: string[], hasTests: (folder: string) => bo
       return [[name, [...argv, '--no-error-on-unmatched-pattern', ...folders]]];
     }
     const target = argv.at(-1) ?? '';
-    const isRead = folders.some((folder) => isWithin(folder, target) || isWithin(target, folder));
-    return isRead || name === 'tsc' ? [[name, argv]] : [];
+    const isIts = tested.some((folder) => isWithin(folder, target) || isWithin(target, folder));
+    return isIts || name === 'tsc' ? [[name, argv]] : [];
   });
 };
 

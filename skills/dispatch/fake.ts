@@ -2,7 +2,7 @@
 // fake.ts <max-name> <name…>: a stand-in for `claude agents` that pty.test.ts drives. It shows its pid and its parent's,
 // quits on q, and renames in a field of at most max-name characters (0: ctrl+r opens none) that refuses a name already
 // listed.
-import { CTRL_R, CTRL_U, DOWN, ESC, UP } from './keys';
+import { CTRL_R, CTRL_U, DOWN, ESC, UP } from './keys.ts';
 
 /**
 How long each key keeps it from reading: keys sent within it arrive as one, which is no key it knows
